@@ -1,0 +1,191 @@
+import "@fontsource-variable/manrope/cyrillic.css";
+import "@fontsource-variable/manrope/latin.css";
+import "./style.css";
+import {
+  createElement,
+  Wrench,
+  BookOpen,
+  Bookmark,
+  Info,
+  CarFront,
+  ChevronsUpDown,
+  Search,
+  Clock,
+  ArrowUpRight,
+  ArrowLeft,
+  ArrowRight,
+  X,
+  Check,
+  Wind,
+  CarBattery,
+  Box,
+  RotateCcw,
+  Plus,
+  Minus,
+  ChevronDown,
+} from "lucide";
+import { guides } from "./guides";
+const $ = (q) => document.querySelector(q);
+const icon = (i) =>
+  createElement(i, { width: 21, height: 21, "stroke-width": 1.85 }).outerHTML;
+const line = (d) =>
+  `<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="${d}"/></svg>`;
+const parts = {
+  oil: line(
+    "M2 11h5l9 6 10-6h3L18 24H9L2 15zM12 14V9m-4 0h8M28 18q-4 6 0 6t0-6z",
+  ),
+  filter: icon(Wind),
+  battery: icon(CarBattery),
+  lamp: line("M17 6Q37 16 17 26Q12 16 17 6ZM3 11l9-2M2 17l9-2M3 23l9-2"),
+  washer: line(
+    "M2 16Q16 10 30 16L26 26Q16 22 6 26ZM16 9V5M10 10L7 7M22 10l3-3M16 24l6-6",
+  ),
+  wiper: line("M2 10Q16 3 30 10L26 24Q16 20 6 24ZM16 22l8-10M10 18l6-7"),
+};
+const main = $("main"),
+  dialog = $("dialog");
+const saved = new Set(JSON.parse(localStorage.favs || "[]"));
+let category = "Все",
+  query = "",
+  dispose,
+  prevScroll = 0;
+$(".logo").innerHTML = "<b>" + icon(Wrench) + "</b>АвтоГид";
+$("#info").innerHTML = icon(Info);
+function modal(html) {
+  dialog.innerHTML =
+    '<button aria-label="Закрыть">' + icon(X) + "</button>" + html;
+  dialog.querySelector("button").onclick = () => dialog.close();
+  dialog.showModal();
+}
+$("#info").onclick = () =>
+  modal(
+    "<h2>АвтоГид</h2><p>Выберите работу и следуйте шагам. Закладка сохраняет руководство на этом устройстве. Для установки откройте меню браузера и выберите «На экран Домой» или «Установить приложение».</p><p>Иллюстрации и 3D-схемы условные. Сверяйте детали и параметры по номеру кузова и заводскому руководству. При сомнениях обратитесь в сервис.</p>",
+  );
+function bookmark(id) {
+  return `<button class="save" aria-label="В избранное" aria-pressed="${saved.has(id)}" data-id="${id}">${icon(Bookmark)}</button>`;
+}
+function meta(g) {
+  return `<small>${icon(Clock)} ~${g[3]} мин <i></i><span class="bars level${g[4]}"><b></b><b></b><b></b></span>${g[4] == 1 ? "Легко" : "Средне"}</small>`;
+}
+document.addEventListener("click", (e) => {
+  const b = e.target.closest(".save");
+  if (!b) return;
+  const id = b.dataset.id;
+  if (saved.has(id)) saved.delete(id);
+  else saved.add(id);
+  localStorage.favs = JSON.stringify([...saved]);
+  b.setAttribute("aria-pressed", saved.has(id));
+  if (location.hash == "#saved") cards();
+});
+const fav = () => location.hash == "#saved";
+function cards() {
+  const list = guides.filter(
+    (g) =>
+      (!fav() || saved.has(g[0])) &&
+      (category == "Все" || category == g[2]) &&
+      g[1].toLowerCase().includes(query.toLowerCase().trim()),
+  );
+  $(".grid").innerHTML =
+    list
+      .map(
+        (g) =>
+          `<article><a href="#${g[0]}"><span class="part">${parts[g[0]]}</span><h3>${g[1]}</h3>${meta(g)}<em>${icon(ArrowUpRight)}</em></a>${bookmark(g[0])}</article>`,
+      )
+      .join("") ||
+    "<p>" +
+      (fav() && !saved.size
+        ? "Нажмите значок закладки на карточке, чтобы добавить руководство."
+        : "Ничего не найдено. Попробуйте другую категорию или запрос.") +
+      "</p>";
+}
+function catalog() {
+  main.innerHTML = `<section class="hero"><div class="copy"><strong>${icon(CarFront)} МОЙ АВТОМОБИЛЬ</strong><h1>Toyota Raum</h1><div class="spec">2000 г. <i></i> 5E <i></i> 1 496 см³</div><button id="choose">Выбрать авто ${icon(ChevronsUpDown)}</button></div><div class="car"><img src="/raum.webp" alt="Toyota Raum"></div></section>
+<div class="heading"><h2>${fav() ? "Избранное" : "Руководства"}</h2><label>${icon(Search)}<input type="search" placeholder="Поиск по работам" aria-label="Поиск по работам"></label></div><div class="tabs"></div><div class="grid"></div>`;
+  $("#choose").onclick = () => {
+    modal(
+      '<h2>Выберите авто</h2><button class="vehicle"><img src="/raum.webp" alt=""><span>Toyota Raum<br>2000 г. · 5E · 1 496 см³</span>' +
+        icon(Check) +
+        "</button><p>Пока в каталоге одна модель.</p>",
+    );
+    $(".vehicle").onclick = () => {
+      dialog.close();
+      category = "Все";
+      query = "";
+      location.hash = "";
+      catalog();
+    };
+  };
+  $("input").value = query;
+  $("input").oninput = (e) => {
+    query = e.target.value;
+    cards();
+  };
+  for (const name of ["Все", ...new Set(guides.map((g) => g[2]))]) {
+    const b = document.createElement("button");
+    b.textContent = name;
+    b.className = category == name ? "active" : "";
+    b.onclick = () => {
+      $(".tabs .active").className = "";
+      category = name;
+      b.className = "active";
+      cards();
+    };
+    $(".tabs").append(b);
+  }
+  cards();
+}
+let from = "";
+async function repair(g) {
+  const [id, title, , , , tools, steps] = g;
+  main.innerHTML = `<a class="back" href="#${from}">${icon(ArrowLeft)} Toyota Raum · 2000 · 5E</a><div class="title"><h2>${title}</h2>${bookmark(id)}</div>${meta(g)}
+<div class="repair"><section class="viewer"><div class="scene"></div><div class="controls">${["Приблизить", "Отдалить", "Сбросить вид"].map((n, i) => `<button aria-label="${n}">${icon([Plus, Minus, RotateCcw][i])}</button>`).join("")}</div><strong>${icon(Box)} 3D-СХЕМА</strong><div class="modes tabs"></div><footer>Вращайте пальцем · Оранжевым выделена зона работы<br>Расположение деталей условное</footer></section>
+<section class="instructions"><details open><summary>Что понадобится ${icon(ChevronDown)}</summary><p>${tools}.</p>Перед началом сверьте комплектацию и параметры с заводским руководством.</details><div id="step"></div></section></div>`;
+  let n = Math.min(Number(localStorage[id]) || 0, steps.length);
+  function show() {
+    localStorage[id] = n;
+    const done = n === steps.length;
+    $("#step").innerHTML =
+      `<strong>${done ? "ГОТОВО" : "ШАГ " + (n + 1) + " ИЗ " + steps.length}</strong><progress max="${steps.length}" value="${Math.min(n + 1, steps.length)}"></progress><h2>${done ? "Работа завершена" : steps[n][0]}</h2><p>${done ? "Все шаги пройдены." : steps[n][1]}</p><div class="actions"><button id="prev" aria-label="Предыдущий шаг" ${!n ? "disabled" : ""}>${icon(ArrowLeft)}</button><button id="next" class="active">${done ? "Начать заново" : n === steps.length - 1 ? "Завершить" : "Следующий шаг"} ${icon(done ? RotateCcw : n === steps.length - 1 ? Check : ArrowRight)}</button></div>`;
+    $("#prev").onclick = () => {
+      n--;
+      show();
+    };
+    $("#next").onclick = () => {
+      n = done ? 0 : n + 1;
+      show();
+    };
+  }
+  show();
+  const scene = $(".scene");
+  try {
+    const { viewer } = await import("./viewer");
+    if (scene.isConnected) dispose = viewer(scene, id);
+  } catch (err) {
+    console.error(err);
+    scene.textContent = "Для просмотра 3D включите WebGL.";
+  }
+}
+function render() {
+  dispose?.();
+  dispose = null;
+  const g = guides.find((x) => location.hash == "#" + x[0]);
+  $("nav").innerHTML =
+    `<a href="#" class="${!fav() ? "current" : ""}">${icon(BookOpen)} Руководства</a><a href="#saved" class="${fav() ? "current" : ""}">${icon(Bookmark)} Избранное</a>`;
+  if (g) {
+    prevScroll = scrollY;
+    repair(g);
+    scrollTo(0, 0);
+  } else {
+    if (from !== location.hash.slice(1)) {
+      category = "Все";
+      query = "";
+      prevScroll = 0;
+    }
+    from = location.hash.slice(1);
+    catalog();
+    scrollTo(0, prevScroll);
+  }
+}
+history.scrollRestoration = "manual";
+window.onhashchange = render;
+render();
