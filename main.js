@@ -1,5 +1,4 @@
-import "@fontsource-variable/manrope/cyrillic.css";
-import "@fontsource-variable/manrope/latin.css";
+import "@fontsource-variable/manrope";
 import "./style.css";
 import {
   createElement,
@@ -138,7 +137,7 @@ let from = "";
 async function repair(g) {
   const [id, title, , , , tools, steps] = g;
   main.innerHTML = `<a class="back" href="#${from}">${icon(ArrowLeft)} Toyota Raum · 2000 · 5E</a><div class="title"><h2>${title}</h2>${bookmark(id)}</div>${meta(g)}
-<div class="repair"><section class="viewer"><div class="scene"></div><div class="controls">${["Приблизить", "Отдалить", "Сбросить вид"].map((n, i) => `<button aria-label="${n}">${icon([Plus, Minus, RotateCcw][i])}</button>`).join("")}</div><strong>${icon(Box)} 3D-СХЕМА</strong><div class="modes tabs"></div><footer>Вращайте пальцем · Оранжевым выделена зона работы<br>Расположение деталей условное</footer></section>
+<div class="repair"><section class="viewer"><div class="scene"></div><div class="controls">${["Приблизить", "Отдалить", "Сбросить вид"].map((n, i) => `<button aria-label="${n}">${icon([Plus, Minus, RotateCcw][i])}</button>`).join("")}</div><strong>${icon(Box)} 3D-СХЕМА</strong><div class="modes tabs"></div><footer>Вращайте пальцем · Выберите «Деталь» для крупного плана<br>Расположение деталей условное</footer></section>
 <section class="instructions"><details open><summary>Что понадобится ${icon(ChevronDown)}</summary><p>${tools}.</p>Перед началом сверьте комплектацию и параметры с заводским руководством.</details><div id="step"></div></section></div>`;
   let n = Math.min(Number(localStorage[id]) || 0, steps.length);
   function show() {
