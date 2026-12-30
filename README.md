@@ -108,16 +108,20 @@ Serve the contents of `dist/` at the root of an HTTPS site. Use the production b
 
 ## Поэтапные 3D-детали / Step-specific 3D parts
 
-Для «Замена моторного масла» доступны семь оригинальных GLB: фильтр, сливная пробка, шайба, крышка горловины, её уплотнение, щуп и локальный участок направляющей. На этапах доступа, слива, установки, заливки/проверки уровня и проверки герметичности открываются соответствующие сцены, любую деталь можно осмотреть отдельно. «Показать движение» и ползунок позволяют увидеть и повторить движение пробки относительно шайбы и извлечение/возвращение щупа. Оригинальные виды автомобиля и отдельная модель 5E-FE сохранены. Геометрия первой партии основана на каталогах аналогов, второй — на номерах деталей и фотографиях. Точные размеры крышки и щупа, калибровка меток, форма поддона, трассировка направляющей и расположение деталей на автомобиле остаются непроверенными. Не использовать 3D-модели для подбора деталей, изготовления или вместо заводской документации.
+**12 оригинальных GLB** для двух инструкций. «Замена моторного масла»: фильтр, сливная пробка, шайба, крышка горловины, её уплотнение, щуп, локальный участок направляющей и полый стальной поддон. В шагах доступа, слива, установки, проверки уровня и герметичности открываются соответствующие сцены. В крупном плане слива видны пробка, шайба и настоящее отверстие поддона; ползунок показывает извлечение. Каждую деталь можно осмотреть отдельно.
 
-Seven original GLBs for the oil service: filter, drain plug, washer, filler cap, gasket, dipstick and a local section of the dipstick guide. Access, drain, installation, fill/level and inspection steps switch to related scenes; users can isolate each part. The motion button and slider demonstrate plug movement relative to its washer and dipstick withdrawal/reinsertion. Original vehicle views and the standalone 5E-FE engine are retained. Initial parts use manufacturer catalogue equivalents; the access parts are photo-based visual estimates. Actual dimensions, dipstick calibration, pan shape, guide routing and installed locations remain unverified. These are educational visuals, not repair specifications or factory CAD.
+«Замена воздушного фильтра»: фильтрующий элемент A-1165, нижняя часть корпуса, верхняя крышка и отдельная защёлка. Во всех пяти шагах доступны сборка, раздельные детали и действия: освобождение двух экземпляров защёлок, подъём крышки, извлечение фильтра, его установка и закрытие корпуса. Патрубки и хомуты пока не смоделированы. Оригинальные виды автомобиля и отдельная модель 5E-FE сохранены. Каталоги производителей подтверждают размеры некоторых аналогов; форма поддона, корпуса, креплений, размеры крышки, калибровка щупа и реальные места установки требуют проверки по машине. Модели учебные, не заводские CAD и не замена руководства по ремонту.
+
+**12 original GLBs** for two guides. Oil service includes eight models: filter, plug, washer, filler cap, seal, dipstick, local dipstick-guide section, and hollow stamped oil pan. The drain close-up shows the actual modelled opening and plug/washer removal. Air filter service contains four separate models: A-1165 element, lower case, lid and one retaining clip reused twice. All five air-filter steps are linked to local 3D assemblies; the motion slider demonstrates opening clips, lifting the lid, removing and seating the filter, and closing the housing. Hoses and clamps remain outstanding. The vehicle views and standalone 5E-FE engine are retained. Manufacturer-catalogue dimensions are recorded where available; pan, housing, clip, cap and dipstick geometry and installed locations are illustrative, not factory CAD, verified fitment or repair specifications.
 
 ![Oil-service parts](docs/parts/01-overview.png)
 ![Filter mounting face](docs/parts/02-filter-base.png)
 
 Asset references and reproducible modeling script: [model/parts](model/parts/README.md); stable IDs and scene descriptions: [service-scenes.js](service-scenes.js).
 
-![Drain plug and washer in mobile step viewer](docs/parts-stage-drain.png)
+![Drain port, plug and washer in mobile step viewer](docs/parts-stage-drain.png)
+<img src="docs/parts/09-oil-pan-bottom.jpg" width="280" alt="Original stamped steel oil pan underside"> <img src="docs/parts/10-oil-pan-interior.jpg" width="280" alt="Oil pan hollow interior with drain hole">
+![Individual oil pan in viewer](docs/parts-stage-pan.png)
 ![Individual filter in mobile step viewer](docs/parts-stage-filter.png)
 
 <img src="docs/parts/04-oil-cap.jpg" width="260" alt="Oil filler cap and gasket"> <img src="docs/parts/05-oil-cap-underside.jpg" width="260" alt="Threaded filler cap underside">
@@ -128,4 +132,13 @@ Asset references and reproducible modeling script: [model/parts](model/parts/REA
 ![Dipstick withdrawal in step viewer](docs/parts-stage-dipstick.png)
 ![Illustrative marks in close-up](docs/parts-stage-marks.png)
 
-Проверка новых сцен / New scene test: start the production preview at port 4173 and run npm run test:parts. The test covers step transitions, separate part selection, action playback and slider, offline PWA reload, original car Detail view, and responsive widths.
+### Воздушный фильтр / Air cleaner
+
+<img src="docs/parts/11-air-filter.jpg" width="280" alt="Original air filter pleats and frame"> <img src="docs/parts/12-air-cleaner-exploded.jpg" width="280" alt="Exploded air cleaner housing and filter">
+
+![Closed air cleaner](docs/parts-stage-air-closed.png)
+![Open lid](docs/parts-stage-air-open.png)
+![Filter removal](docs/parts-stage-air-remove.png)
+![Individual air filter](docs/parts-stage-air-filter.png)
+
+Проверка новых сцен / New scene test: start the production preview at port 4173 and run npm run test:parts. The test covers step transitions, separate part selection, staged action playback and slider, duplicate hardware, offline PWA navigation and reload, original car Detail view, and responsive widths.

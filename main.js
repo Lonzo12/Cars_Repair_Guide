@@ -148,7 +148,7 @@ async function repair(g) {
     if (!panel) return;
     panel.hidden = !spec;
     if (!spec) {
-      if (id === "oil") stepViewer?.setStep(null);
+      if (getStepScene(id, 0)) stepViewer?.setStep(null);
       return;
     }
     panel.innerHTML =

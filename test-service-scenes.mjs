@@ -1,11 +1,17 @@
 import { chromium } from "playwright";
 import assert from "node:assert/strict";
-import { serviceParts, oilScenes, getStepScene } from "./service-scenes.js";
+import {
+  serviceParts,
+  oilScenes,
+  airScenes,
+  getStepScene,
+} from "./service-scenes.js";
 import { guides } from "./guides.js";
 import { existsSync } from "node:fs";
 
 assert.equal(oilScenes.length, guides.find((g) => g[0] === "oil")[6].length);
-for (const spec of oilScenes)
+assert.equal(airScenes.length, guides.find((g) => g[0] === "filter")[6].length);
+for (const spec of [...oilScenes, ...airScenes])
   for (const id of spec.ids || []) {
     assert(serviceParts[id]);
     assert(existsSync("public/parts/raum-5efe/" + serviceParts[id].file));
@@ -58,8 +64,9 @@ try {
   await page.waitForSelector('.scene[data-stage-state="ready"]');
   assert.equal(
     await page.locator(".scene").getAttribute("data-stage-parts"),
-    "engine.oil.drain_plug,engine.oil.drain_washer",
+    "engine.oil.pan,engine.oil.drain_plug,engine.oil.drain_washer",
   );
+  await page.waitForSelector('.scene[data-stage-focus="drain_boss"]');
   const drainStart = await page.locator(".scene canvas").screenshot();
   await page.locator("#stage-progress").fill("100");
   await page.waitForSelector('.scene[data-stage-motion="1"]');
@@ -68,6 +75,18 @@ try {
     await page
       .locator(".viewer")
       .screenshot({ path: "docs/parts-stage-drain.png" });
+  await page.locator('[data-part="engine.oil.pan"]').click();
+  await page.waitForSelector(
+    '.scene[data-stage-state="ready"][data-stage-parts="engine.oil.pan"]',
+  );
+  assert.equal(
+    await page.locator(".scene").getAttribute("data-stage-focus"),
+    null,
+  );
+  if (process.env.DOCS === "1")
+    await page
+      .locator(".viewer")
+      .screenshot({ path: "docs/parts-stage-pan.png" });
   await page.locator('[data-part="engine.oil.drain_washer"]').click();
   await page.waitForSelector(
     '.scene[data-stage-state="ready"][data-stage-parts="engine.oil.drain_washer"]',
@@ -160,9 +179,104 @@ try {
     await page.locator("#step h2").textContent(),
     "Работа завершена",
   );
+  // The air-cleaner assets must already be available from the same offline PWA.
+  await page.evaluate(() => {
+    location.hash = "filter";
+  });
+  const airParts =
+    "engine.air.case,engine.air.cap,engine.air.filter,engine.air.clip";
+  await page.waitForSelector(
+    `.scene[data-stage-state="ready"][data-stage-parts="${airParts}"]`,
+  );
+  assert.equal(
+    await page.locator(".scene").getAttribute("data-stage-instances"),
+    "5",
+  );
+  if (process.env.DOCS === "1")
+    await page
+      .locator(".viewer")
+      .screenshot({ path: "docs/parts-stage-air-closed.png" });
+  await page.locator("#next").click();
+  await page.waitForSelector(
+    `.scene[data-stage-state="ready"][data-stage-parts="${airParts}"]`,
+  );
+  const closed = await page.locator(".scene canvas").screenshot();
+  await page.locator("#stage-progress").fill("35");
+  await page.waitForSelector('.scene[data-stage-motion="0.35"]');
+  const unclipped = await page.locator(".scene canvas").screenshot();
+  assert(!closed.equals(unclipped));
+  await page.locator("#stage-progress").fill("100");
+  await page.waitForSelector('.scene[data-stage-motion="1"]');
+  assert(!unclipped.equals(await page.locator(".scene canvas").screenshot()));
+  if (process.env.DOCS === "1")
+    await page
+      .locator(".viewer")
+      .screenshot({ path: "docs/parts-stage-air-open.png" });
+  await page.locator("#next").click();
+  await page.waitForSelector(
+    `.scene[data-stage-state="ready"][data-stage-parts="${airParts}"]`,
+  );
+  const beforeLift = await page.locator(".scene canvas").screenshot();
+  await page.locator(".stage-play").click();
+  await page.waitForSelector(
+    '.scene[data-stage-state="ready"][data-stage-motion="1"]',
+  );
+  assert(!beforeLift.equals(await page.locator(".scene canvas").screenshot()));
+  if (process.env.DOCS === "1")
+    await page
+      .locator(".viewer")
+      .screenshot({ path: "docs/parts-stage-air-remove.png" });
+  for (const key of [
+    "engine.air.clip",
+    "engine.air.cap",
+    "engine.air.case",
+    "engine.air.filter",
+  ]) {
+    await page.locator(`[data-part="${key}"]`).click();
+    await page.waitForSelector(
+      `.scene[data-stage-state="ready"][data-stage-parts="${key}"]`,
+    );
+    assert.equal(
+      await page.locator(".scene").getAttribute("data-stage-instances"),
+      "1",
+    );
+  }
+  if (process.env.DOCS === "1")
+    await page
+      .locator(".viewer")
+      .screenshot({ path: "docs/parts-stage-air-filter.png" });
+  await page.locator("#next").click();
+  await page.waitForSelector(
+    `.scene[data-stage-state="ready"][data-stage-parts="${airParts}"]`,
+  );
+  await page.locator("#stage-progress").fill("40");
+  await page.waitForSelector('.scene[data-stage-motion="0.4"]');
+  await page.locator("#stage-progress").fill("100");
+  await page.waitForSelector('.scene[data-stage-motion="1"]');
+  await page.locator("#next").click();
+  await page.waitForSelector(
+    `.scene[data-stage-state="ready"][data-stage-parts="${airParts}"]`,
+  );
+  await page.reload();
+  await page.waitForSelector(
+    `.scene[data-stage-state="ready"][data-stage-parts="${airParts}"]`,
+  );
+  for (const width of [320, 390, 768, 1280]) {
+    await page.setViewportSize({ width, height: 900 });
+    assert(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    );
+  }
+  await page.locator("#next").click();
+  assert.equal(
+    await page.locator("#step h2").textContent(),
+    "Работа завершена",
+  );
   assert.deepEqual(errors, []);
   console.log(
-    "Oil guide stages, individual GLB selection, offline restore, existing Detail mode and four viewport widths OK",
+    "Oil and air guide scenes, staged actions, duplicated clips, independent GLBs, offline navigation and four viewports OK",
   );
 } finally {
   await browser.close();

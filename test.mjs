@@ -39,7 +39,11 @@ assert.equal(mm(bounds.max.y - new Box3().setFromObject(frame).min.y), 1535);
 assert.equal(mm(specs.base), 2520);
 const browser = await chromium.launch({
   executablePath: process.env.CHROMIUM_PATH || "/usr/bin/chromium",
-  args: ["--enable-unsafe-swiftshader"],
+  args: [
+    "--enable-unsafe-swiftshader",
+    "--use-gl=angle",
+    "--use-angle=swiftshader",
+  ],
 });
 try {
   const page = await browser.newPage({
@@ -51,7 +55,8 @@ try {
     console.error(e);
     errors.push(e);
   });
-  page.setDefaultTimeout(7500);
+  // Software WebGL in headless CI can take longer to build the complete vehicle.
+  page.setDefaultTimeout(30000);
   await page.goto("http://localhost:4173");
   const shot = async (name) => {
     if (process.env.DOCS)

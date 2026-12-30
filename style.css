@@ -945,8 +945,22 @@ button:disabled {
   background: var(--ink);
   color: var(--paper);
 }
+.service-stage > strong {
+  background: #fff9ebed;
+  border-radius: 9px;
+  padding: 6px 9px;
+  left: 12px;
+  top: 12px;
+}
 .service-stage footer {
-  padding-inline: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100% - 20px);
+  padding: 4px 8px;
+  bottom: 8px;
+  border-radius: 7px;
+  background: #fff9ebed;
 }
 .service-stage .modes {
   bottom: 47px;

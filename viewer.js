@@ -124,30 +124,54 @@ export function viewer(host, id) {
     for (const part of stage.children) {
       const base = part.userData.stageTransform;
       if (!base) continue;
-      const action = motion?.items[part.name];
+      const action = motion?.items[part.userData.partId || part.name];
+      const phaseStart = action?.from ?? 0;
+      const phaseEnd = action?.to ?? 1;
+      const phase = T.MathUtils.clamp(
+        (progress - phaseStart) / Math.max(0.001, phaseEnd - phaseStart),
+        0,
+        1,
+      );
       part.position.fromArray(base.position);
       part.rotation.fromArray([...base.rotation, "XYZ"]);
       if (action?.offset)
-        part.position.addScaledVector(
-          new T.Vector3(...action.offset),
-          progress,
-        );
+        part.position.addScaledVector(new T.Vector3(...action.offset), phase);
       if (action?.rotation) {
-        part.rotation.x += action.rotation[0] * progress;
-        part.rotation.y += action.rotation[1] * progress;
-        part.rotation.z += action.rotation[2] * progress;
+        part.rotation.x += action.rotation[0] * phase;
+        part.rotation.y += action.rotation[1] * phase;
+        part.rotation.z += action.rotation[2] * phase;
       }
     }
     stage.updateMatrixWorld(true);
   }
+  function stageBounds() {
+    const focus = single === "all" ? stepSpec?.localFocus : null;
+    if (!focus) return new T.Box3().setFromObject(stage);
+    const detail = new T.Box3();
+    let found = false;
+    for (const part of stage.children) {
+      if (part.userData.partId !== focus.part)
+        detail.union(new T.Box3().setFromObject(part));
+      else
+        part.traverse((node) => {
+          if (node.isMesh && node.name.includes(focus.node)) {
+            detail.union(new T.Box3().setFromObject(node));
+            found = true;
+          }
+        });
+    }
+    if (!found) return new T.Box3().setFromObject(stage);
+    host.dataset.stageFocus = focus.node;
+    return detail.expandByScalar(focus.padding || 0.005);
+  }
   function frameStage() {
-    const box = new T.Box3().setFromObject(stage);
+    const box = stageBounds();
     // Fit the complete motion range once; neither end of the teaching action clips.
     if (single === "all" && stepSpec?.motion && stage.children.length) {
       applyStageMotion(0);
-      box.union(new T.Box3().setFromObject(stage));
+      box.union(stageBounds());
       applyStageMotion(1);
-      box.union(new T.Box3().setFromObject(stage));
+      box.union(stageBounds());
       applyStageMotion(motionProgress);
     }
     if (stepSpec?.focusNode) {
@@ -196,17 +220,24 @@ export function viewer(host, id) {
       for (let i = 0; i < keys.length; i++) {
         const root = models[i];
         if (!root) return;
-        const group = root.clone(true);
-        group.name = keys[i];
-        // Step descriptors own the local assembly transforms; isolated parts
-        // are always at their original model origin.
-        const pose = keys.length > 1 ? spec.transforms?.[keys[i]] : null;
-        group.userData.stageTransform = {
-          position: pose?.position || [0, 0, 0],
-          rotation: pose?.rotation || [0, 0, 0],
-        };
-        stage.add(group);
+        const key = keys[i];
+        const poses =
+          chosen === "all"
+            ? spec.instances?.[key] || [spec.transforms?.[key]]
+            : [null];
+        for (const [index, pose] of poses.entries()) {
+          const group = root.clone(true);
+          group.name = poses.length > 1 ? `${key}#${index + 1}` : key;
+          group.userData.partId = key;
+          // Isolated parts are always shown at their original local origin.
+          group.userData.stageTransform = {
+            position: pose?.position || [0, 0, 0],
+            rotation: pose?.rotation || [0, 0, 0],
+          };
+          stage.add(group);
+        }
       }
+      host.dataset.stageInstances = String(stage.children.length);
       applyStageMotion(motionProgress);
       host.dataset.stageMotion = String(motionProgress);
       host.dataset.stageState = "ready";
@@ -260,6 +291,7 @@ export function viewer(host, id) {
     delete host.dataset.stageState;
     delete host.dataset.stageParts;
     delete host.dataset.stageMotion;
+    delete host.dataset.stageInstances;
     delete host.dataset.stageFocus;
     footer.innerHTML = originalFooter;
     renderer.shadowMap.enabled = true;
