@@ -7,7 +7,7 @@ const under=getAssembly(vid,'underbody_fuel_exhaust'),linesAssembly=getAssembly(
 assert.equal(validateAssembly(vid,a),3306);assert.equal(new Set(all.map(i=>i.partId)).size,1231);
 assert.equal(a.initialVisible.length,1097);assert.equal(a.sections.length,53);assert.equal(Object.keys(a.physicalAliases).length,62);
 assert.equal(validateAssembly(vid,under),257);assert.equal(under.initialVisible.length,188);assert.equal(under.sections.length,4);
-assert.equal(validateAssembly(vid,linesAssembly),56);assert.equal(filterParts(getVehicle(vid)).length,1345);
+assert.equal(validateAssembly(vid,linesAssembly),56);assert.equal(filterParts(getVehicle(vid)).length,1356);
 assert.equal(all.filter(i=>i.partId==='engine.exhaust.manifold_exhaust_casting').length,1);
 for(const [alias,canon] of Object.entries(a.physicalAliases)){assert(!all.find(i=>i.id===alias));assert(all.find(i=>i.id===canon))}
 assert.equal(a.sections.find(q=>q.id==='exhaust_system').sharedInstanceIds.length,10);

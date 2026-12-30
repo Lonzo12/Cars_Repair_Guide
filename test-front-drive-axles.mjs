@@ -3,7 +3,7 @@ import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
 const counts={front_drive_axle_lh:83,front_drive_axle_rh:85,front_drive_axles:168};
 for(const [id,n] of Object.entries(counts))assert.equal(validateAssembly(vid,getAssembly(vid,id)),n);
-assert.equal(filterParts(getVehicle(vid)).length,1345);
+assert.equal(filterParts(getVehicle(vid)).length,1356);
 const lh=getAssembly(vid,'front_drive_axle_lh'),rh=getAssembly(vid,'front_drive_axle_rh'),pair=getAssembly(vid,'front_drive_axles'),car=getAssembly(vid,'vehicle_systems');
 assert.equal(lh.initialVisible.length,12);assert.equal(rh.initialVisible.length,14);assert.equal(pair.initialVisible.length,26);
 const all=assemblyInstances(pair),whole=assemblyInstances(car);

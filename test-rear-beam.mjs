@@ -1,0 +1,25 @@
+import assert from 'node:assert/strict';
+import {chromium} from 'playwright';
+import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
+const rear=getAssembly(vid,'rear_axle_beam'),car=getAssembly(vid,'vehicle_systems');
+assert.equal(validateAssembly(vid,rear),15);assert.equal(validateAssembly(vid,car),3306);
+assert.equal(filterParts(getVehicle(vid)).length,1356);
+const all=assemblyInstances(rear);assert.equal(new Set(all.map(x=>x.partId)).size,11);
+for(const [n,c] of [['axle',1],['pivot_bushing',2],['pivot_seat',2],['pivot_bolt',2],['panhard_rod',1],['panhard_bush_body',1],['panhard_bush_beam',1],['panhard_bolt',1],['panhard_washer',1],['panhard_spring_washer',1],['panhard_nut',2]])assert.equal(all.filter(i=>i.partId==='engine.suspension.rear_beam_'+n).length,c);
+// Rear module is deliberately separate: prior tank datum is provisional.
+assert(!assemblyInstances(car).some(i=>i.partId.startsWith('engine.suspension.rear_beam_')));
+const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:['--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});
+const root=process.env.TEST_URL||'http://127.0.0.1:4173';
+try{
+ const p=await b.newPage({viewport:{width:1440,height:1024}});p.setDefaultTimeout(240000);const errs=[];p.on('pageerror',e=>errs.push(e.message));
+ const host=p.locator('.part-model-canvas'),ready=async n=>p.waitForFunction(n=>{const e=document.querySelector('.part-model-canvas');return e?.dataset.selectionState==='ready'&&+e.dataset.visibleInstances===n},n);
+ const shot=async n=>{if(process.env.DOCS==='1')await p.screenshot({path:'docs/'+n+'.png'})};
+ await p.goto(root+'/'+assemblyHref(vid,rear.id));await ready(15);await shot('rear-axle-beam-overview');await p.locator('#assembly-disassemble').click();await p.waitForSelector('.part-model-canvas[data-explode="1"]');await shot('rear-axle-beam-exploded');
+ await p.locator('[data-isolate-group="beam"]').click();await ready(7);await shot('rear-axle-beam-pivots');await p.locator('[data-isolate-group="lateral"]').click();await ready(8);await shot('rear-axle-beam-lateral');
+ for(const n of ['axle','pivot_bushing','panhard_rod']){
+  await p.goto(root+'/'+partHref(vid,'engine.suspension.rear_beam_'+n));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert((await host.locator('canvas').screenshot()).length>1000);await shot('rear-beam-'+n)
+ }
+ await p.goto(root+'/'+assemblyHref(vid,rear.id));await ready(15);await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot('rear-axle-beam-mobile');
+ await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(15);await p.context().setOffline(false);
+ assert.deepEqual(errs,[]);console.log('REAR_BEAM_BROWSER_PASS: 11 models, 15 instances, separate axle, bushes and lateral rod, exploded, mobile/offline');
+}finally{await b.close()}
