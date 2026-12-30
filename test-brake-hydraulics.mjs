@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
 const master=getAssembly(vid,'brake_master_cylinder'),booster=getAssembly(vid,'brake_vacuum_booster'),unit=getAssembly(vid,'brake_hydraulic_unit'),bay=getAssembly(vid,'engine_bay'),car=getAssembly(vid,'vehicle_systems');
-for(const [a,n,v,u] of [[master,26,13,21],[booster,25,17,21],[unit,51,30,42],[bay,1311,594,516],[car,3614,1217,1362]]){assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u)}
-assert.equal(filterParts(getVehicle(vid)).length,1476);
+for(const [a,n,v,u] of [[master,26,13,21],[booster,25,17,21],[unit,51,30,42],[bay,1387,620,549],[car,3700,1253,1399]]){assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u)}
+assert.equal(filterParts(getVehicle(vid)).length,1513);
 const all=assemblyInstances(unit),whole=assemblyInstances(car),fork=assemblyInstances(bay);
 for(const i of all){
  const c=whole.find(x=>x.id==='bay-hydraulics/'+i.id),b=fork.find(x=>x.id==='hydraulics/'+i.id);
@@ -26,8 +26,8 @@ try{
   if(a===unit){for(const [id,c] of [['master',26],['booster',25]]){await p.locator('[data-isolate-section="'+id+'"]').click();await ready(c)}}
  }
  for(const n of ['master_body','reservoir','booster_front_shell','booster_diaphragm']){await p.goto(root+'/'+partHref(vid,'engine.brakes.hydraulic_'+n));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert((await host.locator('canvas').screenshot()).length>1000)}
- await p.goto(root+'/'+assemblyHref(vid,bay.id));await ready(594);await p.locator('[data-isolate-section="hydraulics-master"]').click();await ready(26);await p.locator('[data-isolate-section="hydraulics-booster"]').click();await ready(25);
+ await p.goto(root+'/'+assemblyHref(vid,bay.id));await ready(620);await p.locator('[data-isolate-section="hydraulics-master"]').click();await ready(26);await p.locator('[data-isolate-section="hydraulics-booster"]').click();await ready(25);
  await p.goto(root+'/'+assemblyHref(vid,unit.id));await ready(30);await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot('brake-hydraulics-mobile');
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(30);await p.context().setOffline(false);
- assert.deepEqual(errs,[]);console.log('BRAKE_HYDRAULICS_BROWSER_PASS: 42 distinct models, 51 unit, disassembly, 1311 engine bay, 3614 full car, mobile/offline');
+ assert.deepEqual(errs,[]);console.log('BRAKE_HYDRAULICS_BROWSER_PASS: 42 distinct models, 51 unit, disassembly, 1387 engine bay, 3700 full car, mobile/offline');
 }finally{await browser.close()}

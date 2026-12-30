@@ -4,14 +4,14 @@ import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInst
 const counts={fuel_pump_carrier:61,fuel_filler:30,fuel_tank:118};
 for(const [id,n] of Object.entries(counts))assert.equal(validateAssembly(vid,getAssembly(vid,id)),n);
 const tank=getAssembly(vid,'fuel_tank'),module=getAssembly(vid,'fuel_pump_carrier'),pump=getAssembly(vid,'fuel_pump');
-assert.equal(filterParts(getVehicle(vid)).length,1476);
+assert.equal(filterParts(getVehicle(vid)).length,1513);
 assert.equal(new Set(assemblyInstances(tank).map(i=>i.partId)).size,75);
 const pumpIds=assemblyInstances(pump).map(x=>x.partId).sort();
 assert.deepEqual(assemblyInstances(tank).filter(x=>x.id.startsWith('module/pump/')).map(x=>x.partId).sort(),pumpIds);
 assert.deepEqual(assemblyInstances(module).filter(x=>x.id.startsWith('pump/')).map(x=>x.partId).sort(),pumpIds);
 assert.equal(assemblyInstances(tank).filter(x=>x.partId==='engine.fuel.tank_side_spacer').length,4);
 assert.equal(assemblyInstances(tank).filter(x=>x.partId==='engine.fuel.tank_pump_plate_screw').length,13);
-assert.equal(validateAssembly(vid,getAssembly(vid,'engine_bay')),1311);
+assert.equal(validateAssembly(vid,getAssembly(vid,'engine_bay')),1387);
 const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:['--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});
 const root=process.env.TEST_URL||'http://127.0.0.1:4173';
 try{

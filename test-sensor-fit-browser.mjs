@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
 const bay=getAssembly(vid,'engine_bay'),all=assemblyInstances(bay);
-assert.equal(validateAssembly(vid,bay),1311);assert.equal(new Set(all.map(i=>i.partId)).size,516);
-assert.equal(bay.initialVisible.length,594);assert.equal(bay.sections.length,25);assert.equal(Object.keys(bay.physicalAliases).length,18);assert.equal(filterParts(getVehicle(vid)).length,1476);
+assert.equal(validateAssembly(vid,bay),1387);assert.equal(new Set(all.map(i=>i.partId)).size,549);
+assert.equal(bay.initialVisible.length,620);assert.equal(bay.sections.length,26);assert.equal(Object.keys(bay.physicalAliases).length,18);assert.equal(filterParts(getVehicle(vid)).length,1513);
 const sectionCounts={oxygen_sensor_interface:[8,11,1],pcv_intake_interface:[8,10,2],intake_air_temperature_interface:[4,5,1]};
 const aliases={'oxygen_sensor_interface/shared-manifold':'exhaust_manifold/casting','pcv_intake_interface/shared-cover':'engine_core/cylinderhead/engine.oil.head_cover','pcv_intake_interface/shared-intake':'intake_manifold/casting','intake_air_temperature_interface/shared-cap':'air_cleaner/cap'};
 for(const [id,canonical] of Object.entries(aliases)){assert.equal(bay.physicalAliases[id],canonical);assert(!all.find(i=>i.id===id));assert(all.find(i=>i.id===canonical))}
@@ -20,16 +20,16 @@ try{
   await p.locator('#assembly-show-all').click();await ready(count);
   await p.locator('#assembly-disassemble').click();await p.waitForSelector('.part-model-canvas[data-explode="1"]');await shot('sensor-fit-'+id+'-exploded');
  }
- await route('engine_bay',594);await shot('sensor-fit-bay-overview');
+ await route('engine_bay',620);await shot('sensor-fit-bay-overview');
  for(const [id,[initial,count,shared]] of Object.entries(sectionCounts)){
   const sec=p.locator('.assembly-section').filter({has:p.locator('[data-isolate-section="'+id+'"]')});
   await sec.locator('[data-isolate-section="'+id+'"]').click();await ready(count);await shot('sensor-fit-bay-'+id);
   assert.equal(await sec.locator('.assembly-shared-row').count(),shared);
   await sec.locator('.assembly-shared-row').first().locator('button').click();await ready(1);
  }
- await p.locator('#assembly-show-all').click();await ready(1311);console.log('all bay 1311 loaded');
- await p.locator('#assembly-overview').click();await ready(594);
+ await p.locator('#assembly-show-all').click();await ready(1387);console.log('all bay 1387 loaded');
+ await p.locator('#assembly-overview').click();await ready(620);
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot('sensor-fit-bay-mobile');
- await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await route('engine_bay',594);await p.context().setOffline(false);assert.deepEqual(errors,[]);
- console.log('SENSOR_FIT_BROWSER_PASS: three interface routes, physical aliases, full 1311 bay, mobile/offline');
+ await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await route('engine_bay',620);await p.context().setOffline(false);assert.deepEqual(errors,[]);
+ console.log('SENSOR_FIT_BROWSER_PASS: three interface routes, physical aliases, full 1387 bay, mobile/offline');
 }finally{await b.close()}

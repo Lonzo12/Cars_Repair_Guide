@@ -1,6 +1,6 @@
 """Original illustrative front hub bearing, vented rotor and steering knuckles for EXZ10."""
 import bpy, math, bmesh, os, sys
-from mathutils import Vector
+from mathutils import Vector, Matrix
 from pathlib import Path
 from math import pi, sin, cos, sqrt
 P=Path(__file__).resolve().parent
@@ -228,7 +228,15 @@ def knuckle(side):
  cut(o,cylinder('_steering_link_bore',5.5,42,(-18.5,Y(65),0),steel,'Z',56))
  cut(o,cylinder('_lower_ball_stud_bore',6,45,(-18.5,Y(0),-54),steel,'Z',64))
  collar=xring('knuckle.'+side+'.integral_bearing_seat',35.5,45,-17,17,grey)
- return [o,collar]
+ # Sensor mount on inboard side of upright, approx. cast extension.
+ # Actual sensor tip faces the relief ring on the outer CV joint.
+ mount=block('knuckle.'+side+'.integral_abs_sensor_mount',(-36,0,62),(34,22,9),grey,2)
+ cut(mount,cylinder('_wheel_speed_sensor_through_bore',5.1,20,(-48,0,62),steel,'Z',64))
+ cut(mount,cylinder('_wheel_speed_sensor_bolt_bore',3.2,20,(-35,0,62),steel,'Z',48))
+ web=block('knuckle.'+side+'.integral_abs_sensor_mount_web',(-24.5,0,51),(12,15,24),grey,2)
+ R=Matrix.Rotation(-sg*pi*55/180,4,'X')
+ mount.matrix_world=R@mount.matrix_world;web.matrix_world=R@web.matrix_world
+ return [o,collar,mount,web]
 for side in ('lh','rh'):save('knuckle-'+side,knuckle(side))
 # Strut-to-knuckle bolt, nut and separate plain washer. Nominal fastener
 # shapes illustrate the assembly; not installation torque/thread specs.
