@@ -114,12 +114,12 @@ tail=add('muffler','Задний глушитель: сварной корпус
 item(tail,'tail-inlet','tail-inlet',exp=(-65,90,100))
 item(tail,'muffler-shell','muffler-shell',TAIL,(0,-250,0))
 item(tail,'muffler-core','muffler-core',TAIL,(120,170,0))
-for j,z in enumerate((-2780,-3180),1):item(tail,f'muffler-end-{j}','muffler-endplate',(345,-166,z),(0,30,(-1 if j==2 else 1)*120))
-for j,z in enumerate((-2900,-3060),1):item(tail,f'baffle-{j}','muffler-baffle',(345,-166,z),(-135,170,0))
-for j,z in enumerate((-2880,-3080),1):item(tail,f'packing-{j}','muffler-packing',(345,-166,z),(135,-110,0))
+for j,z in enumerate((TAIL[2]+200,TAIL[2]-200),1):item(tail,f'muffler-end-{j}','muffler-endplate',(345,-166,z),(0,30,(-1 if j==2 else 1)*120))
+for j,z in enumerate((TAIL[2]+80,TAIL[2]-80),1):item(tail,f'baffle-{j}','muffler-baffle',(345,-166,z),(-135,170,0))
+for j,z in enumerate((TAIL[2]+100,TAIL[2]-100),1):item(tail,f'packing-{j}','muffler-packing',(345,-166,z),(135,-110,0))
 item(tail,'tail-outlet','tail-outlet',exp=(60,90,-80))
 h=add('hangers','Три эластичные подвески и приваренные крючки')
-for j,(x,y,z,n,spacing) in enumerate([(52,-175,-1060,'hanger-front',35),(370,-166,-2795,'hanger-front',35),(370,-166,-3165,'hanger-rear',45)],1):
+for j,(x,y,z,n,spacing) in enumerate([(52,-175,-1060,'hanger-front',35),(370,-166,TAIL[2]+185,'hanger-front',35),(370,-166,TAIL[2]-185,'hanger-rear',45)],1):
  item(h,f'hanger-hook-{j}','hanger-hook',(x,y+5,z),(100,100,0))
  item(h,f'hanger-{j}',n,(x,y+5+spacing/2,z),(150,150,0))
 desc='Оригинальная учебная реконструкция выпуска Toyota Raum EXZ10 2WD 5E-FE 2000 г., передний сварной узел 17410-1B250, задний 17430-1B210, нижний экран 18435-11040. Прокладки, пружины, болты, хомуты и подвески по номенклатуре EPC. Сварные части и внутренность показаны независимо для понимания конструкции, а не как штатно разборные детали. Соты, резонатор и глушитель представляют типовую внутреннюю конструкцию, не измеренную Toyota. Трасса, посадки, размеры и крепления к кузову оценочные. Не заводской CAD или руководство по ремонту.'

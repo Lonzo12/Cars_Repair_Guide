@@ -140,14 +140,34 @@ def layout(with_bay):
     if external(id,v):visible.append(uid)
    if q['instances']:groups.append(q);sec['groupIds'].append(q['id'])
  return groups,sections,visible,physicalAliases
-base='Предварительная общая компоновка Toyota Raum EXZ10 2000 2WD в одной системе координат: X поперёк, Y вверх, Z вперёд. Положение бака, лючка и магистралей соотнесено с габаритами и прежней общей моделью автомобиля, не подтверждено измерениями шасси. Бак и выпуск на противоположных сторонах под задней частью, трубки под полом; остов кузова, подвеска, коробка и фактические крепления и трассы пока не смоделированы в этой сборке. Внутренности доступны по узлам и по всем деталям. Не заводской CAD, не ремонтная схема и не полная машина.'
+base='Предварительная общая компоновка Toyota Raum EXZ10 2000 2WD в одной системе координат: X поперёк, Y вверх, Z вперёд. Положение бака, лючка и магистралей соотнесено с габаритами и прежней общей моделью автомобиля, не подтверждено измерениями шасси. Бак перемещён в предварительную позицию перед задней осью, выпуск с другой стороны проходит над балкой; положение горловины сохранено у прежнего лючка, магистрали перепроложены.  остов кузова, подвеска, коробка и фактические крепления и трассы пока не смоделированы в этой сборке. Внутренности доступны по узлам и по всем деталям. Не заводской CAD, не ремонтная схема и не полная машина.'
 new=[lines]
 for id,title,sub,flag in [('underbody_fuel_exhaust','Выпуск и топливная система Toyota Raum под кузовом','Бак · выпуск · три магистрали · адсорбер',False),('vehicle_systems','Общая 3D-компоновка систем Toyota Raum (без кузова)','Моторный отсек · выпуск · топливная система · магистрали',True)]:
  q,sec,vis,alias=layout(flag)
  new.append(dict(id=id,title=title,subtitle=sub,group='other',description=base+(' Канонические коллектор и переднее соединение выпуска общие с моторным отсеком, не дублируются.' if flag else ''),sources=list(dict.fromkeys([EPC,X,PIC,MAN]+sum((src['sources'] for _,src,*_ in sources),[]))),direction=[1.08,.85,1.55],groups=q,sections=sec,initialVisible=vis,physicalAliases=alias))
 a['assemblies']=[v for v in a['assemblies'] if v['id'] not in {q['id'] for q in new}]+[new[0]];a_path.write_text(json.dumps(a,ensure_ascii=False,indent=2)+'\n')
 # Generated whole-vehicle views are large, keep them separate and compact.
-(P/'vehicle_layouts.json').write_text(json.dumps({'assemblies':[new[-1],new[-2]]},ensure_ascii=False,separators=(',',':'))+'\n')
+vp=P/'vehicle_layouts.json'
+existing=json.loads(vp.read_text()) if vp.exists() else {'assemblies':[]}
+previous=next((q for q in existing['assemblies'] if q['id']=='vehicle_systems'),None)
+base_vehicle=new[-1]
+if previous is None:
+ existing['assemblies']=[base_vehicle,new[-2]]
+else:
+ # Preserve later front/rear systems and independent assemblies. Refresh
+ # exactly the fuel tank, long-line and exhaust group transforms from the source views.
+ prefixes=('fuel_tank__','fuel_long_lines__','exhaust_system__')
+ fresh={q['id']:q for q in base_vehicle['groups'] if q['id'].startswith(prefixes)}
+ old_groups={q['id'] for q in previous['groups'] if q['id'].startswith(prefixes)}
+ assert old_groups==set(fresh),(old_groups^set(fresh))
+ previous['groups']=[fresh.get(g['id'],g) for g in previous['groups']]
+ vis=set(base_vehicle['initialVisible'])
+ previous['initialVisible']=[i for i in previous['initialVisible'] if not i.startswith(('fuel_tank/','fuel_long_lines/','exhaust_system/')) or i in vis]
+ for i in base_vehicle['initialVisible']:
+  if i.startswith(('fuel_tank/','fuel_long_lines/','exhaust_system/')) and i not in previous['initialVisible']:previous['initialVisible'].append(i)
+ previous['sources']=list(dict.fromkeys(previous['sources']+base_vehicle['sources']))
+ existing['assemblies']=[new[-2] if q['id']=='underbody_fuel_exhaust' else q for q in existing['assemblies']]
+vp.write_text(json.dumps(existing,ensure_ascii=False,separators=(',',':'))+'\n')
 for q in new:
  l=[v for g in q['groups'] for v in g['instances']];print(q['id'],len(l),len(set(v['partId'] for v in l)),'overview',len(q.get('initialVisible',[])),'sections',len(q.get('sections',[])),'aliases',len(q.get('physicalAliases',{})))
 print('New physical meshes',len(rows))

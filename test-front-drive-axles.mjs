@@ -7,7 +7,7 @@ assert.equal(filterParts(getVehicle(vid)).length,1356);
 const lh=getAssembly(vid,'front_drive_axle_lh'),rh=getAssembly(vid,'front_drive_axle_rh'),pair=getAssembly(vid,'front_drive_axles'),car=getAssembly(vid,'vehicle_systems');
 assert.equal(lh.initialVisible.length,12);assert.equal(rh.initialVisible.length,14);assert.equal(pair.initialVisible.length,26);
 const all=assemblyInstances(pair),whole=assemblyInstances(car);
-assert.equal(new Set(all.map(i=>i.partId)).size,25);assert.equal(whole.length,3306);
+assert.equal(new Set(all.map(i=>i.partId)).size,25);assert.equal(whole.length,3321);
 const near=(a,b)=>a.every((x,k)=>Math.abs(x-b[k])<1e-7);
 for(const i of all){
  const id='axles/'+i.id,canon=car.physicalAliases[id];const j=whole.find(x=>x.id===(canon||id));assert(j);assert.equal(j.partId,i.partId);assert(near(j.position,i.position));assert(near(j.rotation,i.rotation));

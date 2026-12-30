@@ -1,5 +1,6 @@
 """Illustrative EXZ10 stamped fuel tank, pump carrier, sender and filler neck."""
 from pathlib import Path
+from rear_body_datum import flap_local,FILLER_SHIELD,FILLER_PROTECTOR,FILLER_COVERS
 import json,math
 P=Path(__file__).resolve().parent;pi=math.pi
 EPC='https://toyotaepc.com/toyota/raum/JP/fuel-tank-tube?model_dir=146110'
@@ -117,7 +118,7 @@ for q in by['fuel_pump']['groups']:
  for v in q['instances']:
   group.append({**v,'id':'pump/'+v['id'],'position':[v['position'][0],round(v['position'][1]-.1192,8),v['position'][2]],'explode':[round(v['explode'][0]*.8-.08,8),round(v['explode'][1]*.8-.075,8),round(v['explode'][2]*.8+.02,8)]})
 module_groups=g
-base='Учебная реконструкция топливного бака EXZ10 2WD (77001-46020), стандартная комплектация 2000 года по EPC 770461E и руководству, стр.63–64. Штампованный сварной бак, посадки, трубки и крепления оценочные; не измеренный CAD. Герметичные сварные и внутренние части показаны отдельно только для изучения конструкции. Не регламент разборки, ремонта, давления, ёмкости, сопротивления датчика или монтажа. Точный артикул зависит от VIN. Высота горловины скорректирована по условному расположению лючка прежней внешней модели; это не заводской обмер. Длинные кузовные магистрали и адсорбер показаны в отдельной общей компоновке.'
+base='Учебная реконструкция топливного бака EXZ10 2WD (77001-46020), стандартная комплектация 2000 года по EPC 770461E и руководству, стр.63–64. Штампованный сварной бак, посадки, трубки и крепления оценочные; не измеренный CAD. Герметичные сварные и внутренние части показаны отдельно только для изучения конструкции. Не регламент разборки, ремонта, давления, ёмкости, сопротивления датчика или монтажа. Точный артикул зависит от VIN. Горловина перепроложена при согласовании задней оси и прежнего условного положения лючка внешней модели; это не заводской обмер. Длинные кузовные магистрали и адсорбер показаны в отдельной общей компоновке.'
 def assembly(id,title,subtitle,groups,extra='',direction=[1.4,.85,1.3]):
  return dict(id=id,title=title,subtitle=subtitle,group='fuel',description=base+' '+extra,sources=[EPC,X,PIC,MAN,PHOTO,CARRIER,SENDER],direction=direction,groups=groups)
 module=assembly('fuel_pump_carrier','Бензонасос в сборе с кронштейном и датчиком','Фланец · насос · датчик уровня · поплавок · разъём',module_groups,'Ранее изготовленный насос повторно используется по тем же физическим ID; положение на кронштейне условно.')
@@ -167,15 +168,15 @@ for j,(x,y,z,c) in enumerate([(305,130,-78,-67),(510,234,-131,-120)],1):
  i(q,f'breather-clamp-{j}','breather-clamp',(x,y,c),(0,110,55),(pi/2,0,0))
  i(q,f'breather-screw-{j}','clamp-screw',(x+15,y-4,c),(75,100,70),(pi,0,0))
 cap=add('cap','Пробка, резьбовая вставка, уплотнение и кольца ниши')
-i(cap,'cap','filler-cap',(638,566,-190),(125,0,0),(0,0,-pi/2))
-i(cap,'cap-thread','cap-thread',(638,566,-190),(80,-70,0),(0,0,-pi/2))
-i(cap,'cap-gasket','cap-gasket',(634.5,566,-190),(95,55,0),(0,0,-pi/2))
-i(cap,'ring-one','inlet-box-ring-one',(620,566,-190),(90,75,50),(0,0,-pi/2))
-i(cap,'ring-two','inlet-box-ring-two',(627,566,-190),(95,-75,50),(0,0,-pi/2))
+i(cap,'cap','filler-cap',flap_local((638,566,-190)),(125,0,0),(0,0,-pi/2))
+i(cap,'cap-thread','cap-thread',flap_local((638,566,-190)),(80,-70,0),(0,0,-pi/2))
+i(cap,'cap-gasket','cap-gasket',flap_local((634.5,566,-190)),(95,55,0),(0,0,-pi/2))
+i(cap,'ring-one','inlet-box-ring-one',flap_local((620,566,-190)),(90,75,50),(0,0,-pi/2))
+i(cap,'ring-two','inlet-box-ring-two',flap_local((627,566,-190)),(95,-75,50),(0,0,-pi/2))
 protect=add('guards','Защитные кожухи и накладки горловины')
-i(protect,'filler-shield','filler-shield',(516,247,-200),(-40,-110,-100),(0,0,pi/3))
-i(protect,'filler-protector','filler-protector',(542,400,-226),(55,-90,-100),(0,0,pi/2))
-for j,(x,y,z,rot) in enumerate([(490,200,-148,(0,0,-.5)),(536,380,-180,(0,0,-.35))],1):
+i(protect,'filler-shield','filler-shield',FILLER_SHIELD,(-40,-110,-100),(0,0,pi/3))
+i(protect,'filler-protector','filler-protector',FILLER_PROTECTOR,(55,-90,-100),(0,0,pi/2))
+for j,(x,y,z,rot) in enumerate(FILLER_COVERS,1):
  i(protect,f'cover-{j}','filler-cover',(x,y,z),(100,30,-125),rot)
 filler_groups=g
 filler=assembly('fuel_filler','Заливная горловина Toyota Raum','Фланец · шланги · хомуты · пробка · защитные кожухи',filler_groups,'Горловина показана отдельно до моделирования кузова и лючка. Габарит и трасса шлангов условны.',[1.15,.9,1.6])

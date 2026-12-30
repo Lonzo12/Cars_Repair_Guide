@@ -4,7 +4,7 @@ import {DEFAULT_VEHICLE_ID as vid,assemblyHref,getAssembly,assemblyInstances,val
 const a=getAssembly(vid,'a244l_transaxle'),all=assemblyInstances(a),v=getAssembly(vid,'vehicle_systems'),whole=assemblyInstances(v);
 assert.equal(validateAssembly(vid,a),1239);assert.equal(new Set(all.map(x=>x.partId)).size,455);
 assert.equal(a.initialVisible.length,100);assert.equal(a.sections.length,11);assert.equal(Object.keys(a.physicalAliases).length,1);
-assert.equal(validateAssembly(vid,v),3306);
+assert.equal(validateAssembly(vid,v),3321);
 const by=new Map(whole.map(i=>[i.id,i]));const near=(a,b)=>a.every((n,k)=>Math.abs(n-b[k])<1e-7);
 for(const i of all){const j=by.get('at/'+i.id);assert(j);assert.equal(j.partId,i.partId);assert(near(j.position,i.position.map((x,k)=>x+(k===0?-.2045:0))));assert.deepEqual(j.rotation,i.rotation)}
 const radiator=whole.filter(i=>i.partId.startsWith('engine.cooling.radiator_at_'));assert.equal(radiator.length,9);
@@ -30,5 +30,5 @@ try{
  await p.locator('#assembly-overview').click();await ready(100);
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot('a244l-complete-mobile');
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(100);await p.context().setOffline(false);assert.deepEqual(errs,[]);
- console.log('A244L_COMPLETE_PASS: 1239 instances, 455 types, 100 initial, 11 sections; vehicle 3306, aliases and transforms correct');
+ console.log('A244L_COMPLETE_PASS: 1239 instances, 455 types, 100 initial, 11 sections; vehicle 3321, aliases and transforms correct');
 }finally{await b.close()}

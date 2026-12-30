@@ -6,6 +6,7 @@ from math import pi, sin, cos, sqrt
 P=Path(__file__).resolve().parent
 sys.path.insert(0,str(P))
 from fuel_supply_datum import local_blender,smooth
+from rear_body_datum import FILLER_UPPER,CAP_SEAT_START,CAP_SEAT_END,CAP_SEAT_Y,CAP_SEAT_Z
 OUT=Path(os.environ.get('TANK_OUTPUT_DIR', P.parent.parent/'public'/'parts'/'raum-5efe')); OUT.mkdir(parents=True,exist_ok=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.context.scene.unit_settings.system='METRIC'
@@ -263,10 +264,10 @@ lower=route('filler.lower_open_pipe',[(235,98,-102),(235,115,-102),(260,130,-102
 cut(lower,cylinder('_open_breather_port',6.1,24,(305,84,130),zinc,'Y'))
 save('lower-filler-pipe',[lower])
 save('filler-hose',[route('filler.open_flexible_hose',[(343,130,-105),(370,130,-105),(401,143,-126),(430,166,-138),(445,166,-138)],24.5,21,rubber)])
-upper=route('filler.upper_open_neck',[(438,166,-138),(469,166,-138),(510,234,-158),(530,340,-174),(549,453,-190),(565,536,-190),(600,566,-190),(633,566,-190)],21,19,zinc)
+upper=route('filler.upper_open_neck',FILLER_UPPER,21,19,zinc)
 cut(upper,cylinder('_open_breather_port',6.1,24,(510,137,234),zinc,'Y'))
 save('inlet-pipe',[upper,
-                 lathe('filler.machined_cap_seat',[(19.2,610),(25,610),(25,633),(19.2,633)],zinc,n=96,axis='X',centre=(0,190,566))])
+                 lathe('filler.machined_cap_seat',[(19.2,CAP_SEAT_START),(25,CAP_SEAT_START),(25,CAP_SEAT_END),(19.2,CAP_SEAT_END)],zinc,n=96,axis='X',centre=(0,-CAP_SEAT_Z,CAP_SEAT_Y))])
 # Note: local Blender axis='X' profile-centre (x,y,z) straight tube aligns with q.
 # A 280 mm catalogue breather hose, actual route here representative.
 save('filler-breather-hose',[route('filler.breather_hose',[(305,130,-70),(305,130,-40),(345,155,-36),(405,170,-55),(460,200,-76),(510,234,-98),(510,234,-122)],8.5,6.0,rubber)])

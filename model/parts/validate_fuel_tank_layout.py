@@ -35,8 +35,8 @@ clear('cap-gasket',[(0,0,.04)],(0,0,-1))
 # True passage at end of filler neck, tube versus flange, and centre hole.
 objs=load('engine.fuel.tank_inlet_pipe')
 for o in objs:
- hit,pt=ray(o,(.660,.190,.566),(-1,0,0))
- assert not hit or pt.x<.598,(o.name,'cap seat solid instead of open bore',pt)
+ hit,pt=ray(o,(.720,-.245,.566),(-1,0,0))
+ assert not hit or pt.x<.658,(o.name,'cap seat solid instead of open bore',pt)
 # Selected geometry must lie inside tank or clear the wall; BVH mesh intersection
 # test against the two stamped sheets (no presumption of real vehicle fit).
 def build(i):

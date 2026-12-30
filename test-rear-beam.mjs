@@ -2,12 +2,15 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
 const rear=getAssembly(vid,'rear_axle_beam'),car=getAssembly(vid,'vehicle_systems');
-assert.equal(validateAssembly(vid,rear),15);assert.equal(validateAssembly(vid,car),3306);
+assert.equal(validateAssembly(vid,rear),15);assert.equal(validateAssembly(vid,car),3321);
 assert.equal(filterParts(getVehicle(vid)).length,1356);
 const all=assemblyInstances(rear);assert.equal(new Set(all.map(x=>x.partId)).size,11);
 for(const [n,c] of [['axle',1],['pivot_bushing',2],['pivot_seat',2],['pivot_bolt',2],['panhard_rod',1],['panhard_bush_body',1],['panhard_bush_beam',1],['panhard_bolt',1],['panhard_washer',1],['panhard_spring_washer',1],['panhard_nut',2]])assert.equal(all.filter(i=>i.partId==='engine.suspension.rear_beam_'+n).length,c);
-// Rear module is deliberately separate: prior tank datum is provisional.
-assert(!assemblyInstances(car).some(i=>i.partId.startsWith('engine.suspension.rear_beam_')));
+// Rear module uses one physical instance per item in the common view.
+const origin=[-.10345,-.0683,-2.7196],whole=assemblyInstances(car);
+for(const i of all){const j=whole.find(x=>x.id==='rear_axle_beam/'+i.id);assert(j);assert.equal(j.partId,i.partId);assert(j.position.every((x,k)=>Math.abs(x-i.position[k]-origin[k])<1e-8));assert.deepEqual(j.rotation,i.rotation)}
+assert.equal(whole.filter(i=>i.id.startsWith('rear_axle_beam/')).length,15);assert.equal(rear.initialVisible.length,15);
+assert(Math.abs(Math.abs(origin[2]+.1996)-2.52)<1e-9);
 const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:['--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});
 const root=process.env.TEST_URL||'http://127.0.0.1:4173';
 try{

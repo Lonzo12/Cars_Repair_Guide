@@ -180,7 +180,7 @@ def guard(n,L):
    cut(o,cylinder('_guard_bolt_hole',3.4,10,(x,y,12),shield,verts=48));ears.append(o)
  return [shell,*ears]
 save('protector-one',guard('fuel_lines.protector_no1',700))
-save('protector-two',guard('fuel_lines.protector_no2',900))
+save('protector-two',guard('fuel_lines.protector_no2',500))
 # Individual triple clips with true longitudinal bores and open snap slots.
 def holder(n,halfwidth,depth,height,material):
  o=block(n,(0,0,0),(halfwidth*2,depth,height),material,2)
