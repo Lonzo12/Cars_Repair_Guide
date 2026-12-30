@@ -1989,6 +1989,540 @@
       ],
       "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
       "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.front_frame",
+      "nameRu": "Передний корпус генератора",
+      "nameEn": "Alternator drive end frame",
+      "asset": "public/parts/raum-5efe/alternator-front-frame.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "27310-16270",
+      "dimensionsMm": null,
+      "origin": "Front frame, rear mating plane −0.042 m",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705",
+        "https://baza.drom.ru/g18614088345.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B и фотографиям снятого генератора. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.rear_frame",
+      "nameRu": "Задний корпус генератора",
+      "nameEn": "Alternator rectifier end frame",
+      "asset": "public/parts/raum-5efe/alternator-rear-frame.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "27359-16270",
+      "dimensionsMm": null,
+      "origin": "Rear frame, front mating plane Y=0",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705",
+        "https://baza.drom.ru/g18614088345.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B и фотографиям снятого генератора. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.rear_cover",
+      "nameRu": "Задняя защитная крышка генератора",
+      "nameEn": "Alternator rear end cover",
+      "asset": "public/parts/raum-5efe/alternator-rear-cover.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference; early cover 27039-55080, replacement 27039-70470; geometry variant not verified",
+      "oemReference": "27039-55080",
+      "dimensionsMm": null,
+      "origin": "Front face Y=0; cover extends toward −Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705",
+        "https://baza.drom.ru/g18614088345.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B и фотографиям снятого генератора. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.pulley",
+      "nameRu": "Шкив генератора",
+      "nameEn": "Alternator pulley",
+      "asset": "public/parts/raum-5efe/alternator-pulley.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "27411-11060",
+      "dimensionsMm": null,
+      "origin": "Shaft bore axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705",
+        "https://baza.drom.ru/g18614088345.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B и фотографиям снятого генератора. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.rotor",
+      "nameRu": "Ротор генератора с контактными кольцами",
+      "nameEn": "Alternator claw pole rotor with slip rings",
+      "asset": "public/parts/raum-5efe/alternator-rotor.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference; EPC early rotor 27330-76030, replacement 27330-16390; variant geometry not distinguished",
+      "oemReference": "27330-76030",
+      "dimensionsMm": null,
+      "origin": "Rotor centre; pulley toward +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.stator",
+      "nameRu": "Статор генератора с обмотками",
+      "nameEn": "Alternator stator with windings",
+      "asset": "public/parts/raum-5efe/alternator-stator.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference; physical visual subcomponent, separately supplied OEM reference unavailable",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Open stator core centre Y=0",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705",
+        "https://www.denso.com/global/en/newsroom/news/2019/20190523-g01/"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж. Отдельный номер по EPC не указан; геометрия физического подузла условная.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.rectifier",
+      "nameRu": "Диодный мост генератора",
+      "nameEn": "Alternator rectifier holder",
+      "asset": "public/parts/raum-5efe/alternator-rectifier.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "27357-55080",
+      "dimensionsMm": null,
+      "origin": "Local axial centre; terminal toward +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.regulator",
+      "nameRu": "Регулятор напряжения генератора",
+      "nameEn": "Alternator voltage regulator",
+      "asset": "public/parts/raum-5efe/alternator-regulator.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "27700-74030",
+      "dimensionsMm": null,
+      "origin": "Local axial centre; connector toward +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.brush_holder",
+      "nameRu": "Щёткодержатель генератора",
+      "nameEn": "Alternator brush holder",
+      "asset": "public/parts/raum-5efe/alternator-brush-holder.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "27370-75060",
+      "dimensionsMm": null,
+      "origin": "Holder centre around slip-ring axis",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.brush",
+      "nameRu": "Угольная щётка генератора",
+      "nameEn": "Alternator brush physical subcomponent",
+      "asset": "public/parts/raum-5efe/alternator-brush.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference; physical visual subcomponent, separately supplied OEM reference unavailable",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Brush centre; contact along local +Z",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705",
+        "https://www.denso.com/global/en/newsroom/news/2019/20190523-g01/"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж. Отдельный номер по EPC не указан; геометрия физического подузла условная.",
+      "quantityOnReferenceDiagram": 2
+    },
+    {
+      "id": "engine.charging.brush_spring",
+      "nameRu": "Пружина щётки генератора",
+      "nameEn": "Alternator brush spring physical subcomponent",
+      "asset": "public/parts/raum-5efe/alternator-brush-spring.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference; physical visual subcomponent, separately supplied OEM reference unavailable",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Spring axis +Y glTF",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705",
+        "https://www.denso.com/global/en/newsroom/news/2019/20190523-g01/"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж. Отдельный номер по EPC не указан; геометрия физического подузла условная.",
+      "quantityOnReferenceDiagram": 2
+    },
+    {
+      "id": "engine.charging.brush_cover",
+      "nameRu": "Крышка щёткодержателя",
+      "nameEn": "Alternator brush cover",
+      "asset": "public/parts/raum-5efe/alternator-brush-cover.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "27388-42010",
+      "dimensionsMm": null,
+      "origin": "Shaft opening axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.front_bearing",
+      "nameRu": "Передний подшипник генератора",
+      "nameEn": "Alternator drive end bearing",
+      "asset": "public/parts/raum-5efe/alternator-front-bearing.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "90099-10192",
+      "dimensionsMm": null,
+      "origin": "Bearing centre, bore axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.rear_bearing",
+      "nameRu": "Задний подшипник ротора",
+      "nameEn": "Alternator rotor rear bearing",
+      "asset": "public/parts/raum-5efe/alternator-rear-bearing.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "90099-10140",
+      "dimensionsMm": null,
+      "origin": "Bearing centre, bore axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.bearing_retainer",
+      "nameRu": "Прижимная пластина подшипника",
+      "nameEn": "Alternator bearing retainer plate",
+      "asset": "public/parts/raum-5efe/alternator-bearing-retainer.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "27312-42010",
+      "dimensionsMm": null,
+      "origin": "Plate centre, holes along +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.bearing_cover",
+      "nameRu": "Защитное кольцо подшипника",
+      "nameEn": "Alternator bearing cover",
+      "asset": "public/parts/raum-5efe/alternator-bearing-cover.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "27443-63020",
+      "dimensionsMm": null,
+      "origin": "Shaft bore axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.plate_seal",
+      "nameRu": "Уплотнение пластины генератора",
+      "nameEn": "Alternator plate seal",
+      "asset": "public/parts/raum-5efe/alternator-plate-seal.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "27064-42010",
+      "dimensionsMm": null,
+      "origin": "Open seal axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.terminal_plate",
+      "nameRu": "Клеммная пластина генератора",
+      "nameEn": "Alternator terminal plate",
+      "asset": "public/parts/raum-5efe/alternator-terminal-plate.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "27365-55080",
+      "dimensionsMm": null,
+      "origin": "Local plate origin",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.terminal_insulator",
+      "nameRu": "Изолятор силовой клеммы",
+      "nameEn": "Alternator terminal insulator",
+      "asset": "public/parts/raum-5efe/alternator-terminal-insulator.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "27387-42021",
+      "dimensionsMm": null,
+      "origin": "Terminal bore axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.terminal_sleeve",
+      "nameRu": "Изолирующая втулка контакта",
+      "nameEn": "Alternator terminal insulating sleeve",
+      "asset": "public/parts/raum-5efe/alternator-terminal-sleeve.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "27389-42010",
+      "dimensionsMm": null,
+      "origin": "Terminal bore axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 4
+    },
+    {
+      "id": "engine.charging.shaft_washer",
+      "nameRu": "Шайба вала генератора",
+      "nameEn": "Alternator shaft washer",
+      "asset": "public/parts/raum-5efe/alternator-shaft-washer.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "27384-50030",
+      "dimensionsMm": null,
+      "origin": "Shaft bore axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.bearing_screw",
+      "nameRu": "Винт пластины подшипника",
+      "nameEn": "Alternator bearing retainer screw",
+      "asset": "public/parts/raum-5efe/alternator-bearing-screw.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "90099-00195",
+      "dimensionsMm": null,
+      "origin": "Head face Y=0; shank −Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 4
+    },
+    {
+      "id": "engine.charging.regulator_screw",
+      "nameRu": "Винт регулятора генератора",
+      "nameEn": "Alternator regulator screw",
+      "asset": "public/parts/raum-5efe/alternator-regulator-screw.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "90099-00197",
+      "dimensionsMm": null,
+      "origin": "Head face Y=0; shank −Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 3
+    },
+    {
+      "id": "engine.charging.terminal_screw",
+      "nameRu": "Винт контакта с шайбой",
+      "nameEn": "Alternator terminal washer screw",
+      "asset": "public/parts/raum-5efe/alternator-terminal-screw.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "90099-00243",
+      "dimensionsMm": null,
+      "origin": "Head face Y=0; shank −Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 4
+    },
+    {
+      "id": "engine.charging.cover_screw",
+      "nameRu": "Винт клеммной пластины",
+      "nameEn": "Alternator cover/terminal plate screw",
+      "asset": "public/parts/raum-5efe/alternator-cover-screw.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "90099-00246",
+      "dimensionsMm": null,
+      "origin": "Head face Y=0; shank −Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.through_bolt",
+      "nameRu": "Стяжной болт корпуса генератора",
+      "nameEn": "Alternator through bolt",
+      "asset": "public/parts/raum-5efe/alternator-through-bolt.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference; function follows the depicted fastener, not inconsistent automated catalogue name",
+      "oemReference": "90099-04966",
+      "dimensionsMm": null,
+      "origin": "Head face Y=0; shank −Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 4
+    },
+    {
+      "id": "engine.charging.mount_bolt",
+      "nameRu": "Болт крепления генератора",
+      "nameEn": "Alternator mounting bolt",
+      "asset": "public/parts/raum-5efe/alternator-mount-bolt.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "90105-10102",
+      "dimensionsMm": null,
+      "origin": "Head face Y=0; shank −Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.rectifier_screw",
+      "nameRu": "Винт диодного моста",
+      "nameEn": "Alternator rectifier screw with washer",
+      "asset": "public/parts/raum-5efe/alternator-rectifier-screw.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "93319-14025",
+      "dimensionsMm": null,
+      "origin": "Head face Y=0; shank −Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 2
+    },
+    {
+      "id": "engine.charging.pulley_nut",
+      "nameRu": "Гайка шкива генератора",
+      "nameEn": "Alternator pulley nut",
+      "asset": "public/parts/raum-5efe/alternator-pulley-nut.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "90099-05171",
+      "dimensionsMm": null,
+      "origin": "Bore axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.terminal_nut",
+      "nameRu": "Фланцевая гайка силовой клеммы",
+      "nameEn": "Alternator terminal flange nut",
+      "asset": "public/parts/raum-5efe/alternator-terminal-nut.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "94150-80600",
+      "dimensionsMm": null,
+      "origin": "Bore axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.cover_nut",
+      "nameRu": "Гайка крышки генератора",
+      "nameEn": "Alternator cover nut",
+      "asset": "public/parts/raum-5efe/alternator-cover-nut.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "90099-05172",
+      "dimensionsMm": null,
+      "origin": "Bore axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж."
+    },
+    {
+      "id": "engine.charging.post_nut",
+      "nameRu": "Гайка контакта генератора",
+      "nameEn": "Alternator terminal post nut",
+      "asset": "public/parts/raum-5efe/alternator-post-nut.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "90099-05119",
+      "dimensionsMm": null,
+      "origin": "Bore axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.charging.mount_nut",
+      "nameRu": "Гайка крепления генератора",
+      "nameEn": "Alternator mounting nut",
+      "asset": "public/parts/raum-5efe/alternator-mount-nut.glb",
+      "variant": "Toyota EXZ10 5E-FE, alternator 27060-11281 12V 70A; EPC 190359-B; early 2000 reference",
+      "oemReference": "90179-10016",
+      "dimensionsMm": null,
+      "origin": "Bore axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "quantityOnReferenceDiagram": 1
     }
   ],
   "integration": {

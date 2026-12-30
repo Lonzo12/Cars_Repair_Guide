@@ -772,6 +772,1049 @@
           ]
         }
       ]
+    },
+    {
+      "id": "alternator_70",
+      "title": "Генератор 5E-FE",
+      "subtitle": "27060-11281 · 12 В · 70 А",
+      "group": "charging",
+      "description": "Учебная разборная компоновка генератора 70 А: вентилируемый корпус, ротор, статор, выпрямитель, регулятор, щётки и крепёж. Размеры, число зубьев, витков, шариков, пазы и контакты являются визуальными оценками. Не заводской чертёж, не электрическая схема и не инструкция по ремонту. Трим и даты отдельных вариантов необходимо подтвердить.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705",
+        "https://baza.drom.ru/g18614088345.html"
+      ],
+      "direction": [
+        1,
+        0.5,
+        1.25
+      ],
+      "groups": [
+        {
+          "id": "frames",
+          "title": "Корпус и крышки",
+          "instances": [
+            {
+              "id": "front_frame",
+              "partId": "engine.charging.front_frame",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.16,
+                0
+              ]
+            },
+            {
+              "id": "rear_frame",
+              "partId": "engine.charging.rear_frame",
+              "position": [
+                0,
+                -0.042,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                0
+              ]
+            },
+            {
+              "id": "rear_cover",
+              "partId": "engine.charging.rear_cover",
+              "position": [
+                0,
+                -0.081,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.28,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "drive",
+          "title": "Шкив и подшипники",
+          "instances": [
+            {
+              "id": "pulley",
+              "partId": "engine.charging.pulley",
+              "position": [
+                0,
+                0.023,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.205,
+                0
+              ]
+            },
+            {
+              "id": "pulley_nut",
+              "partId": "engine.charging.pulley_nut",
+              "position": [
+                0,
+                0.037,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.245,
+                0
+              ]
+            },
+            {
+              "id": "shaft_washer",
+              "partId": "engine.charging.shaft_washer",
+              "position": [
+                0,
+                0.011,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.182,
+                0
+              ]
+            },
+            {
+              "id": "front_bearing",
+              "partId": "engine.charging.front_bearing",
+              "position": [
+                0,
+                0.007,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.125,
+                0
+              ]
+            },
+            {
+              "id": "bearing_retainer",
+              "partId": "engine.charging.bearing_retainer",
+              "position": [
+                0,
+                0.0005,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.106,
+                0
+              ]
+            },
+            {
+              "id": "rear_bearing",
+              "partId": "engine.charging.rear_bearing",
+              "position": [
+                0,
+                -0.077,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.145,
+                0
+              ]
+            },
+            {
+              "id": "bearing_cover",
+              "partId": "engine.charging.bearing_cover",
+              "position": [
+                0,
+                -0.083,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.164,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rotor_stator",
+          "title": "Ротор и статор",
+          "instances": [
+            {
+              "id": "rotor",
+              "partId": "engine.charging.rotor",
+              "position": [
+                0,
+                -0.04,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "stator",
+              "partId": "engine.charging.stator",
+              "position": [
+                0,
+                -0.04,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "electrical",
+          "title": "Диодный мост и регулятор",
+          "instances": [
+            {
+              "id": "rectifier",
+              "partId": "engine.charging.rectifier",
+              "position": [
+                0,
+                -0.083,
+                0
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0
+              ]
+            },
+            {
+              "id": "regulator",
+              "partId": "engine.charging.regulator",
+              "position": [
+                0,
+                -0.083,
+                0
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.067,
+                -0.17,
+                0
+              ]
+            },
+            {
+              "id": "terminal_insulator",
+              "partId": "engine.charging.terminal_insulator",
+              "position": [
+                0.034,
+                -0.101,
+                0.022
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.038,
+                -0.27,
+                0.01
+              ]
+            },
+            {
+              "id": "plate_seal",
+              "partId": "engine.charging.plate_seal",
+              "position": [
+                0,
+                -0.081,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.152,
+                0.036
+              ]
+            },
+            {
+              "id": "terminal_plate",
+              "partId": "engine.charging.terminal_plate",
+              "position": [
+                0.034,
+                -0.105,
+                0.022
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.29,
+                0.025
+              ]
+            },
+            {
+              "id": "terminal_sleeve_1",
+              "partId": "engine.charging.terminal_sleeve",
+              "position": [
+                0.021920310216782975,
+                -0.085,
+                -0.021920310216782972
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.01644023266258723,
+                -0.195,
+                -0.016440232662587227
+              ]
+            },
+            {
+              "id": "terminal_sleeve_2",
+              "partId": "engine.charging.terminal_sleeve",
+              "position": [
+                -0.021920310216782972,
+                -0.085,
+                -0.021920310216782975
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.016440232662587227,
+                -0.195,
+                -0.01644023266258723
+              ]
+            },
+            {
+              "id": "terminal_sleeve_3",
+              "partId": "engine.charging.terminal_sleeve",
+              "position": [
+                -0.02192031021678298,
+                -0.085,
+                0.021920310216782972
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.016440232662587234,
+                -0.195,
+                0.016440232662587227
+              ]
+            },
+            {
+              "id": "terminal_sleeve_4",
+              "partId": "engine.charging.terminal_sleeve",
+              "position": [
+                0.02192031021678297,
+                -0.085,
+                0.02192031021678298
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.016440232662587227,
+                -0.195,
+                0.016440232662587234
+              ]
+            }
+          ]
+        },
+        {
+          "id": "brushes",
+          "title": "Щётки и щёткодержатель",
+          "instances": [
+            {
+              "id": "brush_holder",
+              "partId": "engine.charging.brush_holder",
+              "position": [
+                0,
+                -0.0835,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.063,
+                -0.165,
+                -0.025
+              ]
+            },
+            {
+              "id": "brush_cover",
+              "partId": "engine.charging.brush_cover",
+              "position": [
+                0,
+                -0.091,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.063,
+                -0.215,
+                -0.025
+              ]
+            },
+            {
+              "id": "brush_1",
+              "partId": "engine.charging.brush",
+              "position": [
+                0,
+                -0.0795,
+                -0.012
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                -0.165,
+                -0.04
+              ]
+            },
+            {
+              "id": "brush_spring_1",
+              "partId": "engine.charging.brush_spring",
+              "position": [
+                0,
+                -0.0795,
+                -0.022
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.113,
+                -0.165,
+                -0.04
+              ]
+            },
+            {
+              "id": "brush_2",
+              "partId": "engine.charging.brush",
+              "position": [
+                0,
+                -0.0875,
+                -0.012
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                -0.165,
+                -0.08
+              ]
+            },
+            {
+              "id": "brush_spring_2",
+              "partId": "engine.charging.brush_spring",
+              "position": [
+                0,
+                -0.0875,
+                -0.022
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.113,
+                -0.165,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fasteners",
+          "title": "Крепёж",
+          "instances": [
+            {
+              "id": "through_bolt_1",
+              "partId": "engine.charging.through_bolt",
+              "position": [
+                0.038890872965260115,
+                -0.083,
+                -0.03889087296526011
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.01750089283436705,
+                -0.23,
+                -0.017500892834367048
+              ]
+            },
+            {
+              "id": "bearing_screw_1",
+              "partId": "engine.charging.bearing_screw",
+              "position": [
+                0.0185,
+                0.003,
+                -0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.022199999999999998,
+                0.14,
+                -0.0
+              ]
+            },
+            {
+              "id": "terminal_screw_1",
+              "partId": "engine.charging.terminal_screw",
+              "position": [
+                0.021920310216782975,
+                -0.087,
+                -0.021920310216782972
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.01753624817342638,
+                -0.23,
+                -0.017536248173426378
+              ]
+            },
+            {
+              "id": "through_bolt_2",
+              "partId": "engine.charging.through_bolt",
+              "position": [
+                -0.03889087296526011,
+                -0.083,
+                -0.038890872965260115
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.017500892834367048,
+                -0.23,
+                -0.01750089283436705
+              ]
+            },
+            {
+              "id": "bearing_screw_2",
+              "partId": "engine.charging.bearing_screw",
+              "position": [
+                1.1327982892113017e-18,
+                0.003,
+                -0.0185
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                1.359357947053562e-18,
+                0.14,
+                -0.022199999999999998
+              ]
+            },
+            {
+              "id": "terminal_screw_2",
+              "partId": "engine.charging.terminal_screw",
+              "position": [
+                -0.021920310216782972,
+                -0.087,
+                -0.021920310216782975
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.017536248173426378,
+                -0.23,
+                -0.01753624817342638
+              ]
+            },
+            {
+              "id": "through_bolt_3",
+              "partId": "engine.charging.through_bolt",
+              "position": [
+                -0.03889087296526012,
+                -0.083,
+                0.03889087296526011
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.017500892834367055,
+                -0.23,
+                0.017500892834367048
+              ]
+            },
+            {
+              "id": "bearing_screw_3",
+              "partId": "engine.charging.bearing_screw",
+              "position": [
+                -0.0185,
+                0.003,
+                -2.2655965784226034e-18
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.022199999999999998,
+                0.14,
+                -2.718715894107124e-18
+              ]
+            },
+            {
+              "id": "terminal_screw_3",
+              "partId": "engine.charging.terminal_screw",
+              "position": [
+                -0.02192031021678298,
+                -0.087,
+                0.021920310216782972
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.017536248173426385,
+                -0.23,
+                0.017536248173426378
+              ]
+            },
+            {
+              "id": "through_bolt_4",
+              "partId": "engine.charging.through_bolt",
+              "position": [
+                0.03889087296526011,
+                -0.083,
+                0.03889087296526012
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.017500892834367048,
+                -0.23,
+                0.017500892834367055
+              ]
+            },
+            {
+              "id": "bearing_screw_4",
+              "partId": "engine.charging.bearing_screw",
+              "position": [
+                -3.398394867633905e-18,
+                0.003,
+                0.0185
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -4.078073841160686e-18,
+                0.14,
+                0.022199999999999998
+              ]
+            },
+            {
+              "id": "terminal_screw_4",
+              "partId": "engine.charging.terminal_screw",
+              "position": [
+                0.02192031021678297,
+                -0.087,
+                0.02192031021678298
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.017536248173426375,
+                -0.23,
+                0.017536248173426385
+              ]
+            },
+            {
+              "id": "regulator_screw_1",
+              "partId": "engine.charging.regulator_screw",
+              "position": [
+                0.0018786559425424296,
+                -0.09,
+                0.03695227532709657
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.23,
+                0.018476137663548286
+              ]
+            },
+            {
+              "id": "regulator_screw_2",
+              "partId": "engine.charging.regulator_screw",
+              "position": [
+                -0.03267400748080596,
+                -0.09,
+                -0.017361141527682904
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.23,
+                -0.008680570763841452
+              ]
+            },
+            {
+              "id": "regulator_screw_3",
+              "partId": "engine.charging.regulator_screw",
+              "position": [
+                -0.03170488387465105,
+                -0.09,
+                0.019073550757394173
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.23,
+                0.009536775378697087
+              ]
+            },
+            {
+              "id": "rectifier_screw_1",
+              "partId": "engine.charging.rectifier_screw",
+              "position": [
+                0.018910580705384893,
+                -0.09,
+                -0.02945148446827638
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.015128464564307914,
+                -0.24,
+                -0.023561187574621105
+              ]
+            },
+            {
+              "id": "rectifier_screw_2",
+              "partId": "engine.charging.rectifier_screw",
+              "position": [
+                0.018910580705384893,
+                -0.09,
+                0.02945148446827638
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.015128464564307914,
+                -0.24,
+                0.023561187574621105
+              ]
+            },
+            {
+              "id": "cover_screw",
+              "partId": "engine.charging.cover_screw",
+              "position": [
+                0.034,
+                -0.105,
+                0.022
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.3,
+                0.042
+              ]
+            },
+            {
+              "id": "terminal_nut",
+              "partId": "engine.charging.terminal_nut",
+              "position": [
+                0.034,
+                -0.108,
+                0.022
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                -0.35,
+                0.03
+              ]
+            },
+            {
+              "id": "post_nut",
+              "partId": "engine.charging.post_nut",
+              "position": [
+                0.034,
+                -0.098,
+                0.022
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.27,
+                0.03
+              ]
+            },
+            {
+              "id": "cover_nut_1",
+              "partId": "engine.charging.cover_nut",
+              "position": [
+                0.015556349186104046,
+                -0.104,
+                -0.015556349186104042
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.010889444430272831,
+                -0.32,
+                -0.01088944443027283
+              ]
+            },
+            {
+              "id": "cover_nut_2",
+              "partId": "engine.charging.cover_nut",
+              "position": [
+                -0.0212503681783595,
+                -0.104,
+                -0.005694018992255462
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.014875257724851649,
+                -0.32,
+                -0.0039858132945788235
+              ]
+            },
+            {
+              "id": "cover_nut_3",
+              "partId": "engine.charging.cover_nut",
+              "position": [
+                0.0056940189922554466,
+                -0.104,
+                0.021250368178359503
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.003985813294578812,
+                -0.32,
+                0.01487525772485165
+              ]
+            },
+            {
+              "id": "mount_bolt",
+              "partId": "engine.charging.mount_bolt",
+              "position": [
+                0,
+                -0.007,
+                -0.065
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.2,
+                -0.026
+              ]
+            },
+            {
+              "id": "mount_nut",
+              "partId": "engine.charging.mount_nut",
+              "position": [
+                0,
+                -0.04,
+                -0.065
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.06,
+                -0.055
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

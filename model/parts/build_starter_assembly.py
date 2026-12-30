@@ -50,6 +50,9 @@ for i,z in enumerate([-.053,.053],1):
  inst(fix,'mount_bolt',[0,.007,z],[0,.23,z*.25],id=f'mount_bolt_{i}')
 inst(fix,'screw',[.014,-.135,.02],[.02,-.16,.05],rot=[math.pi,0,0])
 a={'id':'starter_08','title':'Стартер 5E-FE','subtitle':'28100-11150 · 12 В · 0,8 кВт','group':'starter','description':'Разборная учебная сборка 0,8 кВт: корпус, якорь, планетарный редуктор, щётки, втягивающее реле и крепёж. Геометрия, взаимное положение, число зубьев и форма контактов условны; не заводская сборка, не электрическая схема и не инструкция разборки. Часть внутренних шайб и варианты 1,0 кВт ещё не смоделированы.','sources':['https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110','https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705','https://baza.drom.ru/g17621959727.html'],'direction':[1,.32,1.2],'groups':groups}
-manifest={'schemaVersion':1,'vehicleId':'toyota-raum-exz10-2000-5efe','assemblies':[a]}
+manifest={'schemaVersion':1,'vehicleId':'toyota-raum-exz10-2000-5efe','assemblies':[]}
+existing=P/'assemblies.json'
+if existing.exists():manifest=json.loads(existing.read_text())
+manifest['assemblies']=[x for x in manifest['assemblies'] if x['id']!=a['id']]+[a]
 (P/'assemblies.json').write_text(json.dumps(manifest,indent=2,ensure_ascii=False)+'\n')
 print(sum(len(g['instances']) for g in groups),'instances')
