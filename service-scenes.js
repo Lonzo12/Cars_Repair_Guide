@@ -26,6 +26,49 @@ export const serviceParts = {
   "engine.air.case": { title: "Нижний корпус", file: "air-cleaner-case.glb" },
   "engine.air.cap": { title: "Верхняя крышка", file: "air-cleaner-cap.glb" },
   "engine.air.clip": { title: "Защёлка", file: "air-cleaner-clip.glb" },
+  "engine.air.hose": { title: "Патрубок", file: "air-intake-hose.glb" },
+  "engine.air.hose_clamp": {
+    title: "Хомут патрубка",
+    file: "air-hose-clamp.glb",
+  },
+  "engine.air.inlet": {
+    title: "Впускной воздуховод",
+    file: "air-inlet-snorkel.glb",
+  },
+  "engine.air.resonator": { title: "Резонатор", file: "air-resonator.glb" },
+  "electric.battery.unit": {
+    title: "Аккумулятор B19R",
+    file: "battery-b19r.glb",
+  },
+  "electric.battery.tray": { title: "Площадка", file: "battery-carrier.glb" },
+  "electric.battery.hold_down": {
+    title: "Прижимная планка",
+    file: "battery-hold-down.glb",
+  },
+  "electric.battery.rod_a": {
+    title: "Тяга №1",
+    file: "battery-clamp-rod-a.glb",
+  },
+  "electric.battery.rod_b": {
+    title: "Тяга №2",
+    file: "battery-clamp-rod-b.glb",
+  },
+  "electric.battery.nut": {
+    title: "Гайка прижима",
+    file: "battery-clamp-nut.glb",
+  },
+  "electric.battery.positive": {
+    title: "Плюсовая клемма",
+    file: "battery-terminal-positive.glb",
+  },
+  "electric.battery.negative": {
+    title: "Минусовая клемма",
+    file: "battery-terminal-negative.glb",
+  },
+  "electric.battery.cover": {
+    title: "Колпачок плюса",
+    file: "battery-positive-cover.glb",
+  },
   "engine.oil.level_guide": {
     title: "Направляющая щупа",
     file: "oil-level-guide.glb",
@@ -43,6 +86,19 @@ const airFilter = "engine.air.filter";
 const airCase = "engine.air.case";
 const airCap = "engine.air.cap";
 const airClip = "engine.air.clip";
+const airHose = "engine.air.hose";
+const airHoseClamp = "engine.air.hose_clamp";
+const airInlet = "engine.air.inlet";
+const airRes = "engine.air.resonator";
+const battery = "electric.battery.unit";
+const tray = "electric.battery.tray";
+const hold = "electric.battery.hold_down";
+const rodA = "electric.battery.rod_a";
+const rodB = "electric.battery.rod_b";
+const nut = "electric.battery.nut";
+const posTerm = "electric.battery.positive";
+const negTerm = "electric.battery.negative";
+const posCover = "electric.battery.cover";
 // All transform values use metres and radians. Local instructional arrangements,
 // not calibrated factory mounting locations, torque, displacement or oil level.
 export const oilScenes = [
@@ -143,16 +199,36 @@ const airBase = {
   fitScale: 1.35,
   instances: { [airClip]: clipPose() },
 };
+const fullAir = {
+  ...airBase,
+  ids: [...airIds, airHose, airHoseClamp, airInlet, airRes],
+  direction: [1.1, 0.8, 1.8],
+  transforms: {
+    [airHose]: { position: [-0.105, 0.031, 0] },
+    [airInlet]: { position: [0, -0.067, 0.105] },
+    [airRes]: {
+      position: [-0.215, 0.035, 0.056],
+      rotation: [-Math.PI / 2, 0, 0],
+    },
+  },
+  instances: {
+    [airClip]: clipPose(),
+    [airHoseClamp]: [
+      { position: [-0.11, 0.031, 0] },
+      { position: [-0.277, 0.037, -0.012] },
+    ],
+  },
+};
 export const airScenes = [
   {
-    ...airBase,
-    title: "Корпус воздушного фильтра",
-    info: "Сборка нижнего корпуса, крышки, фильтрующего элемента и защёлок. Отдельно доступен каждый элемент. Для обзора моторного отсека выберите «Мотор». Форма короба и расположение на автомобиле ориентировочные.",
+    ...fullAir,
+    title: "Воздушный впуск и корпус фильтра",
+    info: "Проследите воздуховод, корпус, резонатор и гофрированный патрубок с двумя проволочными хомутами. Каждый элемент можно осмотреть отдельно. Это локальная учебная сборка: точная трассировка по моторному отсеку не подтверждена.",
   },
   {
     ...airBase,
     title: "Открытие корпуса",
-    info: "Сначала освободите фиксаторы, затем приподнимите крышку. Движение показано на условной местной сборке; патрубки и проводка на автомобиле требуют свободного хода.",
+    info: "Сначала освободите фиксаторы, затем приподнимите крышку. Движение показано на условной местной сборке без патрубка для наглядности. Это не указание снять его: проверьте свободный ход проводки и патрубка по руководству.",
     motion: {
       title: "Открытие крышки",
       labelStart: "Закрыто",
@@ -197,12 +273,159 @@ export const airScenes = [
     },
   },
   {
-    ...airBase,
-    title: "Проверка закрытого корпуса",
-    info: "Осмотрите стык верхней и нижней частей; фильтр и уплотнение должны быть внутри, фиксаторы закрыты. Осмотрите фактические соединения впуска и хомуты по заводскому руководству. Патрубки пока не смоделированы.",
+    ...fullAir,
+    title: "Проверка корпуса и соединений впуска",
+    info: "Проверьте стык корпуса, фиксаторы, соединение патрубка и два хомута. Отдельно осмотрите хомут, патрубок, воздуховод и резонатор. Фактическое расположение и затяжку сверьте с машиной и руководством; учебная сборка не является заводской схемой.",
   },
 ];
-const scenesByGuide = { oil: oilScenes, filter: airScenes };
+// Standard B19R example, not a measured battery installed in Daniel's car.
+// Terminals face +Z; positive right (+X), negative left (-X), per Yuasa R convention.
+const installedTerminals = {
+  [negTerm]: { position: [-0.066, 0.207, 0.042] },
+  [posTerm]: { position: [0.066, 0.207, 0.042], rotation: [0, Math.PI, 0] },
+  [posCover]: { position: [0.066, 0.207, 0.042], rotation: [0, Math.PI, 0] },
+};
+const termDisplacements = {
+  [negTerm]: [-0.052, 0.06, 0],
+  [posTerm]: [0.052, 0.06, 0],
+  [posCover]: [0.033, 0.08, 0.02],
+};
+const translatePose = (pose, delta) => ({
+  ...pose,
+  position: pose.position.map((v, i) => v + delta[i]),
+});
+function terminalOut(key, from, to, lift) {
+  const [x, y, z] = termDisplacements[key];
+  const mid = (from + to) / 2;
+  return {
+    segments: [
+      { offset: [0, lift, 0], from, to: mid },
+      { offset: [x, y - lift, z], from: mid, to },
+    ],
+  };
+}
+function terminalIn(key, from, to, lift) {
+  const [x, y, z] = termDisplacements[key];
+  const mid = (from + to) / 2;
+  return {
+    segments: [
+      { offset: [-x, -(y - lift), -z], from, to: mid },
+      { offset: [0, -lift, 0], from: mid, to },
+    ],
+  };
+}
+const detachedTerminals = Object.fromEntries(
+  Object.entries(installedTerminals).map(([key, pose]) => [
+    key,
+    translatePose(pose, termDisplacements[key]),
+  ]),
+);
+const terminalIds = [battery, negTerm, posTerm, posCover];
+const terminalBase = {
+  mode: 5,
+  ids: terminalIds,
+  direction: [0.45, 1.35, 2],
+  fitScale: 1.45,
+  localFocus: { part: battery, node: "_post", padding: 0.019 },
+  transforms: installedTerminals,
+};
+const mountingIds = [battery, tray, hold, rodA, rodB, nut];
+const mounting = {
+  [rodA]: { position: [0, 0, 0.078] },
+  [rodB]: { position: [0, 0, -0.078] },
+  [hold]: { position: [0, 0.202, 0] },
+};
+const nutPoses = (dy = 0) =>
+  [-0.078, 0.078].map((z) => ({ position: [0, 0.214 + dy, z] }));
+export const batteryScenes = [
+  {
+    mode: 5,
+    ids: [battery],
+    title: "Сверка аккумулятора и полярности",
+    direction: [0.75, 1.0, 1.65],
+    fitScale: 1.42,
+    info: "Учебный аккумулятор типоразмера B19R: габарит примера GHC-40B19R 187 × 127 × 227 мм. Стандартная комплектация GF-EXZ10 указана как 34B19R, холодный климат — 46B24R. Проверьте свою батарею по маркировке; при взгляде со стороны выводов у R плюс справа. Модель не является рекомендацией по покупке.",
+  },
+  {
+    ...terminalBase,
+    title: "Подготовка к отключению питания",
+    info: "Перед работой выключите зажигание и потребители, выньте ключ и соблюдайте руководство. На модели показаны подключённые клеммы и красный защитный колпачок; ключ зажигания, изоляция и фактическая проводка пока не моделируются.",
+  },
+  {
+    ...terminalBase,
+    title: "Отключение клемм: минус, затем плюс",
+    info: "Сначала снимите минусовую клемму, отведите и изолируйте провод. Затем освободите защитный колпачок плюса и снимите плюсовую клемму. Ползунок показывает порядок и условное перемещение коротких участков проводов; не замыкайте выводы инструментом и не снимайте клеммы при работающем двигателе.",
+    motion: {
+      title: "Отсоединение",
+      labelStart: "Подключены",
+      labelEnd: "Отсоединены",
+      items: {
+        [negTerm]: terminalOut(negTerm, 0, 0.36, 0.036),
+        [posCover]: terminalOut(posCover, 0.36, 0.61, 0.047),
+        [posTerm]: terminalOut(posTerm, 0.61, 1, 0.036),
+      },
+    },
+  },
+  {
+    mode: 5,
+    ids: mountingIds,
+    title: "Установка аккумулятора и прижима",
+    direction: [1.05, 0.65, 1.75],
+    fitScale: 1.45,
+    transforms: {
+      ...mounting,
+      [battery]: { position: [0, 0.12, 0] },
+      [hold]: { position: [0, 0.362, 0] },
+    },
+    instances: { [nut]: nutPoses(0.16) },
+    info: "После отключения клемм снимите гайки и прижим, извлеките старую батарею. Ползунок показывает обратную установку: опустите аккумулятор на площадку в прежней ориентации, затем планку и гайки. Две тяги и два экземпляра гаек различимы; их точные размеры, вентиляция и момент затяжки требуют проверки. Не допускайте деформации корпуса.",
+    motion: {
+      title: "Установка на площадку",
+      labelStart: "Разобрано",
+      labelEnd: "Закреплено",
+      items: {
+        [battery]: { offset: [0, -0.12, 0], to: 0.4 },
+        [hold]: { offset: [0, -0.16, 0], from: 0.4, to: 0.75 },
+        [nut]: {
+          offset: [0, -0.16, 0],
+          rotation: [0, -Math.PI * 2, 0],
+          from: 0.75,
+        },
+      },
+    },
+  },
+  {
+    ...terminalBase,
+    ids: [...terminalIds, tray, hold, rodA, rodB, nut],
+    title: "Подключение: плюс, затем минус",
+    direction: [0.45, 1.35, 2],
+    fitScale: 1.45,
+    localFocus: {
+      part: battery,
+      node: "_post",
+      padding: 0.019,
+      exclude: [tray, hold, rodA, rodB, nut],
+    },
+    transforms: { ...mounting, ...detachedTerminals },
+    instances: { [nut]: nutPoses() },
+    info: "Убедитесь, что батарея закреплена. Сначала установите плюсовую клемму, затем защитный колпачок и только после этого минусовую клемму. Проверяйте маркировку на настоящей батарее, отсутствие люфта и затяжку по руководству. Проводка показана только короткими участками, не полной заводской трассировкой.",
+    motion: {
+      title: "Восстановление питания",
+      labelStart: "Отсоединены",
+      labelEnd: "Подключены",
+      items: {
+        [posTerm]: terminalIn(posTerm, 0, 0.36, 0.036),
+        [posCover]: terminalIn(posCover, 0.36, 0.63, 0.047),
+        [negTerm]: terminalIn(negTerm, 0.63, 1, 0.036),
+      },
+    },
+  },
+];
+const scenesByGuide = {
+  oil: oilScenes,
+  filter: airScenes,
+  battery: batteryScenes,
+};
 export function getStepScene(guideId, n) {
   return scenesByGuide[guideId]?.[n] || null;
 }

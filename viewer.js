@@ -125,21 +125,28 @@ export function viewer(host, id) {
       const base = part.userData.stageTransform;
       if (!base) continue;
       const action = motion?.items[part.userData.partId || part.name];
-      const phaseStart = action?.from ?? 0;
-      const phaseEnd = action?.to ?? 1;
-      const phase = T.MathUtils.clamp(
-        (progress - phaseStart) / Math.max(0.001, phaseEnd - phaseStart),
-        0,
-        1,
-      );
       part.position.fromArray(base.position);
       part.rotation.fromArray([...base.rotation, "XYZ"]);
-      if (action?.offset)
-        part.position.addScaledVector(new T.Vector3(...action.offset), phase);
-      if (action?.rotation) {
-        part.rotation.x += action.rotation[0] * phase;
-        part.rotation.y += action.rotation[1] * phase;
-        part.rotation.z += action.rotation[2] * phase;
+      // Successive local offsets allow a collar to clear its post vertically
+      // before moving aside, instead of drawing it through solid geometry.
+      for (const segment of action?.segments || (action ? [action] : [])) {
+        const phaseStart = segment.from ?? 0;
+        const phaseEnd = segment.to ?? 1;
+        const phase = T.MathUtils.clamp(
+          (progress - phaseStart) / Math.max(0.001, phaseEnd - phaseStart),
+          0,
+          1,
+        );
+        if (segment.offset)
+          part.position.addScaledVector(
+            new T.Vector3(...segment.offset),
+            phase,
+          );
+        if (segment.rotation) {
+          part.rotation.x += segment.rotation[0] * phase;
+          part.rotation.y += segment.rotation[1] * phase;
+          part.rotation.z += segment.rotation[2] * phase;
+        }
       }
     }
     stage.updateMatrixWorld(true);
@@ -150,6 +157,7 @@ export function viewer(host, id) {
     const detail = new T.Box3();
     let found = false;
     for (const part of stage.children) {
+      if (focus.exclude?.includes(part.userData.partId)) continue;
       if (part.userData.partId !== focus.part)
         detail.union(new T.Box3().setFromObject(part));
       else
@@ -168,10 +176,10 @@ export function viewer(host, id) {
     const box = stageBounds();
     // Fit the complete motion range once; neither end of the teaching action clips.
     if (single === "all" && stepSpec?.motion && stage.children.length) {
-      applyStageMotion(0);
-      box.union(stageBounds());
-      applyStageMotion(1);
-      box.union(stageBounds());
+      for (const progress of [0, 0.25, 0.5, 0.75, 1]) {
+        applyStageMotion(progress);
+        box.union(stageBounds());
+      }
       applyStageMotion(motionProgress);
     }
     if (stepSpec?.focusNode) {

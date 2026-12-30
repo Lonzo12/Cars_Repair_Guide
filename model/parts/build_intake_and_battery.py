@@ -247,7 +247,7 @@ for i in range(64):
 fs.extend([tuple(range(9,-1,-1)),tuple(640+j for j in range(10))]);bar=mesh('battery_clamp.stamped_channel',vs,fs,steel,False)
 for y in (-78,78):cut(bar,cylinder('_hold_down_hole',3.8,30,(0,y,10),steel))
 barparts=[bar];
-for y in (-50,50):barparts.append(block('battery_clamp.contact_foot',(0,y,3.5),(25,26,7),rubber,1.8))
+for y in (-34,34):barparts.append(block('battery_clamp.contact_foot',(0,y,3.5),(25,24,7),rubber,1.8))
 barroot=group('raum_battery_hold_down_7440416200',barparts,'battery-hold-down.glb')
 
 # 8/9. Two independent J-hook rods from the diagram (different OEM IDs).

@@ -108,11 +108,15 @@ Serve the contents of `dist/` at the root of an HTTPS site. Use the production b
 
 ## Поэтапные 3D-детали / Step-specific 3D parts
 
-**12 оригинальных GLB** для двух инструкций. «Замена моторного масла»: фильтр, сливная пробка, шайба, крышка горловины, её уплотнение, щуп, локальный участок направляющей и полый стальной поддон. В шагах доступа, слива, установки, проверки уровня и герметичности открываются соответствующие сцены. В крупном плане слива видны пробка, шайба и настоящее отверстие поддона; ползунок показывает извлечение. Каждую деталь можно осмотреть отдельно.
+**25 оригинальных GLB** для трёх инструкций. «Замена моторного масла» (8): фильтр, сливная пробка, шайба, крышка горловины, её уплотнение, щуп, локальный участок направляющей и полый стальной поддон. В крупном плане слива видны пробка, шайба и настоящее отверстие поддона; ползунок показывает извлечение. Каждую деталь можно осмотреть отдельно.
 
-«Замена воздушного фильтра»: фильтрующий элемент A-1165, нижняя часть корпуса, верхняя крышка и отдельная защёлка. Во всех пяти шагах доступны сборка, раздельные детали и действия: освобождение двух экземпляров защёлок, подъём крышки, извлечение фильтра, его установка и закрытие корпуса. Патрубки и хомуты пока не смоделированы. Оригинальные виды автомобиля и отдельная модель 5E-FE сохранены. Каталоги производителей подтверждают размеры некоторых аналогов; форма поддона, корпуса, креплений, размеры крышки, калибровка щупа и реальные места установки требуют проверки по машине. Модели учебные, не заводские CAD и не замена руководства по ремонту.
+«Замена воздушного фильтра» (8): элемент A-1165, нижняя часть корпуса, крышка, защёлка, гофрированный патрубок, проволочный хомут, впускной воздуховод и резонатор. Во всех пяти шагах доступны сборка, раздельные детали и действия; два экземпляра защёлок и два хомута используют по одному GLB. На первом и заключительном этапах виден воздушный впуск целиком в локальной сборке, на остальных — освобождение защёлок, подъём крышки, извлечение и установка фильтра.
 
-**12 original GLBs** for two guides. Oil service includes eight models: filter, plug, washer, filler cap, seal, dipstick, local dipstick-guide section, and hollow stamped oil pan. The drain close-up shows the actual modelled opening and plug/washer removal. Air filter service contains four separate models: A-1165 element, lower case, lid and one retaining clip reused twice. All five air-filter steps are linked to local 3D assemblies; the motion slider demonstrates opening clips, lifting the lid, removing and seating the filter, and closing the housing. Hoses and clamps remain outstanding. The vehicle views and standalone 5E-FE engine are retained. Manufacturer-catalogue dimensions are recorded where available; pan, housing, clip, cap and dipstick geometry and installed locations are illustrative, not factory CAD, verified fitment or repair specifications.
+«Замена аккумулятора» (9): аккумулятор типоразмера B19R, площадка, прижимная планка, две отдельные тяги, гайка, плюсовая и минусовая клеммы и защитный колпачок. Ползунок показывает безопасный порядок отключения (минус перед плюсом), установку батареи и прижима и подключение (плюс перед минусом). Показан учебный экземпляр 40B19R с габаритами производителя 187 × 127 × 227 мм. Штатные варианты по таблице производителя для GF-EXZ10 — 34B19R (обычный) и 46B24R (холодный климат); сверяйте фактическую батарею. Короткие участки проводов и местная сборка условны, не полная схема проводки и не рекомендация покупки.
+
+**25 original GLBs** for three guides. Oil service includes eight models: filter, plug, washer, filler cap, seal, dipstick, local dipstick-guide section, and hollow stamped oil pan. Air service contains eight models, including the pleated filter, case, lid, retaining clip, bellows intake hose, double-wire clamp, snorkel and resonator. The first/last stages show the local intake assembly; the remaining stages show opening, removal, seating and reassembly. Battery service contains nine models: B19R example, carrier, hold-down, two J-rods, flanged nut, positive and negative terminal clamps, and protective boot. Staged actions show negative first when disconnecting, installation of the carrier/hold-down hardware, and positive first when reconnecting. The R polarity and manufacturer envelope of the 40B19R example (187 × 127 × 227 mm) are recorded; original 34B19R / cold-climate 46B24R variants must be checked on the actual car. Short cable stubs and local duct routing are illustrative.
+
+Оригинальные виды автомобиля и отдельная модель 5E-FE сохранены. Модели учебные: точные размеры деталей, местоположение и заводская трассировка не подтверждены (кроме явно указанных габаритов аналогов по каталогам); не использовать для изготовления, подбора или вместо руководства по ремонту. The original vehicle views and standalone engine remain unchanged. Catalogue envelope dimensions are recorded where available, but the geometry, target vehicle fitment, physical mounting locations and repair settings are not factory-verified.
 
 ![Oil-service parts](docs/parts/01-overview.png)
 ![Filter mounting face](docs/parts/02-filter-base.png)
@@ -141,4 +145,20 @@ Asset references and reproducible modeling script: [model/parts](model/parts/REA
 ![Filter removal](docs/parts-stage-air-remove.png)
 ![Individual air filter](docs/parts-stage-air-filter.png)
 
-Проверка новых сцен / New scene test: start the production preview at port 4173 and run npm run test:parts. The test covers step transitions, separate part selection, staged action playback and slider, duplicate hardware, offline PWA navigation and reload, original car Detail view, and responsive widths.
+<img src="docs/parts/13-intake-hose-clamp.jpg" width="280" alt="Corrugated hose and wire clamp"> <img src="docs/parts/14-inlet-resonator.jpg" width="280" alt="Hollow intake snorkel and resonator">
+
+![Local intake assembly](docs/parts-stage-intake.png)
+
+### Аккумулятор / Battery service
+
+<img src="docs/parts/15-battery-b19r.jpg" width="280" alt="Original B19R educational battery"> <img src="docs/parts/16-battery-hold-down.jpg" width="280" alt="Battery carrier, two rods and hold-down">
+
+<img src="docs/parts/17-battery-terminal-parts.jpg" width="280" alt="Positive and negative terminals and insulating cover">
+
+![Battery polarity](docs/parts-stage-battery.png)
+![Negative terminal removed first](docs/parts-stage-battery-minus-off.png)
+![Battery and hold-down separated](docs/parts-stage-battery-mount-exploded.png)
+![Positive terminal installed first](docs/parts-stage-battery-plus-on.png)
+![Secured and reconnected](docs/parts-stage-battery-connected.png)
+
+Проверка новых сцен / New scene test: start the production preview at port 4173 and run npm run test:parts. The test covers step transitions, separate part selection, staged action playback and slider, terminal order, repeatable duplicate hardware, offline PWA navigation and reload, original car Detail view, and responsive widths.
