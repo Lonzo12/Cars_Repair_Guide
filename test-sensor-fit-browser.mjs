@@ -3,7 +3,7 @@ import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
 const bay=getAssembly(vid,'engine_bay'),all=assemblyInstances(bay);
 assert.equal(validateAssembly(vid,bay),1260);assert.equal(new Set(all.map(i=>i.partId)).size,474);
-assert.equal(bay.initialVisible.length,565);assert.equal(bay.sections.length,23);assert.equal(Object.keys(bay.physicalAliases).length,18);assert.equal(filterParts(getVehicle(vid)).length,1169);
+assert.equal(bay.initialVisible.length,565);assert.equal(bay.sections.length,23);assert.equal(Object.keys(bay.physicalAliases).length,18);assert.equal(filterParts(getVehicle(vid)).length,1210);
 const sectionCounts={oxygen_sensor_interface:[8,11,1],pcv_intake_interface:[8,10,2],intake_air_temperature_interface:[4,5,1]};
 const aliases={'oxygen_sensor_interface/shared-manifold':'exhaust_manifold/casting','pcv_intake_interface/shared-cover':'engine_core/cylinderhead/engine.oil.head_cover','pcv_intake_interface/shared-intake':'intake_manifold/casting','intake_air_temperature_interface/shared-cap':'air_cleaner/cap'};
 for(const [id,canonical] of Object.entries(aliases)){assert.equal(bay.physicalAliases[id],canonical);assert(!all.find(i=>i.id===id));assert(all.find(i=>i.id===canonical))}
