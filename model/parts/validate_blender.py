@@ -2,7 +2,7 @@ import bpy, math
 from mathutils import Vector
 from pathlib import Path
 P=Path(__file__).resolve().parent
-for name,expected in [('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',(19,19,30.2)),('drain-washer.glb',(21,21,1.4)),('oil-filler-cap.glb',None),('oil-filler-gasket.glb',None),('oil-level-gauge.glb',None),('oil-level-guide.glb',None),('oil-pan.glb',None),('air-filter-a1165.glb',(180,167,51)),('air-cleaner-case.glb',None),('air-cleaner-cap.glb',None),('air-cleaner-clip.glb',None)]:
+for name,expected in [('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',(19,19,30.2)),('drain-washer.glb',(21,21,1.4)),('oil-filler-cap.glb',None),('oil-filler-gasket.glb',None),('oil-level-gauge.glb',None),('oil-level-guide.glb',None),('oil-pan.glb',None),('air-filter-a1165.glb',(180,167,51)),('air-cleaner-case.glb',None),('air-cleaner-cap.glb',None),('air-cleaner-clip.glb',None),('air-intake-hose.glb',None),('air-hose-clamp.glb',None),('air-inlet-snorkel.glb',None),('air-resonator.glb',None),('battery-b19r.glb',(187,127,227)),('battery-carrier.glb',None),('battery-hold-down.glb',None),('battery-clamp-rod-a.glb',None),('battery-clamp-rod-b.glb',None),('battery-clamp-nut.glb',None),('battery-terminal-positive.glb',None),('battery-terminal-negative.glb',None),('battery-positive-cover.glb',None)]:
  bpy.ops.wm.read_factory_settings(use_empty=True)
  bpy.ops.import_scene.gltf(filepath=str(P.parent.parent/'public'/'parts'/'raum-5efe'/name))
  v=[o.matrix_world@Vector(c) for o in bpy.context.scene.objects if o.type=='MESH' for c in o.bound_box]
@@ -37,4 +37,26 @@ for name,expected in [('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',
   assert hit and pt.z>.035, 'cap cavity filled'
   hit,pt=ray('air_cleaner.upper_hollow_cap',(-.15,0,.031),(1,0,0))
   assert hit and pt.x>0, 'outlet blocked'
+ if name=='air-intake-hose.glb':
+  assert not ray('air_hose.continuous_open_bellows',(.020,0,0),(-1,0,0))[0], 'hose main lumen blocked'
+  assert not ray('air_hose.open_side_takeoff',(-.110,-.06,.004),(0,1,0))[0], 'side neck blocked'
+  hit,pt=ray('air_hose.continuous_open_bellows',(-.110,-.060,.004),(0,1,0));assert hit and pt.y>0, 'side opening blocked'
+ if name=='air-inlet-snorkel.glb':
+  hit,pt=ray('air_inlet.hollow_snorkel',(0,.020,0),(0,-1,0));assert hit and pt.y<-.020, 'inlet mouth blocked'
+ if name=='air-resonator.glb':
+  hit,pt=ray('air_resonator.moulded_chamber',(0,0,.020),(0,0,-1));assert hit and pt.z<-.045, 'resonator cavity blocked'
+ if name=='battery-carrier.glb':
+  assert not ray('battery_carrier.shallow_tray',(-.049,0,.020),(0,0,-1))[0], 'carrier bore blocked'
+ if name=='battery-hold-down.glb':
+  assert not ray('battery_clamp.stamped_channel',(0,-.078,.030),(0,0,-1))[0], 'hold-down bore blocked'
+ if name in ('battery-terminal-positive.glb','battery-terminal-negative.glb'):
+  assert not ray('battery_terminal.split_open_collar',(0,0,-.020),(0,0,1))[0], 'terminal bore blocked'
+ if name=='battery-clamp-nut.glb':
+  assert not ray('battery_clamp_nut.hex_body',(0,0,-.015),(0,0,1))[0], 'nut bore blocked'
+ if name=='battery-b19r.glb':
+  pos=next(o for o in bpy.context.scene.objects if o.type=='MESH' and o.name.startswith('battery.positive_post'))
+  neg=next(o for o in bpy.context.scene.objects if o.type=='MESH' and o.name.startswith('battery.negative_post'))
+  # Geometry vertices are local to the root; verify R layout looking at terminal side (-Y).
+  center=lambda o:sum((o.matrix_world@Vector(c) for c in o.bound_box),Vector())/8
+  assert center(pos).x>0 and center(neg).x<0 and center(pos).y<0 and center(neg).y<0,'R polarity reversed'
 print('ALL_IMPORTED_AND_BOUNDS_CHECKED',flush=True)

@@ -213,6 +213,210 @@
         "https://xparts.kbsr.co.jp/catalog/M/176/1762be81d861003449248d7582cd0cf0.png"
       ],
       "geometryCertainty": "Folded spring and overcentre lever illustrative; exact number, dimensions, movement and part number not verified"
+    },
+    {
+      "id": "engine.air.hose",
+      "nameRu": "Патрубок воздушного фильтра",
+      "nameEn": "Air cleaner hose",
+      "asset": "public/parts/raum-5efe/air-intake-hose.glb",
+      "variant": "Corrugated rubber hose with branch",
+      "oemReference": "17880-11231",
+      "dimensionsMm": null,
+      "origin": "Cleaner end at origin; local hose extends -X",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/air-cleaner-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/176/1762be81d861003449248d7582cd0cf0.png",
+        "https://www.megazip.net/parts/toyota-1788011231"
+      ],
+      "geometryCertainty": "Diameter, corrugations and local branch shape reconstructed from illustration and prior local housing; no measured routing or actual fit claim"
+    },
+    {
+      "id": "engine.air.hose_clamp",
+      "nameRu": "Проволочный хомут",
+      "nameEn": "Air cleaner hose clamp",
+      "asset": "public/parts/raum-5efe/air-hose-clamp.glb",
+      "variant": "Double wire screw clamp, two instances in scene",
+      "oemReference": "96111-10690",
+      "dimensionsMm": null,
+      "origin": "Clamp axis X",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/air-cleaner-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/176/1762be81d861003449248d7582cd0cf0.png",
+        "https://www.toyotapartsdeal.com/oem/toyota~clamp~for~air~cleaner~hose~no~1~96111-10690.html"
+      ],
+      "geometryCertainty": "Actual double-wire type visible in product photo; diameter, screw size and thread estimated"
+    },
+    {
+      "id": "engine.air.inlet",
+      "nameRu": "Впускной воздуховод",
+      "nameEn": "Air cleaner inlet snorkel",
+      "asset": "public/parts/raum-5efe/air-inlet-snorkel.glb",
+      "variant": "Hollow local inlet duct profile",
+      "oemReference": "17750-11030",
+      "dimensionsMm": null,
+      "origin": "Cleaner connection at origin; local duct arcs toward +Z",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/air-cleaner-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/176/1762be81d861003449248d7582cd0cf0.png"
+      ],
+      "geometryCertainty": "Diagram-based silhouette, cross-sections and path estimated; no verified full engine-bay routing"
+    },
+    {
+      "id": "engine.air.resonator",
+      "nameRu": "Резонатор впуска",
+      "nameEn": "Intake air resonator",
+      "asset": "public/parts/raum-5efe/air-resonator.glb",
+      "variant": "Hollow local resonator chamber with neck",
+      "oemReference": "17894-11120",
+      "dimensionsMm": null,
+      "origin": "Neck opening near origin; chamber extends -Y",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/air-cleaner-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/176/1762be81d861003449248d7582cd0cf0.png"
+      ],
+      "geometryCertainty": "Catalogue ID and interpreted chamber, connection and routing approximate"
+    },
+    {
+      "id": "electric.battery.unit",
+      "nameRu": "Аккумулятор B19R",
+      "nameEn": "B19R battery",
+      "asset": "public/parts/raum-5efe/battery-b19r.glb",
+      "variant": "GS Yuasa GHC-40B19R envelope example; manufacturer fit table lists standard 34B19R / cold-climate 46B24R for GF-EXZ10",
+      "oemReference": "34B19R standard-size family, model GHC-40B19R example",
+      "dimensionsMm": {
+        "length": 187,
+        "width": 127,
+        "caseHeight": 202,
+        "totalHeight": 227
+      },
+      "origin": "Bottom face at origin, +Y up; plus right when terminals face viewer",
+      "sources": [
+        "https://gyb.gs-yuasa.com/fit/car/search/vehicle?maker=%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A&name=%EF%BE%97%EF%BD%A6%EF%BE%91",
+        "https://gyb.gs-yuasa.com/products/car/grancruise/",
+        "https://gyb.gs-yuasa.com/knowledge/car-basic/"
+      ],
+      "geometryCertainty": "Published envelope, voltage and R polarity; actual installed battery, internal chemistry/case details and terminal dimensions not measured; no replacement recommendation"
+    },
+    {
+      "id": "electric.battery.tray",
+      "nameRu": "Площадка аккумулятора",
+      "nameEn": "Battery carrier",
+      "asset": "public/parts/raum-5efe/battery-carrier.glb",
+      "variant": "Shallow carrier with hook anchor tabs",
+      "oemReference": "74431-14020",
+      "dimensionsMm": null,
+      "origin": "Battery support plane Y=0",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/battery-carrier-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/8a4/8a4dd57a38eb4136ea61cc6598a4599e.png"
+      ],
+      "geometryCertainty": "Catalogue ID; shape, dimensions and mounting tab positions interpreted"
+    },
+    {
+      "id": "electric.battery.hold_down",
+      "nameRu": "Прижимная планка",
+      "nameEn": "Battery hold-down clamp",
+      "asset": "public/parts/raum-5efe/battery-hold-down.glb",
+      "variant": "Stamped U-channel bridge with through holes",
+      "oemReference": "74404-16200",
+      "dimensionsMm": null,
+      "origin": "Contact plane Y=0",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/battery-carrier-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/8a4/8a4dd57a38eb4136ea61cc6598a4599e.png"
+      ],
+      "geometryCertainty": "Diagram shape and local spacing around example case; not measured or specified torque"
+    },
+    {
+      "id": "electric.battery.rod_a",
+      "nameRu": "Тяга прижима №1",
+      "nameEn": "Battery clamp J-hook rod A",
+      "asset": "public/parts/raum-5efe/battery-clamp-rod-a.glb",
+      "variant": "Local J-hook rod with modeled thread",
+      "oemReference": "74451-16030",
+      "dimensionsMm": null,
+      "origin": "Hook at local support plane; +Y toward thread",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/battery-carrier-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/8a4/8a4dd57a38eb4136ea61cc6598a4599e.png"
+      ],
+      "geometryCertainty": "Both rod lengths and threading are visual estimates; no interchange claim"
+    },
+    {
+      "id": "electric.battery.rod_b",
+      "nameRu": "Тяга прижима №2",
+      "nameEn": "Battery clamp J-hook rod B",
+      "asset": "public/parts/raum-5efe/battery-clamp-rod-b.glb",
+      "variant": "Local J-hook rod with mirrored illustrative hook",
+      "oemReference": "74451-16040",
+      "dimensionsMm": null,
+      "origin": "Hook at local support plane; +Y toward thread",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/battery-carrier-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/8a4/8a4dd57a38eb4136ea61cc6598a4599e.png"
+      ],
+      "geometryCertainty": "Both rod lengths, hook orientation and threading are visual estimates; no interchange claim"
+    },
+    {
+      "id": "electric.battery.nut",
+      "nameRu": "Гайка прижима",
+      "nameEn": "Battery clamp flanged nut",
+      "asset": "public/parts/raum-5efe/battery-clamp-nut.glb",
+      "variant": "Flanged hex nut with actual bore; repeated twice",
+      "oemReference": "90179-06146",
+      "dimensionsMm": null,
+      "origin": "Bearing face Y=0",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/battery-carrier-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/8a4/8a4dd57a38eb4136ea61cc6598a4599e.png"
+      ],
+      "geometryCertainty": "Catalogue ID; exact hex size, bore and thread estimates"
+    },
+    {
+      "id": "electric.battery.positive",
+      "nameRu": "Плюсовая клемма",
+      "nameEn": "Battery positive terminal",
+      "asset": "public/parts/raum-5efe/battery-terminal-positive.glb",
+      "variant": "Split collar with pinch screw and local red cable stub",
+      "oemReference": "90982-05034",
+      "dimensionsMm": null,
+      "origin": "Local post axis +Y, cable stub extends -X",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/battery-battery-cable?model_dir=146110",
+        "https://www.nengun.com/oem/toyota/90982-05034",
+        "https://gyb.gs-yuasa.com/knowledge/car-basic/"
+      ],
+      "geometryCertainty": "Catalogue positive ID; shape/bolts/cable stub visual only, full wiring not modeled"
+    },
+    {
+      "id": "electric.battery.negative",
+      "nameRu": "Минусовая клемма",
+      "nameEn": "Battery negative terminal",
+      "asset": "public/parts/raum-5efe/battery-terminal-negative.glb",
+      "variant": "Local ground terminal clamp with black cable stub",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Local post axis +Y, cable stub extends -X",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/battery-battery-cable?model_dir=146110",
+        "https://gyb.gs-yuasa.com/knowledge/car-exchange/"
+      ],
+      "geometryCertainty": "General split terminal geometry to illustrate removal order; exact separate OEM number and wiring routing unverified"
+    },
+    {
+      "id": "electric.battery.cover",
+      "nameRu": "Защитный колпачок плюса",
+      "nameEn": "Positive terminal insulating cover",
+      "asset": "public/parts/raum-5efe/battery-positive-cover.glb",
+      "variant": "Generic red open-bottom insulating boot",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Local clamp origin; cable exit -X",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/battery-battery-cable?model_dir=146110",
+        "https://gyb.gs-yuasa.com/knowledge/car-exchange/"
+      ],
+      "geometryCertainty": "Shape and catalogue ID unverified; visual protection only"
     }
   ],
   "integration": {
@@ -242,6 +446,6 @@
         "intent": "Inspect gasket on filter base"
       }
     ],
-    "missing": "Factory mounting locations, pan and air-cleaner dimensions, full guide routing, dipstick calibration, and actual clip kinematics remain unverified. Local part assembly scenes illustrate access and movement without factory specifications."
+    "missing": "Exact factory mounting locations, pan/air-cleaner/cap dimensions, oil dipstick calibration, battery variant/retainer/terminal dimensions and full intake and wiring routing remain unverified. Local scenes teach safe motion only."
   }
 }
