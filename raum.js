@@ -1,3 +1,4 @@
+import { formCorners, detailing } from "./exterior.js";
 import { cockpit, markings, upholstery } from "./cabin.js";
 import { engine } from "./engine.js";
 import * as T from "three";
@@ -108,7 +109,11 @@ export function raum() {
     specs.width / 2 - 0.119 * Math.pow(Math.abs(x) / half, 9);
   const belt = (x) =>
     0.974 + 0.018 * x - 0.18 * Math.pow(Math.max(0, -x - 0.98), 1.5);
-  const side = (x, y) => width(x) - 0.049 * Math.pow((y - 0.62) / 0.42, 2);
+  const side = (x, y) =>
+    width(x) -
+    0.049 * ((y - 0.62) / 0.42) ** 2 -
+    0.009 * Math.exp(-(((y - 0.547) / 0.032) ** 2)) -
+    0.012 * Math.exp(-(((y - 0.264) / 0.036) ** 2));
   const arch = (x) => Math.min(...axles.map((a) => Math.abs(a - x)));
   function sill(x) {
     const d = arch(x);
@@ -137,7 +142,7 @@ export function raum() {
       ]);
     }
     box(shell, trim, 0.022, 0.203, 0.789 * s, 1.82, 0.044, 0.057);
-    box(shell, trim, 0.02, 0.584, 0.829 * s, 1.81, 0.061, 0.027);
+    box(shell, alloy, 0.02, 0.584, 0.829 * s, 1.81, 0.061, 0.027);
     pipe(
       shell,
       trim,
@@ -145,7 +150,7 @@ export function raum() {
       ...[1.294, 1.52, 1.71, 1.88].map((x) => [
         x,
         0.666,
-        s * (side(x, 0.666) - 0.007),
+        s * (side(x, 0.666) - 0.011),
       ]),
     );
     for (const x of [-0.87, 0.03, 0.934]) {
@@ -153,9 +158,9 @@ export function raum() {
         shell,
         trim,
         0.0035,
-        ...[0.225, 0.4, 0.66, 0.83, 0.964].map((y) => {
+        ...[0.225, 0.4, 0.56, 0.62, 0.66, 0.83, 0.964].map((y) => {
           const q = x + (x === 0.934 ? 0.22 : 0) * Math.max(0, y - 0.66);
-          return [q, y, s * (side(q, y) + 0.002)];
+          return [q, y, s * Math.min(side(q, y) + 0.0005, 0.838)];
         }),
       );
     }
@@ -165,11 +170,15 @@ export function raum() {
     }
     box(shell, 0xdd8619, -1.02, 0.719, 0.835 * s, 0.071, 0.032, 0.012);
     box(shell, trim, -0.737, 1.015, 0.829 * s, 0.123, 0.046, 0.146);
-    box(shell, trim, -0.74, 1.08, 0.926 * s, 0.127, 0.147, 0.235, 0.061);
+
     box(shell, glass, -0.676, 1.081, 0.925 * s, 0.012, 0.109, 0.179);
   }
   // Low bonnet, raked screen, crowned roof and curved hatch.
-  const pane = (x, y, z) => [x, y, z * (0.798 - 0.226 * (y - 0.95))];
+  const pane = (x, y, z) => [
+    x,
+    y,
+    z * (0.798 - 0.226 * (y - 0.95) + 0.013 * Math.sin((y - 0.95) * 5.7)),
+  ];
   const roofEdge = specs.height - 0.035;
   const bonnet = new T.Group();
   const hoodPoint = (t, v) => {
@@ -214,7 +223,9 @@ export function raum() {
     const t = 2 * u - 1,
       y = mix(0.952, roofEdge, v);
     return pane(
-      mix(-1.134, -0.43, v) + 0.065 * t * t,
+      mix(-1.134, -0.43, v) +
+        0.065 * t * t -
+        0.033 * Math.sin(Math.PI * v) * (1 - t * t),
       y + 0.032 * (1 - t * t),
       t,
     );
@@ -317,11 +328,11 @@ export function raum() {
       pipe(
         shell,
         trim,
-        0.032,
+        0.035,
         [face(0.728), 0.538, s * 0.718],
         [q, 0.538, s * 0.757],
-        [end * 1.844, 0.538, s * 0.77],
-        [end * 1.69, 0.538, s * 0.809],
+        [end * 1.844, 0.538, s * 0.789],
+        [end * 1.69, 0.538, s * 0.807],
       );
     }
   }
@@ -353,19 +364,19 @@ export function raum() {
   for (const s of [-1, 1]) {
     const lens = (u, v) => {
       const z =
-        0.399 + 0.303 * u + 0.04 * v + (1 - 2 * u) * 0.027 * (2 * v - 1) ** 4;
+        0.368 + 0.353 * u + 0.045 * v + (1 - 2 * u) * 0.041 * (2 * v - 1) ** 4;
       return [
-        nose(z) + -0.009 + 0.008 * v * v + u ** 8 * 0.009 + 1.93,
-        0.611 + 0.015 * u + v * (0.132 + 0.031 * u) - 0.701,
+        nose(z) + -0.009 + 0.007 * v * v - 0.007 * Math.sin(Math.PI * u) + 1.93,
+        0.593 + 0.014 * u + v * (0.131 + 0.051 * u) - 0.701,
         s * z,
       ];
     };
-    surface(lamp, 0xd5e0e6, 24, 9, lens);
+    surface(lamp, 0xa2b2c5, 24, 9, lens);
     for (const v of [0, 1])
       pipe(
         lamp,
         trim,
-        0.006,
+        0.004,
         ...Array.from({ length: 9 }, (_, i) => lens(i / 8, v)),
       );
     for (const u of [0, 1])
@@ -375,6 +386,33 @@ export function raum() {
         0.006,
         ...Array.from({ length: 7 }, (_, i) => lens(u, i / 6)),
       );
+    for (const u of [0.407, 0.81]) {
+      const [x, y, z] = lens(u, 0.496);
+      const r = u < 0.6 ? 0.056 : 0.038;
+      disk(lamp, chrome, x - 0.004, y, z, r, 0.016, "x");
+      disk(lamp, alloy, x - 0.013, y, z, r * 0.72, 0.007, "x");
+      disk(
+        lamp,
+        u < 0.6 ? 0xfff9ce : 0xf6b050,
+        x - 0.019,
+        y,
+        z,
+        0.014,
+        0.014,
+        "x",
+      );
+      const ring = mesh(
+        lamp,
+        chrome,
+        new T.TorusGeometry(r, 0.006, 6, 32),
+        x - 0.013,
+        y,
+        z,
+      );
+      ring.rotation.y = 1.75;
+      disk(lamp, trim, x + 0.065, y, z, r * 0.92, 0.115, "x");
+      disk(lamp, rubber, x + 0.125, y, z, r * 0.524, 0.065, "x");
+    }
     for (let i = 1; i < 16; i++)
       pipe(
         lamp,
@@ -384,14 +422,20 @@ export function raum() {
         lens(i / 16, 0.51),
         lens(i / 16, 0.91),
       );
-    box(wiper, rubber, 0, 0, s * 0.324, 0.023, 0.023, 0.594).rotation.x = 0.048;
+    const blade = Array.from({ length: 11 }, (_, i) => {
+      const z = s * 0.335 + (i - 5) * 0.058;
+      return [-0.066 + 0.112 * z * z, -0.025 + 0.039 * z, z];
+    });
+    pipe(wiper, rubber, 0.008, ...blade);
+    pipe(wiper, trim, 0.006, blade[1], [-0.073, -0.011, s * 0.333], blade[9]);
+
     pipe(
       wiper,
       trim,
       0.009,
       [0.04, -0.064, s * 0.32 - 0.24],
       [0, -0.025, s * 0.32 - 0.13],
-      [-0.01, 0, s * 0.32],
+      [-0.073, -0.011, s * 0.333],
     );
   }
   // Rounded tyre shoulders and recessed multi-spoke wheel covers.
@@ -534,6 +578,21 @@ export function raum() {
     rubber,
     red,
   });
+  detailing({
+    shell,
+    frame,
+    box,
+    disk,
+    pipe,
+    mesh,
+    paint,
+    chrome,
+    trim,
+    rubber,
+    alloy,
+    axles,
+    tracks: specs.tracks,
+  });
   // Batch fixed meshes by surface finish and visibility group for mobile.
   for (const parent of [shell, frame, bonnet, ...Object.values(parts)]) {
     const batches = new Map();
@@ -542,6 +601,8 @@ export function raum() {
       const g = obj.geometry.index ? obj.geometry.toNonIndexed() : obj.geometry;
       g.deleteAttribute("uv");
       g.applyMatrix4(obj.matrix);
+      if (parent === shell || parent === bonnet || parent === lamp)
+        formCorners(g, parent.position);
       const key = obj.material.color.getHex();
       if (!batches.has(key)) batches.set(key, []);
       batches.get(key).push(g);
@@ -553,6 +614,16 @@ export function raum() {
     markings(frame);
     upholstery(frame);
   }
+  const glazing = shell.children.find(
+    (m) => m.material.color.getHex() === glass,
+  );
+  Object.assign(glazing.material, {
+    transparent: true,
+    opacity: 0.68,
+    depthWrite: false,
+    roughness: 0.085,
+    metalness: 0.14,
+  });
   const hinge = new T.Group();
   hinge.position.set(-1.11, 0.948, 0);
   bonnet.position.copy(hinge.position).negate();

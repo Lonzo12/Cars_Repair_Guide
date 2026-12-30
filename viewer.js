@@ -25,12 +25,35 @@ export function viewer(host, id) {
   scene.environment = new T.CanvasTexture(studio);
   scene.environment.mapping = T.EquirectangularReflectionMapping;
   scene.environment.colorSpace = T.SRGBColorSpace;
-  scene.environmentIntensity = 1.25;
-  const light = new T.DirectionalLight(0xfff9ee, 2.15);
+  scene.environmentIntensity = 0.82;
+  const light = new T.DirectionalLight(0xfff9ee, 2.64);
   light.position.set(-4, 7, 4);
-  scene.add(light, new T.HemisphereLight(0xffffff, 0xb2b7cf, 1.12));
+  scene.add(light, new T.HemisphereLight(0xffffff, 0xb2b7cf, 0.84));
   const { shell, frame, parts, hinge } = raum();
   scene.add(shell, frame, ...Object.values(parts));
+  // Shadows only need a new depth pass when geometry or visibility changes.
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = T.PCFShadowMap;
+  renderer.shadowMap.autoUpdate = false;
+  light.castShadow = true;
+  light.shadow.mapSize.set(1024, 1024);
+  Object.assign(light.shadow.camera, {
+    left: -2.6,
+    right: 2.6,
+    top: 2.6,
+    bottom: -2.6,
+    near: 4,
+    far: 13,
+  });
+  light.shadow.normalBias = 0.006;
+  light.shadow.bias = -0.00018;
+  light.shadow.radius = 2;
+  scene.traverse((o) => {
+    if (o.isMesh && !o.material.transparent) {
+      o.castShadow = true;
+      o.receiveShadow = true;
+    }
+  });
   const shade = document.createElement("canvas");
   shade.width = shade.height = 128;
   const ctx = shade.getContext("2d"),
@@ -56,14 +79,17 @@ export function viewer(host, id) {
   controls.addEventListener("change", draw);
   const tabs = host.parentNode.querySelector(".modes");
   function reset() {
+    renderer.shadowMap.needsUpdate = true;
     const cabin = mode === 2;
     host.parentElement.classList.toggle("cabin", cabin);
-    camera.fov = cabin ? 94 : 36;
+    camera.fov = cabin ? 88 : 32;
     camera.updateProjectionMatrix();
     const engine = mode === 3,
       detail = mode === 4,
       cutaway = mode === 1;
     host.parentElement.classList.toggle("engine", engine);
+    scene.environmentIntensity = cabin ? 1.42 : 0.82;
+    light.intensity = cabin ? 1.39 : 2.64;
     hinge.rotation.z = engine ? -1.17 : 0;
     shell.visible = !detail && !cutaway;
     frame.visible = !detail;
@@ -94,11 +120,11 @@ export function viewer(host, id) {
         ? 1.77
         : 4.8;
     const dist =
-      (size * (mode === 1 ? 1.98 : 1.67)) / Math.min(camera.aspect, 1.23);
+      (size * (mode === 1 ? 2.21 : 1.86)) / Math.min(camera.aspect, 1.23);
     controls.minDistance = dist * 0.18;
     controls.maxDistance = dist * 2.5;
     camera.position
-      .set(-1.45, mode === 1 ? 2.2 : 0.55, 1.65)
+      .set(-1.45, mode === 1 ? 2.2 : 0.431, 1.65)
       .setLength(dist)
       .add(target);
     if (engine) {
@@ -152,6 +178,7 @@ export function viewer(host, id) {
       o.material?.map?.dispose();
       o.material?.dispose();
     });
+    light.shadow.dispose();
     scene.environment.dispose();
     renderer.dispose();
     renderer.forceContextLoss();

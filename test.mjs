@@ -1,13 +1,37 @@
 import { chromium } from "playwright";
 import assert from "node:assert/strict";
 import { guides } from "./guides.js";
-import { Box3 } from "three";
+import { Box3, Vector3 } from "three";
 import { raum, specs } from "./raum.js";
-const { shell, frame } = raum();
+const { shell, frame, parts, hinge } = raum();
 const bounds = new Box3().setFromObject(shell);
-const panels = new Box3().setFromObject(
-  shell.children.find((o) => o.material.color.getHex() === 0xbec6ce),
+// Painted mirrors extend beyond the catalogue width. Measure below the belt.
+const panels = new Box3();
+const v = new Vector3();
+for (const mesh of shell.children.filter((o) => o.isMesh)) {
+  const p = mesh.geometry.attributes.position;
+  for (let i = 0; i < p.count; i++) {
+    v.fromBufferAttribute(p, i);
+    if (v.y < 0.95) panels.expandByPoint(v);
+  }
+}
+for (const root of [frame, shell, ...Object.values(parts)]) {
+  root.traverse((m) => {
+    if (!m.isMesh) return;
+    m.geometry.computeBoundingBox();
+    const box = m.geometry.boundingBox;
+    assert(box.min.toArray().concat(box.max.toArray()).every(Number.isFinite));
+    assert(box.min.x >= -2.023 && box.max.x <= 2.023 && box.max.y < 1.536);
+  });
+}
+assert(
+  parts.filter.position.x > parts.battery.position.x &&
+    parts.filter.position.z > 0,
 );
+const tip = new Vector3(-2, 0.77, 0).sub(hinge.position);
+hinge.rotation.z = -1.17;
+assert(hinge.localToWorld(tip).y > 1.6);
+hinge.rotation.z = 0;
 const mm = (n) => Math.round(n * 1000);
 assert.equal(mm(bounds.max.x - bounds.min.x), 4045);
 assert.equal(mm(panels.max.z - panels.min.z), 1685);
@@ -64,6 +88,11 @@ try {
   await page.waitForSelector(".viewer.cabin");
   await page.waitForTimeout(350);
   await shot("cabin");
+  await page.tap(".modes button:nth-child(4)");
+  await page.waitForSelector(".viewer.engine");
+  await page.waitForTimeout(400);
+  await shot("motor");
+  assert(!before.equals(await canvas.screenshot()));
   await page.tap(".modes button:last-child");
   assert.equal(await page.textContent(".modes .active"), "Деталь");
   await page.tap("#next");
