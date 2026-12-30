@@ -361,3 +361,10 @@ The first integrated 5E-FE core combines the shortblock, cylinder head, timing d
 
 <img src="docs/a244l_underdrive-exploded.png" width="520" alt="Дополнительная планетарная ступень и сцепления"> <img src="docs/a244l-underdrive-planet-group.png" width="520" alt="Отдельные сателлиты, водило и иглы">
 <img src="docs/a244l_governor-assembled.png" width="520" alt="Регулятор с крышкой"> <img src="docs/a244l_governor-exploded.png" width="520" alt="Условный разрез и разборка регулятора">
+
+### АКПП A244L: гидроблок, фильтр ATF и гидроаккумуляторы
+
+46 новых отдельных моделей. Гидроблок на этом этапе содержит 73 физических экземпляра: две литые половины с настоящими открытыми условными каналами, боковыми отверстиями, перфорированной стальной разделительной пластиной, прокладками и крепежом. Фильтр 35330-12020 — две виртуально разделённые штампованные половины, круглое отверстие выхода, прямоугольное окно и геометрическая проволочная сетка; пять типов гидроаккумуляторов B2/C1/C2/C3/B4 имеют отдельные поршни, пружины и уплотнения. Источники: [каталог EXZ10](https://xparts.kbsr.co.jp/chassis/EXZ10/valve-body-oil-strainer-atm-05-1997-a244l-a244f-9705), [каталог фильтров Allomatic](https://global-uploads.webflow.com/5d4ad27f935075baaeb45f60/5ee11daa7f8405a09ae812eb_Allomatic_Filter_Catalog.pdf#page=64). Контуры каналов и отверстий схематические, не рабочая гидравлическая карта и не регламент ремонта. Размеры губок, сетки, поршней, пружин и фактические посадки не измерены. Отдельные золотники, их пружины/пробки, соленоид и трубки будут следующим дополнением. Проверка: `npm run test:a244l-valve-core`, `blender -b --python model/parts/validate_a244l_valve_body_geometry.py`.
+
+<img src="docs/a244l_valve_body_core-exploded.png" width="520" alt="Разборка гидроблока, пластин и аккумуляторов"> <img src="docs/a244l-vb-castings-group.png" width="520" alt="Полые геометрические каналы корпуса">
+<img src="docs/a244l_atf_strainer-exploded.png" width="520" alt="Фильтр ATF с отдельной сеткой"> <img src="docs/a244l_accumulators-exploded.png" width="520" alt="Пять гидроаккумуляторов">
