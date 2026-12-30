@@ -1,5 +1,66 @@
 // Stable part IDs are independent of step numbers and vehicle-specific assets.
 export const serviceParts = {
+  "context.oil.drain_seat": {
+    title: "Посадка сливной пробки",
+    file: "oil-drain-seat-context.glb",
+  },
+  "engine.oil.head_cover": {
+    title: "Клапанная крышка",
+    file: "oil-cylinder-head-cover.glb",
+  },
+  "engine.oil.head_cover_gasket": {
+    title: "Прокладка клапанной крышки",
+    file: "oil-cylinder-head-cover-gasket.glb",
+  },
+  "engine.oil.spark_tube_gasket": {
+    title: "Уплотнение свечной трубки",
+    file: "oil-spark-tube-gasket.glb",
+  },
+  "engine.oil.cover_cap_nut": {
+    title: "Колпачковая гайка",
+    file: "oil-cover-cap-nut.glb",
+  },
+  "engine.oil.cover_seal_washer": {
+    title: "Уплотнительная шайба крышки",
+    file: "oil-cover-seal-washer.glb",
+  },
+  "engine.oil.filter_union": {
+    title: "Штуцер масляного фильтра",
+    file: "oil-filter-union.glb",
+  },
+  "engine.oil.pressure_switch": {
+    title: "Датчик давления масла",
+    file: "oil-pressure-switch.glb",
+  },
+  "context.oil.filter_mount": {
+    title: "Посадка фильтра на блоке",
+    file: "oil-filter-mount-context.glb",
+  },
+  "context.oil.preparation": {
+    title: "Ровная площадка и упоры",
+    file: "oil-preparation-context.glb",
+  },
+  "context.oil.drain_tray": {
+    title: "Ёмкость для отработки",
+    file: "oil-drain-tray-context.glb",
+  },
+  "context.oil.drain_stream": {
+    title: "Условный слив",
+    file: "oil-drain-stream-context.glb",
+  },
+  "context.oil.funnel": {
+    title: "Воронка для масла",
+    file: "oil-funnel-context.glb",
+  },
+  "context.oil.pour_stream": {
+    title: "Условная заливка",
+    file: "oil-pour-context.glb",
+  },
+  "context.oil.warning": {
+    title: "Лампа давления (условно)",
+    file: "oil-warning-context.glb",
+  },
+
   "body.washer.reservoir": {
     title: "Бачок омывателя",
     file: "washer-reservoir.glb",
@@ -247,61 +308,214 @@ const wAdapter = "body.wiper.adapter",
 const wNut = "body.wiper.arm_nut",
   wCap = "body.wiper.arm_cap",
   wProtection = "context.wiper.protection";
-// All transform values use metres and radians. Local instructional arrangements,
-// not calibrated factory mounting locations, torque, displacement or oil level.
+// Local visual assemblies; shared dimensions are illustrative, not factory
+// service tolerances, vehicle-specific lifting points, torque or pressure data.
+const headCover = "engine.oil.head_cover";
+const headGasket = "engine.oil.head_cover_gasket";
+const tubeSeal = "engine.oil.spark_tube_gasket";
+const coverNut = "engine.oil.cover_cap_nut";
+const coverWash = "engine.oil.cover_seal_washer";
+const filterUnion = "engine.oil.filter_union";
+const pressureSwitch = "engine.oil.pressure_switch";
+const filterMount = "context.oil.filter_mount";
+const preparation = "context.oil.preparation";
+const drainTray = "context.oil.drain_tray";
+const drainStream = "context.oil.drain_stream";
+const funnel = "context.oil.funnel";
+const pourStream = "context.oil.pour_stream";
+const oilWarning = "context.oil.warning";
+const drainSeat = "context.oil.drain_seat";
+const oilPose = (x = 0, y = 0, z = 0, rx = 0, ry = 0, rz = 0) => ({
+  position: [x, y, z],
+  rotation: [rx, ry, rz],
+});
+const coverFasteners = [
+  [-0.134, -0.048],
+  [0.043, -0.048],
+  [0.173, -0.048],
+  [-0.125, 0.05],
+  [0.067, 0.05],
+  [0.113, 0.05],
+];
+const capClosed = oilPose(-0.174, 0.0745, -0.048);
+const sealClosed = oilPose(-0.174, 0.072, -0.048);
+const coverInst = {
+  [tubeSeal]: [-0.135, -0.047, 0.041, 0.129].map((x) => oilPose(x, 0.048, 0)),
+  [coverNut]: coverFasteners.map(([x, y]) => oilPose(x, 0.0536, -y)),
+  [coverWash]: coverFasteners.map(([x, y]) => oilPose(x, 0.0515, -y)),
+};
+const capOpenMotion = {
+  segments: [
+    { offset: [0, 0.025, 0], rotation: [0, -Math.PI * 2, 0], to: 0.6 },
+    { offset: [-0.066, 0.007, 0], from: 0.6 },
+  ],
+};
+const oilFilterPose = oilPose(0.1, 0.025, -0.001, -Math.PI / 2);
+const oilMounted = {
+  [drainSeat]: oilPose(-0.075, 0.025, 0, Math.PI / 2),
+  [plug]: oilPose(-0.075, 0.025, -0.0094, Math.PI / 2),
+  [washer]: oilPose(-0.075, 0.025, -0.0014, Math.PI / 2),
+  [filterMount]: oilPose(0.1, 0.025, 0, -Math.PI / 2),
+  [filterUnion]: oilPose(0.1, 0.025, 0, -Math.PI / 2),
+  [filter]: oilFilterPose,
+};
+const oilMountIds = [drainSeat, plug, washer, filterMount, filterUnion, filter];
 export const oilScenes = [
-  { mode: 0, title: "Подготовка автомобиля", info: "Общий вид автомобиля." },
   {
     mode: 5,
-    title: "Маслозаливная крышка",
-    ids: [cap, seal],
-    direction: [1.2, 1.0, 1.5],
-    transforms: { [seal]: { position: [0, -0.027, 0] } },
-    info: "Крышка и её отдельное уплотнение. Снимите крышку с горловины; её точное положение можно уточнить в заводском руководстве. В этой сцене уплотнение разнесено для осмотра, его не требуется снимать при каждой замене масла.",
+    ids: [preparation],
+    title: "Подготовка на ровной площадке",
+    direction: [0.8, 0.55, 1.5],
+    fitScale: 1.2,
+    info: "Условный участок колеса на ровной площадке с двумя упорами. Не схема подъёма или точек опоры. Включите P и стояночный тормоз, заглушите двигатель, дайте маслу и выпуску остыть. Проверьте вязкость, объём и моменты по руководству; не работайте под автомобилем на одном домкрате.",
   },
   {
     mode: 5,
-    title: "Слив масла из поддона",
-    ids: [pan, plug, washer],
-    direction: [1.15, -1.2, 1.3],
-    fitScale: 1.5,
-    localFocus: { part: pan, node: "drain_boss", padding: 0.014 },
+    title: "Открытие маслозаливной горловины",
+    ids: [headCover, headGasket, tubeSeal, coverWash, coverNut, cap, seal],
     transforms: {
-      [plug]: { position: [-0.12, -0.1396, -0.04] },
-      [washer]: { position: [-0.12, -0.1316, -0.04] },
+      [cap]: capClosed,
+      [seal]: sealClosed,
+      [headGasket]: oilPose(0, -0.002, 0),
     },
-    info: "Крупный план сливного отверстия в нижней части поддона. Ползунок показывает извлечение пробки и шайбы, после чего отверстие видно. Выберите «Поддон двигателя», чтобы осмотреть его целиком. Точная форма, положение и ход резьбы условные; перед ремонтом сверьте поддон и пробку с машиной.",
+    instances: coverInst,
+    direction: [-1.05, 0.8, 1.45],
+    fitScale: 1.28,
+    localFocus: {
+      part: headCover,
+      node: "open_filler_neck",
+      padding: 0.013,
+      exclude: [headGasket, tubeSeal, coverNut, coverWash],
+    },
+    info: "Отдельная клапанная крышка 11201-11030 по каталогу и фотографии EXZ10; полая горловина, прокладка, крепёж и четыре уплотнения свечных трубок. Очистите область и выверните маслозаливную крышку. Её прокладка остаётся с крышкой; клапанную крышку и свечные уплотнения при обычной замене масла не снимайте. Пользуйтесь ямой или подъёмником с фиксаторами; точные контуры и резьба условны.",
     motion: {
-      title: "Снятие пробки",
+      title: "Отвернуть и снять крышку",
+      labelStart: "Закрыта",
+      labelEnd: "Горловина открыта",
+      items: { [cap]: capOpenMotion, [seal]: capOpenMotion },
+    },
+  },
+  {
+    mode: 5,
+    title: "Слив масла в ёмкость",
+    ids: [pan, plug, washer, drainTray, drainStream],
+    direction: [1.25, -0.3, 1.5],
+    fitScale: 1.22,
+    localFocus: {
+      part: pan,
+      node: "drain_boss",
+      padding: 0.014,
+      exclude: [drainTray],
+    },
+    transforms: {
+      [plug]: oilPose(-0.12, -0.1396, -0.04),
+      [washer]: oilPose(-0.12, -0.1316, -0.04),
+      [drainTray]: oilPose(-0.12, -0.234, -0.04),
+      [drainStream]: oilPose(-0.12, -0.132, -0.04),
+    },
+    info: "Подставьте широкую ёмкость, ослабьте пробку, затем выверните рукой в перчатке и уберите в сторону. После открытия условно показана струя: это не объём, скорость или температура масла. Места и ход резьбы модели ориентировочные; держитесь в стороне от горячего масла.",
+    motion: {
+      title: "Снятие пробки и слив",
       labelStart: "Установлена",
-      labelEnd: "Снята",
+      labelEnd: "Слив открыт",
       items: {
-        [plug]: { offset: [0, -0.042, 0], rotation: [0, -Math.PI * 2, 0] },
-        [washer]: { offset: [0, -0.025, 0], from: 0.3 },
+        [plug]: {
+          segments: [
+            { offset: [0, -0.042, 0], rotation: [0, -Math.PI * 2, 0], to: 0.6 },
+            { offset: [0.047, 0, 0], from: 0.6, to: 0.78 },
+          ],
+        },
+        [washer]: {
+          segments: [
+            { offset: [0, -0.025, 0], from: 0.22, to: 0.6 },
+            { offset: [0.047, 0, 0], from: 0.6, to: 0.78 },
+          ],
+        },
+        [drainStream]: { visibleFrom: 0.78 },
       },
     },
   },
   {
     mode: 5,
-    title: "Пробка, шайба и фильтр",
-    ids: [plug, washer, filter],
-    direction: [1.3, -1.2, 2],
+    title: "Установка пробки и замена фильтра",
+    ids: oilMountIds,
+    direction: [1.2, 0.72, -1.45],
+    fitScale: 1.17,
     transforms: {
-      [plug]: { position: [-0.048, 0, 0] },
-      [washer]: { position: [-0.048, 0.039, 0] },
-      [filter]: { position: [0.033, 0, 0], rotation: [Math.PI / 2, 0, 0] },
+      ...oilMounted,
+      [plug]: oilPose(-0.075, 0.025, -0.0514, Math.PI / 2),
+      [washer]: oilPose(-0.075, 0.025, -0.0264, Math.PI / 2),
     },
-    info: "Осмотрите посадочную сторону фильтра и уплотнительную шайбу. Места крепления на двигателе ещё не сверены.",
+    info: "Один узел — местная посадка сливной пробки, второй — учебная посадка фильтра со сквозным штуцером 90404-19007. Установите новую шайбу и вверните пробку рукой; затяните по спецификации. Затем отверните старый фильтр, проверьте, что старая прокладка снята, смажьте резинку нового и установите по инструкции изготовителя. Модель повторно показывает однотипный фильтр; ориентация и посадочная поверхность блока условны.",
+    motion: {
+      title: "Пробка → фильтр снять → новый установить",
+      labelStart: "Пробка снята",
+      labelEnd: "Установлены",
+      items: {
+        [washer]: { offset: [0, 0, 0.025], to: 0.22 },
+        [plug]: {
+          offset: [0, 0, 0.042],
+          rotation: [0, Math.PI * 2, 0],
+          to: 0.24,
+        },
+        [filter]: {
+          segments: [
+            {
+              offset: [0, 0, -0.09],
+              rotation: [0, -Math.PI * 2, 0],
+              from: 0.24,
+              to: 0.49,
+            },
+            { offset: [0.043, 0, 0], from: 0.49, to: 0.57 },
+            { offset: [-0.043, 0, 0], from: 0.68, to: 0.76 },
+            {
+              offset: [0, 0, 0.09],
+              rotation: [0, Math.PI * 2, 0],
+              from: 0.76,
+            },
+          ],
+        },
+      },
+    },
+  },
+  {
+    mode: 5,
+    title: "Заливка через горловину",
+    ids: [headCover, cap, seal, funnel, pourStream],
+    direction: [-0.75, 0.55, 1.4],
+    fitScale: 1.2,
+    localFocus: { part: headCover, node: "open_filler_neck", padding: 0.012 },
+    transforms: {
+      [cap]: oilPose(-0.24, 0.1065, -0.048),
+      [seal]: oilPose(-0.24, 0.104, -0.048),
+      [funnel]: oilPose(-0.174, 0.105, -0.048),
+      [pourStream]: oilPose(-0.174, 0.105, -0.048),
+    },
+    info: "Учебная воронка в открытой горловине. Условный поток появляется только при заливке и не задаёт объём. На ровно стоящей машине залейте немного меньше указанного в руководстве объёма, выждите и уберите воронку перед проверкой уровня.",
+    motion: {
+      title: "Заливка и снятие воронки",
+      labelStart: "Открытая горловина",
+      labelEnd: "Воронка убрана",
+      items: {
+        [pourStream]: { visibleFrom: 0.05, visibleTo: 0.4 },
+        [funnel]: {
+          segments: [
+            { offset: [0, 0.061, 0], from: 0.4, to: 0.72 },
+            { offset: [-0.065, 0, 0], from: 0.72 },
+          ],
+        },
+      },
+    },
   },
   {
     mode: 5,
     title: "Проверка уровня щупом",
     ids: [gauge, guide],
     direction: [0.15, 0.05, 2],
-    fitScale: 1.35,
+    fitScale: 1.18,
     transforms: {
-      [gauge]: { rotation: [0, 0, -Math.PI / 4] },
-      [guide]: { rotation: [0, 0, -Math.PI / 4] },
+      [gauge]: oilPose(0, 0, 0, 0, 0, -Math.PI / 4),
+      [guide]: oilPose(0, 0, 0, 0, 0, -Math.PI / 4),
     },
     focus: {
       part: gauge,
@@ -309,29 +523,89 @@ export const oilScenes = [
       title: "Крупно: метки щупа",
       direction: [0.1, 0, 2],
     },
-    info: "Выньте щуп из направляющей, протрите, вставьте до упора и выньте повторно. Ползунок показывает извлечение и обратную установку; направляющая показана локальным прямым участком, метки и размеры условные. Для чтения уровня используйте метки настоящего щупа.",
+    info: "Выньте щуп, протрите его, вставьте до упора и снова выньте. Читайте уровень по фактическим меткам щупа, доливайте малыми порциями. При переливе удалите избыток до запуска. Затем вставьте щуп до упора. На ползунке два извлечения и обратная установка; отметки и локальная направляющая условные.",
     motion: {
-      title: "Извлечение щупа",
+      title: "Вынуть → вставить → прочитать → вернуть",
       labelStart: "Вставлен",
-      labelEnd: "Вынут",
+      labelEnd: "Возвращён",
       items: {
-        [gauge]: { offset: [0.39 / Math.sqrt(2), 0.39 / Math.sqrt(2), 0] },
+        [gauge]: {
+          segments: [
+            { offset: [0.39 / Math.sqrt(2), 0.39 / Math.sqrt(2), 0], to: 0.22 },
+            {
+              offset: [-0.39 / Math.sqrt(2), -0.39 / Math.sqrt(2), 0],
+              from: 0.31,
+              to: 0.46,
+            },
+            {
+              offset: [0.39 / Math.sqrt(2), 0.39 / Math.sqrt(2), 0],
+              from: 0.46,
+              to: 0.68,
+            },
+            {
+              offset: [-0.39 / Math.sqrt(2), -0.39 / Math.sqrt(2), 0],
+              from: 0.8,
+            },
+          ],
+        },
       },
     },
   },
   {
     mode: 5,
-    title: "Проверка деталей",
-    ids: [plug, washer, filter],
-    direction: [1.2, -0.6, 2],
+    title: "Закрытие маслозаливной крышки",
+    ids: [headCover, cap, seal],
+    direction: [-1.05, 0.8, 1.45],
+    fitScale: 1.28,
+    localFocus: { part: headCover, node: "open_filler_neck", padding: 0.013 },
     transforms: {
-      [plug]: { position: [-0.048, 0, 0] },
-      [washer]: { position: [-0.048, 0.039, 0] },
-      [filter]: { position: [0.033, 0, 0], rotation: [Math.PI / 2, 0, 0] },
+      [cap]: oilPose(-0.24, 0.1065, -0.048),
+      [seal]: oilPose(-0.24, 0.104, -0.048),
     },
-    info: "Осмотрите поверхности уплотнения. Модель не определяет момент затяжки или расположение утечки. Дополнительно повторите проверку уровня на предыдущем шаге.",
+    info: "После проверки уровня уберите воронку, установите крышку с её уплотнением без перекоса, затяните как предписано изготовителем. Визуальный ход резьбы не задаёт число оборотов или момент затяжки.",
+    motion: {
+      title: "Установить крышку",
+      labelStart: "Открыта",
+      labelEnd: "Закрыта",
+      items: {
+        [cap]: {
+          segments: [
+            { offset: [0.066, -0.007, 0], to: 0.42 },
+            {
+              offset: [0, -0.025, 0],
+              rotation: [0, Math.PI * 2, 0],
+              from: 0.42,
+            },
+          ],
+        },
+        [seal]: {
+          segments: [
+            { offset: [0.066, -0.007, 0], to: 0.42 },
+            {
+              offset: [0, -0.025, 0],
+              rotation: [0, Math.PI * 2, 0],
+              from: 0.42,
+            },
+          ],
+        },
+      },
+    },
+  },
+  {
+    mode: 5,
+    title: "Проверка пробки, фильтра и лампы давления",
+    ids: [...oilMountIds, pressureSwitch, oilWarning],
+    direction: [1.05, 0.55, -1.5],
+    fitScale: 1.17,
+    transforms: {
+      ...oilMounted,
+      [pressureSwitch]: oilPose(0.05, -0.045, 0, -Math.PI / 2),
+      [oilWarning]: oilPose(-0.065, -0.055, -0.015, -Math.PI / 2),
+    },
+    info: "Осмотрите фактические стыки пробки и фильтра на течь. Датчик давления и красный символ показаны отдельно, условно; модель не измеряет давление и не воспроизводит приборную панель. На открытом воздухе запустите мотор только после правильной заправки; немедленно заглушите, если лампа не гаснет сразу или появилась течь. После остановки повторите проверку уровня.",
   },
 ];
+
 // The case layout is reconstructed locally from the catalogue illustration.
 // The clips are repeated instances of one independent asset, not duplicate files.
 const airIds = [airCase, airCap, airFilter, airClip];

@@ -45,6 +45,15 @@ const parts = {
 const main = $("main"),
   dialog = $("dialog");
 const saved = new Set(JSON.parse(localStorage.favs || "[]"));
+// Oil guide grew from six to eight steps: keep old inspection/completion
+// progress on the corresponding new step, without changing other guides.
+if (localStorage.getItem("oil-guide-revision") !== "2") {
+  const previous = Number(localStorage.getItem("oil"));
+  if (previous === 5 || previous === 6)
+    localStorage.setItem("oil", String(previous + 2));
+  localStorage.setItem("oil-guide-revision", "2");
+}
+
 let category = "Все",
   query = "",
   dispose,

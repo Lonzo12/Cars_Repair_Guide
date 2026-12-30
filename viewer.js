@@ -126,6 +126,10 @@ export function viewer(host, id) {
       if (!base) continue;
       const action =
         motion?.items[part.name] || motion?.items[part.userData.partId];
+      part.visible =
+        !action ||
+        (progress >= (action.visibleFrom ?? 0) &&
+          progress <= (action.visibleTo ?? 1));
       part.position.fromArray(base.position);
       part.rotation.fromArray([...base.rotation, "XYZ"]);
       // Successive local offsets allow a collar to clear its post vertically
@@ -177,7 +181,16 @@ export function viewer(host, id) {
     const box = stageBounds();
     // Fit the complete motion range once; neither end of the teaching action clips.
     if (single === "all" && stepSpec?.motion && stage.children.length) {
-      for (const progress of [0, 0.25, 0.5, 0.75, 1]) {
+      // Include every segment boundary as well as quarter points: short
+      // remove/reinsert phases can reach their furthest travel between samples.
+      const times = new Set([0, 0.25, 0.5, 0.75, 1]);
+      for (const action of Object.values(stepSpec.motion.items || {})) {
+        for (const segment of action.segments || [action]) {
+          times.add(segment.from ?? 0);
+          times.add(segment.to ?? 1);
+        }
+      }
+      for (const progress of times) {
         applyStageMotion(progress);
         box.union(stageBounds());
       }

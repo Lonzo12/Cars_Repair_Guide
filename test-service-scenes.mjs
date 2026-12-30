@@ -136,87 +136,96 @@ try {
   const wiperOnly = process.env.WIPER_ONLY === "1";
   const lampOnly = process.env.LAMP_ONLY === "1";
   const washerOnly = process.env.WASHER_ONLY === "1";
+  const oilOnly = process.env.OIL_ONLY === "1";
+  if (oilOnly) {
+    const legacy = await browser.newPage({
+      viewport: { width: 390, height: 844 },
+    });
+    await legacy.addInitScript(() => {
+      if (!localStorage.getItem("oil-guide-revision"))
+        localStorage.setItem("oil", "5");
+    });
+    await legacy.goto("http://127.0.0.1:4173/#oil");
+    await legacy.waitForSelector(
+      '#step h2:text("Проверьте давление и герметичность")',
+    );
+    assert.equal(await legacy.evaluate(() => localStorage.getItem("oil")), "7");
+    await legacy.close();
+  }
+
   await page.goto(
     `http://127.0.0.1:4173/#${washerOnly ? "washer" : lampOnly ? "lamp" : wiperOnly ? "wiper" : batteryOnly ? "battery" : "oil"}`,
   );
   if (!batteryOnly && !wiperOnly && !lampOnly && !washerOnly) {
-    await page.waitForSelector(".modes button:last-child");
+    const readyOil = async (ids) =>
+      page.waitForSelector(
+        `.scene[data-stage-state="ready"][data-stage-parts="${ids.join(",")}"]`,
+      );
+    const shotOil = async (name) => {
+      if (process.env.DOCS === "1")
+        await page
+          .locator(".viewer")
+          .screenshot({ path: `docs/parts-stage-${name}.png` });
+    };
+    const slideOil = async (v) => {
+      await page.locator("#stage-progress").fill(String(v));
+      await page.waitForSelector(`.scene[data-stage-motion="${v / 100}"]`);
+      return page.locator(".scene canvas").screenshot();
+    };
+    const chooseOil = async (id) => {
+      await page.locator(`[data-part="${id}"]`).click();
+      await readyOil([id]);
+    };
+    await readyOil(oilScenes[0].ids);
     assert.equal(
       await page.locator("#step h2").textContent(),
       guides.find((g) => g[0] === "oil")[6][0][0],
     );
+    await shotOil("oil-preparation");
     await page.locator("#next").click();
-    await page.waitForSelector('.scene[data-stage-state="ready"]');
-    assert.equal(
-      await page.locator(".scene").getAttribute("data-stage-parts"),
-      "engine.oil.filler_cap,engine.oil.filler_gasket",
-    );
-    await page.locator('[data-part="engine.oil.filler_cap"]').click();
-    await page.waitForSelector(
-      '.scene[data-stage-state="ready"][data-stage-parts="engine.oil.filler_cap"]',
-    );
-    if (process.env.DOCS === "1")
-      await page
-        .locator(".viewer")
-        .screenshot({ path: "docs/parts-stage-cap.png" });
-    await page.locator('[data-part="engine.oil.filler_gasket"]').click();
-    await page.waitForSelector(
-      '.scene[data-stage-state="ready"][data-stage-parts="engine.oil.filler_gasket"]',
-    );
+    await readyOil(oilScenes[1].ids);
+    const capClosed = await page.locator(".scene canvas").screenshot();
+    assert(!capClosed.equals(await slideOil(100)));
+    await shotOil("oil-cap-open");
+    await chooseOil("engine.oil.head_cover");
+    await shotOil("oil-head-cover");
+    for (const id of [
+      "engine.oil.head_cover_gasket",
+      "engine.oil.spark_tube_gasket",
+      "engine.oil.cover_seal_washer",
+      "engine.oil.cover_cap_nut",
+    ])
+      await chooseOil(id);
+    await chooseOil("engine.oil.filler_cap");
+    await shotOil("cap");
+    await chooseOil("engine.oil.filler_gasket");
     await page.locator("#next").click();
-    await page.waitForSelector('.scene[data-stage-state="ready"]');
-    assert.equal(
-      await page.locator(".scene").getAttribute("data-stage-parts"),
-      "engine.oil.pan,engine.oil.drain_plug,engine.oil.drain_washer",
-    );
+    await readyOil(oilScenes[2].ids);
     await page.waitForSelector('.scene[data-stage-focus="drain_boss"]');
     const drainStart = await page.locator(".scene canvas").screenshot();
-    await page.locator("#stage-progress").fill("100");
-    await page.waitForSelector('.scene[data-stage-motion="1"]');
-    assert(
-      !drainStart.equals(await page.locator(".scene canvas").screenshot()),
-    );
-    if (process.env.DOCS === "1")
-      await page
-        .locator(".viewer")
-        .screenshot({ path: "docs/parts-stage-drain.png" });
-    await page.locator('[data-part="engine.oil.pan"]').click();
-    await page.waitForSelector(
-      '.scene[data-stage-state="ready"][data-stage-parts="engine.oil.pan"]',
-    );
+    assert(!drainStart.equals(await slideOil(100)));
+    await shotOil("drain");
+    await chooseOil("engine.oil.pan");
     assert.equal(
       await page.locator(".scene").getAttribute("data-stage-focus"),
       null,
     );
-    if (process.env.DOCS === "1")
-      await page
-        .locator(".viewer")
-        .screenshot({ path: "docs/parts-stage-pan.png" });
-    await page.locator('[data-part="engine.oil.drain_washer"]').click();
-    await page.waitForSelector(
-      '.scene[data-stage-state="ready"][data-stage-parts="engine.oil.drain_washer"]',
-    );
+    await shotOil("pan");
+    await chooseOil("engine.oil.drain_washer");
     const one = await page.locator(".scene canvas").screenshot();
-    await page.locator('[data-part="engine.oil.drain_plug"]').click();
-    await page.waitForSelector(
-      '.scene[data-stage-state="ready"][data-stage-parts="engine.oil.drain_plug"]',
-    );
+    await chooseOil("engine.oil.drain_plug");
     assert(!one.equals(await page.locator(".scene canvas").screenshot()));
     await page.locator("#next").click();
-    await page.waitForSelector('.scene[data-stage-state="ready"]');
-    assert(
-      (await page.locator(".scene").getAttribute("data-stage-parts")).includes(
-        "engine.oil.filter",
-      ),
-    );
-    await page.locator('[data-part="engine.oil.filter"]').click();
-    await page.waitForSelector(
-      '.scene[data-stage-state="ready"][data-stage-parts="engine.oil.filter"]',
-    );
-    if (process.env.DOCS === "1")
-      await page
-        .locator(".viewer")
-        .screenshot({ path: "docs/parts-stage-filter.png" });
+    await readyOil(oilScenes[3].ids);
+    const step4Start = await page.locator(".scene canvas").screenshot();
+    assert(!step4Start.equals(await slideOil(24)));
+    const off = await slideOil(57);
+    await shotOil("oil-filter-off");
+    assert(!off.equals(await slideOil(100)));
+    await shotOil("oil-filter-on");
+    await chooseOil("engine.oil.filter_union");
+    await chooseOil("engine.oil.filter");
+    await shotOil("filter");
     await page.evaluate(async () => {
       await navigator.serviceWorker.ready;
     });
@@ -225,16 +234,11 @@ try {
     );
     await page.context().setOffline(true);
     await page.reload();
-    await page.waitForSelector('.scene[data-stage-state="ready"]');
-    assert(
-      (await page.locator(".scene").getAttribute("data-stage-parts")).includes(
-        "engine.oil.filter",
-      ),
-    );
+    await readyOil(oilScenes[3].ids);
     await page.locator(".modes button:last-child").click();
     assert.equal(await page.locator(".modes .active").textContent(), "Деталь");
     await page.locator("#step-visual .stage-open").click();
-    await page.waitForSelector('.scene[data-stage-state="ready"]');
+    await readyOil(oilScenes[3].ids);
     for (const width of [320, 390, 768, 1280]) {
       await page.setViewportSize({ width, height: 900 });
       assert(
@@ -245,163 +249,165 @@ try {
     }
     await page.setViewportSize({ width: 390, height: 844 });
     await page.locator("#next").click();
-    await page.waitForSelector(
-      '.scene[data-stage-state="ready"][data-stage-parts="engine.oil.level_gauge,engine.oil.level_guide"]',
-    );
-    const dipstickStart = await page.locator(".scene canvas").screenshot();
-    await page.locator(".stage-play").click();
-    await page.waitForSelector(
-      '.scene[data-stage-state="ready"][data-stage-motion="1"]',
-    );
-    assert(
-      !dipstickStart.equals(await page.locator(".scene canvas").screenshot()),
-    );
-    if (process.env.DOCS === "1")
-      await page
-        .locator(".viewer")
-        .screenshot({ path: "docs/parts-stage-dipstick.png" });
-    await page.locator("#stage-progress").fill("0");
-    await page.waitForSelector('.scene[data-stage-motion="0"]');
-    await page.locator('[data-part="engine.oil.level_guide"]').click();
-    await page.waitForSelector(
-      '.scene[data-stage-state="ready"][data-stage-parts="engine.oil.level_guide"]',
-    );
+    await readyOil(oilScenes[4].ids);
+    const fillStart = await slideOil(0);
+    assert(!fillStart.equals(await slideOil(25)));
+    await shotOil("oil-pour");
+    const fillEnd = await slideOil(100);
+    assert(!fillStart.equals(fillEnd));
+    await page.locator("#next").click();
+    await readyOil(oilScenes[5].ids);
+    const dipStart = await slideOil(0);
+    const firstOut = await slideOil(22);
+    assert(!dipStart.equals(firstOut));
+    const back = await slideOil(46);
+    assert(!firstOut.equals(back));
+    const secondOut = await slideOil(70);
+    assert(!back.equals(secondOut));
+    await shotOil("dipstick");
+    await slideOil(100);
+    await chooseOil("engine.oil.level_guide");
     assert(await page.locator(".stage-motion").isHidden());
-    await page.locator('[data-part="engine.oil.level_gauge"]').click();
-    await page.waitForSelector(
-      '.scene[data-stage-state="ready"][data-stage-parts="engine.oil.level_gauge"]',
-    );
+    await chooseOil("engine.oil.level_gauge");
     await page.locator(".stage-focus").click();
     await page.waitForSelector(
       '.scene[data-stage-state="ready"][data-stage-focus="illustrative_level_mark"]',
     );
-    if (process.env.DOCS === "1")
-      await page
-        .locator(".viewer")
-        .screenshot({ path: "docs/parts-stage-marks.png" });
+    await shotOil("marks");
     await page.locator("#next").click();
-    await page.waitForSelector('.scene[data-stage-state="ready"]');
+    await readyOil(oilScenes[6].ids);
+    const capBefore = await page.locator(".scene canvas").screenshot();
+    assert(!capBefore.equals(await slideOil(100)));
+    await shotOil("oil-cap-closed");
+    await page.locator("#next").click();
+    await readyOil(oilScenes[7].ids);
+    await shotOil("oil-inspection");
+    await chooseOil("engine.oil.pressure_switch");
     await page.locator("#next").click();
     assert.equal(
       await page.locator("#step h2").textContent(),
       "Работа завершена",
     );
-    // The air-cleaner assets must already be available from the same offline PWA.
-    await page.evaluate(() => {
-      location.hash = "filter";
-    });
-    const airParts = airScenes[1].ids.join(","),
-      fullAirParts = airScenes[0].ids.join(",");
-    await page.waitForSelector(
-      `.scene[data-stage-state="ready"][data-stage-parts="${fullAirParts}"]`,
-    );
-    assert.equal(
-      await page.locator(".scene").getAttribute("data-stage-instances"),
-      "10",
-    );
-    if (process.env.DOCS === "1")
-      await page
-        .locator(".viewer")
-        .screenshot({ path: "docs/parts-stage-intake.png" });
-    for (const key of [
-      "engine.air.hose",
-      "engine.air.hose_clamp",
-      "engine.air.inlet",
-      "engine.air.resonator",
-    ]) {
-      await page.locator(`[data-part="${key}"]`).click();
+    if (!oilOnly) {
+      // The air-cleaner assets must already be available from the same offline PWA.
+      await page.evaluate(() => {
+        location.hash = "filter";
+      });
+      const airParts = airScenes[1].ids.join(","),
+        fullAirParts = airScenes[0].ids.join(",");
       await page.waitForSelector(
-        `.scene[data-stage-state="ready"][data-stage-parts="${key}"]`,
+        `.scene[data-stage-state="ready"][data-stage-parts="${fullAirParts}"]`,
       );
       assert.equal(
         await page.locator(".scene").getAttribute("data-stage-instances"),
-        "1",
+        "10",
       );
-    }
-    await page.locator("#next").click();
-    await page.waitForSelector(
-      `.scene[data-stage-state="ready"][data-stage-parts="${airParts}"]`,
-    );
-    if (process.env.DOCS === "1")
-      await page
-        .locator(".viewer")
-        .screenshot({ path: "docs/parts-stage-air-closed.png" });
-    const closed = await page.locator(".scene canvas").screenshot();
-    await page.locator("#stage-progress").fill("35");
-    await page.waitForSelector('.scene[data-stage-motion="0.35"]');
-    const unclipped = await page.locator(".scene canvas").screenshot();
-    assert(!closed.equals(unclipped));
-    await page.locator("#stage-progress").fill("100");
-    await page.waitForSelector('.scene[data-stage-motion="1"]');
-    assert(!unclipped.equals(await page.locator(".scene canvas").screenshot()));
-    if (process.env.DOCS === "1")
-      await page
-        .locator(".viewer")
-        .screenshot({ path: "docs/parts-stage-air-open.png" });
-    await page.locator("#next").click();
-    await page.waitForSelector(
-      `.scene[data-stage-state="ready"][data-stage-parts="${airParts}"]`,
-    );
-    const beforeLift = await page.locator(".scene canvas").screenshot();
-    await page.locator(".stage-play").click();
-    await page.waitForSelector(
-      '.scene[data-stage-state="ready"][data-stage-motion="1"]',
-    );
-    assert(
-      !beforeLift.equals(await page.locator(".scene canvas").screenshot()),
-    );
-    if (process.env.DOCS === "1")
-      await page
-        .locator(".viewer")
-        .screenshot({ path: "docs/parts-stage-air-remove.png" });
-    for (const key of [
-      "engine.air.clip",
-      "engine.air.cap",
-      "engine.air.case",
-      "engine.air.filter",
-    ]) {
-      await page.locator(`[data-part="${key}"]`).click();
+      if (process.env.DOCS === "1")
+        await page
+          .locator(".viewer")
+          .screenshot({ path: "docs/parts-stage-intake.png" });
+      for (const key of [
+        "engine.air.hose",
+        "engine.air.hose_clamp",
+        "engine.air.inlet",
+        "engine.air.resonator",
+      ]) {
+        await page.locator(`[data-part="${key}"]`).click();
+        await page.waitForSelector(
+          `.scene[data-stage-state="ready"][data-stage-parts="${key}"]`,
+        );
+        assert.equal(
+          await page.locator(".scene").getAttribute("data-stage-instances"),
+          "1",
+        );
+      }
+      await page.locator("#next").click();
       await page.waitForSelector(
-        `.scene[data-stage-state="ready"][data-stage-parts="${key}"]`,
+        `.scene[data-stage-state="ready"][data-stage-parts="${airParts}"]`,
       );
-      assert.equal(
-        await page.locator(".scene").getAttribute("data-stage-instances"),
-        "1",
-      );
-    }
-    if (process.env.DOCS === "1")
-      await page
-        .locator(".viewer")
-        .screenshot({ path: "docs/parts-stage-air-filter.png" });
-    await page.locator("#next").click();
-    await page.waitForSelector(
-      `.scene[data-stage-state="ready"][data-stage-parts="${airParts}"]`,
-    );
-    await page.locator("#stage-progress").fill("40");
-    await page.waitForSelector('.scene[data-stage-motion="0.4"]');
-    await page.locator("#stage-progress").fill("100");
-    await page.waitForSelector('.scene[data-stage-motion="1"]');
-    await page.locator("#next").click();
-    await page.waitForSelector(
-      `.scene[data-stage-state="ready"][data-stage-parts="${fullAirParts}"]`,
-    );
-    await page.reload();
-    await page.waitForSelector(
-      `.scene[data-stage-state="ready"][data-stage-parts="${fullAirParts}"]`,
-    );
-    for (const width of [320, 390, 768, 1280]) {
-      await page.setViewportSize({ width, height: 900 });
+      if (process.env.DOCS === "1")
+        await page
+          .locator(".viewer")
+          .screenshot({ path: "docs/parts-stage-air-closed.png" });
+      const closed = await page.locator(".scene canvas").screenshot();
+      await page.locator("#stage-progress").fill("35");
+      await page.waitForSelector('.scene[data-stage-motion="0.35"]');
+      const unclipped = await page.locator(".scene canvas").screenshot();
+      assert(!closed.equals(unclipped));
+      await page.locator("#stage-progress").fill("100");
+      await page.waitForSelector('.scene[data-stage-motion="1"]');
       assert(
-        await page.evaluate(
-          () => document.documentElement.scrollWidth <= innerWidth,
-        ),
+        !unclipped.equals(await page.locator(".scene canvas").screenshot()),
+      );
+      if (process.env.DOCS === "1")
+        await page
+          .locator(".viewer")
+          .screenshot({ path: "docs/parts-stage-air-open.png" });
+      await page.locator("#next").click();
+      await page.waitForSelector(
+        `.scene[data-stage-state="ready"][data-stage-parts="${airParts}"]`,
+      );
+      const beforeLift = await page.locator(".scene canvas").screenshot();
+      await page.locator(".stage-play").click();
+      await page.waitForSelector(
+        '.scene[data-stage-state="ready"][data-stage-motion="1"]',
+      );
+      assert(
+        !beforeLift.equals(await page.locator(".scene canvas").screenshot()),
+      );
+      if (process.env.DOCS === "1")
+        await page
+          .locator(".viewer")
+          .screenshot({ path: "docs/parts-stage-air-remove.png" });
+      for (const key of [
+        "engine.air.clip",
+        "engine.air.cap",
+        "engine.air.case",
+        "engine.air.filter",
+      ]) {
+        await page.locator(`[data-part="${key}"]`).click();
+        await page.waitForSelector(
+          `.scene[data-stage-state="ready"][data-stage-parts="${key}"]`,
+        );
+        assert.equal(
+          await page.locator(".scene").getAttribute("data-stage-instances"),
+          "1",
+        );
+      }
+      if (process.env.DOCS === "1")
+        await page
+          .locator(".viewer")
+          .screenshot({ path: "docs/parts-stage-air-filter.png" });
+      await page.locator("#next").click();
+      await page.waitForSelector(
+        `.scene[data-stage-state="ready"][data-stage-parts="${airParts}"]`,
+      );
+      await page.locator("#stage-progress").fill("40");
+      await page.waitForSelector('.scene[data-stage-motion="0.4"]');
+      await page.locator("#stage-progress").fill("100");
+      await page.waitForSelector('.scene[data-stage-motion="1"]');
+      await page.locator("#next").click();
+      await page.waitForSelector(
+        `.scene[data-stage-state="ready"][data-stage-parts="${fullAirParts}"]`,
+      );
+      await page.reload();
+      await page.waitForSelector(
+        `.scene[data-stage-state="ready"][data-stage-parts="${fullAirParts}"]`,
+      );
+      for (const width of [320, 390, 768, 1280]) {
+        await page.setViewportSize({ width, height: 900 });
+        assert(
+          await page.evaluate(
+            () => document.documentElement.scrollWidth <= innerWidth,
+          ),
+        );
+      }
+      await page.locator("#next").click();
+      assert.equal(
+        await page.locator("#step h2").textContent(),
+        "Работа завершена",
       );
     }
-    await page.locator("#next").click();
-    assert.equal(
-      await page.locator("#step h2").textContent(),
-      "Работа завершена",
-    );
   } else {
     await page.waitForSelector('.scene[data-stage-state="ready"]');
     await page.evaluate(async () => {
@@ -413,7 +419,7 @@ try {
     await page.context().setOffline(true);
     await page.reload();
   }
-  if (!wiperOnly && !lampOnly && !washerOnly) {
+  if (!wiperOnly && !lampOnly && !washerOnly && !oilOnly) {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.evaluate(() => {
       location.hash = "battery";
@@ -515,7 +521,7 @@ try {
       "Работа завершена",
     );
   }
-  if (!batteryOnly && !lampOnly && !washerOnly) {
+  if (!batteryOnly && !lampOnly && !washerOnly && !oilOnly) {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.evaluate(() => {
       location.hash = "wiper";
@@ -593,7 +599,7 @@ try {
       "Работа завершена",
     );
   }
-  if (!batteryOnly && !wiperOnly && !washerOnly) {
+  if (!batteryOnly && !wiperOnly && !washerOnly && !oilOnly) {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.evaluate(() => {
       location.hash = "lamp";
@@ -669,7 +675,7 @@ try {
       "Работа завершена",
     );
   }
-  if (!batteryOnly && !wiperOnly && !lampOnly) {
+  if (!batteryOnly && !wiperOnly && !lampOnly && !oilOnly) {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.evaluate(() => {
       location.hash = "washer";
@@ -752,7 +758,7 @@ try {
   }
   assert.deepEqual(errors, []);
   console.log(
-    `${washerOnly ? "Washer" : lampOnly ? "Headlamp" : wiperOnly ? "Wiper" : batteryOnly ? "Battery" : "Oil, air, battery, wiper, headlamp and washer"} scenes, phased actions, repeated hardware, individual GLBs, offline navigation and four viewports OK`,
+    `${oilOnly ? "Oil" : washerOnly ? "Washer" : lampOnly ? "Headlamp" : wiperOnly ? "Wiper" : batteryOnly ? "Battery" : "Oil, air, battery, wiper, headlamp and washer"} scenes, phased actions, repeated hardware, individual GLBs, offline navigation and four viewports OK`,
   );
 } finally {
   await browser.close();
