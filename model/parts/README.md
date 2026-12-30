@@ -1,0 +1,18 @@
+# Toyota Raum 2000 — отдельные детали (партия 1)
+АвтоГид / Cars_Repair_Guide. Три независимых оригинальных GLB, созданных параметрически в Blender. Можно вращать каждую деталь отдельно и использовать её как объект в 3D-сцене конкретного этапа. В parts.json сохранены стабильные идентификаторы, источники и единицы измерения. Материалы PBR встроены в GLB, внешних текстур не требуется.
+
+| Деталь | Основа | Размеры по каталогу |
+|---|---|---|
+| Масляный фильтр | MANN-FILTER W 68/3, аналог 90915-10003 | Ø66 × 75 мм; уплотнение Ø55/62 мм |
+| Сливная пробка | MASUMA M-49, магнитный аналог | M12×1,25; ключ 14 мм; длина 30,2 мм |
+| Уплотнительная шайба | аналог 90430-12031 | Ø12,2/21 × 1,4 мм |
+
+Общий год/двигатель подтверждены предыдущим чатом, GF-EXZ10 пока принято как базовая версия. **Это не заводские CAD-модели.** Номинальные размеры взяты из каталогов производителей аналогов; число отверстий фильтра, форма внутренней части, пропорции отдельных элементов и фактическое исполнение на конкретном автомобиле требуют сверки. Не использовать GLB для изготовления деталей, расчёта зазоров, подбора по резьбе или регулировок при ремонте. Не считать изображения подтверждением допуска к подбору/установке, сверить номер кузова и руководство. В проекте пока ничего не изменено: последняя сборка находится в отдельном чате Codex.
+
+## Подключение
+В дальнейшем каждая модель должна входить в реестр по стабильному ID, с локальной сценой детали и отдельной трансформацией для расположения на машине. Этап инструкции должен ссылаться на ID детали, точный подузел, ракурс и действие. parts.json содержит три подготовленных учебных сцены без непроверенных значений момента затяжки или выдуманных координат крепления. Сохранить старые инструкции до сверки и миграции.
+
+В Blender: открыть любой GLB через File → Import → glTF 2.0. Исходный файл oil-service-parts.blend содержит три именованные иерархии деталей. build_parts.py заново генерирует файлы, используя Blender 4.x.
+
+## English
+First standalone asset batch for the Toyota Raum 2000 / 5E-FE repair guide: a manufacturer-catalogue equivalent spin-on oil filter, magnetic drain plug and separate washer. All meshes are original procedural geometry, with PBR materials and real-world metre units. Fitment, exact factory shape and mounting transforms are unverified; use for visual education only, not as engineering drawings or repair specifications. The current app was not modified. See parts.json for dimensions, primary manufacturer references, stable IDs and candidate scene mapping. Open/import GLB files in a glTF viewer or Blender. Source: build_parts.py.

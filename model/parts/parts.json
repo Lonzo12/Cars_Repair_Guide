@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "vehicle": {
+    "make": "Toyota",
+    "model": "Raum",
+    "year": 2000,
+    "chassis": "GF-EXZ10 (assumed; confirm EXZ10/EXZ15 from chassis number)",
+    "engine": "5E-FE"
+  },
+  "units": "metres (glTF 2.0)",
+  "status": "visual-reference-only; exact vehicle fit, OEM geometry and repair settings not verified",
+  "parts": [
+    {
+      "id": "engine.oil.filter",
+      "nameRu": "Масляный фильтр",
+      "nameEn": "Spin-on engine oil filter",
+      "asset": "public/parts/raum-5efe/oil-filter-w68-3.glb",
+      "variant": "MANN-FILTER W 68/3 equivalent, not Toyota factory CAD",
+      "oemReference": "90915-10003",
+      "dimensionsMm": {
+        "diameter": 66,
+        "height": 75,
+        "gasketInnerDiameter": 55,
+        "gasketOuterDiameter": 62
+      },
+      "thread": "3/4-16 UNF",
+      "origin": "mounting face; axis is +Y in glTF",
+      "sources": [
+        "https://www.mann-filter.com/en/catalog/search-results/product.html/w68/3_mann-filter.html",
+        "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/w68/3_mann-filter.html"
+      ],
+      "geometryCertainty": "manufacturer catalogue dimensions and interpreted external form; port count and internal valve details illustrative"
+    },
+    {
+      "id": "engine.oil.drain_plug",
+      "nameRu": "Сливная пробка моторного масла",
+      "nameEn": "Engine oil drain plug",
+      "asset": "public/parts/raum-5efe/drain-plug-m49.glb",
+      "variant": "MASUMA M-49 magnetic equivalent, not confirmed factory part",
+      "dimensionsMm": {
+        "wrench": 14,
+        "length": 30.2,
+        "threadDiameter": 12,
+        "threadPitch": 1.25
+      },
+      "origin": "outer head face; axis is +Y in glTF",
+      "sources": [
+        "https://masuma.parts/product/oil-drain-plug-masuma-with-magnet-m12x1-25-m-49-30741/",
+        "https://masuma.parts/find-car-parts/toyota-raum-exz10-1598/engine-oil-drain-plug-5/"
+      ],
+      "geometryCertainty": "manufacturer nominal dimensions; head/flange/magnet proportions approximate"
+    },
+    {
+      "id": "engine.oil.drain_washer",
+      "nameRu": "Уплотнительная шайба сливной пробки",
+      "nameEn": "Drain plug sealing washer",
+      "asset": "public/parts/raum-5efe/drain-washer.glb",
+      "variant": "MASUMA equivalent",
+      "oemReference": "90430-12031",
+      "dimensionsMm": {
+        "innerDiameter": 12.2,
+        "outerDiameter": 21,
+        "thickness": 1.4
+      },
+      "origin": "flat face; axis is +Y in glTF",
+      "sources": [
+        "https://masuma.parts/oem/9043012031-oil-drain-plug-washers-toyota/",
+        "https://masuma.parts/find-car-parts/toyota-raum-15l-5e-fe-exz10-1598/engine-oil-drain-plug-washer-115/"
+      ],
+      "geometryCertainty": "manufacturer nominal dimensions; surface and edge finish interpreted"
+    }
+  ],
+  "integration": {
+    "note": "Stable identifiers reused across vehicle scenes and repair-stage scenes. Do not place assets on engine until physical mounting positions are verified. Each stage should reference named scene parts rather than an unrelated generic spinning model.",
+    "candidateScenes": [
+      {
+        "id": "oil.filter.inspect",
+        "focus": [
+          "engine.oil.filter"
+        ],
+        "intent": "Identify spin-on filter; show mounting face and gasket"
+      },
+      {
+        "id": "oil.drain.inspect",
+        "focus": [
+          "engine.oil.drain_plug",
+          "engine.oil.drain_washer"
+        ],
+        "intent": "Show removable plug and separate sealing washer; display exploded relationship"
+      },
+      {
+        "id": "oil.filter.gasket",
+        "focus": [
+          "engine.oil.filter"
+        ],
+        "focusNode": "oil_filter.gasket",
+        "intent": "Inspect gasket on filter base"
+      }
+    ],
+    "missing": "Oil pan, filler cap, dipstick, and exact factory mounting transforms still need verification. First guide uses independent scenes where assets are ready."
+  }
+}
