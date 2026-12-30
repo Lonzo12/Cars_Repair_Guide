@@ -447,35 +447,50 @@ function detailPage(main, vehicle, part) {
 function assemblyPage(main, vehicle, assembly) {
   const instances = assemblyInstances(assembly);
   const unique = new Set(instances.map((i) => i.partId));
+  const progressive = Array.isArray(assembly.initialVisible);
+  const groupsById = new Map(assembly.groups.map((g) => [g.id, g]));
+  const sectionInstances = (section) =>
+    section.groupIds.flatMap((id) => groupsById.get(id).instances);
+  const renderGroup = (g, open = false) =>
+    `<details class="assembly-group" ${open ? "open" : ""}><summary><input type="checkbox" data-group-check="${esc(g.id)}" aria-label="Показать детали узла ${esc(g.title)}" checked disabled><span class="assembly-group-title">${esc(g.title)}</span><span class="assembly-group-actions"><small>${g.instances.length}</small><button type="button" data-isolate-group="${esc(g.id)}" aria-label="Изолировать узел ${esc(g.title)}" aria-pressed="false" disabled>Только узел</button></span></summary><div class="assembly-group-items">${g.instances
+      .map((inst) => {
+        const p = getPart(vehicle.id, inst.partId);
+        return `<div class="assembly-instance"><label><input type="checkbox" data-instance-check="${esc(inst.id)}" checked disabled><span>${esc(inst.nameRu || p.nameRu)}<small>${esc(p.oemReference || inst.sourceInstanceId || inst.id)} · ${esc(inst.sourceInstanceId || inst.id)}</small></span></label><button data-isolate="${esc(inst.id)}" type="button" aria-label="Изолировать ${esc(p.nameRu)}" disabled>Только</button><a href="${partHref(vehicle.id, p.id)}" aria-label="Модель ${esc(p.nameRu)}">${icon(ArrowUpRight)}</a></div>`;
+      })
+      .join("")}</div></details>`;
+  const contents = assembly.sections
+    ? assembly.sections
+        .map(
+          (section) =>
+            `<details class="assembly-section"><summary><input type="checkbox" data-section-check="${esc(section.id)}" aria-label="Показать детали системы ${esc(section.title)}" disabled><span class="assembly-section-title">${esc(section.title)}</span><span class="assembly-group-actions"><small>${sectionInstances(section).length}</small><button type="button" data-isolate-section="${esc(section.id)}" aria-label="Изолировать систему ${esc(section.title)}" aria-pressed="false" disabled>Только узел</button></span></summary><div class="assembly-section-items"><a class="assembly-section-link" href="${assemblyHref(vehicle.id, section.sourceAssembly)}">Открыть отдельную сборку ${icon(ArrowUpRight)}</a>${section.groupIds.map((id) => renderGroup(groupsById.get(id))).join("")}</div></details>`,
+        )
+        .join("")
+    : assembly.groups
+        .map((g, index) =>
+          renderGroup(g, instances.length <= 200 || index === 0),
+        )
+        .join("");
   main.innerHTML = `<a class="back part-back" href="${catalogHref(vehicle.id)}">${icon(ArrowLeft)} Каталог деталей</a>
   <div class="part-detail-heading"><span class="parts-kicker">${esc(vehicle.title)} · ${esc(vehicle.shortSpec)} · РАЗБОРНАЯ СБОРКА</span><h1>${esc(assembly.title)}</h1><p>${esc(assembly.subtitle)} · ${unique.size} моделей · ${instances.length} экземпляров</p></div>
   <section class="part-detail-layout assembly-layout">
     <div class="part-model-panel"><div class="part-model-frame"><div class="part-model-canvas" data-part-state="loading" data-assembly-id="${esc(assembly.id)}"></div><strong class="part-view-badge">${icon(Package)} СБОРКА</strong><div class="part-view-controls">${["Приблизить", "Отдалить", "Исходный вид"].map((name, i) => `<button aria-label="${name}" disabled type="button">${icon([Plus, Minus, RotateCcw][i])}</button>`).join("")}</div><span class="part-view-status" role="status">Загрузка деталей…</span><div class="part-view-note">Вращайте, приближайте, выбирайте детали</div></div>
-      <div class="assembly-explode"><label for="assembly-explode">Разобрать сборку</label><input id="assembly-explode" type="range" min="0" max="100" value="0" disabled aria-label="Разобрать сборку"><div><span>Собрана</span><b id="assembly-percent">0%</b><span>Разобрана</span></div><div class="assembly-action-row"><button type="button" id="assembly-assemble" disabled>Собрать</button><button type="button" id="assembly-disassemble" disabled>Разобрать</button></div></div>
+      <div class="assembly-explode"><label for="assembly-explode">${progressive ? "Разобрать видимые детали" : "Разобрать сборку"}</label>${progressive ? `<div class="assembly-mode-row" aria-label="Режим разборки"><button type="button" data-explode-mode="sections" aria-pressed="true" disabled>По узлам</button><button type="button" data-explode-mode="parts" aria-pressed="false" disabled>По деталям</button></div>` : ""}<input id="assembly-explode" type="range" min="0" max="100" value="0" disabled aria-label="Разобрать сборку"><div><span>Собрана</span><b id="assembly-percent">0%</b><span>Разобрана</span></div><div class="assembly-action-row"><button type="button" id="assembly-assemble" disabled>Собрать</button><button type="button" id="assembly-disassemble" disabled>Разобрать</button></div></div>
       <div class="part-model-caption"><span>${icon(Info)} Учебная сборка, не заводская CAD</span><button id="part-retry" type="button">${icon(RotateCcw)} Загрузить заново</button></div>
     </div>
     <div class="part-detail-info">
-      <section class="part-detail-card assembly-tree"><h2>Состав сборки</h2><p id="assembly-count" role="status">${instances.length} из ${instances.length} видимы</p><button type="button" id="assembly-show-all" disabled>Показать всё</button>
-      ${assembly.groups
-        .map(
-          (g, index) =>
-            `<details class="assembly-group" ${instances.length <= 200 || index === 0 ? "open" : ""}><summary><label><input type="checkbox" data-group-check="${esc(g.id)}" checked disabled> ${esc(g.title)}</label><span class="assembly-group-actions"><small>${g.instances.length}</small><button type="button" data-isolate-group="${esc(g.id)}" aria-label="Изолировать узел ${esc(g.title)}" aria-pressed="false" disabled>Только узел</button></span></summary><div class="assembly-group-items">${g.instances
-              .map((inst) => {
-                const p = getPart(vehicle.id, inst.partId);
-                return `<div class="assembly-instance"><label><input type="checkbox" data-instance-check="${esc(inst.id)}" checked disabled><span>${esc(inst.nameRu || p.nameRu)}<small>${esc(p.oemReference || inst.id)} · ${esc(inst.id)}</small></span></label><button data-isolate="${esc(inst.id)}" type="button" aria-label="Изолировать ${esc(p.nameRu)}" disabled>Только</button><a href="${partHref(vehicle.id, p.id)}" aria-label="Модель ${esc(p.nameRu)}">${icon(ArrowUpRight)}</a></div>`;
-              })
-              .join("")}</div></details>`,
-        )
-        .join("")}
+      <section class="part-detail-card assembly-tree"><h2>Состав сборки</h2><p id="assembly-count" role="status">${progressive ? "Загрузка обзора…" : instances.length + " из " + instances.length + " видимы"}</p>
+      ${progressive ? `<p class="assembly-load-note" id="assembly-load-count">Геометрия загружается по выбору. Откройте узел, чтобы видеть его детали, или загрузите все.</p><div class="assembly-selection-actions"><button type="button" id="assembly-overview" disabled>Только обзор</button><button type="button" id="assembly-show-all" disabled>Показать все детали</button></div>` : `<button type="button" id="assembly-show-all" disabled>Показать всё</button>`}
+      ${contents}
       </section>
       <section class="part-detail-card"><h2>О модели</h2><div class="part-caution">${icon(Info)}<div><b>Локальная учебная компоновка</b><p>${esc(assembly.description)}</p></div></div></section>
       <section class="part-detail-card"><h2>Источники</h2>${sourceMarkup(assembly)}</section>
     </div>
   </section>`;
   const allIds = instances.map((i) => i.id);
-  const selected = new Set(allIds);
+  const selected = new Set(progressive ? assembly.initialVisible : allIds);
+  let explodeMode = progressive ? "sections" : "parts";
   const controls = main.querySelectorAll(
-    "#assembly-explode, #assembly-assemble, #assembly-disassemble, #assembly-show-all, [data-group-check], [data-instance-check], [data-isolate], [data-isolate-group]",
+    "#assembly-explode, #assembly-assemble, #assembly-disassemble, #assembly-show-all, #assembly-overview, [data-explode-mode], [data-group-check], [data-section-check], [data-instance-check], [data-isolate], [data-isolate-group], [data-isolate-section]",
   );
   const slider = main.querySelector("#assembly-explode");
   const host = main.querySelector(".part-model-canvas");
@@ -483,9 +498,10 @@ function assemblyPage(main, vehicle, assembly) {
     disposed = false,
     token = 0,
     ready = false;
-  function update() {
-    main.querySelector("#assembly-count").textContent =
-      selected.size + " из " + allIds.length + " видимы";
+  function update(render = true) {
+    if (!progressive)
+      main.querySelector("#assembly-count").textContent =
+        selected.size + " из " + allIds.length + " видимы";
     for (const c of main.querySelectorAll("[data-instance-check]"))
       c.checked = selected.has(c.dataset.instanceCheck);
     for (const c of main.querySelectorAll("[data-group-check]")) {
@@ -506,13 +522,80 @@ function assemblyPage(main, vehicle, assembly) {
         ),
       );
     }
-    if (ready) disposeViewer?.setVisible(selected);
+    for (const c of main.querySelectorAll("[data-section-check]")) {
+      const section = assembly.sections.find(
+        (s) => s.id === c.dataset.sectionCheck,
+      );
+      const items = sectionInstances(section);
+      const count = items.filter((i) => selected.has(i.id)).length;
+      c.checked = count === items.length;
+      c.indeterminate = count > 0 && count < items.length;
+    }
+    for (const b of main.querySelectorAll("[data-isolate-section]")) {
+      const section = assembly.sections.find(
+        (s) => s.id === b.dataset.isolateSection,
+      );
+      const items = sectionInstances(section);
+      b.setAttribute(
+        "aria-pressed",
+        String(
+          selected.size === items.length &&
+            items.every((i) => selected.has(i.id)),
+        ),
+      );
+    }
+    if (ready && render) disposeViewer?.setVisible(selected);
+  }
+  function progress(p) {
+    main.querySelector("#assembly-count").textContent =
+      p.visible + " из " + allIds.length + " видимы";
+    const note = main.querySelector("#assembly-load-count");
+    if (note)
+      note.textContent =
+        p.state === "loading"
+          ? "Загрузка: " +
+            p.visible +
+            " из " +
+            p.selected +
+            " выбранных деталей…"
+          : p.state === "partial"
+            ? "Выбрано " +
+              p.selected +
+              ", недоступно " +
+              p.failed +
+              ". Выберите сохранённый узел или повторите после подключения."
+            : "Загружено " +
+              p.loaded +
+              " из " +
+              p.total +
+              ". Остальные детали загружаются по выбору.";
   }
   function changeExplode(value) {
     slider.value = String(value);
     main.querySelector("#assembly-percent").textContent = slider.value + "%";
-    if (ready) disposeViewer?.setExplode(Number(slider.value) / 100);
+    if (ready)
+      disposeViewer?.setExplode(Number(slider.value) / 100, explodeMode);
   }
+  function chooseMode(mode) {
+    explodeMode = mode === "parts" ? "parts" : "sections";
+    for (const b of main.querySelectorAll("[data-explode-mode]"))
+      b.setAttribute(
+        "aria-pressed",
+        String(b.dataset.explodeMode === explodeMode),
+      );
+    changeExplode(slider.value);
+  }
+  for (const b of main.querySelectorAll("[data-explode-mode]"))
+    b.onclick = () => chooseMode(b.dataset.explodeMode);
+  const overview = main.querySelector("#assembly-overview");
+  if (overview)
+    overview.onclick = () => {
+      selected.clear();
+      assembly.initialVisible.forEach((id) => selected.add(id));
+      slider.value = "0";
+      chooseMode("sections");
+      update();
+    };
   slider.oninput = () => changeExplode(slider.value);
   main.querySelector("#assembly-assemble").onclick = () => changeExplode(0);
   main.querySelector("#assembly-disassemble").onclick = () =>
@@ -554,6 +637,28 @@ function assemblyPage(main, vehicle, assembly) {
       b.closest("details").open = true;
       update();
     };
+  for (const c of main.querySelectorAll("[data-section-check]"))
+    c.onchange = () => {
+      const section = assembly.sections.find(
+        (s) => s.id === c.dataset.sectionCheck,
+      );
+      sectionInstances(section).forEach((i) =>
+        c.checked ? selected.add(i.id) : selected.delete(i.id),
+      );
+      update();
+    };
+  for (const b of main.querySelectorAll("[data-isolate-section]"))
+    b.onclick = (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      const section = assembly.sections.find(
+        (s) => s.id === b.dataset.isolateSection,
+      );
+      selected.clear();
+      sectionInstances(section).forEach((i) => selected.add(i.id));
+      b.closest("details").open = true;
+      update();
+    };
   async function launch() {
     const ticket = ++token;
     disposeViewer?.();
@@ -567,6 +672,15 @@ function assemblyPage(main, vehicle, assembly) {
       disposeViewer = partViewer(host, null, {
         label: assembly.title,
         direction: assembly.direction,
+        ...(progressive
+          ? {
+              initialVisible: [...selected],
+              explodeMode,
+              onProgress: (p) => {
+                if (!disposed && ticket === token) progress(p);
+              },
+            }
+          : {}),
         instances: instances.map((i) => ({
           ...i,
           url: modelUrl(vehicle.id, i.partId),
@@ -575,7 +689,7 @@ function assemblyPage(main, vehicle, assembly) {
           if (disposed || ticket !== token) return;
           ready = true;
           for (const c of controls) c.disabled = false;
-          update();
+          update(!progressive);
           changeExplode(slider.value);
         },
       });
@@ -588,6 +702,7 @@ function assemblyPage(main, vehicle, assembly) {
     }
   }
   main.querySelector("#part-retry").onclick = launch;
+  update(false);
   launch();
   scrollTo(0, 0);
   return () => {

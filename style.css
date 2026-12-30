@@ -2022,3 +2022,143 @@ button:disabled {
   border-color: #b95222;
   color: white;
 }
+
+/* Hierarchical assemblies: the initial view is a lightweight set of genuine
+   external meshes. Users can reveal each system or each physical part. */
+.assembly-load-note {
+  color: #76614d;
+  font-size: 12px;
+  line-height: 1.45;
+  margin: 3px 0 10px;
+  overflow-wrap: anywhere;
+}
+.assembly-selection-actions,
+.assembly-mode-row {
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.assembly-selection-actions button,
+.assembly-mode-row button {
+  flex: 1 1 115px;
+  min-width: 0;
+}
+.assembly-mode-row {
+  margin-bottom: 8px;
+}
+.assembly-mode-row button {
+  padding: 6px;
+  font-size: 12px;
+}
+.assembly-mode-row button[aria-pressed="true"],
+.assembly-section-actions button[aria-pressed="true"] {
+  background: #b95222;
+  color: white;
+  border-color: #b95222;
+}
+.assembly-section {
+  margin-top: 11px;
+  border: 1px solid #e4c6ab;
+  border-radius: 12px;
+  overflow: hidden;
+  min-width: 0;
+}
+.assembly-section > summary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 11px 8px;
+  background: #f5d5b9;
+  cursor: pointer;
+}
+.assembly-section > summary::before {
+  content: "▸";
+  color: #8b4b2b;
+  flex: none;
+}
+.assembly-section[open] > summary::before {
+  content: "▾";
+}
+.assembly-section > summary label {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+  font-weight: 700;
+  gap: 6px;
+  overflow-wrap: anywhere;
+}
+.assembly-section > summary small {
+  font-size: 11px;
+}
+.assembly-section-items {
+  padding: 7px;
+  min-width: 0;
+}
+.assembly-section-items .assembly-group {
+  margin-top: 7px;
+}
+.assembly-section-link {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px;
+  color: #8b4b2b;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 12px;
+}
+.assembly-section-link svg {
+  flex: none;
+}
+.assembly-section .assembly-group summary label {
+  overflow-wrap: anywhere;
+}
+
+.motor-assembly-link {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid #eea874;
+  border-radius: 11px;
+  background: #ff965a;
+  color: #21170f;
+  font-weight: 800;
+  font-size: 13px;
+  padding: 8px 10px;
+  margin-top: 11px;
+  pointer-events: auto;
+  text-decoration: none;
+}
+.motor-assembly-link svg {
+  flex: none;
+  width: 17px;
+  height: 17px;
+}
+@media (max-width: 740px) {
+  .motor-assembly-link {
+    font-size: 12px;
+    margin-top: 7px;
+    padding: 6px 8px;
+  }
+}
+
+/* Clicking a heading expands its tree; the separate checkbox controls
+   visibility. The group-isolation button remains an independent action. */
+.assembly-group-title,
+.assembly-section-title {
+  flex: 1;
+  min-width: 0;
+  margin-left: 5px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.assembly-group summary > input,
+.assembly-section summary > input {
+  align-self: center;
+  flex: none;
+}

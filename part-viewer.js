@@ -16,8 +16,20 @@ export function partViewer(host, url, options = {}) {
   const abort = new AbortController();
   const loadedRoots = new Set();
   const assemblyNodes = new Map();
-  let explode = 0;
+  let explode = 0,
+    explodeMode = options.explodeMode || "parts",
+    selectAssembly;
   const isAssembly = Array.isArray(options.instances);
+  const progressive = isAssembly && Array.isArray(options.initialVisible);
+  // Asset roots are decoded once per viewer, even when many physical
+  // instances of the same fastener are selected or hidden repeatedly.
+  const assemblyRoots = new Map();
+  const assemblyBounds = new Map();
+  let selectionVersion = 0;
+  const explodeVector = (inst) =>
+    explodeMode === "sections" && inst.sectionExplode
+      ? inst.sectionExplode
+      : inst.explode;
   const status = host.parentElement.querySelector(".part-view-status");
   const buttons = host.parentElement.querySelectorAll(
     ".part-view-controls button",
@@ -184,58 +196,197 @@ export function partViewer(host, url, options = {}) {
       loadedRoots.add(gltf.scene);
       return gltf.scene;
     }
-    loading = (async () => {
-      try {
-        if (isAssembly) {
-          const unique = [...new Set(options.instances.map((i) => i.url))],
-            roots = new Map();
-          // Limited number of simultaneous downloads/GLB decodes, reuse each
-          // unique asset for all occurrences of a bolt, gear, brush or seal.
-          for (let i = 0; i < unique.length; i += 4) {
-            await Promise.all(
-              unique
-                .slice(i, i + 4)
-                .map(async (key) => roots.set(key, await loadModel(key))),
-            );
+    function rootFor(src) {
+      if (!assemblyRoots.has(src)) {
+        const work = loadModel(src)
+          .then((root) => {
+            root.updateMatrixWorld(true);
+            // Compute the bounds in root-local space once, independent of
+            // subsequent instance transforms.
+            const inv = root.matrixWorld.clone().invert();
+            const bounds = new T.Box3();
+            root.traverse((o) => {
+              if (!o.isMesh || !o.geometry) return;
+              o.geometry.computeBoundingBox();
+              if (o.geometry.boundingBox)
+                bounds.union(
+                  o.geometry.boundingBox
+                    .clone()
+                    .applyMatrix4(
+                      new T.Matrix4().multiplyMatrices(inv, o.matrixWorld),
+                    ),
+                );
+            });
+            return { root, bounds };
+          })
+          .catch((error) => {
+            // Missing cached optional parts can be retried after reconnect.
+            assemblyRoots.delete(src);
+            throw error;
+          });
+        assemblyRoots.set(src, work);
+      }
+      return assemblyRoots.get(src);
+    }
+    if (progressive) {
+      const instanceIndex = new Map(options.instances.map((i) => [i.id, i]));
+      let first = true;
+      model = new T.Group();
+      scene.add(model);
+      host.dataset.assemblyInstances = String(instanceIndex.size);
+      host.dataset.visibleInstances = "0";
+      host.dataset.loadedInstances = "0";
+      host.dataset.explode = "0";
+      host.dataset.explodeMode = explodeMode;
+      selectAssembly = async (visibleIds) => {
+        if (dead) return;
+        const version = ++selectionVersion;
+        const requested = new Set(
+          [...visibleIds].filter((id) => instanceIndex.has(id)),
+        );
+        const remaining = [...requested].filter((id) => !assemblyNodes.has(id));
+        const byUrl = new Map();
+        for (const id of remaining) {
+          const inst = instanceIndex.get(id);
+          if (!byUrl.has(inst.url)) byUrl.set(inst.url, []);
+          byUrl.get(inst.url).push(inst);
+        }
+        function report(state, failed = 0) {
+          if (dead || version !== selectionVersion) return;
+          let visible = 0;
+          for (const [id, { node }] of assemblyNodes) {
+            node.visible = requested.has(id);
+            if (node.visible) visible++;
+          }
+          host.dataset.visibleInstances = String(visible);
+          host.dataset.loadedInstances = String(assemblyNodes.size);
+          host.dataset.selectionState = state;
+          options.onProgress?.({
+            selected: requested.size,
+            visible,
+            loaded: assemblyNodes.size,
+            total: instanceIndex.size,
+            state,
+            failed,
+          });
+          return visible;
+        }
+        const urls = [...byUrl.keys()];
+        let failed = 0;
+        report(urls.length ? "loading" : "ready");
+        if (urls.length && !first) {
+          status.hidden = false;
+          status.textContent = "Загрузка выбранных деталей…";
+          render();
+        }
+        for (let j = 0; j < urls.length; j += 4) {
+          if (dead || version !== selectionVersion) return;
+          const batch = urls.slice(j, j + 4);
+          // Failed offline assets do not erase the geometry already loaded.
+          const results = await Promise.allSettled(batch.map(rootFor));
+          if (dead || version !== selectionVersion) return;
+          let added = 0;
+          for (let k = 0; k < batch.length; k++) {
+            const insts = byUrl.get(batch[k]);
+            const result = results[k];
+            if (result.status === "rejected") {
+              failed += insts.length;
+              continue;
+            }
+            const { root, bounds } = result.value;
+            for (const inst of insts) {
+              if (assemblyNodes.has(inst.id)) continue;
+              const node = root.clone(true);
+              node.name = inst.id;
+              node.position
+                .fromArray(inst.position)
+                .addScaledVector(
+                  new T.Vector3(...explodeVector(inst)),
+                  explode,
+                );
+              node.rotation.fromArray([...inst.rotation, "XYZ"]);
+              model.add(node);
+              assemblyNodes.set(inst.id, { node, inst });
+              assemblyBounds.set(inst.id, bounds);
+              added++;
+            }
+          }
+          report("loading", failed);
+          if (added && !homeDistance) reframe();
+          else if (added && (j % 16 === 0 || j + 4 >= urls.length)) render();
+        }
+        if (dead || version !== selectionVersion) return;
+        report(failed ? "partial" : "ready", failed);
+        if (first) {
+          first = false;
+          setStatus("ready", "");
+          options.onReady?.();
+        }
+        status.hidden = !failed;
+        status.textContent = failed
+          ? failed +
+            " деталей недоступно. Остальные можно изучать. Повторите выбор после подключения."
+          : "";
+        reframe();
+      };
+      loading = selectAssembly(options.initialVisible).catch((error) => {
+        if (dead || error.name === "AbortError") return;
+        console.error("Progressive assembly:", error);
+        setStatus("error", "Не удалось открыть сборку. Попробуйте ещё раз.");
+      });
+    } else
+      loading = (async () => {
+        try {
+          if (isAssembly) {
+            const unique = [...new Set(options.instances.map((i) => i.url))],
+              roots = new Map();
+            // Limited number of simultaneous downloads/GLB decodes, reuse each
+            // unique asset for all occurrences of a bolt, gear, brush or seal.
+            for (let i = 0; i < unique.length; i += 4) {
+              await Promise.all(
+                unique
+                  .slice(i, i + 4)
+                  .map(async (key) => roots.set(key, await loadModel(key))),
+              );
+            }
+            if (dead) return;
+            model = new T.Group();
+            for (const inst of options.instances) {
+              const node = roots.get(inst.url).clone(true);
+              node.name = inst.id;
+              node.position.fromArray(inst.position);
+              node.rotation.fromArray([...inst.rotation, "XYZ"]);
+              model.add(node);
+              assemblyNodes.set(inst.id, { node, inst });
+            }
+            host.dataset.assemblyInstances = String(assemblyNodes.size);
+            host.dataset.visibleInstances = String(assemblyNodes.size);
+            host.dataset.explode = "0";
+          } else {
+            model = await loadModel(url);
+            if (options.rotation)
+              model.rotation.fromArray([...options.rotation, "XYZ"]);
           }
           if (dead) return;
-          model = new T.Group();
-          for (const inst of options.instances) {
-            const node = roots.get(inst.url).clone(true);
-            node.name = inst.id;
-            node.position.fromArray(inst.position);
-            node.rotation.fromArray([...inst.rotation, "XYZ"]);
-            model.add(node);
-            assemblyNodes.set(inst.id, { node, inst });
-          }
-          host.dataset.assemblyInstances = String(assemblyNodes.size);
-          host.dataset.visibleInstances = String(assemblyNodes.size);
-          host.dataset.explode = "0";
-        } else {
-          model = await loadModel(url);
-          if (options.rotation)
-            model.rotation.fromArray([...options.rotation, "XYZ"]);
+          scene.add(model);
+          model.updateMatrixWorld(true);
+          box = new T.Box3().setFromObject(model);
+          if (box.isEmpty()) throw new Error("Empty model");
+          fit();
+          setStatus("ready", "");
+          options.onReady?.();
+          render();
+        } catch (error) {
+          if (dead || error.name === "AbortError") return;
+          console.error("Part model:", error);
+          setStatus(
+            "error",
+            navigator.onLine
+              ? "Не удалось открыть модель. Попробуйте ещё раз."
+              : "Модель ещё не сохранена для работы без интернета.",
+          );
         }
-        if (dead) return;
-        scene.add(model);
-        model.updateMatrixWorld(true);
-        box = new T.Box3().setFromObject(model);
-        if (box.isEmpty()) throw new Error("Empty model");
-        fit();
-        setStatus("ready", "");
-        options.onReady?.();
-        render();
-      } catch (error) {
-        if (dead || error.name === "AbortError") return;
-        console.error("Part model:", error);
-        setStatus(
-          "error",
-          navigator.onLine
-            ? "Не удалось открыть модель. Попробуйте ещё раз."
-            : "Модель ещё не сохранена для работы без интернета.",
-        );
-      }
-    })();
+      })();
   } catch (error) {
     console.error("Part viewer:", error);
     setStatus("error", "Для 3D нужен браузер с WebGL.");
@@ -248,6 +399,8 @@ export function partViewer(host, url, options = {}) {
     for (const b of buttons) b.onclick = null;
     for (const root of loadedRoots) releaseModel(root);
     loadedRoots.clear();
+    assemblyRoots.clear();
+    assemblyBounds.clear();
     texture.dispose();
     renderer?.dispose();
     renderer?.forceContextLoss();
@@ -257,23 +410,43 @@ export function partViewer(host, url, options = {}) {
     if (!model || dead) return;
     model.updateMatrixWorld(true);
     box = new T.Box3();
-    for (const { node } of assemblyNodes.values())
-      if (node.visible) box.union(new T.Box3().setFromObject(node));
+    for (const [id, { node }] of assemblyNodes)
+      if (node.visible) {
+        const local = assemblyBounds.get(id);
+        box.union(
+          local
+            ? local.clone().applyMatrix4(node.matrixWorld)
+            : new T.Box3().setFromObject(node),
+        );
+      }
     if (!box.isEmpty()) fit(true);
     else render();
   }
-  dispose.setExplode = (value) => {
+  dispose.setExplode = (value, mode = explodeMode) => {
     if (!isAssembly || !model || dead) return;
     explode = T.MathUtils.clamp(Number(value) || 0, 0, 1);
+    explodeMode = mode === "sections" ? "sections" : "parts";
     for (const { node, inst } of assemblyNodes.values())
       node.position
         .fromArray(inst.position)
-        .addScaledVector(new T.Vector3(...inst.explode), explode);
+        .addScaledVector(new T.Vector3(...explodeVector(inst)), explode);
     host.dataset.explode = String(explode);
+    host.dataset.explodeMode = explodeMode;
     reframe();
   };
   dispose.setVisible = (visibleIds) => {
     if (!isAssembly || !model || dead) return;
+    if (progressive) {
+      return selectAssembly?.(visibleIds).catch((error) => {
+        if (!dead && error.name !== "AbortError") {
+          console.error("Progressive selection:", error);
+          status.textContent =
+            "Не удалось загрузить выбранные детали. Повторите выбор.";
+          status.hidden = false;
+          host.dataset.selectionState = "partial";
+        }
+      });
+    }
     const selected = new Set(visibleIds);
     let count = 0;
     for (const [id, { node }] of assemblyNodes) {
