@@ -340,3 +340,10 @@ The first integrated 5E-FE core combines the shortblock, cylinder head, timing d
 
 <img src="docs/a244l_case-exploded.png" width="520" alt="Разобранный картер и поддон"> <img src="docs/a244l_differential-exploded.png" width="520" alt="Разобранный дифференциал и отдельные ролики">
 <img src="docs/a244l_transaxle_partial-assembled.png" width="520" alt="Предварительная общая сборка АКПП"> <img src="docs/a244l_transaxle_partial-exploded.png" width="520" alt="Предварительная разборка корпуса, дифференциала и гидротрансформатора">
+
+### АКПП A244L: переднее и прямое сцепления, второй тормоз
+
+64 новые самостоятельные модели; 174 физических экземпляра в общей осевой компоновке. Переднее сцепление: 51 экземпляр, прямое сцепление и тормозная лента 2nd coast: 46, второй тормоз и солнечная шестерня: 77. Отдельные фрикционные диски с геометрическими сегментами накладок, стальные пластины с выступами, открытые барабаны, поршни, реальные кольцевые полости, разрезные стопоры, отдельные пружины и игольчатые ролики, сервопоршень, две концентрические пружины, шток и лента. Ссылки на [каталог сцеплений](https://xparts.kbsr.co.jp/chassis/EXZ10/brake-band-multiple-disc-clutch-atm-05-1997-a244l-a244f-9705) и [каталог второго тормоза](https://xparts.kbsr.co.jp/chassis/EXZ10/center-support-planetary-sun-gear-atm-05-1997-a244l-a244f-9705). Внутренние размеры и число повторяющихся элементов оценочные; это не точные заводские CAD, зазоры фрикционов, гидравлическая схема или регламент ремонта. Планетарные водила, остальные тормоза и гидравлический блок будут дополнять сборку. Проверка: `npm run test:a244l-clutches`, `blender -b --python model/parts/validate_a244l_clutch_geometry.py`.
+
+<img src="docs/a244l_forward_clutch-exploded.png" width="520" alt="Переднее сцепление, отдельные диски и вал"> <img src="docs/a244l_direct_clutch-exploded.png" width="520" alt="Прямое сцепление, тормозная лента и сервопоршень">
+<img src="docs/a244l_second_brake-exploded.png" width="520" alt="Второй тормоз и солнечная шестерня"> <img src="docs/a244l_clutch_train-exploded.png" width="520" alt="Общая осевая компоновка сцеплений и второго тормоза">

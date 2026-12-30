@@ -38,7 +38,8 @@
     "test:air-iat": "node test-air-iat-stages.mjs",
     "test:vehicle-systems": "node test-vehicle-layout.mjs && node test-vehicle-systems-browser.mjs",
     "test:a244l-converter": "node test-a244l-converter.mjs",
-    "test:a244l-case": "node test-a244l-case.mjs"
+    "test:a244l-case": "node test-a244l-case.mjs",
+    "test:a244l-clutches": "node test-a244l-clutches.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^6.0.0",
