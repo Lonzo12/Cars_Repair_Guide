@@ -78,14 +78,37 @@ export function partViewer(host, url, options = {}) {
       r = Math.max(sphere.radius, 0.0001);
     const v = T.MathUtils.degToRad(camera.fov),
       h = 2 * Math.atan(Math.tan(v / 2) * camera.aspect);
-    homeDistance = (r / Math.sin(Math.min(v, h) / 2)) * 1.17;
-    camera.near = Math.max(0.00005, r / 450);
-    camera.far = Math.max(5, homeDistance * 12);
-    camera.updateProjectionMatrix();
     const direction =
       preserve && homeDistance
         ? camera.position.clone().sub(controls.target).normalize()
         : new T.Vector3(...(options.direction || [1, 0.72, 1.45])).normalize();
+    homeDistance = (r / Math.sin(Math.min(v, h) / 2)) * 1.17;
+    // For elongated exploded assemblies, a sphere wastes much of the canvas.
+    // Fit the visible bounding-box corners in the current perspective instead.
+    if (isAssembly) {
+      const right = new T.Vector3()
+        .crossVectors(camera.up, direction)
+        .normalize();
+      if (right.lengthSq() > 0.5) {
+        const up = new T.Vector3().crossVectors(direction, right).normalize();
+        let distance = r * 0.3;
+        for (const x of [box.min.x, box.max.x])
+          for (const y of [box.min.y, box.max.y])
+            for (const z of [box.min.z, box.max.z]) {
+              const point = new T.Vector3(x, y, z).sub(sphere.center);
+              const depth = point.dot(direction);
+              distance = Math.max(
+                distance,
+                depth + Math.abs(point.dot(right)) / (Math.tan(h / 2) * 0.82),
+                depth + Math.abs(point.dot(up)) / (Math.tan(v / 2) * 0.82),
+              );
+            }
+        homeDistance = distance;
+      }
+    }
+    camera.near = Math.max(0.00005, r / 450);
+    camera.far = Math.max(5, homeDistance * 12);
+    camera.updateProjectionMatrix();
     controls.target.copy(sphere.center);
     camera.position
       .copy(sphere.center)

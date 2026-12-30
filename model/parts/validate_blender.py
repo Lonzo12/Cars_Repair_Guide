@@ -2,7 +2,7 @@ import bpy, math, json
 from mathutils import Vector
 from pathlib import Path
 P=Path(__file__).resolve().parent
-rotating_assets=[(Path(p['asset']).name,None) for p in json.loads((P/'parts.json').read_text())['parts'] if p['id'].startswith(('engine.starter.','engine.charging.'))]
+rotating_assets=[(Path(p['asset']).name,None) for p in json.loads((P/'parts.json').read_text())['parts'] if p['id'].startswith(('engine.starter.','engine.charging.','engine.shortblock.'))]
 for name,expected in [('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',(19,19,30.2)),('drain-washer.glb',(21,21,1.4)),('oil-filler-cap.glb',None),('oil-filler-gasket.glb',None),('oil-level-gauge.glb',None),('oil-level-guide.glb',None),('oil-pan.glb',None),('air-filter-a1165.glb',(180,167,51)),('air-cleaner-case.glb',None),('air-cleaner-cap.glb',None),('air-cleaner-clip.glb',None),('air-intake-hose.glb',None),('air-hose-clamp.glb',None),('air-inlet-snorkel.glb',None),('air-resonator.glb',None),('battery-b19r.glb',(187,127,227)),('battery-carrier.glb',None),('battery-hold-down.glb',None),('battery-clamp-rod-a.glb',None),('battery-clamp-rod-b.glb',None),('battery-clamp-nut.glb',None),('battery-terminal-positive.glb',None),('battery-terminal-negative.glb',None),('battery-positive-cover.glb',None),('wiper-frame-rh550.glb',None),('wiper-frame-lh450.glb',None),('wiper-rubber-rh550.glb',(550,None,None)),('wiper-rubber-lh450.glb',(450,None,None)),('wiper-rail-rh550.glb',None),('wiper-rail-lh450.glb',None),('wiper-arm-rh.glb',None),('wiper-arm-lh.glb',None),('wiper-hook-adapter.glb',None),('wiper-release-tab.glb',None),('wiper-arm-nut.glb',None),('wiper-arm-cap.glb',None),('wiper-protection-context.glb',None),('headlamp-h4.glb',(None,None,82)),('headlamp-dust-boot.glb',None),('headlamp-h4-connector.glb',None),('headlamp-bulb-holder.glb',None),('headlamp-retaining-spring.glb',None),('headlamp-housing-lh.glb',None),('headlamp-lens-lh.glb',None),('headlamp-reflectors-lh.glb',None),('washer-reservoir.glb',None),('washer-reservoir-cap.glb',None),('washer-pump-grommet.glb',None),('washer-front-pump.glb',None),('washer-hose-main.glb',None),('washer-tee.glb',None),('washer-hose-branch1-a.glb',None),('washer-inline-joint.glb',None),('washer-hose-branch1-b.glb',None),('washer-hose-branch2-a.glb',None),('washer-elbow.glb',None),('washer-hose-branch2-b.glb',None),('washer-nozzle.glb',None),('washer-repair-hose.glb',None),('washer-route-clip.glb',None),('washer-fluid-context.glb',None),('washer-brush-context.glb',None),('washer-spray-glass-context.glb',None),('washer-spray-context.glb',None),('oil-cylinder-head-cover.glb',None),('oil-cylinder-head-cover-gasket.glb',None),('oil-spark-tube-gasket.glb',None),('oil-cover-cap-nut.glb',None),('oil-cover-seal-washer.glb',None),('oil-filter-union.glb',None),('oil-pressure-switch.glb',None),('oil-filter-mount-context.glb',None),('oil-preparation-context.glb',None),('oil-drain-tray-context.glb',None),('oil-drain-stream-context.glb',None),('oil-funnel-context.glb',None),('oil-pour-context.glb',None),('oil-warning-context.glb',None),('oil-drain-seat-context.glb',None)]+[(f'ignition-{name}.glb',None) for name in ['spark-plug','coil-14','coil-23','lead-1','lead-2','lead-3','lead-4','tower-holder','cord-clamp-1','cord-clamp-3','coil-bracket','bolt','coil-mount-bolt','bracket-bolt','bracket-stud','bracket-nut','socket-context','seat-context']]+rotating_assets:
  bpy.ops.wm.read_factory_settings(use_empty=True)
  bpy.ops.import_scene.gltf(filepath=str(P.parent.parent/'public'/'parts'/'raum-5efe'/name))
@@ -200,4 +200,22 @@ for name,expected in [('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',
   assert not ray(race.name,(0,0,.03),(0,0,-1))[0],'bearing bore blocked'
  if name=='alternator-terminal-insulator.glb':
   assert not ray('alternator.terminal_insulator.open_stepped_body',(0,0,.03),(0,0,-1))[0],'terminal insulator bore blocked'
+ if name=='shortblock-cylinder-block.glb':
+  for x in [-.132,-.044,.044,.132]:
+   assert not ray('shortblock.machined_deck',(x,0,.22),(0,0,-1))[0],'deck bore obstructed'
+   assert not ray('shortblock.casting.upper_iron_block',(x,0,.22),(0,0,-1))[0],'cylinder bore obstructed'
+   hit,pt=ray('shortblock.casting.upper_iron_block',(x,0,.13),(0,1,0))
+   assert hit and abs(pt.y-.037)<.0004,'nominal bore not 74 mm'
+ if name=='shortblock-crankshaft.glb':
+  for prefix,n in [('shortblock.crank.main_journal',5),('shortblock.crank.crankpin',4),('shortblock.crank.forged_counterweight',8)]:
+   assert len([o for o in bpy.context.scene.objects if o.type=='MESH' and o.name.startswith(prefix)])==n
+ if name=='shortblock-main-cap.glb':
+  for y in [-.037,.037]:
+   assert not ray('shortblock.main_cap.lower_cast_body',(0,y,-.05),(0,0,1))[0],'main cap bolt passage blocked'
+ if name=='shortblock-piston.glb':
+  assert not ray('shortblock.piston.open_skirt_and_ring_grooves',(-.05,0,0),(1,0,0))[0],'piston pin bore blocked'
+  hit,pt=ray('shortblock.piston.open_skirt_and_ring_grooves',(.005,0,-.04),(0,0,1))
+  assert hit and pt.z>.02,'piston skirt not hollow'
+ if name=='shortblock-piston-pin.glb':
+  assert not ray('shortblock.wrist_pin.open_hollow_steel',(-.05,0,0),(1,0,0))[0],'wrist pin bore blocked'
 print('ALL_IMPORTED_AND_BOUNDS_CHECKED',flush=True)

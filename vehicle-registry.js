@@ -58,6 +58,7 @@ const groupDefinitions = [
   ["ignition", "Зажигание", "other"],
   ["starter", "Стартер", "other"],
   ["charging", "Генератор", "other"],
+  ["shortblock", "Блок цилиндров и КШМ", "other"],
   ["cooling", "Охлаждение", "other"],
   ["timing", "ГРМ", "other"],
   ["drive", "Привод агрегатов", "other"],
