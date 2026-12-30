@@ -61932,6 +61932,694 @@
           ]
         }
       ]
+    },
+    {
+      "id": "engine_mounts",
+      "title": "Опоры двигателя и коробки Toyota Raum EXZ10",
+      "subtitle": "Три опоры (правая, задняя и левая) · корпус, резина, втулки и крепёж",
+      "group": "mounting",
+      "description": "Учебная раскладка трёх опор 5E-FE по деталировке 110546-A для EXZ10 (не EXZ15). Связанные резиной корпус, упругий элемент и втулку можно рассматривать раздельно, но в автомобиле это неразборная опора в сборе. Отдельные артикулы внутренних компонентов не подтверждены. Три узла размещены рядом для обзора: форма, габариты, стыковка кронштейнов и расположение крепежа только ориентировочные, не реальные установочные координаты машины. Не инструкция по ремонту, установке, моментам затяжки или изготовлению.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/mounting-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/986/986928926a19057072c02f452ddbb6e9.png",
+        "https://www.nengun.com/oem/toyota/12315-11040",
+        "https://toyotaepc.com/part/12303-11090",
+        "https://www.nengun.com/oem/toyota/12325-11030",
+        "https://toyotaepc.com/part/12371-11510",
+        "https://www.nengun.com/oem/toyota/12372-11180"
+      ],
+      "direction": [
+        1.05,
+        0.65,
+        1.6
+      ],
+      "groups": [
+        {
+          "id": "rh",
+          "title": "Правая опора двигателя: корпус, резина, втулка и крепёж",
+          "instances": [
+            {
+              "id": "rh-housing",
+              "partId": "engine.mounting.rh_shell",
+              "position": [
+                -0.245,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.015,
+                -0.065
+              ]
+            },
+            {
+              "id": "rh-rubber",
+              "partId": "engine.mounting.rh_rubber",
+              "position": [
+                -0.245,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rh-sleeve",
+              "partId": "engine.mounting.rh_sleeve",
+              "position": [
+                -0.245,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rh-bracket",
+              "partId": "engine.mounting.rh_bracket",
+              "position": [
+                -0.245,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                0.045
+              ]
+            },
+            {
+              "id": "rh-through",
+              "partId": "engine.mounting.bolt_10312",
+              "position": [
+                -0.213,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.115,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rh-foot-1",
+              "partId": "engine.mounting.bolt_10268",
+              "position": [
+                -0.273,
+                -0.0315,
+                -0.04
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                -0.03
+              ]
+            },
+            {
+              "id": "rh-foot-2",
+              "partId": "engine.mounting.bolt_10355",
+              "position": [
+                -0.217,
+                -0.0315,
+                -0.04
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                -0.03
+              ]
+            },
+            {
+              "id": "rh-bracket-bolt-1",
+              "partId": "engine.mounting.bolt_10266",
+              "position": [
+                -0.263,
+                -0.0945,
+                0.042
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0,
+                -0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "rh-bracket-bolt-2",
+              "partId": "engine.mounting.bolt_10266",
+              "position": [
+                -0.227,
+                -0.0945,
+                0.042
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0,
+                -0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "rh-bracket-bolt-3",
+              "partId": "engine.mounting.bolt_10266",
+              "position": [
+                -0.245,
+                -0.0945,
+                0.012
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0,
+                -0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "rh-upper-fastener",
+              "partId": "engine.mounting.bolt_08202",
+              "position": [
+                -0.258,
+                -0.0445,
+                0.017
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0,
+                -0.045,
+                0.025
+              ]
+            },
+            {
+              "id": "rh-upper-nut",
+              "partId": "engine.mounting.nut_10088",
+              "position": [
+                -0.232,
+                -0.0315,
+                0.017
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02,
+                0.06,
+                0.045
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rear",
+          "title": "Задняя опора двигателя EXZ10: треугольная плита",
+          "instances": [
+            {
+              "id": "rear-housing",
+              "partId": "engine.mounting.rear_shell",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.015,
+                -0.065
+              ]
+            },
+            {
+              "id": "rear-rubber",
+              "partId": "engine.mounting.rear_rubber",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-sleeve",
+              "partId": "engine.mounting.rear_sleeve",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-bracket",
+              "partId": "engine.mounting.rear_bracket",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                0.045
+              ]
+            },
+            {
+              "id": "rear-through",
+              "partId": "engine.drive.pivot_bolt",
+              "position": [
+                0.0345,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.115,
+                0,
+                0
+              ],
+              "nameRu": "Сквозной болт задней опоры (90105-10111)"
+            },
+            {
+              "id": "rear-body-1",
+              "partId": "engine.mounting.bolt_12226",
+              "position": [
+                -0.049,
+                -0.034,
+                -0.013
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                -0.025
+              ]
+            },
+            {
+              "id": "rear-body-2",
+              "partId": "engine.mounting.bolt_12226",
+              "position": [
+                0.049,
+                -0.034,
+                -0.013
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                -0.025
+              ]
+            },
+            {
+              "id": "rear-body-3",
+              "partId": "engine.mounting.bolt_12226",
+              "position": [
+                -0.041,
+                -0.034,
+                -0.068
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                -0.025
+              ]
+            },
+            {
+              "id": "rear-body-4",
+              "partId": "engine.mounting.bolt_12226",
+              "position": [
+                0.041,
+                -0.034,
+                -0.068
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                -0.025
+              ]
+            },
+            {
+              "id": "rear-body-5",
+              "partId": "engine.mounting.bolt_12226",
+              "position": [
+                0.0,
+                -0.034,
+                -0.081
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                -0.025
+              ]
+            },
+            {
+              "id": "rear-bracket-1",
+              "partId": "engine.mounting.bolt_10215",
+              "position": [
+                -0.022,
+                -0.062,
+                0.047
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0,
+                -0.065,
+                0.025
+              ]
+            },
+            {
+              "id": "rear-bracket-2",
+              "partId": "engine.mounting.bolt_10215",
+              "position": [
+                0.022,
+                -0.062,
+                0.047
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0,
+                -0.065,
+                0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh",
+          "title": "Левая опора и кронштейн коробки передач",
+          "instances": [
+            {
+              "id": "lh-housing",
+              "partId": "engine.mounting.lh_shell",
+              "position": [
+                0.245,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.015,
+                -0.065
+              ]
+            },
+            {
+              "id": "lh-rubber",
+              "partId": "engine.mounting.lh_rubber",
+              "position": [
+                0.245,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "lh-sleeve",
+              "partId": "engine.mounting.lh_sleeve",
+              "position": [
+                0.245,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "lh-bracket",
+              "partId": "engine.mounting.lh_bracket",
+              "position": [
+                0.245,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                0.045
+              ]
+            },
+            {
+              "id": "lh-through",
+              "partId": "engine.mounting.bolt_12191",
+              "position": [
+                0.2765,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.115,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "lh-upper-1",
+              "partId": "engine.mounting.bolt_10623",
+              "position": [
+                0.222,
+                -0.037,
+                0.046
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.055,
+                0.045
+              ]
+            },
+            {
+              "id": "lh-upper-2",
+              "partId": "engine.mounting.bolt_10623",
+              "position": [
+                0.268,
+                -0.037,
+                0.046
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.055,
+                0.045
+              ]
+            },
+            {
+              "id": "lh-upper-3",
+              "partId": "engine.mounting.bolt_10623",
+              "position": [
+                0.245,
+                -0.037,
+                0.058
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.055,
+                0.045
+              ]
+            },
+            {
+              "id": "lh-lower-1",
+              "partId": "engine.mounting.bolt_10127",
+              "position": [
+                0.218,
+                -0.0745,
+                0.025
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0,
+                -0.065,
+                0.045
+              ]
+            },
+            {
+              "id": "lh-lower-2",
+              "partId": "engine.mounting.bolt_10127",
+              "position": [
+                0.272,
+                -0.0745,
+                0.025
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0,
+                -0.065,
+                0.045
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

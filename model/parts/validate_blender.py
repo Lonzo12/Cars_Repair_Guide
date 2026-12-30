@@ -2,7 +2,7 @@ import bpy, math, json, os
 from mathutils import Vector
 from pathlib import Path
 P=Path(__file__).resolve().parent
-rotating_assets=[(Path(p['asset']).name,None) for p in json.loads((P/'parts.json').read_text())['parts'] if p['id'].startswith(('engine.starter.','engine.charging.','engine.shortblock.','engine.cylinderhead.','engine.timing.','engine.oilpump.','engine.cooling.','engine.air.manifold_','engine.exhaust.manifold_','engine.fuel.manifold_','engine.drive.'))]
+rotating_assets=[(Path(p['asset']).name,None) for p in json.loads((P/'parts.json').read_text())['parts'] if p['id'].startswith(('engine.starter.','engine.charging.','engine.shortblock.','engine.cylinderhead.','engine.timing.','engine.oilpump.','engine.cooling.','engine.air.manifold_','engine.exhaust.manifold_','engine.fuel.manifold_','engine.drive.','engine.mounting.'))]
 checks=[('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',(19,19,30.2)),('drain-washer.glb',(21,21,1.4)),('oil-filler-cap.glb',None),('oil-filler-gasket.glb',None),('oil-level-gauge.glb',None),('oil-level-guide.glb',None),('oil-pan.glb',None),('air-filter-a1165.glb',(180,167,51)),('air-cleaner-case.glb',None),('air-cleaner-cap.glb',None),('air-cleaner-clip.glb',None),('air-intake-hose.glb',None),('air-hose-clamp.glb',None),('air-inlet-snorkel.glb',None),('air-resonator.glb',None),('battery-b19r.glb',(187,127,227)),('battery-carrier.glb',None),('battery-hold-down.glb',None),('battery-clamp-rod-a.glb',None),('battery-clamp-rod-b.glb',None),('battery-clamp-nut.glb',None),('battery-terminal-positive.glb',None),('battery-terminal-negative.glb',None),('battery-positive-cover.glb',None),('wiper-frame-rh550.glb',None),('wiper-frame-lh450.glb',None),('wiper-rubber-rh550.glb',(550,None,None)),('wiper-rubber-lh450.glb',(450,None,None)),('wiper-rail-rh550.glb',None),('wiper-rail-lh450.glb',None),('wiper-arm-rh.glb',None),('wiper-arm-lh.glb',None),('wiper-hook-adapter.glb',None),('wiper-release-tab.glb',None),('wiper-arm-nut.glb',None),('wiper-arm-cap.glb',None),('wiper-protection-context.glb',None),('headlamp-h4.glb',(None,None,82)),('headlamp-dust-boot.glb',None),('headlamp-h4-connector.glb',None),('headlamp-bulb-holder.glb',None),('headlamp-retaining-spring.glb',None),('headlamp-housing-lh.glb',None),('headlamp-lens-lh.glb',None),('headlamp-reflectors-lh.glb',None),('washer-reservoir.glb',None),('washer-reservoir-cap.glb',None),('washer-pump-grommet.glb',None),('washer-front-pump.glb',None),('washer-hose-main.glb',None),('washer-tee.glb',None),('washer-hose-branch1-a.glb',None),('washer-inline-joint.glb',None),('washer-hose-branch1-b.glb',None),('washer-hose-branch2-a.glb',None),('washer-elbow.glb',None),('washer-hose-branch2-b.glb',None),('washer-nozzle.glb',None),('washer-repair-hose.glb',None),('washer-route-clip.glb',None),('washer-fluid-context.glb',None),('washer-brush-context.glb',None),('washer-spray-glass-context.glb',None),('washer-spray-context.glb',None),('oil-cylinder-head-cover.glb',None),('oil-cylinder-head-cover-gasket.glb',None),('oil-spark-tube-gasket.glb',None),('oil-cover-cap-nut.glb',None),('oil-cover-seal-washer.glb',None),('oil-filter-union.glb',None),('oil-pressure-switch.glb',None),('oil-filter-mount-context.glb',None),('oil-preparation-context.glb',None),('oil-drain-tray-context.glb',None),('oil-drain-stream-context.glb',None),('oil-funnel-context.glb',None),('oil-pour-context.glb',None),('oil-warning-context.glb',None),('oil-drain-seat-context.glb',None)]+[(f'ignition-{name}.glb',None) for name in ['spark-plug','coil-14','coil-23','lead-1','lead-2','lead-3','lead-4','tower-holder','cord-clamp-1','cord-clamp-3','coil-bracket','bolt','coil-mount-bolt','bracket-bolt','bracket-stud','bracket-nut','socket-context','seat-context']]+rotating_assets
 selected_prefixes=tuple(filter(None,os.environ.get('VALIDATE_ASSET_PREFIXES','').split(',')))
 for name,expected in checks:
@@ -25,6 +25,29 @@ for name,expected in checks:
   inv=obj.matrix_world.inverted();v=inv@Vector(start);d=(inv.to_3x3()@Vector(direction)).normalized()
   hit,point,normal,index=obj.ray_cast(v,d)
   return (hit,obj.matrix_world@point if hit else None)
+ if name.startswith('mount-') and name.endswith(('-shell.glb','-rubber.glb','-sleeve.glb','-bracket.glb')):
+  side=name.split('-')[1]
+  objs=[o for o in bpy.context.scene.objects if o.type=='MESH']
+  def hit_object(o,start,direction):
+   inv=o.matrix_world.inverted()
+   return o.ray_cast(inv@Vector(start),(inv.to_3x3()@Vector(direction)).normalized())[0]
+  # All geometry must leave the central shaft path open. Test each object,
+  # including the cast ears, body-foot and support ribs.
+  assert all(not hit_object(o,(-.15,0,0),(1,0,0)) for o in objs),(name,'blocked pivot axis')
+  if name.endswith('-rubber.glb'):
+   for sign in [-1,1]:
+    r={'rh':34,'rear':37,'lh':31}[side]*.58*sign/1000
+    assert not ray(side+'.bonded_rubber',(-.10,r,0),(1,0,0))[0],(name,'rubber relief blocked')
+   assert ray(side+'.bonded_rubber',(-.10,0,.019),(1,0,0))[0],(name,'bonded web missing')
+  if name.endswith('-shell.glb'):
+   holes={'rh':[(-28,40),(28,40)],'rear':[(-49,13),(49,13),(-41,68),(41,68),(0,81)],'lh':[(-21,21),(21,21)]}[side]
+   plate=next(o for o in objs if o.name.startswith({'rh':'rh.body_mounting_foot','rear':'rear.wide_stamped_mounting_plate','lh':'lh.lower_tab'}[side]))
+   assert all(not hit_object(plate,(x/1000,y/1000,-.12),(0,0,1)) for x,y in holes), (name,'mount foot blocked')
+  if name.endswith('-bracket.glb'):
+   ears=[o for o in objs if '.cast_pivot_ear' in o.name]
+   assert len(ears)==2 and all(not hit_object(o,(-.15,0,0),(1,0,0)) for o in ears),(name,'pivot bore blocked')
+ if name=='mount-nut-10088.glb':
+  assert not ray('90179-10088.flange_hex',(0,0,-.04),(0,0,1))[0],'nut bore blocked'
  if name=='oil-pan.glb':
   assert not ray('oil_pan.pressed_shell',(-.120,.040,-.16),(0,0,1))[0], 'drain hole blocked'
   assert not ray('oil_pan.drain_boss',(-.120,.040,-.16),(0,0,1))[0], 'boss bore blocked'
