@@ -417,6 +417,214 @@
         "https://gyb.gs-yuasa.com/knowledge/car-exchange/"
       ],
       "geometryCertainty": "Shape and catalogue ID unverified; visual protection only"
+    },
+    {
+      "id": "body.wiper.frame_rh",
+      "nameRu": "Рама щётки 550 мм",
+      "nameEn": "RH conventional blade frame",
+      "asset": "public/parts/raum-5efe/wiper-frame-rh550.glb",
+      "variant": "Nominal 550 mm complete blade; separate compound-link frame",
+      "oemReference": "85212-22420 / 85212-33170 (blade assembly)",
+      "dimensionsMm": null,
+      "origin": "Centre pivot origin, blade longitudinal axis X",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-wiper-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/457/45769cd3801bcfd26f287ce4204ccb79.png",
+        "https://kimblade.jp/products-code/code-toyota/"
+      ],
+      "geometryCertainty": "Manufacturer complete blade length; frame link spacing, rivets, claw and individual dimensions estimated"
+    },
+    {
+      "id": "body.wiper.frame_lh",
+      "nameRu": "Рама щётки 450 мм",
+      "nameEn": "LH conventional blade frame",
+      "asset": "public/parts/raum-5efe/wiper-frame-lh450.glb",
+      "variant": "Nominal 450 mm complete blade; separate compound-link frame",
+      "oemReference": "85222-20390 / 85222-46011 / 85222-22780 (blade assembly)",
+      "dimensionsMm": null,
+      "origin": "Centre pivot origin, blade longitudinal axis X",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-wiper-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/457/45769cd3801bcfd26f287ce4204ccb79.png",
+        "https://kimblade.jp/products-code/code-toyota/"
+      ],
+      "geometryCertainty": "Catalogue complete blade IDs and length; frame geometry and variant-specific compatibility approximated"
+    },
+    {
+      "id": "body.wiper.rubber_rh",
+      "nameRu": "Резинка 550 мм",
+      "nameEn": "RH wiping rubber insert",
+      "asset": "public/parts/raum-5efe/wiper-rubber-rh550.glb",
+      "variant": "550 mm nominal front driver-side rubber profile example",
+      "oemReference": "85214-33110 / 85214-48010",
+      "dimensionsMm": {
+        "length": 550
+      },
+      "origin": "Centre pivot origin, wiping lip below -Y",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-wiper-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/457/45769cd3801bcfd26f287ce4204ccb79.png",
+        "https://kimblade.jp/products-code/code-toyota/"
+      ],
+      "geometryCertainty": "Nominal blade length; rubber cross-section and unloaded curvature visually reconstructed"
+    },
+    {
+      "id": "body.wiper.rubber_lh",
+      "nameRu": "Резинка 450 мм",
+      "nameEn": "LH wiping rubber insert",
+      "asset": "public/parts/raum-5efe/wiper-rubber-lh450.glb",
+      "variant": "450 mm nominal front passenger-side rubber profile example",
+      "oemReference": "85214-20350 / 85214-46011",
+      "dimensionsMm": {
+        "length": 450
+      },
+      "origin": "Centre pivot origin, wiping lip below -Y",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-wiper-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/457/45769cd3801bcfd26f287ce4204ccb79.png",
+        "https://kimblade.jp/products-code/code-toyota/"
+      ],
+      "geometryCertainty": "Nominal blade length; rubber cross-section and unloaded curvature visually reconstructed"
+    },
+    {
+      "id": "body.wiper.rail_rh",
+      "nameRu": "Рельс резинки 550 мм",
+      "nameEn": "RH backing rail",
+      "asset": "public/parts/raum-5efe/wiper-rail-rh550.glb",
+      "variant": "Elastic metal backing rail, two instances in blade",
+      "oemReference": "85224-33040 / 85224-20310 (catalogue backing plates, variant not verified)",
+      "dimensionsMm": null,
+      "origin": "Pivot centre; longitudinal X, offset across blade in assembly",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-wiper-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/457/45769cd3801bcfd26f287ce4204ccb79.png"
+      ],
+      "geometryCertainty": "Rail length/cross-section and exact stamping number are estimates"
+    },
+    {
+      "id": "body.wiper.rail_lh",
+      "nameRu": "Рельс резинки 450 мм",
+      "nameEn": "LH backing rail",
+      "asset": "public/parts/raum-5efe/wiper-rail-lh450.glb",
+      "variant": "Elastic metal backing rail, two instances in blade",
+      "oemReference": "85224-33040 / 85224-20310 (catalogue backing plates, variant not verified)",
+      "dimensionsMm": null,
+      "origin": "Pivot centre; longitudinal X, offset across blade in assembly",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-wiper-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/457/45769cd3801bcfd26f287ce4204ccb79.png"
+      ],
+      "geometryCertainty": "Rail length/cross-section and exact stamping number are estimates"
+    },
+    {
+      "id": "body.wiper.arm_rh",
+      "nameRu": "Правый поводок",
+      "nameEn": "Right wiper arm",
+      "asset": "public/parts/raum-5efe/wiper-arm-rh.glb",
+      "variant": "Diagram-shaped arm with real open J-hook, local shank, spline bore and spring",
+      "oemReference": "85211-46011",
+      "dimensionsMm": null,
+      "origin": "J-hook pivot at origin; extension toward -X",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-wiper-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/457/45769cd3801bcfd26f287ce4204ccb79.png",
+        "https://kimblade.jp/products-code/code-toyota/",
+        "https://acdelco.com.au/cms/pdf/Upload/ACDelco-Conventional-Blade-9x4-J-Hook-Install-guide-2023.pdf"
+      ],
+      "geometryCertainty": "Hook type confirmed; local 9×4-style hook example, length, spline, spring and actual mounting geometry unverified"
+    },
+    {
+      "id": "body.wiper.arm_lh",
+      "nameRu": "Левый поводок",
+      "nameEn": "Left wiper arm",
+      "asset": "public/parts/raum-5efe/wiper-arm-lh.glb",
+      "variant": "Diagram-shaped arm with real open J-hook, local shank, spline bore and spring",
+      "oemReference": "85221-46010",
+      "dimensionsMm": null,
+      "origin": "J-hook pivot at origin; extension toward -X",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-wiper-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/457/45769cd3801bcfd26f287ce4204ccb79.png",
+        "https://kimblade.jp/products-code/code-toyota/",
+        "https://acdelco.com.au/cms/pdf/Upload/ACDelco-Conventional-Blade-9x4-J-Hook-Install-guide-2023.pdf"
+      ],
+      "geometryCertainty": "Hook type confirmed; local 9×4-style hook example, length, spline, spring and actual mounting geometry unverified"
+    },
+    {
+      "id": "body.wiper.adapter",
+      "nameRu": "Адаптер крючка",
+      "nameEn": "J-hook blade adapter",
+      "asset": "public/parts/raum-5efe/wiper-hook-adapter.glb",
+      "variant": "Visual conventional hook adapter with through pivot bore; no separate verified factory part number",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Centre pivot at origin",
+      "sources": [
+        "https://kimblade.jp/products-code/code-toyota/",
+        "https://acdelco.com.au/cms/pdf/Upload/ACDelco-Conventional-Blade-9x4-J-Hook-Install-guide-2023.pdf",
+        "https://federalmogul-prod-65a.adobecqms.net/content/loc-na/loc-mx/fmmp-champion/en_US/Technical/Installation-Guides/Wiper-Blade-Installation-Guide.html"
+      ],
+      "geometryCertainty": "Installation principle from manufacturer guides; exact OEM clip and dimensions not confirmed"
+    },
+    {
+      "id": "body.wiper.tab",
+      "nameRu": "Язычок фиксатора",
+      "nameEn": "Adapter release tab",
+      "asset": "public/parts/raum-5efe/wiper-release-tab.glb",
+      "variant": "Illustrative separated release feature, highlighted orange for education",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Local adapter origin",
+      "sources": [
+        "https://acdelco.com.au/cms/pdf/Upload/ACDelco-Conventional-Blade-9x4-J-Hook-Install-guide-2023.pdf",
+        "https://federalmogul-prod-65a.adobecqms.net/content/loc-na/loc-mx/fmmp-champion/en_US/Technical/Installation-Guides/Wiper-Blade-Installation-Guide.html"
+      ],
+      "geometryCertainty": "Actual tab may be molded into adapter; no separate factory SKU; geometry/colour explanatory",
+      "minimumTriangles": 100
+    },
+    {
+      "id": "body.wiper.arm_nut",
+      "nameRu": "Гайка поводка",
+      "nameEn": "Wiper arm retaining nut",
+      "asset": "public/parts/raum-5efe/wiper-arm-nut.glb",
+      "variant": "Open-bore flanged hex nut",
+      "oemReference": "90179-08113",
+      "dimensionsMm": null,
+      "origin": "Bearing face Y=0",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-wiper-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/457/45769cd3801bcfd26f287ce4204ccb79.png"
+      ],
+      "geometryCertainty": "Catalogue reference; exact thread/hex size not verified"
+    },
+    {
+      "id": "body.wiper.arm_cap",
+      "nameRu": "Колпачок поводка",
+      "nameEn": "Wiper arm nut cover",
+      "asset": "public/parts/raum-5efe/wiper-arm-cap.glb",
+      "variant": "Local hollow cover",
+      "oemReference": "85292-12020 / 85292-01020",
+      "dimensionsMm": null,
+      "origin": "Open underside at Y=0",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-wiper-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/457/45769cd3801bcfd26f287ce4204ccb79.png"
+      ],
+      "geometryCertainty": "Catalogue variant references; exact cover profile unverified"
+    },
+    {
+      "id": "context.wiper.protection",
+      "nameRu": "Полотенце на стекле",
+      "nameEn": "Folded towel on local windshield context",
+      "asset": "public/parts/raum-5efe/wiper-protection-context.glb",
+      "variant": "Static educational scene, not a vehicle part",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Glass surface at Y=0",
+      "sources": [
+        "https://federalmogul-prod-65a.adobecqms.net/content/loc-na/loc-mx/fmmp-champion/en_US/Technical/Installation-Guides/Wiper-Blade-Installation-Guide.html"
+      ],
+      "geometryCertainty": "Not a complete windscreen or actual measurements; represents user-supplied protection only"
     }
   ],
   "integration": {
@@ -446,6 +654,6 @@
         "intent": "Inspect gasket on filter base"
       }
     ],
-    "missing": "Exact factory mounting locations, pan/air-cleaner/cap dimensions, oil dipstick calibration, battery variant/retainer/terminal dimensions and full intake and wiring routing remain unverified. Local scenes teach safe motion only."
+    "missing": "Exact factory locations and measurements, dipstick calibration, full intake/wiring routes, vehicle-specific hook/adapter dimensions and actual arm spring state remain unverified. Wiper protection context does not simulate arm release or actual windshield geometry."
   }
 }

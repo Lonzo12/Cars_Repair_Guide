@@ -2,18 +2,18 @@ import bpy, math
 from mathutils import Vector
 from pathlib import Path
 P=Path(__file__).resolve().parent
-for name,expected in [('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',(19,19,30.2)),('drain-washer.glb',(21,21,1.4)),('oil-filler-cap.glb',None),('oil-filler-gasket.glb',None),('oil-level-gauge.glb',None),('oil-level-guide.glb',None),('oil-pan.glb',None),('air-filter-a1165.glb',(180,167,51)),('air-cleaner-case.glb',None),('air-cleaner-cap.glb',None),('air-cleaner-clip.glb',None),('air-intake-hose.glb',None),('air-hose-clamp.glb',None),('air-inlet-snorkel.glb',None),('air-resonator.glb',None),('battery-b19r.glb',(187,127,227)),('battery-carrier.glb',None),('battery-hold-down.glb',None),('battery-clamp-rod-a.glb',None),('battery-clamp-rod-b.glb',None),('battery-clamp-nut.glb',None),('battery-terminal-positive.glb',None),('battery-terminal-negative.glb',None),('battery-positive-cover.glb',None)]:
+for name,expected in [('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',(19,19,30.2)),('drain-washer.glb',(21,21,1.4)),('oil-filler-cap.glb',None),('oil-filler-gasket.glb',None),('oil-level-gauge.glb',None),('oil-level-guide.glb',None),('oil-pan.glb',None),('air-filter-a1165.glb',(180,167,51)),('air-cleaner-case.glb',None),('air-cleaner-cap.glb',None),('air-cleaner-clip.glb',None),('air-intake-hose.glb',None),('air-hose-clamp.glb',None),('air-inlet-snorkel.glb',None),('air-resonator.glb',None),('battery-b19r.glb',(187,127,227)),('battery-carrier.glb',None),('battery-hold-down.glb',None),('battery-clamp-rod-a.glb',None),('battery-clamp-rod-b.glb',None),('battery-clamp-nut.glb',None),('battery-terminal-positive.glb',None),('battery-terminal-negative.glb',None),('battery-positive-cover.glb',None),('wiper-frame-rh550.glb',None),('wiper-frame-lh450.glb',None),('wiper-rubber-rh550.glb',(550,None,None)),('wiper-rubber-lh450.glb',(450,None,None)),('wiper-rail-rh550.glb',None),('wiper-rail-lh450.glb',None),('wiper-arm-rh.glb',None),('wiper-arm-lh.glb',None),('wiper-hook-adapter.glb',None),('wiper-release-tab.glb',None),('wiper-arm-nut.glb',None),('wiper-arm-cap.glb',None),('wiper-protection-context.glb',None)]:
  bpy.ops.wm.read_factory_settings(use_empty=True)
  bpy.ops.import_scene.gltf(filepath=str(P.parent.parent/'public'/'parts'/'raum-5efe'/name))
  v=[o.matrix_world@Vector(c) for o in bpy.context.scene.objects if o.type=='MESH' for c in o.bound_box]
  dims=[1000*(max(x[i] for x in v)-min(x[i] for x in v)) for i in range(3)]
  print(name,'mm:',[round(d,3) for d in dims],flush=True)
  if expected is not None:
-  assert all(abs(a-b)<.25 for a,b in zip(dims,expected)),(dims,expected)
+  assert all(b is None or abs(a-b)<.25 for a,b in zip(dims,expected)),(dims,expected)
  else:
   # Visual estimate only, not a measured OEM dimension. Check nonzero geometry
   # and plausible scale rather than pretending the mesh is factory calibrated.
-  assert min(dims)>0 and max(dims)<600, dims
+  assert min(dims)>0 and max(dims)<(800 if name=='wiper-protection-context.glb' else 600), dims
  # Ray tests use Blender's imported metre coordinates. Verify actual voids,
  # not opaque decals, without treating the visual model as a production drawing.
  def ray(name,start,direction):
@@ -59,4 +59,16 @@ for name,expected in [('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',
   # Geometry vertices are local to the root; verify R layout looking at terminal side (-Y).
   center=lambda o:sum((o.matrix_world@Vector(c) for c in o.bound_box),Vector())/8
   assert center(pos).x>0 and center(neg).x<0 and center(pos).y<0 and center(neg).y<0,'R polarity reversed'
+ if name in ('wiper-arm-rh.glb','wiper-arm-lh.glb'):
+  # An actual open J-shaped ribbon, not a solid loop.
+  assert not ray('wiper_arm.j_hook',(0,0,0),(-1,0,0))[0], 'return hook blocked'
+  hit,pt=ray('wiper_arm.j_hook',(-.022,0,0),(1,0,0));assert hit and .004<pt.x<.012,'curved hook tip missing'
+ if name=='wiper-hook-adapter.glb':
+  assert not ray('wiper_adapter.open_pivot_bore',(0,-.020,0),(0,1,0))[0], 'adapter pivot bore blocked'
+  assert not ray('wiper_adapter.inner_guide',(0,-.020,0),(0,1,0))[0], 'guide blocks pivot bore'
+ if name=='wiper-arm-nut.glb':
+  assert not ray('wiper_arm_nut.hex',(0,0,-.02),(0,0,1))[0], 'arm nut bore blocked'
+ if name=='wiper-arm-cap.glb':
+  hit,pt=ray('wiper_arm_cap.hollow_inner_lip',(.001,0,-.02),(0,0,1));assert hit and pt.z>.01,'arm cap cavity blocked'
+  hit,pt=ray('wiper_arm_cap.closed_crown',(0,0,-.02),(0,0,1));assert hit and pt.z>.01,'cap center uncapped'
 print('ALL_IMPORTED_AND_BOUNDS_CHECKED',flush=True)

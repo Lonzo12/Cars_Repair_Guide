@@ -21,5 +21,5 @@ for part in data['parts']:
    n=g['accessors'][prim['indices']]['count']; assert n%3==0;count+=n//3
  names=[n.get('name') for n in g['nodes']]
  print(p.name,len(b),'bytes',count,'triangles',len(names),'named nodes')
- assert count>200 and len(names)>=2
+ assert count>=part.get("minimumTriangles",200) and len(names)>=2
 print('VALID_GLTF_ASSETS_AND_REGISTRY')
