@@ -1,0 +1,35 @@
+import assert from 'node:assert/strict';
+import {chromium} from 'playwright';
+import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
+const counts={charcoal_canister:14,purge_vsv:9,air_control_valve:6,crankcase_ventilation:10,map_vacuum_sensor:13,evap_purge_system:28,oxygen_sensor:10,efi_temperature_knock_sensors:13};
+for(const [id,n] of Object.entries(counts))assert.equal(validateAssembly(vid,getAssembly(vid,id)),n);
+assert.equal(filterParts(getVehicle(vid)).length,716);
+assert.equal(validateAssembly(vid,getAssembly(vid,'engine_bay')),1238);
+const evap=getAssembly(vid,'evap_purge_system'),ins=assemblyInstances(evap);
+assert.equal(ins.filter(i=>i.partId==='engine.air.vacuum_canister_shell').length,1);
+assert.equal(ins.filter(i=>i.partId==='engine.air.vacuum_vsv_body').length,1);
+const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:['--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});
+const root=process.env.TEST_URL||'http://127.0.0.1:4173';
+try{
+ const p=await b.newPage({viewport:{width:1360,height:1000}});p.setDefaultTimeout(180000);const errors=[];p.on('pageerror',e=>errors.push(e.message));
+ const host=p.locator('.part-model-canvas');
+ const ready=async n=>p.waitForFunction(n=>{const e=document.querySelector('.part-model-canvas');return e?.dataset.partState==='ready'&&+e.dataset.visibleInstances===n},n);
+ const shot=async n=>{if(process.env.DOCS==='1')await p.screenshot({path:'docs/'+n+'.png'})};
+ const route=async(id,n)=>{await p.goto(root+'/'+assemblyHref(vid,id));await ready(n);console.log('ready',id,n)};
+ const explode=async name=>{const a=await host.locator('canvas').screenshot();await p.locator('#assembly-disassemble').click();await p.waitForSelector('.part-model-canvas[data-explode="1"]');assert(!a.equals(await host.locator('canvas').screenshot()));await shot(name)};
+ await route('charcoal_canister',14);await shot('vacuum-canister-desktop');await explode('vacuum-canister-exploded-desktop');
+ await p.locator('[data-isolate="charcoal"]').click();await ready(1);
+ await route('purge_vsv',9);await shot('vacuum-vsv-desktop');await explode('vacuum-vsv-exploded-desktop');
+ await route('air_control_valve',6);await shot('vacuum-air-control');
+ await route('crankcase_ventilation',10);await shot('vacuum-pcv');
+ await route('map_vacuum_sensor',13);await shot('vacuum-map');await explode('vacuum-map-exploded');
+ await route('evap_purge_system',28);await shot('vacuum-evap-system');
+ await route('oxygen_sensor',10);await shot('vacuum-oxygen');await explode('vacuum-oxygen-exploded');
+ await p.locator('[data-isolate="oxygen-zirconia"]').click();await ready(1);
+ await route('efi_temperature_knock_sensors',13);await shot('vacuum-efi-sensors');await explode('vacuum-efi-sensors-exploded');
+ await p.locator('[data-isolate-group="knock"]').click();await ready(5);await shot('vacuum-knock-group');
+ await p.goto(root+'/'+partHref(vid,'engine.exhaust.sensor_oxygen_tip'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert((await host.locator('canvas').screenshot()).length>2000);
+ await route('evap_purge_system',28);await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot('vacuum-evap-mobile');
+ await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await route('evap_purge_system',28);await p.context().setOffline(false);assert.deepEqual(errors,[]);
+ console.log('VACUUM_SENSOR_BROWSER_PASS: eight assemblies, explode, isolation, individual sensor, mobile/offline');
+}finally{await b.close()}

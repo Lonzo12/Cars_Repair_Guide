@@ -74,6 +74,7 @@ const groupDefinitions = [
   ["steering", "Рулевое управление", "other"],
   ["transmission", "Трансмиссия", "other"],
   ["interior", "Салон", "other"],
+  ["electrical", "Электроника и датчики", "other"],
 ];
 export const partGroups = Object.freeze(
   groupDefinitions

@@ -25,7 +25,7 @@ function at(i){
  return bbox(i.partId).clone().applyMatrix4(m);
 }
 const bay=getAssembly(vid,"engine_bay"),sec=getAssembly(vid,"secondary_accessory_drive"),dual=getAssembly(vid,"dual_accessory_drive");
-assert.equal(filterParts(getVehicle(vid)).length,644);
+assert.equal(filterParts(getVehicle(vid)).length,716);
 assert.equal(validateAssembly(vid,bay),1238);
 assert.equal(validateAssembly(vid,sec),4);
 assert.equal(validateAssembly(vid,dual),8);

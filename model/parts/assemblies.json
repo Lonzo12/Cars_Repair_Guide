@@ -82710,6 +82710,2234 @@
           ]
         }
       ]
+    },
+    {
+      "id": "charcoal_canister",
+      "title": "Угольный адсорбер Toyota Raum",
+      "subtitle": "Корпус · гранулы · фильтры · крепления",
+      "group": "air",
+      "description": "Оригинальная разборная учебная реконструкция EXZ10 2000 5E-FE по каталогу. Внутренности, размеры, посадки, материалы и прокладка условны; не заводской CAD, не схема подключения, ремонтный регламент, калибровка или рабочие электрические/пневматические параметры. Завальцованные и герметичные узлы разделены только для изучения устройства. Внутреннее наполнение показано по типовой конструкции; место крепления пока условно.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/fuel-tank-tube?model_dir=146110",
+        "https://xparts.kbsr.co.jp/catalog/M/878/8788a0d03b6b978e0b0284dbf17a17e3.png"
+      ],
+      "direction": [
+        1.15,
+        0.85,
+        1.45
+      ],
+      "groups": [
+        {
+          "id": "housing",
+          "title": "Цилиндрическая оболочка и две крышки",
+          "instances": [
+            {
+              "id": "shell",
+              "partId": "engine.air.vacuum_canister_shell",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "top",
+              "partId": "engine.air.vacuum_canister_top",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.15,
+                0.0
+              ]
+            },
+            {
+              "id": "bottom",
+              "partId": "engine.air.vacuum_canister_bottom",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.135,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "media",
+          "title": "Активированный уголь, фильтры, перфорированные пластины и прижим",
+          "instances": [
+            {
+              "id": "charcoal",
+              "partId": "engine.air.vacuum_canister_charcoal",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.03,
+                0.0
+              ]
+            },
+            {
+              "id": "screen-1",
+              "partId": "engine.air.vacuum_canister_screen",
+              "position": [
+                0.0,
+                -0.041,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.11,
+                0.045
+              ]
+            },
+            {
+              "id": "foam-1",
+              "partId": "engine.air.vacuum_canister_foam",
+              "position": [
+                0.0,
+                -0.044,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.13,
+                0.07
+              ]
+            },
+            {
+              "id": "screen-2",
+              "partId": "engine.air.vacuum_canister_screen",
+              "position": [
+                0.0,
+                0.043,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.11,
+                0.045
+              ]
+            },
+            {
+              "id": "foam-2",
+              "partId": "engine.air.vacuum_canister_foam",
+              "position": [
+                0.0,
+                0.046,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.13,
+                0.07
+              ]
+            },
+            {
+              "id": "spring",
+              "partId": "engine.air.vacuum_canister_retainer_spring",
+              "position": [
+                0.0,
+                0.048,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                0.15,
+                0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mount",
+          "title": "Обойма и крепёж",
+          "instances": [
+            {
+              "id": "bracket",
+              "partId": "engine.air.vacuum_canister_bracket",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                -0.055,
+                0.0
+              ]
+            },
+            {
+              "id": "bolt-1",
+              "partId": "engine.air.vacuum_canister_bolt",
+              "position": [
+                -0.055,
+                0.0,
+                -0.023
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.175,
+                -0.05,
+                -0.046
+              ]
+            },
+            {
+              "id": "bolt-2",
+              "partId": "engine.air.vacuum_canister_bolt",
+              "position": [
+                -0.055,
+                0.0,
+                0.023
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.175,
+                -0.05,
+                0.046
+              ]
+            },
+            {
+              "id": "band-bolt",
+              "partId": "engine.air.vacuum_canister_band_bolt",
+              "position": [
+                0.055,
+                0.0,
+                0.0055
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.125,
+                0.04,
+                0.08
+              ]
+            },
+            {
+              "id": "band-nut",
+              "partId": "engine.air.vacuum_canister_band_nut",
+              "position": [
+                0.055,
+                0.0,
+                -0.0055
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.125,
+                0.04,
+                -0.08
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purge_vsv",
+      "title": "Вакуумный клапан продувки VSV",
+      "subtitle": "Корпус · катушка · шток · пружина · разъём",
+      "group": "air",
+      "description": "Оригинальная разборная учебная реконструкция EXZ10 2000 5E-FE по каталогу. Внутренности, размеры, посадки, материалы и прокладка условны; не заводской CAD, не схема подключения, ремонтный регламент, калибровка или рабочие электрические/пневматические параметры. Завальцованные и герметичные узлы разделены только для изучения устройства. ",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/vacuum-piping-05-1997-04-2002-9705-0204-5efe-exz10-9705-5efe-exz15",
+        "https://xparts.kbsr.co.jp/catalog/M/c09/c091dce1804af754d0ffae7da76cc8d6.png",
+        "https://baza.drom.ru/vladivostok/sell_spare_parts/vakuumnyj-klapan-toyota-original-japonija-104281222.html"
+      ],
+      "direction": [
+        1.15,
+        0.85,
+        1.45
+      ],
+      "groups": [
+        {
+          "id": "vsv",
+          "title": "Клапан продувки: корпус, катушка, шток, седло и пружина",
+          "instances": [
+            {
+              "id": "vsv-body",
+              "partId": "engine.air.vacuum_vsv_body",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.075,
+                0.0
+              ]
+            },
+            {
+              "id": "vsv-solenoid-shell",
+              "partId": "engine.air.vacuum_vsv_solenoid_shell",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "vsv-coil",
+              "partId": "engine.air.vacuum_vsv_coil",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.045,
+                0.0
+              ]
+            },
+            {
+              "id": "vsv-plunger",
+              "partId": "engine.air.vacuum_vsv_plunger",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.07,
+                0.0
+              ]
+            },
+            {
+              "id": "vsv-endcap",
+              "partId": "engine.air.vacuum_vsv_endcap",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.095,
+                0.0
+              ]
+            },
+            {
+              "id": "vsv-bracket",
+              "partId": "engine.air.vacuum_vsv_bracket",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                -0.04,
+                0.0
+              ]
+            },
+            {
+              "id": "seat",
+              "partId": "engine.air.vacuum_vsv_valve_seat",
+              "position": [
+                0.0,
+                -0.012,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.095,
+                0.045
+              ]
+            },
+            {
+              "id": "spring",
+              "partId": "engine.air.vacuum_vsv_spring",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.09,
+                0.03
+              ]
+            },
+            {
+              "id": "bolt",
+              "partId": "engine.air.vacuum_vsv_mount_bolt",
+              "position": [
+                0.027,
+                -0.0087,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.07,
+                0.03
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "air_control_valve",
+      "title": "Клапан управления воздухом 5E-FE",
+      "subtitle": "Корпус · штуцеры · шток · шланг",
+      "group": "air",
+      "description": "Оригинальная разборная учебная реконструкция EXZ10 2000 5E-FE по каталогу. Внутренности, размеры, посадки, материалы и прокладка условны; не заводской CAD, не схема подключения, ремонтный регламент, калибровка или рабочие электрические/пневматические параметры. Завальцованные и герметичные узлы разделены только для изучения устройства. ",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/vacuum-piping-05-1997-04-2002-9705-0204-5efe-exz10-9705-5efe-exz15",
+        "https://xparts.kbsr.co.jp/catalog/M/c09/c091dce1804af754d0ffae7da76cc8d6.png"
+      ],
+      "direction": [
+        1.15,
+        0.85,
+        1.45
+      ],
+      "groups": [
+        {
+          "id": "air-control",
+          "title": "Клапан управления воздухом и условный внутренний механизм",
+          "instances": [
+            {
+              "id": "air-control-base",
+              "partId": "engine.air.vacuum_air_control_base",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.05,
+                0.0
+              ]
+            },
+            {
+              "id": "air-control-gasket",
+              "partId": "engine.air.vacuum_air_control_gasket",
+              "position": [
+                0.0,
+                0.001,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.045,
+                0.0
+              ]
+            },
+            {
+              "id": "air-control-body",
+              "partId": "engine.air.vacuum_air_control_body",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.065,
+                0.0
+              ]
+            },
+            {
+              "id": "air-control-pintle",
+              "partId": "engine.air.vacuum_air_control_pintle",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0.04,
+                0.0
+              ]
+            },
+            {
+              "id": "air-control-spring",
+              "partId": "engine.air.vacuum_air_control_spring",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.06,
+                0.0
+              ]
+            },
+            {
+              "id": "hose",
+              "partId": "engine.air.vacuum_air_control_hose",
+              "position": [
+                0.005,
+                0.022,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                0.065,
+                0.04
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crankcase_ventilation",
+      "title": "Вентиляция картера Toyota Raum",
+      "subtitle": "Клапан PCV · втулка · трубка · шланги",
+      "group": "air",
+      "description": "Оригинальная разборная учебная реконструкция EXZ10 2000 5E-FE по каталогу. Внутренности, размеры, посадки, материалы и прокладка условны; не заводской CAD, не схема подключения, ремонтный регламент, калибровка или рабочие электрические/пневматические параметры. Завальцованные и герметичные узлы разделены только для изучения устройства. Трасса к крышке и впуску показана условно, пока не совмещена с моторным отсеком.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/ventilation-hose-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3ab/3ab774e629cb95a2dbcab8ee7270955e.png",
+        "https://n-parts.pl/en/2852-pcv-breather-valve-toyota-12204-11040.html"
+      ],
+      "direction": [
+        1.15,
+        0.85,
+        1.45
+      ],
+      "groups": [
+        {
+          "id": "pcv",
+          "title": "Клапан вентиляции картера и втулка",
+          "instances": [
+            {
+              "id": "pcv-body",
+              "partId": "engine.air.vacuum_pcv_body",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.045,
+                0.0
+              ]
+            },
+            {
+              "id": "pcv-elbow",
+              "partId": "engine.air.vacuum_pcv_elbow",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.065,
+                0.0
+              ]
+            },
+            {
+              "id": "pcv-pintle",
+              "partId": "engine.air.vacuum_pcv_pintle",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.03,
+                0.0
+              ]
+            },
+            {
+              "id": "pcv-spring",
+              "partId": "engine.air.vacuum_pcv_spring",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.045,
+                0.0
+              ]
+            },
+            {
+              "id": "pcv-grommet",
+              "partId": "engine.air.vacuum_pcv_grommet",
+              "position": [
+                0.0,
+                -0.003,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.05,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hoses",
+          "title": "Шланги и отдельная металлическая вентиляционная трубка",
+          "instances": [
+            {
+              "id": "hose-two",
+              "partId": "engine.air.vacuum_pcv_hose_two",
+              "position": [
+                0.0,
+                0.028,
+                -0.022
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.085,
+                -0.04
+              ]
+            },
+            {
+              "id": "clip-1",
+              "partId": "engine.air.vacuum_ventilation_clamp",
+              "position": [
+                0.0,
+                0.028,
+                -0.022
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.08,
+                -0.05
+              ]
+            },
+            {
+              "id": "clip-2",
+              "partId": "engine.air.vacuum_ventilation_clamp",
+              "position": [
+                -0.083,
+                0.05,
+                -0.102
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.08,
+                -0.05
+              ]
+            },
+            {
+              "id": "breather-hose",
+              "partId": "engine.air.vacuum_ventilation_hose",
+              "position": [
+                0.04,
+                -0.003,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                -0.055,
+                -0.075
+              ]
+            },
+            {
+              "id": "breather-pipe",
+              "partId": "engine.air.vacuum_ventilation_pipe",
+              "position": [
+                -0.165,
+                0.031,
+                -0.074
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.1,
+                -0.075
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "map_vacuum_sensor",
+      "title": "Датчик абсолютного давления и вакуумный фильтр",
+      "subtitle": "Датчик MAP · фильтр · шланги · крепления",
+      "group": "air",
+      "description": "Оригинальная разборная учебная реконструкция EXZ10 2000 5E-FE по каталогу. Внутренности, размеры, посадки, материалы и прокладка условны; не заводской CAD, не схема подключения, ремонтный регламент, калибровка или рабочие электрические/пневматические параметры. Завальцованные и герметичные узлы разделены только для изучения устройства. ",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/electronic-fuel-injection-system-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/5e5/5e57051a1e6e30a686c3018d3d080800.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/vacuum-piping-05-1997-04-2002-9705-0204-5efe-exz10-9705-5efe-exz15",
+        "https://xparts.kbsr.co.jp/catalog/M/c09/c091dce1804af754d0ffae7da76cc8d6.png",
+        "https://www.farpost.ru/ulan-ude/zapchasti/datchik-absoljutnogo-davlenija-toyota-raum-exz10-5efe-38152070.html"
+      ],
+      "direction": [
+        1.15,
+        0.85,
+        1.45
+      ],
+      "groups": [
+        {
+          "id": "map",
+          "title": "Датчик абсолютного давления, разъём и плата",
+          "instances": [
+            {
+              "id": "housing",
+              "partId": "engine.air.vacuum_map_housing",
+              "position": [
+                0.0,
+                0.08,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.04,
+                0.0
+              ]
+            },
+            {
+              "id": "cover",
+              "partId": "engine.air.vacuum_map_cover",
+              "position": [
+                0.0,
+                0.0895,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "board",
+              "partId": "engine.air.vacuum_map_board",
+              "position": [
+                0.0,
+                0.085,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.06,
+                0.0
+              ]
+            },
+            {
+              "id": "connector",
+              "partId": "engine.air.vacuum_map_connector",
+              "position": [
+                0.0,
+                0.08,
+                -0.024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "bracket",
+              "partId": "engine.air.vacuum_map_bracket",
+              "position": [
+                0.0,
+                0.07,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                -0.045,
+                0.0
+              ]
+            },
+            {
+              "id": "bolt-1",
+              "partId": "engine.air.vacuum_map_bolt",
+              "position": [
+                -0.026,
+                0.072,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.078,
+                0.12,
+                0.04
+              ]
+            },
+            {
+              "id": "bolt-2",
+              "partId": "engine.air.vacuum_map_bolt",
+              "position": [
+                0.026,
+                0.072,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.078,
+                0.12,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "filter",
+          "title": "Вакуумный фильтр и открытые шланги",
+          "instances": [
+            {
+              "id": "filter-shell",
+              "partId": "engine.air.vacuum_gas_filter_shell",
+              "position": [
+                0.0,
+                0.0,
+                0.04
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                -0.03,
+                0.0
+              ]
+            },
+            {
+              "id": "filter-media",
+              "partId": "engine.air.vacuum_gas_filter_media",
+              "position": [
+                0.0,
+                0.0,
+                0.04
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                -0.02,
+                0.0
+              ]
+            },
+            {
+              "id": "end-low",
+              "partId": "engine.air.vacuum_gas_filter_end",
+              "position": [
+                0.0,
+                -0.009,
+                0.04
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.06,
+                0.035
+              ]
+            },
+            {
+              "id": "end-high",
+              "partId": "engine.air.vacuum_gas_filter_end",
+              "position": [
+                0.0,
+                0.009,
+                0.04
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0.0,
+                0.07,
+                0.03
+              ]
+            },
+            {
+              "id": "short-hose",
+              "partId": "engine.air.vacuum_gas_filter_hose",
+              "position": [
+                0.0,
+                0.023,
+                0.04
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.08,
+                0.065
+              ]
+            },
+            {
+              "id": "manifold-hose",
+              "partId": "engine.air.vacuum_map_hose",
+              "position": [
+                0.0,
+                -0.023,
+                0.04
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0.0,
+                -0.085,
+                0.08
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evap_purge_system",
+      "title": "Адсорбер и электромагнитный клапан продувки",
+      "subtitle": "Адсорбер · клапан VSV · шланги",
+      "group": "air",
+      "description": "Оригинальная разборная учебная реконструкция EXZ10 2000 5E-FE по каталогу. Внутренности, размеры, посадки, материалы и прокладка условны; не заводской CAD, не схема подключения, ремонтный регламент, калибровка или рабочие электрические/пневматические параметры. Завальцованные и герметичные узлы разделены только для изучения устройства. Относительная укладка условна; конец к впуску свободный до проверки трассы.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/fuel-tank-tube?model_dir=146110",
+        "https://xparts.kbsr.co.jp/catalog/M/878/8788a0d03b6b978e0b0284dbf17a17e3.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/vacuum-piping-05-1997-04-2002-9705-0204-5efe-exz10-9705-5efe-exz15",
+        "https://xparts.kbsr.co.jp/catalog/M/c09/c091dce1804af754d0ffae7da76cc8d6.png"
+      ],
+      "direction": [
+        1.15,
+        0.85,
+        1.45
+      ],
+      "groups": [
+        {
+          "id": "canister-housing",
+          "title": "Цилиндрическая оболочка и две крышки",
+          "instances": [
+            {
+              "id": "canister/shell",
+              "partId": "engine.air.vacuum_canister_shell",
+              "position": [
+                0.22,
+                -0.026,
+                0.116
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "canister/top",
+              "partId": "engine.air.vacuum_canister_top",
+              "position": [
+                0.22,
+                -0.026,
+                0.116
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.15,
+                0.0
+              ]
+            },
+            {
+              "id": "canister/bottom",
+              "partId": "engine.air.vacuum_canister_bottom",
+              "position": [
+                0.22,
+                -0.026,
+                0.116
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.135,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "canister-media",
+          "title": "Активированный уголь, фильтры, перфорированные пластины и прижим",
+          "instances": [
+            {
+              "id": "canister/charcoal",
+              "partId": "engine.air.vacuum_canister_charcoal",
+              "position": [
+                0.22,
+                -0.026,
+                0.116
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.03,
+                0.0
+              ]
+            },
+            {
+              "id": "canister/screen-1",
+              "partId": "engine.air.vacuum_canister_screen",
+              "position": [
+                0.22,
+                -0.067,
+                0.116
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.11,
+                0.045
+              ]
+            },
+            {
+              "id": "canister/foam-1",
+              "partId": "engine.air.vacuum_canister_foam",
+              "position": [
+                0.22,
+                -0.07,
+                0.116
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.13,
+                0.07
+              ]
+            },
+            {
+              "id": "canister/screen-2",
+              "partId": "engine.air.vacuum_canister_screen",
+              "position": [
+                0.22,
+                0.017,
+                0.116
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.11,
+                0.045
+              ]
+            },
+            {
+              "id": "canister/foam-2",
+              "partId": "engine.air.vacuum_canister_foam",
+              "position": [
+                0.22,
+                0.02,
+                0.116
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.13,
+                0.07
+              ]
+            },
+            {
+              "id": "canister/spring",
+              "partId": "engine.air.vacuum_canister_retainer_spring",
+              "position": [
+                0.22,
+                0.022,
+                0.116
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                0.15,
+                0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "canister-mount",
+          "title": "Обойма и крепёж",
+          "instances": [
+            {
+              "id": "canister/bracket",
+              "partId": "engine.air.vacuum_canister_bracket",
+              "position": [
+                0.22,
+                -0.026,
+                0.116
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                -0.055,
+                0.0
+              ]
+            },
+            {
+              "id": "canister/bolt-1",
+              "partId": "engine.air.vacuum_canister_bolt",
+              "position": [
+                0.165,
+                -0.026,
+                0.093
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.175,
+                -0.05,
+                -0.046
+              ]
+            },
+            {
+              "id": "canister/bolt-2",
+              "partId": "engine.air.vacuum_canister_bolt",
+              "position": [
+                0.165,
+                -0.026,
+                0.139
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.175,
+                -0.05,
+                0.046
+              ]
+            },
+            {
+              "id": "canister/band-bolt",
+              "partId": "engine.air.vacuum_canister_band_bolt",
+              "position": [
+                0.275,
+                -0.026,
+                0.1215
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.125,
+                0.04,
+                0.08
+              ]
+            },
+            {
+              "id": "canister/band-nut",
+              "partId": "engine.air.vacuum_canister_band_nut",
+              "position": [
+                0.275,
+                -0.026,
+                0.1105
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.125,
+                0.04,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vsv-vsv",
+          "title": "Клапан продувки: корпус, катушка, шток, седло и пружина",
+          "instances": [
+            {
+              "id": "vsv/vsv-body",
+              "partId": "engine.air.vacuum_vsv_body",
+              "position": [
+                0.15,
+                0.1,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.075,
+                0.0
+              ]
+            },
+            {
+              "id": "vsv/vsv-solenoid-shell",
+              "partId": "engine.air.vacuum_vsv_solenoid_shell",
+              "position": [
+                0.15,
+                0.1,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "vsv/vsv-coil",
+              "partId": "engine.air.vacuum_vsv_coil",
+              "position": [
+                0.15,
+                0.1,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.045,
+                0.0
+              ]
+            },
+            {
+              "id": "vsv/vsv-plunger",
+              "partId": "engine.air.vacuum_vsv_plunger",
+              "position": [
+                0.15,
+                0.1,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.07,
+                0.0
+              ]
+            },
+            {
+              "id": "vsv/vsv-endcap",
+              "partId": "engine.air.vacuum_vsv_endcap",
+              "position": [
+                0.15,
+                0.1,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.095,
+                0.0
+              ]
+            },
+            {
+              "id": "vsv/vsv-bracket",
+              "partId": "engine.air.vacuum_vsv_bracket",
+              "position": [
+                0.15,
+                0.1,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                -0.04,
+                0.0
+              ]
+            },
+            {
+              "id": "vsv/seat",
+              "partId": "engine.air.vacuum_vsv_valve_seat",
+              "position": [
+                0.15,
+                0.088,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.095,
+                0.045
+              ]
+            },
+            {
+              "id": "vsv/spring",
+              "partId": "engine.air.vacuum_vsv_spring",
+              "position": [
+                0.15,
+                0.1,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.09,
+                0.03
+              ]
+            },
+            {
+              "id": "vsv/bolt",
+              "partId": "engine.air.vacuum_vsv_mount_bolt",
+              "position": [
+                0.177,
+                0.0913,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.07,
+                0.03
+              ]
+            }
+          ]
+        },
+        {
+          "id": "purge-hoses",
+          "title": "Вакуумные магистрали продувки",
+          "instances": [
+            {
+              "id": "to-canister",
+              "partId": "engine.air.vacuum_purge_hose_180",
+              "position": [
+                0.159,
+                0.09,
+                0.024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "to-intake",
+              "partId": "engine.air.vacuum_purge_hose_200",
+              "position": [
+                0.141,
+                0.09,
+                0.024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.085,
+                0.0
+              ]
+            },
+            {
+              "id": "clamp-1",
+              "partId": "engine.air.vacuum_vacuum_hose_clamp",
+              "position": [
+                0.159,
+                0.09,
+                0.024
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.11,
+                0.04
+              ]
+            },
+            {
+              "id": "clamp-2",
+              "partId": "engine.air.vacuum_vacuum_hose_clamp",
+              "position": [
+                0.141,
+                0.09,
+                0.024
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.11,
+                0.04
+              ]
+            },
+            {
+              "id": "clamp-3",
+              "partId": "engine.air.vacuum_vacuum_hose_clamp",
+              "position": [
+                0.236,
+                0.054,
+                0.109
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.11,
+                0.04
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oxygen_sensor",
+      "title": "Лямбда-зонд Toyota Raum 5E-FE",
+      "subtitle": "Резьбовой корпус · защитная трубка · элемент · провод",
+      "group": "exhaust",
+      "description": "Оригинальная разборная учебная реконструкция EXZ10 2000 5E-FE по каталогу. Внутренности, размеры, посадки, материалы и прокладка условны; не заводской CAD, не схема подключения, ремонтный регламент, калибровка или рабочие электрические/пневматические параметры. Завальцованные и герметичные узлы разделены только для изучения устройства. NTK OZA670-EE16 / OE 89465-10060 указан в каталоге для EXZ10 05.1997–04.2002. Типовой разрез нагреваемого циркониевого датчика; не точный внутренний чертёж.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/switch-relay-computer-05-1997-engine-transmission-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/6e0/6e0d2b980c12737ce7458b20c88fb375.png",
+        "https://www.ngk-sparkplugs.jp/ntk/o2_sensor/list.pdf#page=36",
+        "https://ngksparkplugs.com/wp-content/uploads/2020/10/NTKO2SensorQA.pdf#page=9",
+        "https://www.denso-technic.com/images/document/engine-management-systems/ro/sonde-lambda-2020.pdf#page=348"
+      ],
+      "direction": [
+        1.15,
+        0.85,
+        1.45
+      ],
+      "groups": [
+        {
+          "id": "sensor",
+          "title": "Корпус, защитная трубка, керамика и нагреватель",
+          "instances": [
+            {
+              "id": "oxygen-body",
+              "partId": "engine.exhaust.sensor_oxygen_body",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "oxygen-tip",
+              "partId": "engine.exhaust.sensor_oxygen_tip",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.07,
+                0.0
+              ]
+            },
+            {
+              "id": "oxygen-zirconia",
+              "partId": "engine.exhaust.sensor_oxygen_zirconia",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.03,
+                0.0
+              ]
+            },
+            {
+              "id": "oxygen-heater",
+              "partId": "engine.exhaust.sensor_oxygen_heater",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.02,
+                0.0
+              ]
+            },
+            {
+              "id": "oxygen-terminal-insulator",
+              "partId": "engine.exhaust.sensor_oxygen_terminal_insulator",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.065,
+                0.0
+              ]
+            },
+            {
+              "id": "oxygen-upper-shell",
+              "partId": "engine.exhaust.sensor_oxygen_upper_shell",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.07,
+                0.0
+              ]
+            },
+            {
+              "id": "gasket",
+              "partId": "engine.exhaust.sensor_oxygen_gasket",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                -0.05,
+                0.0
+              ]
+            },
+            {
+              "id": "wire-grommet",
+              "partId": "engine.exhaust.sensor_oxygen_wire_grommet",
+              "position": [
+                0.0,
+                0.029,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.1,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "harness",
+          "title": "Кабель и электрический разъём",
+          "instances": [
+            {
+              "id": "cable",
+              "partId": "engine.exhaust.sensor_oxygen_cable",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.11,
+                0.04
+              ]
+            },
+            {
+              "id": "connector",
+              "partId": "engine.exhaust.sensor_oxygen_connector",
+              "position": [
+                0.16,
+                0.11,
+                0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.07,
+                0.14,
+                0.04
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "efi_temperature_knock_sensors",
+      "title": "Датчики температуры и детонации 5E-FE",
+      "subtitle": "Три датчика · отдельные корпуса и элементы",
+      "group": "electrical",
+      "description": "Оригинальная разборная учебная реконструкция EXZ10 2000 5E-FE по каталогу. Внутренности, размеры, посадки, материалы и прокладка условны; не заводской CAD, не схема подключения, ремонтный регламент, калибровка или рабочие электрические/пневматические параметры. Завальцованные и герметичные узлы разделены только для изучения устройства. Пока отдельная раскладка; точные посадки в двигателе не подтверждены.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/electronic-fuel-injection-system-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/5e5/5e57051a1e6e30a686c3018d3d080800.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/switch-relay-computer-05-1997-engine-transmission-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/6e0/6e0d2b980c12737ce7458b20c88fb375.png",
+        "https://autoparts.toyota.com/products/product/sensor-knock-control-8961552010"
+      ],
+      "direction": [
+        1.15,
+        0.85,
+        1.45
+      ],
+      "groups": [
+        {
+          "id": "coolant",
+          "title": "Датчик температуры охлаждающей жидкости",
+          "instances": [
+            {
+              "id": "coolant-temp-body",
+              "partId": "engine.electrical.sensor_coolant_temp_body",
+              "position": [
+                -0.08,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.06,
+                0.0
+              ]
+            },
+            {
+              "id": "coolant-temp-gasket",
+              "partId": "engine.electrical.sensor_coolant_temp_gasket",
+              "position": [
+                -0.08,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.045,
+                0.0
+              ]
+            },
+            {
+              "id": "coolant-temp-thermistor",
+              "partId": "engine.electrical.sensor_coolant_temp_thermistor",
+              "position": [
+                -0.08,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.015,
+                0.0
+              ]
+            },
+            {
+              "id": "coolant-temp-connector",
+              "partId": "engine.electrical.sensor_coolant_temp_connector",
+              "position": [
+                -0.08,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.075,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "air",
+          "title": "Датчик температуры воздуха на впуске",
+          "instances": [
+            {
+              "id": "air-temp-body",
+              "partId": "engine.electrical.sensor_air_temp_body",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.06,
+                0.0
+              ]
+            },
+            {
+              "id": "air-temp-element",
+              "partId": "engine.electrical.sensor_air_temp_element",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                0.02,
+                0.0
+              ]
+            },
+            {
+              "id": "air-temp-connector",
+              "partId": "engine.electrical.sensor_air_temp_connector",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.065,
+                0.0
+              ]
+            },
+            {
+              "id": "air-temp-grommet",
+              "partId": "engine.electrical.sensor_air_temp_grommet",
+              "position": [
+                0.0,
+                -0.003,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                -0.04,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "knock",
+          "title": "Резьбовой датчик детонации",
+          "instances": [
+            {
+              "id": "knock-body",
+              "partId": "engine.electrical.sensor_knock_body",
+              "position": [
+                0.08,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.055,
+                0.0
+              ]
+            },
+            {
+              "id": "knock-piezo",
+              "partId": "engine.electrical.sensor_knock_piezo",
+              "position": [
+                0.08,
+                0.009,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.048,
+                0.02,
+                0.0
+              ]
+            },
+            {
+              "id": "knock-mass",
+              "partId": "engine.electrical.sensor_knock_mass",
+              "position": [
+                0.08,
+                0.0125,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                0.015,
+                0.0
+              ]
+            },
+            {
+              "id": "knock-seal",
+              "partId": "engine.electrical.sensor_knock_seal",
+              "position": [
+                0.08,
+                0.017,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.065,
+                0.0
+              ]
+            },
+            {
+              "id": "knock-cover",
+              "partId": "engine.electrical.sensor_knock_cover",
+              "position": [
+                0.08,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.085,
+                0.0
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

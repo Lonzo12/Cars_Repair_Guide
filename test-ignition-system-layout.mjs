@@ -59,7 +59,7 @@ const bay = getAssembly(vid, "engine_bay"),
 assert.equal(validateAssembly(vid, ign), 26);
 assert.equal(validateAssembly(vid, head), 27);
 assert.equal(new Set(assemblyInstances(ign).map((i) => i.partId)).size, 16);
-assert.equal(filterParts(getVehicle(vid)).length, 644);
+assert.equal(filterParts(getVehicle(vid)).length, 716);
 assert.equal(validateAssembly(vid, bay), 1238);
 assert.equal(bay.initialVisible.length, 549);
 assert.equal(bay.sections.length, 20);

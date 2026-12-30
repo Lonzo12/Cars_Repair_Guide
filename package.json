@@ -32,7 +32,8 @@
     "test:ignition-system": "node test-ignition-system-layout.mjs && node test-ignition-system-browser.mjs",
     "test:fuel": "node test-fuel-supply-layout.mjs && node test-fuel-supply-browser.mjs",
     "test:exhaust": "node test-exhaust-browser.mjs",
-    "test:tank": "node test-fuel-tank-browser.mjs"
+    "test:tank": "node test-fuel-tank-browser.mjs",
+    "test:vacuum": "node test-vacuum-sensor-browser.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^6.0.0",
