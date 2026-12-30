@@ -434,6 +434,12 @@ export function raum() {
       disk(frame, alloy, x, y, z + s * 0.1, 0.03, 0.011);
     }
   // Cabin and underbody
+  box(frame, trim, -0.84, 0.493, 0, 0.105, 0.47, 1.485);
+  box(frame, trim, 0.132, 0.305, 0, 1.94, 0.06, 1.5);
+  for (const s of [-1, 1]) {
+    box(shell, 0x565454, 0.025, 0.633, s * 0.751, 1.865, 0.689, 0.078, 0.035);
+    box(shell, trim, -0.363, 0.716, s * 0.682, 0.52, 0.081, 0.108, 0.033);
+  }
   box(frame, trim, 0.043, 0.248, 0, 3.65, 0.135, 1.185);
   for (const a of axles) disk(frame, rubber, a, 0.29, 0, 0.048, 1.42);
   box(frame, trim, 1.484, 0.4, 0, 0.789, 0.161, 1.17);

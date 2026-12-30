@@ -1,6 +1,18 @@
 import { chromium } from "playwright";
 import assert from "node:assert/strict";
 import { guides } from "./guides.js";
+import { Box3 } from "three";
+import { raum, specs } from "./raum.js";
+const { shell, frame } = raum();
+const bounds = new Box3().setFromObject(shell);
+const panels = new Box3().setFromObject(
+  shell.children.find((o) => o.material.color.getHex() === 0xbec6ce),
+);
+const mm = (n) => Math.round(n * 1000);
+assert.equal(mm(bounds.max.x - bounds.min.x), 4045);
+assert.equal(mm(panels.max.z - panels.min.z), 1685);
+assert.equal(mm(bounds.max.y - new Box3().setFromObject(frame).min.y), 1535);
+assert.equal(mm(specs.base), 2520);
 const browser = await chromium.launch({
   executablePath: process.env.CHROMIUM_PATH || "/usr/bin/chromium",
   args: ["--enable-unsafe-swiftshader"],
@@ -48,7 +60,12 @@ try {
   await page.tap(".modes button:nth-child(2)");
   await page.waitForTimeout(300);
   await shot("inside");
+  await page.tap(".modes button:nth-child(3)");
+  await page.waitForSelector(".viewer.cabin");
+  await page.waitForTimeout(350);
+  await shot("cabin");
   await page.tap(".modes button:last-child");
+  assert.equal(await page.textContent(".modes .active"), "Деталь");
   await page.tap("#next");
   await page.reload();
   await page.waitForSelector('#step strong:text("ШАГ 2")');

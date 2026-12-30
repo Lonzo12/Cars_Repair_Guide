@@ -659,3 +659,25 @@ button:disabled {
     gap: 0;
   }
 }
+.cabin strong,
+.cabin footer {
+  background: #fff9ebeb;
+  padding: 5px 9px;
+  border-radius: 14px;
+}
+.cabin footer {
+  width: fit-content;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  bottom: 6px;
+}
+@media (max-width: 400px) {
+  .modes button {
+    padding: 0 10px;
+    font-size: 12px;
+  }
+  .cabin footer {
+    font-size: 10px;
+  }
+}

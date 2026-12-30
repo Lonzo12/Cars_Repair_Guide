@@ -62,34 +62,44 @@ export function viewer(host, id) {
   controls.addEventListener("change", draw);
   const tabs = host.parentNode.querySelector(".modes");
   function reset() {
-    shell.visible = mode === 0;
-    frame.visible = mode !== 2;
+    const cabin = mode === 2;
+    host.parentElement.classList.toggle("cabin", cabin);
+    camera.fov = cabin ? 94 : 36;
+    camera.updateProjectionMatrix();
+    shell.visible = mode === 0 || cabin;
+    frame.visible = mode !== 3;
     for (const [k, p] of Object.entries(parts))
       p.visible =
-        mode === 2
+        mode === 3
           ? k === id
           : mode === 1
             ? !["lamp", "wiper"].includes(k) || k === id
             : ["lamp", "wiper"].includes(k);
-    const target = mode === 2 ? parts[id].position : new T.Vector3(0, 0.8, 0);
+    const target = mode === 3 ? parts[id].position : new T.Vector3(0, 0.8, 0);
     controls.target.copy(target);
     const size =
-      mode === 2 ? { lamp: 2, wiper: 1.55, oil: 1 }[id] || 0.75 : 4.8;
+      mode === 3 ? { lamp: 2, wiper: 1.55, oil: 1 }[id] || 0.75 : 4.8;
     const dist =
-      (size * (mode === 1 ? 1.82 : 1.6)) / Math.min(camera.aspect, 1.23);
+      (size * (mode === 1 ? 1.98 : 1.67)) / Math.min(camera.aspect, 1.23);
     controls.minDistance = dist * 0.18;
     controls.maxDistance = dist * 2.5;
     camera.position
       .set(-1.45, mode === 1 ? 2.2 : 0.55, 1.65)
       .setLength(dist)
       .add(target);
+    if (cabin) {
+      controls.minDistance = 0.27;
+      controls.maxDistance = 0.61;
+      controls.target.set(-0.55, 0.868, -0.174);
+      camera.position.set(-0.092, 1.18, -0.185);
+    }
     controls.update();
     Array.from(tabs.children).forEach(
       (b, i) => (b.className = i === mode ? "active" : ""),
     );
     draw();
   }
-  ["Кузов", "Внутри", "Деталь"].forEach((name, i) => {
+  ["Кузов", "Внутри", "Салон", "Деталь"].forEach((name, i) => {
     const b = document.createElement("button");
     b.textContent = name;
     b.onclick = () => {
