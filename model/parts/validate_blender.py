@@ -2,7 +2,7 @@ import bpy, math, json, os
 from mathutils import Vector
 from pathlib import Path
 P=Path(__file__).resolve().parent
-rotating_assets=[(Path(p['asset']).name,None) for p in json.loads((P/'parts.json').read_text())['parts'] if p['id'].startswith(('engine.starter.','engine.charging.','engine.shortblock.','engine.cylinderhead.','engine.timing.','engine.oilpump.'))]
+rotating_assets=[(Path(p['asset']).name,None) for p in json.loads((P/'parts.json').read_text())['parts'] if p['id'].startswith(('engine.starter.','engine.charging.','engine.shortblock.','engine.cylinderhead.','engine.timing.','engine.oilpump.','engine.cooling.'))]
 checks=[('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',(19,19,30.2)),('drain-washer.glb',(21,21,1.4)),('oil-filler-cap.glb',None),('oil-filler-gasket.glb',None),('oil-level-gauge.glb',None),('oil-level-guide.glb',None),('oil-pan.glb',None),('air-filter-a1165.glb',(180,167,51)),('air-cleaner-case.glb',None),('air-cleaner-cap.glb',None),('air-cleaner-clip.glb',None),('air-intake-hose.glb',None),('air-hose-clamp.glb',None),('air-inlet-snorkel.glb',None),('air-resonator.glb',None),('battery-b19r.glb',(187,127,227)),('battery-carrier.glb',None),('battery-hold-down.glb',None),('battery-clamp-rod-a.glb',None),('battery-clamp-rod-b.glb',None),('battery-clamp-nut.glb',None),('battery-terminal-positive.glb',None),('battery-terminal-negative.glb',None),('battery-positive-cover.glb',None),('wiper-frame-rh550.glb',None),('wiper-frame-lh450.glb',None),('wiper-rubber-rh550.glb',(550,None,None)),('wiper-rubber-lh450.glb',(450,None,None)),('wiper-rail-rh550.glb',None),('wiper-rail-lh450.glb',None),('wiper-arm-rh.glb',None),('wiper-arm-lh.glb',None),('wiper-hook-adapter.glb',None),('wiper-release-tab.glb',None),('wiper-arm-nut.glb',None),('wiper-arm-cap.glb',None),('wiper-protection-context.glb',None),('headlamp-h4.glb',(None,None,82)),('headlamp-dust-boot.glb',None),('headlamp-h4-connector.glb',None),('headlamp-bulb-holder.glb',None),('headlamp-retaining-spring.glb',None),('headlamp-housing-lh.glb',None),('headlamp-lens-lh.glb',None),('headlamp-reflectors-lh.glb',None),('washer-reservoir.glb',None),('washer-reservoir-cap.glb',None),('washer-pump-grommet.glb',None),('washer-front-pump.glb',None),('washer-hose-main.glb',None),('washer-tee.glb',None),('washer-hose-branch1-a.glb',None),('washer-inline-joint.glb',None),('washer-hose-branch1-b.glb',None),('washer-hose-branch2-a.glb',None),('washer-elbow.glb',None),('washer-hose-branch2-b.glb',None),('washer-nozzle.glb',None),('washer-repair-hose.glb',None),('washer-route-clip.glb',None),('washer-fluid-context.glb',None),('washer-brush-context.glb',None),('washer-spray-glass-context.glb',None),('washer-spray-context.glb',None),('oil-cylinder-head-cover.glb',None),('oil-cylinder-head-cover-gasket.glb',None),('oil-spark-tube-gasket.glb',None),('oil-cover-cap-nut.glb',None),('oil-cover-seal-washer.glb',None),('oil-filter-union.glb',None),('oil-pressure-switch.glb',None),('oil-filter-mount-context.glb',None),('oil-preparation-context.glb',None),('oil-drain-tray-context.glb',None),('oil-drain-stream-context.glb',None),('oil-funnel-context.glb',None),('oil-pour-context.glb',None),('oil-warning-context.glb',None),('oil-drain-seat-context.glb',None)]+[(f'ignition-{name}.glb',None) for name in ['spark-plug','coil-14','coil-23','lead-1','lead-2','lead-3','lead-4','tower-holder','cord-clamp-1','cord-clamp-3','coil-bracket','bolt','coil-mount-bolt','bracket-bolt','bracket-stud','bracket-nut','socket-context','seat-context']]+rotating_assets
 selected_prefixes=tuple(filter(None,os.environ.get('VALIDATE_ASSET_PREFIXES','').split(',')))
 for name,expected in checks:
@@ -295,4 +295,35 @@ for name,expected in checks:
  if name=='oilpump-strainer-tube.glb':
   hit,pt=ray('oilpump.pickup_tube.open_bent_pipe',(0,0,.01),(0,0,-1))
   assert not hit or pt.z<-.012,'pickup pipe inlet blocked'
+
+ if name=='cooling-pump-coupling.glb':
+  assert not ray('cooling.pump.coupling_hollow_volute',(-.06,0,0),(1,0,0))[0], 'pump inlet or chamber blocked'
+  hit,pt=ray('cooling.pump.coupling_hollow_volute',(.01,.025,0),(-1,0,0))
+  assert hit and pt.x<-.021,'impeller pocket filled'
+  assert not ray('cooling.pump.coupling_hollow_volute',(-.02,0,.08),(0,0,-1))[0] or ray('cooling.pump.coupling_hollow_volute',(-.02,0,.08),(0,0,-1))[1].z<.01,'discharge closed'
+ if name=='cooling-pump-front.glb':
+  assert not ray('cooling.pump.front_casting',(.06,0,0),(-1,0,0))[0],'bearing passage blocked'
+  for y,z in [(-.048,-.025),(-.047,.030),(.012,.047),(.048,.015),(.035,-.038)]:
+   assert not ray('cooling.pump.front_casting',(.06,y,z),(-1,0,0))[0],'mount hole blocked'
+ if name=='cooling-pump-impeller.glb':
+  assert not ray('cooling.pump.impeller.backplate_and_open_hub',(.02,0,0),(-1,0,0))[0],'shaft bore blocked'
+  o=next(o for o in bpy.context.scene.objects if o.name.startswith('cooling.pump.impeller.seven_curved_vanes'))
+  assert len(o.data.polygons)>500,'curved vanes absent'
+ if name=='cooling-pump-pulley.glb':
+  assert not ray('cooling.pump.pulley.pressed_grooved_rim',(.03,0,0),(-1,0,0))[0],'hub bore blocked'
+ if name=='cooling-thermostat-housing.glb':
+  assert not ray('cooling.thermostat.housing_casting',(-.05,0,0),(1,0,0))[0],'coolant inlet closed'
+ if name=='cooling-thermostat-inlet.glb':
+  assert not ray('cooling.thermostat.inlet_cast_flange',(.05,0,0),(-1,0,0))[0],'thermostat inlet blocked'
+ if name=='cooling-thermostat-frame.glb':
+  obj=next(o for o in bpy.context.scene.objects if o.name.startswith('cooling.thermostat.frame_flange_48mm'))
+  v=[obj.matrix_world@p.co for p in obj.data.vertices]
+  assert abs(max(math.hypot(p.y,p.z) for p in v)*2000-48)<.06,'equivalent flange diameter not 48 mm'
+  assert not ray(obj.name,(.02,0,0),(-1,0,0))[0],'valve opening closed'
+ if name=='cooling-inlet-pipe.glb':
+  hit,pt=ray('cooling.inlet_pipe.open_bent_steel_pipe',(-.02,0,0),(1,0,0))
+  assert not hit or pt.x>.018,'pipe inlet blocked'
+ if name=='cooling-bypass-hose.glb':
+  hit,pt=ray('cooling.bypass_hose.open_moulded_hose',(-.02,0,0),(1,0,0))
+  assert not hit or pt.x>.022,'hose inlet blocked'
 print('ALL_IMPORTED_AND_BOUNDS_CHECKED',flush=True)

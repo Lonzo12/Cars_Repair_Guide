@@ -24240,6 +24240,1307 @@
           ]
         }
       ]
+    },
+    {
+      "id": "water_pump",
+      "title": "Водяной насос 5E-FE",
+      "subtitle": "Корпус · крыльчатка · вал · торцевое уплотнение",
+      "group": "cooling",
+      "description": "Визуальная разборная реконструкция водяного насоса: открытая камера и каналы, отдельные крыльчатка, вал, обоймы и шарики подшипника, торцевое уплотнение, ступица, шкив и крепёж. Компоненты подшипника и уплотнения представлены физически по отдельности, хотя в EPC указаны комплектом. Число лопастей и шариков, размеры и взаимные посадки оценочные. Не заводской CAD, не модель потока и не регламент ремонта.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/water-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=51"
+      ],
+      "direction": [
+        1.4,
+        0.8,
+        1.3
+      ],
+      "groups": [
+        {
+          "id": "castings",
+          "title": "Корпуса, камера и прокладка",
+          "instances": [
+            {
+              "id": "pump-coupling",
+              "partId": "engine.cooling.pump_coupling",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.115,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "pump-gasket",
+              "partId": "engine.cooling.pump_gasket",
+              "position": [
+                -0.0002,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.066,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "pump-front",
+              "partId": "engine.cooling.pump_front",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "front_bolt_1",
+              "partId": "engine.cooling.pump_cover_bolt",
+              "position": [
+                0.0066,
+                -0.025,
+                0.048
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.105,
+                -0.01375,
+                0.0264
+              ]
+            },
+            {
+              "id": "front_bolt_2",
+              "partId": "engine.cooling.pump_cover_bolt",
+              "position": [
+                0.0066,
+                0.03,
+                0.047
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.105,
+                0.0165,
+                0.02585
+              ]
+            },
+            {
+              "id": "front_bolt_3",
+              "partId": "engine.cooling.pump_cover_bolt",
+              "position": [
+                0.0066,
+                0.047,
+                -0.012
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.105,
+                0.02585,
+                -0.0066
+              ]
+            },
+            {
+              "id": "front_bolt_4",
+              "partId": "engine.cooling.pump_cover_bolt",
+              "position": [
+                0.0066,
+                0.015,
+                -0.048
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.105,
+                0.00825,
+                -0.0264
+              ]
+            },
+            {
+              "id": "front_bolt_5",
+              "partId": "engine.cooling.pump_cover_bolt",
+              "position": [
+                0.0066,
+                -0.038,
+                -0.035
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.105,
+                -0.0209,
+                -0.01925
+              ]
+            },
+            {
+              "id": "body_bolt_1",
+              "partId": "engine.cooling.pump_mount_bolt",
+              "position": [
+                -0.04,
+                -0.025,
+                0.048
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.151,
+                -0.01375,
+                0.0264
+              ]
+            },
+            {
+              "id": "body_bolt_2",
+              "partId": "engine.cooling.pump_mount_bolt",
+              "position": [
+                -0.04,
+                0.03,
+                0.047
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.151,
+                0.0165,
+                0.02585
+              ]
+            },
+            {
+              "id": "body_bolt_3",
+              "partId": "engine.cooling.pump_mount_bolt",
+              "position": [
+                -0.04,
+                0.047,
+                -0.012
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.151,
+                0.02585,
+                -0.0066
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rotor",
+          "title": "Крыльчатка и вал",
+          "instances": [
+            {
+              "id": "pump-impeller",
+              "partId": "engine.cooling.pump_impeller",
+              "position": [
+                -0.018,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.077,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "pump-shaft",
+              "partId": "engine.cooling.pump_shaft",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.165,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "seal",
+          "title": "Торцевое уплотнение",
+          "instances": [
+            {
+              "id": "pump-seal-cup",
+              "partId": "engine.cooling.pump_seal_cup",
+              "position": [
+                -0.006,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.0,
+                -0.042
+              ]
+            },
+            {
+              "id": "pump-seal-ceramic",
+              "partId": "engine.cooling.pump_seal_ceramic",
+              "position": [
+                -0.003,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.018,
+                0.0,
+                -0.042
+              ]
+            },
+            {
+              "id": "pump-seal-carbon",
+              "partId": "engine.cooling.pump_seal_carbon",
+              "position": [
+                -0.012,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.068,
+                0.0,
+                -0.042
+              ]
+            },
+            {
+              "id": "pump-seal-spring",
+              "partId": "engine.cooling.pump_seal_spring",
+              "position": [
+                -0.02,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.088,
+                0.0,
+                -0.042
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bearing",
+          "title": "Валовый подшипник — обоймы и шарики",
+          "instances": [
+            {
+              "id": "pump-bearing-race",
+              "partId": "engine.cooling.pump_bearing_race",
+              "position": [
+                0.007,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.0,
+                0.05
+              ]
+            },
+            {
+              "id": "pump-bearing-inner",
+              "partId": "engine.cooling.pump_bearing_inner",
+              "position": [
+                0.007,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.0,
+                0.085
+              ]
+            },
+            {
+              "id": "bearing_ball_1_1",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.015,
+                0.0,
+                -0.01135
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.0,
+                0.049
+              ]
+            },
+            {
+              "id": "bearing_ball_1_2",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.015,
+                0.00667136,
+                -0.00918234
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.00940456,
+                0.05205573
+              ]
+            },
+            {
+              "id": "bearing_ball_1_3",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.015,
+                0.01079449,
+                -0.00350734
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.0152169,
+                0.06005573
+              ]
+            },
+            {
+              "id": "bearing_ball_1_4",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.015,
+                0.01079449,
+                0.00350734
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.0152169,
+                0.06994427
+              ]
+            },
+            {
+              "id": "bearing_ball_1_5",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.015,
+                0.00667136,
+                0.00918234
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.00940456,
+                0.07794427
+              ]
+            },
+            {
+              "id": "bearing_ball_1_6",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.015,
+                0.0,
+                0.01135
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.0,
+                0.081
+              ]
+            },
+            {
+              "id": "bearing_ball_1_7",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.015,
+                -0.00667136,
+                0.00918234
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.00940456,
+                0.07794427
+              ]
+            },
+            {
+              "id": "bearing_ball_1_8",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.015,
+                -0.01079449,
+                0.00350734
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.0152169,
+                0.06994427
+              ]
+            },
+            {
+              "id": "bearing_ball_1_9",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.015,
+                -0.01079449,
+                -0.00350734
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.0152169,
+                0.06005573
+              ]
+            },
+            {
+              "id": "bearing_ball_1_10",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.015,
+                -0.00667136,
+                -0.00918234
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.00940456,
+                0.05205573
+              ]
+            },
+            {
+              "id": "bearing_ball_2_1",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.027,
+                0.0,
+                -0.01135
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.0,
+                0.049
+              ]
+            },
+            {
+              "id": "bearing_ball_2_2",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.027,
+                0.00667136,
+                -0.00918234
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.00940456,
+                0.05205573
+              ]
+            },
+            {
+              "id": "bearing_ball_2_3",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.027,
+                0.01079449,
+                -0.00350734
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.0152169,
+                0.06005573
+              ]
+            },
+            {
+              "id": "bearing_ball_2_4",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.027,
+                0.01079449,
+                0.00350734
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.0152169,
+                0.06994427
+              ]
+            },
+            {
+              "id": "bearing_ball_2_5",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.027,
+                0.00667136,
+                0.00918234
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.00940456,
+                0.07794427
+              ]
+            },
+            {
+              "id": "bearing_ball_2_6",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.027,
+                0.0,
+                0.01135
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.0,
+                0.081
+              ]
+            },
+            {
+              "id": "bearing_ball_2_7",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.027,
+                -0.00667136,
+                0.00918234
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.00940456,
+                0.07794427
+              ]
+            },
+            {
+              "id": "bearing_ball_2_8",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.027,
+                -0.01079449,
+                0.00350734
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.0152169,
+                0.06994427
+              ]
+            },
+            {
+              "id": "bearing_ball_2_9",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.027,
+                -0.01079449,
+                -0.00350734
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.0152169,
+                0.06005573
+              ]
+            },
+            {
+              "id": "bearing_ball_2_10",
+              "partId": "engine.cooling.pump_bearing_ball",
+              "position": [
+                0.027,
+                -0.00667136,
+                -0.00918234
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.00940456,
+                0.05205573
+              ]
+            },
+            {
+              "id": "bearing_seal_1",
+              "partId": "engine.cooling.pump_bearing_seal",
+              "position": [
+                0.008,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.108,
+                0.0,
+                0.05
+              ]
+            },
+            {
+              "id": "bearing_seal_2",
+              "partId": "engine.cooling.pump_bearing_seal",
+              "position": [
+                0.034,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.136,
+                0.0,
+                0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pulley",
+          "title": "Ступица, шкив и крепёж",
+          "instances": [
+            {
+              "id": "pump-hub",
+              "partId": "engine.cooling.pump_hub",
+              "position": [
+                0.053,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.178,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "pump-pulley",
+              "partId": "engine.cooling.pump_pulley",
+              "position": [
+                0.066,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.225,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "pulley_stud_1",
+              "partId": "engine.cooling.pump_stud",
+              "position": [
+                0.061,
+                0.0,
+                -0.021
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.195,
+                0.0,
+                -0.0105
+              ]
+            },
+            {
+              "id": "pulley_nut_1",
+              "partId": "engine.cooling.pump_nut",
+              "position": [
+                0.072,
+                0.0,
+                -0.021
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.255,
+                0.0,
+                -0.0105
+              ]
+            },
+            {
+              "id": "pulley_stud_2",
+              "partId": "engine.cooling.pump_stud",
+              "position": [
+                0.061,
+                0.01818653,
+                0.0105
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.195,
+                0.00909327,
+                0.00525
+              ]
+            },
+            {
+              "id": "pulley_nut_2",
+              "partId": "engine.cooling.pump_nut",
+              "position": [
+                0.072,
+                0.01818653,
+                0.0105
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.255,
+                0.00909327,
+                0.00525
+              ]
+            },
+            {
+              "id": "pulley_stud_3",
+              "partId": "engine.cooling.pump_stud",
+              "position": [
+                0.061,
+                -0.01818653,
+                0.0105
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.195,
+                -0.00909327,
+                0.00525
+              ]
+            },
+            {
+              "id": "pulley_nut_3",
+              "partId": "engine.cooling.pump_nut",
+              "position": [
+                0.072,
+                -0.01818653,
+                0.0105
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.255,
+                -0.00909327,
+                0.00525
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thermostat_inlet",
+      "title": "Термостат и входная трубка 5E-FE",
+      "subtitle": "Термоэлемент · клапан · пружина · патрубки",
+      "group": "cooling",
+      "description": "Визуальная разборная реконструкция корпуса и входного патрубка, рамки, тарелки, воскового термоэлемента, штока и пружины. Номинальный диаметр фланца 48 мм по каталогу аналога ERA 350119A. Трасса входной трубки и взаимные посадки условные. Перепускной шланг и его хомут доступны в каталоге отдельно до общей компоновки охлаждения. Геометрия не моделирует температуру, открытие клапана или давление и не заменяет заводское руководство.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=51",
+        "https://ecom.eraspares.com/ec/print.asp?referenza=350119A"
+      ],
+      "direction": [
+        1.4,
+        0.7,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "housing",
+          "title": "Корпус, патрубок, прокладка и крепёж",
+          "instances": [
+            {
+              "id": "thermostat-housing",
+              "partId": "engine.cooling.thermostat_housing",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "thermostat-inlet",
+              "partId": "engine.cooling.thermostat_inlet",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "thermostat-gasket",
+              "partId": "engine.cooling.thermostat_gasket",
+              "position": [
+                -0.0005,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.064,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "cover_bolt_1",
+              "partId": "engine.cooling.thermostat_bolt",
+              "position": [
+                0.007,
+                0.0,
+                0.033
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.135,
+                0.0,
+                0.0231
+              ]
+            },
+            {
+              "id": "cover_bolt_2",
+              "partId": "engine.cooling.thermostat_bolt",
+              "position": [
+                0.007,
+                0.0,
+                -0.033
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.135,
+                0.0,
+                -0.0231
+              ]
+            }
+          ]
+        },
+        {
+          "id": "valve",
+          "title": "Термостат — рамка, клапан, шток и пружина",
+          "instances": [
+            {
+              "id": "thermostat-frame",
+              "partId": "engine.cooling.thermostat_frame",
+              "position": [
+                -0.002,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "thermostat-poppet",
+              "partId": "engine.cooling.thermostat_poppet",
+              "position": [
+                -0.001,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "thermostat-wax-capsule",
+              "partId": "engine.cooling.thermostat_wax_capsule",
+              "position": [
+                -0.005,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.026,
+                0.0,
+                -0.035
+              ]
+            },
+            {
+              "id": "thermostat-pin",
+              "partId": "engine.cooling.thermostat_pin",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.0,
+                -0.035
+              ]
+            },
+            {
+              "id": "thermostat-spring",
+              "partId": "engine.cooling.thermostat_spring",
+              "position": [
+                -0.027,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.038,
+                0.0,
+                0.035
+              ]
+            },
+            {
+              "id": "thermostat-seal",
+              "partId": "engine.cooling.thermostat_seal",
+              "position": [
+                -0.002,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.068,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pipe",
+          "title": "Входная трубка и отдельные крепления",
+          "instances": [
+            {
+              "id": "inlet-pipe",
+              "partId": "engine.cooling.inlet_pipe",
+              "position": [
+                -0.036,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "inlet-pipe-oring",
+              "partId": "engine.cooling.inlet_pipe_oring",
+              "position": [
+                -0.038,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.054,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "inlet-pipe-bolt",
+              "partId": "engine.cooling.inlet_pipe_bolt",
+              "position": [
+                -0.125,
+                -0.116,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.02,
+                -0.03
+              ]
+            },
+            {
+              "id": "inlet-pipe-clamp",
+              "partId": "engine.cooling.inlet_pipe_clamp",
+              "position": [
+                -0.193,
+                -0.094,
+                0.0
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.05,
+                0.0
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
