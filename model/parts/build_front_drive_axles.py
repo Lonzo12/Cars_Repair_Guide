@@ -192,7 +192,8 @@ save('shaft-snap',[sectors('tripod.shaft_C_retainer',10,12.65,-1,1,.27,2*pi-.27,
 # rounded external form. Housing, sealing land, and spindle are integral.
 bowl=lobe_tube('outer_cv.six_groove_hollow_bowl',[(-33,34),(-26,40),(-13,43),(5,42),(19,33),(28,19)],[(-33,lobes(27,8,6)),(-24,lobes(26,7,6)),(-10,lobes(24,8,6)),(6,lobes(24,7,6)),(17,lobes(19,6,6)),(28,.1)],polished)
 stub=axprofile('outer_cv.integral_hub_spindle',[(.05,22),(18,22),(19,31),(16.6,35),(15.1,37),(15.1,62),(12,64),(12,79),(10,82),(.05,82)],steel)
-thread=helix('outer_cv.hub_spindle_visual_thread',12,12.8,64,79,1.5,polished);thread.rotation_euler.y=pi/2
+cut(stub,cylinder('_axle_cotter_pin_cross_bore',1.65,35,(79,0,0),steel,'Y',48))
+thread=helix('outer_cv.hub_spindle_visual_thread',12,12.8,64,76,1.5,polished);thread.rotation_euler.y=pi/2
 save('outer-housing',[bowl,stub,ridged_rod('outer_cv.hub_spindle_splines',37,63,15.5,26,polished),thread])
 # Spherical cage with six open windows, made by real booleans. Rounded ring
 # profile leaves open axial path for shaft.

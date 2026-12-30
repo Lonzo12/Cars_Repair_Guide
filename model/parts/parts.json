@@ -21094,6 +21094,381 @@
         "https://xparts.kbsr.co.jp/catalog/M/d93/d93d506df42883e3604922191f77794e.png"
       ],
       "geometryCertainty": "Оригинальная учебная реконструкция Toyota Raum EXZ10 2WD по EPC. Размеры, количество шлицев, игл, конфигурация и положения дорожек, длина и углы условны. Не заводская CAD, не инструкция установки или регулировки."
+    },
+    {
+      "id": "engine.suspension.front_hub_flange",
+      "nameRu": "Передняя ступица с открытым отверстием под шлицевой хвостовик и четырьмя отверстиями под шпильки",
+      "nameEn": "Front wheel hub with open spindle bore and four stud holes",
+      "asset": "public/parts/raum-5efe/front-hub-flange.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "43502-16040",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local X toward wheel, cotter pin local Z transverse",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-hub-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4f/c4fe5ab7acf52ce005ffc261da4a8af1.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://ecatalogue.lynxauto.jp/index.php?product_id=32945&route=product/product",
+        "https://febest.com.au/dac38710033-30-febest-front-wheel-bearing-38x71x33x30.html",
+        "https://ecom.eraspares.com/EC/print.asp?referenza=J3302123"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 2WD по EPC и размерам аналогов. Диаметры аналога явно указаны; контуры кулака, размеры отдельных деталей, число шариков и вентиляционных лопаток, посадки и зазоры оценочные. Не заводская CAD, не регламент ремонта."
+    },
+    {
+      "id": "engine.suspension.front_hub_stud",
+      "nameRu": "Шпилька крепления переднего колеса",
+      "nameEn": "Front wheel hub stud",
+      "asset": "public/parts/raum-5efe/front-hub-stud.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; резьба условна",
+      "oemReference": "90942-02047",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local X toward wheel, cotter pin local Z transverse",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-hub-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4f/c4fe5ab7acf52ce005ffc261da4a8af1.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://ecatalogue.lynxauto.jp/index.php?product_id=32945&route=product/product",
+        "https://febest.com.au/dac38710033-30-febest-front-wheel-bearing-38x71x33x30.html",
+        "https://ecom.eraspares.com/EC/print.asp?referenza=J3302123"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 2WD по EPC и размерам аналогов. Диаметры аналога явно указаны; контуры кулака, размеры отдельных деталей, число шариков и вентиляционных лопаток, посадки и зазоры оценочные. Не заводская CAD, не регламент ремонта."
+    },
+    {
+      "id": "engine.suspension.front_hub_bearing_outer_race",
+      "nameRu": "Наружная обойма двухрядного подшипника ступицы",
+      "nameEn": "Front hub bearing outer race",
+      "asset": "public/parts/raum-5efe/front-hub-bearing-outer-race.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; внутренность узла; аналог 38×71×33/30",
+      "oemReference": "90369-38006",
+      "dimensionsMm": {
+        "diameter": 71,
+        "width": 33
+      },
+      "origin": "glTF metres Y up; local X toward wheel, cotter pin local Z transverse",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-hub-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4f/c4fe5ab7acf52ce005ffc261da4a8af1.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://ecatalogue.lynxauto.jp/index.php?product_id=32945&route=product/product",
+        "https://febest.com.au/dac38710033-30-febest-front-wheel-bearing-38x71x33x30.html",
+        "https://ecom.eraspares.com/EC/print.asp?referenza=J3302123"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 2WD по EPC и размерам аналогов. Диаметры аналога явно указаны; контуры кулака, размеры отдельных деталей, число шариков и вентиляционных лопаток, посадки и зазоры оценочные. Не заводская CAD, не регламент ремонта."
+    },
+    {
+      "id": "engine.suspension.front_hub_bearing_inner_race",
+      "nameRu": "Отдельная внутренняя обойма двухрядного подшипника ступицы",
+      "nameEn": "Front hub bearing individual inner race",
+      "asset": "public/parts/raum-5efe/front-hub-bearing-inner-race.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; внутренность узла; внешний профиль оценочный",
+      "oemReference": "90369-38006",
+      "dimensionsMm": {
+        "innerDiameter": 38,
+        "width": 15
+      },
+      "origin": "glTF metres Y up; local X toward wheel, cotter pin local Z transverse",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-hub-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4f/c4fe5ab7acf52ce005ffc261da4a8af1.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://ecatalogue.lynxauto.jp/index.php?product_id=32945&route=product/product",
+        "https://febest.com.au/dac38710033-30-febest-front-wheel-bearing-38x71x33x30.html",
+        "https://ecom.eraspares.com/EC/print.asp?referenza=J3302123"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 2WD по EPC и размерам аналогов. Диаметры аналога явно указаны; контуры кулака, размеры отдельных деталей, число шариков и вентиляционных лопаток, посадки и зазоры оценочные. Не заводская CAD, не регламент ремонта."
+    },
+    {
+      "id": "engine.suspension.front_hub_bearing_cage",
+      "nameRu": "Отдельный сепаратор ряда шариков ступичного подшипника",
+      "nameEn": "Front hub bearing ball cage",
+      "asset": "public/parts/raum-5efe/front-hub-bearing-cage.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; представительная внутренность узла, не отдельный OEM",
+      "oemReference": "90369-38006",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local X toward wheel, cotter pin local Z transverse",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-hub-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4f/c4fe5ab7acf52ce005ffc261da4a8af1.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://ecatalogue.lynxauto.jp/index.php?product_id=32945&route=product/product",
+        "https://febest.com.au/dac38710033-30-febest-front-wheel-bearing-38x71x33x30.html",
+        "https://ecom.eraspares.com/EC/print.asp?referenza=J3302123"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 2WD по EPC и размерам аналогов. Диаметры аналога явно указаны; контуры кулака, размеры отдельных деталей, число шариков и вентиляционных лопаток, посадки и зазоры оценочные. Не заводская CAD, не регламент ремонта."
+    },
+    {
+      "id": "engine.suspension.front_hub_bearing_ball",
+      "nameRu": "Отдельный шарик ступичного подшипника",
+      "nameEn": "Front hub bearing individual ball",
+      "asset": "public/parts/raum-5efe/front-hub-bearing-ball.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; представительная внутренность узла, количество условно",
+      "oemReference": "90369-38006",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local X toward wheel, cotter pin local Z transverse",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-hub-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4f/c4fe5ab7acf52ce005ffc261da4a8af1.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://ecatalogue.lynxauto.jp/index.php?product_id=32945&route=product/product",
+        "https://febest.com.au/dac38710033-30-febest-front-wheel-bearing-38x71x33x30.html",
+        "https://ecom.eraspares.com/EC/print.asp?referenza=J3302123"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 2WD по EPC и размерам аналогов. Диаметры аналога явно указаны; контуры кулака, размеры отдельных деталей, число шариков и вентиляционных лопаток, посадки и зазоры оценочные. Не заводская CAD, не регламент ремонта."
+    },
+    {
+      "id": "engine.suspension.front_hub_seal_inner",
+      "nameRu": "Внутреннее уплотнение ступицы",
+      "nameEn": "Front hub inner seal",
+      "asset": "public/parts/raum-5efe/front-hub-seal-inner.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "90311-56017",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local X toward wheel, cotter pin local Z transverse",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-hub-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4f/c4fe5ab7acf52ce005ffc261da4a8af1.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://ecatalogue.lynxauto.jp/index.php?product_id=32945&route=product/product",
+        "https://febest.com.au/dac38710033-30-febest-front-wheel-bearing-38x71x33x30.html",
+        "https://ecom.eraspares.com/EC/print.asp?referenza=J3302123"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 2WD по EPC и размерам аналогов. Диаметры аналога явно указаны; контуры кулака, размеры отдельных деталей, число шариков и вентиляционных лопаток, посадки и зазоры оценочные. Не заводская CAD, не регламент ремонта."
+    },
+    {
+      "id": "engine.suspension.front_hub_seal_outer",
+      "nameRu": "Наружное уплотнение ступицы",
+      "nameEn": "Front hub outer seal",
+      "asset": "public/parts/raum-5efe/front-hub-seal-outer.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "90311-54003",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local X toward wheel, cotter pin local Z transverse",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-hub-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4f/c4fe5ab7acf52ce005ffc261da4a8af1.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://ecatalogue.lynxauto.jp/index.php?product_id=32945&route=product/product",
+        "https://febest.com.au/dac38710033-30-febest-front-wheel-bearing-38x71x33x30.html",
+        "https://ecom.eraspares.com/EC/print.asp?referenza=J3302123"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 2WD по EPC и размерам аналогов. Диаметры аналога явно указаны; контуры кулака, размеры отдельных деталей, число шариков и вентиляционных лопаток, посадки и зазоры оценочные. Не заводская CAD, не регламент ремонта."
+    },
+    {
+      "id": "engine.suspension.front_hub_bearing_snap",
+      "nameRu": "Большое разрезное стопорное кольцо ступичного подшипника",
+      "nameEn": "Front hub bearing retaining ring",
+      "asset": "public/parts/raum-5efe/front-hub-bearing-snap.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "90521-77001",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local X toward wheel, cotter pin local Z transverse",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-hub-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4f/c4fe5ab7acf52ce005ffc261da4a8af1.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://ecatalogue.lynxauto.jp/index.php?product_id=32945&route=product/product",
+        "https://febest.com.au/dac38710033-30-febest-front-wheel-bearing-38x71x33x30.html",
+        "https://ecom.eraspares.com/EC/print.asp?referenza=J3302123"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 2WD по EPC и размерам аналогов. Диаметры аналога явно указаны; контуры кулака, размеры отдельных деталей, число шариков и вентиляционных лопаток, посадки и зазоры оценочные. Не заводская CAD, не регламент ремонта."
+    },
+    {
+      "id": "engine.brakes.front_hub_vented_disc",
+      "nameRu": "Вентилируемый передний тормозной диск с открытыми каналами между фрикционными поверхностями",
+      "nameEn": "Front ventilated brake disc",
+      "asset": "public/parts/raum-5efe/front-hub-vented-disc.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; альтернатива 43512-16130; габариты аналога ERA/Nipparts J3302123, четыре отверстия крепления",
+      "oemReference": "43512-16080",
+      "dimensionsMm": {
+        "outerDiameter": 254,
+        "thickness": 18,
+        "height": 43,
+        "pcd": 100,
+        "innerDiameter": 55
+      },
+      "origin": "glTF metres Y up; local X toward wheel, cotter pin local Z transverse",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-hub-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4f/c4fe5ab7acf52ce005ffc261da4a8af1.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://ecatalogue.lynxauto.jp/index.php?product_id=32945&route=product/product",
+        "https://febest.com.au/dac38710033-30-febest-front-wheel-bearing-38x71x33x30.html",
+        "https://ecom.eraspares.com/EC/print.asp?referenza=J3302123"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 2WD по EPC и размерам аналогов. Диаметры аналога явно указаны; контуры кулака, размеры отдельных деталей, число шариков и вентиляционных лопаток, посадки и зазоры оценочные. Не заводская CAD, не регламент ремонта."
+    },
+    {
+      "id": "engine.suspension.front_hub_axle_nut",
+      "nameRu": "Гайка шлицевого хвостовика наружного ШРУСа",
+      "nameEn": "Front axle spindle nut",
+      "asset": "public/parts/raum-5efe/front-hub-axle-nut.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; резьба и размер оценочные",
+      "oemReference": "90178-22001",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local X toward wheel, cotter pin local Z transverse",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-hub-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4f/c4fe5ab7acf52ce005ffc261da4a8af1.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://ecatalogue.lynxauto.jp/index.php?product_id=32945&route=product/product",
+        "https://febest.com.au/dac38710033-30-febest-front-wheel-bearing-38x71x33x30.html",
+        "https://ecom.eraspares.com/EC/print.asp?referenza=J3302123"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 2WD по EPC и размерам аналогов. Диаметры аналога явно указаны; контуры кулака, размеры отдельных деталей, число шариков и вентиляционных лопаток, посадки и зазоры оценочные. Не заводская CAD, не регламент ремонта.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.suspension.front_hub_axle_lock_cap",
+      "nameRu": "Корончатый колпачок фиксации гайки ступицы",
+      "nameEn": "Front axle nut castellated lock cap",
+      "asset": "public/parts/raum-5efe/front-hub-axle-lock-cap.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "43525-20030",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local X toward wheel, cotter pin local Z transverse",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-hub-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4f/c4fe5ab7acf52ce005ffc261da4a8af1.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://ecatalogue.lynxauto.jp/index.php?product_id=32945&route=product/product",
+        "https://febest.com.au/dac38710033-30-febest-front-wheel-bearing-38x71x33x30.html",
+        "https://ecom.eraspares.com/EC/print.asp?referenza=J3302123"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 2WD по EPC и размерам аналогов. Диаметры аналога явно указаны; контуры кулака, размеры отдельных деталей, число шариков и вентиляционных лопаток, посадки и зазоры оценочные. Не заводская CAD, не регламент ремонта."
+    },
+    {
+      "id": "engine.suspension.front_hub_axle_cotter_pin",
+      "nameRu": "Разрезной шплинт фиксации колпачка гайки ступицы",
+      "nameEn": "Front axle cotter pin",
+      "asset": "public/parts/raum-5efe/front-hub-axle-cotter-pin.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "95381-04030",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local X toward wheel, cotter pin local Z transverse",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-hub-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4f/c4fe5ab7acf52ce005ffc261da4a8af1.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://ecatalogue.lynxauto.jp/index.php?product_id=32945&route=product/product",
+        "https://febest.com.au/dac38710033-30-febest-front-wheel-bearing-38x71x33x30.html",
+        "https://ecom.eraspares.com/EC/print.asp?referenza=J3302123"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 2WD по EPC и размерам аналогов. Диаметры аналога явно указаны; контуры кулака, размеры отдельных деталей, число шариков и вентиляционных лопаток, посадки и зазоры оценочные. Не заводская CAD, не регламент ремонта.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.suspension.front_hub_knuckle_lh",
+      "nameRu": "Левый поворотный кулак с подшипниковым отверстием и посадочными ушами",
+      "nameEn": "Left cast steering knuckle",
+      "asset": "public/parts/raum-5efe/front-hub-knuckle-lh.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; альтернатива 43212-59025",
+      "oemReference": "43212-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local X toward wheel, cotter pin local Z transverse",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-hub-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4f/c4fe5ab7acf52ce005ffc261da4a8af1.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://ecatalogue.lynxauto.jp/index.php?product_id=32945&route=product/product",
+        "https://febest.com.au/dac38710033-30-febest-front-wheel-bearing-38x71x33x30.html",
+        "https://ecom.eraspares.com/EC/print.asp?referenza=J3302123"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 2WD по EPC и размерам аналогов. Диаметры аналога явно указаны; контуры кулака, размеры отдельных деталей, число шариков и вентиляционных лопаток, посадки и зазоры оценочные. Не заводская CAD, не регламент ремонта."
+    },
+    {
+      "id": "engine.suspension.front_hub_knuckle_rh",
+      "nameRu": "Правый поворотный кулак с подшипниковым отверстием и посадочными ушами",
+      "nameEn": "Right cast steering knuckle",
+      "asset": "public/parts/raum-5efe/front-hub-knuckle-rh.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; альтернатива 43211-59025",
+      "oemReference": "43211-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local X toward wheel, cotter pin local Z transverse",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-hub-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4f/c4fe5ab7acf52ce005ffc261da4a8af1.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://ecatalogue.lynxauto.jp/index.php?product_id=32945&route=product/product",
+        "https://febest.com.au/dac38710033-30-febest-front-wheel-bearing-38x71x33x30.html",
+        "https://ecom.eraspares.com/EC/print.asp?referenza=J3302123"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 2WD по EPC и размерам аналогов. Диаметры аналога явно указаны; контуры кулака, размеры отдельных деталей, число шариков и вентиляционных лопаток, посадки и зазоры оценочные. Не заводская CAD, не регламент ремонта."
+    },
+    {
+      "id": "engine.suspension.front_hub_knuckle_strut_bolt",
+      "nameRu": "Болт соединения стойки и поворотного кулака",
+      "nameEn": "Steering knuckle to strut bolt",
+      "asset": "public/parts/raum-5efe/front-hub-knuckle-strut-bolt.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; представитель ряда 90105-15005/-15006/-15012",
+      "oemReference": "90105-15004",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local X toward wheel, cotter pin local Z transverse",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-hub-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4f/c4fe5ab7acf52ce005ffc261da4a8af1.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://ecatalogue.lynxauto.jp/index.php?product_id=32945&route=product/product",
+        "https://febest.com.au/dac38710033-30-febest-front-wheel-bearing-38x71x33x30.html",
+        "https://ecom.eraspares.com/EC/print.asp?referenza=J3302123"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 2WD по EPC и размерам аналогов. Диаметры аналога явно указаны; контуры кулака, размеры отдельных деталей, число шариков и вентиляционных лопаток, посадки и зазоры оценочные. Не заводская CAD, не регламент ремонта."
+    },
+    {
+      "id": "engine.suspension.front_hub_knuckle_strut_nut",
+      "nameRu": "Гайка болта стойки поворотного кулака",
+      "nameEn": "Steering knuckle strut nut",
+      "asset": "public/parts/raum-5efe/front-hub-knuckle-strut-nut.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "90179-15006",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local X toward wheel, cotter pin local Z transverse",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-hub-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4f/c4fe5ab7acf52ce005ffc261da4a8af1.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://ecatalogue.lynxauto.jp/index.php?product_id=32945&route=product/product",
+        "https://febest.com.au/dac38710033-30-febest-front-wheel-bearing-38x71x33x30.html",
+        "https://ecom.eraspares.com/EC/print.asp?referenza=J3302123"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 2WD по EPC и размерам аналогов. Диаметры аналога явно указаны; контуры кулака, размеры отдельных деталей, число шариков и вентиляционных лопаток, посадки и зазоры оценочные. Не заводская CAD, не регламент ремонта.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.suspension.front_hub_knuckle_strut_washer",
+      "nameRu": "Плоская шайба крепления поворотного кулака",
+      "nameEn": "Steering knuckle mounting washer",
+      "asset": "public/parts/raum-5efe/front-hub-knuckle-strut-washer.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "94622-41400",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local X toward wheel, cotter pin local Z transverse",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-hub-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4f/c4fe5ab7acf52ce005ffc261da4a8af1.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://ecatalogue.lynxauto.jp/index.php?product_id=32945&route=product/product",
+        "https://febest.com.au/dac38710033-30-febest-front-wheel-bearing-38x71x33x30.html",
+        "https://ecom.eraspares.com/EC/print.asp?referenza=J3302123"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 2WD по EPC и размерам аналогов. Диаметры аналога явно указаны; контуры кулака, размеры отдельных деталей, число шариков и вентиляционных лопаток, посадки и зазоры оценочные. Не заводская CAD, не регламент ремонта."
     }
   ],
   "integration": {

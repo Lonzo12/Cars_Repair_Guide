@@ -144,6 +144,7 @@ function dimensions(part) {
     gasketOuterDiameter: "Наружный диаметр уплотнения",
     outerDiameter: "Наружный диаметр",
     innerDiameter: "Внутренний диаметр",
+    pcd: "Диаметр окружности крепления",
     threadDiameter: "Диаметр резьбы",
     threadReach: "Длина резьбовой части",
     wrench: "Размер под ключ",
