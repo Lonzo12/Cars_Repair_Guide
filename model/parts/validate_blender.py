@@ -2,7 +2,7 @@ import bpy, math
 from mathutils import Vector
 from pathlib import Path
 P=Path(__file__).resolve().parent
-for name,expected in [('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',(19,19,30.2)),('drain-washer.glb',(21,21,1.4)),('oil-filler-cap.glb',None),('oil-filler-gasket.glb',None),('oil-level-gauge.glb',None),('oil-level-guide.glb',None),('oil-pan.glb',None),('air-filter-a1165.glb',(180,167,51)),('air-cleaner-case.glb',None),('air-cleaner-cap.glb',None),('air-cleaner-clip.glb',None),('air-intake-hose.glb',None),('air-hose-clamp.glb',None),('air-inlet-snorkel.glb',None),('air-resonator.glb',None),('battery-b19r.glb',(187,127,227)),('battery-carrier.glb',None),('battery-hold-down.glb',None),('battery-clamp-rod-a.glb',None),('battery-clamp-rod-b.glb',None),('battery-clamp-nut.glb',None),('battery-terminal-positive.glb',None),('battery-terminal-negative.glb',None),('battery-positive-cover.glb',None),('wiper-frame-rh550.glb',None),('wiper-frame-lh450.glb',None),('wiper-rubber-rh550.glb',(550,None,None)),('wiper-rubber-lh450.glb',(450,None,None)),('wiper-rail-rh550.glb',None),('wiper-rail-lh450.glb',None),('wiper-arm-rh.glb',None),('wiper-arm-lh.glb',None),('wiper-hook-adapter.glb',None),('wiper-release-tab.glb',None),('wiper-arm-nut.glb',None),('wiper-arm-cap.glb',None),('wiper-protection-context.glb',None),('headlamp-h4.glb',(None,None,82)),('headlamp-dust-boot.glb',None),('headlamp-h4-connector.glb',None),('headlamp-bulb-holder.glb',None),('headlamp-retaining-spring.glb',None),('headlamp-housing-lh.glb',None),('headlamp-lens-lh.glb',None),('headlamp-reflectors-lh.glb',None)]:
+for name,expected in [('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',(19,19,30.2)),('drain-washer.glb',(21,21,1.4)),('oil-filler-cap.glb',None),('oil-filler-gasket.glb',None),('oil-level-gauge.glb',None),('oil-level-guide.glb',None),('oil-pan.glb',None),('air-filter-a1165.glb',(180,167,51)),('air-cleaner-case.glb',None),('air-cleaner-cap.glb',None),('air-cleaner-clip.glb',None),('air-intake-hose.glb',None),('air-hose-clamp.glb',None),('air-inlet-snorkel.glb',None),('air-resonator.glb',None),('battery-b19r.glb',(187,127,227)),('battery-carrier.glb',None),('battery-hold-down.glb',None),('battery-clamp-rod-a.glb',None),('battery-clamp-rod-b.glb',None),('battery-clamp-nut.glb',None),('battery-terminal-positive.glb',None),('battery-terminal-negative.glb',None),('battery-positive-cover.glb',None),('wiper-frame-rh550.glb',None),('wiper-frame-lh450.glb',None),('wiper-rubber-rh550.glb',(550,None,None)),('wiper-rubber-lh450.glb',(450,None,None)),('wiper-rail-rh550.glb',None),('wiper-rail-lh450.glb',None),('wiper-arm-rh.glb',None),('wiper-arm-lh.glb',None),('wiper-hook-adapter.glb',None),('wiper-release-tab.glb',None),('wiper-arm-nut.glb',None),('wiper-arm-cap.glb',None),('wiper-protection-context.glb',None),('headlamp-h4.glb',(None,None,82)),('headlamp-dust-boot.glb',None),('headlamp-h4-connector.glb',None),('headlamp-bulb-holder.glb',None),('headlamp-retaining-spring.glb',None),('headlamp-housing-lh.glb',None),('headlamp-lens-lh.glb',None),('headlamp-reflectors-lh.glb',None),('washer-reservoir.glb',None),('washer-reservoir-cap.glb',None),('washer-pump-grommet.glb',None),('washer-front-pump.glb',None),('washer-hose-main.glb',None),('washer-tee.glb',None),('washer-hose-branch1-a.glb',None),('washer-inline-joint.glb',None),('washer-hose-branch1-b.glb',None),('washer-hose-branch2-a.glb',None),('washer-elbow.glb',None),('washer-hose-branch2-b.glb',None),('washer-nozzle.glb',None),('washer-repair-hose.glb',None),('washer-route-clip.glb',None),('washer-fluid-context.glb',None),('washer-brush-context.glb',None),('washer-spray-glass-context.glb',None),('washer-spray-context.glb',None)]:
  bpy.ops.wm.read_factory_settings(use_empty=True)
  bpy.ops.import_scene.gltf(filepath=str(P.parent.parent/'public'/'parts'/'raum-5efe'/name))
  v=[o.matrix_world@Vector(c) for o in bpy.context.scene.objects if o.type=='MESH' for c in o.bound_box]
@@ -82,4 +82,26 @@ for name,expected in [('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',
  if name=='headlamp-h4-connector.glb':
   for x,y in [(-.008,-.004),(.008,-.004),(0,.008)]:
    hit,pt=ray('h4_socket.three_slotted_body',(x,y,.020),(0,0,-1));assert hit and pt.z<-.006,'connector slot blocked'
+
+ if name=='washer-reservoir.glb':
+  hit,pt=ray('washer_tank.hollow_blow_mould_body',(.065,.007,.265),(0,0,-1));assert hit and pt.z<.02,'tank fill passage or cavity blocked'
+  hit,pt=ray('washer_tank.hollow_blow_mould_body',(0,-.100,.027),(0,1,0));assert hit and pt.y>.01,'pump aperture blocked'
+ if name=='washer-reservoir-cap.glb':
+  hit,pt=ray('washer_cap.hollow_snap_cover',(.002,0,-.02),(0,0,1));assert hit and pt.z>.001,'cap not hollow'
+ if name=='washer-pump-grommet.glb':
+  assert not ray('washer_grommet.open_sealing_bore',(0,-.015,0),(0,1,0))[0], 'grommet bore blocked'
+ if name=='washer-front-pump.glb':
+  assert not ray('washer_pump.open_suction_inlet',(0,.02,0),(0,-1,0))[0], 'pump suction bore blocked'
+  assert not ray('washer_pump.open_delivery_barb',(.05,-.024,.004),(-1,0,0))[0], 'pump delivery bore blocked'
+ if name=='washer-inline-joint.glb':
+  assert not ray('washer_inline_connector.open_through_bore',(-.03,0,0),(1,0,0))[0], 'connector bore blocked'
+ if name=='washer-tee.glb':
+  assert not ray('washer_tee.horizontal_barbed_bore',(-.03,0,0),(1,0,0))[0], 'horizontal tee bore blocked'
+  assert not ray('washer_tee.branch_manifold',(-.03,0,0),(1,0,0))[0], 'manifold bore blocked'
+  hit,pt=ray('washer_tee.horizontal_barbed_bore',(0,0,.04),(0,0,-1));assert hit and pt.z<-.002,'tee branch blocked'
+ if name=='washer-repair-hose.glb':
+  assert not ray('washer_repair_hose_section.open_hollow_rubber',(.02,0,0),(-1,0,0))[0], 'hose lumen blocked'
+ if name=='washer-nozzle.glb':
+  for x in [.013,.021]:
+   hit,pt=ray('washer_nozzle.rounded_twin_jet_head',(x,-.03,.015),(0,1,0));assert hit and pt.y>.004, 'nozzle jet pocket blocked'
 print('ALL_IMPORTED_AND_BOUNDS_CHECKED',flush=True)

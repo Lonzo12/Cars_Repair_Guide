@@ -753,6 +753,298 @@
         "https://baza.drom.ru/g18409447323.html"
       ],
       "geometryCertainty": "Visual approximation of two chamber architecture; reflector shape is not optically calculated"
+    },
+    {
+      "id": "body.washer.reservoir",
+      "nameRu": "Бачок омывателя",
+      "nameEn": "Washer reservoir",
+      "asset": "public/parts/raum-5efe/washer-reservoir.glb",
+      "variant": "Asymmetrical molded tank with open inlet neck and pump aperture",
+      "oemReference": "85315-46010",
+      "dimensionsMm": null,
+      "origin": "Tank bottom datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png",
+        "https://baza.drom.ru/novosibirsk/sell_spare_parts/bachok-omyvatelja-toyota-raum-2000-8531546010-exz10-5e-fe-g18393810100.html"
+      ],
+      "geometryCertainty": "Photo-based shape from actual 2000 EXZ10; internal volumes, mounts and dimensions unmeasured"
+    },
+    {
+      "id": "body.washer.cap",
+      "nameRu": "Крышка бачка",
+      "nameEn": "Washer filler cap",
+      "asset": "public/parts/raum-5efe/washer-reservoir-cap.glb",
+      "variant": "Hollow black cap with relief windshield symbol",
+      "oemReference": "85316-33050",
+      "dimensionsMm": null,
+      "origin": "Filler mouth at Y=0",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png",
+        "https://baza.drom.ru/novosibirsk/sell_spare_parts/bachok-omyvatelja-toyota-raum-2000-8531546010-exz10-5e-fe-g18393810100.html"
+      ],
+      "geometryCertainty": "Estimated geometry and illustrative symbol"
+    },
+    {
+      "id": "body.washer.grommet",
+      "nameRu": "Втулка насоса",
+      "nameEn": "Washer pump sealing grommet",
+      "asset": "public/parts/raum-5efe/washer-pump-grommet.glb",
+      "variant": "Open sealing bush",
+      "oemReference": "90068-32002",
+      "dimensionsMm": null,
+      "origin": "Pump inlet axis along Z in glTF",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png",
+        "https://baza.drom.ru/novosibirsk/sell_spare_parts/bachok-omyvatelja-toyota-raum-2000-8531546010-exz10-5e-fe-g18393810100.html"
+      ],
+      "geometryCertainty": "Visual estimate, no material or size spec"
+    },
+    {
+      "id": "body.washer.pump_front",
+      "nameRu": "Передний насос",
+      "nameEn": "Front washer pump",
+      "asset": "public/parts/raum-5efe/washer-front-pump.glb",
+      "variant": "Cylindrical motor & pump with suction bore, delivery barb and socket",
+      "oemReference": "85330-10280",
+      "dimensionsMm": null,
+      "origin": "Suction insertion tip at origin",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png",
+        "https://autoparts.toyota.com/products/product/motor-pump-assy-fr-washer-8533010280",
+        "https://www.toyotapartsdeal.com/oem/toyota~motor~and~pump~assy~windshield~washer~85330-10280.html"
+      ],
+      "geometryCertainty": "Photo-based outer shape and service ports; no internal pump or electrical simulation"
+    },
+    {
+      "id": "body.washer.hose_main",
+      "nameRu": "Основной шланг",
+      "nameEn": "Main washer hose",
+      "asset": "public/parts/raum-5efe/washer-hose-main.glb",
+      "variant": "Compact local route from pump to tee",
+      "oemReference": "90099-33906 (catalogue line)",
+      "dimensionsMm": null,
+      "origin": "Shared reservoir origin",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png"
+      ],
+      "geometryCertainty": "Open hollow geometry; routing, inner diameter and length illustrative"
+    },
+    {
+      "id": "body.washer.tee",
+      "nameRu": "Разветвитель",
+      "nameEn": "Washer hose tee joint",
+      "asset": "public/parts/raum-5efe/washer-tee.glb",
+      "variant": "Open three-port local connector",
+      "oemReference": "85348E callout; exact SKU not confirmed",
+      "dimensionsMm": null,
+      "origin": "Centre of tee",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png"
+      ],
+      "geometryCertainty": "Local visual approximation with connected openings"
+    },
+    {
+      "id": "body.washer.branch1_a",
+      "nameRu": "Шланг ветви 1А",
+      "nameEn": "Front branch hose segment 1A",
+      "asset": "public/parts/raum-5efe/washer-hose-branch1-a.glb",
+      "variant": "Compact local route",
+      "oemReference": "90446-07001 / 90099-33080 (line references)",
+      "dimensionsMm": null,
+      "origin": "Shared reservoir origin",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png"
+      ],
+      "geometryCertainty": "Not actual length or routing"
+    },
+    {
+      "id": "body.washer.inline_joint",
+      "nameRu": "Прямой соединитель",
+      "nameEn": "Straight hose connector",
+      "asset": "public/parts/raum-5efe/washer-inline-joint.glb",
+      "variant": "Illustrative through-bore inline fitting",
+      "oemReference": "85349-89122 (catalogue valve reference, external photo only)",
+      "dimensionsMm": null,
+      "origin": "Centre axis X",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png",
+        "https://www.toyotapartsdeal.com/oem/toyota~motor~and~pump~assy~windshield~washer~85330-10280.html"
+      ],
+      "geometryCertainty": "Illustrates exterior and hose seating; no internal valve function asserted"
+    },
+    {
+      "id": "body.washer.branch1_b",
+      "nameRu": "Шланг ветви 1Б",
+      "nameEn": "Front branch hose segment 1B",
+      "asset": "public/parts/raum-5efe/washer-hose-branch1-b.glb",
+      "variant": "Compact local route",
+      "oemReference": "90446-07001 / 90099-33080 (line references)",
+      "dimensionsMm": null,
+      "origin": "Shared reservoir origin",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png"
+      ],
+      "geometryCertainty": "Not actual length or routing"
+    },
+    {
+      "id": "body.washer.branch2_a",
+      "nameRu": "Шланг ветви 2А",
+      "nameEn": "Front branch hose segment 2A",
+      "asset": "public/parts/raum-5efe/washer-hose-branch2-a.glb",
+      "variant": "Compact local route",
+      "oemReference": "90446-07001 / 90099-33080 (line references)",
+      "dimensionsMm": null,
+      "origin": "Shared reservoir origin",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png"
+      ],
+      "geometryCertainty": "Not actual length or routing"
+    },
+    {
+      "id": "body.washer.elbow",
+      "nameRu": "Угловой соединитель",
+      "nameEn": "Washer elbow connector",
+      "asset": "public/parts/raum-5efe/washer-elbow.glb",
+      "variant": "Open curved local connector",
+      "oemReference": "85355-14481 / 85378-33230 (catalogue references)",
+      "dimensionsMm": null,
+      "origin": "Elbow vertex",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png"
+      ],
+      "geometryCertainty": "Illustrative local elbow, exact variant and dimensions unverified"
+    },
+    {
+      "id": "body.washer.branch2_b",
+      "nameRu": "Шланг ветви 2Б",
+      "nameEn": "Front branch hose segment 2B",
+      "asset": "public/parts/raum-5efe/washer-hose-branch2-b.glb",
+      "variant": "Compact local route",
+      "oemReference": "90446-07001 / 90099-33080 (line references)",
+      "dimensionsMm": null,
+      "origin": "Shared reservoir origin",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png"
+      ],
+      "geometryCertainty": "Not actual length or routing"
+    },
+    {
+      "id": "body.washer.nozzle",
+      "nameRu": "Форсунка",
+      "nameEn": "Washer nozzle",
+      "asset": "public/parts/raum-5efe/washer-nozzle.glb",
+      "variant": "Twin jet picture-based example with two bores",
+      "oemReference": "85381-30020-C1 / 85381-46010 (catalogue alternatives)",
+      "dimensionsMm": null,
+      "origin": "Hose insertion tip",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png",
+        "https://autoparts.toyota.com/products/product/nozzle-fr-washer-8538130020c1",
+        "https://shop.cruiserparts.net/index.php?cPath=6_5608_3729_3863&main_page=product_info&products_id=39438"
+      ],
+      "geometryCertainty": "Same part reused twice. Actual nozzle variant, spray angle and pressure unverified; no assertion of interchange"
+    },
+    {
+      "id": "body.washer.repair_hose",
+      "nameRu": "Участок шланга",
+      "nameEn": "Local replaceable hose segment",
+      "asset": "public/parts/raum-5efe/washer-repair-hose.glb",
+      "variant": "Short teaching hose with actual open lumen",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Free end at origin",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png"
+      ],
+      "geometryCertainty": "Generic replaceable section, not factory SKU or real length",
+      "minimumTriangles": 100
+    },
+    {
+      "id": "body.washer.clip",
+      "nameRu": "Клипса шланга",
+      "nameEn": "Hose routing clip",
+      "asset": "public/parts/raum-5efe/washer-route-clip.glb",
+      "variant": "Local open molded hose retaining clip",
+      "oemReference": "16581-11030 (catalogue reference)",
+      "dimensionsMm": null,
+      "origin": "Ring centre",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png"
+      ],
+      "geometryCertainty": "Geometry of jaw and mount approximate"
+    },
+    {
+      "id": "context.washer.fluid",
+      "nameRu": "Условный уровень",
+      "nameEn": "Illustrative washer fluid level",
+      "asset": "public/parts/raum-5efe/washer-fluid-context.glb",
+      "variant": "Educational fluid volume, not a car component",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Shared reservoir origin",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://baza.drom.ru/novosibirsk/sell_spare_parts/bachok-omyvatelja-toyota-raum-2000-8531546010-exz10-5e-fe-g18393810100.html"
+      ],
+      "geometryCertainty": "No capacity or actual fill level represented"
+    },
+    {
+      "id": "context.washer.brush",
+      "nameRu": "Мягкая щётка",
+      "nameEn": "Soft brush cleaning context",
+      "asset": "public/parts/raum-5efe/washer-brush-context.glb",
+      "variant": "Educational user tool, not a car component",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Head and handle local origin",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803"
+      ],
+      "geometryCertainty": "Illustrative soft bristle cleaning, no pin used"
+    },
+    {
+      "id": "context.washer.glass",
+      "nameRu": "Участок стекла",
+      "nameEn": "Local windshield context",
+      "asset": "public/parts/raum-5efe/washer-spray-glass-context.glb",
+      "variant": "Educational patch, not complete windshield",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Local nozzle scene origin",
+      "sources": [
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png"
+      ],
+      "geometryCertainty": "Not actual windshield geometry",
+      "minimumTriangles": 100
+    },
+    {
+      "id": "context.washer.spray",
+      "nameRu": "Условные струи",
+      "nameEn": "Illustrative washer spray context",
+      "asset": "public/parts/raum-5efe/washer-spray-context.glb",
+      "variant": "Educational droplet marks, not fluid simulation",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Local nozzle scene origin",
+      "sources": [
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png"
+      ],
+      "geometryCertainty": "No verified jet trajectory, pressure or spray performance"
     }
   ],
   "integration": {
@@ -782,6 +1074,6 @@
         "intent": "Inspect gasket on filter base"
       }
     ],
-    "missing": "Exact factory locations and measurements, dipstick calibration, full intake/wiring routes, vehicle-specific hook/adapter dimensions and actual arm spring state remain unverified. Wiper protection context does not simulate arm release or actual windshield geometry. Headlamp case, lens, reflectors, holder and spring are local visual approximations; optical pattern and actual wiring unverified."
+    "missing": "Exact factory locations and measurements, dipstick calibration, full intake/wiring routes, vehicle-specific hook/adapter dimensions and actual arm spring state remain unverified. Wiper protection context does not simulate arm release or actual windshield geometry. Headlamp case, lens, reflectors, holder and spring are local visual approximations; optical pattern and actual wiring unverified. Washer geometry, hose routing and fluid level/spray are visual maps; no actual pressure/capacity or valve interior."
   }
 }
