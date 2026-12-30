@@ -110,7 +110,7 @@ for side,sg in [('rh',1),('lh',-1)]:
   for z in (-36,36):cut(plate,cyl('_beam_mount_bolt_bore',5.4,22,(0,y,z),hard,'X',56))
  # Axial clearance holes for the cylinder fluid/bleeder bosses, two screws.
  for y in (-18,18):cut(plate,cyl('_wheel_cylinder_mount_bore',3.3,20,(0,y,76),hard,'X',48))
- cut(plate,block('_cylinder_central_port_clearance',(0,0,76),(22,23,18),hard,2))
+ cut(plate,block('_cylinder_central_port_clearance',(0,0,76),(22,29,18),hard,2))
  for y in (-79,79):cut(plate,cyl('_shoe_hold_down_pin_bore',2.9,18,(0,y,0),hard,'X',48))
  for y,z,ry,rz in [(sg*62,54,15,8),(-sg*72,-45,13,8)]:
   cut(plate,block('_adjust_inspection_opening',(0,y,z),(14,ry,rz),hard,2))
@@ -160,9 +160,9 @@ for side,sg in [('lh',-1),('rh',1)]:
  flange=block('rear_cylinder.'+side+'.integral_mount_plate',(-11,0,0),(6,54,22),cast,2)
  for y in (-18,18):cut(flange,cyl('_mount_screw_bore',3.2,18,(-11,y,0),hard,'X'))
  # Two real local ports on inboard side, distinct pressure and bleeding.
- for y,z,n in [(sg*6,-5,'fluid'),(-sg*6,7,'bleed')]:
+ for y,z,n in [(sg*6,0,'fluid'),(-sg*6,7,'bleed')]:
   boss=cyl('rear_cylinder.'+side+'.integral_'+n+'_boss',6,11,(-14,y,z),cast,'X',64)
-  bore=cyl('_open_'+n+'_boss',2.0,18,(-14,y,z),hard,'X',48);cut(boss,bore)
+  bore=cyl('_open_'+n+'_boss',3.6 if n=='fluid' else 2.0,18,(-14,y,z),hard,'X',48);cut(boss,bore)
   cut(body,cyl('_open_'+n+'_cylinder_channel',2.0,24,(-9,y,z),hard,'X',48))
   cut(flange,cyl('_open_'+n+'_flange_channel',2.0,22,(-11,y,z),hard,'X',48))
   if n=='fluid':objs=[body,flange,boss]
@@ -245,8 +245,8 @@ for side,sg in [('lh',-1),('rh',1)]:
  tip=cyl('rear_abs.'+side+'.integral_sensor_metal_tip',5.2,7,(0,0,1),hard,'Z',64)
  body=block('rear_abs.'+side+'.moulded_sensor_body',(0,0,10),(13,13,15),rub,2.5)
  ear=block('rear_abs.'+side+'.integral_mount_ear',(-12,0,12),(13,15,5),rub,1.5);cut(ear,cyl('_speed_sensor_mount_bore',3.1,12,(-12,0,12),hard))
- cable=path('rear_abs.'+side+'.integral_wire_sheath',[(0,0,17),(-8,sg*5,23),(-25,sg*11,29),(-55,sg*17,33),(-72,sg*23,41)],2.6,rub)
- con=block('rear_abs.'+side+'.connector_body',(-75,sg*23,42),(16,10,12),rub,1.5)
+ cable=path('rear_abs.'+side+'.integral_wire_sheath',[(0,0,17),(-8,-sg*28,22),(-25,-sg*40,26),(-55,-sg*48,33),(-72,-sg*55,41)],2.6,rub)
+ con=block('rear_abs.'+side+'.connector_body',(-75,-sg*55,42),(16,10,12),rub,1.5)
  save('abs-sensor-'+side,[tip,body,ear,cable,con])
 save('sensor-bolt',bolt('rear_abs.sensor_mounting_bolt',3,12))
 print('REAR_BRAKE_GEOMETRY_GENERATED')

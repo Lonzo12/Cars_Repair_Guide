@@ -20,7 +20,7 @@ for side,sg in [('lh',-1),('rh',1)]:
   assert not hits(q,(-15,y,z)),(side,y,z)
  q=load('cylinder-'+side)
  assert not hits(q,(0,-40,0),(0,1,0)),side
- for y,z in [(sg*6,-5),(-sg*6,7)]:
+ for y,z in [(sg*6,0),(-sg*6,7)]:
   assert not hits(q,(-25,y,z),limit=22),(side,y,z)
  q=load('auto-lever-'+side)
  assert not hits(q,(-8,-sg*55,51)),side

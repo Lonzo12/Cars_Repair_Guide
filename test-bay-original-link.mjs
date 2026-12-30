@@ -35,10 +35,10 @@ try {
     const e = document.querySelector(".part-model-canvas");
     return (
       e?.dataset.selectionState === "ready" &&
-      e.dataset.visibleInstances === "620"
+      e.dataset.visibleInstances === "655"
     );
   });
-  console.log("Original engine link opens 620-instance engine bay");
+  console.log("Original engine link opens 655-instance engine bay");
 } finally {
   await b.close();
 }

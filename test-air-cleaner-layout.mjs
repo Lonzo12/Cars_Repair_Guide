@@ -28,8 +28,8 @@ function at(i){
 
 const bay=getAssembly(vid,'engine_bay'), air=getAssembly(vid,'air_cleaner'), comparison=getAssembly(vid,'air_intake_interface');
 assert.equal(validateAssembly(vid,air),19);assert.equal(validateAssembly(vid,comparison),20);assert.equal(new Set(assemblyInstances(air).map(i=>i.partId)).size,15);
-assert.equal(filterParts(getVehicle(vid)).length,1513);assert.equal(validateAssembly(vid,bay),1387);
-assert.equal(bay.initialVisible.length,620);assert.equal(bay.sections.length,26);
+assert.equal(filterParts(getVehicle(vid)).length,1540);assert.equal(validateAssembly(vid,bay),1422);
+assert.equal(bay.initialVisible.length,655);assert.equal(bay.sections.length,28);
 const ai=assemblyInstances(bay).filter(x=>x.id.startsWith('air_cleaner/')), others=assemblyInstances(bay).filter(x=>!x.id.startsWith('air_cleaner/')&&!x.id.startsWith('cooling_hose_set/')&&x.id!=='fuel_filter_supply/supply-hose');
 assert.equal(ai.length,19);assert.equal(bay.initialVisible.filter(x=>x.startsWith('air_cleaner/')).length,18);
 assert.equal(ai.filter(i=>i.partId==='engine.air.clip').length,2);
@@ -71,4 +71,4 @@ for(const scene of [airScenes[0], airScenes.at(-1)]){
 const sensorIds=airScenes[0].ids.filter(id=>id.startsWith('engine.electrical.sensor_air_temp_'));
 assert.equal(sensorIds.length,4);
 for(const id of sensorIds){assert.deepEqual(airScenes[1].motion.items[id],airScenes[1].motion.items['engine.air.cap']);assert.deepEqual(airScenes[3].motion.items[id],airScenes[3].motion.items['engine.air.cap']);}
-console.log('AIR_LAYOUT_QA_PASS: 19/15 standalone, 20 comparison, 1387/549 bay, 620 overview, same physical throttle, no unrelated >3mm visual AABB overlaps');
+console.log('AIR_LAYOUT_QA_PASS: 19/15 standalone, 20 comparison, 1422/566 bay, 655 overview, same physical throttle, no unrelated >3mm visual AABB overlaps');

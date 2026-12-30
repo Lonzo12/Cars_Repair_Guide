@@ -165,6 +165,11 @@ for side,sg in [('rh',1),('lh',-1)]:
  port=block('caliper.'+side+'.integral_bleeder_boss',(-70,sg*22,25),(18,17,16),calmat,3)
  cut(port,cylinder('_bleeder_boss_open_bore',4.1,35,(-70,sg*22,25),steel,'Z',48))
  cut(barrel,cylinder('_bleeder_visual_connecting_bore',3.1,36,(-70,sg*22,17),steel,'Z',48))
+ # Separate pressure inlet and banjo seating boss; approximate.
+ inlet=axial_cyl('caliper.'+side+'.integral_pressure_banjo_seat',11,8,-83,sg*10,-10,calmat,64)
+ cut(inlet,axial_cyl('_pressure_banjo_seat_bore',5.1,18,-83,sg*10,-10,steel,64))
+ cut(barrel,axial_cyl('_pressure_port_visual_thread_recess',4.85,14,-81,sg*10,-10,steel,64))
+ cut(barrel,axial_cyl('_open_pressure_port_channel',3.2,28,-78,sg*10,-10,steel,64))
  # Cast bridge above friction path: two curved flanks and open central window.
  bridge=[]
  for y in (-27,27):
@@ -178,7 +183,7 @@ for side,sg in [('rh',1),('lh',-1)]:
   cut(ear,axial_cyl('_slide_bore',4.9,30,-44,y,3,steel,48));ears.append(ear)
   ears.append(block('caliper.'+side+'.integral_ear_web_'+str(j),(-44,y*.74,16),(26,26,24),calmat,4))
  floor=axial_cyl('caliper.'+side+'.integral_cylinder_floor_core',1.0,7,-76.5,0,0,calmat,32)
- save('body-'+side,[barrel,floor,port,*bridge,*ribs,*ears])
+ save('body-'+side,[barrel,floor,port,inlet,*bridge,*ribs,*ears])
 # Piston D51 is represented by an open steel cup, with closed hydraulic end.
 # Height 45 mm is educational estimate informed by related catalog figures.
 piston=axial('front_caliper.hollow_steel_piston',[(.05,-22.5),(23,-22.5),(25.5,-20),(25.5,17),(24.8,18.5),(24.8,20.5),(25.5,21),(25.5,22.5),(20.5,22.5),(20.5,-17.5),(.05,-17.5)],clearmat)
