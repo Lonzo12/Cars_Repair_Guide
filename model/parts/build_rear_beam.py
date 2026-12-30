@@ -120,19 +120,22 @@ for side,sg in [('lh',-1),('rh',1)]:
  # Spindle centres and integral backing plate flanges. The seal/inner/outer
  # bearing journals use representative 38/29/17mm interface diameters;
  # lengths, taper, shoulder details and threads are approximate.
- arm=arm_box('rear_axle.'+side+'.welded_formed_trailing_arm',[(sg*606,-7,0,58,63),(sg*602,-4,50,76,55),(sg*591,3,130,58,42),(sg*576,14,260,48,34),(sg*566,28,393,47,35)],paint)
+ arm=arm_box('rear_axle.'+side+'.welded_formed_trailing_arm',[(sg*604.5,-7,0,55,63),(sg*598,-4,50,68,55),(sg*591,3,130,58,42),(sg*576,14,260,48,34),(sg*566,28,393,47,35)],paint)
  for z,y,sz in [(110,1,58),(215,10,75),(322,20,42)]:
   cut(arm,block('_pressed_arm_lightening_aperture',(sg*(596 if z<180 else 577),-z,y),(110,sz,15),steel,5))
  # Through-eye pivot sleeve, welded to the trailing arm. Drill the arm's
  # fore end clear as well, allowing bonded bushing to be shown separately.
  p=PIVOTS[side]
  cut(arm,cyl('_front_pivot_arm_clearance',24,85,bl(p),steel,'X'))
+ for yy in (-36,36):
+  for zz in (-34,34):cut(arm,cyl('_brake_backing_bolt_access',5.3,40,(sg*HUB_ROOT,zz,yy),steel,'X'))
  objs.append(arm);objs.append(ring('rear_axle.'+side+'.integral_pivot_eye',24,30.5,61,bl(p),paint,'X'))
  # Flanged backing plate seats with 4 actual mounting bores and central
  # integral stub axle. The brake backing plate is modelled next.
  flange=block('rear_axle.'+side+'.integral_brake_backing_mount',(sg*HUB_ROOT,0,0),(9,106,112),paint,5)
  for yy in (-36,36):
   for zz in (-34,34):cut(flange,cyl('_backing_plate_bolt_hole',5.2,24,(sg*HUB_ROOT,zz,yy),steel,'X'))
+ cut(flange,cyl('_abs_radial_mounting_bore',3.15,18,(sg*(HUB_ROOT+2),0,55),steel,'Z',48))
  objs.append(flange)
  # lathe axis X, mirrored along axle. Closed body and cotter cross bore.
  base=[(.05,0),(21.5,0),(21.5,8),(19,9),(19,16),(14.5,18),(14.5,34),(10.5,38),(8.73,40),(8.73,62),(8,63),(8,81),(.05,81)]
