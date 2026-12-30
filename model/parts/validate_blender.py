@@ -4,6 +4,7 @@ from pathlib import Path
 P=Path(__file__).resolve().parent
 rotating_assets=[(Path(p['asset']).name,None) for p in json.loads((P/'parts.json').read_text())['parts'] if p['id'].startswith(('engine.starter.','engine.charging.','engine.shortblock.','engine.cylinderhead.','engine.timing.','engine.oilpump.','engine.cooling.','engine.air.manifold_','engine.exhaust.manifold_','engine.fuel.manifold_','engine.drive.','engine.mounting.','engine.aircon.','engine.pspump.'))]
 checks=[('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',(19,19,30.2)),('drain-washer.glb',(21,21,1.4)),('oil-filler-cap.glb',None),('oil-filler-gasket.glb',None),('oil-level-gauge.glb',None),('oil-level-guide.glb',None),('oil-pan.glb',None),('air-filter-a1165.glb',(180,167,51)),('air-cleaner-case.glb',None),('air-cleaner-cap.glb',None),('air-cleaner-clip.glb',None),('air-intake-hose.glb',None),('air-hose-clamp.glb',None),('air-inlet-snorkel.glb',None),('air-resonator.glb',None),('battery-b19r.glb',(187,127,227)),('battery-carrier.glb',None),('battery-hold-down.glb',None),('battery-clamp-rod-a.glb',None),('battery-clamp-rod-b.glb',None),('battery-clamp-nut.glb',None),('battery-terminal-positive.glb',None),('battery-terminal-negative.glb',None),('battery-positive-cover.glb',None),('wiper-frame-rh550.glb',None),('wiper-frame-lh450.glb',None),('wiper-rubber-rh550.glb',(550,None,None)),('wiper-rubber-lh450.glb',(450,None,None)),('wiper-rail-rh550.glb',None),('wiper-rail-lh450.glb',None),('wiper-arm-rh.glb',None),('wiper-arm-lh.glb',None),('wiper-hook-adapter.glb',None),('wiper-release-tab.glb',None),('wiper-arm-nut.glb',None),('wiper-arm-cap.glb',None),('wiper-protection-context.glb',None),('headlamp-h4.glb',(None,None,82)),('headlamp-dust-boot.glb',None),('headlamp-h4-connector.glb',None),('headlamp-bulb-holder.glb',None),('headlamp-retaining-spring.glb',None),('headlamp-housing-lh.glb',None),('headlamp-lens-lh.glb',None),('headlamp-reflectors-lh.glb',None),('washer-reservoir.glb',None),('washer-reservoir-cap.glb',None),('washer-pump-grommet.glb',None),('washer-front-pump.glb',None),('washer-hose-main.glb',None),('washer-tee.glb',None),('washer-hose-branch1-a.glb',None),('washer-inline-joint.glb',None),('washer-hose-branch1-b.glb',None),('washer-hose-branch2-a.glb',None),('washer-elbow.glb',None),('washer-hose-branch2-b.glb',None),('washer-nozzle.glb',None),('washer-repair-hose.glb',None),('washer-route-clip.glb',None),('washer-fluid-context.glb',None),('washer-brush-context.glb',None),('washer-spray-glass-context.glb',None),('washer-spray-context.glb',None),('oil-cylinder-head-cover.glb',None),('oil-cylinder-head-cover-gasket.glb',None),('oil-spark-tube-gasket.glb',None),('oil-cover-cap-nut.glb',None),('oil-cover-seal-washer.glb',None),('oil-filter-union.glb',None),('oil-pressure-switch.glb',None),('oil-filter-mount-context.glb',None),('oil-preparation-context.glb',None),('oil-drain-tray-context.glb',None),('oil-drain-stream-context.glb',None),('oil-funnel-context.glb',None),('oil-pour-context.glb',None),('oil-warning-context.glb',None),('oil-drain-seat-context.glb',None)]+[(f'ignition-{name}.glb',None) for name in ['spark-plug','coil-14','coil-23','lead-1','lead-2','lead-3','lead-4','tower-holder','cord-clamp-1','cord-clamp-3','coil-bracket','bolt','coil-mount-bolt','bracket-bolt','bracket-stud','bracket-nut','socket-context','seat-context']]+rotating_assets
+checks += [(f'air-hardware-{name}.glb',None) for name in ['inlet-bracket','connector-bracket','resonator-clamp','bolt-m6-short','bolt-m6-case','bolt-m8-bracket','nut-m6']]
 selected_prefixes=tuple(filter(None,os.environ.get('VALIDATE_ASSET_PREFIXES','').split(',')))
 for name,expected in checks:
  if selected_prefixes and not name.startswith(selected_prefixes):continue
@@ -70,6 +71,8 @@ for name,expected in checks:
   hit,pt=ray('air_hose.continuous_open_bellows',(-.110,-.060,.004),(0,1,0));assert hit and pt.y>0, 'side opening blocked'
  if name=='air-inlet-snorkel.glb':
   hit,pt=ray('air_inlet.hollow_snorkel',(0,.020,0),(0,-1,0));assert hit and pt.y<-.020, 'inlet mouth blocked'
+  assert not ray('air_inlet.moulded_mount_ear',(.03,-.113,.04),(0,0,-1))[0], 'inlet ear bolt hole blocked'
+  assert not ray('air_inlet.hollow_snorkel',(.03,-.113,.04),(0,0,-1))[0], 'inlet ear not outside duct wall'
  if name=='air-resonator.glb':
   hit,pt=ray('air_resonator.moulded_chamber',(0,0,.020),(0,0,-1));assert hit and pt.z<-.045, 'resonator cavity blocked'
  if name=='battery-carrier.glb':
@@ -385,9 +388,20 @@ for name,expected in checks:
  if name=='manifold-heat-shield.glb':
   for x,z in [(-.073,.024),(.073,.024),(0,-.009)]:
    assert not ray('exhaust.heat_shield.pressed_face',(x,-.03,z),(0,1,0))[0],'heat shield vent obstructed'
+ if name in ('air-hardware-inlet-bracket.glb','air-hardware-connector-bracket.glb'):
+  obj='inlet_bracket.formed_z_profile' if 'inlet' in name else 'connector_bracket.stamped_offset'
+  for x in [0,.048 if 'inlet' in name else .033]:
+   assert not ray(obj,(x,0,.05),(0,0,-1))[0], (name,'mount hole blocked')
+  assert ray(obj,(.007,.006,.05),(0,0,-1))[0], (name,'metal mounting plate absent')
+ if name=='air-hardware-nut-m6.glb':
+  assert not ray('mount_nut.hex_shell',(0,0,-.01),(0,0,1))[0]
+  assert not ray('mount_nut.flanged_bearing_face',(0,0,-.01),(0,0,1))[0]
  if name=='manifold-throttle-housing.glb':
   assert not ray('throttle.body.machined_cast_flange',(-.09,0,0),(1,0,0))[0],'throttle bore blocked'
   assert not ray('throttle.body.machined_cast_flange',(-.033,0,.07),(0,0,-1))[0],'shaft passage blocked'
+  assert not ray('throttle.body.open_inlet_retention_bead',(-.08,0,0),(1,0,0))[0], 'inlet bead bore closed'
+  hit,pt=ray('throttle.body.open_inlet_retention_bead',(-.062,.05,0),(0,-1,0))
+  assert hit and .031 < pt.y <.032, ('visual inlet bead radius',pt)
  if name=='manifold-throttle-gasket.glb':
   assert not ray('throttle.gasket.open_mating_flange',(-.02,0,0),(1,0,0))[0],'throttle gasket closed'
  if name=='manifold-fuel-rail.glb':

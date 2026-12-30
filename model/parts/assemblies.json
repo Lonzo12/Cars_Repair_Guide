@@ -7,7 +7,7 @@
       "title": "Моторный отсек Toyota Raum — компоновка систем",
       "subtitle": "Двигатель · впуск · выпуск · топливо · ремённый привод · охлаждение",
       "group": "engine_core",
-      "description": "Предварительная единая учебная компоновка уже созданных физических узлов: ядро двигателя, впускной и выпускной коллекторы, дроссельный узел, топливная рампа, водяной насос, термостат, стартер, генератор, оба ременных привода 4PK820 и 4PK1100, насос ГУР, компрессор кондиционера, радиатор и расширительный бачок. Узлы размещены ориентировочно по каталожным позициям и прежней наглядной модели 5E-FE; точные посадочные координаты не подтверждены. Схема двух ремней по руководству; насос ГУР и кондиционер расположены по другую сторону генератора и помпы, визуальные межосевые расстояния скомпонованы без измерения заводских координат. Картер коробки передач, бачок ГУР и его магистрали, воздушный короб, выпускная магистраль, кузов и фактическая трасса шлангов ещё предстоят; шланги и хомуты представлены отдельной раскладкой вне начального вида; неподключённый шланг бачка также скрыт по умолчанию. Разборка и независимый выбор всех имеющихся физических компонентов доступны; шесть общих шкивов двух ременных приводов сведены к исходным физическим экземплярам, без дублирования. Не заводской CAD, не полная машина и не регламент ремонта.",
+      "description": "Предварительная единая учебная компоновка уже созданных физических узлов: ядро двигателя, впускной и выпускной коллекторы, дроссельный узел, воздушный фильтр с впускным трактом, топливная рампа, водяной насос, термостат, стартер, генератор, оба ременных привода 4PK820 и 4PK1100, насос ГУР, компрессор кондиционера, радиатор и расширительный бачок. Узлы размещены ориентировочно по каталожным позициям и прежней наглядной модели 5E-FE; точные посадочные координаты не подтверждены. Схема двух ремней по руководству; насос ГУР и кондиционер расположены по другую сторону генератора и помпы, визуальные межосевые расстояния скомпонованы без измерения заводских координат. Воздушный тракт совмещён с условным входным горлом дросселя, посадки и расположение креплений кузова оценочные. Картер коробки передач, бачок ГУР и его магистрали, выпускная магистраль, кузов и фактическая трасса шлангов ещё предстоят; шланги и хомуты представлены отдельной раскладкой вне начального вида; неподключённый шланг бачка также скрыт по умолчанию. Разборка и независимый выбор всех имеющихся физических компонентов доступны; шесть общих шкивов двух ременных приводов сведены к исходным физическим экземплярам, без дублирования. Не заводской CAD, не полная машина и не регламент ремонта.",
       "sources": [
         "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705",
@@ -29,6 +29,18 @@
         "https://xparts.kbsr.co.jp/chassis/EXZ10/fuel-injection-system-05-1997-9705",
         "https://toyotaepc.com/toyota/raum/JP/fuel-injection-system?model_dir=146110",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/electronic-fuel-injection-system-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/air-cleaner-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/176/1762be81d861003449248d7582cd0cf0.png",
+        "https://www.sakurafilter.com/products/sak001-a-1165",
+        "https://www.sakurafilter.com/products/sak001-a-1165/export?type=pdf",
+        "https://partschai.com/product/Air-Filter-17801-11050-d3swf",
+        "https://toyotaepc.com/part/17771-11130",
+        "https://toyotaepc.com/part/17772-11030",
+        "https://toyotaepc.com/part/96111-10380",
+        "https://toyotaepc.com/part/91626-B0620",
+        "https://toyotaepc.com/part/90119-06770",
+        "https://toyotaepc.com/part/91635-60820",
+        "https://toyotaepc.com/part/90179-06216",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/water-pump-05-1997-9705",
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=51",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
@@ -13998,6 +14010,518 @@
                 -0.34,
                 0.15,
                 -0.31
+              ]
+            }
+          ]
+        },
+        {
+          "id": "air_cleaner__case",
+          "title": "Разборный корпус и фильтрующий элемент",
+          "instances": [
+            {
+              "id": "air_cleaner/case",
+              "partId": "engine.air.case",
+              "position": [
+                -0.492,
+                0.343,
+                -0.204
+              ],
+              "rotation": [
+                -3.141592654,
+                0.0,
+                -3.141592654
+              ],
+              "explode": [
+                -0.4,
+                -0.012,
+                -0.2
+              ],
+              "sourceAssembly": "air_cleaner",
+              "sourceInstanceId": "case",
+              "sectionExplode": [
+                -0.4,
+                0.09,
+                -0.2
+              ]
+            },
+            {
+              "id": "air_cleaner/filter",
+              "partId": "engine.air.filter",
+              "position": [
+                -0.492,
+                0.343,
+                -0.204
+              ],
+              "rotation": [
+                -3.141592654,
+                0.0,
+                -3.141592654
+              ],
+              "explode": [
+                -0.4,
+                0.1648,
+                -0.2
+              ],
+              "sourceAssembly": "air_cleaner",
+              "sourceInstanceId": "filter",
+              "sectionExplode": [
+                -0.4,
+                0.09,
+                -0.2
+              ]
+            },
+            {
+              "id": "air_cleaner/cap",
+              "partId": "engine.air.cap",
+              "position": [
+                -0.492,
+                0.343,
+                -0.204
+              ],
+              "rotation": [
+                -3.141592654,
+                0.0,
+                -3.141592654
+              ],
+              "explode": [
+                -0.4,
+                0.26,
+                -0.2
+              ],
+              "sourceAssembly": "air_cleaner",
+              "sourceInstanceId": "cap",
+              "sectionExplode": [
+                -0.4,
+                0.09,
+                -0.2
+              ]
+            },
+            {
+              "id": "air_cleaner/clip-1",
+              "partId": "engine.air.clip",
+              "position": [
+                -0.429,
+                0.316,
+                -0.305
+              ],
+              "rotation": [
+                -3.141592654,
+                0.0,
+                -3.141592654
+              ],
+              "explode": [
+                -0.365728,
+                0.158,
+                -0.268
+              ],
+              "sourceAssembly": "air_cleaner",
+              "sourceInstanceId": "clip-1",
+              "sectionExplode": [
+                -0.4,
+                0.09,
+                -0.2
+              ]
+            },
+            {
+              "id": "air_cleaner/clip-2",
+              "partId": "engine.air.clip",
+              "position": [
+                -0.555,
+                0.316,
+                -0.305
+              ],
+              "rotation": [
+                -3.141592654,
+                0.0,
+                -3.141592654
+              ],
+              "explode": [
+                -0.434272,
+                0.158,
+                -0.268
+              ],
+              "sourceAssembly": "air_cleaner",
+              "sourceInstanceId": "clip-2",
+              "sectionExplode": [
+                -0.4,
+                0.09,
+                -0.2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "air_cleaner__ducts",
+          "title": "Впускной воздуховод, патрубок и резонатор",
+          "instances": [
+            {
+              "id": "air_cleaner/hose",
+              "partId": "engine.air.hose",
+              "position": [
+                -0.387,
+                0.374,
+                -0.204
+              ],
+              "rotation": [
+                -3.141592654,
+                0.0,
+                -3.141592654
+              ],
+              "explode": [
+                -0.2572,
+                0.1036,
+                -0.2
+              ],
+              "sourceAssembly": "air_cleaner",
+              "sourceInstanceId": "hose",
+              "sectionExplode": [
+                -0.4,
+                0.09,
+                -0.2
+              ]
+            },
+            {
+              "id": "air_cleaner/inlet",
+              "partId": "engine.air.inlet",
+              "position": [
+                -0.492,
+                0.276,
+                -0.309
+              ],
+              "rotation": [
+                -3.141592654,
+                0.0,
+                -3.141592654
+              ],
+              "explode": [
+                -0.4136,
+                0.0628,
+                -0.3428
+              ],
+              "sourceAssembly": "air_cleaner",
+              "sourceInstanceId": "inlet",
+              "sectionExplode": [
+                -0.4,
+                0.09,
+                -0.2
+              ]
+            },
+            {
+              "id": "air_cleaner/resonator",
+              "partId": "engine.air.resonator",
+              "position": [
+                -0.277,
+                0.378,
+                -0.26
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                3.141592654
+              ],
+              "explode": [
+                -0.3116,
+                0.1172,
+                -0.2952
+              ],
+              "sourceAssembly": "air_cleaner",
+              "sourceInstanceId": "resonator",
+              "sectionExplode": [
+                -0.4,
+                0.09,
+                -0.2
+              ]
+            },
+            {
+              "id": "air_cleaner/clamp-cleaner",
+              "partId": "engine.air.hose_clamp",
+              "position": [
+                -0.379,
+                0.374,
+                -0.204
+              ],
+              "rotation": [
+                -3.141592654,
+                0.0,
+                -3.141592654
+              ],
+              "explode": [
+                -0.332,
+                0.1784,
+                -0.2
+              ],
+              "sourceAssembly": "air_cleaner",
+              "sourceInstanceId": "clamp-cleaner",
+              "sectionExplode": [
+                -0.4,
+                0.09,
+                -0.2
+              ]
+            },
+            {
+              "id": "air_cleaner/clamp-throttle",
+              "partId": "engine.air.hose_clamp",
+              "position": [
+                -0.215,
+                0.386,
+                -0.198
+              ],
+              "rotation": [
+                -3.141592654,
+                0.0,
+                -3.141592654
+              ],
+              "explode": [
+                -0.2368,
+                0.1784,
+                -0.2
+              ],
+              "sourceAssembly": "air_cleaner",
+              "sourceInstanceId": "clamp-throttle",
+              "sectionExplode": [
+                -0.4,
+                0.09,
+                -0.2
+              ]
+            },
+            {
+              "id": "air_cleaner/clamp-resonator",
+              "partId": "engine.air.hardware_resonator_clamp",
+              "position": [
+                -0.277,
+                0.378,
+                -0.246
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -3.141592654
+              ],
+              "explode": [
+                -0.3116,
+                0.1852,
+                -0.2748
+              ],
+              "sourceAssembly": "air_cleaner",
+              "sourceInstanceId": "clamp-resonator",
+              "sectionExplode": [
+                -0.4,
+                0.09,
+                -0.2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "air_cleaner__mounts",
+          "title": "Кронштейны и отдельные крепёжные детали",
+          "instances": [
+            {
+              "id": "air_cleaner/case-bolt-1",
+              "partId": "engine.air.hardware_bolt_m6_case",
+              "position": [
+                -0.409,
+                0.2635,
+                -0.118
+              ],
+              "rotation": [
+                -3.141592654,
+                0.0,
+                -3.141592654
+              ],
+              "explode": [
+                -0.354848,
+                0.0764,
+                -0.147368
+              ],
+              "sourceAssembly": "air_cleaner",
+              "sourceInstanceId": "case-bolt-1",
+              "sectionExplode": [
+                -0.4,
+                0.09,
+                -0.2
+              ]
+            },
+            {
+              "id": "air_cleaner/case-bolt-2",
+              "partId": "engine.air.hardware_bolt_m6_case",
+              "position": [
+                -0.575,
+                0.2635,
+                -0.29
+              ],
+              "rotation": [
+                -3.141592654,
+                0.0,
+                -3.141592654
+              ],
+              "explode": [
+                -0.445152,
+                0.0764,
+                -0.252632
+              ],
+              "sourceAssembly": "air_cleaner",
+              "sourceInstanceId": "case-bolt-2",
+              "sectionExplode": [
+                -0.4,
+                0.09,
+                -0.2
+              ]
+            },
+            {
+              "id": "air_cleaner/inlet-bracket",
+              "partId": "engine.air.hardware_inlet_bracket",
+              "position": [
+                -0.522,
+                0.2855,
+                -0.422
+              ],
+              "rotation": [
+                0.0,
+                -1.570796327,
+                0
+              ],
+              "explode": [
+                -0.468,
+                -0.012,
+                -0.2612
+              ],
+              "sourceAssembly": "air_cleaner",
+              "sourceInstanceId": "inlet-bracket",
+              "sectionExplode": [
+                -0.4,
+                0.09,
+                -0.2
+              ]
+            },
+            {
+              "id": "air_cleaner/inlet-bolt",
+              "partId": "engine.air.hardware_bolt_m6_short",
+              "position": [
+                -0.522,
+                0.2865,
+                -0.422
+              ],
+              "rotation": [
+                -3.141592654,
+                0.0,
+                -3.141592654
+              ],
+              "explode": [
+                -0.4952,
+                0.124,
+                -0.2612
+              ],
+              "sourceAssembly": "air_cleaner",
+              "sourceInstanceId": "inlet-bolt",
+              "sectionExplode": [
+                -0.4,
+                0.09,
+                -0.2
+              ]
+            },
+            {
+              "id": "air_cleaner/bracket-bolt",
+              "partId": "engine.air.hardware_bolt_m8_bracket",
+              "position": [
+                -0.522,
+                0.256,
+                -0.374
+              ],
+              "rotation": [
+                -3.141592654,
+                0.0,
+                -3.141592654
+              ],
+              "explode": [
+                -0.5224,
+                -0.012,
+                -0.2204
+              ],
+              "sourceAssembly": "air_cleaner",
+              "sourceInstanceId": "bracket-bolt",
+              "sectionExplode": [
+                -0.4,
+                0.09,
+                -0.2
+              ]
+            },
+            {
+              "id": "air_cleaner/connector-bracket",
+              "partId": "engine.air.hardware_connector_bracket",
+              "position": [
+                -0.325,
+                0.378,
+                -0.298
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -3.141592654
+              ],
+              "explode": [
+                -0.3864,
+                0.0288,
+                -0.3156
+              ],
+              "sourceAssembly": "air_cleaner",
+              "sourceInstanceId": "connector-bracket",
+              "sectionExplode": [
+                -0.4,
+                0.09,
+                -0.2
+              ]
+            },
+            {
+              "id": "air_cleaner/connector-bolt",
+              "partId": "engine.air.hardware_bolt_m6_short",
+              "position": [
+                -0.325,
+                0.378,
+                -0.3
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -3.141592654
+              ],
+              "explode": [
+                -0.366,
+                0.1716,
+                -0.2884
+              ],
+              "sourceAssembly": "air_cleaner",
+              "sourceInstanceId": "connector-bolt",
+              "sectionExplode": [
+                -0.4,
+                0.09,
+                -0.2
+              ]
+            },
+            {
+              "id": "air_cleaner/connector-nut",
+              "partId": "engine.air.hardware_nut_m6",
+              "position": [
+                -0.358,
+                0.378,
+                -0.27
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -3.141592654
+              ],
+              "explode": [
+                -0.366,
+                0.022,
+                -0.3088
+              ],
+              "sourceAssembly": "air_cleaner",
+              "sourceInstanceId": "connector-nut",
+              "sectionExplode": [
+                -0.4,
+                0.09,
+                -0.2
               ]
             }
           ]
@@ -31071,6 +31595,16 @@
           ]
         },
         {
+          "id": "air_cleaner",
+          "title": "Воздушный фильтр и воздухозабор",
+          "sourceAssembly": "air_cleaner",
+          "groupIds": [
+            "air_cleaner__case",
+            "air_cleaner__ducts",
+            "air_cleaner__mounts"
+          ]
+        },
+        {
           "id": "fuel_delivery",
           "title": "Топливная рампа и форсунки",
           "sourceAssembly": "fuel_delivery",
@@ -31318,6 +31852,24 @@
         "throttle_body/TPS",
         "throttle_body/isc-housing",
         "throttle_body/isc-cover",
+        "air_cleaner/case",
+        "air_cleaner/cap",
+        "air_cleaner/clip-1",
+        "air_cleaner/clip-2",
+        "air_cleaner/hose",
+        "air_cleaner/inlet",
+        "air_cleaner/resonator",
+        "air_cleaner/clamp-cleaner",
+        "air_cleaner/clamp-throttle",
+        "air_cleaner/clamp-resonator",
+        "air_cleaner/case-bolt-1",
+        "air_cleaner/case-bolt-2",
+        "air_cleaner/inlet-bracket",
+        "air_cleaner/inlet-bolt",
+        "air_cleaner/bracket-bolt",
+        "air_cleaner/connector-bracket",
+        "air_cleaner/connector-bolt",
+        "air_cleaner/connector-nut",
         "fuel_delivery/rail",
         "fuel_delivery/spacer_1",
         "fuel_delivery/rail_bolt_1",
@@ -65258,339 +65810,6 @@
       }
     },
     {
-      "id": "cooling_hose_set",
-      "title": "Шланги охлаждения и хомуты",
-      "subtitle": "Пять магистралей · десять хомутов",
-      "group": "cooling",
-      "description": "Раздельная учебная раскладка пяти шлангов и двух хомутов каждого по каталожной номенклатуре EXZ10. Это не штатная прокладка магистралей. Изгибы и посадки условные; точное расположение на машине будет уточняться по источникам. Шланг расширительного бачка находится в сборке самого бачка и здесь не повторяется.",
-      "sources": [
-        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
-        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705"
-      ],
-      "direction": [
-        0.65,
-        1.1,
-        1.45
-      ],
-      "groups": [
-        {
-          "id": "upper",
-          "title": "Верхний патрубок радиатора",
-          "instances": [
-            {
-              "id": "upper_hose",
-              "partId": "engine.cooling.radiator_hose_upper",
-              "position": [
-                0,
-                0,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                0
-              ],
-              "explode": [
-                0,
-                0,
-                0
-              ]
-            },
-            {
-              "id": "upper_clamp_1",
-              "partId": "engine.cooling.radiator_main_hose_clamp",
-              "position": [
-                0,
-                0,
-                0
-              ],
-              "rotation": [
-                1.5707963267948966,
-                0,
-                0
-              ],
-              "explode": [
-                -0.035,
-                0,
-                0.045
-              ]
-            },
-            {
-              "id": "upper_clamp_2",
-              "partId": "engine.cooling.radiator_main_hose_clamp",
-              "position": [
-                0.072,
-                0.104,
-                -0.078
-              ],
-              "rotation": [
-                0,
-                0,
-                0
-              ],
-              "explode": [
-                0.035,
-                0.035,
-                0
-              ]
-            }
-          ]
-        },
-        {
-          "id": "lower",
-          "title": "Нижний патрубок радиатора",
-          "instances": [
-            {
-              "id": "lower_hose",
-              "partId": "engine.cooling.radiator_hose_lower",
-              "position": [
-                0.16,
-                0,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                0
-              ],
-              "explode": [
-                0,
-                0,
-                0
-              ]
-            },
-            {
-              "id": "lower_clamp_1",
-              "partId": "engine.cooling.radiator_main_hose_clamp",
-              "position": [
-                0.16,
-                0,
-                0
-              ],
-              "rotation": [
-                1.5707963267948966,
-                0,
-                0
-              ],
-              "explode": [
-                -0.035,
-                0,
-                0.045
-              ]
-            },
-            {
-              "id": "lower_clamp_2",
-              "partId": "engine.cooling.radiator_main_hose_clamp",
-              "position": [
-                0.29300000000000004,
-                0.195,
-                -0.07
-              ],
-              "rotation": [
-                0,
-                0,
-                0
-              ],
-              "explode": [
-                0.035,
-                0.035,
-                0
-              ]
-            }
-          ]
-        },
-        {
-          "id": "inlet",
-          "title": "Входной шланг",
-          "instances": [
-            {
-              "id": "inlet_hose",
-              "partId": "engine.cooling.radiator_hose_inlet",
-              "position": [
-                0.33,
-                0,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                0
-              ],
-              "explode": [
-                0,
-                0,
-                0
-              ]
-            },
-            {
-              "id": "inlet_clamp_1",
-              "partId": "engine.cooling.radiator_inlet_hose_clamp",
-              "position": [
-                0.33,
-                0,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                -1.5707963267948966
-              ],
-              "explode": [
-                -0.035,
-                0,
-                0.045
-              ]
-            },
-            {
-              "id": "inlet_clamp_2",
-              "partId": "engine.cooling.radiator_inlet_hose_clamp",
-              "position": [
-                0.45,
-                0.08,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                -1.5707963267948966
-              ],
-              "explode": [
-                0.035,
-                0.035,
-                0
-              ]
-            }
-          ]
-        },
-        {
-          "id": "bypass_one",
-          "title": "Перепускной шланг №1",
-          "instances": [
-            {
-              "id": "bypass_one_hose",
-              "partId": "engine.cooling.bypass_hose",
-              "position": [
-                0.52,
-                0,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                0
-              ],
-              "explode": [
-                0,
-                0,
-                0
-              ]
-            },
-            {
-              "id": "bypass_one_clamp_1",
-              "partId": "engine.cooling.bypass_clamp",
-              "position": [
-                0.52,
-                0,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                0
-              ],
-              "explode": [
-                -0.035,
-                0,
-                0.045
-              ]
-            },
-            {
-              "id": "bypass_one_clamp_2",
-              "partId": "engine.cooling.bypass_clamp",
-              "position": [
-                0.579,
-                0.061,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                1.5707963267948966
-              ],
-              "explode": [
-                0.035,
-                0.035,
-                0
-              ]
-            }
-          ]
-        },
-        {
-          "id": "bypass_two",
-          "title": "Перепускной шланг №2",
-          "instances": [
-            {
-              "id": "bypass_two_hose",
-              "partId": "engine.cooling.radiator_hose_bypass_two",
-              "position": [
-                0.68,
-                0,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                0
-              ],
-              "explode": [
-                0,
-                0,
-                0
-              ]
-            },
-            {
-              "id": "bypass_two_clamp_1",
-              "partId": "engine.cooling.bypass_clamp",
-              "position": [
-                0.68,
-                0,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                0
-              ],
-              "explode": [
-                -0.035,
-                0,
-                0.045
-              ]
-            },
-            {
-              "id": "bypass_two_clamp_2",
-              "partId": "engine.cooling.bypass_clamp",
-              "position": [
-                0.788,
-                0.015,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                1.5707963267948966
-              ],
-              "explode": [
-                0.035,
-                0.035,
-                0
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "engine_mounts",
       "title": "Опоры двигателя и коробки Toyota Raum EXZ10",
       "subtitle": "Три опоры (правая, задняя и левая) · корпус, резина, втулки и крепёж",
@@ -70600,6 +70819,1181 @@
                 0.020000000000000004,
                 0.055,
                 -0.03
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "air_cleaner",
+      "title": "Воздушный фильтр и впускной тракт Toyota Raum",
+      "subtitle": "Корпус · фильтр · патрубок · резонатор · крепления",
+      "group": "air",
+      "description": "Разборная визуальная реконструкция корпуса воздушного фильтра 17700-11860/11861, крышки, элемента A-1165, двух защёлок, впускного воздуховода, патрубка, резонатора, хомутов и двух различных кронштейнов с крепежом. Номенклатура по EPC, габарит элемента 180×167×51 мм по каталогу Sakura; остальные формы, количество креплений и монтажные координаты оценочные. Альтернативные номера замен не являются дополнительными деталями. Положение воздуховода относительно кузова уточняется; не использовать как заводской чертёж или инструкцию подбора крепежа.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/air-cleaner-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/176/1762be81d861003449248d7582cd0cf0.png",
+        "https://www.sakurafilter.com/products/sak001-a-1165",
+        "https://www.sakurafilter.com/products/sak001-a-1165/export?type=pdf",
+        "https://partschai.com/product/Air-Filter-17801-11050-d3swf",
+        "https://toyotaepc.com/part/17771-11130",
+        "https://toyotaepc.com/part/17772-11030",
+        "https://toyotaepc.com/part/96111-10380",
+        "https://toyotaepc.com/part/91626-B0620",
+        "https://toyotaepc.com/part/90119-06770",
+        "https://toyotaepc.com/part/91635-60820",
+        "https://toyotaepc.com/part/90179-06216"
+      ],
+      "direction": [
+        1.1,
+        0.9,
+        1.6
+      ],
+      "groups": [
+        {
+          "id": "case",
+          "title": "Разборный корпус и фильтрующий элемент",
+          "instances": [
+            {
+              "id": "case",
+              "partId": "engine.air.case",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.15,
+                0
+              ]
+            },
+            {
+              "id": "filter",
+              "partId": "engine.air.filter",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "cap",
+              "partId": "engine.air.cap",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.25,
+                0
+              ]
+            },
+            {
+              "id": "clip-1",
+              "partId": "engine.air.clip",
+              "position": [
+                -0.063,
+                -0.027,
+                0.101
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0504,
+                0.1,
+                0.1
+              ]
+            },
+            {
+              "id": "clip-2",
+              "partId": "engine.air.clip",
+              "position": [
+                0.063,
+                -0.027,
+                0.101
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0504,
+                0.1,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ducts",
+          "title": "Впускной воздуховод, патрубок и резонатор",
+          "instances": [
+            {
+              "id": "hose",
+              "partId": "engine.air.hose",
+              "position": [
+                -0.105,
+                0.031,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.21,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "inlet",
+              "partId": "engine.air.inlet",
+              "position": [
+                0,
+                -0.067,
+                0.105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02,
+                -0.04,
+                0.21
+              ]
+            },
+            {
+              "id": "resonator",
+              "partId": "engine.air.resonator",
+              "position": [
+                -0.215,
+                0.035,
+                0.056
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.04,
+                0.14
+              ]
+            },
+            {
+              "id": "clamp-cleaner",
+              "partId": "engine.air.hose_clamp",
+              "position": [
+                -0.113,
+                0.031,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.13,
+                0
+              ]
+            },
+            {
+              "id": "clamp-throttle",
+              "partId": "engine.air.hose_clamp",
+              "position": [
+                -0.277,
+                0.043,
+                -0.006
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.24,
+                0.13,
+                0
+              ]
+            },
+            {
+              "id": "clamp-resonator",
+              "partId": "engine.air.hardware_resonator_clamp",
+              "position": [
+                -0.215,
+                0.035,
+                0.042
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.14,
+                0.11
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mounts",
+          "title": "Кронштейны и отдельные крепёжные детали",
+          "instances": [
+            {
+              "id": "case-bolt-1",
+              "partId": "engine.air.hardware_bolt_m6_case",
+              "position": [
+                -0.083,
+                -0.0795,
+                -0.086
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0664,
+                -0.02,
+                -0.0774
+              ]
+            },
+            {
+              "id": "case-bolt-2",
+              "partId": "engine.air.hardware_bolt_m6_case",
+              "position": [
+                0.083,
+                -0.0795,
+                0.086
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0664,
+                -0.02,
+                0.0774
+              ]
+            },
+            {
+              "id": "inlet-bracket",
+              "partId": "engine.air.hardware_inlet_bracket",
+              "position": [
+                0.03,
+                -0.0575,
+                0.218
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.15,
+                0.09
+              ]
+            },
+            {
+              "id": "inlet-bolt",
+              "partId": "engine.air.hardware_bolt_m6_short",
+              "position": [
+                0.03,
+                -0.0565,
+                0.218
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.05,
+                0.09
+              ]
+            },
+            {
+              "id": "bracket-bolt",
+              "partId": "engine.air.hardware_bolt_m8_bracket",
+              "position": [
+                0.03,
+                -0.087,
+                0.17
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                -0.15,
+                0.03
+              ]
+            },
+            {
+              "id": "connector-bracket",
+              "partId": "engine.air.hardware_connector_bracket",
+              "position": [
+                -0.167,
+                0.035,
+                0.094
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02,
+                -0.09,
+                0.17
+              ]
+            },
+            {
+              "id": "connector-bolt",
+              "partId": "engine.air.hardware_bolt_m6_short",
+              "position": [
+                -0.167,
+                0.035,
+                0.096
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.12,
+                0.13
+              ]
+            },
+            {
+              "id": "connector-nut",
+              "partId": "engine.air.hardware_nut_m6",
+              "position": [
+                -0.134,
+                0.035,
+                0.066
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.1,
+                0.16
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "air_intake_interface",
+      "title": "Воздушный тракт и дроссель — соединение",
+      "subtitle": "Проверяемая наглядная компоновка патрубка и входного горла",
+      "group": "air",
+      "description": "Разборная визуальная реконструкция корпуса воздушного фильтра 17700-11860/11861, крышки, элемента A-1165, двух защёлок, впускного воздуховода, патрубка, резонатора, хомутов и двух различных кронштейнов с крепежом. Номенклатура по EPC, габарит элемента 180×167×51 мм по каталогу Sakura; остальные формы, количество креплений и монтажные координаты оценочные. Альтернативные номера замен не являются дополнительными деталями. Положение воздуховода относительно кузова уточняется; не использовать как заводской чертёж или инструкцию подбора крепежа. Дроссель показан в положении, согласованном с условным диаметром входного горла и общей осью патрубка. Это не измерение реальной посадки.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/air-cleaner-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/176/1762be81d861003449248d7582cd0cf0.png",
+        "https://www.sakurafilter.com/products/sak001-a-1165",
+        "https://www.sakurafilter.com/products/sak001-a-1165/export?type=pdf",
+        "https://partschai.com/product/Air-Filter-17801-11050-d3swf",
+        "https://toyotaepc.com/part/17771-11130",
+        "https://toyotaepc.com/part/17772-11030",
+        "https://toyotaepc.com/part/96111-10380",
+        "https://toyotaepc.com/part/91626-B0620",
+        "https://toyotaepc.com/part/90119-06770",
+        "https://toyotaepc.com/part/91635-60820",
+        "https://toyotaepc.com/part/90179-06216",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/fuel-injection-system-05-1997-9705",
+        "https://toyotaepc.com/toyota/raum/JP/fuel-injection-system?model_dir=146110",
+        "https://autoparts.beforward.jp/detail/Engine---Components/Engines/PA01605806/"
+      ],
+      "direction": [
+        1.1,
+        0.9,
+        1.6
+      ],
+      "groups": [
+        {
+          "id": "case",
+          "title": "Разборный корпус и фильтрующий элемент",
+          "instances": [
+            {
+              "id": "case",
+              "partId": "engine.air.case",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.15,
+                0
+              ]
+            },
+            {
+              "id": "filter",
+              "partId": "engine.air.filter",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "cap",
+              "partId": "engine.air.cap",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.25,
+                0
+              ]
+            },
+            {
+              "id": "clip-1",
+              "partId": "engine.air.clip",
+              "position": [
+                -0.063,
+                -0.027,
+                0.101
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0504,
+                0.1,
+                0.1
+              ]
+            },
+            {
+              "id": "clip-2",
+              "partId": "engine.air.clip",
+              "position": [
+                0.063,
+                -0.027,
+                0.101
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0504,
+                0.1,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ducts",
+          "title": "Впускной воздуховод, патрубок и резонатор",
+          "instances": [
+            {
+              "id": "hose",
+              "partId": "engine.air.hose",
+              "position": [
+                -0.105,
+                0.031,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.21,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "inlet",
+              "partId": "engine.air.inlet",
+              "position": [
+                0,
+                -0.067,
+                0.105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02,
+                -0.04,
+                0.21
+              ]
+            },
+            {
+              "id": "resonator",
+              "partId": "engine.air.resonator",
+              "position": [
+                -0.215,
+                0.035,
+                0.056
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.04,
+                0.14
+              ]
+            },
+            {
+              "id": "clamp-cleaner",
+              "partId": "engine.air.hose_clamp",
+              "position": [
+                -0.113,
+                0.031,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.13,
+                0
+              ]
+            },
+            {
+              "id": "clamp-throttle",
+              "partId": "engine.air.hose_clamp",
+              "position": [
+                -0.277,
+                0.043,
+                -0.006
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.24,
+                0.13,
+                0
+              ]
+            },
+            {
+              "id": "clamp-resonator",
+              "partId": "engine.air.hardware_resonator_clamp",
+              "position": [
+                -0.215,
+                0.035,
+                0.042
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.14,
+                0.11
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mounts",
+          "title": "Кронштейны и отдельные крепёжные детали",
+          "instances": [
+            {
+              "id": "case-bolt-1",
+              "partId": "engine.air.hardware_bolt_m6_case",
+              "position": [
+                -0.083,
+                -0.0795,
+                -0.086
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0664,
+                -0.02,
+                -0.0774
+              ]
+            },
+            {
+              "id": "case-bolt-2",
+              "partId": "engine.air.hardware_bolt_m6_case",
+              "position": [
+                0.083,
+                -0.0795,
+                0.086
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0664,
+                -0.02,
+                0.0774
+              ]
+            },
+            {
+              "id": "inlet-bracket",
+              "partId": "engine.air.hardware_inlet_bracket",
+              "position": [
+                0.03,
+                -0.0575,
+                0.218
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.15,
+                0.09
+              ]
+            },
+            {
+              "id": "inlet-bolt",
+              "partId": "engine.air.hardware_bolt_m6_short",
+              "position": [
+                0.03,
+                -0.0565,
+                0.218
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.05,
+                0.09
+              ]
+            },
+            {
+              "id": "bracket-bolt",
+              "partId": "engine.air.hardware_bolt_m8_bracket",
+              "position": [
+                0.03,
+                -0.087,
+                0.17
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                -0.15,
+                0.03
+              ]
+            },
+            {
+              "id": "connector-bracket",
+              "partId": "engine.air.hardware_connector_bracket",
+              "position": [
+                -0.167,
+                0.035,
+                0.094
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02,
+                -0.09,
+                0.17
+              ]
+            },
+            {
+              "id": "connector-bolt",
+              "partId": "engine.air.hardware_bolt_m6_short",
+              "position": [
+                -0.167,
+                0.035,
+                0.096
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.12,
+                0.13
+              ]
+            },
+            {
+              "id": "connector-nut",
+              "partId": "engine.air.hardware_nut_m6",
+              "position": [
+                -0.134,
+                0.035,
+                0.066
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.1,
+                0.16
+              ]
+            }
+          ]
+        },
+        {
+          "id": "throttle-interface",
+          "title": "Присоединение дроссельного узла",
+          "instances": [
+            {
+              "id": "throttle-housing",
+              "partId": "engine.air.manifold_throttle_housing",
+              "position": [
+                -0.339,
+                0.043,
+                -0.006
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.31,
+                0.01,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cooling_hose_set",
+      "title": "Шланги охлаждения и хомуты",
+      "subtitle": "Пять магистралей · десять хомутов",
+      "group": "cooling",
+      "description": "Раздельная учебная раскладка пяти шлангов и двух хомутов каждого по каталожной номенклатуре EXZ10. Это не штатная прокладка магистралей. Изгибы и посадки условные; точное расположение на машине будет уточняться по источникам. Шланг расширительного бачка находится в сборке самого бачка и здесь не повторяется.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705"
+      ],
+      "direction": [
+        0.65,
+        1.1,
+        1.45
+      ],
+      "groups": [
+        {
+          "id": "upper",
+          "title": "Верхний патрубок радиатора",
+          "instances": [
+            {
+              "id": "upper_hose",
+              "partId": "engine.cooling.radiator_hose_upper",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "upper_clamp_1",
+              "partId": "engine.cooling.radiator_main_hose_clamp",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0,
+                0.045
+              ]
+            },
+            {
+              "id": "upper_clamp_2",
+              "partId": "engine.cooling.radiator_main_hose_clamp",
+              "position": [
+                0.072,
+                0.104,
+                -0.078
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lower",
+          "title": "Нижний патрубок радиатора",
+          "instances": [
+            {
+              "id": "lower_hose",
+              "partId": "engine.cooling.radiator_hose_lower",
+              "position": [
+                0.16,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "lower_clamp_1",
+              "partId": "engine.cooling.radiator_main_hose_clamp",
+              "position": [
+                0.16,
+                0,
+                0
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0,
+                0.045
+              ]
+            },
+            {
+              "id": "lower_clamp_2",
+              "partId": "engine.cooling.radiator_main_hose_clamp",
+              "position": [
+                0.29300000000000004,
+                0.195,
+                -0.07
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "inlet",
+          "title": "Входной шланг",
+          "instances": [
+            {
+              "id": "inlet_hose",
+              "partId": "engine.cooling.radiator_hose_inlet",
+              "position": [
+                0.33,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "inlet_clamp_1",
+              "partId": "engine.cooling.radiator_inlet_hose_clamp",
+              "position": [
+                0.33,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.035,
+                0,
+                0.045
+              ]
+            },
+            {
+              "id": "inlet_clamp_2",
+              "partId": "engine.cooling.radiator_inlet_hose_clamp",
+              "position": [
+                0.45,
+                0.08,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.035,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bypass_one",
+          "title": "Перепускной шланг №1",
+          "instances": [
+            {
+              "id": "bypass_one_hose",
+              "partId": "engine.cooling.bypass_hose",
+              "position": [
+                0.52,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "bypass_one_clamp_1",
+              "partId": "engine.cooling.bypass_clamp",
+              "position": [
+                0.52,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0,
+                0.045
+              ]
+            },
+            {
+              "id": "bypass_one_clamp_2",
+              "partId": "engine.cooling.bypass_clamp",
+              "position": [
+                0.579,
+                0.061,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0.035,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bypass_two",
+          "title": "Перепускной шланг №2",
+          "instances": [
+            {
+              "id": "bypass_two_hose",
+              "partId": "engine.cooling.radiator_hose_bypass_two",
+              "position": [
+                0.68,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "bypass_two_clamp_1",
+              "partId": "engine.cooling.bypass_clamp",
+              "position": [
+                0.68,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0,
+                0.045
+              ]
+            },
+            {
+              "id": "bypass_two_clamp_2",
+              "partId": "engine.cooling.bypass_clamp",
+              "position": [
+                0.788,
+                0.015,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0.035,
+                0.035,
+                0
               ]
             }
           ]

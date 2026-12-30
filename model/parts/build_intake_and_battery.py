@@ -3,12 +3,12 @@ Battery envelope uses published GS Yuasa GHC-40B19R dimensions. Other forms,
 mounting placement, cable/duct routing, terminal and thread dimensions are
 catalogue/photo interpretations, not measured OEM geometry or repair settings.
 """
-import bpy, math, bmesh
+import bpy, math, bmesh, os
 from mathutils import Vector
 from pathlib import Path
 from math import pi, sin, cos, sqrt
 P=Path(__file__).resolve().parent
-OUT=P.parent.parent/'public'/'parts'/'raum-5efe'; R=P.parent.parent/'docs'/'parts'
+OUT=Path(os.environ.get('INTAKE_OUTPUT_DIR',P.parent.parent/'public'/'parts'/'raum-5efe')); OUT.mkdir(parents=True,exist_ok=True); R=P.parent.parent/'docs'/'parts'
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.context.scene.unit_settings.system='METRIC'
 S=.001
@@ -69,7 +69,10 @@ def group(name,objs,file):
  for o in objs:o.parent=e
  bpy.ops.object.select_all(action='DESELECT');e.select_set(True)
  for o in e.children_recursive:o.select_set(True)
- bpy.context.view_layer.objects.active=e;bpy.ops.export_scene.gltf(filepath=str(OUT/file),export_format='GLB',use_selection=True,export_apply=True,export_yup=True);return e
+ bpy.context.view_layer.objects.active=e
+ only=os.environ.get('INTAKE_ONLY','')
+ if not only or file==only:bpy.ops.export_scene.gltf(filepath=str(OUT/file),export_format='GLB',use_selection=True,export_apply=True,export_yup=True)
+ return e
 
 # A structured rounded-rectangle grid gives a non-self-intersecting continuous
 # stamped wall and a floor with longitudinally varying depth. Outer and inner
@@ -196,7 +199,15 @@ for j in range(81):
  t=j/80;cs.append((106*smoothstep(.12,.82,t),-154*t,26*smoothstep(.08,.72,t)))
  sects.append((43-5*smoothstep(.08,.34,t)+19*smoothstep(.67,1,t),21-8*smoothstep(.06,.55,t)+2*smoothstep(.76,1,t),2.6))
 inlet=sweep_wall('air_inlet.hollow_snorkel',cs,sects,plastic,n=96,rectangular=True)
-inletroot=group('raum_air_cleaner_inlet_1775011030',[inlet],'air-inlet-snorkel.glb')
+# Molded attachment ear extends sideways beyond the duct wall. Its through
+# hole and supporting ribs mate with the new visual mounting bracket.
+ear=block('air_inlet.moulded_mount_ear',(44,-113,9),(42,22,3),edge,2)
+cut(ear,cylinder('_ear_through_hole',3.6,12,(30,-113,9),plastic,verts=64))
+ribs=[block('air_inlet.ear_root_rib',(x,-113,11),(4,15,3.5),edge,.6) for x in (56,61)]
+inletroot=group('raum_air_cleaner_inlet_1775011030',[inlet,ear,*ribs],'air-inlet-snorkel.glb')
+if os.environ.get('INTAKE_ONLY')=='air-inlet-snorkel.glb':
+ print('AIR_INLET_ASSET_COMPLETE',flush=True)
+ raise SystemExit(0)
 
 # 4. Small resonator 17894-11120. Hollow molded chamber with connected neck,
 # mounting tab, and actual lumen, approximate catalogue diagram proportions.

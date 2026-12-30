@@ -176,6 +176,13 @@ async function repair(g) {
       spec.info +
       "</p>" +
       '<button class="stage-open active" type="button">Показать этот шаг в 3D</button>' +
+      (id === "filter"
+        ? '<a class="stage-assembly-link" href="' +
+          assemblyHref(DEFAULT_VEHICLE_ID, "air_cleaner") +
+          '">Открыть полную разборную сборку впуска ' +
+          icon(Box) +
+          "</a>"
+        : "") +
       (spec.ids
         ? '<div class="stage-parts">' +
           ["all", ...spec.ids]

@@ -211,6 +211,34 @@ export const serviceParts = {
     file: "air-inlet-snorkel.glb",
   },
   "engine.air.resonator": { title: "Резонатор", file: "air-resonator.glb" },
+  "engine.air.hardware_inlet_bracket": {
+    title: "Кронштейн воздуховода",
+    file: "air-hardware-inlet-bracket.glb",
+  },
+  "engine.air.hardware_connector_bracket": {
+    title: "Кронштейн соединителя",
+    file: "air-hardware-connector-bracket.glb",
+  },
+  "engine.air.hardware_resonator_clamp": {
+    title: "Хомут резонатора",
+    file: "air-hardware-resonator-clamp.glb",
+  },
+  "engine.air.hardware_bolt_m6_short": {
+    title: "Болт воздуховода",
+    file: "air-hardware-bolt-m6-short.glb",
+  },
+  "engine.air.hardware_bolt_m6_case": {
+    title: "Болт корпуса",
+    file: "air-hardware-bolt-m6-case.glb",
+  },
+  "engine.air.hardware_bolt_m8_bracket": {
+    title: "Болт кронштейна",
+    file: "air-hardware-bolt-m8-bracket.glb",
+  },
+  "engine.air.hardware_nut_m6": {
+    title: "Гайка кронштейна",
+    file: "air-hardware-nut-m6.glb",
+  },
   "electric.battery.unit": {
     title: "Аккумулятор B19R",
     file: "battery-b19r.glb",
@@ -637,9 +665,19 @@ const airBase = {
   fitScale: 1.35,
   instances: { [airClip]: clipPose() },
 };
+const airHardware = [
+  "engine.air.hardware_inlet_bracket",
+  "engine.air.hardware_connector_bracket",
+  "engine.air.hardware_resonator_clamp",
+  "engine.air.hardware_bolt_m6_short",
+  "engine.air.hardware_bolt_m6_case",
+  "engine.air.hardware_bolt_m8_bracket",
+  "engine.air.hardware_nut_m6",
+];
 const fullAir = {
   ...airBase,
-  ids: [...airIds, airHose, airHoseClamp, airInlet, airRes],
+  fitScale: 1.08,
+  ids: [...airIds, airHose, airHoseClamp, airInlet, airRes, ...airHardware],
   direction: [1.1, 0.8, 1.8],
   transforms: {
     [airHose]: { position: [-0.105, 0.031, 0] },
@@ -648,12 +686,37 @@ const fullAir = {
       position: [-0.215, 0.035, 0.056],
       rotation: [-Math.PI / 2, 0, 0],
     },
+    [airHardware[0]]: {
+      position: [0.03, -0.0575, 0.218],
+      rotation: [0, Math.PI / 2, 0],
+    },
+    [airHardware[1]]: {
+      position: [-0.167, 0.035, 0.094],
+      rotation: [Math.PI / 2, 0, 0],
+    },
+    [airHardware[2]]: {
+      position: [-0.215, 0.035, 0.042],
+      rotation: [Math.PI / 2, 0, 0],
+    },
+    [airHardware[5]]: { position: [0.03, -0.087, 0.17] },
+    [airHardware[6]]: {
+      position: [-0.134, 0.035, 0.066],
+      rotation: [Math.PI / 2, 0, 0],
+    },
   },
   instances: {
     [airClip]: clipPose(),
     [airHoseClamp]: [
-      { position: [-0.11, 0.031, 0] },
-      { position: [-0.277, 0.037, -0.012] },
+      { position: [-0.113, 0.031, 0] },
+      { position: [-0.277, 0.043, -0.006] },
+    ],
+    [airHardware[3]]: [
+      { position: [0.03, -0.0565, 0.218] },
+      { position: [-0.167, 0.035, 0.096], rotation: [Math.PI / 2, 0, 0] },
+    ],
+    [airHardware[4]]: [
+      { position: [-0.083, -0.0795, -0.086] },
+      { position: [0.083, -0.0795, 0.086] },
     ],
   },
 };
@@ -661,7 +724,7 @@ export const airScenes = [
   {
     ...fullAir,
     title: "Воздушный впуск и корпус фильтра",
-    info: "Проследите воздуховод, корпус, резонатор и гофрированный патрубок с двумя проволочными хомутами. Каждый элемент можно осмотреть отдельно. Это локальная учебная сборка: точная трассировка по моторному отсеку не подтверждена.",
+    info: "Проследите воздуховод, корпус, резонатор и гофрированный патрубок с двумя проволочными хомутами, хомутом резонатора, кронштейнами и крепежом. Каждый элемент можно осмотреть отдельно. Это локальная учебная сборка: точная трассировка по моторному отсеку не подтверждена.",
   },
   {
     ...airBase,
@@ -713,7 +776,7 @@ export const airScenes = [
   {
     ...fullAir,
     title: "Проверка корпуса и соединений впуска",
-    info: "Проверьте стык корпуса, фиксаторы, соединение патрубка и два хомута. Отдельно осмотрите хомут, патрубок, воздуховод и резонатор. Фактическое расположение и затяжку сверьте с машиной и руководством; учебная сборка не является заводской схемой.",
+    info: "Проверьте стык корпуса, фиксаторы, соединение патрубка, хомуты и крепления. Отдельно осмотрите хомут, патрубок, воздуховод и резонатор. Фактическое расположение и затяжку сверьте с машиной и руководством; учебная сборка не является заводской схемой.",
   },
 ];
 // Standard B19R example, not a measured battery installed in Daniel's car.

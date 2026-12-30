@@ -2185,3 +2185,22 @@ button:disabled {
   align-self: center;
   flex: none;
 }
+
+#step-visual .stage-assembly-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border: 1px solid #e0d0ba;
+  border-radius: 9px;
+  margin: 0 0 10px;
+  text-decoration: none;
+  color: var(--ink);
+  font-size: 13px;
+}
+#step-visual .stage-assembly-link svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}

@@ -221,7 +221,9 @@ bolt('shield-bolt',2.8,14,5.5,4)
 # Throttle body axis X, inlet toward negative X (toward rear of vehicle).
 # Standalone face datum X=0, installed onto plenum negative-X flange.
 body=block('throttle.body.machined_cast_flange',(-4,0,0),(8,79,79),mach,5)
-join(body,cylinder('_cast_barrel_outer',38,57,(-32,0,0),cast,'X',112))
+# The visual inlet neck tapers to meet the earlier 60 mm-ID rubber cuff.
+# These joined surfaces are approximate; no factory fitting dimensions claimed.
+join(body,lathe('_cast_barrel_outer',[(28,-64),(30.1,-64),(30.1,-52),(38,-45),(38,-3.5),(28,-3.5)],cast,n=112,axis='X'))
 cut(body,cylinder('_main_throttle_open_bore',29,84,(-32,0,0),mach,'X',112))
 for y in [-30,30]:
  for z in [-30,30]:cut(body,cylinder('_mount_through_port',4.2,18,(-4,y,z),mach,'X',56))
@@ -231,7 +233,7 @@ cut(body,cylinder('_butterfly_shaft_bore',4.3,105,(-33,0,0),mach,verts=80))
 # Idle air bypass housing under the throttle throat with open port.
 idle=block('throttle.body.idle_valve_mating_pad',(-28,0,-35),(45,54,7),cast,4)
 for y in [-13,13]:cut(idle,cylinder('_idle_bypass_passage',5.8,18,(-29,y,-35),cast,verts=64))
-save('throttle-housing',[body,idle,lathe('throttle.body.open_inlet_retention_bead',[(29,-64),(36,-64),(38,-62),(36,-60),(29,-60)],mach,n=96,axis='X')])
+save('throttle-housing',[body,idle,lathe('throttle.body.open_inlet_retention_bead',[(29,-64),(30.1,-64),(31.4,-62),(30.1,-60),(29,-60)],mach,n=96,axis='X')])
 fl=block('throttle.gasket.open_mating_flange',(0,0,0),(1.4,79,79),gasketmat,.5)
 # Subtract physical holes rather than exporting a blank plate.
 cut(fl,cylinder('_throttle_gasket_bore',29,10,(0,0,0),gasketmat,'X',96))

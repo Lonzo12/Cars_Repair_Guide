@@ -259,7 +259,7 @@
         "https://xparts.kbsr.co.jp/chassis/EXZ10/air-cleaner-05-1997-9705",
         "https://xparts.kbsr.co.jp/catalog/M/176/1762be81d861003449248d7582cd0cf0.png"
       ],
-      "geometryCertainty": "Diagram-based silhouette, cross-sections and path estimated; no verified full engine-bay routing"
+      "geometryCertainty": "Diagram-based silhouette, cross-sections and path estimated; no verified full engine-bay routing Added visual moulded attachment ear with an open through bore that mates with the reconstructed duct bracket; location and dimensions are interpreted."
     },
     {
       "id": "engine.air.resonator",
@@ -5886,7 +5886,7 @@
         "https://toyotaepc.com/toyota/raum/JP/fuel-injection-system?model_dir=146110",
         "https://autoparts.beforward.jp/detail/Engine---Components/Engines/PA01605806/"
       ],
-      "geometryCertainty": "Original educational geometry based on EPC and EXZ10 visual reference. Port alignment based on the project head model, dimensions/routing, internals, fastener sizes, electrical details and material estimates, not factory CAD or a repair, flow, fuel pressure or electrical specification."
+      "geometryCertainty": "Original educational geometry based on EPC and EXZ10 visual reference. Port alignment based on the project head model, dimensions/routing, internals, fastener sizes, electrical details and material estimates, not factory CAD or a repair, flow, fuel pressure or electrical specification. Visual inlet neck tapered to meet project air cleaner hose cuff; bore remains open with illustrative 58 mm internal diameter, not an OEM measured dimension."
     },
     {
       "id": "engine.air.manifold_throttle_gasket",
@@ -8697,6 +8697,118 @@
       ],
       "geometryCertainty": "Original visual geometry based on EPC EXZ10 450544-C, manual p.115 and photographs. Exact sizes, ports, number of rotor slots, shape, mounting, internal tolerance and materials estimated. No pressure, installation or repair specification. Hose and mounting layout is an educational placement, not established installed chassis routing.",
       "minimumTriangles": 120
+    },
+    {
+      "id": "engine.air.hardware_inlet_bracket",
+      "nameRu": "Кронштейн впускного воздуховода",
+      "nameEn": "Air cleaner inlet duct bracket",
+      "asset": "public/parts/raum-5efe/air-hardware-inlet-bracket.glb",
+      "variant": "EXZ10 5E-FE; визуально реконструированная разновидность",
+      "oemReference": "17771-11130",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/air-cleaner-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/176/1762be81d861003449248d7582cd0cf0.png",
+        "https://toyotaepc.com/part/17771-11130"
+      ],
+      "geometryCertainty": "Original geometry from catalog item type and project interface; bracket bend, installed count, clamp diameter, hardware dimensions and material are interpreted, not factory CAD or a fitment specification."
+    },
+    {
+      "id": "engine.air.hardware_connector_bracket",
+      "nameRu": "Кронштейн соединителя впуска №2",
+      "nameEn": "Intake air connector bracket No. 2",
+      "asset": "public/parts/raum-5efe/air-hardware-connector-bracket.glb",
+      "variant": "EXZ10 5E-FE; визуально реконструированная разновидность",
+      "oemReference": "17772-11030",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/air-cleaner-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/176/1762be81d861003449248d7582cd0cf0.png",
+        "https://toyotaepc.com/part/17772-11030"
+      ],
+      "geometryCertainty": "Original geometry from catalog item type and project interface; bracket bend, installed count, clamp diameter, hardware dimensions and material are interpreted, not factory CAD or a fitment specification."
+    },
+    {
+      "id": "engine.air.hardware_resonator_clamp",
+      "nameRu": "Хомут ответвления к резонатору",
+      "nameEn": "Intake hose branch clamp",
+      "asset": "public/parts/raum-5efe/air-hardware-resonator-clamp.glb",
+      "variant": "EXZ10 5E-FE; визуально реконструированная разновидность",
+      "oemReference": "96111-10380",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/air-cleaner-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/176/1762be81d861003449248d7582cd0cf0.png",
+        "https://toyotaepc.com/part/96111-10380"
+      ],
+      "geometryCertainty": "Original geometry from catalog item type and project interface; bracket bend, installed count, clamp diameter, hardware dimensions and material are interpreted, not factory CAD or a fitment specification."
+    },
+    {
+      "id": "engine.air.hardware_bolt_m6_short",
+      "nameRu": "Болт воздуховода с шайбой",
+      "nameEn": "Inlet duct bolt with washer",
+      "asset": "public/parts/raum-5efe/air-hardware-bolt-m6-short.glb",
+      "variant": "EXZ10 5E-FE; визуально реконструированная разновидность",
+      "oemReference": "91626-B0620",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/air-cleaner-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/176/1762be81d861003449248d7582cd0cf0.png",
+        "https://toyotaepc.com/part/91626-B0620"
+      ],
+      "geometryCertainty": "Original geometry from catalog item type and project interface; bracket bend, installed count, clamp diameter, hardware dimensions and material are interpreted, not factory CAD or a fitment specification."
+    },
+    {
+      "id": "engine.air.hardware_bolt_m6_case",
+      "nameRu": "Болт крепления корпуса с шайбой",
+      "nameEn": "Cleaner mounting bolt with washer",
+      "asset": "public/parts/raum-5efe/air-hardware-bolt-m6-case.glb",
+      "variant": "EXZ10 5E-FE; визуально реконструированная разновидность",
+      "oemReference": "90119-06770",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/air-cleaner-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/176/1762be81d861003449248d7582cd0cf0.png",
+        "https://toyotaepc.com/part/90119-06770"
+      ],
+      "geometryCertainty": "Original geometry from catalog item type and project interface; bracket bend, installed count, clamp diameter, hardware dimensions and material are interpreted, not factory CAD or a fitment specification."
+    },
+    {
+      "id": "engine.air.hardware_bolt_m8_bracket",
+      "nameRu": "Болт крепления кронштейна с шайбой",
+      "nameEn": "Bracket bolt with washer",
+      "asset": "public/parts/raum-5efe/air-hardware-bolt-m8-bracket.glb",
+      "variant": "EXZ10 5E-FE; визуально реконструированная разновидность",
+      "oemReference": "91635-60820",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/air-cleaner-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/176/1762be81d861003449248d7582cd0cf0.png",
+        "https://toyotaepc.com/part/91635-60820"
+      ],
+      "geometryCertainty": "Original geometry from catalog item type and project interface; bracket bend, installed count, clamp diameter, hardware dimensions and material are interpreted, not factory CAD or a fitment specification."
+    },
+    {
+      "id": "engine.air.hardware_nut_m6",
+      "nameRu": "Гайка крепления кронштейна",
+      "nameEn": "Bracket mounting nut",
+      "asset": "public/parts/raum-5efe/air-hardware-nut-m6.glb",
+      "variant": "EXZ10 5E-FE; визуально реконструированная разновидность",
+      "oemReference": "90179-06216",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/air-cleaner-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/176/1762be81d861003449248d7582cd0cf0.png",
+        "https://toyotaepc.com/part/90179-06216"
+      ],
+      "geometryCertainty": "Original geometry from catalog item type and project interface; bracket bend, installed count, clamp diameter, hardware dimensions and material are interpreted, not factory CAD or a fitment specification."
     }
   ],
   "integration": {
