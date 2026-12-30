@@ -108,9 +108,9 @@ Serve the contents of `dist/` at the root of an HTTPS site. Use the production b
 
 ## Поэтапные 3D-детали / Step-specific 3D parts
 
-Первая партия для «Замена моторного масла»: отдельные GLB масляного фильтра, сливной пробки и уплотнительной шайбы. При переходе к шагам слива, установки и проверки автоматически открывается соответствующая разнесённая сцена; можно выбрать любую деталь отдельно в панели «3D». Прежние виды автомобиля и отдельная модель 5E-FE сохранены. На подготовительных этапах пока используется общий вид, а на этапах доступа и заливки — обзор двигателя; точное положение пробки, поддона, крышки и щупа требует сверки и доработки. Модели основаны на номинальных размерах аналогов, не заводских CAD. Не используйте изображения для подбора или затяжки деталей без проверки официального руководства и номера кузова.
+Для «Замена моторного масла» доступны семь оригинальных GLB: фильтр, сливная пробка, шайба, крышка горловины, её уплотнение, щуп и локальный участок направляющей. На этапах доступа, слива, установки, заливки/проверки уровня и проверки герметичности открываются соответствующие сцены, любую деталь можно осмотреть отдельно. «Показать движение» и ползунок позволяют увидеть и повторить движение пробки относительно шайбы и извлечение/возвращение щупа. Оригинальные виды автомобиля и отдельная модель 5E-FE сохранены. Геометрия первой партии основана на каталогах аналогов, второй — на номерах деталей и фотографиях. Точные размеры крышки и щупа, калибровка меток, форма поддона, трассировка направляющей и расположение деталей на автомобиле остаются непроверенными. Не использовать 3D-модели для подбора деталей, изготовления или вместо заводской документации.
 
-The first oil-service batch includes separate spin-on filter, drain plug and washer GLBs. The drain, installation and inspection steps switch to their corresponding part scenes; users can isolate any part. The previous vehicle views and standalone 5E-FE engine are retained. Preparation and access/fill steps currently use contextual views pending physical references. These are illustrative catalogue equivalents, not factory CAD or verified mounting geometry.
+Seven original GLBs for the oil service: filter, drain plug, washer, filler cap, gasket, dipstick and a local section of the dipstick guide. Access, drain, installation, fill/level and inspection steps switch to related scenes; users can isolate each part. The motion button and slider demonstrate plug movement relative to its washer and dipstick withdrawal/reinsertion. Original vehicle views and the standalone 5E-FE engine are retained. Initial parts use manufacturer catalogue equivalents; the access parts are photo-based visual estimates. Actual dimensions, dipstick calibration, pan shape, guide routing and installed locations remain unverified. These are educational visuals, not repair specifications or factory CAD.
 
 ![Oil-service parts](docs/parts/01-overview.png)
 ![Filter mounting face](docs/parts/02-filter-base.png)
@@ -120,4 +120,12 @@ Asset references and reproducible modeling script: [model/parts](model/parts/REA
 ![Drain plug and washer in mobile step viewer](docs/parts-stage-drain.png)
 ![Individual filter in mobile step viewer](docs/parts-stage-filter.png)
 
-Проверка новых сцен / New scene test: start the production preview at port 4173 and run npm run test:parts. The test covers step transitions, separate part selection, offline PWA reload, original car Detail view, and responsive widths.
+<img src="docs/parts/04-oil-cap.jpg" width="260" alt="Oil filler cap and gasket"> <img src="docs/parts/05-oil-cap-underside.jpg" width="260" alt="Threaded filler cap underside">
+
+<img src="docs/parts/08-dipstick-grip.jpg" width="200" alt="Open yellow dipstick grip"> <img src="docs/parts/07-dipstick-tip.jpg" width="200" alt="Illustrative dipstick indicator marks">
+
+![Filler cap in step viewer](docs/parts-stage-cap.png)
+![Dipstick withdrawal in step viewer](docs/parts-stage-dipstick.png)
+![Illustrative marks in close-up](docs/parts-stage-marks.png)
+
+Проверка новых сцен / New scene test: start the production preview at port 4173 and run npm run test:parts. The test covers step transitions, separate part selection, action playback and slider, offline PWA reload, original car Detail view, and responsive widths.

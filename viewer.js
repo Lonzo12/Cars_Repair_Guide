@@ -80,7 +80,8 @@ export function viewer(host, id) {
     stepSpec = null,
     stageToken = 0,
     dead = false,
-    single = "all";
+    single = "all",
+    motionProgress = 0;
   const loader = new GLTFLoader(),
     assetCache = new Map(),
     stage = new T.Group();
@@ -118,13 +119,54 @@ export function viewer(host, id) {
     }
     return assetCache.get(key);
   }
+  function applyStageMotion(progress) {
+    const motion = single === "all" ? stepSpec?.motion : null;
+    for (const part of stage.children) {
+      const base = part.userData.stageTransform;
+      if (!base) continue;
+      const action = motion?.items[part.name];
+      part.position.fromArray(base.position);
+      part.rotation.fromArray([...base.rotation, "XYZ"]);
+      if (action?.offset)
+        part.position.addScaledVector(
+          new T.Vector3(...action.offset),
+          progress,
+        );
+      if (action?.rotation) {
+        part.rotation.x += action.rotation[0] * progress;
+        part.rotation.y += action.rotation[1] * progress;
+        part.rotation.z += action.rotation[2] * progress;
+      }
+    }
+    stage.updateMatrixWorld(true);
+  }
   function frameStage() {
     const box = new T.Box3().setFromObject(stage);
+    // Fit the complete motion range once; neither end of the teaching action clips.
+    if (single === "all" && stepSpec?.motion && stage.children.length) {
+      applyStageMotion(0);
+      box.union(new T.Box3().setFromObject(stage));
+      applyStageMotion(1);
+      box.union(new T.Box3().setFromObject(stage));
+      applyStageMotion(motionProgress);
+    }
+    if (stepSpec?.focusNode) {
+      const detail = new T.Box3();
+      stage.traverse((node) => {
+        if (node.isMesh && node.name.includes(stepSpec.focusNode))
+          detail.union(new T.Box3().setFromObject(node));
+      });
+      if (!detail.isEmpty()) {
+        box.copy(detail).expandByScalar(0.002);
+        host.dataset.stageFocus = stepSpec.focusNode;
+      }
+    }
     if (box.isEmpty()) return;
     const sphere = box.getBoundingSphere(new T.Sphere());
     const fov = T.MathUtils.degToRad(camera.fov);
     const fit = Math.min(fov, 2 * Math.atan(Math.tan(fov / 2) * camera.aspect));
-    const dist = (sphere.radius / Math.sin(fit / 2)) * 1.68;
+    const dist =
+      (sphere.radius / Math.sin(fit / 2)) * (stepSpec.fitScale || 1.68);
     controls.target.copy(sphere.center);
     controls.minDistance = dist * 0.28;
     controls.maxDistance = dist * 4;
@@ -143,6 +185,7 @@ export function viewer(host, id) {
   async function populateStage(spec, chosen) {
     const token = ++stageToken;
     stage.clear();
+    delete host.dataset.stageFocus;
     host.dataset.stageState = "loading";
     footer.textContent = "Загрузка 3D-деталей…";
     draw();
@@ -155,27 +198,22 @@ export function viewer(host, id) {
         if (!root) return;
         const group = root.clone(true);
         group.name = keys[i];
-        // Separate visual reference parts at their own scale. For the plug and washer,
-        // the common Y axis shows their relationship without inventing a mounting location.
-        if (keys.length > 1) {
-          const x = keys.includes("engine.oil.filter") ? -0.048 : 0;
-          if (keys[i] === "engine.oil.filter") {
-            group.position.set(0.033, 0, 0);
-            group.rotateX(Math.PI * 0.5);
-          } else {
-            group.position.set(
-              x,
-              keys[i] === "engine.oil.drain_washer" ? 0.039 : 0,
-              0,
-            );
-          }
-        }
+        // Step descriptors own the local assembly transforms; isolated parts
+        // are always at their original model origin.
+        const pose = keys.length > 1 ? spec.transforms?.[keys[i]] : null;
+        group.userData.stageTransform = {
+          position: pose?.position || [0, 0, 0],
+          rotation: pose?.rotation || [0, 0, 0],
+        };
         stage.add(group);
       }
+      applyStageMotion(motionProgress);
+      host.dataset.stageMotion = String(motionProgress);
       host.dataset.stageState = "ready";
       host.dataset.stageParts = keys.join(",");
-      footer.textContent =
-        chosen === "all"
+      footer.textContent = spec.focusNode
+        ? "Метки щупа (условный вид)"
+        : chosen === "all"
           ? "Вращайте и приближайте • отдельные детали"
           : serviceParts[chosen].title;
       frameStage();
@@ -221,6 +259,8 @@ export function viewer(host, id) {
     stage.clear();
     delete host.dataset.stageState;
     delete host.dataset.stageParts;
+    delete host.dataset.stageMotion;
+    delete host.dataset.stageFocus;
     footer.innerHTML = originalFooter;
     renderer.shadowMap.enabled = true;
     camera.near = 0.02;
@@ -345,9 +385,17 @@ export function viewer(host, id) {
     if (dead) return;
     stepSpec = spec;
     single = chosen;
+    motionProgress = 0;
     mode = spec?.mode ?? 0;
     reset();
     if (mode === 5) populateStage(spec, single);
+  };
+  dispose.setMotion = (progress) => {
+    if (dead || mode !== 5 || single !== "all" || !stepSpec?.motion) return;
+    motionProgress = T.MathUtils.clamp(Number(progress) || 0, 0, 1);
+    applyStageMotion(motionProgress);
+    host.dataset.stageMotion = String(motionProgress);
+    draw();
   };
   return dispose;
 }

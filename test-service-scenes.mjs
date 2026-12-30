@@ -37,16 +37,37 @@ try {
     guides.find((g) => g[0] === "oil")[6][0][0],
   );
   await page.locator("#next").click();
-  await page.waitForSelector(".viewer.engine");
+  await page.waitForSelector('.scene[data-stage-state="ready"]');
+  assert.equal(
+    await page.locator(".scene").getAttribute("data-stage-parts"),
+    "engine.oil.filler_cap,engine.oil.filler_gasket",
+  );
+  await page.locator('[data-part="engine.oil.filler_cap"]').click();
+  await page.waitForSelector(
+    '.scene[data-stage-state="ready"][data-stage-parts="engine.oil.filler_cap"]',
+  );
+  if (process.env.DOCS === "1")
+    await page
+      .locator(".viewer")
+      .screenshot({ path: "docs/parts-stage-cap.png" });
+  await page.locator('[data-part="engine.oil.filler_gasket"]').click();
+  await page.waitForSelector(
+    '.scene[data-stage-state="ready"][data-stage-parts="engine.oil.filler_gasket"]',
+  );
   await page.locator("#next").click();
   await page.waitForSelector('.scene[data-stage-state="ready"]');
   assert.equal(
     await page.locator(".scene").getAttribute("data-stage-parts"),
     "engine.oil.drain_plug,engine.oil.drain_washer",
   );
-  await page
-    .locator(".viewer")
-    .screenshot({ path: "docs/parts-stage-drain.png" });
+  const drainStart = await page.locator(".scene canvas").screenshot();
+  await page.locator("#stage-progress").fill("100");
+  await page.waitForSelector('.scene[data-stage-motion="1"]');
+  assert(!drainStart.equals(await page.locator(".scene canvas").screenshot()));
+  if (process.env.DOCS === "1")
+    await page
+      .locator(".viewer")
+      .screenshot({ path: "docs/parts-stage-drain.png" });
   await page.locator('[data-part="engine.oil.drain_washer"]').click();
   await page.waitForSelector(
     '.scene[data-stage-state="ready"][data-stage-parts="engine.oil.drain_washer"]',
@@ -68,9 +89,10 @@ try {
   await page.waitForSelector(
     '.scene[data-stage-state="ready"][data-stage-parts="engine.oil.filter"]',
   );
-  await page
-    .locator(".viewer")
-    .screenshot({ path: "docs/parts-stage-filter.png" });
+  if (process.env.DOCS === "1")
+    await page
+      .locator(".viewer")
+      .screenshot({ path: "docs/parts-stage-filter.png" });
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready;
   });
@@ -95,8 +117,42 @@ try {
       ),
     );
   }
+  await page.setViewportSize({ width: 390, height: 844 });
   await page.locator("#next").click();
-  await page.waitForSelector(".viewer.engine");
+  await page.waitForSelector(
+    '.scene[data-stage-state="ready"][data-stage-parts="engine.oil.level_gauge,engine.oil.level_guide"]',
+  );
+  const dipstickStart = await page.locator(".scene canvas").screenshot();
+  await page.locator(".stage-play").click();
+  await page.waitForSelector(
+    '.scene[data-stage-state="ready"][data-stage-motion="1"]',
+  );
+  assert(
+    !dipstickStart.equals(await page.locator(".scene canvas").screenshot()),
+  );
+  if (process.env.DOCS === "1")
+    await page
+      .locator(".viewer")
+      .screenshot({ path: "docs/parts-stage-dipstick.png" });
+  await page.locator("#stage-progress").fill("0");
+  await page.waitForSelector('.scene[data-stage-motion="0"]');
+  await page.locator('[data-part="engine.oil.level_guide"]').click();
+  await page.waitForSelector(
+    '.scene[data-stage-state="ready"][data-stage-parts="engine.oil.level_guide"]',
+  );
+  assert(await page.locator(".stage-motion").isHidden());
+  await page.locator('[data-part="engine.oil.level_gauge"]').click();
+  await page.waitForSelector(
+    '.scene[data-stage-state="ready"][data-stage-parts="engine.oil.level_gauge"]',
+  );
+  await page.locator(".stage-focus").click();
+  await page.waitForSelector(
+    '.scene[data-stage-state="ready"][data-stage-focus="illustrative_level_mark"]',
+  );
+  if (process.env.DOCS === "1")
+    await page
+      .locator(".viewer")
+      .screenshot({ path: "docs/parts-stage-marks.png" });
   await page.locator("#next").click();
   await page.waitForSelector('.scene[data-stage-state="ready"]');
   await page.locator("#next").click();

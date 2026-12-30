@@ -951,3 +951,37 @@ button:disabled {
 .service-stage .modes {
   bottom: 47px;
 }
+
+.stage-motion {
+  margin-top: 12px;
+  padding: 10px;
+  border: 1px solid #200f0726;
+  border-radius: 10px;
+}
+.stage-motion[hidden] {
+  display: none;
+}
+.stage-motion label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+}
+.stage-motion input {
+  width: 100%;
+  accent-color: var(--ink);
+}
+.stage-motion-labels {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 11px;
+  margin-bottom: 8px;
+}
+.stage-motion button {
+  width: 100%;
+}
+
+.stage-focus {
+  width: 100%;
+  margin-top: 8px;
+}

@@ -172,9 +172,66 @@ async function repair(g) {
                 "</button>",
             )
             .join("") +
-          "</div><small>Габариты по каталогам аналогов; точная форма и совместимость требуют сверки.</small>"
+          "</div><small>Модели по каталогам и фотографиям; точные размеры и совместимость требуют сверки.</small>"
+        : "") +
+      (spec.motion
+        ? '<div class="stage-motion"><label for="stage-progress">' +
+          spec.motion.title +
+          '</label><input id="stage-progress" type="range" min="0" max="100" value="0" aria-label="' +
+          spec.motion.title +
+          '"><div class="stage-motion-labels"><span>' +
+          spec.motion.labelStart +
+          "</span><span>" +
+          spec.motion.labelEnd +
+          '</span></div><button type="button" class="stage-play">Показать движение</button></div>'
+        : "") +
+      (spec.focus
+        ? '<button class="stage-focus" type="button">' +
+          spec.focus.title +
+          "</button>"
         : "");
+    const slider = panel.querySelector("#stage-progress");
+    const motionPanel = panel.querySelector(".stage-motion");
+    let motionFrame = 0;
+    function resetMotion(chosen) {
+      cancelAnimationFrame(motionFrame);
+      if (!slider) return;
+      slider.value = 0;
+      motionPanel.hidden = chosen !== "all";
+    }
+    if (slider) {
+      slider.oninput = () => {
+        cancelAnimationFrame(motionFrame);
+        stepViewer?.setMotion(Number(slider.value) / 100);
+      };
+      panel.querySelector(".stage-play").onclick = () => {
+        cancelAnimationFrame(motionFrame);
+        // Re-open this scene in case the user switched to a legacy vehicle view.
+        stepViewer?.setStep(spec);
+        slider.value = 0;
+        const tick = (now) => {
+          if (!slider.isConnected || motionPanel.hidden) return;
+          if (!$(".scene")?.closest(".service-stage")) return;
+          // Wait for GLBs to finish loading before starting the demonstration.
+          if ($(".scene")?.dataset.stageState !== "ready") {
+            if ($(".scene")?.dataset.stageState === "loading")
+              motionFrame = requestAnimationFrame(tick);
+            return;
+          }
+          start ??= now;
+          const t = Math.min(1, (now - start) / 1800);
+          slider.value = Math.round(100 * t);
+          stepViewer?.setMotion(t);
+          if (t < 1) motionFrame = requestAnimationFrame(tick);
+        };
+        let start;
+        motionFrame = requestAnimationFrame(tick);
+        if (innerWidth < 760)
+          $(".viewer")?.scrollIntoView({ block: "center", behavior: "smooth" });
+      };
+    }
     panel.querySelector(".stage-open").onclick = () => {
+      resetMotion("all");
       stepViewer?.setStep(spec);
       panel
         .querySelectorAll("[data-part]")
@@ -187,6 +244,7 @@ async function repair(g) {
     panel.querySelectorAll("[data-part]").forEach(
       (btn) =>
         (btn.onclick = () => {
+          resetMotion(btn.dataset.part);
           stepViewer?.setStep(spec, btn.dataset.part);
           panel
             .querySelectorAll("[data-part]")
@@ -198,6 +256,27 @@ async function repair(g) {
             });
         }),
     );
+    if (spec.focus)
+      panel.querySelector(".stage-focus").onclick = () => {
+        resetMotion(spec.focus.part);
+        panel
+          .querySelectorAll("[data-part]")
+          .forEach((b) =>
+            b.setAttribute("aria-pressed", b.dataset.part === spec.focus.part),
+          );
+        stepViewer?.setStep(
+          {
+            ...spec,
+            motion: null,
+            focusNode: spec.focus.node,
+            direction: spec.focus.direction,
+            fitScale: 1.35,
+          },
+          spec.focus.part,
+        );
+        if (innerWidth < 760)
+          $(".viewer")?.scrollIntoView({ block: "center", behavior: "smooth" });
+      };
     stepViewer?.setStep(spec);
   }
   function show() {
