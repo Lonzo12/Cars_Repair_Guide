@@ -14,6 +14,10 @@ export function partViewer(host, url, options = {}) {
     observer,
     loading;
   const abort = new AbortController();
+  const loadedRoots = new Set();
+  const assemblyNodes = new Map();
+  let explode = 0;
+  const isAssembly = Array.isArray(options.instances);
   const status = host.parentElement.querySelector(".part-view-status");
   const buttons = host.parentElement.querySelectorAll(
     ".part-view-controls button",
@@ -61,8 +65,15 @@ export function partViewer(host, url, options = {}) {
   const render = () => {
     if (!dead) renderer?.render(scene, camera);
   };
-  function fit() {
-    if (!model || !host.clientWidth || !host.clientHeight) return;
+  function fit(preserve = false) {
+    if (
+      !model ||
+      !box ||
+      box.isEmpty() ||
+      !host.clientWidth ||
+      !host.clientHeight
+    )
+      return;
     const sphere = box.getBoundingSphere(new T.Sphere()),
       r = Math.max(sphere.radius, 0.0001);
     const v = T.MathUtils.degToRad(camera.fov),
@@ -71,14 +82,14 @@ export function partViewer(host, url, options = {}) {
     camera.near = Math.max(0.00005, r / 450);
     camera.far = Math.max(5, homeDistance * 12);
     camera.updateProjectionMatrix();
+    const direction =
+      preserve && homeDistance
+        ? camera.position.clone().sub(controls.target).normalize()
+        : new T.Vector3(...(options.direction || [1, 0.72, 1.45])).normalize();
     controls.target.copy(sphere.center);
     camera.position
       .copy(sphere.center)
-      .add(
-        new T.Vector3(...(options.direction || [1, 0.72, 1.45]))
-          .normalize()
-          .multiplyScalar(homeDistance),
-      );
+      .add(direction.multiplyScalar(homeDistance));
     controls.minDistance = r * 0.28;
     controls.maxDistance = homeDistance * 5;
     controls.update();
@@ -123,40 +134,73 @@ export function partViewer(host, url, options = {}) {
     };
     buttons[0].onclick = () => zoom(0.8);
     buttons[1].onclick = () => zoom(1.25);
-    buttons[2].onclick = fit;
+    buttons[2].onclick = () => fit(false);
     setStatus("loading", "Загрузка 3D-модели…");
+    async function loadModel(src) {
+      const response = await fetch(src, { signal: abort.signal });
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      const data = await response.arrayBuffer();
+      try {
+        await validateModelBytes(data, src);
+      } catch (err) {
+        if ("caches" in window) {
+          const cache = await caches.open(MODEL_CACHE);
+          await cache.delete(new URL(src, location.href).href);
+        }
+        throw err;
+      }
+      if (dead) throw new DOMException("Aborted", "AbortError");
+      const gltf = await new GLTFLoader().parseAsync(
+        data,
+        new URL(".", response.url || location.href).href,
+      );
+      if (dead) {
+        releaseModel(gltf.scene);
+        throw new DOMException("Aborted", "AbortError");
+      }
+      loadedRoots.add(gltf.scene);
+      return gltf.scene;
+    }
     loading = (async () => {
       try {
-        const response = await fetch(url, { signal: abort.signal });
-        if (!response.ok) throw new Error("HTTP " + response.status);
-        const data = await response.arrayBuffer();
-        try {
-          await validateModelBytes(data, url);
-        } catch (err) {
-          if ("caches" in window) {
-            const cache = await caches.open(MODEL_CACHE);
-            await cache.delete(new URL(url, location.href).href);
+        if (isAssembly) {
+          const unique = [...new Set(options.instances.map((i) => i.url))],
+            roots = new Map();
+          // Limited number of simultaneous downloads/GLB decodes, reuse each
+          // unique asset for all occurrences of a bolt, gear, brush or seal.
+          for (let i = 0; i < unique.length; i += 4) {
+            await Promise.all(
+              unique
+                .slice(i, i + 4)
+                .map(async (key) => roots.set(key, await loadModel(key))),
+            );
           }
-          throw err;
+          if (dead) return;
+          model = new T.Group();
+          for (const inst of options.instances) {
+            const node = roots.get(inst.url).clone(true);
+            node.name = inst.id;
+            node.position.fromArray(inst.position);
+            node.rotation.fromArray([...inst.rotation, "XYZ"]);
+            model.add(node);
+            assemblyNodes.set(inst.id, { node, inst });
+          }
+          host.dataset.assemblyInstances = String(assemblyNodes.size);
+          host.dataset.visibleInstances = String(assemblyNodes.size);
+          host.dataset.explode = "0";
+        } else {
+          model = await loadModel(url);
+          if (options.rotation)
+            model.rotation.fromArray([...options.rotation, "XYZ"]);
         }
         if (dead) return;
-        const gltf = await new GLTFLoader().parseAsync(
-          data,
-          new URL(".", response.url || location.href).href,
-        );
-        if (dead) {
-          releaseModel(gltf.scene);
-          return;
-        }
-        model = gltf.scene;
-        if (options.rotation)
-          model.rotation.fromArray([...options.rotation, "XYZ"]);
         scene.add(model);
         model.updateMatrixWorld(true);
         box = new T.Box3().setFromObject(model);
         if (box.isEmpty()) throw new Error("Empty model");
         fit();
         setStatus("ready", "");
+        options.onReady?.();
         render();
       } catch (error) {
         if (dead || error.name === "AbortError") return;
@@ -173,16 +217,48 @@ export function partViewer(host, url, options = {}) {
     console.error("Part viewer:", error);
     setStatus("error", "Для 3D нужен браузер с WebGL.");
   }
-  return () => {
+  const dispose = () => {
     dead = true;
     abort.abort();
     observer?.disconnect();
     controls?.dispose();
     for (const b of buttons) b.onclick = null;
-    if (model) releaseModel(model);
+    for (const root of loadedRoots) releaseModel(root);
+    loadedRoots.clear();
     texture.dispose();
     renderer?.dispose();
     renderer?.forceContextLoss();
     renderer?.domElement.remove();
   };
+  function reframe() {
+    if (!model || dead) return;
+    model.updateMatrixWorld(true);
+    box = new T.Box3();
+    for (const { node } of assemblyNodes.values())
+      if (node.visible) box.union(new T.Box3().setFromObject(node));
+    if (!box.isEmpty()) fit(true);
+    else render();
+  }
+  dispose.setExplode = (value) => {
+    if (!isAssembly || !model || dead) return;
+    explode = T.MathUtils.clamp(Number(value) || 0, 0, 1);
+    for (const { node, inst } of assemblyNodes.values())
+      node.position
+        .fromArray(inst.position)
+        .addScaledVector(new T.Vector3(...inst.explode), explode);
+    host.dataset.explode = String(explode);
+    reframe();
+  };
+  dispose.setVisible = (visibleIds) => {
+    if (!isAssembly || !model || dead) return;
+    const selected = new Set(visibleIds);
+    let count = 0;
+    for (const [id, { node }] of assemblyNodes) {
+      node.visible = selected.has(id);
+      if (node.visible) count++;
+    }
+    host.dataset.visibleInstances = String(count);
+    reframe();
+  };
+  return dispose;
 }

@@ -1,6 +1,7 @@
 // Each future vehicle supplies its own reviewed parts manifest and asset root.
 // The original Toyota Raum EXZ10 is intentionally the only available vehicle.
 import raumManifest from "./model/parts/parts.json" with { type: "json" };
+import raumAssemblies from "./model/parts/assemblies.json" with { type: "json" };
 
 export const DEFAULT_VEHICLE_ID = "toyota-raum-exz10-2000-5efe";
 export const vehicleRegistry = Object.freeze({
@@ -12,6 +13,7 @@ export const vehicleRegistry = Object.freeze({
     assetRoot: "parts/raum-5efe/",
     manifest: raumManifest,
     parts: Object.freeze(raumManifest.parts),
+    assemblies: Object.freeze(raumAssemblies.assemblies),
   }),
 });
 
@@ -111,6 +113,48 @@ export function filterParts(
     );
   });
 }
+export function assemblyHref(vehicleId, assemblyId) {
+  return (
+    "#assembly/" +
+    encodeURIComponent(vehicleId) +
+    "/" +
+    encodeURIComponent(assemblyId)
+  );
+}
+export function getAssembly(vehicleId, assemblyId) {
+  return (
+    getVehicle(vehicleId)?.assemblies?.find((a) => a.id === assemblyId) || null
+  );
+}
+export function assemblyInstances(assembly) {
+  return assembly.groups.flatMap((group) =>
+    group.instances.map((instance) => ({ ...instance, groupId: group.id })),
+  );
+}
+export function validateAssembly(vehicleId, assembly) {
+  const ids = new Set();
+  for (const instance of assemblyInstances(assembly)) {
+    if (ids.has(instance.id) || !getPart(vehicleId, instance.partId))
+      throw new Error("Invalid assembly instance: " + instance.id);
+    ids.add(instance.id);
+    for (const vector of [
+      instance.position,
+      instance.rotation,
+      instance.explode,
+    ])
+      if (
+        !Array.isArray(vector) ||
+        vector.length !== 3 ||
+        !vector.every(Number.isFinite)
+      )
+        throw new Error("Invalid assembly transform: " + instance.id);
+  }
+  return ids.size;
+}
+for (const vehicle of Object.values(vehicleRegistry))
+  for (const assembly of vehicle.assemblies || [])
+    validateAssembly(vehicle.id, assembly);
+
 export function catalogHref(vehicleId = DEFAULT_VEHICLE_ID) {
   return "#parts/" + encodeURIComponent(vehicleId);
 }
@@ -125,12 +169,18 @@ export function parsePartsRoute(hash) {
     const segments = hash.slice(1).split("/").map(decodeURIComponent);
     if (segments[0] === "parts" && segments.length === 2)
       return { type: "list", vehicleId: segments[1] };
+    if (segments[0] === "assembly" && segments.length === 3)
+      return {
+        type: "assembly",
+        vehicleId: segments[1],
+        assemblyId: segments[2],
+      };
     if (segments[0] === "part" && segments.length === 3)
       return { type: "detail", vehicleId: segments[1], partId: segments[2] };
-    if (segments[0] === "part" || segments[0] === "parts")
+    if (["part", "parts", "assembly"].includes(segments[0]))
       return { type: "invalid" };
   } catch {
-    if (/^#parts?(\/|$)/.test(hash)) return { type: "invalid" };
+    if (/^#(?:parts?|assembly)(\/|$)/.test(hash)) return { type: "invalid" };
   }
   return null;
 }

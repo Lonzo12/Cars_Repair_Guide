@@ -1794,3 +1794,201 @@ button:disabled {
   color: var(--ink);
   font: inherit;
 }
+
+/* Local reusable assemblies use the same responsive catalogue/panel. */
+.assembly-feature {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 18px;
+  margin: 0 0 17px;
+  border: 1px solid #e1b08b;
+  border-radius: 16px;
+  background: #ffe8d2;
+  color: #553018;
+  text-decoration: none;
+}
+.assembly-feature-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
+  background: #f7a46b;
+  flex: none;
+}
+.assembly-feature > span:nth-child(2) {
+  flex: 1;
+  display: grid;
+  gap: 3px;
+}
+.assembly-feature b {
+  font-size: 18px;
+}
+.assembly-feature small {
+  font-size: 12px;
+  line-height: 1.25;
+}
+.assembly-feature > svg {
+  flex: none;
+}
+.assembly-explode {
+  border: 1px solid #e0d8c2;
+  background: #fffaf0;
+  padding: 15px;
+  border-radius: 15px;
+  margin-top: 12px;
+}
+.assembly-explode label {
+  font-size: 15px;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 10px;
+}
+.assembly-explode input {
+  width: 100%;
+  accent-color: #bd5c26;
+}
+.assembly-explode > div:not(.assembly-action-row) {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-top: 5px;
+}
+.assembly-action-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+.assembly-action-row button,
+.assembly-tree button {
+  border: 1px solid #dbcbb5;
+  border-radius: 9px;
+  padding: 8px 12px;
+  background: #f8e9d8;
+  color: #4b3121;
+  font: inherit;
+  cursor: pointer;
+}
+.assembly-action-row button:disabled,
+.assembly-tree button:disabled {
+  opacity: 0.45;
+}
+.assembly-action-row button {
+  flex: 1;
+}
+.assembly-group {
+  margin-top: 10px;
+  border: 1px solid #e1d7c6;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.assembly-group summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 12px;
+  background: #f5e6d3;
+  cursor: pointer;
+}
+.assembly-group summary label {
+  font-weight: 700;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-width: 0;
+}
+.assembly-group summary small {
+  font-size: 11px;
+}
+.assembly-tree input[type="checkbox"] {
+  accent-color: #b95222;
+  flex: none;
+}
+.assembly-instance {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 6px;
+  padding: 8px;
+  border-top: 1px solid #eadfcb;
+}
+.assembly-instance label {
+  min-width: 0;
+  display: flex;
+  gap: 6px;
+  align-items: flex-start;
+  font-size: 13px;
+}
+.assembly-instance label span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.assembly-instance small {
+  display: block;
+  color: #817061;
+  font-size: 10px;
+  overflow-wrap: anywhere;
+  margin-top: 3px;
+}
+.assembly-instance button {
+  font-size: 11px;
+  padding: 6px;
+}
+.assembly-instance > a {
+  color: #8b4b2b;
+  display: flex;
+}
+@media (min-width: 900px) {
+  .assembly-layout .part-model-panel {
+    position: sticky;
+    top: 16px;
+    align-self: start;
+  }
+  .assembly-tree {
+    max-height: 750px;
+    overflow: auto;
+  }
+}
+/* The main guide search has a large pill label/input; reset it for dense
+   checkboxes and slider labels in the assembly inspector. */
+.assembly-explode label,
+.assembly-tree label {
+  width: auto;
+  max-width: 100%;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  margin: 0;
+  color: #4b3121;
+}
+.assembly-explode label {
+  margin-bottom: 10px;
+}
+.assembly-tree input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  margin: 1px 0 0;
+  background: transparent;
+  appearance: auto;
+}
+.assembly-group summary label {
+  flex: 1;
+}
+.assembly-instance label {
+  width: 100%;
+}
+.assembly-instance small {
+  font-size: 11px;
+}
+.assembly-tree button,
+.assembly-instance > a {
+  flex: none;
+}
+@media (min-width: 900px) {
+  .assembly-layout .part-model-frame {
+    height: min(550px, 60vh);
+  }
+}
