@@ -4,7 +4,10 @@ export default defineConfig({
   plugins: [
     VitePWA({
       registerType: "autoUpdate",
-      workbox: { globPatterns: ["**/*.{js,css,html,woff2,webp,png}"] },
+      workbox: {
+        maximumFileSizeToCacheInBytes: 4000000,
+        globPatterns: ["**/*.{js,css,html,woff2,webp,png,glb}"],
+      },
       manifest: {
         name: "АвтоГид — Toyota Raum",
         short_name: "АвтоГид",

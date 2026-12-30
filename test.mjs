@@ -70,6 +70,25 @@ try {
   await page.evaluate(() => navigator.serviceWorker.ready.then(() => true));
   await page.context().setOffline(true);
   await page.reload();
+  await page.tap(".motor-open");
+  await page.waitForSelector(".motor-canvas[data-ready=true]", {
+    timeout: 30000,
+  });
+  await shot("engine");
+  const motorCanvas = page.locator(".motor-canvas canvas");
+  const start = await motorCanvas.screenshot();
+  for (const name of ["Ремень", "Впуск", "Выпуск", "Сверху"]) {
+    const control = page.getByRole("button", { name, exact: true });
+    await control.tap();
+    assert.equal(await control.getAttribute("aria-pressed"), "true");
+    assert(!start.equals(await motorCanvas.screenshot()));
+  }
+  await page.tap(".motor-zoom button:last-child");
+  await page.tap(".motor-zoom button:first-child");
+  assert(!start.equals(await motorCanvas.screenshot()));
+  await page.tap(".motor-back");
+  await page.tap("nav a:last-child");
+  await page.waitForSelector('h2:text("Избранное")');
   await page.tap("article a");
   await page.waitForSelector("canvas");
   await page.waitForTimeout(600);

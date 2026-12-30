@@ -4,6 +4,16 @@
 
 Мобильное веб-приложение помогает выбрать работу, найти нужный узел на вращаемой 3D-схеме и пройти инструкцию шаг за шагом. В первой версии доступна **Toyota Raum 2000 года, двигатель 5E, 1 496 см³**. Интерфейс и инструкции на русском языке.
 
+## Двигатель 5E-FE
+
+На карточке Toyota Raum нажмите **«Двигатель 3D»**. Прямая ссылка внутри приложения — `/#engine`. На этом экране виден только снятый двигатель. Вращайте модель одним пальцем, меняйте масштаб двумя. Выберите «Выпуск», «Ремень», «Впуск» или «Сверху». Круговая стрелка возвращает общий вид. Ссылка «К автомобилю» открывает каталог.
+
+<img src="docs/engine.png" width="300" alt="Двигатель 5E-FE без кузова, общий вид">
+
+[Файл 5e-fe.glb](public/5e-fe.glb) содержит внешнюю геометрию двигателя, материалы и рассчитанное затенение. Для просмотра нужен загрузчик с поддержкой EXT_meshopt_compression и KHR_mesh_quantization. Студийный свет и фактура поверхности добавляются в приложении. На экране руководства «Мотор» по-прежнему показывает компоновку под капотом.
+
+Форму восстанавливал по [фотографиям Raum](https://www.carsensor.net/usedcar/detail/AU7640727695/index.html), [снимкам 5E-FE](https://otoba.ru/dvigatel/toyota/5e-fe.html) и [виду со стороны выпуска](https://commons.wikimedia.org/wiki/File:Toyota_5E-FE_engine.jpg). На фотографиях разные исполнения. Расположение креплений, ремней и проводки ориентировочное. Модель не предназначена для измерений, прокладки ремней и проверки совместимости деталей.
+
 ## Как пользоваться
 
 1. Нажмите кнопку выбора на карточке автомобиля и выберите Toyota Raum. Пока это единственный автомобиль в каталоге.
@@ -32,6 +42,14 @@
 ## English
 
 **Cars Repair Guide** is a mobile web app for choosing a maintenance task, exploring a rotatable 3D diagram and following step-by-step instructions. The first supported car is the **2000 Toyota Raum, 5E engine, 1,496 cc**. The app and guides are in Russian.
+
+### Standalone 5E-FE engine
+
+Tap **Двигатель 3D** on the Toyota Raum banner or open `/#engine`. Drag to rotate and pinch to zoom. The presets show the overall assembly, exhaust, belt drive, intake and top. Use the circular arrow to reset and «К автомобилю» to return to the catalog. The guide’s «Мотор» tab still shows the engine in the car.
+
+<img src="docs/engine.png" width="300" alt="Standalone 5E-FE engine">
+
+[5e-fe.glb](public/5e-fe.glb) includes the exterior geometry, materials and baked vertex shading. Viewers need EXT_meshopt_compression and KHR_mesh_quantization. The app adds studio lighting and surface grain. References include [the Raum photo series](https://www.carsensor.net/usedcar/detail/AU7640727695/index.html), [5E-FE photos](https://otoba.ru/dvigatel/toyota/5e-fe.html) and [an exhaust-side view](https://commons.wikimedia.org/wiki/File:Toyota_5E-FE_engine.jpg). Variants differ. Do not use this visual reconstruction for measurements, belt routing or parts fitment.
 
 ### How to use
 
@@ -64,6 +82,10 @@ Node.js 22.12+ · npm · Chromium
 npm ci
 npm run dev
 ```
+
+Файл GLB уже включён в репозиторий. После изменения геометрии в `model/` выполните `npm run model` перед сборкой. В исходниках размеры заданы в миллиметрах, при экспорте переводятся в метры.
+
+The GLB is checked in. Run `npm run model` before building if you change the geometry in `model/`. The generator uses millimetres and exports metres.
 
 Сборка и проверка / Production build and preview
 

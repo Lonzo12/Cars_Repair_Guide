@@ -98,7 +98,7 @@ function cards() {
       "</p>";
 }
 function catalog() {
-  main.innerHTML = `<section class="hero"><div class="copy"><strong>${icon(CarFront)} МОЙ АВТОМОБИЛЬ</strong><h1>Toyota Raum</h1><div class="spec">2000 г. <i></i> 5E <i></i> 1 496 см³</div><button id="choose">Выбрать авто ${icon(ChevronsUpDown)}</button></div><div class="car"><img src="/raum.webp" alt="Toyota Raum"></div></section>
+  main.innerHTML = `<section class="hero"><div class="copy"><strong>${icon(CarFront)} МОЙ АВТОМОБИЛЬ</strong><h1>Toyota Raum</h1><div class="spec">2000 г. <i></i> 5E <i></i> 1 496 см³</div><button id="choose">Выбрать авто ${icon(ChevronsUpDown)}</button></div><div class="car"><img src="/raum.webp" alt="Toyota Raum"></div><a class="motor-open" href="#engine">${icon(Box)} Двигатель 3D</a></section>
 <div class="heading"><h2>${fav() ? "Избранное" : "Руководства"}</h2><label>${icon(Search)}<input type="search" placeholder="Поиск по работам" aria-label="Поиск по работам"></label></div><div class="tabs"></div><div class="grid"></div>`;
   $("#choose").onclick = () => {
     modal(
@@ -164,9 +164,34 @@ async function repair(g) {
     scene.textContent = "Для просмотра 3D включите WebGL.";
   }
 }
+async function motorPage() {
+  main.innerHTML = `<section id="motor">
+    <a href="#" class="motor-back">${icon(ArrowLeft)} К автомобилю</a>
+    <div class="motor-title"><strong>Toyota Raum · 2000</strong><h1>5E-FE</h1><span>1 496 см³ · DOHC · 16 клапанов</span></div>
+    <div class="motor-canvas"><span>Загрузка 5E-FE…</span></div>
+    <div class="motor-zoom">${["Приблизить", "Отдалить", "Исходный вид"].map((n, i) => `<button aria-label="${n}">${icon([Plus, Minus, RotateCcw][i])}</button>`).join("")}</div>
+    <div class="motor-views"></div>
+    <div class="motor-note">Вращайте и приближайте модель · Размеры ориентировочные</div>
+  </section>`;
+  const host = $("#motor");
+  try {
+    const { showEngine } = await import("./motor-view");
+    if (host.isConnected) dispose = showEngine(host);
+  } catch (err) {
+    console.error(err);
+    host.querySelector(".motor-canvas span").textContent =
+      "Для 3D нужен браузер с WebGL 2.";
+  }
+}
 function render() {
   dispose?.();
   dispose = null;
+  const motor = location.hash === "#engine";
+  document.body.classList.toggle("motor-page", motor);
+  if (motor) {
+    motorPage();
+    return;
+  }
   const g = guides.find((x) => location.hash == "#" + x[0]);
   $("nav").innerHTML =
     `<a href="#" class="${!fav() ? "current" : ""}">${icon(BookOpen)} Руководства</a><a href="#saved" class="${fav() ? "current" : ""}">${icon(Bookmark)} Избранное</a>`;
