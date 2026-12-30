@@ -28,8 +28,8 @@ function at(i){
 
 const bay=getAssembly(vid,'engine_bay'), air=getAssembly(vid,'air_cleaner'), comparison=getAssembly(vid,'air_intake_interface');
 assert.equal(validateAssembly(vid,air),19);assert.equal(validateAssembly(vid,comparison),20);assert.equal(new Set(assemblyInstances(air).map(i=>i.partId)).size,15);
-assert.equal(filterParts(getVehicle(vid)).length,557);assert.equal(validateAssembly(vid,bay),1229);
-assert.equal(bay.initialVisible.length,540);assert.equal(bay.sections.length,19);
+assert.equal(filterParts(getVehicle(vid)).length,594);assert.equal(validateAssembly(vid,bay),1238);
+assert.equal(bay.initialVisible.length,549);assert.equal(bay.sections.length,20);
 const ai=assemblyInstances(bay).filter(x=>x.id.startsWith('air_cleaner/')), others=assemblyInstances(bay).filter(x=>!x.id.startsWith('air_cleaner/')&&!x.id.startsWith('cooling_hose_set/')&&x.id!=='fuel_filter_supply/supply-hose');
 assert.equal(ai.length,19);assert.equal(bay.initialVisible.filter(x=>x.startsWith('air_cleaner/')).length,18);
 assert.equal(ai.filter(i=>i.partId==='engine.air.clip').length,2);
@@ -66,4 +66,4 @@ for(const scene of [airScenes[0], airScenes.at(-1)]){
   }
  }
 }
-console.log('AIR_LAYOUT_QA_PASS: 19/15 standalone, 20 comparison, 1229/446 bay, 540 overview, same physical throttle, no unrelated >3mm visual AABB overlaps');
+console.log('AIR_LAYOUT_QA_PASS: 19/15 standalone, 20 comparison, 1238/453 bay, 549 overview, same physical throttle, no unrelated >3mm visual AABB overlaps');

@@ -30,7 +30,8 @@
     "test:secondary": "node test-secondary-drive-layout.mjs && node test-secondary-drive-browser.mjs && node test-secondary-bay.mjs",
     "test:air": "node test-air-cleaner-layout.mjs && node test-air-cleaner-browser.mjs",
     "test:ignition-system": "node test-ignition-system-layout.mjs && node test-ignition-system-browser.mjs",
-    "test:fuel": "node test-fuel-supply-layout.mjs && node test-fuel-supply-browser.mjs"
+    "test:fuel": "node test-fuel-supply-layout.mjs && node test-fuel-supply-browser.mjs",
+    "test:exhaust": "node test-exhaust-browser.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^6.0.0",

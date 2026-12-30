@@ -1,0 +1,33 @@
+import assert from 'node:assert/strict';
+import {chromium} from 'playwright';
+import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
+const counts={exhaust_front_connection:10,exhaust_catalyst:25,exhaust_tail:20,exhaust_system:55};
+for(const [id,n] of Object.entries(counts))assert.equal(validateAssembly(vid,getAssembly(vid,id)),n);
+const bay=getAssembly(vid,'engine_bay');assert.equal(validateAssembly(vid,bay),1238);assert.equal(filterParts(getVehicle(vid)).length,594);
+assert.equal(bay.physicalAliases['exhaust_front_connection/shared-manifold'],'exhaust_manifold/casting');
+assert.equal(assemblyInstances(bay).filter(i=>i.partId==='engine.exhaust.manifold_exhaust_casting').length,1);
+const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:['--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});
+const root=process.env.TEST_URL||'http://127.0.0.1:4173';
+try{
+ const p=await b.newPage({viewport:{width:1360,height:1000}});p.setDefaultTimeout(180000);const errors=[];p.on('pageerror',e=>errors.push(e.message));
+ const host=p.locator('.part-model-canvas');
+ const ready=async(n,h=false)=>p.waitForFunction(({n,h})=>{const e=document.querySelector('.part-model-canvas');return e?.dataset[h?'selectionState':'partState']==='ready'&&+e.dataset.visibleInstances===n},{n,h});
+ const shot=async n=>{if(process.env.DOCS==='1')await p.screenshot({path:'docs/'+n+'.png'})};
+ const route=async(id,n)=>{await p.goto(root+'/'+assemblyHref(vid,id));await ready(n);console.log('ready',id,n)};
+ const explode=async name=>{const a=await host.locator('canvas').screenshot();await p.locator('#assembly-disassemble').click();await p.waitForSelector('.part-model-canvas[data-explode="1"]');assert(!a.equals(await host.locator('canvas').screenshot()));await shot(name)};
+ await route('exhaust_front_connection',10);await shot('exhaust-front-desktop');await explode('exhaust-front-exploded-desktop');
+ await route('exhaust_catalyst',25);await shot('exhaust-catalyst-desktop');await explode('exhaust-catalyst-exploded-desktop');
+ await p.locator('[data-isolate-group="catalyst"]').click();await ready(5);
+ await p.locator('[data-isolate="cat-core"]').click();await ready(1);await shot('exhaust-catalyst-core');
+ await route('exhaust_tail',20);await shot('exhaust-tail-desktop');await explode('exhaust-tail-exploded-desktop');
+ await route('exhaust_system',55);await shot('exhaust-system-desktop');await explode('exhaust-system-exploded-desktop');
+ await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot('exhaust-system-mobile');
+ await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await route('exhaust_system',55);await p.context().setOffline(false);
+ await p.setViewportSize({width:1200,height:900});await p.goto(root+'/'+assemblyHref(vid,'engine_bay'));await ready(549,true);
+ const sec=p.locator('.assembly-section').filter({has:p.locator('[data-isolate-section="exhaust_front_connection"]')});
+ await sec.locator('[data-isolate-section="exhaust_front_connection"]').click();await ready(10,true);await shot('exhaust-bay-section');
+ assert.equal(await sec.locator('.assembly-shared-row').count(),1);await sec.locator('.assembly-shared-row').first().locator('button').click();await ready(1,true);
+ await p.locator('#assembly-show-all').click();await ready(1238,true);console.log('all bay 1238 loaded');
+ await p.locator('#assembly-overview').click();await ready(549,true);assert.deepEqual(errors,[]);
+ console.log('EXHAUST_BROWSER_PASS: front/catalyst/tail/system, explosion and isolation, mobile/offline, canonical manifold, full 1238 bay');
+}finally{await b.close()}

@@ -7,7 +7,7 @@
       "title": "Моторный отсек Toyota Raum — компоновка систем",
       "subtitle": "Двигатель · впуск · выпуск · топливо · ремённый привод · охлаждение",
       "group": "engine_core",
-      "description": "Предварительная единая учебная компоновка уже созданных физических узлов: ядро двигателя, система зажигания DIS-2, впускной и выпускной коллекторы, дроссельный узел, воздушный фильтр с впускным трактом, топливная рампа, фильтр и подающая магистраль, водяной насос, термостат, стартер, генератор, оба ременных привода 4PK820 и 4PK1100, насос ГУР, компрессор кондиционера, радиатор и расширительный бачок. Узлы размещены ориентировочно по каталожным позициям и прежней наглядной модели 5E-FE; точные посадочные координаты не подтверждены. Схема двух ремней по руководству; насос ГУР и кондиционер расположены по другую сторону генератора и помпы, визуальные межосевые расстояния скомпонованы без измерения заводских координат. Воздушный тракт совмещён с условным входным горлом дросселя, посадки и расположение креплений кузова оценочные. Картер коробки передач, бачок ГУР и его магистрали, выпускная магистраль, кузов и фактическая трасса шлангов ещё предстоят; шланги и хомуты представлены отдельной раскладкой вне начального вида; неподключённый шланг бачка также скрыт по умолчанию. Разборка и независимый выбор всех имеющихся физических компонентов доступны; шесть общих шкивов двух ременных приводов, четыре свечи зажигания и три детали топливной рампы сведены к исходным физическим экземплярам, без дублирования. Не заводской CAD, не полная машина и не регламент ремонта.",
+      "description": "Предварительная единая учебная компоновка уже созданных физических узлов: ядро двигателя, система зажигания DIS-2, впускной и выпускной коллекторы, передняя часть выпускной трубы, дроссельный узел, воздушный фильтр с впускным трактом, топливная рампа, фильтр и подающая магистраль, водяной насос, термостат, стартер, генератор, оба ременных привода 4PK820 и 4PK1100, насос ГУР, компрессор кондиционера, радиатор и расширительный бачок. Узлы размещены ориентировочно по каталожным позициям и прежней наглядной модели 5E-FE; точные посадочные координаты не подтверждены. Схема двух ремней по руководству; насос ГУР и кондиционер расположены по другую сторону генератора и помпы, визуальные межосевые расстояния скомпонованы без измерения заводских координат. Воздушный тракт совмещён с условным входным горлом дросселя, посадки и расположение креплений кузова оценочные. Картер коробки передач, бачок ГУР и его магистрали, полная выпускная магистраль (отдельная учебная сборка), кузов и фактическая трасса шлангов ещё предстоят; шланги и хомуты представлены отдельной раскладкой вне начального вида; неподключённый шланг бачка также скрыт по умолчанию. Разборка и независимый выбор всех имеющихся физических компонентов доступны; шесть общих шкивов двух ременных приводов, четыре свечи зажигания три детали топливной рампы и выпускной коллектор сведены к исходным физическим экземплярам, без дублирования. Не заводской CAD, не полная машина и не регламент ремонта.",
       "sources": [
         "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705",
@@ -52,6 +52,12 @@
         "https://toyotaepc.com/diagrams/JP_A2/220292B.webp",
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=26",
         "https://www.mann-filter.com/en/catalog/search-results/product.html/wk614/24x_mann-filter.html",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html",
+        "https://masuma.parts/product/exhaust-pipe-gasket-masuma-46-1x61-7x17-mos-202-16096/",
+        "https://masuma.parts/product/exhaust-pipe-gasket-masuma-40-47-mos-161-73278/",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/water-pump-05-1997-9705",
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=51",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
@@ -16820,6 +16826,252 @@
           ]
         },
         {
+          "id": "exhaust_front_connection__front-joint",
+          "title": "Переднее пружинное соединение и приёмная труба",
+          "instances": [
+            {
+              "id": "exhaust_front_connection/flange",
+              "partId": "engine.exhaust.pipe_front_flange",
+              "position": [
+                0.012,
+                0.082,
+                0.197
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                -0.16225,
+                0.3325
+              ],
+              "sourceAssembly": "exhaust_front_connection",
+              "sourceInstanceId": "flange",
+              "sectionExplode": [
+                0,
+                -0.12,
+                0.3
+              ]
+            },
+            {
+              "id": "exhaust_front_connection/gasket",
+              "partId": "engine.exhaust.pipe_front_gasket",
+              "position": [
+                0.012,
+                0.0945,
+                0.197
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                -0.1005,
+                0.365
+              ],
+              "sourceAssembly": "exhaust_front_connection",
+              "sourceInstanceId": "gasket",
+              "sectionExplode": [
+                0,
+                -0.12,
+                0.3
+              ]
+            },
+            {
+              "id": "exhaust_front_connection/downpipe",
+              "partId": "engine.exhaust.pipe_front_downpipe",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                -0.18175,
+                0.35525
+              ],
+              "sourceAssembly": "exhaust_front_connection",
+              "sourceInstanceId": "downpipe",
+              "sectionExplode": [
+                0,
+                -0.12,
+                0.3
+              ]
+            },
+            {
+              "id": "exhaust_front_connection/spring-1",
+              "partId": "engine.exhaust.pipe_spring",
+              "position": [
+                -0.021,
+                0.066,
+                0.197
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.02925,
+                -0.18175,
+                0.34875
+              ],
+              "sourceAssembly": "exhaust_front_connection",
+              "sourceInstanceId": "spring-1",
+              "sectionExplode": [
+                0,
+                -0.12,
+                0.3
+              ]
+            },
+            {
+              "id": "exhaust_front_connection/spring-bolt-1",
+              "partId": "engine.exhaust.pipe_spring_bolt",
+              "position": [
+                -0.021,
+                0.053,
+                0.197
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                3.141592654
+              ],
+              "explode": [
+                -0.052,
+                -0.211,
+                0.3468
+              ],
+              "sourceAssembly": "exhaust_front_connection",
+              "sourceInstanceId": "spring-bolt-1",
+              "sectionExplode": [
+                0,
+                -0.12,
+                0.3
+              ]
+            },
+            {
+              "id": "exhaust_front_connection/spring-2",
+              "partId": "engine.exhaust.pipe_spring",
+              "position": [
+                0.043,
+                0.066,
+                0.197
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.02925,
+                -0.18175,
+                0.34875
+              ],
+              "sourceAssembly": "exhaust_front_connection",
+              "sourceInstanceId": "spring-2",
+              "sectionExplode": [
+                0,
+                -0.12,
+                0.3
+              ]
+            },
+            {
+              "id": "exhaust_front_connection/spring-bolt-2",
+              "partId": "engine.exhaust.pipe_spring_bolt",
+              "position": [
+                0.043,
+                0.053,
+                0.197
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                3.141592654
+              ],
+              "explode": [
+                0.052,
+                -0.211,
+                0.3468
+              ],
+              "sourceAssembly": "exhaust_front_connection",
+              "sourceInstanceId": "spring-bolt-2",
+              "sectionExplode": [
+                0,
+                -0.12,
+                0.3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exhaust_front_connection__front-clamping",
+          "title": "Передний хомут и болт крепления",
+          "instances": [
+            {
+              "id": "exhaust_front_connection/front-clamp",
+              "partId": "engine.exhaust.pipe_front_clamp",
+              "position": [
+                0.012,
+                -0.08,
+                0.198
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.04225,
+                -0.14925,
+                0.34095
+              ],
+              "sourceAssembly": "exhaust_front_connection",
+              "sourceInstanceId": "front-clamp",
+              "sectionExplode": [
+                0,
+                -0.12,
+                0.3
+              ]
+            },
+            {
+              "id": "exhaust_front_connection/front-clamp-bolt",
+              "partId": "engine.exhaust.pipe_front_clamp_bolt",
+              "position": [
+                0.0435,
+                -0.08,
+                0.203
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.06175,
+                -0.14925,
+                0.365
+              ],
+              "sourceAssembly": "exhaust_front_connection",
+              "sourceInstanceId": "front-clamp-bolt",
+              "sectionExplode": [
+                0,
+                -0.12,
+                0.3
+              ]
+            }
+          ]
+        },
+        {
           "id": "water_pump__castings",
           "title": "Корпуса, камера и прокладка",
           "instances": [
@@ -32823,6 +33075,18 @@
           ]
         },
         {
+          "id": "exhaust_front_connection",
+          "title": "Переднее соединение выпуска и приёмная труба",
+          "sourceAssembly": "exhaust_front_connection",
+          "groupIds": [
+            "exhaust_front_connection__front-joint",
+            "exhaust_front_connection__front-clamping"
+          ],
+          "sharedInstanceIds": [
+            "exhaust_manifold/casting"
+          ]
+        },
+        {
           "id": "water_pump",
           "title": "Водяной насос",
           "sourceAssembly": "water_pump",
@@ -33145,6 +33409,15 @@
         "exhaust_manifold/exhaust-support",
         "exhaust_manifold/exhaust_support_bolt_1",
         "exhaust_manifold/exhaust_support_bolt_2",
+        "exhaust_front_connection/flange",
+        "exhaust_front_connection/gasket",
+        "exhaust_front_connection/downpipe",
+        "exhaust_front_connection/spring-1",
+        "exhaust_front_connection/spring-bolt-1",
+        "exhaust_front_connection/spring-2",
+        "exhaust_front_connection/spring-bolt-2",
+        "exhaust_front_connection/front-clamp",
+        "exhaust_front_connection/front-clamp-bolt",
         "water_pump/pump-coupling",
         "water_pump/pump-gasket",
         "water_pump/pump-front",
@@ -33504,6 +33777,7 @@
         "coolant_reservoir/bracket_bolt"
       ],
       "physicalAliases": {
+        "exhaust_front_connection/shared-manifold": "exhaust_manifold/casting",
         "fuel_filter_supply/shared-rail": "fuel_delivery/rail",
         "fuel_filter_supply/shared-damper": "fuel_delivery/damper",
         "fuel_filter_supply/shared-regulator": "fuel_delivery/regulator",
@@ -75604,6 +75878,2292 @@
                 0.035,
                 0.215,
                 0.06
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exhaust_front_connection",
+      "title": "Переднее соединение выпуска Toyota Raum",
+      "subtitle": "Коллектор · прокладка · пружины · приёмная труба",
+      "group": "exhaust",
+      "description": "Оригинальная учебная реконструкция выпуска Toyota Raum EXZ10 2WD 5E-FE 2000 г., передний сварной узел 17410-1B250, задний 17430-1B210, нижний экран 18435-11040. Прокладки, пружины, болты, хомуты и подвески по номенклатуре EPC. Сварные части и внутренность показаны независимо для понимания конструкции, а не как штатно разборные детали. Соты, резонатор и глушитель представляют типовую внутреннюю конструкцию, не измеренную Toyota. Трасса, посадки, размеры и крепления к кузову оценочные. Не заводской CAD или руководство по ремонту.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html",
+        "https://masuma.parts/product/exhaust-pipe-gasket-masuma-46-1x61-7x17-mos-202-16096/",
+        "https://masuma.parts/product/exhaust-pipe-gasket-masuma-40-47-mos-161-73278/"
+      ],
+      "direction": [
+        1.6,
+        0.9,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "front-joint",
+          "title": "Переднее пружинное соединение и приёмная труба",
+          "instances": [
+            {
+              "id": "shared-manifold",
+              "partId": "engine.exhaust.manifold_exhaust_casting",
+              "position": [
+                0.0,
+                0.242,
+                0.093
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.22,
+                0.16
+              ]
+            },
+            {
+              "id": "flange",
+              "partId": "engine.exhaust.pipe_front_flange",
+              "position": [
+                0.012,
+                0.082,
+                0.197
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.065,
+                0.05
+              ]
+            },
+            {
+              "id": "gasket",
+              "partId": "engine.exhaust.pipe_front_gasket",
+              "position": [
+                0.012,
+                0.0945,
+                0.197
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.03,
+                0.1
+              ]
+            },
+            {
+              "id": "downpipe",
+              "partId": "engine.exhaust.pipe_front_downpipe",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.095,
+                0.085
+              ]
+            },
+            {
+              "id": "spring-1",
+              "partId": "engine.exhaust.pipe_spring",
+              "position": [
+                -0.021,
+                0.066,
+                0.197
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                -0.095,
+                0.075
+              ]
+            },
+            {
+              "id": "spring-bolt-1",
+              "partId": "engine.exhaust.pipe_spring_bolt",
+              "position": [
+                -0.021,
+                0.053,
+                0.197
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.08,
+                -0.14,
+                0.072
+              ]
+            },
+            {
+              "id": "spring-2",
+              "partId": "engine.exhaust.pipe_spring",
+              "position": [
+                0.043,
+                0.066,
+                0.197
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                -0.095,
+                0.075
+              ]
+            },
+            {
+              "id": "spring-bolt-2",
+              "partId": "engine.exhaust.pipe_spring_bolt",
+              "position": [
+                0.043,
+                0.053,
+                0.197
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0.08,
+                -0.14,
+                0.072
+              ]
+            }
+          ]
+        },
+        {
+          "id": "front-clamping",
+          "title": "Передний хомут и болт крепления",
+          "instances": [
+            {
+              "id": "front-clamp",
+              "partId": "engine.exhaust.pipe_front_clamp",
+              "position": [
+                0.012,
+                -0.08,
+                0.198
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.045,
+                0.063
+              ]
+            },
+            {
+              "id": "front-clamp-bolt",
+              "partId": "engine.exhaust.pipe_front_clamp_bolt",
+              "position": [
+                0.0435,
+                -0.08,
+                0.203
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                -0.045,
+                0.1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exhaust_catalyst",
+      "title": "Гибкое соединение и нейтрализатор",
+      "subtitle": "Гофра · нейтрализатор · теплоэкран · резонатор",
+      "group": "exhaust",
+      "description": "Оригинальная учебная реконструкция выпуска Toyota Raum EXZ10 2WD 5E-FE 2000 г., передний сварной узел 17410-1B250, задний 17430-1B210, нижний экран 18435-11040. Прокладки, пружины, болты, хомуты и подвески по номенклатуре EPC. Сварные части и внутренность показаны независимо для понимания конструкции, а не как штатно разборные детали. Соты, резонатор и глушитель представляют типовую внутреннюю конструкцию, не измеренную Toyota. Трасса, посадки, размеры и крепления к кузову оценочные. Не заводской CAD или руководство по ремонту.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html",
+        "https://masuma.parts/product/exhaust-pipe-gasket-masuma-46-1x61-7x17-mos-202-16096/",
+        "https://masuma.parts/product/exhaust-pipe-gasket-masuma-40-47-mos-161-73278/"
+      ],
+      "direction": [
+        1.6,
+        0.9,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "flex",
+          "title": "Гибкое соединение: гофра, трубка и обоймы",
+          "instances": [
+            {
+              "id": "bellows",
+              "partId": "engine.exhaust.pipe_flex_bellows",
+              "position": [
+                0.012,
+                -0.21,
+                -0.315
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.145,
+                0.0
+              ]
+            },
+            {
+              "id": "liner",
+              "partId": "engine.exhaust.pipe_flex_liner",
+              "position": [
+                0.012,
+                -0.21,
+                -0.315
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.055,
+                0.0
+              ]
+            },
+            {
+              "id": "ferrule-1",
+              "partId": "engine.exhaust.pipe_flex_ferrule",
+              "position": [
+                0.012,
+                -0.21,
+                -0.2425
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "ferrule-2",
+              "partId": "engine.exhaust.pipe_flex_ferrule",
+              "position": [
+                0.012,
+                -0.21,
+                -0.3875
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.02,
+                -0.075
+              ]
+            },
+            {
+              "id": "midpipe",
+              "partId": "engine.exhaust.pipe_front_midpipe",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.07,
+                -0.095
+              ]
+            }
+          ]
+        },
+        {
+          "id": "catalyst",
+          "title": "Нейтрализатор: корпус, входы, сквозные соты и мат",
+          "instances": [
+            {
+              "id": "cat-shell",
+              "partId": "engine.exhaust.pipe_catalyst_shell",
+              "position": [
+                0.01,
+                -0.174,
+                -0.64
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.18,
+                0.0
+              ]
+            },
+            {
+              "id": "cat-mat",
+              "partId": "engine.exhaust.pipe_catalyst_mat",
+              "position": [
+                0.01,
+                -0.174,
+                -0.64
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.06,
+                0.0
+              ]
+            },
+            {
+              "id": "cat-core",
+              "partId": "engine.exhaust.pipe_catalyst_core",
+              "position": [
+                0.01,
+                -0.174,
+                -0.64
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.07,
+                0.0
+              ]
+            },
+            {
+              "id": "cat-inlet",
+              "partId": "engine.exhaust.pipe_catalyst_cone",
+              "position": [
+                0.01,
+                -0.174,
+                -0.531
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.0,
+                0.125
+              ]
+            },
+            {
+              "id": "cat-outlet",
+              "partId": "engine.exhaust.pipe_catalyst_cone",
+              "position": [
+                0.01,
+                -0.174,
+                -0.749
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.0,
+                -0.125
+              ]
+            }
+          ]
+        },
+        {
+          "id": "heatshield",
+          "title": "Теплоэкран и четыре крепления",
+          "instances": [
+            {
+              "id": "shield",
+              "partId": "engine.exhaust.pipe_catalyst_shield",
+              "position": [
+                0.01,
+                -0.174,
+                -0.64
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.26,
+                0.0
+              ]
+            },
+            {
+              "id": "shield-bolt-1",
+              "partId": "engine.exhaust.pipe_shield_bolt",
+              "position": [
+                -0.054,
+                -0.178,
+                -0.574
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.12,
+                -0.16,
+                0.0
+              ]
+            },
+            {
+              "id": "shield-nut-1",
+              "partId": "engine.exhaust.pipe_shield_nut",
+              "position": [
+                -0.054,
+                -0.172,
+                -0.574
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.125,
+                0.0
+              ]
+            },
+            {
+              "id": "shield-bolt-2",
+              "partId": "engine.exhaust.pipe_shield_bolt",
+              "position": [
+                -0.054,
+                -0.178,
+                -0.706
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.12,
+                -0.16,
+                0.0
+              ]
+            },
+            {
+              "id": "shield-nut-2",
+              "partId": "engine.exhaust.pipe_shield_nut",
+              "position": [
+                -0.054,
+                -0.172,
+                -0.706
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.125,
+                0.0
+              ]
+            },
+            {
+              "id": "shield-bolt-3",
+              "partId": "engine.exhaust.pipe_shield_bolt",
+              "position": [
+                0.074,
+                -0.178,
+                -0.574
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0.12,
+                -0.16,
+                0.0
+              ]
+            },
+            {
+              "id": "shield-nut-3",
+              "partId": "engine.exhaust.pipe_shield_nut",
+              "position": [
+                0.074,
+                -0.172,
+                -0.574
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.125,
+                0.0
+              ]
+            },
+            {
+              "id": "shield-bolt-4",
+              "partId": "engine.exhaust.pipe_shield_bolt",
+              "position": [
+                0.074,
+                -0.178,
+                -0.706
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0.12,
+                -0.16,
+                0.0
+              ]
+            },
+            {
+              "id": "shield-nut-4",
+              "partId": "engine.exhaust.pipe_shield_nut",
+              "position": [
+                0.074,
+                -0.172,
+                -0.706
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.125,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "resonator",
+          "title": "Средний резонатор с открытой трубой и торцами",
+          "instances": [
+            {
+              "id": "bridge",
+              "partId": "engine.exhaust.pipe_bridge_pipe",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.065,
+                0.07
+              ]
+            },
+            {
+              "id": "resonator-shell",
+              "partId": "engine.exhaust.pipe_resonator_shell",
+              "position": [
+                0.01,
+                -0.175,
+                -1.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                -0.13,
+                0.0
+              ]
+            },
+            {
+              "id": "resonator-core",
+              "partId": "engine.exhaust.pipe_resonator_core",
+              "position": [
+                0.01,
+                -0.175,
+                -1.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "resonator-packing",
+              "partId": "engine.exhaust.pipe_resonator_packing",
+              "position": [
+                0.01,
+                -0.175,
+                -1.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "resonator-end-1",
+              "partId": "engine.exhaust.pipe_resonator_endplate",
+              "position": [
+                0.01,
+                -0.175,
+                -0.875
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.02,
+                0.095
+              ]
+            },
+            {
+              "id": "resonator-end-2",
+              "partId": "engine.exhaust.pipe_resonator_endplate",
+              "position": [
+                0.01,
+                -0.175,
+                -1.125
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.02,
+                -0.095
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exhaust_tail",
+      "title": "Задняя часть выпускной системы",
+      "subtitle": "Средняя труба · глушитель · подвески",
+      "group": "exhaust",
+      "description": "Оригинальная учебная реконструкция выпуска Toyota Raum EXZ10 2WD 5E-FE 2000 г., передний сварной узел 17410-1B250, задний 17430-1B210, нижний экран 18435-11040. Прокладки, пружины, болты, хомуты и подвески по номенклатуре EPC. Сварные части и внутренность показаны независимо для понимания конструкции, а не как штатно разборные детали. Соты, резонатор и глушитель представляют типовую внутреннюю конструкцию, не измеренную Toyota. Трасса, посадки, размеры и крепления к кузову оценочные. Не заводской CAD или руководство по ремонту.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html",
+        "https://masuma.parts/product/exhaust-pipe-gasket-masuma-46-1x61-7x17-mos-202-16096/",
+        "https://masuma.parts/product/exhaust-pipe-gasket-masuma-40-47-mos-161-73278/"
+      ],
+      "direction": [
+        1.6,
+        0.9,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "centre",
+          "title": "Длинная средняя труба и заднее соединение",
+          "instances": [
+            {
+              "id": "centre-pipe",
+              "partId": "engine.exhaust.pipe_centre_pipe",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.1,
+                0.1
+              ]
+            },
+            {
+              "id": "centre-gasket",
+              "partId": "engine.exhaust.pipe_centre_gasket",
+              "position": [
+                0.3,
+                -0.14,
+                -2.5925
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.095,
+                0.135
+              ]
+            },
+            {
+              "id": "tail-clamp",
+              "partId": "engine.exhaust.pipe_tail_clamp",
+              "position": [
+                0.3,
+                -0.14,
+                -2.5925
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                -0.085,
+                0.0
+              ]
+            },
+            {
+              "id": "tail-clamp-bolt",
+              "partId": "engine.exhaust.pipe_tail_clamp_bolt",
+              "position": [
+                0.3325,
+                -0.135,
+                -2.5925
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.135,
+                -0.05,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "muffler",
+          "title": "Задний глушитель: сварной корпус и учебный разрез",
+          "instances": [
+            {
+              "id": "tail-inlet",
+              "partId": "engine.exhaust.pipe_tail_inlet",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                0.09,
+                0.1
+              ]
+            },
+            {
+              "id": "muffler-shell",
+              "partId": "engine.exhaust.pipe_muffler_shell",
+              "position": [
+                0.345,
+                -0.166,
+                -2.98
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.25,
+                0.0
+              ]
+            },
+            {
+              "id": "muffler-core",
+              "partId": "engine.exhaust.pipe_muffler_core",
+              "position": [
+                0.345,
+                -0.166,
+                -2.98
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.17,
+                0.0
+              ]
+            },
+            {
+              "id": "muffler-end-1",
+              "partId": "engine.exhaust.pipe_muffler_endplate",
+              "position": [
+                0.345,
+                -0.166,
+                -2.78
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.03,
+                0.12
+              ]
+            },
+            {
+              "id": "muffler-end-2",
+              "partId": "engine.exhaust.pipe_muffler_endplate",
+              "position": [
+                0.345,
+                -0.166,
+                -3.18
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.03,
+                -0.12
+              ]
+            },
+            {
+              "id": "baffle-1",
+              "partId": "engine.exhaust.pipe_muffler_baffle",
+              "position": [
+                0.345,
+                -0.166,
+                -2.9
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.135,
+                0.17,
+                0.0
+              ]
+            },
+            {
+              "id": "baffle-2",
+              "partId": "engine.exhaust.pipe_muffler_baffle",
+              "position": [
+                0.345,
+                -0.166,
+                -3.06
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.135,
+                0.17,
+                0.0
+              ]
+            },
+            {
+              "id": "packing-1",
+              "partId": "engine.exhaust.pipe_muffler_packing",
+              "position": [
+                0.345,
+                -0.166,
+                -2.88
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.135,
+                -0.11,
+                0.0
+              ]
+            },
+            {
+              "id": "packing-2",
+              "partId": "engine.exhaust.pipe_muffler_packing",
+              "position": [
+                0.345,
+                -0.166,
+                -3.08
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.135,
+                -0.11,
+                0.0
+              ]
+            },
+            {
+              "id": "tail-outlet",
+              "partId": "engine.exhaust.pipe_tail_outlet",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.09,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hangers",
+          "title": "Три эластичные подвески и приваренные крючки",
+          "instances": [
+            {
+              "id": "hanger-hook-1",
+              "partId": "engine.exhaust.pipe_hanger_hook",
+              "position": [
+                0.052,
+                -0.17,
+                -1.06
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "hanger-1",
+              "partId": "engine.exhaust.pipe_hanger_front",
+              "position": [
+                0.052,
+                -0.1525,
+                -1.06
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.15,
+                0.0
+              ]
+            },
+            {
+              "id": "hanger-hook-2",
+              "partId": "engine.exhaust.pipe_hanger_hook",
+              "position": [
+                0.37,
+                -0.161,
+                -2.795
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "hanger-2",
+              "partId": "engine.exhaust.pipe_hanger_front",
+              "position": [
+                0.37,
+                -0.1435,
+                -2.795
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.15,
+                0.0
+              ]
+            },
+            {
+              "id": "hanger-hook-3",
+              "partId": "engine.exhaust.pipe_hanger_hook",
+              "position": [
+                0.37,
+                -0.161,
+                -3.165
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "hanger-3",
+              "partId": "engine.exhaust.pipe_hanger_rear",
+              "position": [
+                0.37,
+                -0.1385,
+                -3.165
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.15,
+                0.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exhaust_system",
+      "title": "Выпускная система Toyota Raum EXZ10",
+      "subtitle": "Приёмная труба · нейтрализатор · резонатор · глушитель · крепления",
+      "group": "exhaust",
+      "description": "Оригинальная учебная реконструкция выпуска Toyota Raum EXZ10 2WD 5E-FE 2000 г., передний сварной узел 17410-1B250, задний 17430-1B210, нижний экран 18435-11040. Прокладки, пружины, болты, хомуты и подвески по номенклатуре EPC. Сварные части и внутренность показаны независимо для понимания конструкции, а не как штатно разборные детали. Соты, резонатор и глушитель представляют типовую внутреннюю конструкцию, не измеренную Toyota. Трасса, посадки, размеры и крепления к кузову оценочные. Не заводской CAD или руководство по ремонту.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html",
+        "https://masuma.parts/product/exhaust-pipe-gasket-masuma-46-1x61-7x17-mos-202-16096/",
+        "https://masuma.parts/product/exhaust-pipe-gasket-masuma-40-47-mos-161-73278/"
+      ],
+      "direction": [
+        1.6,
+        0.9,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "front-joint",
+          "title": "Переднее пружинное соединение и приёмная труба",
+          "instances": [
+            {
+              "id": "shared-manifold",
+              "partId": "engine.exhaust.manifold_exhaust_casting",
+              "position": [
+                0.0,
+                0.242,
+                0.093
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.22,
+                0.16
+              ]
+            },
+            {
+              "id": "flange",
+              "partId": "engine.exhaust.pipe_front_flange",
+              "position": [
+                0.012,
+                0.082,
+                0.197
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.065,
+                0.05
+              ]
+            },
+            {
+              "id": "gasket",
+              "partId": "engine.exhaust.pipe_front_gasket",
+              "position": [
+                0.012,
+                0.0945,
+                0.197
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.03,
+                0.1
+              ]
+            },
+            {
+              "id": "downpipe",
+              "partId": "engine.exhaust.pipe_front_downpipe",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.095,
+                0.085
+              ]
+            },
+            {
+              "id": "spring-1",
+              "partId": "engine.exhaust.pipe_spring",
+              "position": [
+                -0.021,
+                0.066,
+                0.197
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                -0.095,
+                0.075
+              ]
+            },
+            {
+              "id": "spring-bolt-1",
+              "partId": "engine.exhaust.pipe_spring_bolt",
+              "position": [
+                -0.021,
+                0.053,
+                0.197
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.08,
+                -0.14,
+                0.072
+              ]
+            },
+            {
+              "id": "spring-2",
+              "partId": "engine.exhaust.pipe_spring",
+              "position": [
+                0.043,
+                0.066,
+                0.197
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                -0.095,
+                0.075
+              ]
+            },
+            {
+              "id": "spring-bolt-2",
+              "partId": "engine.exhaust.pipe_spring_bolt",
+              "position": [
+                0.043,
+                0.053,
+                0.197
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0.08,
+                -0.14,
+                0.072
+              ]
+            }
+          ]
+        },
+        {
+          "id": "front-clamping",
+          "title": "Передний хомут и болт крепления",
+          "instances": [
+            {
+              "id": "front-clamp",
+              "partId": "engine.exhaust.pipe_front_clamp",
+              "position": [
+                0.012,
+                -0.08,
+                0.198
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.045,
+                0.063
+              ]
+            },
+            {
+              "id": "front-clamp-bolt",
+              "partId": "engine.exhaust.pipe_front_clamp_bolt",
+              "position": [
+                0.0435,
+                -0.08,
+                0.203
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                -0.045,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "flex",
+          "title": "Гибкое соединение: гофра, трубка и обоймы",
+          "instances": [
+            {
+              "id": "bellows",
+              "partId": "engine.exhaust.pipe_flex_bellows",
+              "position": [
+                0.012,
+                -0.21,
+                -0.315
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.145,
+                0.0
+              ]
+            },
+            {
+              "id": "liner",
+              "partId": "engine.exhaust.pipe_flex_liner",
+              "position": [
+                0.012,
+                -0.21,
+                -0.315
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.055,
+                0.0
+              ]
+            },
+            {
+              "id": "ferrule-1",
+              "partId": "engine.exhaust.pipe_flex_ferrule",
+              "position": [
+                0.012,
+                -0.21,
+                -0.2425
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "ferrule-2",
+              "partId": "engine.exhaust.pipe_flex_ferrule",
+              "position": [
+                0.012,
+                -0.21,
+                -0.3875
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.02,
+                -0.075
+              ]
+            },
+            {
+              "id": "midpipe",
+              "partId": "engine.exhaust.pipe_front_midpipe",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.07,
+                -0.095
+              ]
+            }
+          ]
+        },
+        {
+          "id": "catalyst",
+          "title": "Нейтрализатор: корпус, входы, сквозные соты и мат",
+          "instances": [
+            {
+              "id": "cat-shell",
+              "partId": "engine.exhaust.pipe_catalyst_shell",
+              "position": [
+                0.01,
+                -0.174,
+                -0.64
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.18,
+                0.0
+              ]
+            },
+            {
+              "id": "cat-mat",
+              "partId": "engine.exhaust.pipe_catalyst_mat",
+              "position": [
+                0.01,
+                -0.174,
+                -0.64
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.06,
+                0.0
+              ]
+            },
+            {
+              "id": "cat-core",
+              "partId": "engine.exhaust.pipe_catalyst_core",
+              "position": [
+                0.01,
+                -0.174,
+                -0.64
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.07,
+                0.0
+              ]
+            },
+            {
+              "id": "cat-inlet",
+              "partId": "engine.exhaust.pipe_catalyst_cone",
+              "position": [
+                0.01,
+                -0.174,
+                -0.531
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.0,
+                0.125
+              ]
+            },
+            {
+              "id": "cat-outlet",
+              "partId": "engine.exhaust.pipe_catalyst_cone",
+              "position": [
+                0.01,
+                -0.174,
+                -0.749
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.0,
+                -0.125
+              ]
+            }
+          ]
+        },
+        {
+          "id": "heatshield",
+          "title": "Теплоэкран и четыре крепления",
+          "instances": [
+            {
+              "id": "shield",
+              "partId": "engine.exhaust.pipe_catalyst_shield",
+              "position": [
+                0.01,
+                -0.174,
+                -0.64
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.26,
+                0.0
+              ]
+            },
+            {
+              "id": "shield-bolt-1",
+              "partId": "engine.exhaust.pipe_shield_bolt",
+              "position": [
+                -0.054,
+                -0.178,
+                -0.574
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.12,
+                -0.16,
+                0.0
+              ]
+            },
+            {
+              "id": "shield-nut-1",
+              "partId": "engine.exhaust.pipe_shield_nut",
+              "position": [
+                -0.054,
+                -0.172,
+                -0.574
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.125,
+                0.0
+              ]
+            },
+            {
+              "id": "shield-bolt-2",
+              "partId": "engine.exhaust.pipe_shield_bolt",
+              "position": [
+                -0.054,
+                -0.178,
+                -0.706
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.12,
+                -0.16,
+                0.0
+              ]
+            },
+            {
+              "id": "shield-nut-2",
+              "partId": "engine.exhaust.pipe_shield_nut",
+              "position": [
+                -0.054,
+                -0.172,
+                -0.706
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.125,
+                0.0
+              ]
+            },
+            {
+              "id": "shield-bolt-3",
+              "partId": "engine.exhaust.pipe_shield_bolt",
+              "position": [
+                0.074,
+                -0.178,
+                -0.574
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0.12,
+                -0.16,
+                0.0
+              ]
+            },
+            {
+              "id": "shield-nut-3",
+              "partId": "engine.exhaust.pipe_shield_nut",
+              "position": [
+                0.074,
+                -0.172,
+                -0.574
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.125,
+                0.0
+              ]
+            },
+            {
+              "id": "shield-bolt-4",
+              "partId": "engine.exhaust.pipe_shield_bolt",
+              "position": [
+                0.074,
+                -0.178,
+                -0.706
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0.12,
+                -0.16,
+                0.0
+              ]
+            },
+            {
+              "id": "shield-nut-4",
+              "partId": "engine.exhaust.pipe_shield_nut",
+              "position": [
+                0.074,
+                -0.172,
+                -0.706
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.125,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "resonator",
+          "title": "Средний резонатор с открытой трубой и торцами",
+          "instances": [
+            {
+              "id": "bridge",
+              "partId": "engine.exhaust.pipe_bridge_pipe",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.065,
+                0.07
+              ]
+            },
+            {
+              "id": "resonator-shell",
+              "partId": "engine.exhaust.pipe_resonator_shell",
+              "position": [
+                0.01,
+                -0.175,
+                -1.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                -0.13,
+                0.0
+              ]
+            },
+            {
+              "id": "resonator-core",
+              "partId": "engine.exhaust.pipe_resonator_core",
+              "position": [
+                0.01,
+                -0.175,
+                -1.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "resonator-packing",
+              "partId": "engine.exhaust.pipe_resonator_packing",
+              "position": [
+                0.01,
+                -0.175,
+                -1.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "resonator-end-1",
+              "partId": "engine.exhaust.pipe_resonator_endplate",
+              "position": [
+                0.01,
+                -0.175,
+                -0.875
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.02,
+                0.095
+              ]
+            },
+            {
+              "id": "resonator-end-2",
+              "partId": "engine.exhaust.pipe_resonator_endplate",
+              "position": [
+                0.01,
+                -0.175,
+                -1.125
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.02,
+                -0.095
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centre",
+          "title": "Длинная средняя труба и заднее соединение",
+          "instances": [
+            {
+              "id": "centre-pipe",
+              "partId": "engine.exhaust.pipe_centre_pipe",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.1,
+                0.1
+              ]
+            },
+            {
+              "id": "centre-gasket",
+              "partId": "engine.exhaust.pipe_centre_gasket",
+              "position": [
+                0.3,
+                -0.14,
+                -2.5925
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.095,
+                0.135
+              ]
+            },
+            {
+              "id": "tail-clamp",
+              "partId": "engine.exhaust.pipe_tail_clamp",
+              "position": [
+                0.3,
+                -0.14,
+                -2.5925
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                -0.085,
+                0.0
+              ]
+            },
+            {
+              "id": "tail-clamp-bolt",
+              "partId": "engine.exhaust.pipe_tail_clamp_bolt",
+              "position": [
+                0.3325,
+                -0.135,
+                -2.5925
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.135,
+                -0.05,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "muffler",
+          "title": "Задний глушитель: сварной корпус и учебный разрез",
+          "instances": [
+            {
+              "id": "tail-inlet",
+              "partId": "engine.exhaust.pipe_tail_inlet",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                0.09,
+                0.1
+              ]
+            },
+            {
+              "id": "muffler-shell",
+              "partId": "engine.exhaust.pipe_muffler_shell",
+              "position": [
+                0.345,
+                -0.166,
+                -2.98
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.25,
+                0.0
+              ]
+            },
+            {
+              "id": "muffler-core",
+              "partId": "engine.exhaust.pipe_muffler_core",
+              "position": [
+                0.345,
+                -0.166,
+                -2.98
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.17,
+                0.0
+              ]
+            },
+            {
+              "id": "muffler-end-1",
+              "partId": "engine.exhaust.pipe_muffler_endplate",
+              "position": [
+                0.345,
+                -0.166,
+                -2.78
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.03,
+                0.12
+              ]
+            },
+            {
+              "id": "muffler-end-2",
+              "partId": "engine.exhaust.pipe_muffler_endplate",
+              "position": [
+                0.345,
+                -0.166,
+                -3.18
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.03,
+                -0.12
+              ]
+            },
+            {
+              "id": "baffle-1",
+              "partId": "engine.exhaust.pipe_muffler_baffle",
+              "position": [
+                0.345,
+                -0.166,
+                -2.9
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.135,
+                0.17,
+                0.0
+              ]
+            },
+            {
+              "id": "baffle-2",
+              "partId": "engine.exhaust.pipe_muffler_baffle",
+              "position": [
+                0.345,
+                -0.166,
+                -3.06
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.135,
+                0.17,
+                0.0
+              ]
+            },
+            {
+              "id": "packing-1",
+              "partId": "engine.exhaust.pipe_muffler_packing",
+              "position": [
+                0.345,
+                -0.166,
+                -2.88
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.135,
+                -0.11,
+                0.0
+              ]
+            },
+            {
+              "id": "packing-2",
+              "partId": "engine.exhaust.pipe_muffler_packing",
+              "position": [
+                0.345,
+                -0.166,
+                -3.08
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.135,
+                -0.11,
+                0.0
+              ]
+            },
+            {
+              "id": "tail-outlet",
+              "partId": "engine.exhaust.pipe_tail_outlet",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.09,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hangers",
+          "title": "Три эластичные подвески и приваренные крючки",
+          "instances": [
+            {
+              "id": "hanger-hook-1",
+              "partId": "engine.exhaust.pipe_hanger_hook",
+              "position": [
+                0.052,
+                -0.17,
+                -1.06
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "hanger-1",
+              "partId": "engine.exhaust.pipe_hanger_front",
+              "position": [
+                0.052,
+                -0.1525,
+                -1.06
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.15,
+                0.0
+              ]
+            },
+            {
+              "id": "hanger-hook-2",
+              "partId": "engine.exhaust.pipe_hanger_hook",
+              "position": [
+                0.37,
+                -0.161,
+                -2.795
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "hanger-2",
+              "partId": "engine.exhaust.pipe_hanger_front",
+              "position": [
+                0.37,
+                -0.1435,
+                -2.795
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.15,
+                0.0
+              ]
+            },
+            {
+              "id": "hanger-hook-3",
+              "partId": "engine.exhaust.pipe_hanger_hook",
+              "position": [
+                0.37,
+                -0.161,
+                -3.165
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "hanger-3",
+              "partId": "engine.exhaust.pipe_hanger_rear",
+              "position": [
+                0.37,
+                -0.1385,
+                -3.165
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.15,
+                0.0
               ]
             }
           ]

@@ -9693,6 +9693,645 @@
         "https://masuma.parts/find-car-parts/toyota-raum-exz10-1598/fuel-pump-118/?fromCMF=1"
       ],
       "geometryCertainty": "Форма по номенклатуре EPC и внешним видам аналога HKT/MASUMA, внутренности насоса показаны по типовой конструкции из разреза HELLA. Состав, размеры, форма рабочих элементов и материалы условные; не спецификация давления, производительности, электрических параметров или ремонта."
+    },
+    {
+      "id": "engine.exhaust.pipe_front_flange",
+      "nameRu": "Двухболтовый фланец приёмной трубы",
+      "nameEn": "Two-bolt downpipe flange",
+      "asset": "public/parts/raum-5efe/exhaust-front-flange.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17410-1B250",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_front_gasket",
+      "nameRu": "Кольцевая прокладка выпускного коллектора",
+      "nameEn": "Front exhaust donut gasket",
+      "asset": "public/parts/raum-5efe/exhaust-front-gasket.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция",
+      "oemReference": "90917-06080",
+      "dimensionsMm": {
+        "innerDiameter": 46.1,
+        "outerDiameter": 61.7,
+        "height": 17
+      },
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html",
+        "https://masuma.parts/product/exhaust-pipe-gasket-masuma-46-1x61-7x17-mos-202-16096/"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки. Габарит прокладки принят по аналогу MASUMA, не измерение Toyota."
+    },
+    {
+      "id": "engine.exhaust.pipe_front_downpipe",
+      "nameRu": "Изогнутая полая приёмная труба",
+      "nameEn": "Bent hollow downpipe",
+      "asset": "public/parts/raum-5efe/exhaust-front-downpipe.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17410-1B250",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_spring",
+      "nameRu": "Пружина соединения приёмной трубы",
+      "nameEn": "Front joint compression spring",
+      "asset": "public/parts/raum-5efe/exhaust-spring.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция",
+      "oemReference": "90501-35036",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_spring_bolt",
+      "nameRu": "Пружинный болт соединения",
+      "nameEn": "Front joint spring bolt",
+      "asset": "public/parts/raum-5efe/exhaust-spring-bolt.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция",
+      "oemReference": "90901-05020",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_front_clamp",
+      "nameRu": "Хомут крепления приёмной трубы",
+      "nameEn": "Front pipe clamp",
+      "asset": "public/parts/raum-5efe/exhaust-front-clamp.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция",
+      "oemReference": "90461-12412",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_front_clamp_bolt",
+      "nameRu": "Болт переднего хомута",
+      "nameEn": "Front pipe clamp bolt",
+      "asset": "public/parts/raum-5efe/exhaust-front-clamp-bolt.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция",
+      "oemReference": "91631-60618",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_flex_bellows",
+      "nameRu": "Гофрированная наружная оболочка компенсатора",
+      "nameEn": "Flex joint outer bellows",
+      "asset": "public/parts/raum-5efe/exhaust-flex-bellows.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17410-1B250",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_flex_liner",
+      "nameRu": "Внутренняя открытая трубка компенсатора",
+      "nameEn": "Flex joint liner",
+      "asset": "public/parts/raum-5efe/exhaust-flex-liner.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17410-1B250",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_flex_ferrule",
+      "nameRu": "Концевая обойма компенсатора",
+      "nameEn": "Flex joint end ferrule",
+      "asset": "public/parts/raum-5efe/exhaust-flex-ferrule.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17410-1B250",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_front_midpipe",
+      "nameRu": "Труба от компенсатора к нейтрализатору",
+      "nameEn": "Flex to catalyst pipe",
+      "asset": "public/parts/raum-5efe/exhaust-front-midpipe.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17410-1B250",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_catalyst_shell",
+      "nameRu": "Корпус каталитического нейтрализатора",
+      "nameEn": "Catalyst metal housing",
+      "asset": "public/parts/raum-5efe/exhaust-catalyst-shell.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17410-1B250",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_catalyst_cone",
+      "nameRu": "Конусный переход нейтрализатора",
+      "nameEn": "Catalyst tapered transition",
+      "asset": "public/parts/raum-5efe/exhaust-catalyst-cone.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17410-1B250",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_catalyst_mat",
+      "nameRu": "Теплоизолирующий упругий мат",
+      "nameEn": "Catalyst support and insulation mat",
+      "asset": "public/parts/raum-5efe/exhaust-catalyst-mat.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17410-1B250",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_catalyst_core",
+      "nameRu": "Керамический блок со сквозными сотами",
+      "nameEn": "Ceramic honeycomb substrate",
+      "asset": "public/parts/raum-5efe/exhaust-catalyst-core.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17410-1B250",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_catalyst_shield",
+      "nameRu": "Нижний штампованный теплоэкран нейтрализатора",
+      "nameEn": "Lower catalyst heat shield",
+      "asset": "public/parts/raum-5efe/exhaust-catalyst-shield.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция",
+      "oemReference": "18435-11040",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_shield_bolt",
+      "nameRu": "Болт теплоэкрана нейтрализатора",
+      "nameEn": "Catalyst shield bolt",
+      "asset": "public/parts/raum-5efe/exhaust-shield-bolt.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция",
+      "oemReference": "90105-06081",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_shield_nut",
+      "nameRu": "Гайка теплоэкрана нейтрализатора",
+      "nameEn": "Catalyst shield nut",
+      "asset": "public/parts/raum-5efe/exhaust-shield-nut.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция",
+      "oemReference": "90179-06007",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_bridge_pipe",
+      "nameRu": "Соединительная труба к резонатору",
+      "nameEn": "Catalyst to resonator pipe",
+      "asset": "public/parts/raum-5efe/exhaust-bridge-pipe.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17410-1B250",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_resonator_shell",
+      "nameRu": "Корпус среднего резонатора",
+      "nameEn": "Centre resonator shell",
+      "asset": "public/parts/raum-5efe/exhaust-resonator-shell.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17410-1B250",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_resonator_endplate",
+      "nameRu": "Торцевая крышка резонатора",
+      "nameEn": "Resonator endplate",
+      "asset": "public/parts/raum-5efe/exhaust-resonator-endplate.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17410-1B250",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_resonator_core",
+      "nameRu": "Перфорированная труба резонатора",
+      "nameEn": "Resonator perforated core",
+      "asset": "public/parts/raum-5efe/exhaust-resonator-core.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17410-1B250",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_resonator_packing",
+      "nameRu": "Звукопоглощающее наполнение резонатора",
+      "nameEn": "Representative resonator packing",
+      "asset": "public/parts/raum-5efe/exhaust-resonator-packing.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17410-1B250",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_centre_pipe",
+      "nameRu": "Длинная центральная труба выпуска",
+      "nameEn": "Long formed centre pipe",
+      "asset": "public/parts/raum-5efe/exhaust-centre-pipe.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17410-1B250",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_centre_gasket",
+      "nameRu": "Плоская прокладка соединения средней и задней труб",
+      "nameEn": "Centre exhaust ring gasket",
+      "asset": "public/parts/raum-5efe/exhaust-centre-gasket.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция",
+      "oemReference": "90917-06081",
+      "dimensionsMm": {
+        "innerDiameter": 40.4,
+        "outerDiameter": 47,
+        "height": 5
+      },
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html",
+        "https://masuma.parts/product/exhaust-pipe-gasket-masuma-40-47-mos-161-73278/"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки. Габарит прокладки принят по аналогу MASUMA, не измерение Toyota."
+    },
+    {
+      "id": "engine.exhaust.pipe_tail_clamp",
+      "nameRu": "Хомут соединения задней трубы",
+      "nameEn": "Rear pipe joint clamp",
+      "asset": "public/parts/raum-5efe/exhaust-tail-clamp.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция",
+      "oemReference": "90461-16066",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_tail_clamp_bolt",
+      "nameRu": "Болт заднего хомута",
+      "nameEn": "Rear clamp bolt",
+      "asset": "public/parts/raum-5efe/exhaust-tail-clamp-bolt.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция",
+      "oemReference": "90119-08B02",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_tail_inlet",
+      "nameRu": "Входная труба заднего глушителя",
+      "nameEn": "Rear muffler inlet bend",
+      "asset": "public/parts/raum-5efe/exhaust-tail-inlet.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17430-1B210",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_muffler_shell",
+      "nameRu": "Ребристый овальный корпус заднего глушителя",
+      "nameEn": "Ribbed oval rear muffler casing",
+      "asset": "public/parts/raum-5efe/exhaust-muffler-shell.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17430-1B210",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_muffler_endplate",
+      "nameRu": "Торцевая крышка заднего глушителя",
+      "nameEn": "Rear muffler endplate",
+      "asset": "public/parts/raum-5efe/exhaust-muffler-endplate.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17430-1B210",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_muffler_core",
+      "nameRu": "Перфорированная внутренняя труба глушителя",
+      "nameEn": "Muffler perforated core",
+      "asset": "public/parts/raum-5efe/exhaust-muffler-core.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17430-1B210",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_muffler_baffle",
+      "nameRu": "Внутренняя перегородка глушителя",
+      "nameEn": "Muffler internal baffle",
+      "asset": "public/parts/raum-5efe/exhaust-muffler-baffle.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17430-1B210",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_muffler_packing",
+      "nameRu": "Условное звукопоглощающее наполнение глушителя",
+      "nameEn": "Representative muffler acoustic packing",
+      "asset": "public/parts/raum-5efe/exhaust-muffler-packing.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17430-1B210",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_tail_outlet",
+      "nameRu": "Изогнутая выходная труба глушителя",
+      "nameEn": "Rear muffler tail outlet",
+      "asset": "public/parts/raum-5efe/exhaust-tail-outlet.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция; составная часть сварного узла, не отдельный заводской артикул",
+      "oemReference": "17430-1B210",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_hanger_front",
+      "nameRu": "Резиновая подвеска выпускной трубы №1",
+      "nameEn": "Exhaust hanger No. 1",
+      "asset": "public/parts/raum-5efe/exhaust-hanger-front.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция",
+      "oemReference": "17565-11160",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_hanger_rear",
+      "nameRu": "Резиновая подвеска выпускной трубы №2",
+      "nameEn": "Exhaust hanger No. 2",
+      "asset": "public/parts/raum-5efe/exhaust-hanger-rear.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция",
+      "oemReference": "17566-11150",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
+    },
+    {
+      "id": "engine.exhaust.pipe_hanger_hook",
+      "nameRu": "Приваренный пруток подвески трубы",
+      "nameEn": "Welded bent exhaust hanger hook",
+      "asset": "public/parts/raum-5efe/exhaust-hanger-hook.glb",
+      "variant": "Toyota Raum EXZ10 2WD, 5E-FE, 2000 г.; визуальная реконструкция",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; local component or shared engine route datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/exhaust-pipe-05-1997-9705-5efe-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/4c2/4c261078a8c200781d383e7181aee4f6.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/exhaust-pipe-17761685",
+        "https://www.farpost.ru/vladivostok/zapchasti/glushitel-toyota-raum-2000-174101B250-exz10-5efe-g17679808806.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная геометрия по каталожной схеме EXZ10, датам применимости и внешней фотографии. Изгибы, крепления, оболочки, внутреннее устройство, размеры и материалы ориентировочны, не заводской CAD; не спецификация ремонта, подбора, пропускной способности или установки."
     }
   ],
   "integration": {

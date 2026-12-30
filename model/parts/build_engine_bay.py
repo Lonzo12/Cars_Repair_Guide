@@ -67,6 +67,7 @@ specs=[
  ('fuel_delivery','Топливная рампа и форсунки',[0,.323,-.115],[0,0,0],[0,.24,-.25],.7,{'rail','regulator','damper',*(f'injector_{n}' for n in range(1,5)),*(f'injector_oring_{n}' for n in range(1,5)),*(f'injector_insulator_{n}' for n in range(1,5)),*(f'spacer_{n}' for n in range(1,3)),*(f'rail_bolt_{n}' for n in range(1,3))}),
  ('fuel_filter_supply','Топливный фильтр и подающая магистраль',[-.390,.150,-.300],[0,0,0],[-.26,-.12,-.32],.68,{'shell','base','outlet','bracket','mount-bolt-1','mount-bolt-2','band-bolt','band-nut','filter-union-bolt','filter-gasket-1','filter-gasket-2','supply-hose','rail-gasket-1','rail-gasket-2'}),
  ('exhaust_manifold','Выпускной коллектор и теплоэкран',[0,.242,.093],[0,0,0],[0,.05,.32],.68,None),
+ ('exhaust_front_connection','Переднее соединение выпуска и приёмная труба',[0,0,0],[0,0,0],[0,-.12,.30],.65,None),
  ('water_pump','Водяной насос',[.197,.17646899,.06166927],[0,0,0],[.31,.02,.09],.70,{'pump-coupling','pump-front','pump-gasket','pump-pulley','pump-hub',*(f'pulley_nut_{n}' for n in range(1,4)),*(f'front_bolt_{n}' for n in range(1,6))}),
  ('thermostat_inlet','Термостат и входная трубка',[-.218,.145,-.115],[0,pi,0],[-.32,.04,-.1],.68,{'thermostat-housing','thermostat-inlet','inlet-pipe','inlet-pipe-clamp','inlet-pipe-bolt','cover_bolt_1','cover_bolt_2'}),
  ('alternator_70','Генератор 70 А',[.240,.12997985,.17172520],[0,0,-pi/2],[.30,.10,.22],.70,{'front_frame','rear_frame','rear_cover','pulley','pulley_nut','stator'}),
@@ -84,6 +85,7 @@ groups=[];sections=[];initial=[];ids=set(); by_id={}
 # pump and alternator instances. In the drive's separate illustration they
 # are reused, not three extra physical pulleys in this engine bay.
 aliases={
+ 'exhaust_front_connection/shared-manifold':'exhaust_manifold/casting',
  **{f'fuel_filter_supply/shared-{n}':f'fuel_delivery/{n}' for n in ['rail','damper','regulator']},
  **{f'ignition_system/plug-{n}':f'engine_core/cylinderhead/spark_plug_{5-n}' for n in range(1,5)},
  'accessory_drive/crank-pulley':'engine_core/timing_drive/engine.shortblock.crank_pulley',
@@ -93,7 +95,7 @@ aliases={
  'secondary_accessory_drive/compressor-pulley':'ac_compressor/clutch-rotor',
  'secondary_accessory_drive/ps-pulley':'power_steering_pump_core/pulley',
 }
-for key in aliases:assert key.startswith(('accessory_drive/','secondary_accessory_drive/','ignition_system/','fuel_filter_supply/'))
+for key in aliases:assert key.startswith(('accessory_drive/','secondary_accessory_drive/','ignition_system/','fuel_filter_supply/','exhaust_front_connection/'))
 
 for source,title,offset,rot,explode,scale,overview in specs:
  a=by[source];r=mat_xyz(rot)
@@ -122,7 +124,7 @@ for source,title,offset,rot,explode,scale,overview in specs:
   if g['instances']:groups.append(g);sec['groupIds'].append(g['id'])
 raw=sum(len(g['instances']) for source,*_ in specs for g in by[source]['groups'])
 assert raw-len(aliases)==len(ids) and len(initial)==len(set(initial)) and set(initial)<=ids
-bay=dict(id='engine_bay',title='Моторный отсек Toyota Raum — компоновка систем',subtitle='Двигатель · впуск · выпуск · топливо · ремённый привод · охлаждение',group='engine_core',description='Предварительная единая учебная компоновка уже созданных физических узлов: ядро двигателя, система зажигания DIS-2, впускной и выпускной коллекторы, дроссельный узел, воздушный фильтр с впускным трактом, топливная рампа, фильтр и подающая магистраль, водяной насос, термостат, стартер, генератор, оба ременных привода 4PK820 и 4PK1100, насос ГУР, компрессор кондиционера, радиатор и расширительный бачок. Узлы размещены ориентировочно по каталожным позициям и прежней наглядной модели 5E-FE; точные посадочные координаты не подтверждены. Схема двух ремней по руководству; насос ГУР и кондиционер расположены по другую сторону генератора и помпы, визуальные межосевые расстояния скомпонованы без измерения заводских координат. Воздушный тракт совмещён с условным входным горлом дросселя, посадки и расположение креплений кузова оценочные. Картер коробки передач, бачок ГУР и его магистрали, выпускная магистраль, кузов и фактическая трасса шлангов ещё предстоят; шланги и хомуты представлены отдельной раскладкой вне начального вида; неподключённый шланг бачка также скрыт по умолчанию. Разборка и независимый выбор всех имеющихся физических компонентов доступны; шесть общих шкивов двух ременных приводов, четыре свечи зажигания и три детали топливной рампы сведены к исходным физическим экземплярам, без дублирования. Не заводской CAD, не полная машина и не регламент ремонта.',sources=list(dict.fromkeys(s for source,*_ in specs for s in by[source].get('sources',[]))),direction=[1.3,.9,-1.6],groups=groups,sections=sections,initialVisible=initial,physicalAliases=aliases)
+bay=dict(id='engine_bay',title='Моторный отсек Toyota Raum — компоновка систем',subtitle='Двигатель · впуск · выпуск · топливо · ремённый привод · охлаждение',group='engine_core',description='Предварительная единая учебная компоновка уже созданных физических узлов: ядро двигателя, система зажигания DIS-2, впускной и выпускной коллекторы, передняя часть выпускной трубы, дроссельный узел, воздушный фильтр с впускным трактом, топливная рампа, фильтр и подающая магистраль, водяной насос, термостат, стартер, генератор, оба ременных привода 4PK820 и 4PK1100, насос ГУР, компрессор кондиционера, радиатор и расширительный бачок. Узлы размещены ориентировочно по каталожным позициям и прежней наглядной модели 5E-FE; точные посадочные координаты не подтверждены. Схема двух ремней по руководству; насос ГУР и кондиционер расположены по другую сторону генератора и помпы, визуальные межосевые расстояния скомпонованы без измерения заводских координат. Воздушный тракт совмещён с условным входным горлом дросселя, посадки и расположение креплений кузова оценочные. Картер коробки передач, бачок ГУР и его магистрали, полная выпускная магистраль (отдельная учебная сборка), кузов и фактическая трасса шлангов ещё предстоят; шланги и хомуты представлены отдельной раскладкой вне начального вида; неподключённый шланг бачка также скрыт по умолчанию. Разборка и независимый выбор всех имеющихся физических компонентов доступны; шесть общих шкивов двух ременных приводов, четыре свечи зажигания три детали топливной рампы и выпускной коллектор сведены к исходным физическим экземплярам, без дублирования. Не заводской CAD, не полная машина и не регламент ремонта.',sources=list(dict.fromkeys(s for source,*_ in specs for s in by[source].get('sources',[]))),direction=[1.3,.9,-1.6],groups=groups,sections=sections,initialVisible=initial,physicalAliases=aliases)
 m['assemblies']=[x for x in m['assemblies'] if x['id'] not in (bay['id'],hoses['id'])]
 m['assemblies'].append(hoses)
 m['assemblies'].insert(0,bay)
