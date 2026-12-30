@@ -1553,6 +1553,442 @@
         "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110"
       ],
       "geometryCertainty": "Разрез для понимания положения свечи, не заводская форма, глубина или посадка ГБЦ."
+    },
+    {
+      "id": "engine.starter.drive_housing",
+      "nameRu": "Передний корпус стартера",
+      "nameEn": "Starter drive housing",
+      "asset": "public/parts/raum-5efe/starter-drive-housing.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "28110-11020",
+      "dimensionsMm": null,
+      "origin": "Front drive flange Y=0; pinion toward +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705",
+        "https://baza.drom.ru/g17621959727.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC и фотографиям снятого стартера. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.yoke",
+      "nameRu": "Корпус статора стартера",
+      "nameEn": "Starter field yoke",
+      "asset": "public/parts/raum-5efe/starter-yoke.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "28120-70020",
+      "dimensionsMm": null,
+      "origin": "Front face Y=0, rear face −0.075",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705",
+        "https://baza.drom.ru/g17621959727.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC и фотографиям снятого стартера. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.rear_frame",
+      "nameRu": "Задняя крышка стартера",
+      "nameEn": "Starter commutator end frame",
+      "asset": "public/parts/raum-5efe/starter-rear-frame.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "28130-11010",
+      "dimensionsMm": null,
+      "origin": "Front face Y=0; rear toward −Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705",
+        "https://baza.drom.ru/g17621959727.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC и фотографиям снятого стартера. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.solenoid",
+      "nameRu": "Втягивающее реле стартера",
+      "nameEn": "Starter magnetic switch",
+      "asset": "public/parts/raum-5efe/starter-solenoid.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "28150-16160",
+      "dimensionsMm": null,
+      "origin": "Solenoid flange Y=0; plunger toward +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705",
+        "https://baza.drom.ru/g17621959727.html",
+        "https://www.newera.co.jp/en/pdf/catalog/Latest_StarterSolenoids%28SS%29.pdf#page=23"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC и фотографиям снятого стартера. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.armature",
+      "nameRu": "Якорь стартера",
+      "nameEn": "Starter armature",
+      "asset": "public/parts/raum-5efe/starter-armature.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "28160-70021",
+      "dimensionsMm": null,
+      "origin": "Rotor centre Y=0; pinion drive toward +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.clutch",
+      "nameRu": "Бендикс с шестернёй",
+      "nameEn": "Starter overrunning clutch with pinion",
+      "asset": "public/parts/raum-5efe/starter-clutch.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "28011-70020",
+      "dimensionsMm": null,
+      "origin": "Local clutch centre; gear toward +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.planet_carrier",
+      "nameRu": "Водило планетарного редуктора",
+      "nameEn": "Starter planet carrier shaft",
+      "asset": "public/parts/raum-5efe/starter-planet-carrier.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "28014-70020",
+      "dimensionsMm": null,
+      "origin": "Carrier plate Y=0; pins toward +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.planet_gear",
+      "nameRu": "Сателлит планетарного редуктора",
+      "nameEn": "Starter planetary gear",
+      "asset": "public/parts/raum-5efe/starter-planet-gear.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "28255-70020",
+      "dimensionsMm": null,
+      "origin": "Gear centre axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 3
+    },
+    {
+      "id": "engine.starter.ring_gear",
+      "nameRu": "Кольцевая шестерня редуктора",
+      "nameEn": "Starter internal ring gear",
+      "asset": "public/parts/raum-5efe/starter-ring-gear.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "28256-70020",
+      "dimensionsMm": null,
+      "origin": "Gear centre axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.center_support",
+      "nameRu": "Центральная опора с демпфером",
+      "nameEn": "Starter center support and shock absorber",
+      "asset": "public/parts/raum-5efe/starter-center-support.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate; reference variant 28013-70020 through 05/2000; later 28013-70030 not modeled",
+      "oemReference": "28013-70020",
+      "dimensionsMm": null,
+      "origin": "Local support axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.center_bush",
+      "nameRu": "Втулка центральной опоры №2",
+      "nameEn": "Starter center support bearing no. 2",
+      "asset": "public/parts/raum-5efe/starter-center-bush.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "90099-10181",
+      "dimensionsMm": null,
+      "origin": "Bore axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.carrier_bush",
+      "nameRu": "Втулка вала водила",
+      "nameEn": "Planet carrier shaft bearing",
+      "asset": "public/parts/raum-5efe/starter-carrier-bush.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "90099-10180",
+      "dimensionsMm": null,
+      "origin": "Bore axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.drive_bush",
+      "nameRu": "Втулка переднего корпуса",
+      "nameEn": "Drive housing bearing",
+      "asset": "public/parts/raum-5efe/starter-drive-bush.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "90099-10171",
+      "dimensionsMm": null,
+      "origin": "Bore axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.rear_bush",
+      "nameRu": "Втулка задней крышки",
+      "nameEn": "Starter flange bearing",
+      "asset": "public/parts/raum-5efe/starter-rear-bush.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "90099-10183",
+      "dimensionsMm": null,
+      "origin": "Bore axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.shift_lever",
+      "nameRu": "Вилка включения бендикса",
+      "nameEn": "Starter pinion shift lever",
+      "asset": "public/parts/raum-5efe/starter-shift-lever.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "28113-16070",
+      "dimensionsMm": null,
+      "origin": "Local fork centre; pivot axis X",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.brush_holder",
+      "nameRu": "Щёткодержатель стартера",
+      "nameEn": "Starter brush holder",
+      "asset": "public/parts/raum-5efe/starter-brush-holder.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "28140-70020",
+      "dimensionsMm": null,
+      "origin": "Plate at Y=0; guide side +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.brush",
+      "nameRu": "Угольная щётка с проводником",
+      "nameEn": "Starter carbon brush",
+      "asset": "public/parts/raum-5efe/starter-brush.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate; one illustrative brush from replacement kit, kit quantity/lead not verified",
+      "oemReference": "28142-70020",
+      "dimensionsMm": null,
+      "origin": "Local brush centre; terminal along +X",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления."
+    },
+    {
+      "id": "engine.starter.brush_spring",
+      "nameRu": "Пружина щётки стартера",
+      "nameEn": "Starter brush spring",
+      "asset": "public/parts/raum-5efe/starter-brush-spring.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "28143-70020",
+      "dimensionsMm": null,
+      "origin": "Spring axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 4
+    },
+    {
+      "id": "engine.starter.pinion_collar",
+      "nameRu": "Упорное кольцо бендикса",
+      "nameEn": "Starter pinion stop collar",
+      "asset": "public/parts/raum-5efe/starter-pinion-collar.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "28163-70020",
+      "dimensionsMm": null,
+      "origin": "Bore axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.snap_ring",
+      "nameRu": "Стопорное кольцо бендикса",
+      "nameEn": "Starter clutch snap ring",
+      "asset": "public/parts/raum-5efe/starter-snap-ring.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "90096-90030",
+      "dimensionsMm": null,
+      "origin": "Bore axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.armature_plate",
+      "nameRu": "Торцевая пластина якоря",
+      "nameEn": "Starter armature end plate",
+      "asset": "public/parts/raum-5efe/starter-armature-plate.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "28177-70020",
+      "dimensionsMm": null,
+      "origin": "Plate centre Y=0",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.rear_cover",
+      "nameRu": "Защитная крышка торца стартера",
+      "nameEn": "Starter end frame cover",
+      "asset": "public/parts/raum-5efe/starter-rear-cover.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "28199-46080",
+      "dimensionsMm": null,
+      "origin": "Cover axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.yoke_oring",
+      "nameRu": "Уплотнительное кольцо статора",
+      "nameEn": "Starter yoke O-ring",
+      "asset": "public/parts/raum-5efe/starter-yoke-oring.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "90099-14092",
+      "dimensionsMm": null,
+      "origin": "Ring plane Y=0",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 2
+    },
+    {
+      "id": "engine.starter.through_bolt",
+      "nameRu": "Стяжной болт стартера 0,8 кВт",
+      "nameEn": "Starter 0.8 kW through bolt",
+      "asset": "public/parts/raum-5efe/starter-through-bolt.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "90099-04373",
+      "dimensionsMm": null,
+      "origin": "Head bearing face Y=0; shank −Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 2
+    },
+    {
+      "id": "engine.starter.mount_bolt",
+      "nameRu": "Болт крепления стартера",
+      "nameEn": "Starter mounting bolt",
+      "asset": "public/parts/raum-5efe/starter-mount-bolt.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "91612-61045",
+      "dimensionsMm": null,
+      "origin": "Head bearing face Y=0; shank −Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 2
+    },
+    {
+      "id": "engine.starter.screw",
+      "nameRu": "Винт стартера",
+      "nameEn": "Starter screw",
+      "asset": "public/parts/raum-5efe/starter-screw.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "90099-00270",
+      "dimensionsMm": null,
+      "origin": "Head bearing face Y=0; shank −Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.starter.terminal_nut",
+      "nameRu": "Гайка силовой клеммы стартера",
+      "nameEn": "Starter terminal nut",
+      "asset": "public/parts/raum-5efe/starter-terminal-nut.glb",
+      "variant": "Toyota EXZ10 5E-FE, starter 28100-11150 12 V 0.8 kW; EPC 190369, visual estimate",
+      "oemReference": "90179-08146",
+      "dimensionsMm": null,
+      "origin": "Bore axis +Y",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по схеме EPC. Геометрия, размеры, число зубьев/витков и посадки оценочные, не заводские параметры. Не использовать для ремонта, подбора или изготовления.",
+      "quantityOnReferenceDiagram": 1
     }
   ],
   "integration": {

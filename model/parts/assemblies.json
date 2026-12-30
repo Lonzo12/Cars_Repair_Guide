@@ -1,0 +1,777 @@
+{
+  "schemaVersion": 1,
+  "vehicleId": "toyota-raum-exz10-2000-5efe",
+  "assemblies": [
+    {
+      "id": "starter_08",
+      "title": "Стартер 5E-FE",
+      "subtitle": "28100-11150 · 12 В · 0,8 кВт",
+      "group": "starter",
+      "description": "Разборная учебная сборка 0,8 кВт: корпус, якорь, планетарный редуктор, щётки, втягивающее реле и крепёж. Геометрия, взаимное положение, число зубьев и форма контактов условны; не заводская сборка, не электрическая схема и не инструкция разборки. Часть внутренних шайб и варианты 1,0 кВт ещё не смоделированы.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705",
+        "https://baza.drom.ru/g17621959727.html"
+      ],
+      "direction": [
+        1,
+        0.32,
+        1.2
+      ],
+      "groups": [
+        {
+          "id": "housing",
+          "title": "Корпус и уплотнения",
+          "instances": [
+            {
+              "id": "drive_housing",
+              "partId": "engine.starter.drive_housing",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.16,
+                0
+              ]
+            },
+            {
+              "id": "yoke",
+              "partId": "engine.starter.yoke",
+              "position": [
+                0,
+                -0.046,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear_frame",
+              "partId": "engine.starter.rear_frame",
+              "position": [
+                0,
+                -0.121,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "rear_cover",
+              "partId": "engine.starter.rear_cover",
+              "position": [
+                0,
+                -0.161,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.21,
+                0
+              ]
+            },
+            {
+              "id": "oring_1",
+              "partId": "engine.starter.yoke_oring",
+              "position": [
+                0,
+                -0.046,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "oring_2",
+              "partId": "engine.starter.yoke_oring",
+              "position": [
+                0,
+                -0.121,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "drive",
+          "title": "Бендикс и редуктор",
+          "instances": [
+            {
+              "id": "clutch",
+              "partId": "engine.starter.clutch",
+              "position": [
+                0,
+                -0.003,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.105,
+                0
+              ]
+            },
+            {
+              "id": "pinion_collar",
+              "partId": "engine.starter.pinion_collar",
+              "position": [
+                0,
+                0.026,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "snap_ring",
+              "partId": "engine.starter.snap_ring",
+              "position": [
+                0,
+                0.029,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.17,
+                0
+              ]
+            },
+            {
+              "id": "drive_bush",
+              "partId": "engine.starter.drive_bush",
+              "position": [
+                0,
+                0.037,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.2,
+                0
+              ]
+            },
+            {
+              "id": "center_support",
+              "partId": "engine.starter.center_support",
+              "position": [
+                0,
+                -0.025,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.066,
+                0
+              ]
+            },
+            {
+              "id": "center_bush",
+              "partId": "engine.starter.center_bush",
+              "position": [
+                0,
+                -0.025,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.07,
+                0
+              ]
+            },
+            {
+              "id": "planet_carrier",
+              "partId": "engine.starter.planet_carrier",
+              "position": [
+                0,
+                -0.029,
+                0
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.031,
+                0
+              ]
+            },
+            {
+              "id": "carrier_bush",
+              "partId": "engine.starter.carrier_bush",
+              "position": [
+                0,
+                -0.029,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0.03,
+                0
+              ]
+            },
+            {
+              "id": "ring_gear",
+              "partId": "engine.starter.ring_gear",
+              "position": [
+                0,
+                -0.037,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.011,
+                0
+              ]
+            },
+            {
+              "id": "planet_1",
+              "partId": "engine.starter.planet_gear",
+              "position": [
+                0.014,
+                -0.037,
+                -0.0
+              ],
+              "rotation": [
+                0,
+                0.0,
+                0
+              ],
+              "explode": [
+                0.042,
+                0.041,
+                -0.0
+              ]
+            },
+            {
+              "id": "planet_2",
+              "partId": "engine.starter.planet_gear",
+              "position": [
+                -0.006999999999999997,
+                -0.037,
+                -0.012124355652982142
+              ],
+              "rotation": [
+                0,
+                2.0943951023931953,
+                0
+              ],
+              "explode": [
+                -0.02099999999999999,
+                0.041,
+                -0.036373066958946425
+              ]
+            },
+            {
+              "id": "planet_3",
+              "partId": "engine.starter.planet_gear",
+              "position": [
+                -0.007000000000000006,
+                -0.037,
+                0.012124355652982137
+              ],
+              "rotation": [
+                0,
+                4.1887902047863905,
+                0
+              ],
+              "explode": [
+                -0.02100000000000002,
+                0.041,
+                0.03637306695894641
+              ]
+            }
+          ]
+        },
+        {
+          "id": "motor",
+          "title": "Якорь и щётки",
+          "instances": [
+            {
+              "id": "armature",
+              "partId": "engine.starter.armature",
+              "position": [
+                0,
+                -0.084,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.051,
+                0
+              ]
+            },
+            {
+              "id": "armature_plate",
+              "partId": "engine.starter.armature_plate",
+              "position": [
+                0,
+                -0.028,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.015,
+                0.04
+              ]
+            },
+            {
+              "id": "brush_holder",
+              "partId": "engine.starter.brush_holder",
+              "position": [
+                0,
+                -0.125,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.114,
+                0
+              ]
+            },
+            {
+              "id": "rear_bush",
+              "partId": "engine.starter.rear_bush",
+              "position": [
+                0,
+                -0.145,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.179,
+                0
+              ]
+            },
+            {
+              "id": "brush_1",
+              "partId": "engine.starter.brush",
+              "position": [
+                0.021,
+                -0.124,
+                -0.0
+              ],
+              "rotation": [
+                0,
+                0.0,
+                0
+              ],
+              "explode": [
+                0.0588,
+                -0.091,
+                -0.0
+              ]
+            },
+            {
+              "id": "spring_1",
+              "partId": "engine.starter.brush_spring",
+              "position": [
+                0.032,
+                -0.124,
+                -0.0
+              ],
+              "rotation": [
+                0,
+                0.0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.0896,
+                -0.091,
+                -0.0
+              ]
+            },
+            {
+              "id": "brush_2",
+              "partId": "engine.starter.brush",
+              "position": [
+                1.285879139104721e-18,
+                -0.124,
+                -0.021
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                3.600461589493218e-18,
+                -0.091,
+                -0.0588
+              ]
+            },
+            {
+              "id": "spring_2",
+              "partId": "engine.starter.brush_spring",
+              "position": [
+                1.959434878635765e-18,
+                -0.124,
+                -0.032
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                -1.5707963267948966
+              ],
+              "explode": [
+                5.4864176601801415e-18,
+                -0.091,
+                -0.0896
+              ]
+            },
+            {
+              "id": "brush_3",
+              "partId": "engine.starter.brush",
+              "position": [
+                -0.021,
+                -0.124,
+                -2.571758278209442e-18
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.0588,
+                -0.091,
+                -7.200923178986436e-18
+              ]
+            },
+            {
+              "id": "spring_3",
+              "partId": "engine.starter.brush_spring",
+              "position": [
+                -0.032,
+                -0.124,
+                -3.91886975727153e-18
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.0896,
+                -0.091,
+                -1.0972835320360283e-17
+              ]
+            },
+            {
+              "id": "brush_4",
+              "partId": "engine.starter.brush",
+              "position": [
+                -3.8576374173141625e-18,
+                -0.124,
+                0.021
+              ],
+              "rotation": [
+                0,
+                4.71238898038469,
+                0
+              ],
+              "explode": [
+                -1.0801384768479655e-17,
+                -0.091,
+                0.0588
+              ]
+            },
+            {
+              "id": "spring_4",
+              "partId": "engine.starter.brush_spring",
+              "position": [
+                -5.8783046359072955e-18,
+                -0.124,
+                0.032
+              ],
+              "rotation": [
+                0,
+                4.71238898038469,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -1.6459252980540425e-17,
+                -0.091,
+                0.0896
+              ]
+            }
+          ]
+        },
+        {
+          "id": "switch",
+          "title": "Втягивающее реле",
+          "instances": [
+            {
+              "id": "solenoid",
+              "partId": "engine.starter.solenoid",
+              "position": [
+                0.061,
+                -0.031,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "shift_lever",
+              "partId": "engine.starter.shift_lever",
+              "position": [
+                0.032,
+                -0.015,
+                0
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0.045,
+                0.095,
+                0
+              ]
+            },
+            {
+              "id": "terminal_nut",
+              "partId": "engine.starter.terminal_nut",
+              "position": [
+                0.053,
+                -0.099,
+                0.005
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fasteners",
+          "title": "Крепёж",
+          "instances": [
+            {
+              "id": "through_bolt_1",
+              "partId": "engine.starter.through_bolt",
+              "position": [
+                0,
+                -0.13,
+                -0.041
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                -0.0205
+              ]
+            },
+            {
+              "id": "through_bolt_2",
+              "partId": "engine.starter.through_bolt",
+              "position": [
+                0,
+                -0.13,
+                0.041
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0.0205
+              ]
+            },
+            {
+              "id": "mount_bolt_1",
+              "partId": "engine.starter.mount_bolt",
+              "position": [
+                0,
+                0.007,
+                -0.053
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.23,
+                -0.01325
+              ]
+            },
+            {
+              "id": "mount_bolt_2",
+              "partId": "engine.starter.mount_bolt",
+              "position": [
+                0,
+                0.007,
+                0.053
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.23,
+                0.01325
+              ]
+            },
+            {
+              "id": "screw",
+              "partId": "engine.starter.screw",
+              "position": [
+                0.014,
+                -0.135,
+                0.02
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.02,
+                -0.16,
+                0.05
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
