@@ -6,7 +6,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "node test.mjs"
+    "test": "node model/test.mjs && node test.mjs",
+    "model": "node model/build.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^6.0.0",
@@ -14,6 +15,10 @@
     "three": "^0.188.0"
   },
   "devDependencies": {
+    "@gltf-transform/core": "^4.3.0",
+    "@gltf-transform/extensions": "^4.3.0",
+    "@gltf-transform/functions": "^4.3.0",
+    "meshoptimizer": "^0.24.0",
     "playwright": "^1.66.1",
     "prettier": "^3.10.3",
     "vite": "^6.4.6",
