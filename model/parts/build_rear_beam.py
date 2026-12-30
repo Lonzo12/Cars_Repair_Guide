@@ -148,8 +148,8 @@ for side,sg in [('lh',-1),('rh',1)]:
  px,py,pz=SHOCK_BASE[side]
  for k in (-1,1):
   ear=block('rear_axle.'+side+'.integral_shock_clevis_ear',(px+k*21,-pz,py),(7,45,45),paint,3)
-  cut(ear,cyl('_shock_clevis_bolt_bore',6.2,20,(px+k*21,-pz,py),steel,'X'));objs.append(ear)
- objs.append(block('rear_axle.'+side+'.integral_shock_bracket_bridge',(px,-pz+20,py-11),(51,8,28),paint,2))
+  cut(ear,cyl('_shock_clevis_bolt_bore',5.4,20,(px+k*21,-pz,py),steel,'X'));objs.append(ear)
+ objs.append(block('rear_axle.'+side+'.integral_shock_bracket_bridge',(px,-pz-28,py-11),(51,12,28),paint,2))
  # Small integral brake-hose mounting tab (hose itself to be modelled).
  tab=block('rear_axle.'+side+'.welded_brake_line_tab',(sg*575,-70,29),(29,24,4),paint,2)
  cut(tab,cyl('_brake_line_tab_opening',5.5,12,(sg*575,-70,29),steel));objs.append(tab)
