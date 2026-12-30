@@ -1272,6 +1272,195 @@
         "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705"
       ],
       "geometryCertainty": "Local visual approximation matched to the existing plug and washer, no exact dimensions or torque."
+    },
+    {
+      "id": "engine.ignition.spark_plug",
+      "nameRu": "Свеча зажигания Denso K16TR11",
+      "nameEn": "Denso K16TR11 spark plug",
+      "asset": "public/parts/raum-5efe/ignition-spark-plug.glb",
+      "variant": "Denso K16TR11 standard equivalent for EXZ10/EXZ15 5E-FE; four instances",
+      "oemReference": "90919-01192",
+      "dimensionsMm": {
+        "threadDiameter": 14,
+        "threadReach": 19,
+        "wrench": 16,
+        "electrodeGap": 1.1
+      },
+      "origin": "Seating face Y=0; electrode toward -Y",
+      "sources": [
+        "https://am.denso.com/search/plug/4wplug/4wjp_data.cgi?filename=maker6jpn.txt&m=5&name=%E3%83%A9%E3%82%A6%E3%83%A0",
+        "https://www.denso.com/global/en/products-and-services/automotive-service-parts-and-accessories/plug/type/",
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110"
+      ],
+      "geometryCertainty": "Каталожные диаметр, длина резьбы, шестигранник и номинальный искровой зазор. Остальная форма и размеры оценочные; это не чертёж для изготовления или регулировки.",
+      "thread": "M14 × 1.25",
+      "quantityOnReferenceDiagram": 4
+    },
+    {
+      "id": "engine.ignition.coil_14",
+      "nameRu": "Катушка зажигания 1–4",
+      "nameEn": "Ignition coil cylinders 1–4",
+      "asset": "public/parts/raum-5efe/ignition-coil-14.glb",
+      "variant": "EXZ10 EPC coil for cylinders 1–4",
+      "oemReference": "90919-02226",
+      "dimensionsMm": null,
+      "origin": "Local component origin; up is +Y in glTF",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/ignition-coil-spark-plug-05-1997-9705"
+      ],
+      "geometryCertainty": "Форма двухвыводной катушки по схеме; различия корпусов, расположение разъёма, контакты и размеры не измерены. Не утверждается взаимозаменяемость."
+    },
+    {
+      "id": "engine.ignition.coil_23",
+      "nameRu": "Катушка зажигания 2–3",
+      "nameEn": "Ignition coil cylinders 2–3",
+      "asset": "public/parts/raum-5efe/ignition-coil-23.glb",
+      "variant": "EXZ10 EPC coil for cylinders 2–3",
+      "oemReference": "90919-02220",
+      "dimensionsMm": null,
+      "origin": "Local component origin; up is +Y in glTF",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/ignition-coil-spark-plug-05-1997-9705"
+      ],
+      "geometryCertainty": "Форма двухвыводной катушки по схеме; различия корпусов, расположение разъёма, контакты и размеры не измерены. Не утверждается взаимозаменяемость."
+    },
+    {
+      "id": "engine.ignition.lead_1",
+      "nameRu": "Высоковольтный провод №1",
+      "nameEn": "Resistive spark plug lead no. 1",
+      "asset": "public/parts/raum-5efe/ignition-lead-1.glb",
+      "variant": "Individual lead from cord set 90919-22395",
+      "oemReference": "90919-15510",
+      "dimensionsMm": null,
+      "origin": "Plug boot local axis, splash cover Y=0",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/ignition-coil-spark-plug-05-1997-9705"
+      ],
+      "geometryCertainty": "Отдельный провод с полыми наконечниками и уплотнением. Длина, изгиб, материал, внутренние детали и трассировка оценочные. Не схема подключения."
+    },
+    {
+      "id": "engine.ignition.lead_2",
+      "nameRu": "Высоковольтный провод №2",
+      "nameEn": "Resistive spark plug lead no. 2",
+      "asset": "public/parts/raum-5efe/ignition-lead-2.glb",
+      "variant": "Individual lead from cord set 90919-22395",
+      "oemReference": "90919-15511",
+      "dimensionsMm": null,
+      "origin": "Plug boot local axis, splash cover Y=0",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/ignition-coil-spark-plug-05-1997-9705"
+      ],
+      "geometryCertainty": "Отдельный провод с полыми наконечниками и уплотнением. Длина, изгиб, материал, внутренние детали и трассировка оценочные. Не схема подключения."
+    },
+    {
+      "id": "engine.ignition.lead_3",
+      "nameRu": "Высоковольтный провод №3",
+      "nameEn": "Resistive spark plug lead no. 3",
+      "asset": "public/parts/raum-5efe/ignition-lead-3.glb",
+      "variant": "Individual lead from cord set 90919-22395",
+      "oemReference": "90919-15512",
+      "dimensionsMm": null,
+      "origin": "Plug boot local axis, splash cover Y=0",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/ignition-coil-spark-plug-05-1997-9705"
+      ],
+      "geometryCertainty": "Отдельный провод с полыми наконечниками и уплотнением. Длина, изгиб, материал, внутренние детали и трассировка оценочные. Не схема подключения."
+    },
+    {
+      "id": "engine.ignition.lead_4",
+      "nameRu": "Высоковольтный провод №4",
+      "nameEn": "Resistive spark plug lead no. 4",
+      "asset": "public/parts/raum-5efe/ignition-lead-4.glb",
+      "variant": "Individual lead from cord set 90919-22395",
+      "oemReference": "90919-15513",
+      "dimensionsMm": null,
+      "origin": "Plug boot local axis, splash cover Y=0",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/ignition-coil-spark-plug-05-1997-9705"
+      ],
+      "geometryCertainty": "Отдельный провод с полыми наконечниками и уплотнением. Длина, изгиб, материал, внутренние детали и трассировка оценочные. Не схема подключения."
+    },
+    {
+      "id": "engine.ignition.tower_holder",
+      "nameRu": "Фиксатор наконечника провода",
+      "nameEn": "Resistive cord holder",
+      "asset": "public/parts/raum-5efe/ignition-tower-holder.glb",
+      "variant": "EPC holder, four instances",
+      "oemReference": "19539-11020",
+      "dimensionsMm": null,
+      "origin": "Local component origin; up is +Y in glTF",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/ignition-coil-spark-plug-05-1997-9705"
+      ],
+      "geometryCertainty": "Ориентировочная геометрия открытой клипсы по EPC; посадка и размеры не проверены.",
+      "quantityOnReferenceDiagram": 4
+    },
+    {
+      "id": "engine.ignition.clamp_1",
+      "nameRu": "Крепление высоковольтных проводов №1",
+      "nameEn": "Resistive cord clamp no. 1",
+      "asset": "public/parts/raum-5efe/ignition-cord-clamp-1.glb",
+      "variant": "EPC cord clamp",
+      "oemReference": "90929-01258",
+      "dimensionsMm": null,
+      "origin": "Local component origin; up is +Y in glTF",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/ignition-coil-spark-plug-05-1997-9705"
+      ],
+      "geometryCertainty": "Открытые гнёзда и отверстие для монтажа; геометрия и количество мест визуальные оценки."
+    },
+    {
+      "id": "engine.ignition.clamp_3",
+      "nameRu": "Крепление высоковольтных проводов №3",
+      "nameEn": "Resistive cord clamp no. 3",
+      "asset": "public/parts/raum-5efe/ignition-cord-clamp-3.glb",
+      "variant": "EPC cord clamp",
+      "oemReference": "90464-00561",
+      "dimensionsMm": null,
+      "origin": "Local component origin; up is +Y in glTF",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/ignition-coil-spark-plug-05-1997-9705"
+      ],
+      "geometryCertainty": "Геометрия открытой клипсы по схеме; посадка и количество мест условные."
+    },
+    {
+      "id": "engine.ignition.coil_bracket",
+      "nameRu": "Кронштейн катушек зажигания",
+      "nameEn": "Ignition coil mounting bracket",
+      "asset": "public/parts/raum-5efe/ignition-coil-bracket.glb",
+      "variant": "Folded visual bracket",
+      "oemReference": "19968-11030",
+      "dimensionsMm": null,
+      "origin": "Local component origin; up is +Y in glTF",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/ignition-coil-spark-plug-05-1997-9705"
+      ],
+      "geometryCertainty": "Форма штампованной пластины с проходными отверстиями; реальные точки крепления, допуски и углы гиба неизвестны."
+    },
+    {
+      "id": "engine.ignition.bolt",
+      "nameRu": "Болт крепления проводов",
+      "nameEn": "Ignition cord clamp bolt with washer",
+      "asset": "public/parts/raum-5efe/ignition-bolt.glb",
+      "variant": "EPC captive washer bolt",
+      "oemReference": "90119-06595",
+      "dimensionsMm": null,
+      "origin": "Local component origin; up is +Y in glTF",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/ignition-coil-spark-plug-05-1997-9705"
+      ],
+      "geometryCertainty": "Форма шестигранника, шайбы и резьбы оценочная. Не использовать для подбора крепежа."
     }
   ],
   "integration": {
@@ -1301,6 +1490,6 @@
         "intent": "Inspect gasket on filter base"
       }
     ],
-    "missing": "Exact factory locations and measurements, dipstick calibration, full intake/wiring routes, vehicle-specific hook/adapter dimensions and actual arm spring state remain unverified. Wiper protection context does not simulate arm release or actual windshield geometry. Headlamp case, lens, reflectors, holder and spring are local visual approximations; optical pattern and actual wiring unverified. Washer geometry, hose routing and fluid level/spray are visual maps; no actual pressure/capacity or valve interior. Oil cover and thread/pressure switch are visual estimates; local filter mounting, oil stream, warning indicator and support are explanatory contexts."
+    "missing": "Exact factory locations and measurements, dipstick calibration, full intake/wiring routes, vehicle-specific hook/adapter dimensions and actual arm spring state remain unverified. Wiper protection context does not simulate arm release or actual windshield geometry. Headlamp case, lens, reflectors, holder and spring are local visual approximations; optical pattern and actual wiring unverified. Washer geometry, hose routing and fluid level/spray are visual maps; no actual pressure/capacity or valve interior. Oil cover and thread/pressure switch are visual estimates; local filter mounting, oil stream, warning indicator and support are explanatory contexts. Ignition coil and lead routing, internal structure, bracket fitment and exact individual-car variant unmeasured."
   }
 }
