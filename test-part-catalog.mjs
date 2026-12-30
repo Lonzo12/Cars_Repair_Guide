@@ -80,6 +80,7 @@ try {
   await page.evaluate(() => navigator.serviceWorker.ready);
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
   await page.getByRole("link", { name: "Детали", exact: true }).click();
+  await page.waitForSelector(".part-card");
   assert.equal(await page.locator(".part-card").count(), realCount);
   await page.waitForFunction(
     ([n,total]) =>
