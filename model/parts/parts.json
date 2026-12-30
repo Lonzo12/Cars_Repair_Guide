@@ -625,6 +625,134 @@
         "https://federalmogul-prod-65a.adobecqms.net/content/loc-na/loc-mx/fmmp-champion/en_US/Technical/Installation-Guides/Wiper-Blade-Installation-Guide.html"
       ],
       "geometryCertainty": "Not a complete windscreen or actual measurements; represents user-supplied protection only"
+    },
+    {
+      "id": "electric.headlamp.h4",
+      "nameRu": "Лампа H4",
+      "nameEn": "H4 halogen service assembly",
+      "asset": "public/parts/raum-5efe/headlamp-h4.glb",
+      "variant": "OSRAM 64193 visual example; 12 V 60/55 W P43t",
+      "oemReference": "90981-13058",
+      "dimensionsMm": {
+        "length": 82
+      },
+      "origin": "Flange datum +Y toward glass in glTF",
+      "sources": [
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/model_0356/",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://www.osram.com/ecat/ORIGINAL%20LINE-Halogen%20headlight%20lamps-Car%20lighting-Automotive/gb/en/GPS01_1057023/ZMP_61180/",
+        "https://www.osram.com/appsj/pdc/pdf.do?cid=GPS01_1057023&lid=EN&mpid=ZMP_61180&vid=MP_EUROPE_EAST_eCat#page=2"
+      ],
+      "geometryCertainty": "Nominal overall length and lamp type; modeled glass, tungsten filaments, shield and three index lugs/contact arrangement are visual interpretations; not optical or electric simulation"
+    },
+    {
+      "id": "electric.headlamp.boot",
+      "nameRu": "Резиновый чехол",
+      "nameEn": "Headlamp rear dust boot",
+      "asset": "public/parts/raum-5efe/headlamp-dust-boot.glb",
+      "variant": "Open bellows style",
+      "oemReference": "90075-65002",
+      "dimensionsMm": null,
+      "origin": "Local assembled flange datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://autoparts.toyota.com/products/product/cover-socket-9007565002",
+        "https://epc-images.toyota.com/90075-65002.jpg"
+      ],
+      "geometryCertainty": "Genuine cover photo; local profile and dimensions estimated"
+    },
+    {
+      "id": "electric.headlamp.connector",
+      "nameRu": "Колодка H4",
+      "nameEn": "H4 three-slot connector",
+      "asset": "public/parts/raum-5efe/headlamp-h4-connector.glb",
+      "variant": "Generic mechanical socket with local wire stubs",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Open mating face Y=0",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://www.osram.com/ecat/ORIGINAL%20LINE-Halogen%20headlight%20lamps-Car%20lighting-Automotive/gb/en/GPS01_1057023/ZMP_61180/",
+        "https://baza.drom.ru/g18409447323.html"
+      ],
+      "geometryCertainty": "Generic mating socket; exact connector, wire colours and pin assignment not asserted"
+    },
+    {
+      "id": "electric.headlamp.holder",
+      "nameRu": "Посадочное место лампы",
+      "nameEn": "Local indexed H4 holder",
+      "asset": "public/parts/raum-5efe/headlamp-bulb-holder.glb",
+      "variant": "Educational local metal seating plate",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Bulb flange Y=0",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://www.osram.com/appsj/pdc/pdf.do?cid=GPS01_1057023&lid=EN&mpid=ZMP_61180&vid=MP_EUROPE_EAST_eCat#page=2"
+      ],
+      "geometryCertainty": "Actual holder geometry and separate part number unknown; local open bore and index slots demonstrate mechanical fit only"
+    },
+    {
+      "id": "electric.headlamp.spring",
+      "nameRu": "Фиксирующая пружина",
+      "nameEn": "Local hinged wire spring retainer",
+      "asset": "public/parts/raum-5efe/headlamp-retaining-spring.glb",
+      "variant": "Illustrative push-release end highlighted",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Pivot axis at origin; translated to hinge in scene",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png"
+      ],
+      "geometryCertainty": "Visual estimate of hinged retainer principle, not confirmed exact Toyota spring"
+    },
+    {
+      "id": "electric.headlamp.case_lh",
+      "nameRu": "Левый корпус фары",
+      "nameEn": "Left headlamp case",
+      "asset": "public/parts/raum-5efe/headlamp-housing-lh.glb",
+      "variant": "EXZ10 photo-based approximate outline",
+      "oemReference": "81150-46010 / 81170-46010 (assembly references)",
+      "dimensionsMm": null,
+      "origin": "Primary bulb flange Y=0",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://baza.drom.ru/g18409447323.html"
+      ],
+      "geometryCertainty": "Visible asymmetrical shape and rear throat based on photos; mounts and unseen geometry estimated, not a factory housing drawing"
+    },
+    {
+      "id": "electric.headlamp.lens_lh",
+      "nameRu": "Рассеиватель фары",
+      "nameEn": "Left headlamp molded front lens",
+      "asset": "public/parts/raum-5efe/headlamp-lens-lh.glb",
+      "variant": "Approximate translucent contoured front lens",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Shared headlamp origin",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://baza.drom.ru/g18409447323.html"
+      ],
+      "geometryCertainty": "Original visual shape; material transparency and contours illustrative, no optical properties"
+    },
+    {
+      "id": "electric.headlamp.reflectors_lh",
+      "nameRu": "Отражатели фары",
+      "nameEn": "Left headlamp reflector assembly",
+      "asset": "public/parts/raum-5efe/headlamp-reflectors-lh.glb",
+      "variant": "Primary and secondary open reflector bowls",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Shared headlamp origin",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://baza.drom.ru/g18409447323.html"
+      ],
+      "geometryCertainty": "Visual approximation of two chamber architecture; reflector shape is not optically calculated"
     }
   ],
   "integration": {
@@ -654,6 +782,6 @@
         "intent": "Inspect gasket on filter base"
       }
     ],
-    "missing": "Exact factory locations and measurements, dipstick calibration, full intake/wiring routes, vehicle-specific hook/adapter dimensions and actual arm spring state remain unverified. Wiper protection context does not simulate arm release or actual windshield geometry."
+    "missing": "Exact factory locations and measurements, dipstick calibration, full intake/wiring routes, vehicle-specific hook/adapter dimensions and actual arm spring state remain unverified. Wiper protection context does not simulate arm release or actual windshield geometry. Headlamp case, lens, reflectors, holder and spring are local visual approximations; optical pattern and actual wiring unverified."
   }
 }
