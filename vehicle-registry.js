@@ -2,6 +2,7 @@
 // The original Toyota Raum EXZ10 is intentionally the only available vehicle.
 import raumManifest from "./model/parts/parts.json" with { type: "json" };
 import raumAssemblies from "./model/parts/assemblies.json" with { type: "json" };
+import transmissionLayouts from "./model/parts/transmission_layouts.json" with { type: "json" };
 import vehicleLayouts from "./model/parts/vehicle_layouts.json" with { type: "json" };
 
 export const DEFAULT_VEHICLE_ID = "toyota-raum-exz10-2000-5efe";
@@ -14,7 +15,7 @@ export const vehicleRegistry = Object.freeze({
     assetRoot: "parts/raum-5efe/",
     manifest: raumManifest,
     parts: Object.freeze(raumManifest.parts),
-    assemblies: Object.freeze([...vehicleLayouts.assemblies, ...raumAssemblies.assemblies]),
+    assemblies: Object.freeze([...vehicleLayouts.assemblies, ...raumAssemblies.assemblies, ...transmissionLayouts.assemblies]),
   }),
 });
 

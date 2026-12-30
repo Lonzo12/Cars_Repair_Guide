@@ -36,7 +36,8 @@
     "test:vacuum": "node test-vacuum-sensor-browser.mjs",
     "test:sensor-fit": "node test-sensor-fit-browser.mjs",
     "test:air-iat": "node test-air-iat-stages.mjs",
-    "test:vehicle-systems": "node test-vehicle-layout.mjs && node test-vehicle-systems-browser.mjs"
+    "test:vehicle-systems": "node test-vehicle-layout.mjs && node test-vehicle-systems-browser.mjs",
+    "test:a244l-converter": "node test-a244l-converter.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^6.0.0",
