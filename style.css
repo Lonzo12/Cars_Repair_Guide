@@ -1819,6 +1819,8 @@ button:disabled {
 }
 .assembly-feature > span:nth-child(2) {
   flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
   display: grid;
   gap: 3px;
 }
