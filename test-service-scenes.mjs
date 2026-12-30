@@ -7,6 +7,7 @@ import {
   batteryScenes,
   wiperScenes,
   lampScenes,
+  washerScenes,
   getStepScene,
 } from "./service-scenes.js";
 import { guides } from "./guides.js";
@@ -28,12 +29,29 @@ for (const spec of [
   ...batteryScenes,
   ...wiperScenes,
   ...lampScenes,
+  ...washerScenes,
 ])
   for (const id of spec.ids || []) {
     assert(serviceParts[id]);
     assert(existsSync("public/parts/raum-5efe/" + serviceParts[id].file));
   }
-assert.equal(getStepScene("washer", 0), null);
+assert.equal(getStepScene("unimplemented", 0), null);
+assert.equal(
+  washerScenes.length,
+  guides.find((g) => g[0] === "washer")[6].length,
+);
+const washerNozzle = "body.washer.nozzle";
+const repairHose = "body.washer.repair_hose";
+assert.equal(washerScenes[1].instances[washerNozzle].length, 2);
+assert.equal(washerScenes[2].instances[repairHose].length, 2);
+assert(
+  washerScenes[2].motion.items[repairHose + "#2"].segments[0].offset[0] < 0,
+);
+assert(!washerScenes[2].motion.items[repairHose + "#1"]);
+assert.equal(
+  washerScenes[2].motion.items[repairHose + "#2"].segments[0].to,
+  washerScenes[2].motion.items["context.washer.brush"].segments[0].from,
+);
 assert.equal(lampScenes.length, guides.find((g) => g[0] === "lamp")[6].length);
 const lampAccess = lampScenes[1].motion.items,
   lampInstall = lampScenes[3].motion.items,
@@ -117,10 +135,11 @@ try {
   const batteryOnly = process.env.BATTERY_ONLY === "1";
   const wiperOnly = process.env.WIPER_ONLY === "1";
   const lampOnly = process.env.LAMP_ONLY === "1";
+  const washerOnly = process.env.WASHER_ONLY === "1";
   await page.goto(
-    `http://127.0.0.1:4173/#${lampOnly ? "lamp" : wiperOnly ? "wiper" : batteryOnly ? "battery" : "oil"}`,
+    `http://127.0.0.1:4173/#${washerOnly ? "washer" : lampOnly ? "lamp" : wiperOnly ? "wiper" : batteryOnly ? "battery" : "oil"}`,
   );
-  if (!batteryOnly && !wiperOnly && !lampOnly) {
+  if (!batteryOnly && !wiperOnly && !lampOnly && !washerOnly) {
     await page.waitForSelector(".modes button:last-child");
     assert.equal(
       await page.locator("#step h2").textContent(),
@@ -394,7 +413,7 @@ try {
     await page.context().setOffline(true);
     await page.reload();
   }
-  if (!wiperOnly && !lampOnly) {
+  if (!wiperOnly && !lampOnly && !washerOnly) {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.evaluate(() => {
       location.hash = "battery";
@@ -496,7 +515,7 @@ try {
       "Работа завершена",
     );
   }
-  if (!batteryOnly && !lampOnly) {
+  if (!batteryOnly && !lampOnly && !washerOnly) {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.evaluate(() => {
       location.hash = "wiper";
@@ -574,7 +593,7 @@ try {
       "Работа завершена",
     );
   }
-  if (!batteryOnly && !wiperOnly) {
+  if (!batteryOnly && !wiperOnly && !washerOnly) {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.evaluate(() => {
       location.hash = "lamp";
@@ -650,9 +669,90 @@ try {
       "Работа завершена",
     );
   }
+  if (!batteryOnly && !wiperOnly && !lampOnly) {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.evaluate(() => {
+      location.hash = "washer";
+    });
+    const ready = async (ids) =>
+      page.waitForSelector(
+        `.scene[data-stage-state="ready"][data-stage-parts="${ids.join(",")}"]`,
+      );
+    const shot = async (name) => {
+      if (process.env.DOCS === "1")
+        await page
+          .locator(".viewer")
+          .screenshot({ path: `docs/parts-stage-${name}.png` });
+    };
+    const slide = async (v) => {
+      await page.locator("#stage-progress").fill(String(v));
+      await page.waitForSelector(`.scene[data-stage-motion="${v / 100}"]`);
+      return page.locator(".scene canvas").screenshot();
+    };
+    await ready(washerScenes[0].ids);
+    await shot("washer-reservoir");
+    const capClosed = await page.locator(".scene canvas").screenshot();
+    const capOpen = await slide(100);
+    assert(!capClosed.equals(capOpen));
+    await shot("washer-cap-open");
+    await page.locator("#next").click();
+    await ready(washerScenes[1].ids);
+    assert.equal(
+      await page.locator(".scene").getAttribute("data-stage-instances"),
+      "16",
+    );
+    await shot("washer-system");
+    for (const key of washerScenes[1].ids) {
+      await page.locator(`[data-part="${key}"]`).click();
+      await ready([key]);
+      assert.equal(
+        await page.locator(".scene").getAttribute("data-stage-instances"),
+        "1",
+      );
+      if (key === "body.washer.pump_front") await shot("washer-pump");
+    }
+    await page.locator("#next").click();
+    await ready(washerScenes[2].ids);
+    assert.equal(
+      await page.locator(".scene").getAttribute("data-stage-instances"),
+      "5",
+    );
+    const separated = await page.locator(".scene canvas").screenshot();
+    await shot("washer-separate");
+    const connected = await slide(42);
+    assert(!separated.equals(connected));
+    await shot("washer-connected");
+    const brushing = await slide(72);
+    assert(!connected.equals(brushing));
+    await shot("washer-brush");
+    const finished = await slide(100);
+    assert(!brushing.equals(finished));
+    await page.locator("#next").click();
+    await ready(washerScenes[3].ids);
+    assert.equal(
+      await page.locator(".scene").getAttribute("data-stage-instances"),
+      "4",
+    );
+    await shot("washer-spray");
+    await page.reload();
+    await ready(washerScenes[3].ids);
+    for (const width of [320, 390, 768, 1280]) {
+      await page.setViewportSize({ width, height: 900 });
+      assert(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth <= innerWidth,
+        ),
+      );
+    }
+    await page.locator("#next").click();
+    assert.equal(
+      await page.locator("#step h2").textContent(),
+      "Работа завершена",
+    );
+  }
   assert.deepEqual(errors, []);
   console.log(
-    `${lampOnly ? "Headlamp" : wiperOnly ? "Wiper" : batteryOnly ? "Battery" : "Oil, air, battery, wiper and headlamp"} scenes, phased actions, repeated hardware, individual GLBs, offline navigation and four viewports OK`,
+    `${washerOnly ? "Washer" : lampOnly ? "Headlamp" : wiperOnly ? "Wiper" : batteryOnly ? "Battery" : "Oil, air, battery, wiper, headlamp and washer"} scenes, phased actions, repeated hardware, individual GLBs, offline navigation and four viewports OK`,
   );
 } finally {
   await browser.close();

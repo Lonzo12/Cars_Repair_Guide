@@ -1,5 +1,73 @@
 // Stable part IDs are independent of step numbers and vehicle-specific assets.
 export const serviceParts = {
+  "body.washer.reservoir": {
+    title: "Бачок омывателя",
+    file: "washer-reservoir.glb",
+  },
+  "body.washer.cap": {
+    title: "Крышка бачка",
+    file: "washer-reservoir-cap.glb",
+  },
+  "body.washer.grommet": {
+    title: "Втулка насоса",
+    file: "washer-pump-grommet.glb",
+  },
+  "body.washer.pump_front": {
+    title: "Передний насос",
+    file: "washer-front-pump.glb",
+  },
+  "body.washer.hose_main": {
+    title: "Основной шланг",
+    file: "washer-hose-main.glb",
+  },
+  "body.washer.tee": { title: "Разветвитель", file: "washer-tee.glb" },
+  "body.washer.branch1_a": {
+    title: "Шланг ветви 1А",
+    file: "washer-hose-branch1-a.glb",
+  },
+  "body.washer.inline_joint": {
+    title: "Прямой соединитель",
+    file: "washer-inline-joint.glb",
+  },
+  "body.washer.branch1_b": {
+    title: "Шланг ветви 1Б",
+    file: "washer-hose-branch1-b.glb",
+  },
+  "body.washer.branch2_a": {
+    title: "Шланг ветви 2А",
+    file: "washer-hose-branch2-a.glb",
+  },
+  "body.washer.elbow": {
+    title: "Угловой соединитель",
+    file: "washer-elbow.glb",
+  },
+  "body.washer.branch2_b": {
+    title: "Шланг ветви 2Б",
+    file: "washer-hose-branch2-b.glb",
+  },
+  "body.washer.nozzle": { title: "Форсунка", file: "washer-nozzle.glb" },
+  "body.washer.repair_hose": {
+    title: "Участок шланга",
+    file: "washer-repair-hose.glb",
+  },
+  "body.washer.clip": { title: "Клипса шланга", file: "washer-route-clip.glb" },
+  "context.washer.fluid": {
+    title: "Условный уровень",
+    file: "washer-fluid-context.glb",
+  },
+  "context.washer.brush": {
+    title: "Мягкая щётка",
+    file: "washer-brush-context.glb",
+  },
+  "context.washer.glass": {
+    title: "Участок стекла",
+    file: "washer-spray-glass-context.glb",
+  },
+  "context.washer.spray": {
+    title: "Условные струи",
+    file: "washer-spray-context.glb",
+  },
+
   "electric.headlamp.h4": { title: "Лампа H4", file: "headlamp-h4.glb" },
   "electric.headlamp.boot": {
     title: "Резиновый чехол",
@@ -803,7 +871,142 @@ export const lampScenes = [
   },
 ];
 
+const wsTank = "body.washer.reservoir";
+const wsCap = "body.washer.cap";
+const wsBush = "body.washer.grommet";
+const wsPump = "body.washer.pump_front";
+const wsMain = "body.washer.hose_main";
+const wsTee = "body.washer.tee";
+const wsBranch1a = "body.washer.branch1_a";
+const wsJoint = "body.washer.inline_joint";
+const wsBranch1b = "body.washer.branch1_b";
+const wsBranch2a = "body.washer.branch2_a";
+const wsElbow = "body.washer.elbow";
+const wsBranch2b = "body.washer.branch2_b";
+const wsNozzle = "body.washer.nozzle";
+const wsRepair = "body.washer.repair_hose";
+const wsClip = "body.washer.clip";
+const wsFluid = "context.washer.fluid";
+const wsBrush = "context.washer.brush";
+const wsGlass = "context.washer.glass";
+const wsSpray = "context.washer.spray";
+const tankPose = {
+  [wsCap]: pose(0.075, 0.233, -0.007),
+  [wsBush]: pose(0, 0.027, 0.048),
+  [wsPump]: pose(0, 0.027, 0.05),
+};
+const washerTankSpec = {
+  mode: 5,
+  ids: [wsTank, wsCap, wsBush, wsPump, wsFluid],
+  transforms: tankPose,
+  direction: [0.7, 0.65, 1.4],
+  fitScale: 1.2,
+};
+export const washerScenes = [
+  {
+    ...washerTankSpec,
+    title: "Бачок и уровень жидкости",
+    info: "Прозрачный учебный бачок 85315-46010 с отдельной крышкой, уплотнением и передним насосом. Откройте крышку, чтобы найти горловину со знаком стеклоомывателя. Синий объём — условный уровень, не измерение литров. Проверяйте уровень и сезонность жидкости на автомобиле. Если насос не слышен, нужна диагностика электрики.",
+    motion: {
+      title: "Открытие крышки",
+      labelStart: "Закрыта",
+      labelEnd: "Доступ к горловине",
+      items: {
+        [wsCap]: {
+          segments: [
+            { offset: [0, 0.036, 0], to: 0.55 },
+            { offset: [0.047, 0, 0], from: 0.55 },
+          ],
+        },
+      },
+    },
+  },
+  {
+    ...washerTankSpec,
+    ids: [
+      wsTank,
+      wsCap,
+      wsBush,
+      wsPump,
+      wsMain,
+      wsTee,
+      wsBranch1a,
+      wsJoint,
+      wsBranch1b,
+      wsBranch2a,
+      wsElbow,
+      wsBranch2b,
+      wsNozzle,
+      wsClip,
+      wsFluid,
+    ],
+    transforms: {
+      ...tankPose,
+      [wsTee]: pose(0.148, 0.146, 0.074),
+      [wsJoint]: pose(0.205, 0.146, 0.074),
+      [wsElbow]: pose(0.148, 0.22, 0.074),
+      [wsClip]: pose(0.052, 0.032, 0.074),
+    },
+    instances: {
+      [wsNozzle]: [pose(0.242, 0.168, 0.074), pose(0.242, 0.227, 0.074)],
+    },
+    title: "Путь жидкости к двум форсункам",
+    direction: [0.35, 0.42, 1.6],
+    fitScale: 1.17,
+    info: "По схеме EXZ10: от бачка и переднего насоса по шлангу и разветвителю к двум форсункам. Локальная учебная раскладка специально компактна, не показывает реальное расположение под капотом и не задаёт длины шлангов. Осмотрите соединения, крепления, мокрые места и перегибы при выключенном зажигании. Каждую модель можно выбрать отдельно.",
+  },
+  {
+    mode: 5,
+    ids: [wsJoint, wsRepair, wsNozzle, wsBrush],
+    transforms: {
+      [wsNozzle]: pose(0.028, 0.047, 0),
+      [wsBrush]: {
+        position: [0.065, 0.09, 0.029],
+        rotation: [Math.PI / 2, 0, 0],
+      },
+    },
+    instances: {
+      [wsRepair]: [
+        pose(-0.009, 0, 0),
+        { position: [0.046, 0, 0], rotation: [0, Math.PI, 0] },
+      ],
+    },
+    title: "Посадка шланга и мягкая очистка",
+    info: "Нижняя сборка демонстрирует замену повреждённого участка: надвиньте целый шланг на подходящий целый штуцер до надёжной посадки. Верхняя — мягкую щётку у выходов форсунки. Не используйте иглы или жёсткие предметы; диаметр и прокладку сверяйте по своему автомобилю.",
+    direction: [1.05, 0.55, 1.3],
+    fitScale: 1.08,
+    motion: {
+      title: "Соединить и очистить",
+      labelStart: "Разъединено",
+      labelEnd: "Шланг посажен, щётка отведена",
+      items: {
+        [wsRepair + "#2"]: { segments: [{ offset: [-0.037, 0, 0], to: 0.42 }] },
+        [wsBrush]: {
+          segments: [
+            { offset: [-0.012, -0.028, -0.01], from: 0.42, to: 0.58 },
+            { offset: [0.015, 0, 0], from: 0.58, to: 0.72 },
+            { offset: [-0.015, 0, 0], from: 0.72, to: 0.85 },
+            { offset: [0.012, 0.028, 0.02], from: 0.85 },
+          ],
+        },
+      },
+    },
+  },
+  {
+    mode: 5,
+    ids: [wsNozzle, wsGlass, wsSpray],
+    instances: {
+      [wsNozzle]: [pose(-0.072, 0, 0), pose(0.038, 0, 0)],
+    },
+    title: "Проверка зоны распыления",
+    direction: [0.7, 0.8, -1.65],
+    fitScale: 1.2,
+    info: "Показан только условный пример попадания жидкости на область стекла. Это не гидравлическая симуляция, не реальная дальность, давление или угол. Уберите инструмент, закройте капот и кратко проверьте распыление на автомобиле. Выключите зажигание, проверьте стыки на течь. Не перегружайте насос повторными попытками без напора.",
+  },
+];
+
 const scenesByGuide = {
+  washer: washerScenes,
   lamp: lampScenes,
   oil: oilScenes,
   filter: airScenes,

@@ -124,7 +124,8 @@ export function viewer(host, id) {
     for (const part of stage.children) {
       const base = part.userData.stageTransform;
       if (!base) continue;
-      const action = motion?.items[part.userData.partId || part.name];
+      const action =
+        motion?.items[part.name] || motion?.items[part.userData.partId];
       part.position.fromArray(base.position);
       part.rotation.fromArray([...base.rotation, "XYZ"]);
       // Successive local offsets allow a collar to clear its post vertically

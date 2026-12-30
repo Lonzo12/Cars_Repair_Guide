@@ -108,7 +108,7 @@ Serve the contents of `dist/` at the root of an HTTPS site. Use the production b
 
 ## Поэтапные 3D-детали / Step-specific 3D parts
 
-**45 отдельных моделей автомобильных деталей + одна учебная сцена (46 GLB)** для пяти инструкций. «Замена моторного масла» (8): фильтр, сливная пробка, шайба, крышка горловины, её уплотнение, щуп, локальный участок направляющей и полый стальной поддон. В крупном плане слива видны пробка, шайба и настоящее отверстие поддона; ползунок показывает извлечение. Каждую деталь можно осмотреть отдельно.
+**60 отдельных моделей автомобильных деталей + пять учебных контекстов (65 GLB)** для шести инструкций. «Замена моторного масла» (8): фильтр, сливная пробка, шайба, крышка горловины, её уплотнение, щуп, локальный участок направляющей и полый стальной поддон. В крупном плане слива видны пробка, шайба и настоящее отверстие поддона; ползунок показывает извлечение. Каждую деталь можно осмотреть отдельно.
 
 «Замена воздушного фильтра» (8): элемент A-1165, нижняя часть корпуса, крышка, защёлка, гофрированный патрубок, проволочный хомут, впускной воздуховод и резонатор. Во всех пяти шагах доступны сборка, раздельные детали и действия; два экземпляра защёлок и два хомута используют по одному GLB. На первом и заключительном этапах виден воздушный впуск целиком в локальной сборке, на остальных — освобождение защёлок, подъём крышки, извлечение и установка фильтра.
 
@@ -118,9 +118,13 @@ Serve the contents of `dist/` at the root of an HTTPS site. Use the production b
 
 «Замена лампы фары» (8): H4 P43t 12 В 60/55 Вт с прозрачной колбой, двумя спиралями, экраном и тремя контактами, резиновый чехол 90075-65002, колодка, посадочная пластина и пружина, отдельные левый корпус фары EXZ10, рассеиватель и отражатели. Модель фары основана на каталоге и фотографиях, но геометрия креплений, проводка, оптика и размеры, кроме номинальной длины H4 (82 мм), условные. Ползунок показывает снятие колодки, чехла, отведение пружины и замену лампы, затем обратную сборку. Световой пучок проверяется на машине, не в модели.
 
-**45 separate vehicle part models plus one teaching context (46 GLBs)** for five guides. Oil service includes eight models: filter, plug, washer, filler cap, seal, dipstick, local dipstick-guide section, and hollow stamped oil pan. Air service contains eight models, including the pleated filter, case, lid, retaining clip, bellows intake hose, double-wire clamp, snorkel and resonator. The first/last stages show the local intake assembly; the remaining stages show opening, removal, seating and reassembly. Battery service contains nine models: B19R example, carrier, hold-down, two J-rods, flanged nut, positive and negative terminal clamps, and protective boot. Staged actions show negative first when disconnecting, installation of the carrier/hold-down hardware, and positive first when reconnecting. The R polarity and manufacturer envelope of the 40B19R example (187 × 127 × 227 mm) are recorded; original 34B19R / cold-climate 46B24R variants must be checked on the actual car. Short cable stubs and local duct routing are illustrative. Wiper service adds twelve models: RH/LH frames, nominal 550/450 mm rubber elements and backing rails, both open hook arms, local adapter and highlighted release tab, arm nut and cap. A separate protective towel/glass context illustrates safe handling. The slider pivots, releases, slides out and reinstalls the example J-hook blade. Confirm actual attachment/length and hold the raised arm; geometry is a visual approximation rather than factory mounting data.
+«Ремонт омывателя стекла» (15): бачок 85315-46010, крышка, втулка, насос, пять локальных участков магистрали, разветвитель, соединитель, уголок, форсунка (два экземпляра), образец ремонтного шланга и клипса. Четыре самостоятельных учебных контекста: условная жидкость, мягкая щётка, локальное стекло и условные струи. Показаны открытие крышки, разветвление магистрали, посадка одного шланга (второй неподвижен), мягкая очистка и реальная проверка распыления на автомобиле. Трассировка, вместимость, размеры, давление и угол струи не измерены.
+
+**60 separate vehicle part models plus five teaching contexts (65 GLBs)** for six guides. Oil service includes eight models: filter, plug, washer, filler cap, seal, dipstick, local dipstick-guide section, and hollow stamped oil pan. Air service contains eight models, including the pleated filter, case, lid, retaining clip, bellows intake hose, double-wire clamp, snorkel and resonator. The first/last stages show the local intake assembly; the remaining stages show opening, removal, seating and reassembly. Battery service contains nine models: B19R example, carrier, hold-down, two J-rods, flanged nut, positive and negative terminal clamps, and protective boot. Staged actions show negative first when disconnecting, installation of the carrier/hold-down hardware, and positive first when reconnecting. The R polarity and manufacturer envelope of the 40B19R example (187 × 127 × 227 mm) are recorded; original 34B19R / cold-climate 46B24R variants must be checked on the actual car. Short cable stubs and local duct routing are illustrative. Wiper service adds twelve models: RH/LH frames, nominal 550/450 mm rubber elements and backing rails, both open hook arms, local adapter and highlighted release tab, arm nut and cap. A separate protective towel/glass context illustrates safe handling. The slider pivots, releases, slides out and reinstalls the example J-hook blade. Confirm actual attachment/length and hold the raised arm; geometry is a visual approximation rather than factory mounting data.
 
 Headlamp service adds eight models: H4 P43t 12 V 60/55 W (82 mm nominal length), hollow rubber boot, three-slot connector, indexed holder, hinged spring, and separate left EXZ10 housing, translucent lens and reflector assembly. The local geometry is photo/catalogue-based, not a factory drawing or an optical/wiring model. Stages show unplugging, removing the boot, releasing the spring, withdrawing/replacing the same-type bulb and reassembly. Verify actual lighting on the vehicle.
+
+Washer service adds 15 visual components: hollow reservoir, cap, grommet, front pump, five compact route segments, tee, inline connector, elbow, repeated double-jet nozzle, short replacement hose and routing clip. Four separate teaching contexts show illustrative fluid level, a soft brush, a local glass patch and spray marks. All four steps, including independent hose movement and cleaning, use original meshes. Actual capacity, routing, part dimensions, pressure and jet angle remain unmeasured; check spray on the vehicle, not the model.
 
 Оригинальные виды автомобиля и отдельная модель 5E-FE сохранены. Модели учебные: точные размеры деталей, местоположение и заводская трассировка не подтверждены (кроме явно указанных габаритов аналогов по каталогам); не использовать для изготовления, подбора или вместо руководства по ремонту. The original vehicle views and standalone engine remain unchanged. Catalogue envelope dimensions are recorded where available, but the geometry, target vehicle fitment, physical mounting locations and repair settings are not factory-verified.
 
@@ -191,5 +195,21 @@ Asset references and reproducible modeling script: [model/parts](model/parts/REA
 ![Boot removed](docs/parts-stage-headlamp-boot-off.png)
 ![Retainer pivoted and bulb withdrawn](docs/parts-stage-headlamp-extracted.png)
 ![Rear closed again](docs/parts-stage-headlamp-closed.png)
+
+### Омыватель / Windshield washer
+
+<img src="docs/parts/26-washer-reservoir.jpg" width="300" alt="Hollow reservoir, cap and front pump"> <img src="docs/parts/27-washer-pump-grommet.jpg" width="260" alt="Front pump and rubber grommet">
+
+<img src="docs/parts/28-washer-local-system.jpg" width="420" alt="Compact local layout of washer fluid system">
+
+<img src="docs/parts/29-washer-hose-coupler.jpg" width="300" alt="Open hose, joint and twin-jet nozzle"> <img src="docs/parts/30-washer-nozzle-brush.jpg" width="300" alt="Soft brush at nozzle">
+
+![Reservoir in viewer](docs/parts-stage-washer-reservoir.png)
+![Open filler cap](docs/parts-stage-washer-cap-open.png)
+![Local washer plumbing](docs/parts-stage-washer-system.png)
+![Detached hose](docs/parts-stage-washer-separate.png)
+![Hose seating](docs/parts-stage-washer-connected.png)
+![Soft brush cleaning](docs/parts-stage-washer-brush.png)
+![Illustrative spray check](docs/parts-stage-washer-spray.png)
 
 Проверка новых сцен / New scene test: start the production preview at port 4173 and run npm run test:parts. The test covers step transitions, separate part selection, staged action playback and slider, terminal order, repeatable duplicate hardware, offline PWA navigation and reload, original car Detail view, and responsive widths.
