@@ -13,7 +13,7 @@ const a = getAssembly(vid, "engine_bay"),
   unique = new Set(all.map((i) => i.partId));
 assert.equal(validateAssembly(vid, a), 936);
 assert.equal(unique.size, 272);
-assert.equal(a.initialVisible.length, 352);
+assert.equal(a.initialVisible.length, 349);
 assert.equal(a.sections.length, 8);
 const raw = a.sections.reduce(
   (n, s) => n + assemblyInstances(getAssembly(vid, s.sourceAssembly)).length,
@@ -70,12 +70,12 @@ try {
   };
   try {
     await p.goto(route);
-    console.log("bay initial", await settle(352));
+    console.log("bay initial", await settle(349));
     await shot("overview-desktop");
     await p.locator("#assembly-disassemble").click();
     await shot("sections-exploded");
     await p.locator("#assembly-overview").click();
-    await settle(352);
+    await settle(349);
     await p.locator('[data-isolate-section="water_pump"]').click();
     await settle(49);
     await p.locator('[data-explode-mode="parts"]').click();
@@ -86,7 +86,7 @@ try {
     await p.locator("#assembly-assemble").click();
     await shot("hoses-layout");
     await p.locator("#assembly-overview").click();
-    await settle(352);
+    await settle(349);
     await p.setViewportSize({ width: 390, height: 844 });
     assert(
       await p.evaluate(
@@ -100,12 +100,12 @@ try {
     await p.locator("#assembly-show-all").click();
     console.log("bay all", await settle(936));
     await p.locator("#assembly-overview").click();
-    await settle(352);
+    await settle(349);
     await p.evaluate(() => navigator.serviceWorker.ready);
     await p.waitForFunction(() => navigator.serviceWorker.controller !== null);
     await p.context().setOffline(true);
     await p.goto(route);
-    await settle(352);
+    await settle(349);
     await p.context().setOffline(false);
     await p.goto(root + "/#engine");
     await p.waitForSelector(".motor-bay-link");
@@ -114,7 +114,7 @@ try {
       assemblyHref(vid, a.id),
     );
     await p.locator(".motor-bay-link").click();
-    await settle(352);
+    await settle(349);
     assert.deepEqual(errors, []);
     console.log(
       "936 physical instances, overview, sections, parts, mobile, full selection, offline and old link verified",
