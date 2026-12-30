@@ -1,4 +1,6 @@
 import * as T from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { serviceParts } from "./service-scenes.js";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { raum } from "./raum.js";
 
@@ -74,12 +76,158 @@ export function viewer(host, id) {
   shadow.rotation.x = -Math.PI / 2;
   frame.add(shadow);
   const modes = ["Кузов", "Внутри", "Салон", "Мотор", "Деталь"];
-  let mode = 0;
+  let mode = 0,
+    stepSpec = null,
+    stageToken = 0,
+    dead = false,
+    single = "all";
+  const loader = new GLTFLoader(),
+    assetCache = new Map(),
+    stage = new T.Group();
+  stage.visible = false;
+  scene.add(stage);
+  const footer = host.parentNode.querySelector("footer");
+  const originalFooter = footer.innerHTML;
+  const disposeModel = (root) =>
+    root.traverse((o) => {
+      o.geometry?.dispose();
+      const mats = Array.isArray(o.material) ? o.material : [o.material];
+      mats.forEach((m) => {
+        m?.map?.dispose();
+        m?.dispose();
+      });
+    });
+  function asset(key) {
+    if (!assetCache.has(key)) {
+      const path =
+        import.meta.env.BASE_URL + "parts/raum-5efe/" + serviceParts[key].file;
+      const pending = loader
+        .loadAsync(path)
+        .then((gltf) => {
+          if (dead) {
+            disposeModel(gltf.scene);
+            return null;
+          }
+          return gltf.scene;
+        })
+        .catch((e) => {
+          assetCache.delete(key);
+          throw e;
+        });
+      assetCache.set(key, pending);
+    }
+    return assetCache.get(key);
+  }
+  function frameStage() {
+    const box = new T.Box3().setFromObject(stage);
+    if (box.isEmpty()) return;
+    const sphere = box.getBoundingSphere(new T.Sphere());
+    const fov = T.MathUtils.degToRad(camera.fov);
+    const fit = Math.min(fov, 2 * Math.atan(Math.tan(fov / 2) * camera.aspect));
+    const dist = (sphere.radius / Math.sin(fit / 2)) * 1.68;
+    controls.target.copy(sphere.center);
+    controls.minDistance = dist * 0.28;
+    controls.maxDistance = dist * 4;
+    camera.position
+      .fromArray(stepSpec.direction || [1, 1, 2])
+      .normalize()
+      .multiplyScalar(dist)
+      .add(sphere.center);
+    controls.maxPolarAngle = Math.PI;
+    camera.near = 0.00005;
+    camera.far = 60;
+    camera.updateProjectionMatrix();
+    controls.update();
+    draw();
+  }
+  async function populateStage(spec, chosen) {
+    const token = ++stageToken;
+    stage.clear();
+    host.dataset.stageState = "loading";
+    footer.textContent = "Загрузка 3D-деталей…";
+    draw();
+    const keys = chosen === "all" ? spec.ids : [chosen];
+    try {
+      const models = await Promise.all(keys.map(asset));
+      if (dead || token !== stageToken || mode !== 5) return;
+      for (let i = 0; i < keys.length; i++) {
+        const root = models[i];
+        if (!root) return;
+        const group = root.clone(true);
+        group.name = keys[i];
+        // Separate visual reference parts at their own scale. For the plug and washer,
+        // the common Y axis shows their relationship without inventing a mounting location.
+        if (keys.length > 1) {
+          const x = keys.includes("engine.oil.filter") ? -0.048 : 0;
+          if (keys[i] === "engine.oil.filter") {
+            group.position.set(0.033, 0, 0);
+            group.rotateX(Math.PI * 0.5);
+          } else {
+            group.position.set(
+              x,
+              keys[i] === "engine.oil.drain_washer" ? 0.039 : 0,
+              0,
+            );
+          }
+        }
+        stage.add(group);
+      }
+      host.dataset.stageState = "ready";
+      host.dataset.stageParts = keys.join(",");
+      footer.textContent =
+        chosen === "all"
+          ? "Вращайте и приближайте • отдельные детали"
+          : serviceParts[chosen].title;
+      frameStage();
+    } catch (err) {
+      if (dead || token !== stageToken || mode !== 5) return;
+      console.error(err);
+      host.dataset.stageState = "error";
+      footer.textContent =
+        "Не удалось загрузить 3D-детали. Выберите шаг повторно.";
+    }
+  }
   const draw = () => renderer.render(scene, camera);
   controls.addEventListener("change", draw);
   const tabs = host.parentNode.querySelector(".modes");
   function reset() {
     renderer.shadowMap.needsUpdate = true;
+    const visual = mode === 5;
+    stage.visible = visual;
+    host.parentElement.classList.toggle("service-stage", visual);
+    if (visual) {
+      host.parentElement.classList.remove("cabin", "engine");
+      shell.visible = frame.visible = false;
+      Object.values(parts).forEach((p) => (p.visible = false));
+      camera.fov = 32;
+      if (host.clientWidth && host.clientHeight)
+        camera.setViewOffset(
+          host.clientWidth,
+          host.clientHeight,
+          0,
+          Math.min(38, host.clientHeight * 0.09),
+          host.clientWidth,
+          host.clientHeight,
+        );
+      camera.updateProjectionMatrix();
+      scene.environmentIntensity = 0.95;
+      light.intensity = 2.64;
+      renderer.shadowMap.enabled = false;
+      Array.from(tabs.children).forEach((b) => (b.className = ""));
+      frameStage();
+      return;
+    }
+    ++stageToken;
+    stage.clear();
+    delete host.dataset.stageState;
+    delete host.dataset.stageParts;
+    footer.innerHTML = originalFooter;
+    renderer.shadowMap.enabled = true;
+    camera.near = 0.02;
+    const w = host.clientWidth,
+      h = host.clientHeight;
+    if (w && h) camera.setViewOffset(w, h, 0, 40, w, h);
+    camera.updateProjectionMatrix();
     const cabin = mode === 2;
     host.parentElement.classList.toggle("cabin", cabin);
     camera.fov = cabin ? 88 : 32;
@@ -166,11 +314,21 @@ export function viewer(host, id) {
       h = host.clientHeight;
     renderer.setSize(w, h);
     camera.aspect = w / h;
-    camera.setViewOffset(w, h, 0, 40, w, h);
+    if (w && h && mode !== 5) camera.setViewOffset(w, h, 0, 40, w, h);
     reset();
   });
   observer.observe(host);
-  return () => {
+  const dispose = () => {
+    dead = true;
+    ++stageToken;
+    stage.clear();
+    assetCache.forEach((p) =>
+      p
+        .then((root) => {
+          if (root) disposeModel(root);
+        })
+        .catch(() => {}),
+    );
     observer.disconnect();
     controls.dispose();
     scene.traverse((o) => {
@@ -183,4 +341,13 @@ export function viewer(host, id) {
     renderer.dispose();
     renderer.forceContextLoss();
   };
+  dispose.setStep = (spec, chosen = "all") => {
+    if (dead) return;
+    stepSpec = spec;
+    single = chosen;
+    mode = spec?.mode ?? 0;
+    reset();
+    if (mode === 5) populateStage(spec, single);
+  };
+  return dispose;
 }

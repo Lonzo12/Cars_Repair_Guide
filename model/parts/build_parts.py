@@ -6,8 +6,8 @@ import bpy, math, os, json
 from mathutils import Vector
 from pathlib import Path
 P=Path(__file__).resolve().parent
-M=P/'models'; R=P/'previews'
-M.mkdir(exist_ok=True); R.mkdir(exist_ok=True)
+M=P.parent.parent/'public'/'parts'/'raum-5efe'; R=P.parent.parent/'docs'/'parts'
+M.mkdir(parents=True,exist_ok=True); R.mkdir(parents=True,exist_ok=True)
 from math import sin,cos,pi,sqrt
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.context.scene.unit_settings.system='METRIC'
@@ -144,5 +144,5 @@ for o in list(bpy.data.objects):
 for rt in (filter_root,plug_root,washer_root):
  rt.location=(0,0,0);rt.hide_render=False
  for o in rt.children_recursive:o.hide_render=False
-bpy.ops.wm.save_as_mainfile(filepath=str(P/'oil-service-parts.blend'))
+# The script is the editable source; the original standalone bundle also includes a .blend.
 print('ASSET_BUILD_COMPLETE')

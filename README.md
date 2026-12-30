@@ -105,3 +105,19 @@ CHROMIUM_PATH=/usr/bin/chromium npm test
 Разместите содержимое каталога `dist/` в корне HTTPS-сайта. Для установки и автономного режима используйте сборку, а не сервер разработки.
 
 Serve the contents of `dist/` at the root of an HTTPS site. Use the production build for installation and offline support.
+
+## Поэтапные 3D-детали / Step-specific 3D parts
+
+Первая партия для «Замена моторного масла»: отдельные GLB масляного фильтра, сливной пробки и уплотнительной шайбы. При переходе к шагам слива, установки и проверки автоматически открывается соответствующая разнесённая сцена; можно выбрать любую деталь отдельно в панели «3D». Прежние виды автомобиля и отдельная модель 5E-FE сохранены. На подготовительных этапах пока используется общий вид, а на этапах доступа и заливки — обзор двигателя; точное положение пробки, поддона, крышки и щупа требует сверки и доработки. Модели основаны на номинальных размерах аналогов, не заводских CAD. Не используйте изображения для подбора или затяжки деталей без проверки официального руководства и номера кузова.
+
+The first oil-service batch includes separate spin-on filter, drain plug and washer GLBs. The drain, installation and inspection steps switch to their corresponding part scenes; users can isolate any part. The previous vehicle views and standalone 5E-FE engine are retained. Preparation and access/fill steps currently use contextual views pending physical references. These are illustrative catalogue equivalents, not factory CAD or verified mounting geometry.
+
+![Oil-service parts](docs/parts/01-overview.png)
+![Filter mounting face](docs/parts/02-filter-base.png)
+
+Asset references and reproducible modeling script: [model/parts](model/parts/README.md); stable IDs and scene descriptions: [service-scenes.js](service-scenes.js).
+
+![Drain plug and washer in mobile step viewer](docs/parts-stage-drain.png)
+![Individual filter in mobile step viewer](docs/parts-stage-filter.png)
+
+Проверка новых сцен / New scene test: start the production preview at port 4173 and run npm run test:parts. The test covers step transitions, separate part selection, offline PWA reload, original car Detail view, and responsive widths.

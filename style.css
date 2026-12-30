@@ -910,3 +910,44 @@ button:disabled {
     inset: 0 0 13%;
   }
 }
+
+#step-visual {
+  margin-top: 16px;
+  padding: 14px;
+  border: 1px solid var(--edge);
+  border-radius: 16px;
+}
+#step-visual[hidden] {
+  display: none;
+}
+#step-visual h3 {
+  margin: 0 0 8px;
+}
+#step-visual p {
+  margin: 0 0 12px;
+}
+#step-visual .stage-open {
+  width: 100%;
+  margin-bottom: 8px;
+}
+.stage-parts {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.stage-parts button {
+  flex: 1 1 auto;
+  font-size: 12px;
+  padding: 0 10px;
+}
+.stage-parts button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+.service-stage footer {
+  padding-inline: 10px;
+}
+.service-stage .modes {
+  bottom: 47px;
+}

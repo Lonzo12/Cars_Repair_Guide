@@ -24,6 +24,7 @@ import {
   ChevronDown,
 } from "lucide";
 import { guides } from "./guides";
+import { getStepScene, serviceParts } from "./service-scenes.js";
 const $ = (q) => document.querySelector(q);
 const icon = (i) =>
   createElement(i, { width: 21, height: 21, "stroke-width": 1.85 }).outerHTML;
@@ -138,8 +139,67 @@ async function repair(g) {
   const [id, title, , , , tools, steps] = g;
   main.innerHTML = `<a class="back" href="#${from}">${icon(ArrowLeft)} Toyota Raum · 2000 · 5E</a><div class="title"><h2>${title}</h2>${bookmark(id)}</div>${meta(g)}
 <div class="repair"><section class="viewer"><div class="scene"></div><div class="controls">${["Приблизить", "Отдалить", "Сбросить вид"].map((n, i) => `<button aria-label="${n}">${icon([Plus, Minus, RotateCcw][i])}</button>`).join("")}</div><strong>${icon(Box)} 3D-СХЕМА</strong><div class="modes tabs"></div><footer>Вращайте пальцем · Выберите «Деталь» для крупного плана<br>Расположение деталей условное</footer></section>
-<section class="instructions"><details open><summary>Что понадобится ${icon(ChevronDown)}</summary><p>${tools}.</p>Перед началом сверьте комплектацию и параметры с заводским руководством.</details><div id="step"></div></section></div>`;
+<section class="instructions"><details open><summary>Что понадобится ${icon(ChevronDown)}</summary><p>${tools}.</p>Перед началом сверьте комплектацию и параметры с заводским руководством.</details><div id="step"></div><div id="step-visual" hidden></div></section></div>`;
   let n = Math.min(Number(localStorage[id]) || 0, steps.length);
+  let stepViewer;
+  function syncVisual() {
+    const spec = getStepScene(id, n);
+    const panel = $("#step-visual");
+    if (!panel) return;
+    panel.hidden = !spec;
+    if (!spec) {
+      if (id === "oil") stepViewer?.setStep(null);
+      return;
+    }
+    panel.innerHTML =
+      "<h3>3D: " +
+      spec.title +
+      "</h3><p>" +
+      spec.info +
+      "</p>" +
+      '<button class="stage-open active" type="button">Показать этот шаг в 3D</button>' +
+      (spec.ids
+        ? '<div class="stage-parts">' +
+          ["all", ...spec.ids]
+            .map(
+              (key) =>
+                '<button type="button" data-part="' +
+                key +
+                '" aria-pressed="' +
+                (key === "all") +
+                '">' +
+                (key === "all" ? "Все детали" : serviceParts[key].title) +
+                "</button>",
+            )
+            .join("") +
+          "</div><small>Габариты по каталогам аналогов; точная форма и совместимость требуют сверки.</small>"
+        : "");
+    panel.querySelector(".stage-open").onclick = () => {
+      stepViewer?.setStep(spec);
+      panel
+        .querySelectorAll("[data-part]")
+        .forEach((b) =>
+          b.setAttribute("aria-pressed", b.dataset.part === "all"),
+        );
+      if (innerWidth < 760)
+        $(".viewer")?.scrollIntoView({ block: "center", behavior: "smooth" });
+    };
+    panel.querySelectorAll("[data-part]").forEach(
+      (btn) =>
+        (btn.onclick = () => {
+          stepViewer?.setStep(spec, btn.dataset.part);
+          panel
+            .querySelectorAll("[data-part]")
+            .forEach((b) => b.setAttribute("aria-pressed", b === btn));
+          if (innerWidth < 760)
+            $(".viewer")?.scrollIntoView({
+              block: "center",
+              behavior: "smooth",
+            });
+        }),
+    );
+    stepViewer?.setStep(spec);
+  }
   function show() {
     localStorage[id] = n;
     const done = n === steps.length;
@@ -153,12 +213,16 @@ async function repair(g) {
       n = done ? 0 : n + 1;
       show();
     };
+    syncVisual();
   }
   show();
   const scene = $(".scene");
   try {
     const { viewer } = await import("./viewer");
-    if (scene.isConnected) dispose = viewer(scene, id);
+    if (scene.isConnected) {
+      dispose = stepViewer = viewer(scene, id);
+      syncVisual();
+    }
   } catch (err) {
     console.error(err);
     scene.textContent = "Для просмотра 3D включите WebGL.";
