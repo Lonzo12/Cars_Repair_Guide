@@ -25,6 +25,86 @@ export function partViewer(host, url, options = {}) {
   // instances of the same fastener are selected or hidden repeatedly.
   const assemblyRoots = new Map();
   const assemblyBounds = new Map();
+  // Logical physical instances keep their own transform, visibility and ID.
+  // Repeated static opaque meshes may share GPU draw calls through instancing.
+  // Transparent, skinned, animated/morph or negatively scaled meshes retain
+  // the original clone path; selection and framing remain identical.
+  const batches = new Map();
+  const repeatCounts = new Map();
+  if (progressive)
+    for (const i of options.instances)
+      repeatCounts.set(i.url, (repeatCounts.get(i.url) || 0) + 1);
+  let batchesDirty = false;
+  const matrix = new T.Matrix4();
+  function batchFor(url, root) {
+    if (batches.has(url)) return batches.get(url);
+    const capacity = repeatCounts.get(url) || 0;
+    if (capacity < 3) return null;
+    const meshes = [];
+    let compatible = root.scale.x * root.scale.y * root.scale.z > 0;
+    root.updateMatrixWorld(true);
+    const inverse = root.matrixWorld.clone().invert();
+    root.traverse((o) => {
+      if (!o.visible) compatible = false;
+      if (!o.isMesh) return;
+      const local = new T.Matrix4().multiplyMatrices(inverse, o.matrixWorld);
+      const materials = Array.isArray(o.material) ? o.material : [o.material];
+      if (
+        o.isSkinnedMesh ||
+        o.isInstancedMesh ||
+        o.morphTargetInfluences?.length ||
+        local.determinant() <= 0 ||
+        materials.some((m) => !m || m.transparent || m.transmission > 0)
+      )
+        compatible = false;
+      meshes.push({ object: o, local });
+    });
+    if (!compatible || !meshes.length) {
+      batches.set(url, null);
+      return null;
+    }
+    const gpu = meshes.map(({ object, local }) => {
+      const mesh = new T.InstancedMesh(
+        object.geometry,
+        object.material,
+        capacity,
+      );
+      mesh.name = "batch:" + object.name;
+      mesh.count = 0;
+      mesh.frustumCulled = false; // dynamic transforms and count
+      mesh.instanceMatrix.setUsage(T.DynamicDrawUsage);
+      model.add(mesh);
+      return { mesh, local };
+    });
+    const entry = { gpu, nodes: [] };
+    batches.set(url, entry);
+    return entry;
+  }
+  function syncBatches() {
+    if (!batchesDirty) return;
+    batchesDirty = false;
+    let batchedVisible = 0,
+      avoided = 0;
+    for (const batch of batches.values()) {
+      if (!batch) continue;
+      const visible = batch.nodes.filter((n) => n.visible);
+      batchedVisible += visible.length;
+      avoided += Math.max(0, visible.length - 1) * batch.gpu.length;
+      for (let j = 0; j < visible.length; j++) {
+        const n = visible[j];
+        n.updateMatrix();
+        for (const { mesh, local } of batch.gpu)
+          mesh.setMatrixAt(j, matrix.multiplyMatrices(n.matrix, local));
+      }
+      for (const { mesh } of batch.gpu) {
+        mesh.count = visible.length;
+        mesh.visible = visible.length > 0;
+        mesh.instanceMatrix.needsUpdate = true;
+      }
+    }
+    host.dataset.batchedVisible = String(batchedVisible);
+    host.dataset.avoidedMeshDraws = String(avoided);
+  }
   let selectionVersion = 0;
   const explodeVector = (inst) =>
     explodeMode === "sections" && inst.sectionExplode
@@ -86,7 +166,12 @@ export function partViewer(host, url, options = {}) {
     if (scheduledFrame) return;
     scheduledFrame = requestAnimationFrame(() => {
       scheduledFrame = 0;
-      if (!dead) renderer?.render(scene, camera);
+      if (!dead && renderer) {
+        syncBatches();
+        renderer.render(scene, camera);
+        host.dataset.renderCalls = String(renderer.info.render.calls);
+        host.dataset.renderTriangles = String(renderer.info.render.triangles);
+      }
     });
   };
   function fit(preserve = false) {
@@ -294,6 +379,7 @@ export function partViewer(host, url, options = {}) {
             node.visible = requested.has(id);
             if (node.visible) visible++;
           }
+          batchesDirty = true;
           host.dataset.visibleInstances = String(visible);
           host.dataset.loadedInstances = String(assemblyNodes.size);
           host.dataset.selectionState = state;
@@ -330,9 +416,14 @@ export function partViewer(host, url, options = {}) {
               continue;
             }
             const { root, bounds } = result.value;
+            const renderBatch = batchFor(batch[k], root);
             for (const inst of insts) {
               if (assemblyNodes.has(inst.id)) continue;
-              const node = root.clone(true);
+              const node = renderBatch ? new T.Group() : root.clone(true);
+              if (renderBatch) {
+                node.scale.copy(root.scale);
+                renderBatch.nodes.push(node);
+              }
               node.name = inst.id;
               node.position
                 .fromArray(inst.position)
@@ -435,10 +526,23 @@ export function partViewer(host, url, options = {}) {
     observer?.disconnect();
     controls?.dispose();
     for (const b of buttons) b.onclick = null;
+    // Instance buffers are owned by the InstancedMesh, while source geometry
+    // and materials are owned by the decoded roots.
+    for (const batch of batches.values()) {
+      if (!batch) continue;
+      for (const { mesh } of batch.gpu) {
+        mesh.removeFromParent();
+        mesh.dispose();
+      }
+    }
+    batches.clear();
     for (const root of loadedRoots) releaseModel(root);
     loadedRoots.clear();
     assemblyRoots.clear();
     assemblyBounds.clear();
+    assemblyNodes.clear();
+    model?.clear();
+    scene.clear();
     texture.dispose();
     renderer?.dispose();
     renderer?.forceContextLoss();
@@ -474,6 +578,7 @@ export function partViewer(host, url, options = {}) {
         .addScaledVector(new T.Vector3(...explodeVector(inst)), explode);
     host.dataset.explode = String(explode);
     host.dataset.explodeMode = explodeMode;
+    batchesDirty = true;
     reframe();
   };
   dispose.setVisible = (visibleIds) => {
