@@ -254,7 +254,10 @@ bolt('butterfly-screw',1.25,7,2.5,1.8,.45)
 # Curved cable drum with genuine groove and spring ear, shaft-axis Z.
 cam=lathe('throttle.cable_cam.open_grooved_drum',[(4,-3),(20,-3),(24,0),(24,2),(20,3),(20,6),(23,7),(23,10),(4,10)],steel,n=100)
 ear=block('throttle.cable_cam.spring_stop_ear',(20,0,3),(17,8,4),steel,1.5);cut(ear,cylinder('_cable_anchor_hole',2.3,10,(23,0,3),steel,verts=48))
-save('throttle-cam',[cam,ear])
+# A separate approximate accelerator anchor, opposite the existing A/T cable ear.
+# Exact dual-cable cam construction is not established.
+second=block('throttle.cable_cam.illustrative_second_cable_ear',(-23,0,3),(13,8,4),steel,1.5);cut(second,cylinder('_second_cable_anchor_hole',2.5,10,(-27,0,3),steel,verts=48))
+save('throttle-cam',[cam,ear,second])
 pts=[(12*cos(j*math.tau*6/260),12*sin(j*math.tau*6/260),j*13/260) for j in range(261)]
 pts=[(23,0,-1)]+pts+[(24,0,15)]
 save('throttle-return-spring',[path('throttle.return_spring.open_torsion_helix',pts,1.05,steel)])

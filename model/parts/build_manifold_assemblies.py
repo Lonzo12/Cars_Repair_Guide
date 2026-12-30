@@ -66,6 +66,7 @@ for name,category,ru,en,oem,source,detail in rows:
  if oem is None:variant+='; точный отдельный номер не подтверждён'
  sources=[source]+([M,PHOTO,PHOTO2] if source==X else [T,PHOTO])
  v=dict(id=pid(name),nameRu=ru,nameEn=en,asset='public/parts/raum-5efe/manifold-'+name+'.glb',variant=variant,oemReference=oem,dimensionsMm=None,origin='local visual datum; glTF Y-up, metres',sources=sources,geometryCertainty='Original educational geometry based on EPC and EXZ10 visual reference. Port alignment based on the project head model, dimensions/routing, internals, fastener sizes, electrical details and material estimates, not factory CAD or a repair, flow, fuel pressure or electrical specification.')
+ if name=='throttle-cam':v['geometryCertainty']+=' The separate secondary cable anchor is an unmeasured illustrative addition.'
  if name=='butterfly-plate':v['minimumTriangles']=130
  new.append(v)
 assert all((P.parent.parent/v['asset']).is_file() for v in new)

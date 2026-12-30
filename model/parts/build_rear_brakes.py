@@ -114,6 +114,8 @@ for side,sg in [('rh',1),('lh',-1)]:
  for y in (-79,79):cut(plate,cyl('_shoe_hold_down_pin_bore',2.9,18,(0,y,0),hard,'X',48))
  for y,z,ry,rz in [(sg*62,54,15,8),(-sg*72,-45,13,8)]:
   cut(plate,block('_adjust_inspection_opening',(0,y,z),(14,ry,rz),hard,2))
+ # Approximate separate parking cable entry below the backing mount; not a measured OEM hole.
+ cut(plate,cyl('_parking_cable_entry_bore',4.5,18,(0,-sg*44,-65),hard,'X',48))
  # Central upper support, lower shoe anchor and pressed guide pads; welded
  # / pressed integral features within one backing plate asset.
  anchor=rounded_prism('rear_brake.'+side+'.integral_lower_shoe_anchor',[(-30,-80),(-18,-91),(18,-91),(30,-80),(20,-70),(-20,-70)],1,8,paint)

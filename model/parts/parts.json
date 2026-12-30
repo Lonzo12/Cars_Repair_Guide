@@ -6049,7 +6049,7 @@
         "https://toyotaepc.com/toyota/raum/JP/fuel-injection-system?model_dir=146110",
         "https://autoparts.beforward.jp/detail/Engine---Components/Engines/PA01605806/"
       ],
-      "geometryCertainty": "Original educational geometry based on EPC and EXZ10 visual reference. Port alignment based on the project head model, dimensions/routing, internals, fastener sizes, electrical details and material estimates, not factory CAD or a repair, flow, fuel pressure or electrical specification."
+      "geometryCertainty": "Original educational geometry based on EPC and EXZ10 visual reference. Port alignment based on the project head model, dimensions/routing, internals, fastener sizes, electrical details and material estimates, not factory CAD or a repair, flow, fuel pressure or electrical specification. The separate secondary cable anchor is an unmeasured illustrative addition."
     },
     {
       "id": "engine.air.manifold_throttle_return_spring",
@@ -24306,7 +24306,7 @@
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=121",
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=133"
       ],
-      "geometryCertainty": "Оригинальная учебная реконструкция барабанного тормоза Toyota Raum 2000 EXZ10 2WD по EPC 4706 и схеме устройства 2WD. Номинальный внутренний диаметр ранее созданного барабана 200 мм, цилиндр ориентирован на каталог аналогов около 17,46–17,5 мм. Форма, размеры всех прочих компонентов, положение, число витков, регулировка, посадки и внутренние каналы оценочные. Не заводская CAD, не расчёт усилий, гидравлики или инструкция по тормозам. Условная площадка давления и трасса кабеля согласованы с визуальными трубками; заводской монтаж и размеры не подтверждены."
+      "geometryCertainty": "Оригинальная учебная реконструкция барабанного тормоза Toyota Raum 2000 EXZ10 2WD по EPC 4706 и схеме устройства 2WD. Номинальный внутренний диаметр ранее созданного барабана 200 мм, цилиндр ориентирован на каталог аналогов около 17,46–17,5 мм. Форма, размеры всех прочих компонентов, положение, число витков, регулировка, посадки и внутренние каналы оценочные. Не заводская CAD, не расчёт усилий, гидравлики или инструкция по тормозам. Условная площадка давления и трасса кабеля согласованы с визуальными трубками; заводской монтаж и размеры не подтверждены. Отверстие входа стояночного троса добавлено в условной позиции по согласованию с учебным рычагом; не измерено."
     },
     {
       "id": "engine.brakes.rear_drum_backing_rh",
@@ -24333,7 +24333,7 @@
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=121",
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=133"
       ],
-      "geometryCertainty": "Оригинальная учебная реконструкция барабанного тормоза Toyota Raum 2000 EXZ10 2WD по EPC 4706 и схеме устройства 2WD. Номинальный внутренний диаметр ранее созданного барабана 200 мм, цилиндр ориентирован на каталог аналогов около 17,46–17,5 мм. Форма, размеры всех прочих компонентов, положение, число витков, регулировка, посадки и внутренние каналы оценочные. Не заводская CAD, не расчёт усилий, гидравлики или инструкция по тормозам. Условная площадка давления и трасса кабеля согласованы с визуальными трубками; заводской монтаж и размеры не подтверждены."
+      "geometryCertainty": "Оригинальная учебная реконструкция барабанного тормоза Toyota Raum 2000 EXZ10 2WD по EPC 4706 и схеме устройства 2WD. Номинальный внутренний диаметр ранее созданного барабана 200 мм, цилиндр ориентирован на каталог аналогов около 17,46–17,5 мм. Форма, размеры всех прочих компонентов, положение, число витков, регулировка, посадки и внутренние каналы оценочные. Не заводская CAD, не расчёт усилий, гидравлики или инструкция по тормозам. Условная площадка давления и трасса кабеля согласованы с визуальными трубками; заводской монтаж и размеры не подтверждены. Отверстие входа стояночного троса добавлено в условной позиции по согласованию с учебным рычагом; не измерено."
     },
     {
       "id": "engine.brakes.rear_drum_inspection_plug",
@@ -28225,6 +28225,424 @@
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=132"
       ],
       "geometryCertainty": "Оригинальная учебная реконструкция педальных узлов праворульной Toyota Raum EXZ10 2000 2WD АКПП по EPC и иллюстрациям руководства. Размеры, положение кузовных креплений, профили, положения пружин и резьб, зазоры оценочные; внутренние механизмы не измерены. Не заводская CAD, не спецификация ремонта и не расчёт прочности или работоспособности.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_parking_one_sheath",
+      "nameRu": "Оболочка троса стояночного тормоза №1",
+      "nameEn": "Parking brake cable No.1 sheath with ferrules",
+      "asset": "public/parts/raum-5efe/control-parking-one-sheath.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "46410-46010 (состав)",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_parking_one_core",
+      "nameRu": "Стальной сердечник троса стояночного тормоза №1",
+      "nameEn": "Parking brake cable No.1 inner wire with terminals",
+      "asset": "public/parts/raum-5efe/control-parking-one-core.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "46410-46010 (состав)",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_parking_two_sheath",
+      "nameRu": "Оболочка троса стояночного тормоза №2",
+      "nameEn": "Parking brake cable No.2 sheath with ferrules",
+      "asset": "public/parts/raum-5efe/control-parking-two-sheath.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "46420-46010 (состав)",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_parking_two_core",
+      "nameRu": "Стальной сердечник троса стояночного тормоза №2",
+      "nameEn": "Parking brake cable No.2 inner wire with terminals",
+      "asset": "public/parts/raum-5efe/control-parking-two-core.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "46420-46010 (состав)",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_parking_three_sheath",
+      "nameRu": "Оболочка троса стояночного тормоза №3",
+      "nameEn": "Parking brake cable No.3 sheath with ferrules",
+      "asset": "public/parts/raum-5efe/control-parking-three-sheath.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "46430-46010 (состав)",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_parking_three_core",
+      "nameRu": "Стальной сердечник троса стояночного тормоза №3",
+      "nameEn": "Parking brake cable No.3 inner wire with terminals",
+      "asset": "public/parts/raum-5efe/control-parking-three-core.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "46430-46010 (состав)",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_accelerator_sheath",
+      "nameRu": "Оболочка троса акселератора",
+      "nameEn": "Accelerator control cable sheath with ferrules",
+      "asset": "public/parts/raum-5efe/control-accelerator-sheath.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "78180-46010 (состав)",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_accelerator_core",
+      "nameRu": "Стальной сердечник троса акселератора",
+      "nameEn": "Accelerator control cable inner wire with terminals",
+      "asset": "public/parts/raum-5efe/control-accelerator-core.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "78180-46010 (состав)",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_parking_intermediate_lever",
+      "nameRu": "Промежуточный рычаг стояночного тормоза",
+      "nameEn": "Parking brake intermediate lever",
+      "asset": "public/parts/raum-5efe/control-parking-intermediate-lever.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "46320-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_parking_equalizer",
+      "nameRu": "Уравнитель тросов стояночного тормоза",
+      "nameEn": "Parking brake equalizer",
+      "asset": "public/parts/raum-5efe/control-parking-equalizer.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "46304-17020",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_parking_support",
+      "nameRu": "Кронштейн опоры тросов стояночного тормоза",
+      "nameEn": "Parking brake cable support bracket",
+      "asset": "public/parts/raum-5efe/control-parking-support.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "46451-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_parking_clip_one",
+      "nameRu": "Хомут крепления троса №1",
+      "nameEn": "Parking brake cable clamp no.1",
+      "asset": "public/parts/raum-5efe/control-parking-clip-one.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "90949-01799",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_parking_clip_two",
+      "nameRu": "Хомут крепления троса №2",
+      "nameEn": "Parking brake cable clamp no.2",
+      "asset": "public/parts/raum-5efe/control-parking-clip-two.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "90949-01585",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_parking_polymer_clip",
+      "nameRu": "Обойма троса стояночного тормоза",
+      "nameEn": "Parking brake cable retainer",
+      "asset": "public/parts/raum-5efe/control-parking-polymer-clip.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "90461-10641",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_parking_heat_sleeve",
+      "nameRu": "Теплозащитная оболочка троса стояночного тормоза",
+      "nameEn": "Parking brake cable heat insulator",
+      "asset": "public/parts/raum-5efe/control-parking-heat-sleeve.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "46439-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_parking_swivel_nut",
+      "nameRu": "Регулировочная гайка соединительного шарнира",
+      "nameEn": "Parking brake linkage swivel nut",
+      "asset": "public/parts/raum-5efe/control-parking-swivel-nut.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "90179-08061",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_parking_clip_bolt",
+      "nameRu": "Болт крепления хомута троса",
+      "nameEn": "Parking cable bracket bolt",
+      "asset": "public/parts/raum-5efe/control-parking-clip-bolt.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "91651-40614",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_parking_eye_spacer",
+      "nameRu": "Дистанционная шайба рычага троса",
+      "nameEn": "Parking brake linkage spacer",
+      "asset": "public/parts/raum-5efe/control-parking-eye-spacer.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "90560-08026",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_parking_pin",
+      "nameRu": "Условный соединительный палец рычага",
+      "nameEn": "Parking brake linkage pin (illustrative)",
+      "asset": "public/parts/raum-5efe/control-parking-pin.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_parking_clevis_clip",
+      "nameRu": "Пружинный зажим малого диаметра",
+      "nameEn": "Parking brake retaining clip",
+      "asset": "public/parts/raum-5efe/control-parking-clevis-clip.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "90468-06063",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_parking_e_ring",
+      "nameRu": "Разрезное стопорное кольцо соединения",
+      "nameEn": "Parking brake retaining ring",
+      "asset": "public/parts/raum-5efe/control-parking-e-ring.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "90468-08001",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.controls.cable_accelerator_clamp",
+      "nameRu": "Хомут троса акселератора",
+      "nameEn": "Accelerator control cable clamp",
+      "asset": "public/parts/raum-5efe/control-accelerator-clamp.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD АКПП; учебная реконструкция",
+      "oemReference": "78183-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres; X lateral, Y up, Z forward or native hardware frame",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
       "minimumTriangles": 48
     }
   ],

@@ -55,6 +55,7 @@ p=P/'parts.json';m=json.loads(p.read_text());new=[]
 for n,ru,en,ref in rows:
  asset='public/parts/raum-5efe/rear-brake-'+n+'.glb';assert (P.parent.parent/asset).is_file()
  d=dict(id=pid(n),nameRu=ru,nameEn=en,asset=asset,variant='Toyota Raum EXZ10 2000 2WD; визуальная реконструкция',oemReference=ref,dimensionsMm=None,origin='glTF metres Y up; X outward, local rear wheel-end datum or local hardware',sources=src,geometryCertainty=note)
+ if n in ('backing-lh','backing-rh'):d['geometryCertainty']+=' Отверстие входа стояночного троса добавлено в условной позиции по согласованию с учебным рычагом; не измерено.'
  if n in ('lever-clip','fixing-spring','adjust-lever-spring','cylinder-spring','hold-spring'):d['minimumTriangles']=48
  new.append(d)
 ids={q['id'] for q in new};m['parts']=[q for q in m['parts'] if q['id'] not in ids]+new;p.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')

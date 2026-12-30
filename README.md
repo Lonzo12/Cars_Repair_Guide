@@ -555,3 +555,14 @@ The first integrated 5E-FE core combines the shortblock, cylinder head, timing d
 
 <img src="docs/pedals-pedal_controls-overview.png" width="520" alt="Три педальных механизма на праворульной компоновке"> <img src="docs/pedals-brake_pedal-exploded.png" width="520" alt="Разборка рабочего тормоза">
 <img src="docs/pedals-parking-ratchet.png" width="520" alt="Отдельный храповой механизм стояночного тормоза"> <img src="docs/pedals-brake-sensors.png" width="520" alt="Выключатели и датчик хода">
+
+### Тросы стояночного тормоза и акселератора EXZ10
+
+22 новые физические модели: три троса стояночного тормоза и трос акселератора, каждый с отдельно обозримой полой оболочкой, концевыми муфтами и стальной жилой с наконечниками; промежуточный рычаг, уравнитель, опорный кронштейн, три формы хомутов, крепёж, кольца и теплозащитная оболочка. В сборке `parking_brake_cables` — 33 экземпляра, 20 типов, 30 в обзоре; `accelerator_cable` — 4/4/3, отдельный увеличенный вид `parking_brake_cable_linkage` — 12/10/12. Увеличенная сборка использует те же модели и не добавляет повторные экземпляры в общей машине. Отделение жилы от оболочки показано для обучения, реальные тросы поставляются узлами.
+
+Источники: [EPC стояночного тормоза EXZ10](https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10), [акселератор](https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705), руководство, стр. 125. Длины, конкретная сторона тросов №2/№3, маршруты, кронштейны, количество креплений, соединительные механизмы и положения входных отверстий оценочные. Оболочки и жилы построены по общей кривой, проверены их просвет и отсутствие пересечения друг с другом и с ранее видимыми сетками, включая бак, балку и педальные узлы. Добавлены оценочные монтажные входы тросов в оба тормозных щита и второй поводок троса на секторе дроссельной заслонки; точная разводка заводского двойного тросового привода не подтверждена. Это не инструкция по прокладке, регулировке или ремонту тросов.
+
+Общий каталог: 1 602 физических модели (+15 контекстных), 3 846 экземпляров, 1 484 типа, 1 390 в обзоре, 73 раздела и 74 общие ссылки. Генераторы: `cable_routes.py`, `build_control_cables.py`, `build_control_cable_assemblies.py`. Проверки: `npm run test:control-cables`, `npm run test:vehicle-systems`, `blender -b --python model/parts/validate_control_cable_geometry.py`, `validate_control_cable_layout.py` (геометрия, не работоспособность).
+
+<img src="docs/control-cables-parking_brake_cables-overview.png" width="520" alt="Три отдельные тросовые трассы стояночного тормоза"> <img src="docs/control-cables-accelerator_cable-exploded.png" width="520" alt="Отдельные оболочка и сердечник троса газа">
+<img src="docs/control-cables-parking_brake_cable_linkage-overview.png" width="520" alt="Уравнитель и промежуточный рычаг крупно"> <img src="docs/control-cables-parking_brake_cable_linkage-exploded.png" width="520" alt="Детализация крепежа и соединений уравнителя">

@@ -100504,6 +100504,1093 @@
         "accelerator/support-bolt-1",
         "accelerator/support-bolt-2"
       ]
+    },
+    {
+      "id": "parking_brake_cables",
+      "title": "Тросы стояночного тормоза Toyota Raum EXZ10",
+      "subtitle": "Тросы №1, №2, №3 · уравнитель · кронштейн · крепления",
+      "group": "controls",
+      "description": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "direction": [
+        1.25,
+        0.75,
+        1.45
+      ],
+      "groups": [
+        {
+          "id": "primary",
+          "title": "Трос №1 от ножной педали",
+          "instances": [
+            {
+              "id": "parking-one-sheath",
+              "partId": "engine.controls.cable_parking_one_sheath",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.075,
+                0.0
+              ]
+            },
+            {
+              "id": "parking-one-core",
+              "partId": "engine.controls.cable_parking_one_core",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.14,
+                0.0
+              ]
+            },
+            {
+              "id": "parking-one-clamp-1",
+              "partId": "engine.controls.cable_parking_clip_one",
+              "position": [
+                0.32,
+                0.07,
+                -0.96
+              ],
+              "rotation": [
+                -1.900743419,
+                0,
+                -0.051792516
+              ],
+              "explode": [
+                0.07,
+                0.12,
+                0.0
+              ]
+            },
+            {
+              "id": "parking-one-clamp-bolt-1",
+              "partId": "engine.controls.cable_parking_clip_bolt",
+              "position": [
+                0.320098362,
+                0.080832559,
+                -0.965715418
+              ],
+              "rotation": [
+                -1.900743419,
+                0,
+                -0.051792516
+              ],
+              "explode": [
+                0.08,
+                0.14,
+                0.025
+              ]
+            },
+            {
+              "id": "parking-one-clamp-2",
+              "partId": "engine.controls.cable_parking_polymer_clip",
+              "position": [
+                0.31,
+                0.025,
+                -1.43
+              ],
+              "rotation": [
+                -1.593519688,
+                0,
+                0.09063661
+              ],
+              "explode": [
+                0.07,
+                0.12,
+                0.0
+              ]
+            },
+            {
+              "id": "parking-one-clamp-bolt-2",
+              "partId": "engine.controls.cable_parking_clip_bolt",
+              "position": [
+                0.309778244,
+                0.035641799,
+                -1.432682433
+              ],
+              "rotation": [
+                -1.593519688,
+                0,
+                0.09063661
+              ],
+              "explode": [
+                0.08,
+                0.14,
+                0.025
+              ]
+            },
+            {
+              "id": "parking-one-clamp-3",
+              "partId": "engine.controls.cable_parking_clip_two",
+              "position": [
+                0.245,
+                0.028,
+                -1.75
+              ],
+              "rotation": [
+                -1.481560264,
+                0,
+                0.351699059
+              ],
+              "explode": [
+                0.07,
+                0.12,
+                0.0
+              ]
+            },
+            {
+              "id": "parking-one-clamp-bolt-3",
+              "partId": "engine.controls.cable_parking_clip_bolt",
+              "position": [
+                0.244293789,
+                0.042713417,
+                -1.750615741
+              ],
+              "rotation": [
+                -1.481560264,
+                0,
+                0.351699059
+              ],
+              "explode": [
+                0.08,
+                0.14,
+                0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rear-left",
+          "title": "Задний трос №2",
+          "instances": [
+            {
+              "id": "parking-two-sheath",
+              "partId": "engine.controls.cable_parking_two_sheath",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.075,
+                0.0
+              ]
+            },
+            {
+              "id": "parking-two-core",
+              "partId": "engine.controls.cable_parking_two_core",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.14,
+                0.0
+              ]
+            },
+            {
+              "id": "parking-two-clamp-1",
+              "partId": "engine.controls.cable_parking_clip_one",
+              "position": [
+                -0.135,
+                0.105,
+                -2.06
+              ],
+              "rotation": [
+                -1.428899272,
+                0,
+                1.314657448
+              ],
+              "explode": [
+                0.07,
+                0.12,
+                0.0
+              ]
+            },
+            {
+              "id": "parking-two-clamp-bolt-1",
+              "partId": "engine.controls.cable_parking_clip_bolt",
+              "position": [
+                -0.136838013,
+                0.117046463,
+                -2.058765324
+              ],
+              "rotation": [
+                -1.428899272,
+                0,
+                1.314657448
+              ],
+              "explode": [
+                0.08,
+                0.14,
+                0.025
+              ]
+            },
+            {
+              "id": "parking-two-clamp-2",
+              "partId": "engine.controls.cable_parking_polymer_clip",
+              "position": [
+                -0.615,
+                0.145,
+                -2.28
+              ],
+              "rotation": [
+                -1.405647649,
+                0,
+                0.50130381
+              ],
+              "explode": [
+                0.07,
+                0.12,
+                0.0
+              ]
+            },
+            {
+              "id": "parking-two-clamp-bolt-2",
+              "partId": "engine.controls.cable_parking_clip_bolt",
+              "position": [
+                -0.616177395,
+                0.155907633,
+                -2.280360242
+              ],
+              "rotation": [
+                -1.405647649,
+                0,
+                0.50130381
+              ],
+              "explode": [
+                0.08,
+                0.14,
+                0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rear-right",
+          "title": "Задний трос №3",
+          "instances": [
+            {
+              "id": "parking-three-sheath",
+              "partId": "engine.controls.cable_parking_three_sheath",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.075,
+                0.0
+              ]
+            },
+            {
+              "id": "parking-three-core",
+              "partId": "engine.controls.cable_parking_three_core",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.14,
+                0.0
+              ]
+            },
+            {
+              "id": "parking-three-clamp-1",
+              "partId": "engine.controls.cable_parking_clip_one",
+              "position": [
+                0.34,
+                0.045,
+                -2.19
+              ],
+              "rotation": [
+                -1.731559067,
+                0,
+                -0.255725352
+              ],
+              "explode": [
+                0.07,
+                0.12,
+                0.0
+              ]
+            },
+            {
+              "id": "parking-three-clamp-bolt-1",
+              "partId": "engine.controls.cable_parking_clip_bolt",
+              "position": [
+                0.3404806,
+                0.056649732,
+                -2.19375137
+              ],
+              "rotation": [
+                -1.731559067,
+                0,
+                -0.255725352
+              ],
+              "explode": [
+                0.08,
+                0.14,
+                0.025
+              ]
+            },
+            {
+              "id": "parking-three-clamp-2",
+              "partId": "engine.controls.cable_parking_polymer_clip",
+              "position": [
+                0.447,
+                -0.15,
+                -2.52
+              ],
+              "rotation": [
+                -2.163798889,
+                0,
+                -0.230203381
+              ],
+              "explode": [
+                0.07,
+                0.12,
+                0.0
+              ]
+            },
+            {
+              "id": "parking-three-clamp-bolt-2",
+              "partId": "engine.controls.cable_parking_clip_bolt",
+              "position": [
+                0.44755903,
+                -0.142459921,
+                -2.527957838
+              ],
+              "rotation": [
+                -2.163798889,
+                0,
+                -0.230203381
+              ],
+              "explode": [
+                0.08,
+                0.14,
+                0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "equalizer",
+          "title": "Промежуточный рычаг · уравнитель · кронштейн",
+          "instances": [
+            {
+              "id": "lever",
+              "partId": "engine.controls.cable_parking_intermediate_lever",
+              "position": [
+                0.2,
+                0.035,
+                -1.88
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.095,
+                0.0
+              ]
+            },
+            {
+              "id": "equalizer",
+              "partId": "engine.controls.cable_parking_equalizer",
+              "position": [
+                0.2,
+                0.03,
+                -1.907
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.09,
+                0.0
+              ]
+            },
+            {
+              "id": "support",
+              "partId": "engine.controls.cable_parking_support",
+              "position": [
+                0.2,
+                0.023,
+                -1.9265
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.14,
+                -0.035
+              ]
+            },
+            {
+              "id": "bracket-bolt-1",
+              "partId": "engine.controls.cable_parking_clip_bolt",
+              "position": [
+                0.175,
+                0.026,
+                -1.9265
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0.165,
+                0.0
+              ]
+            },
+            {
+              "id": "bracket-bolt-2",
+              "partId": "engine.controls.cable_parking_clip_bolt",
+              "position": [
+                0.225,
+                0.026,
+                -1.9265
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0.165,
+                0.0
+              ]
+            },
+            {
+              "id": "pin",
+              "partId": "engine.controls.cable_parking_pin",
+              "position": [
+                0.2,
+                0.035,
+                -1.88
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.17,
+                0.0
+              ]
+            },
+            {
+              "id": "equalizer-pin",
+              "partId": "engine.controls.cable_parking_pin",
+              "position": [
+                0.2,
+                0.034,
+                -1.907
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.17,
+                0.04
+              ]
+            },
+            {
+              "id": "spacer",
+              "partId": "engine.controls.cable_parking_eye_spacer",
+              "position": [
+                0.2,
+                0.042,
+                -1.88
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.19,
+                0.0
+              ]
+            },
+            {
+              "id": "retainer",
+              "partId": "engine.controls.cable_parking_e_ring",
+              "position": [
+                0.2,
+                0.048,
+                -1.88
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.21,
+                0.0
+              ]
+            },
+            {
+              "id": "swivel-nut",
+              "partId": "engine.controls.cable_parking_swivel_nut",
+              "position": [
+                0.2,
+                0.042,
+                -1.907
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.18,
+                0.0
+              ]
+            },
+            {
+              "id": "locknut",
+              "partId": "engine.brakes.hydraulic_booster_firewall_nut",
+              "position": [
+                0.2,
+                0.053,
+                -1.907
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.22,
+                0.03
+              ]
+            },
+            {
+              "id": "small-retainer",
+              "partId": "engine.controls.cable_parking_clevis_clip",
+              "position": [
+                0.2,
+                0.043,
+                -1.853
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.18,
+                0.03
+              ]
+            }
+          ]
+        },
+        {
+          "id": "heat",
+          "title": "Защита троса от нагрева",
+          "instances": [
+            {
+              "id": "insulator",
+              "partId": "engine.controls.cable_parking_heat_sleeve",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.15,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "parking-one-sheath",
+        "parking-one-clamp-1",
+        "parking-one-clamp-bolt-1",
+        "parking-one-clamp-2",
+        "parking-one-clamp-bolt-2",
+        "parking-one-clamp-3",
+        "parking-one-clamp-bolt-3",
+        "parking-two-sheath",
+        "parking-two-clamp-1",
+        "parking-two-clamp-bolt-1",
+        "parking-two-clamp-2",
+        "parking-two-clamp-bolt-2",
+        "parking-three-sheath",
+        "parking-three-clamp-1",
+        "parking-three-clamp-bolt-1",
+        "parking-three-clamp-2",
+        "parking-three-clamp-bolt-2",
+        "lever",
+        "equalizer",
+        "support",
+        "bracket-bolt-1",
+        "bracket-bolt-2",
+        "pin",
+        "equalizer-pin",
+        "spacer",
+        "retainer",
+        "swivel-nut",
+        "locknut",
+        "small-retainer",
+        "insulator"
+      ]
+    },
+    {
+      "id": "accelerator_cable",
+      "title": "Трос акселератора Toyota Raum EXZ10",
+      "subtitle": "Оболочка · внутренний сердечник · хомут",
+      "group": "controls",
+      "description": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "direction": [
+        1.25,
+        0.75,
+        1.45
+      ],
+      "groups": [
+        {
+          "id": "control",
+          "title": "Трос акселератора с оболочкой и креплением",
+          "instances": [
+            {
+              "id": "sheath",
+              "partId": "engine.controls.cable_accelerator_sheath",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "core",
+              "partId": "engine.controls.cable_accelerator_core",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.14,
+                0.0
+              ]
+            },
+            {
+              "id": "clamp",
+              "partId": "engine.controls.cable_accelerator_clamp",
+              "position": [
+                0.515,
+                0.655,
+                -0.48
+              ],
+              "rotation": [
+                0.73781506,
+                0,
+                1.090005484
+              ],
+              "explode": [
+                0.07,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "clamp-bolt",
+              "partId": "engine.transmission.a244l_cooler_clamp_bolt",
+              "position": [
+                0.51333757,
+                0.64649329,
+                -0.469353506
+              ],
+              "rotation": [
+                0.73781506,
+                0,
+                1.090005484
+              ],
+              "explode": [
+                0.08,
+                0.14,
+                0.025
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "sheath",
+        "clamp",
+        "clamp-bolt"
+      ]
+    },
+    {
+      "id": "parking_brake_cable_linkage",
+      "title": "Уравнитель и рычаг стояночного тормоза Toyota Raum",
+      "subtitle": "Промежуточный рычаг · уравнитель · опора и крепёж",
+      "group": "controls",
+      "description": "Оригинальная учебная реконструкция по номенклатуре EXZ10 и схеме стояночного тормоза. Форма, размеры, длины трасс, посадки, положение креплений и защитной оболочки оценочные; не заводские чертежи и не указание по ремонту или прокладке тросов. Тросы показаны условно разобранными на оболочку и сердечник; в действительности поставляются узлами.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125"
+      ],
+      "direction": [
+        1.25,
+        0.75,
+        1.45
+      ],
+      "groups": [
+        {
+          "id": "equalizer",
+          "title": "Промежуточный рычаг · уравнитель · кронштейн",
+          "instances": [
+            {
+              "id": "lever",
+              "partId": "engine.controls.cable_parking_intermediate_lever",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.095,
+                0.0
+              ]
+            },
+            {
+              "id": "equalizer",
+              "partId": "engine.controls.cable_parking_equalizer",
+              "position": [
+                0.0,
+                -0.005,
+                -0.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.09,
+                0.0
+              ]
+            },
+            {
+              "id": "support",
+              "partId": "engine.controls.cable_parking_support",
+              "position": [
+                0.0,
+                -0.012,
+                -0.0465
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.14,
+                -0.035
+              ]
+            },
+            {
+              "id": "bracket-bolt-1",
+              "partId": "engine.controls.cable_parking_clip_bolt",
+              "position": [
+                -0.025,
+                -0.009,
+                -0.0465
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0.165,
+                0.0
+              ]
+            },
+            {
+              "id": "bracket-bolt-2",
+              "partId": "engine.controls.cable_parking_clip_bolt",
+              "position": [
+                0.025,
+                -0.009,
+                -0.0465
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0.165,
+                0.0
+              ]
+            },
+            {
+              "id": "pin",
+              "partId": "engine.controls.cable_parking_pin",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.17,
+                0.0
+              ]
+            },
+            {
+              "id": "equalizer-pin",
+              "partId": "engine.controls.cable_parking_pin",
+              "position": [
+                0.0,
+                -0.001,
+                -0.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.17,
+                0.04
+              ]
+            },
+            {
+              "id": "spacer",
+              "partId": "engine.controls.cable_parking_eye_spacer",
+              "position": [
+                0.0,
+                0.007,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.19,
+                0.0
+              ]
+            },
+            {
+              "id": "retainer",
+              "partId": "engine.controls.cable_parking_e_ring",
+              "position": [
+                0.0,
+                0.013,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.21,
+                0.0
+              ]
+            },
+            {
+              "id": "swivel-nut",
+              "partId": "engine.controls.cable_parking_swivel_nut",
+              "position": [
+                0.0,
+                0.007,
+                -0.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.18,
+                0.0
+              ]
+            },
+            {
+              "id": "locknut",
+              "partId": "engine.brakes.hydraulic_booster_firewall_nut",
+              "position": [
+                0.0,
+                0.018,
+                -0.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.22,
+                0.03
+              ]
+            },
+            {
+              "id": "small-retainer",
+              "partId": "engine.controls.cable_parking_clevis_clip",
+              "position": [
+                0.0,
+                0.008,
+                0.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.18,
+                0.03
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "lever",
+        "equalizer",
+        "support",
+        "bracket-bolt-1",
+        "bracket-bolt-2",
+        "pin",
+        "equalizer-pin",
+        "spacer",
+        "retainer",
+        "swivel-nut",
+        "locknut",
+        "small-retainer"
+      ]
     }
   ]
 }
