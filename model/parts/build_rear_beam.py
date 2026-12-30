@@ -135,10 +135,13 @@ for side,sg in [('lh',-1),('rh',1)]:
   for zz in (-34,34):cut(flange,cyl('_backing_plate_bolt_hole',5.2,24,(sg*HUB_ROOT,zz,yy),steel,'X'))
  objs.append(flange)
  # lathe axis X, mirrored along axle. Closed body and cotter cross bore.
- base=[(.05,0),(21.5,0),(21.5,8),(19,9),(19,16),(14.5,18),(14.5,34),(10.5,38),(8.5,40),(8.5,62),(8,63),(8,81),(.05,81)]
+ base=[(.05,0),(21.5,0),(21.5,8),(19,9),(19,16),(14.5,18),(14.5,34),(10.5,38),(8.73,40),(8.73,62),(8,63),(8,81),(.05,81)]
  profile=[(r,sg*z) for r,z in base]
  stub=lathe('rear_axle.'+side+'.integral_machined_stepped_spindle',profile,steel,n=96,centre=(sg*(HUB_ROOT+4),0,0),axis='X')
  cut(stub,cyl('_split_pin_cross_bore',1.8,28,(sg*(HUB_ROOT+4+75),0,0),steel,'Y',48))
+ # Shallow anti-rotation washer keyway at the thread end, actual opening;
+ # nominal keyway size is illustrative rather than a measured spline.
+ cut(stub,block('_stop_washer_keyway',(sg*(HUB_ROOT+4+69.5),0,8),(16,3.2,4),steel))
  objs.append(stub)
  # Greased bearing journal, visual threaded M16-like section only.
  for j,(a,b) in enumerate(((64,72),(78,80)),1):
