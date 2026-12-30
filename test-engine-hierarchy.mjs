@@ -220,7 +220,7 @@ try {
   await page.locator('[data-explode-mode="parts"]').click();
   await page.locator("#assembly-disassemble").click();
   await shot("oil-group-mobile");
-  await page.locator('[data-isolate="oil_pump/rotor_outer"]').click();
+  await page.locator('[data-isolate="oil_pump/rotor-outer"]').click();
   await settled(1);
   await page.goto(root + "/" + partHref(vid, "engine.oilpump.rotor_outer"));
   await ready();
