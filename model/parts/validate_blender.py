@@ -2,7 +2,7 @@ import bpy, math
 from mathutils import Vector
 from pathlib import Path
 P=Path(__file__).resolve().parent
-for name,expected in [('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',(19,19,30.2)),('drain-washer.glb',(21,21,1.4)),('oil-filler-cap.glb',None),('oil-filler-gasket.glb',None),('oil-level-gauge.glb',None),('oil-level-guide.glb',None),('oil-pan.glb',None),('air-filter-a1165.glb',(180,167,51)),('air-cleaner-case.glb',None),('air-cleaner-cap.glb',None),('air-cleaner-clip.glb',None),('air-intake-hose.glb',None),('air-hose-clamp.glb',None),('air-inlet-snorkel.glb',None),('air-resonator.glb',None),('battery-b19r.glb',(187,127,227)),('battery-carrier.glb',None),('battery-hold-down.glb',None),('battery-clamp-rod-a.glb',None),('battery-clamp-rod-b.glb',None),('battery-clamp-nut.glb',None),('battery-terminal-positive.glb',None),('battery-terminal-negative.glb',None),('battery-positive-cover.glb',None),('wiper-frame-rh550.glb',None),('wiper-frame-lh450.glb',None),('wiper-rubber-rh550.glb',(550,None,None)),('wiper-rubber-lh450.glb',(450,None,None)),('wiper-rail-rh550.glb',None),('wiper-rail-lh450.glb',None),('wiper-arm-rh.glb',None),('wiper-arm-lh.glb',None),('wiper-hook-adapter.glb',None),('wiper-release-tab.glb',None),('wiper-arm-nut.glb',None),('wiper-arm-cap.glb',None),('wiper-protection-context.glb',None),('headlamp-h4.glb',(None,None,82)),('headlamp-dust-boot.glb',None),('headlamp-h4-connector.glb',None),('headlamp-bulb-holder.glb',None),('headlamp-retaining-spring.glb',None),('headlamp-housing-lh.glb',None),('headlamp-lens-lh.glb',None),('headlamp-reflectors-lh.glb',None),('washer-reservoir.glb',None),('washer-reservoir-cap.glb',None),('washer-pump-grommet.glb',None),('washer-front-pump.glb',None),('washer-hose-main.glb',None),('washer-tee.glb',None),('washer-hose-branch1-a.glb',None),('washer-inline-joint.glb',None),('washer-hose-branch1-b.glb',None),('washer-hose-branch2-a.glb',None),('washer-elbow.glb',None),('washer-hose-branch2-b.glb',None),('washer-nozzle.glb',None),('washer-repair-hose.glb',None),('washer-route-clip.glb',None),('washer-fluid-context.glb',None),('washer-brush-context.glb',None),('washer-spray-glass-context.glb',None),('washer-spray-context.glb',None)]:
+for name,expected in [('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',(19,19,30.2)),('drain-washer.glb',(21,21,1.4)),('oil-filler-cap.glb',None),('oil-filler-gasket.glb',None),('oil-level-gauge.glb',None),('oil-level-guide.glb',None),('oil-pan.glb',None),('air-filter-a1165.glb',(180,167,51)),('air-cleaner-case.glb',None),('air-cleaner-cap.glb',None),('air-cleaner-clip.glb',None),('air-intake-hose.glb',None),('air-hose-clamp.glb',None),('air-inlet-snorkel.glb',None),('air-resonator.glb',None),('battery-b19r.glb',(187,127,227)),('battery-carrier.glb',None),('battery-hold-down.glb',None),('battery-clamp-rod-a.glb',None),('battery-clamp-rod-b.glb',None),('battery-clamp-nut.glb',None),('battery-terminal-positive.glb',None),('battery-terminal-negative.glb',None),('battery-positive-cover.glb',None),('wiper-frame-rh550.glb',None),('wiper-frame-lh450.glb',None),('wiper-rubber-rh550.glb',(550,None,None)),('wiper-rubber-lh450.glb',(450,None,None)),('wiper-rail-rh550.glb',None),('wiper-rail-lh450.glb',None),('wiper-arm-rh.glb',None),('wiper-arm-lh.glb',None),('wiper-hook-adapter.glb',None),('wiper-release-tab.glb',None),('wiper-arm-nut.glb',None),('wiper-arm-cap.glb',None),('wiper-protection-context.glb',None),('headlamp-h4.glb',(None,None,82)),('headlamp-dust-boot.glb',None),('headlamp-h4-connector.glb',None),('headlamp-bulb-holder.glb',None),('headlamp-retaining-spring.glb',None),('headlamp-housing-lh.glb',None),('headlamp-lens-lh.glb',None),('headlamp-reflectors-lh.glb',None),('washer-reservoir.glb',None),('washer-reservoir-cap.glb',None),('washer-pump-grommet.glb',None),('washer-front-pump.glb',None),('washer-hose-main.glb',None),('washer-tee.glb',None),('washer-hose-branch1-a.glb',None),('washer-inline-joint.glb',None),('washer-hose-branch1-b.glb',None),('washer-hose-branch2-a.glb',None),('washer-elbow.glb',None),('washer-hose-branch2-b.glb',None),('washer-nozzle.glb',None),('washer-repair-hose.glb',None),('washer-route-clip.glb',None),('washer-fluid-context.glb',None),('washer-brush-context.glb',None),('washer-spray-glass-context.glb',None),('washer-spray-context.glb',None),('oil-cylinder-head-cover.glb',None),('oil-cylinder-head-cover-gasket.glb',None),('oil-spark-tube-gasket.glb',None),('oil-cover-cap-nut.glb',None),('oil-cover-seal-washer.glb',None),('oil-filter-union.glb',None),('oil-pressure-switch.glb',None),('oil-filter-mount-context.glb',None),('oil-preparation-context.glb',None),('oil-drain-tray-context.glb',None),('oil-drain-stream-context.glb',None),('oil-funnel-context.glb',None),('oil-pour-context.glb',None),('oil-warning-context.glb',None),('oil-drain-seat-context.glb',None)]:
  bpy.ops.wm.read_factory_settings(use_empty=True)
  bpy.ops.import_scene.gltf(filepath=str(P.parent.parent/'public'/'parts'/'raum-5efe'/name))
  v=[o.matrix_world@Vector(c) for o in bpy.context.scene.objects if o.type=='MESH' for c in o.bound_box]
@@ -13,7 +13,7 @@ for name,expected in [('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',
  else:
   # Visual estimate only, not a measured OEM dimension. Check nonzero geometry
   # and plausible scale rather than pretending the mesh is factory calibrated.
-  assert min(dims)>0 and max(dims)<(800 if name=='wiper-protection-context.glb' else 600), dims
+  assert min(dims)>0 and max(dims)<(800 if name in ('wiper-protection-context.glb','oil-preparation-context.glb') else 600), dims
  # Ray tests use Blender's imported metre coordinates. Verify actual voids,
  # not opaque decals, without treating the visual model as a production drawing.
  def ray(name,start,direction):
@@ -104,4 +104,24 @@ for name,expected in [('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',
  if name=='washer-nozzle.glb':
   for x in [.013,.021]:
    hit,pt=ray('washer_nozzle.rounded_twin_jet_head',(x,-.03,.015),(0,1,0));assert hit and pt.y>.004, 'nozzle jet pocket blocked'
+
+ if name=='oil-cylinder-head-cover.glb':
+  assert not ray('head_cover.hollow_cast_shell',(-.174,.048,.10),(0,0,-1))[0], 'filler roof bore blocked'
+  assert not ray('head_cover.open_filler_neck',(-.174,.048,.10),(0,0,-1))[0], 'filler neck bore blocked'
+  for x in [-.135,-.047,.041,.129]:
+   assert not ray('head_cover.hollow_cast_shell',(x,0,.10),(0,0,-1))[0], 'plug well opening blocked'
+   assert not ray('head_cover.internal_pressed_oil_baffle',(x,0,.10),(0,0,-1))[0], 'baffle plug opening blocked'
+  hit,pt=ray('head_cover.hollow_cast_shell',(.080,.030,-.04),(0,0,1));assert hit and pt.z>.035,'hollow cover underside closed'
+ if name=='oil-cylinder-head-cover-gasket.glb':
+  assert not ray('head_cover_gasket.moulded_open_perimeter',(0,0,-.03),(0,0,1))[0], 'perimeter gasket solid'
+ if name=='oil-spark-tube-gasket.glb':
+  assert not ray('spark_tube_seal.open_double_lip',(0,0,-.03),(0,0,1))[0], 'spark seal bore blocked'
+ if name=='oil-filter-union.glb':
+  assert not ray('oil_filter_union.hollow_core',(0,0,-.04),(0,0,1))[0], 'filter union bore blocked'
+ if name=='oil-funnel-context.glb':
+  assert not ray('oil_funnel.open_bowl_and_spout',(0,0,-.08),(0,0,1))[0], 'funnel bore blocked'
+ if name=='oil-drain-tray-context.glb':
+  hit,pt=ray('oil_drain_tray.open_containment',(0,0,.04),(0,0,-1));assert hit and pt.z<-.025,'tray cavity blocked'
+ if name=='oil-drain-seat-context.glb':
+  assert not ray('oil_drain_seat.local_pressed_pan_patch',(0,0,-.03),(0,0,1))[0], 'local drain bore blocked'
 print('ALL_IMPORTED_AND_BOUNDS_CHECKED',flush=True)

@@ -1045,6 +1045,233 @@
         "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png"
       ],
       "geometryCertainty": "No verified jet trajectory, pressure or spray performance"
+    },
+    {
+      "id": "engine.oil.head_cover",
+      "nameRu": "Клапанная крышка",
+      "nameEn": "Cylinder head cover",
+      "asset": "public/parts/raum-5efe/oil-cylinder-head-cover.glb",
+      "variant": "Hollow cast cover and open filler/plug tube holes",
+      "oemReference": "11201-11030",
+      "dimensionsMm": null,
+      "origin": "Base plane Y=0, filler neck offset",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/9c3/9c34ca7c799acc99cb69373381d839f5.png",
+        "https://baza.drom.ru/krasnoyarsk/sell_spare_parts/kryshka-golovki-bloka-cilindrov-toyota-raum-2001-1120111030-exz10-5e-fe-g18571478126.html",
+        "https://static.baza.drom.ru/drom/1792029764531_bulletin",
+        "https://static.baza.drom.ru/drom/1792029764562_bulletin"
+      ],
+      "geometryCertainty": "Same part number from actual EXZ10 2001 photo and EPC; approximate shape/ribs, baffle, positions and incompatible/noncalibrated visual thread"
+    },
+    {
+      "id": "engine.oil.head_cover_gasket",
+      "nameRu": "Прокладка клапанной крышки",
+      "nameEn": "Cylinder head cover gasket",
+      "asset": "public/parts/raum-5efe/oil-cylinder-head-cover-gasket.glb",
+      "variant": "Separate hollow perimeter gasket",
+      "oemReference": "11213-11041",
+      "dimensionsMm": null,
+      "origin": "Shared cover base",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/9c3/9c34ca7c799acc99cb69373381d839f5.png",
+        "https://static.baza.drom.ru/drom/1792029764562_bulletin"
+      ],
+      "geometryCertainty": "Visual outline matched to educational cover, not factory tolerance"
+    },
+    {
+      "id": "engine.oil.spark_tube_gasket",
+      "nameRu": "Уплотнение свечной трубки",
+      "nameEn": "Spark plug tube seal",
+      "asset": "public/parts/raum-5efe/oil-spark-tube-gasket.glb",
+      "variant": "Double lip ring, repeated four times",
+      "oemReference": "11193-15010",
+      "dimensionsMm": null,
+      "origin": "Local axis Y",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/9c3/9c34ca7c799acc99cb69373381d839f5.png",
+        "https://static.baza.drom.ru/drom/1792029764562_bulletin"
+      ],
+      "geometryCertainty": "Actual tube dimensions and seal profile unverified"
+    },
+    {
+      "id": "engine.oil.cover_cap_nut",
+      "nameRu": "Колпачковая гайка",
+      "nameEn": "Cover cap nut",
+      "asset": "public/parts/raum-5efe/oil-cover-cap-nut.glb",
+      "variant": "Blind-bore domed cap nut",
+      "oemReference": "90176-06028",
+      "dimensionsMm": null,
+      "origin": "Bearing face Y=0",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/9c3/9c34ca7c799acc99cb69373381d839f5.png"
+      ],
+      "geometryCertainty": "Illustrative small hardware, no exact thread/torque"
+    },
+    {
+      "id": "engine.oil.cover_seal_washer",
+      "nameRu": "Уплотнительная шайба крышки",
+      "nameEn": "Cover seal washer",
+      "asset": "public/parts/raum-5efe/oil-cover-seal-washer.glb",
+      "variant": "Open sealing washer with insert",
+      "oemReference": "90210-06013",
+      "dimensionsMm": null,
+      "origin": "Bearing face Y=0",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/9c3/9c34ca7c799acc99cb69373381d839f5.png"
+      ],
+      "geometryCertainty": "Illustrative, no exact material or dimensions"
+    },
+    {
+      "id": "engine.oil.filter_union",
+      "nameRu": "Штуцер масляного фильтра",
+      "nameEn": "Oil filter threaded union",
+      "asset": "public/parts/raum-5efe/oil-filter-union.glb",
+      "variant": "Hollow double threaded fitting with internal hex",
+      "oemReference": "90404-19007",
+      "dimensionsMm": null,
+      "origin": "Centre flange Y=0",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/oil-filter-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/055/055868271c21976edac4286a279b9871.png"
+      ],
+      "geometryCertainty": "Shape follows diagram; visual thread matches one nominal equivalent filter side, not factory second-side specification"
+    },
+    {
+      "id": "engine.oil.pressure_switch",
+      "nameRu": "Датчик давления масла",
+      "nameEn": "Oil pressure switch",
+      "asset": "public/parts/raum-5efe/oil-pressure-switch.glb",
+      "variant": "External photo-based switch, open stem and socket",
+      "oemReference": "83530-28020 (catalogue variant 83530-0E010)",
+      "dimensionsMm": null,
+      "origin": "Mounting face Y=0",
+      "sources": [
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsqk-912731/switch-relay-computer-17761856",
+        "https://www.toyotapartsdeal.com/oem/toyota~switch~assy~oil~pressure~for~engine~83530-28020.html"
+      ],
+      "geometryCertainty": "External shape based on photographed genuine part; thread, wiring and pressure calibration unverified"
+    },
+    {
+      "id": "context.oil.filter_mount",
+      "nameRu": "Посадка фильтра на блоке",
+      "nameEn": "Local oil-filter mating surface",
+      "asset": "public/parts/raum-5efe/oil-filter-mount-context.glb",
+      "variant": "Visual local casting interface, not separate OEM block part",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Filter seating face Y=0",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/oil-filter-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/055/055868271c21976edac4286a279b9871.png"
+      ],
+      "geometryCertainty": "Interpretation of existing engine model and filter diagram. No actual routing or position claim"
+    },
+    {
+      "id": "context.oil.preparation",
+      "nameRu": "Ровная площадка и упоры",
+      "nameEn": "Level ground and wheel chocks",
+      "asset": "public/parts/raum-5efe/oil-preparation-context.glb",
+      "variant": "Simplified wheel and safety context, not vehicle component",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Ground Y=0",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Illustrative only; no support point or safe physical setup certification"
+    },
+    {
+      "id": "context.oil.drain_tray",
+      "nameRu": "Ёмкость для отработки",
+      "nameEn": "Open waste oil tray",
+      "asset": "public/parts/raum-5efe/oil-drain-tray-context.glb",
+      "variant": "Broad service container",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Tray rim Y=0",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/oil-filter-05-1997-9705"
+      ],
+      "geometryCertainty": "Teaching tool, no rated capacity"
+    },
+    {
+      "id": "context.oil.drain_stream",
+      "nameRu": "Условный слив",
+      "nameEn": "Illustrative oil drain stream",
+      "asset": "public/parts/raum-5efe/oil-drain-stream-context.glb",
+      "variant": "Six visual droplets",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Drain opening Y=0",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/oil-filter-05-1997-9705"
+      ],
+      "geometryCertainty": "Not flow/temperature/volume simulation",
+      "minimumTriangles": 100
+    },
+    {
+      "id": "context.oil.funnel",
+      "nameRu": "Воронка для масла",
+      "nameEn": "Open oil funnel",
+      "asset": "public/parts/raum-5efe/oil-funnel-context.glb",
+      "variant": "Generic service funnel",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Spout shoulder at Y=0",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Tool illustration, no precise fitment or dimensions"
+    },
+    {
+      "id": "context.oil.pour_stream",
+      "nameRu": "Условная заливка",
+      "nameEn": "Illustrative oil pouring stream",
+      "asset": "public/parts/raum-5efe/oil-pour-context.glb",
+      "variant": "Illustrative oil stream",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Shared funnel origin",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "No measured volume or flow rate",
+      "minimumTriangles": 100
+    },
+    {
+      "id": "context.oil.warning",
+      "nameRu": "Лампа давления (условно)",
+      "nameEn": "Illustrative pressure-warning icon",
+      "asset": "public/parts/raum-5efe/oil-warning-context.glb",
+      "variant": "Generic symbolic warning indicator, not a dashboard",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Local panel origin",
+      "sources": [
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsqk-912731/switch-relay-computer-17761856",
+        "https://www.toyotapartsdeal.com/oem/toyota~switch~assy~oil~pressure~for~engine~83530-28020.html"
+      ],
+      "geometryCertainty": "No electrical signal or pressure simulation",
+      "minimumTriangles": 100
+    },
+    {
+      "id": "context.oil.drain_seat",
+      "nameRu": "Посадка сливной пробки",
+      "nameEn": "Local drain pan seat",
+      "asset": "public/parts/raum-5efe/oil-drain-seat-context.glb",
+      "variant": "Local cropped teaching patch with real through bore, not an additional OEM part",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Drain seating face, Y=0",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705"
+      ],
+      "geometryCertainty": "Local visual approximation matched to the existing plug and washer, no exact dimensions or torque."
     }
   ],
   "integration": {
@@ -1074,6 +1301,6 @@
         "intent": "Inspect gasket on filter base"
       }
     ],
-    "missing": "Exact factory locations and measurements, dipstick calibration, full intake/wiring routes, vehicle-specific hook/adapter dimensions and actual arm spring state remain unverified. Wiper protection context does not simulate arm release or actual windshield geometry. Headlamp case, lens, reflectors, holder and spring are local visual approximations; optical pattern and actual wiring unverified. Washer geometry, hose routing and fluid level/spray are visual maps; no actual pressure/capacity or valve interior."
+    "missing": "Exact factory locations and measurements, dipstick calibration, full intake/wiring routes, vehicle-specific hook/adapter dimensions and actual arm spring state remain unverified. Wiper protection context does not simulate arm release or actual windshield geometry. Headlamp case, lens, reflectors, holder and spring are local visual approximations; optical pattern and actual wiring unverified. Washer geometry, hose routing and fluid level/spray are visual maps; no actual pressure/capacity or valve interior. Oil cover and thread/pressure switch are visual estimates; local filter mounting, oil stream, warning indicator and support are explanatory contexts."
   }
 }
