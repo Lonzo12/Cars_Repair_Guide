@@ -84,24 +84,28 @@ def groups():
   if visible:initial.append(id)
  return gs,initial,g,i
 gs,initial,g,i=groups()
-core=g('core','Сердцевина: трубки, гофрированные ленты и коллекторы')
+core=g('core_tubes','Сердцевина: плоские трубки')
 pitch=(628-3.2)/69;positions=[-312.4+j*pitch for j in range(70)]
 for j,x in enumerate(positions):
  i(core,'tube',[x,0,0],[x*.18,-45,0],f'tube_{j+1:02d}')
+fins=g('core_fins','Сердцевина: гофрированное оребрение')
 for j,x in enumerate(positions[:-1]):
- i(core,'fin-strip',[x+pitch/2,0,0],[x*.18,45,0],f'fin_strip_{j+1:02d}')
+ i(fins,'fin-strip',[x+pitch/2,0,0],[x*.18,45,0],f'fin_strip_{j+1:02d}')
+frame=g('core_frame','Сердцевина: коллекторы и боковые профили')
 for j,s in enumerate([-1,1],1):
- i(core,'header-plate',[0,0,s*164],[0,0,s*60],f'header_{j}')
- i(core,'side-rail',[s*320,0,0],[s*52,0,0],f'side_rail_{j}')
-tanks=g('tanks','Бачки, уплотнения и обжимные лепестки')
+ i(frame,'header-plate',[0,0,s*164],[0,0,s*60],f'header_{j}')
+ i(frame,'side-rail',[s*320,0,0],[s*52,0,0],f'side_rail_{j}')
+tanks=g('tanks','Бачки и уплотнения')
 i(tanks,'upper-tank',[0,0,166],[0,0,150],'upper-tank')
 i(tanks,'lower-tank',[0,0,-166],[0,0,-150],'lower-tank',(pi,0,0))
 for j,s in enumerate([-1,1],1):
  i(tanks,'tank-gasket',[0,0,166*s],[0,0,s*90],f'tank_gasket_{j}')
+crimp=g('crimps','Обжимные лепестки коллекторов')
+for j,s in enumerate([-1,1],1):
  for k in range(22):
   x=-308+k*29.3
   for side in [-1,1]:
-   i(tanks,'crimp-tab',[x,side*26,166*s],[x*.07,side*55,s*75],f'crimp_{j}_{side}_{k+1}',(pi if s<0 else 0,0,0))
+   i(crimp,'crimp-tab',[x,side*26,166*s],[x*.07,side*55,s*75],f'crimp_{j}_{side}_{k+1}',(pi if s<0 else 0,0,0))
 fan=g('fan','Диффузор и крыльчатка')
 i(fan,'fan-shroud',[0,30,0],[0,170,0],'fan-shroud')
 i(fan,'fan-wheel',[-125,51,0],[-45,225,0],'fan-wheel')

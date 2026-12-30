@@ -25561,8 +25561,8 @@
       ],
       "groups": [
         {
-          "id": "core",
-          "title": "Сердцевина: трубки, гофрированные ленты и коллекторы",
+          "id": "core_tubes",
+          "title": "Сердцевина: плоские трубки",
           "instances": [
             {
               "id": "tube_01",
@@ -26893,7 +26893,13 @@
                 0.0,
                 0.045
               ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "core_fins",
+          "title": "Сердцевина: гофрированное оребрение",
+          "instances": [
             {
               "id": "fin_strip_01",
               "partId": "engine.cooling.radiator_fin_strip",
@@ -28204,7 +28210,13 @@
                 0.0,
                 -0.045
               ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "core_frame",
+          "title": "Сердцевина: коллекторы и боковые профили",
+          "instances": [
             {
               "id": "header_1",
               "partId": "engine.cooling.radiator_header_plate",
@@ -28285,7 +28297,7 @@
         },
         {
           "id": "tanks",
-          "title": "Бачки, уплотнения и обжимные лепестки",
+          "title": "Бачки и уплотнения",
           "instances": [
             {
               "id": "upper-tank",
@@ -28344,6 +28356,31 @@
                 0.0
               ]
             },
+            {
+              "id": "tank_gasket_2",
+              "partId": "engine.cooling.radiator_tank_gasket",
+              "position": [
+                0.0,
+                0.166,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.09,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "crimps",
+          "title": "Обжимные лепестки коллекторов",
+          "instances": [
             {
               "id": "crimp_1_-1_1",
               "partId": "engine.cooling.radiator_crimp_tab",
@@ -29178,25 +29215,6 @@
                 0.021511,
                 -0.075,
                 -0.055
-              ]
-            },
-            {
-              "id": "tank_gasket_2",
-              "partId": "engine.cooling.radiator_tank_gasket",
-              "position": [
-                0.0,
-                0.166,
-                0.0
-              ],
-              "rotation": [
-                0,
-                0,
-                0
-              ],
-              "explode": [
-                0.0,
-                0.09,
-                0.0
               ]
             },
             {
@@ -31089,6 +31107,7 @@
         "upper-tank",
         "lower-tank",
         "tank_gasket_1",
+        "tank_gasket_2",
         "crimp_1_-1_1",
         "crimp_1_1_1",
         "crimp_1_-1_2",
@@ -31133,7 +31152,6 @@
         "crimp_1_1_21",
         "crimp_1_-1_22",
         "crimp_1_1_22",
-        "tank_gasket_2",
         "crimp_2_-1_1",
         "crimp_2_1_1",
         "crimp_2_-1_2",

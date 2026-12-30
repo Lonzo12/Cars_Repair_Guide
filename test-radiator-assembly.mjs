@@ -53,9 +53,12 @@ try {
     await settle(18);
     await p.locator("#assembly-disassemble").click();
     await shot("motor-exploded");
-    await p.locator('[data-isolate-group="core"]').click();
-    await settle(143);
-    await shot("core-exploded");
+    await p.locator('[data-isolate-group="core_tubes"]').click();
+    await settle(70);
+    await shot("tubes-exploded");
+    await p.locator('[data-isolate-group="core_fins"]').click();
+    await settle(69);
+    await shot("fins-exploded");
     await p.locator("#assembly-overview").click();
     await settle(257);
     await p.setViewportSize({ width: 390, height: 844 });

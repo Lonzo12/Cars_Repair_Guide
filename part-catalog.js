@@ -474,7 +474,10 @@ function assemblyPage(main, vehicle, assembly) {
         .join("")
     : assembly.groups
         .map((g, index) =>
-          renderGroup(g, instances.length <= 200 || index === 0),
+          renderGroup(
+            g,
+            !progressive && (instances.length <= 200 || index === 0),
+          ),
         )
         .join("");
   main.innerHTML = `<a class="back part-back" href="${catalogHref(vehicle.id)}">${icon(ArrowLeft)} Каталог деталей</a>
