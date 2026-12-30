@@ -203,7 +203,10 @@ export function viewer(host, id) {
     controls.minDistance = dist * 0.28;
     controls.maxDistance = dist * 4;
     camera.position
-      .fromArray(stepSpec.direction || [1, 1, 2])
+      .fromArray(
+        (single !== "all" && stepSpec.partDirections?.[single]) ||
+          stepSpec.direction || [1, 1, 2],
+      )
       .normalize()
       .multiplyScalar(dist)
       .add(sphere.center);
@@ -217,6 +220,14 @@ export function viewer(host, id) {
   async function populateStage(spec, chosen) {
     const token = ++stageToken;
     stage.clear();
+    // Display orientation can differ from the shared mechanical datum;
+    // original local part geometry and motion transforms remain unchanged.
+    stage.rotation.fromArray([
+      ...(chosen === "all"
+        ? spec.displayRotation || [0, 0, 0]
+        : spec.partRotations?.[chosen] || [0, 0, 0]),
+      "XYZ",
+    ]);
     delete host.dataset.stageFocus;
     host.dataset.stageState = "loading";
     footer.textContent = "Загрузка 3D-деталей…";

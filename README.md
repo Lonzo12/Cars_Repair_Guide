@@ -108,7 +108,7 @@ Serve the contents of `dist/` at the root of an HTTPS site. Use the production b
 
 ## Поэтапные 3D-детали / Step-specific 3D parts
 
-**37 отдельных моделей автомобильных деталей + одна учебная сцена (38 GLB)** для четырёх инструкций. «Замена моторного масла» (8): фильтр, сливная пробка, шайба, крышка горловины, её уплотнение, щуп, локальный участок направляющей и полый стальной поддон. В крупном плане слива видны пробка, шайба и настоящее отверстие поддона; ползунок показывает извлечение. Каждую деталь можно осмотреть отдельно.
+**45 отдельных моделей автомобильных деталей + одна учебная сцена (46 GLB)** для пяти инструкций. «Замена моторного масла» (8): фильтр, сливная пробка, шайба, крышка горловины, её уплотнение, щуп, локальный участок направляющей и полый стальной поддон. В крупном плане слива видны пробка, шайба и настоящее отверстие поддона; ползунок показывает извлечение. Каждую деталь можно осмотреть отдельно.
 
 «Замена воздушного фильтра» (8): элемент A-1165, нижняя часть корпуса, крышка, защёлка, гофрированный патрубок, проволочный хомут, впускной воздуховод и резонатор. Во всех пяти шагах доступны сборка, раздельные детали и действия; два экземпляра защёлок и два хомута используют по одному GLB. На первом и заключительном этапах виден воздушный впуск целиком в локальной сборке, на остальных — освобождение защёлок, подъём крышки, извлечение и установка фильтра.
 
@@ -116,7 +116,11 @@ Serve the contents of `dist/` at the root of an HTTPS site. Use the production b
 
 «Замена щёток стеклоочистителя» (12): рамные правую 550 мм и левую 450 мм с отдельными резинками и парными рельсами, оба поводка с открытыми крючками, адаптер, язычок, гайку и колпачок. Полотенце на локальном стекле — учебный контекст, не деталь автомобиля. Ползунок показывает поворот щётки, освобождение условного язычка, сдвиг и извлечение из крючка, затем обратную установку. Удерживайте поводок и сверяйте замок своей щётки; точная форма и размеры крепления не подтверждены.
 
-**37 separate vehicle part models plus one teaching context (38 GLBs)** for four guides. Oil service includes eight models: filter, plug, washer, filler cap, seal, dipstick, local dipstick-guide section, and hollow stamped oil pan. Air service contains eight models, including the pleated filter, case, lid, retaining clip, bellows intake hose, double-wire clamp, snorkel and resonator. The first/last stages show the local intake assembly; the remaining stages show opening, removal, seating and reassembly. Battery service contains nine models: B19R example, carrier, hold-down, two J-rods, flanged nut, positive and negative terminal clamps, and protective boot. Staged actions show negative first when disconnecting, installation of the carrier/hold-down hardware, and positive first when reconnecting. The R polarity and manufacturer envelope of the 40B19R example (187 × 127 × 227 mm) are recorded; original 34B19R / cold-climate 46B24R variants must be checked on the actual car. Short cable stubs and local duct routing are illustrative. Wiper service adds twelve models: RH/LH frames, nominal 550/450 mm rubber elements and backing rails, both open hook arms, local adapter and highlighted release tab, arm nut and cap. A separate protective towel/glass context illustrates safe handling. The slider pivots, releases, slides out and reinstalls the example J-hook blade. Confirm actual attachment/length and hold the raised arm; geometry is a visual approximation rather than factory mounting data.
+«Замена лампы фары» (8): H4 P43t 12 В 60/55 Вт с прозрачной колбой, двумя спиралями, экраном и тремя контактами, резиновый чехол 90075-65002, колодка, посадочная пластина и пружина, отдельные левый корпус фары EXZ10, рассеиватель и отражатели. Модель фары основана на каталоге и фотографиях, но геометрия креплений, проводка, оптика и размеры, кроме номинальной длины H4 (82 мм), условные. Ползунок показывает снятие колодки, чехла, отведение пружины и замену лампы, затем обратную сборку. Световой пучок проверяется на машине, не в модели.
+
+**45 separate vehicle part models plus one teaching context (46 GLBs)** for five guides. Oil service includes eight models: filter, plug, washer, filler cap, seal, dipstick, local dipstick-guide section, and hollow stamped oil pan. Air service contains eight models, including the pleated filter, case, lid, retaining clip, bellows intake hose, double-wire clamp, snorkel and resonator. The first/last stages show the local intake assembly; the remaining stages show opening, removal, seating and reassembly. Battery service contains nine models: B19R example, carrier, hold-down, two J-rods, flanged nut, positive and negative terminal clamps, and protective boot. Staged actions show negative first when disconnecting, installation of the carrier/hold-down hardware, and positive first when reconnecting. The R polarity and manufacturer envelope of the 40B19R example (187 × 127 × 227 mm) are recorded; original 34B19R / cold-climate 46B24R variants must be checked on the actual car. Short cable stubs and local duct routing are illustrative. Wiper service adds twelve models: RH/LH frames, nominal 550/450 mm rubber elements and backing rails, both open hook arms, local adapter and highlighted release tab, arm nut and cap. A separate protective towel/glass context illustrates safe handling. The slider pivots, releases, slides out and reinstalls the example J-hook blade. Confirm actual attachment/length and hold the raised arm; geometry is a visual approximation rather than factory mounting data.
+
+Headlamp service adds eight models: H4 P43t 12 V 60/55 W (82 mm nominal length), hollow rubber boot, three-slot connector, indexed holder, hinged spring, and separate left EXZ10 housing, translucent lens and reflector assembly. The local geometry is photo/catalogue-based, not a factory drawing or an optical/wiring model. Stages show unplugging, removing the boot, releasing the spring, withdrawing/replacing the same-type bulb and reassembly. Verify actual lighting on the vehicle.
 
 Оригинальные виды автомобиля и отдельная модель 5E-FE сохранены. Модели учебные: точные размеры деталей, местоположение и заводская трассировка не подтверждены (кроме явно указанных габаритов аналогов по каталогам); не использовать для изготовления, подбора или вместо руководства по ремонту. The original vehicle views and standalone engine remain unchanged. Catalogue envelope dimensions are recorded where available, but the geometry, target vehicle fitment, physical mounting locations and repair settings are not factory-verified.
 
@@ -174,5 +178,18 @@ Asset references and reproducible modeling script: [model/parts](model/parts/REA
 ![Pivot and release tab](docs/parts-stage-wiper-tab.png)
 ![Separated hook and blade](docs/parts-stage-wiper-removed.png)
 ![Reinstalled blade](docs/parts-stage-wiper-locked.png)
+
+### Фара / Headlamp
+
+<img src="docs/parts/22-headlamp-h4.jpg" width="260" alt="Original H4 bulb with two filaments and P43t flange"> <img src="docs/parts/23-headlamp-front.jpg" width="320" alt="Original photo-based EXZ10 left headlamp">
+
+<img src="docs/parts/24-headlamp-rear.jpg" width="320" alt="Rear socket and boot"> <img src="docs/parts/25-headlamp-rear-exploded.jpg" width="320" alt="Separate bulb holder, boot and socket">
+
+![Headlamp in step viewer](docs/parts-stage-headlamp-front.png)
+![Separate H4 bulb](docs/parts-stage-headlamp-h4.png)
+![Unplugged socket](docs/parts-stage-headlamp-unplugged.png)
+![Boot removed](docs/parts-stage-headlamp-boot-off.png)
+![Retainer pivoted and bulb withdrawn](docs/parts-stage-headlamp-extracted.png)
+![Rear closed again](docs/parts-stage-headlamp-closed.png)
 
 Проверка новых сцен / New scene test: start the production preview at port 4173 and run npm run test:parts. The test covers step transitions, separate part selection, staged action playback and slider, terminal order, repeatable duplicate hardware, offline PWA navigation and reload, original car Detail view, and responsive widths.

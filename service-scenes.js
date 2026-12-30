@@ -1,5 +1,35 @@
 // Stable part IDs are independent of step numbers and vehicle-specific assets.
 export const serviceParts = {
+  "electric.headlamp.h4": { title: "Лампа H4", file: "headlamp-h4.glb" },
+  "electric.headlamp.boot": {
+    title: "Резиновый чехол",
+    file: "headlamp-dust-boot.glb",
+  },
+  "electric.headlamp.connector": {
+    title: "Колодка H4",
+    file: "headlamp-h4-connector.glb",
+  },
+  "electric.headlamp.holder": {
+    title: "Посадочное место лампы",
+    file: "headlamp-bulb-holder.glb",
+  },
+  "electric.headlamp.spring": {
+    title: "Фиксирующая пружина",
+    file: "headlamp-retaining-spring.glb",
+  },
+  "electric.headlamp.case_lh": {
+    title: "Левый корпус фары",
+    file: "headlamp-housing-lh.glb",
+  },
+  "electric.headlamp.lens_lh": {
+    title: "Рассеиватель фары",
+    file: "headlamp-lens-lh.glb",
+  },
+  "electric.headlamp.reflectors_lh": {
+    title: "Отражатели фары",
+    file: "headlamp-reflectors-lh.glb",
+  },
+
   "engine.oil.filter": {
     title: "Масляный фильтр",
     file: "oil-filter-w68-3.glb",
@@ -634,7 +664,147 @@ export const wiperScenes = [
     },
   },
 ];
+const hBulb = "electric.headlamp.h4";
+const hBoot = "electric.headlamp.boot";
+const hSocket = "electric.headlamp.connector";
+const hSeat = "electric.headlamp.holder";
+const hSpring = "electric.headlamp.spring";
+const hCase = "electric.headlamp.case_lh";
+const hLens = "electric.headlamp.lens_lh";
+const hReflect = "electric.headlamp.reflectors_lh";
+const headlampIds = [
+  hBulb,
+  hBoot,
+  hSocket,
+  hSeat,
+  hSpring,
+  hCase,
+  hLens,
+  hReflect,
+];
+const lampBase = {
+  mode: 5,
+  ids: headlampIds,
+  transforms: {
+    [hSpring]: pose(-0.029, -0.003, 0),
+    [hSocket]: pose(0, -0.018, 0),
+  },
+  displayRotation: [Math.PI / 2, 0, 0],
+  partRotations: Object.fromEntries(
+    [hCase, hLens, hReflect].map((id) => [id, [Math.PI / 2, 0, 0]]),
+  ),
+  partDirections: {
+    [hBulb]: [1, 0.45, 1.55],
+    [hCase]: [0.15, 0.2, -1.6],
+    [hLens]: [0.3, 0.2, 1.5],
+    [hReflect]: [0.15, 0.2, 1.5],
+    [hBoot]: [0.7, -1.4, 0.8],
+    [hSocket]: [0.6, 1.1, 0.8],
+    [hSeat]: [0.4, -1.4, 0.65],
+    [hSpring]: [0.4, -1.4, 0.65],
+  },
+  direction: [0.15, 0.2, 1.8],
+  fitScale: 1.25,
+};
+const rearDetail = {
+  ...lampBase,
+  ids: [hSocket, hBoot, hSpring, hBulb, hSeat, hCase],
+  direction: [0.65, 0.5, -1.6],
+  localFocus: {
+    part: hSeat,
+    node: "open_metal_seat",
+    padding: 0.014,
+    exclude: [hCase],
+  },
+  fitScale: 1.3,
+};
+const socketOut = [
+  { offset: [0, -0.043, 0], to: 0.22 },
+  { offset: [0.105, 0, 0], from: 0.22, to: 0.45 },
+];
+const bootOut = [
+  { offset: [0, -0.06, 0], from: 0.45, to: 0.75 },
+  { offset: [-0.11, 0, 0], from: 0.75 },
+];
+export const lampScenes = [
+  {
+    ...lampBase,
+    title: "Левая фара EXZ10 и лампа H4",
+    info: "По таблице Stanley для EXZ1# 1999.8–2003.3 — галогенная H4 12 В 60/55 Вт. Сверьте маркировку своей фары. Наглядная левая фара по фотографии EXZ10: корпус, рассеиватель, отражатели, лампа и её крепление можно рассмотреть отдельно. Это не заводской CAD и не расчёт света. Выключите свет, выньте ключ, дайте фаре остыть.",
+  },
+  {
+    ...rearDetail,
+    title: "Снятие колодки и резинового чехла",
+    info: "Сначала тяните за корпус колодки, освободив имеющийся фиксатор, а не за провод. Затем снимите отдельный резиновый чехол за выступы. Место работы показано сзади фары; короткие провода и положение креплений условные. Не продолжайте с оплавленной колодкой.",
+    motion: {
+      title: "Открытие заднего доступа",
+      labelStart: "Закрыто",
+      labelEnd: "Разъём и чехол сняты",
+      items: {
+        [hSocket]: { segments: socketOut },
+        [hBoot]: { segments: bootOut },
+      },
+    },
+  },
+  {
+    ...rearDetail,
+    ids: [hBulb, hSpring, hSeat, hCase],
+    direction: [1.25, 0.6, -1.25],
+    title: "Фиксатор и смена лампы",
+    info: "Удерживая цоколь, нажмите на пружину, выведите её из зацепления и отведите. Извлеките лампу назад. Вставьте новую, совместив три выступа P43t с пазами, затем защёлкните пружину. Модель обозначает замену однотипной лампой; оранжевый участок условно выделяет место освобождения. Не касайтесь стекла пальцами. Точная форма защёлки и её движение могут отличаться.",
+    motion: {
+      title: "Снятие, установка и фиксация H4",
+      labelStart: "Старая лампа",
+      labelEnd: "Новая лампа зафиксирована",
+      items: {
+        [hSpring]: {
+          segments: [
+            { rotation: [0, 0, -Math.PI * 0.55], to: 0.22 },
+            { rotation: [0, 0, Math.PI * 0.55], from: 0.8 },
+          ],
+        },
+        [hBulb]: {
+          segments: [
+            { offset: [0, -0.088, 0], from: 0.22, to: 0.45 },
+            { offset: [0, 0.088, 0], from: 0.56, to: 0.8 },
+          ],
+        },
+      },
+    },
+  },
+  {
+    ...rearDetail,
+    title: "Закрытие фары после замены",
+    transforms: {
+      ...lampBase.transforms,
+      [hSocket]: pose(0.105, -0.061, 0),
+      [hBoot]: pose(-0.11, -0.06, 0),
+    },
+    info: "Установите чехол меткой вверх, расправьте кромки, затем подключите колодку до упора. После сборки уберите инструмент и проверьте ближний и дальний свет на автомобиле перед стеной. Проверка пучка выполняется в реальности, не в модели; при изменении границы обратитесь на регулировку.",
+    motion: {
+      title: "Установка чехла и колодки",
+      labelStart: "Открыто",
+      labelEnd: "Закрыто",
+      items: {
+        [hBoot]: {
+          segments: [
+            { offset: [0.11, 0, 0], to: 0.24 },
+            { offset: [0, 0.06, 0], from: 0.24, to: 0.54 },
+          ],
+        },
+        [hSocket]: {
+          segments: [
+            { offset: [-0.105, 0, 0], from: 0.54, to: 0.78 },
+            { offset: [0, 0.043, 0], from: 0.78 },
+          ],
+        },
+      },
+    },
+  },
+];
+
 const scenesByGuide = {
+  lamp: lampScenes,
   oil: oilScenes,
   filter: airScenes,
   battery: batteryScenes,

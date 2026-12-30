@@ -6,6 +6,7 @@ import {
   airScenes,
   batteryScenes,
   wiperScenes,
+  lampScenes,
   getStepScene,
 } from "./service-scenes.js";
 import { guides } from "./guides.js";
@@ -26,12 +27,42 @@ for (const spec of [
   ...airScenes,
   ...batteryScenes,
   ...wiperScenes,
+  ...lampScenes,
 ])
   for (const id of spec.ids || []) {
     assert(serviceParts[id]);
     assert(existsSync("public/parts/raum-5efe/" + serviceParts[id].file));
   }
-assert.equal(getStepScene("lamp", 0), null);
+assert.equal(getStepScene("washer", 0), null);
+assert.equal(lampScenes.length, guides.find((g) => g[0] === "lamp")[6].length);
+const lampAccess = lampScenes[1].motion.items,
+  lampInstall = lampScenes[3].motion.items,
+  lampChange = lampScenes[2].motion.items;
+const lampConnector = "electric.headlamp.connector",
+  lampBoot = "electric.headlamp.boot",
+  lampSpring = "electric.headlamp.spring",
+  lampBulb = "electric.headlamp.h4";
+assert.equal(
+  lampAccess[lampConnector].segments.at(-1).to,
+  lampAccess[lampBoot].segments[0].from,
+);
+assert.equal(
+  lampInstall[lampBoot].segments.at(-1).to,
+  lampInstall[lampConnector].segments[0].from,
+);
+assert.equal(
+  lampChange[lampSpring].segments[0].to,
+  lampChange[lampBulb].segments[0].from,
+);
+assert.equal(
+  lampChange[lampBulb].segments.at(-1).to,
+  lampChange[lampSpring].segments.at(-1).from,
+);
+assert(lampChange[lampBulb].segments[0].offset[1] < -0.06);
+assert.equal(
+  lampChange[lampBulb].segments[0].offset[1],
+  -lampChange[lampBulb].segments[1].offset[1],
+);
 const wRemove = wiperScenes[2].motion.items,
   wInstall = wiperScenes[3].motion.items;
 assert.equal(
@@ -85,10 +116,11 @@ try {
   });
   const batteryOnly = process.env.BATTERY_ONLY === "1";
   const wiperOnly = process.env.WIPER_ONLY === "1";
+  const lampOnly = process.env.LAMP_ONLY === "1";
   await page.goto(
-    `http://127.0.0.1:4173/#${wiperOnly ? "wiper" : batteryOnly ? "battery" : "oil"}`,
+    `http://127.0.0.1:4173/#${lampOnly ? "lamp" : wiperOnly ? "wiper" : batteryOnly ? "battery" : "oil"}`,
   );
-  if (!batteryOnly && !wiperOnly) {
+  if (!batteryOnly && !wiperOnly && !lampOnly) {
     await page.waitForSelector(".modes button:last-child");
     assert.equal(
       await page.locator("#step h2").textContent(),
@@ -362,7 +394,7 @@ try {
     await page.context().setOffline(true);
     await page.reload();
   }
-  if (!wiperOnly) {
+  if (!wiperOnly && !lampOnly) {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.evaluate(() => {
       location.hash = "battery";
@@ -464,7 +496,7 @@ try {
       "Работа завершена",
     );
   }
-  if (!batteryOnly) {
+  if (!batteryOnly && !lampOnly) {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.evaluate(() => {
       location.hash = "wiper";
@@ -542,9 +574,85 @@ try {
       "Работа завершена",
     );
   }
+  if (!batteryOnly && !wiperOnly) {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.evaluate(() => {
+      location.hash = "lamp";
+    });
+    const ready = async (ids) =>
+      page.waitForSelector(
+        `.scene[data-stage-state="ready"][data-stage-parts="${ids.join(",")}"]`,
+      );
+    const shot = async (name) => {
+      if (process.env.DOCS === "1")
+        await page
+          .locator(".viewer")
+          .screenshot({ path: `docs/parts-stage-${name}.png` });
+    };
+    const slide = async (v) => {
+      await page.locator("#stage-progress").fill(String(v));
+      await page.waitForSelector(`.scene[data-stage-motion="${v / 100}"]`);
+      return page.locator(".scene canvas").screenshot();
+    };
+    await ready(lampScenes[0].ids);
+    await shot("headlamp-front");
+    for (const key of lampScenes[0].ids) {
+      await page.locator(`[data-part="${key}"]`).click();
+      await ready([key]);
+      assert.equal(
+        await page.locator(".scene").getAttribute("data-stage-instances"),
+        "1",
+      );
+      if (key === lampBulb) await shot("headlamp-h4");
+    }
+    await page.locator("#next").click();
+    await ready(lampScenes[1].ids);
+    await page.waitForSelector('.scene[data-stage-focus="open_metal_seat"]');
+    const closed = await page.locator(".scene canvas").screenshot();
+    const unplugged = await slide(45);
+    assert(!closed.equals(unplugged));
+    await shot("headlamp-unplugged");
+    const opened = await slide(100);
+    assert(!unplugged.equals(opened));
+    await shot("headlamp-boot-off");
+    await page.locator("#next").click();
+    await ready(lampScenes[2].ids);
+    const seated = await page.locator(".scene canvas").screenshot();
+    const unclipped = await slide(22);
+    assert(!seated.equals(unclipped));
+    await shot("headlamp-unclipped");
+    const extracted = await slide(50);
+    assert(!unclipped.equals(extracted));
+    await shot("headlamp-extracted");
+    const replaced = await slide(100);
+    assert(!extracted.equals(replaced));
+    await page.locator("#next").click();
+    await ready(lampScenes[3].ids);
+    const start = await page.locator(".scene canvas").screenshot();
+    const covered = await slide(54);
+    assert(!start.equals(covered));
+    const finish = await slide(100);
+    assert(!covered.equals(finish));
+    await shot("headlamp-closed");
+    await page.reload();
+    await ready(lampScenes[3].ids);
+    for (const width of [320, 390, 768, 1280]) {
+      await page.setViewportSize({ width, height: 900 });
+      assert(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth <= innerWidth,
+        ),
+      );
+    }
+    await page.locator("#next").click();
+    assert.equal(
+      await page.locator("#step h2").textContent(),
+      "Работа завершена",
+    );
+  }
   assert.deepEqual(errors, []);
   console.log(
-    `${wiperOnly ? "Wiper" : batteryOnly ? "Battery" : "Oil, air, battery and wiper"} scenes, phased actions, repeated hardware, individual GLBs, offline navigation and four viewports OK`,
+    `${lampOnly ? "Headlamp" : wiperOnly ? "Wiper" : batteryOnly ? "Battery" : "Oil, air, battery, wiper and headlamp"} scenes, phased actions, repeated hardware, individual GLBs, offline navigation and four viewports OK`,
   );
 } finally {
   await browser.close();
