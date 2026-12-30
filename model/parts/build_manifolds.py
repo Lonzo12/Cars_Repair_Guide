@@ -145,7 +145,9 @@ for x in stations:
  # Four open connections to plenum; upper end of runner penetrates cavity.
  cut(pl,cylinder('_plenum_runner_port',15.5,57,(end,105,107),cast,'Z',72))
  objs.append(tube('intake.manifold.hollow_curved_runner',[(x,8,0),(x,28,1),(x,53,13),(x*.97,90,40),(x*.87,124,73),(end,120,98),(end,105,116)],(20,19),15.2,cast))
+cut(pl,cylinder('_brake_booster_vacuum_through_port',4.5,36,(115,105,190),cast,'Z',64))
 objs.append(pl)
+objs.append(lathe('intake.manifold.integral_brake_booster_vacuum_takeoff',[(4.5,186),(8.2,186),(7.2,197),(6.5,210),(7.5,210),(7.5,213),(4.5,213)],cast,n=80,centre=(115,105,0)))
 thfl=block('intake.manifold.machined_throttle_flange',(-153,105,144),(9,79,79),mach,5)
 cut(thfl,cylinder('_throttle_flange_open_bore',29,25,(-153,105,144),mach,'X',96))
 for u in [-30,30]:

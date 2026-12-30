@@ -3,7 +3,7 @@ import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
 const counts={a244l_planetary_rows:199,a244l_reverse_brake:34,a244l_counter_gears:60,a244l_mechanical_train:466};
 for(const [id,n] of Object.entries(counts))assert.equal(validateAssembly(vid,getAssembly(vid,id)),n);
-assert.equal(filterParts(getVehicle(vid)).length,1434);
+assert.equal(filterParts(getVehicle(vid)).length,1476);
 const all=assemblyInstances(getAssembly(vid,'a244l_mechanical_train'));assert.equal(new Set(all.map(x=>x.partId)).size,125);
 const sun='engine.transmission.a244l_clutch_sun_gear';
 assert.equal(all.filter(x=>x.partId===sun).length,1);

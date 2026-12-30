@@ -22,9 +22,9 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot('air-cleaner-mobile');
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);
  await p.context().setOffline(true);await p.goto(root+'/'+assemblyHref(vid,'air_intake_interface'));await settle(20);await p.context().setOffline(false);
- await p.setViewportSize({width:1200,height:900});await p.goto(root+'/'+assemblyHref(vid,'engine_bay'));await bay(565);await shot('air-engine-bay-overview-desktop');
+ await p.setViewportSize({width:1200,height:900});await p.goto(root+'/'+assemblyHref(vid,'engine_bay'));await bay(594);await shot('air-engine-bay-overview-desktop');
  await p.locator('[data-isolate-section="air_cleaner"]').click();await bay(19);await shot('air-engine-bay-isolated-desktop');
- await p.locator('#assembly-overview').click();await bay(565);
+ await p.locator('#assembly-overview').click();await bay(594);
  await p.goto(root+'/#filter');await p.waitForSelector('.scene[data-stage-state="ready"][data-stage-instances="23"]');
  assert.equal(await p.locator('.stage-assembly-link').getAttribute('href'),assemblyHref(vid,'air_cleaner_with_iat'));
  await shot('air-guide-overview-desktop');
@@ -40,5 +40,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot('air-guide-mobile');
  await p.locator('.stage-assembly-link').click();await settle(23);
  assert.deepEqual(errors,[]);
- console.log('AIR_BROWSER_PASS: 19 and 20 instance routes, explode, filter/mount isolation, direct bracket, mobile/offline, 565 bay and 19 air section, all filter-guide steps and assembly link');
+ console.log('AIR_BROWSER_PASS: 19 and 20 instance routes, explode, filter/mount isolation, direct bracket, mobile/offline, 594 bay and 19 air section, all filter-guide steps and assembly link');
 }finally{await b.close()}

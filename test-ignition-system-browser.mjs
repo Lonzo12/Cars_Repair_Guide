@@ -66,7 +66,7 @@ try {
   await p.context().setOffline(false);
   await p.setViewportSize({ width: 1200, height: 900 });
   await p.goto(root + "/" + assemblyHref(vid, "engine_bay"));
-  await ready(565, true);
+  await ready(594, true);
   await shot("ignition-engine-bay-desktop");
   await p.locator('[data-isolate-section="ignition_system"]').click();
   await ready(26, true);
@@ -98,9 +98,9 @@ try {
   await section.locator('[data-isolate-section="ignition_system"]').click();
   await ready(26, true);
   await p.locator("#assembly-show-all").click();
-  await ready(1260, true);
+  await ready(1311, true);
   await p.locator("#assembly-overview").click();
-  await ready(565, true);
+  await ready(594, true);
   await p.goto(root + "/#ignition");
   await p.waitForSelector(
     '.scene[data-stage-state="ready"][data-stage-instances="27"]',
@@ -114,7 +114,7 @@ try {
   await ready(27);
   assert.deepEqual(errors, []);
   console.log(
-    "IGNITION_SYSTEM_BROWSER_PASS: 26/27 assembly, explosion, coil direct, mobile/offline, all 1260, section shared plugs, guide link",
+    "IGNITION_SYSTEM_BROWSER_PASS: 26/27 assembly, explosion, coil direct, mobile/offline, all 1311, section shared plugs, guide link",
   );
 } finally {
   await b.close();

@@ -22,11 +22,11 @@ try{
  await p.goto(root+'/'+partHref(vid,'engine.fuel.pump_impeller'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert((await host.locator('canvas').screenshot()).length>2000);await shot('fuel-pump-impeller-desktop');
  await route('fuel_pump',32);await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot('fuel-pump-mobile');
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await route('fuel_pump',32);await p.context().setOffline(false);
- await p.setViewportSize({width:1200,height:900});await p.goto(root+'/'+assemblyHref(vid,'engine_bay'));await ready(565,true);await shot('fuel-bay-overview-desktop');
+ await p.setViewportSize({width:1200,height:900});await p.goto(root+'/'+assemblyHref(vid,'engine_bay'));await ready(594,true);await shot('fuel-bay-overview-desktop');
  const sec=p.locator('.assembly-section').filter({has:p.locator('[data-isolate-section="fuel_filter_supply"]')});
  await sec.locator('[data-isolate-section="fuel_filter_supply"]').click();await ready(23,true);await shot('fuel-bay-isolated-desktop');
  assert.equal(await sec.locator('.assembly-shared-row').count(),3);await sec.locator('.assembly-shared-row').first().locator('button').click();await ready(1,true);
- await p.locator('#assembly-show-all').click();await ready(1260,true);console.log('all bay 1260 loaded');
- await p.locator('#assembly-overview').click();await ready(565,true);assert.deepEqual(errors,[]);
- console.log('FUEL_BROWSER_PASS: filter/feed/return/pump, explosion and isolation, mobile/offline, canonical rail, full 1260 engine bay');
+ await p.locator('#assembly-show-all').click();await ready(1311,true);console.log('all bay 1311 loaded');
+ await p.locator('#assembly-overview').click();await ready(594,true);assert.deepEqual(errors,[]);
+ console.log('FUEL_BROWSER_PASS: filter/feed/return/pump, explosion and isolation, mobile/offline, canonical rail, full 1311 engine bay');
 }finally{await b.close()}
