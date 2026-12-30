@@ -17,7 +17,7 @@ for name,expected in checks:
  else:
   # Visual estimate only, not a measured OEM dimension. Check nonzero geometry
   # and plausible scale rather than pretending the mesh is factory calibrated.
-  assert min(dims)>0 and max(dims)<(800 if name in ('wiper-protection-context.glb','oil-preparation-context.glb') else 600), dims
+  assert min(dims)>0 and max(dims)<(800 if name.startswith('radiator-') or name in ('wiper-protection-context.glb','oil-preparation-context.glb') else 600), dims
  # Ray tests use Blender's imported metre coordinates. Verify actual voids,
  # not opaque decals, without treating the visual model as a production drawing.
  def ray(name,start,direction):
@@ -326,4 +326,24 @@ for name,expected in checks:
  if name=='cooling-bypass-hose.glb':
   hit,pt=ray('cooling.bypass_hose.open_moulded_hose',(-.02,0,0),(1,0,0))
   assert not hit or pt.x>.022,'hose inlet blocked'
+
+ if name=='radiator-tube.glb':
+  assert abs(dims[1]-26)<.15 and abs(dims[2]-325)<.15
+  assert not ray('radiator.core.open_flat_coolant_tube',(0,0,.18),(0,0,-1))[0],'flat tube lumen blocked'
+ if name=='radiator-header-plate.glb':
+  for j in range(70):
+   x=(-312.4+j*((628-3.2)/69))*.001
+   assert not ray('radiator.core.header_plate_open_tube_slots',(x,0,.008),(0,0,-1))[0],'header tube slot blocked'
+ if name in ('radiator-upper-tank.glb','radiator-lower-tank.glb'):
+  prefix='radiator.'+name.replace('radiator-','').replace('.glb','')+'.hollow_moulded_shell'
+  hit,pt=ray(prefix,(0,0,-.016),(0,0,1));assert hit and pt.z>.025,'tank cavity filled'
+  x=-.190 if 'upper' in name else .210
+  hit,pt=ray(prefix,(x,.065,.020),(0,-1,0));assert hit and pt.y<0,'tank hose neck blocked'
+ if name=='radiator-fan-shroud.glb':
+  assert not ray('radiator.shroud.open_rectangular_frame',(-.185,.05,.05),(0,-1,0))[0],'shroud aperture blocked'
+ if name=='radiator-motor-can.glb':
+  assert not ray('radiator.motor.bearing_open_boss',(0,-.03,0),(0,1,0))[0],'bearing bore blocked'
+ if name=='radiator-reserve-tank.glb':
+  hit,pt=ray('radiator.reserve_tank.hollow_moulded_shell',(0,0,.18),(0,0,-1))
+  assert hit and pt.z<.03,'reserve tank neck/cavity blocked'
 print('ALL_IMPORTED_AND_BOUNDS_CHECKED',flush=True)

@@ -126,3 +126,9 @@ Four additional bolts/nut with true relief and bore geometry, plus two explanato
 `blender -b --factory-startup --python model/parts/build_cooling.py` generates the parts; `python model/parts/build_cooling_assemblies.py` updates the registry and separate assemblies; `node test-cooling-assemblies.mjs` checks the viewer. Kit references do not establish separately orderable parts.
 
 Первое открытие 3D-сборки может происходить до установки контроля service worker. Проверенные SHA-256 модели с версионированными URL сохраняются непосредственно в cache storage до сообщения о готовности (если браузер разрешает хранение), без повторного сетевого запроса. `node test-engine-first-cache.mjs` воспроизводит этот сценарий, проверяет 34 URL и офлайн-перезагрузку внешнего вида двигателя.
+
+## Партия 19 / Batch 19 — radiator, fan and reserve tank
+
+47 самостоятельных физических моделей по EXZ10 EPC (радиатор EXZ10 16400-11820, не EXZ15) и сердцевине аналога Fenix TOY2225-PA26A: площадь трубок/оребрения 628×325×26 мм. Визуально представлены 70 трубок и 69 отдельных гофрированных лент, коллекторы, боковые профили, бачки, прокладки и обжимные лепестки, пятилопастное колесо и диффузор, компоненты условного электродвигателя, детали крышки радиатора, опоры, теплообменник АКПП, расширительный бачок с крышкой, кронштейном, шланги и хомуты. Корпус и основные наружные детали загружаются первыми, внутренности — по выбору. 281 экземпляр радиатора (36 уникальных), 7 экземпляров бачка (6 уникальных). Номинал Fenix относится к аналогу сердцевины, остальные величины, количество трубок и магнитов, общая компоновка, материалы и трассы визуальные. Шланги и хомуты доступны отдельно, реальные трассы будут уточняться при размещении. Не регламент ремонта.
+
+`blender -b --factory-startup --python model/parts/build_radiator.py`; `python model/parts/build_radiator_assemblies.py`; `node test-radiator-assembly.mjs`.

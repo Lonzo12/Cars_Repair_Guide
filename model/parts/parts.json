@@ -4875,6 +4875,768 @@
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=51"
       ],
       "geometryCertainty": "Original educational geometry. Only thermostat reference equivalent flange diameter sourced; other dimensions, vane/ball counts, material choices, routing, flange patterns, mating positions and fasteners illustrative. No hydraulic, thermal or repair specification."
+    },
+    {
+      "id": "engine.cooling.radiator_tube",
+      "nameRu": "Плоская трубка сердцевины радиатора",
+      "nameEn": "Radiator core flat coolant tube",
+      "asset": "public/parts/raum-5efe/radiator-tube.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16403-11820, не утверждается отдельный артикул; ориентир по габаритам сердцевины аналога Fenix TOY2225-PA26A 628×325×26 мм; шаг трубок и лент условный",
+      "oemReference": "16403-11820",
+      "dimensionsMm": {
+        "equivalentCoreTubeAndFinWidth": 628,
+        "equivalentCoreTubeAndFinHeight": 325,
+        "equivalentCoreThickness": 26
+      },
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680",
+        "https://www.fenixcooling.co.nz/products/toy2225pa26a"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_fin_strip",
+      "nameRu": "Гофрированная лента оребрения радиатора",
+      "nameEn": "Radiator core corrugated fin strip",
+      "asset": "public/parts/raum-5efe/radiator-fin-strip.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16403-11820, не утверждается отдельный артикул; ориентир по габаритам сердцевины аналога Fenix TOY2225-PA26A 628×325×26 мм; шаг трубок и лент условный",
+      "oemReference": "16403-11820",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680",
+        "https://www.fenixcooling.co.nz/products/toy2225pa26a"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_header_plate",
+      "nameRu": "Коллекторная пластина сердцевины радиатора",
+      "nameEn": "Radiator header plate",
+      "asset": "public/parts/raum-5efe/radiator-header-plate.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16403-11820, не утверждается отдельный артикул; ориентир по габаритам сердцевины аналога Fenix TOY2225-PA26A 628×325×26 мм; шаг трубок и лент условный",
+      "oemReference": "16403-11820",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680",
+        "https://www.fenixcooling.co.nz/products/toy2225pa26a"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_side_rail",
+      "nameRu": "Боковой профиль сердцевины радиатора",
+      "nameEn": "Radiator side rail",
+      "asset": "public/parts/raum-5efe/radiator-side-rail.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16403-11820, не утверждается отдельный артикул; ориентир по габаритам сердцевины аналога Fenix TOY2225-PA26A 628×325×26 мм; шаг трубок и лент условный",
+      "oemReference": "16403-11820",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680",
+        "https://www.fenixcooling.co.nz/products/toy2225pa26a"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_upper_tank",
+      "nameRu": "Верхний бачок радиатора",
+      "nameEn": "Radiator upper tank",
+      "asset": "public/parts/raum-5efe/radiator-upper-tank.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16400-11820, не утверждается отдельный артикул",
+      "oemReference": "16400-11820",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680",
+        "https://www.fenixcooling.co.nz/products/toy2225pa26a"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_lower_tank",
+      "nameRu": "Нижний бачок радиатора",
+      "nameEn": "Radiator lower tank",
+      "asset": "public/parts/raum-5efe/radiator-lower-tank.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16400-11820, не утверждается отдельный артикул",
+      "oemReference": "16400-11820",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680",
+        "https://www.fenixcooling.co.nz/products/toy2225pa26a"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_tank_gasket",
+      "nameRu": "Прокладка бачка радиатора",
+      "nameEn": "Radiator tank perimeter gasket",
+      "asset": "public/parts/raum-5efe/radiator-tank-gasket.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_crimp_tab",
+      "nameRu": "Обжимной лепесток коллектора радиатора",
+      "nameEn": "Radiator header crimp tab",
+      "asset": "public/parts/raum-5efe/radiator-crimp-tab.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16403-11820, не утверждается отдельный артикул",
+      "oemReference": "16403-11820",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_fan_wheel",
+      "nameRu": "Крыльчатка вентилятора радиатора",
+      "nameEn": "Cooling fan molded wheel",
+      "asset": "public/parts/raum-5efe/radiator-fan-wheel.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "16361-11030",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_fan_shroud",
+      "nameRu": "Диффузор вентилятора радиатора",
+      "nameEn": "Cooling fan shroud",
+      "asset": "public/parts/raum-5efe/radiator-fan-shroud.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "16711-11260",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_motor_can",
+      "nameRu": "Корпус электродвигателя вентилятора",
+      "nameEn": "Cooling fan motor housing",
+      "asset": "public/parts/raum-5efe/radiator-motor-can.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16363-11110, не утверждается отдельный артикул",
+      "oemReference": "16363-11110",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_motor_magnet",
+      "nameRu": "Ферритовый магнит электродвигателя вентилятора",
+      "nameEn": "Cooling fan motor permanent magnet",
+      "asset": "public/parts/raum-5efe/radiator-motor-magnet.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16363-11110, не утверждается отдельный артикул",
+      "oemReference": "16363-11110",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_motor_armature",
+      "nameRu": "Якорь электродвигателя вентилятора",
+      "nameEn": "Cooling fan motor armature and commutator",
+      "asset": "public/parts/raum-5efe/radiator-motor-armature.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16363-11110, не утверждается отдельный артикул",
+      "oemReference": "16363-11110",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_motor_bearing",
+      "nameRu": "Подшипник электродвигателя вентилятора",
+      "nameEn": "Cooling fan motor bearing",
+      "asset": "public/parts/raum-5efe/radiator-motor-bearing.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16363-11110, не утверждается отдельный артикул",
+      "oemReference": "16363-11110",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_motor_endplate",
+      "nameRu": "Задняя крышка электродвигателя вентилятора",
+      "nameEn": "Cooling fan motor endplate",
+      "asset": "public/parts/raum-5efe/radiator-motor-endplate.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16363-11110, не утверждается отдельный артикул",
+      "oemReference": "16363-11110",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_motor_brush_holder",
+      "nameRu": "Щёткодержатель электродвигателя вентилятора",
+      "nameEn": "Cooling fan motor brush carrier",
+      "asset": "public/parts/raum-5efe/radiator-motor-brush-holder.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16363-11110, не утверждается отдельный артикул",
+      "oemReference": "16363-11110",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_motor_brush",
+      "nameRu": "Графитовая щётка электродвигателя вентилятора",
+      "nameEn": "Cooling fan motor carbon brush",
+      "asset": "public/parts/raum-5efe/radiator-motor-brush.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16363-11110, не утверждается отдельный артикул",
+      "oemReference": "16363-11110",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_motor_brush_spring",
+      "nameRu": "Пружина щётки электродвигателя вентилятора",
+      "nameEn": "Cooling fan motor brush spring",
+      "asset": "public/parts/raum-5efe/radiator-motor-brush-spring.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16363-11110, не утверждается отдельный артикул",
+      "oemReference": "16363-11110",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_motor_connector",
+      "nameRu": "Разъём электродвигателя вентилятора",
+      "nameEn": "Cooling fan motor connector and pigtail",
+      "asset": "public/parts/raum-5efe/radiator-motor-connector.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16363-11110, не утверждается отдельный артикул",
+      "oemReference": "16363-11110",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_motor_screw",
+      "nameRu": "Винт корпуса электродвигателя вентилятора",
+      "nameEn": "Cooling fan motor housing screw",
+      "asset": "public/parts/raum-5efe/radiator-motor-screw.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_shroud_bolt",
+      "nameRu": "Болт диффузора вентилятора",
+      "nameEn": "Cooling fan shroud mounting bolt",
+      "asset": "public/parts/raum-5efe/radiator-shroud-bolt.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90099-04117",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_support_bolt",
+      "nameRu": "Болт верхней опоры радиатора",
+      "nameEn": "Radiator upper support bolt",
+      "asset": "public/parts/raum-5efe/radiator-support-bolt.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90119-06802",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_fan_nut",
+      "nameRu": "Гайка крыльчатки вентилятора",
+      "nameEn": "Cooling fan wheel lock nut",
+      "asset": "public/parts/raum-5efe/radiator-fan-nut.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90099-05164",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_pressure_cap_shell",
+      "nameRu": "Корпус крышки радиатора",
+      "nameEn": "Radiator pressure cap shell",
+      "asset": "public/parts/raum-5efe/radiator-pressure-cap-shell.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16401-72090, не утверждается отдельный артикул; один каталожный вариант крышки, применимость уточнить по номеру кузова",
+      "oemReference": "16401-72090",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_pressure_cap_seal",
+      "nameRu": "Уплотнение крышки радиатора",
+      "nameEn": "Radiator cap gasket",
+      "asset": "public/parts/raum-5efe/radiator-pressure-cap-seal.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16401-72090, не утверждается отдельный артикул; один каталожный вариант крышки, применимость уточнить по номеру кузова",
+      "oemReference": "16401-72090",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_pressure_cap_valve",
+      "nameRu": "Тарелка клапана крышки радиатора",
+      "nameEn": "Radiator cap valve plate",
+      "asset": "public/parts/raum-5efe/radiator-pressure-cap-valve.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16401-72090, не утверждается отдельный артикул; один каталожный вариант крышки, применимость уточнить по номеру кузова",
+      "oemReference": "16401-72090",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_pressure_cap_valve_seal",
+      "nameRu": "Эластичное уплотнение клапана крышки радиатора",
+      "nameEn": "Radiator cap valve seal",
+      "asset": "public/parts/raum-5efe/radiator-pressure-cap-valve-seal.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16401-72090, не утверждается отдельный артикул; один каталожный вариант крышки, применимость уточнить по номеру кузова",
+      "oemReference": "16401-72090",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_pressure_cap_spring",
+      "nameRu": "Пружина крышки радиатора",
+      "nameEn": "Radiator cap valve spring",
+      "asset": "public/parts/raum-5efe/radiator-pressure-cap-spring.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16401-72090, не утверждается отдельный артикул; один каталожный вариант крышки, применимость уточнить по номеру кузова",
+      "oemReference": "16401-72090",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_pressure_cap_pin",
+      "nameRu": "Шток крышки радиатора",
+      "nameEn": "Radiator cap centre pin",
+      "asset": "public/parts/raum-5efe/radiator-pressure-cap-pin.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физический компонент узла 16401-72090, не утверждается отдельный артикул; один каталожный вариант крышки, применимость уточнить по номеру кузова",
+      "oemReference": "16401-72090",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_upper_support",
+      "nameRu": "Верхняя опора радиатора",
+      "nameEn": "Radiator upper support",
+      "asset": "public/parts/raum-5efe/radiator-upper-support.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "16533-11050",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_lower_support",
+      "nameRu": "Нижняя резиновая опора радиатора",
+      "nameEn": "Radiator lower support",
+      "asset": "public/parts/raum-5efe/radiator-lower-support.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90916-04004",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_reserve_tank",
+      "nameRu": "Расширительный бачок системы охлаждения",
+      "nameEn": "Coolant reserve tank",
+      "asset": "public/parts/raum-5efe/radiator-reserve-tank.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "16470-11090",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_reserve_cap",
+      "nameRu": "Крышка расширительного бачка",
+      "nameEn": "Coolant reserve tank cap",
+      "asset": "public/parts/raum-5efe/radiator-reserve-cap.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "16405-11090",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_reserve_bracket",
+      "nameRu": "Кронштейн расширительного бачка",
+      "nameEn": "Coolant reserve tank mounting bracket",
+      "asset": "public/parts/raum-5efe/radiator-reserve-bracket.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "16611-11050",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_hose_upper",
+      "nameRu": "Верхний шланг радиатора",
+      "nameEn": "Radiator inlet hose",
+      "asset": "public/parts/raum-5efe/radiator-hose-upper.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "16571-11240",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_hose_lower",
+      "nameRu": "Нижний шланг радиатора",
+      "nameEn": "Radiator outlet hose",
+      "asset": "public/parts/raum-5efe/radiator-hose-lower.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "16572-11260",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_hose_inlet",
+      "nameRu": "Входной шланг системы охлаждения",
+      "nameEn": "Water inlet hose",
+      "asset": "public/parts/raum-5efe/radiator-hose-inlet.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "16262-10040",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_hose_bypass_two",
+      "nameRu": "Перепускной шланг №2",
+      "nameEn": "Water bypass hose No.2",
+      "asset": "public/parts/raum-5efe/radiator-hose-bypass-two.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "16264-11080",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_hose_reserve",
+      "nameRu": "Шланг расширительного бачка",
+      "nameEn": "Coolant reserve tank hose",
+      "asset": "public/parts/raum-5efe/radiator-hose-reserve.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90445-12078",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_main_hose_clamp",
+      "nameRu": "Хомут верхнего и нижнего патрубка радиатора",
+      "nameEn": "Radiator hose spring clamp",
+      "asset": "public/parts/raum-5efe/radiator-main-hose-clamp.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90467-31003",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_inlet_hose_clamp",
+      "nameRu": "Хомут входного шланга охлаждения",
+      "nameEn": "Water inlet hose spring clamp",
+      "asset": "public/parts/raum-5efe/radiator-inlet-hose-clamp.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; 05/1997–04/2002, поздний вариант 90467-34004",
+      "oemReference": "90467-34003",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_reserve_hose_clamp",
+      "nameRu": "Хомут шланга расширительного бачка",
+      "nameEn": "Coolant reserve tank spring clamp",
+      "asset": "public/parts/raum-5efe/radiator-reserve-hose-clamp.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90467-11085",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_at_oil_cooler",
+      "nameRu": "Масляный теплообменник АКПП в радиаторе",
+      "nameEn": "Automatic transmission oil cooler",
+      "asset": "public/parts/raum-5efe/radiator-at-oil-cooler.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "16491-16310",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_at_cooler_fitting",
+      "nameRu": "Штуцер теплообменника АКПП",
+      "nameEn": "Automatic transmission cooler fitting",
+      "asset": "public/parts/raum-5efe/radiator-at-cooler-fitting.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_at_cooler_oring",
+      "nameRu": "Уплотнительное кольцо теплообменника АКПП",
+      "nameEn": "Automatic transmission cooler O-ring",
+      "asset": "public/parts/raum-5efe/radiator-at-cooler-oring.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "16492-62060",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_at_cooler_washer",
+      "nameRu": "Шайба теплообменника АКПП",
+      "nameEn": "Automatic transmission cooler washer",
+      "asset": "public/parts/raum-5efe/radiator-at-cooler-washer.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "16493-74520",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
+    },
+    {
+      "id": "engine.cooling.radiator_at_cooler_nut",
+      "nameRu": "Гайка штуцера теплообменника АКПП",
+      "nameEn": "Automatic transmission cooler flare nut",
+      "asset": "public/parts/raum-5efe/radiator-at-cooler-nut.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "16495-70420",
+      "dimensionsMm": null,
+      "origin": "local visual datum; glTF Y-up, metres",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "geometryCertainty": "Original education model based on EPC and Fenix replacement core nominal dimensions, not exact OEM measurements. Geometry, number of tubes, corrugations, magnets, wire turns, valve structure, routing, clearances and placement illustrative. No flow, electrical, pressure or repair simulation."
     }
   ],
   "integration": {

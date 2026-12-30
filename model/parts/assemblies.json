@@ -25541,6 +25541,5824 @@
           ]
         }
       ]
+    },
+    {
+      "id": "radiator_module",
+      "title": "Радиатор, вентилятор и теплообменник АКПП",
+      "subtitle": "Сердцевина · бачки · электродвигатель · крепления",
+      "group": "cooling",
+      "description": "Визуальная разборная реконструкция радиатора EXZ10: 628×325×26 мм по сердцевине аналога Fenix (не штатный заводской размер), отдельные трубки и гофрированные ленты, коллекторы, бачки, вентилятор, физические части условного электродвигателя, клапан крышки, опоры и теплообменник АКПП. Скрытые компоненты можно выбирать по узлам. Число трубок и лопасти визуальные, размеры крепежа, охлаждающие каналы, посадки, расположение и тип мотора оценочные. Не регламент ремонта.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680",
+        "https://www.fenixcooling.co.nz/products/toy2225pa26a"
+      ],
+      "direction": [
+        0.8,
+        0.5,
+        -1.6
+      ],
+      "groups": [
+        {
+          "id": "core",
+          "title": "Сердцевина: трубки, гофрированные ленты и коллекторы",
+          "instances": [
+            {
+              "id": "tube_01",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.3124,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.056232,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_02",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.30334493,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05460209,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_03",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.29428986,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05297217,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_04",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.28523478,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05134226,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_05",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.27617971,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04971235,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_06",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.26712464,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04808243,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_07",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.25806957,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04645252,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_08",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.24901449,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04482261,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_09",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.23995942,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0431927,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_10",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.23090435,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04156278,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_11",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.22184928,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03993287,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_12",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.2127942,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03830296,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_13",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.20373913,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03667304,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_14",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.19468406,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03504313,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_15",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.18562899,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03341322,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_16",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.17657391,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0317833,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_17",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.16751884,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03015339,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_18",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.15846377,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02852348,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_19",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.1494087,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02689357,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_20",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.14035362,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02526365,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_21",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.13129855,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02363374,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_22",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.12224348,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02200383,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_23",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.11318841,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02037391,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_24",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.10413333,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.018744,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_25",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.09507826,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01711409,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_26",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.08602319,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01548417,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_27",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.07696812,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01385426,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_28",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.06791304,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01222435,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_29",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.05885797,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01059443,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_30",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.0498029,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.00896452,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_31",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.04074783,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.00733461,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_32",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.03169275,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0057047,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_33",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.02263768,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.00407478,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_34",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.01358261,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.00244487,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_35",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                -0.00452754,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.00081496,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_36",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.00452754,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.00081496,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_37",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.01358261,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.00244487,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_38",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.02263768,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.00407478,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_39",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.03169275,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0057047,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_40",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.04074783,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.00733461,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_41",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.0498029,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.00896452,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_42",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.05885797,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01059443,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_43",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.06791304,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01222435,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_44",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.07696812,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01385426,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_45",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.08602319,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01548417,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_46",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.09507826,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01711409,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_47",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.10413333,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.018744,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_48",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.11318841,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02037391,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_49",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.12224348,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02200383,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_50",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.13129855,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02363374,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_51",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.14035362,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02526365,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_52",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.1494087,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02689357,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_53",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.15846377,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02852348,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_54",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.16751884,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03015339,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_55",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.17657391,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0317833,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_56",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.18562899,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03341322,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_57",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.19468406,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03504313,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_58",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.20373913,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03667304,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_59",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.2127942,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03830296,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_60",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.22184928,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03993287,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_61",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.23090435,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04156278,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_62",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.23995942,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0431927,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_63",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.24901449,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04482261,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_64",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.25806957,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04645252,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_65",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.26712464,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04808243,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_66",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.27617971,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04971235,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_67",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.28523478,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05134226,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_68",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.29428986,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05297217,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_69",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.30334493,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05460209,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "tube_70",
+              "partId": "engine.cooling.radiator_tube",
+              "position": [
+                0.3124,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.056232,
+                0.0,
+                0.045
+              ]
+            },
+            {
+              "id": "fin_strip_01",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.30787246,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.056232,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_02",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.29881739,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05460209,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_03",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.28976232,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05297217,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_04",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.28070725,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05134226,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_05",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.27165217,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04971235,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_06",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.2625971,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04808243,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_07",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.25354203,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04645252,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_08",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.24448696,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04482261,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_09",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.23543188,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0431927,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_10",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.22637681,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04156278,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_11",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.21732174,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03993287,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_12",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.20826667,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03830296,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_13",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.19921159,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03667304,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_14",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.19015652,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03504313,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_15",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.18110145,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03341322,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_16",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.17204638,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0317833,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_17",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.1629913,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03015339,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_18",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.15393623,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02852348,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_19",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.14488116,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02689357,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_20",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.13582609,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02526365,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_21",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.12677101,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02363374,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_22",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.11771594,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02200383,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_23",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.10866087,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02037391,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_24",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.0996058,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.018744,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_25",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.09055072,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01711409,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_26",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.08149565,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01548417,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_27",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.07244058,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01385426,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_28",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.06338551,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01222435,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_29",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.05433043,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01059443,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_30",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.04527536,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.00896452,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_31",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.03622029,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.00733461,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_32",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.02716522,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0057047,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_33",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.01811014,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.00407478,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_34",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.00905507,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.00244487,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_35",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.00081496,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_36",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.00905507,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.00081496,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_37",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.01811014,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.00244487,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_38",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.02716522,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.00407478,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_39",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.03622029,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0057047,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_40",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.04527536,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.00733461,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_41",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.05433043,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.00896452,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_42",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.06338551,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01059443,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_43",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.07244058,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01222435,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_44",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.08149565,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01385426,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_45",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.09055072,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01548417,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_46",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.0996058,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01711409,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_47",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.10866087,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.018744,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_48",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.11771594,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02037391,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_49",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.12677101,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02200383,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_50",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.13582609,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02363374,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_51",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.14488116,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02526365,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_52",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.15393623,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02689357,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_53",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.1629913,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02852348,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_54",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.17204638,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03015339,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_55",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.18110145,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0317833,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_56",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.19015652,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03341322,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_57",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.19921159,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03504313,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_58",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.20826667,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03667304,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_59",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.21732174,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03830296,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_60",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.22637681,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03993287,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_61",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.23543188,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04156278,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_62",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.24448696,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0431927,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_63",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.25354203,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04482261,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_64",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.2625971,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04645252,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_65",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.27165217,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04808243,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_66",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.28070725,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04971235,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_67",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.28976232,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05134226,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_68",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.29881739,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05297217,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "fin_strip_69",
+              "partId": "engine.cooling.radiator_fin_strip",
+              "position": [
+                0.30787246,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05460209,
+                0.0,
+                -0.045
+              ]
+            },
+            {
+              "id": "header_1",
+              "partId": "engine.cooling.radiator_header_plate",
+              "position": [
+                0.0,
+                -0.164,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.06,
+                0.0
+              ]
+            },
+            {
+              "id": "side_rail_1",
+              "partId": "engine.cooling.radiator_side_rail",
+              "position": [
+                -0.32,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.052,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "header_2",
+              "partId": "engine.cooling.radiator_header_plate",
+              "position": [
+                0.0,
+                0.164,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.06,
+                0.0
+              ]
+            },
+            {
+              "id": "side_rail_2",
+              "partId": "engine.cooling.radiator_side_rail",
+              "position": [
+                0.32,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.052,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tanks",
+          "title": "Бачки, уплотнения и обжимные лепестки",
+          "instances": [
+            {
+              "id": "upper-tank",
+              "partId": "engine.cooling.radiator_upper_tank",
+              "position": [
+                0.0,
+                0.166,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.15,
+                0.0
+              ]
+            },
+            {
+              "id": "lower-tank",
+              "partId": "engine.cooling.radiator_lower_tank",
+              "position": [
+                0.0,
+                -0.166,
+                0.0
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.15,
+                0.0
+              ]
+            },
+            {
+              "id": "tank_gasket_1",
+              "partId": "engine.cooling.radiator_tank_gasket",
+              "position": [
+                0.0,
+                -0.166,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.09,
+                0.0
+              ]
+            },
+            {
+              "id": "crimp_1_-1_1",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.308,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02156,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_1",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.308,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02156,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_2",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.2787,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.019509,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_2",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.2787,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.019509,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_3",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.2494,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.017458,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_3",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.2494,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.017458,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_4",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.2201,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.015407,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_4",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.2201,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.015407,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_5",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.1908,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.013356,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_5",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.1908,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.013356,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_6",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.1615,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.011305,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_6",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.1615,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.011305,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_7",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.1322,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.009254,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_7",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.1322,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.009254,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_8",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.1029,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.007203,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_8",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.1029,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.007203,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_9",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.0736,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.005152,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_9",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.0736,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.005152,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_10",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.0443,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003101,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_10",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.0443,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003101,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_11",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.015,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.00105,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_11",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.015,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.00105,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_12",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.0143,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.001001,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_12",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.0143,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.001001,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_13",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.0436,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.003052,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_13",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.0436,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.003052,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_14",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.0729,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.005103,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_14",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.0729,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.005103,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_15",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.1022,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.007154,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_15",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.1022,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.007154,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_16",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.1315,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.009205,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_16",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.1315,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.009205,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_17",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.1608,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.011256,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_17",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.1608,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.011256,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_18",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.1901,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.013307,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_18",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.1901,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.013307,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_19",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.2194,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.015358,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_19",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.2194,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.015358,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_20",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.2487,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.017409,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_20",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.2487,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.017409,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_21",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.278,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.01946,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_21",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.278,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.01946,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_1_-1_22",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.3073,
+                -0.166,
+                0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.021511,
+                -0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_1_1_22",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.3073,
+                -0.166,
+                -0.026
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.021511,
+                -0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "tank_gasket_2",
+              "partId": "engine.cooling.radiator_tank_gasket",
+              "position": [
+                0.0,
+                0.166,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.09,
+                0.0
+              ]
+            },
+            {
+              "id": "crimp_2_-1_1",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.308,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02156,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_1",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.308,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02156,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_2",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.2787,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.019509,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_2",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.2787,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.019509,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_3",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.2494,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.017458,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_3",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.2494,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.017458,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_4",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.2201,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.015407,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_4",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.2201,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.015407,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_5",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.1908,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.013356,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_5",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.1908,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.013356,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_6",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.1615,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.011305,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_6",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.1615,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.011305,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_7",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.1322,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.009254,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_7",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.1322,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.009254,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_8",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.1029,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.007203,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_8",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.1029,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.007203,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_9",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.0736,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.005152,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_9",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.0736,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.005152,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_10",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.0443,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003101,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_10",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.0443,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003101,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_11",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.015,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.00105,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_11",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                -0.015,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.00105,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_12",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.0143,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.001001,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_12",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.0143,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.001001,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_13",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.0436,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.003052,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_13",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.0436,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.003052,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_14",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.0729,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.005103,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_14",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.0729,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.005103,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_15",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.1022,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.007154,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_15",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.1022,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.007154,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_16",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.1315,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.009205,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_16",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.1315,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.009205,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_17",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.1608,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.011256,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_17",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.1608,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.011256,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_18",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.1901,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.013307,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_18",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.1901,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.013307,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_19",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.2194,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015358,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_19",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.2194,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015358,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_20",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.2487,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.017409,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_20",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.2487,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.017409,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_21",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.278,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01946,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_21",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.278,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01946,
+                0.075,
+                -0.055
+              ]
+            },
+            {
+              "id": "crimp_2_-1_22",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.3073,
+                0.166,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.021511,
+                0.075,
+                0.055
+              ]
+            },
+            {
+              "id": "crimp_2_1_22",
+              "partId": "engine.cooling.radiator_crimp_tab",
+              "position": [
+                0.3073,
+                0.166,
+                -0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.021511,
+                0.075,
+                -0.055
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fan",
+          "title": "Диффузор и крыльчатка",
+          "instances": [
+            {
+              "id": "fan-shroud",
+              "partId": "engine.cooling.radiator_fan_shroud",
+              "position": [
+                0.0,
+                0.0,
+                -0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.0,
+                -0.17
+              ]
+            },
+            {
+              "id": "fan-wheel",
+              "partId": "engine.cooling.radiator_fan_wheel",
+              "position": [
+                -0.125,
+                0.0,
+                -0.051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0.0,
+                -0.225
+              ]
+            },
+            {
+              "id": "fan-nut",
+              "partId": "engine.cooling.radiator_fan_nut",
+              "position": [
+                -0.125,
+                0.0,
+                -0.065
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0.0,
+                -0.265
+              ]
+            },
+            {
+              "id": "shroud_bolt_1",
+              "partId": "engine.cooling.radiator_shroud_bolt",
+              "position": [
+                -0.31,
+                -0.154,
+                -0.034
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.031,
+                -0.0154,
+                -0.185
+              ]
+            },
+            {
+              "id": "shroud_bolt_2",
+              "partId": "engine.cooling.radiator_shroud_bolt",
+              "position": [
+                -0.31,
+                0.154,
+                -0.034
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.031,
+                0.0154,
+                -0.185
+              ]
+            },
+            {
+              "id": "shroud_bolt_3",
+              "partId": "engine.cooling.radiator_shroud_bolt",
+              "position": [
+                0.31,
+                -0.154,
+                -0.034
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.031,
+                -0.0154,
+                -0.185
+              ]
+            },
+            {
+              "id": "shroud_bolt_4",
+              "partId": "engine.cooling.radiator_shroud_bolt",
+              "position": [
+                0.31,
+                0.154,
+                -0.034
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.031,
+                0.0154,
+                -0.185
+              ]
+            }
+          ]
+        },
+        {
+          "id": "motor",
+          "title": "Электродвигатель и внутренние детали",
+          "instances": [
+            {
+              "id": "motor-can",
+              "partId": "engine.cooling.radiator_motor_can",
+              "position": [
+                -0.125,
+                0.0,
+                -0.066
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.038,
+                0.0,
+                -0.275
+              ]
+            },
+            {
+              "id": "magnet_1",
+              "partId": "engine.cooling.radiator_motor_magnet",
+              "position": [
+                -0.125,
+                0.0,
+                -0.07
+              ],
+              "rotation": [
+                0,
+                0,
+                0.0
+              ],
+              "explode": [
+                0.024,
+                0.0,
+                -0.31
+              ]
+            },
+            {
+              "id": "magnet_2",
+              "partId": "engine.cooling.radiator_motor_magnet",
+              "position": [
+                -0.125,
+                0.0,
+                -0.07
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.038,
+                0.062,
+                -0.31
+              ]
+            },
+            {
+              "id": "magnet_3",
+              "partId": "engine.cooling.radiator_motor_magnet",
+              "position": [
+                -0.125,
+                0.0,
+                -0.07
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.1,
+                0.0,
+                -0.31
+              ]
+            },
+            {
+              "id": "magnet_4",
+              "partId": "engine.cooling.radiator_motor_magnet",
+              "position": [
+                -0.125,
+                0.0,
+                -0.07
+              ],
+              "rotation": [
+                0,
+                0,
+                4.71238898038469
+              ],
+              "explode": [
+                -0.038,
+                -0.062,
+                -0.31
+              ]
+            },
+            {
+              "id": "motor-armature",
+              "partId": "engine.cooling.radiator_motor_armature",
+              "position": [
+                -0.125,
+                0.0,
+                -0.066
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.038,
+                0.0,
+                -0.35
+              ]
+            },
+            {
+              "id": "motor_bearing_1",
+              "partId": "engine.cooling.radiator_motor_bearing",
+              "position": [
+                -0.125,
+                0.0,
+                -0.063
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.038,
+                0.0,
+                -0.355
+              ]
+            },
+            {
+              "id": "motor_bearing_2",
+              "partId": "engine.cooling.radiator_motor_bearing",
+              "position": [
+                -0.125,
+                0.0,
+                -0.112
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.038,
+                0.0,
+                -0.43
+              ]
+            },
+            {
+              "id": "motor-brush-holder",
+              "partId": "engine.cooling.radiator_motor_brush_holder",
+              "position": [
+                -0.125,
+                0.0,
+                -0.109
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.038,
+                0.0,
+                -0.4
+              ]
+            },
+            {
+              "id": "motor_brush_1",
+              "partId": "engine.cooling.radiator_motor_brush",
+              "position": [
+                -0.146,
+                0.0,
+                -0.112
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.108,
+                0.0,
+                -0.41
+              ]
+            },
+            {
+              "id": "motor_spring_1",
+              "partId": "engine.cooling.radiator_motor_brush_spring",
+              "position": [
+                -0.153,
+                0.0,
+                -0.112
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.0,
+                -0.41
+              ]
+            },
+            {
+              "id": "motor_brush_2",
+              "partId": "engine.cooling.radiator_motor_brush",
+              "position": [
+                -0.104,
+                0.0,
+                -0.112
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                0.0,
+                -0.41
+              ]
+            },
+            {
+              "id": "motor_spring_2",
+              "partId": "engine.cooling.radiator_motor_brush_spring",
+              "position": [
+                -0.097,
+                0.0,
+                -0.112
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.054,
+                0.0,
+                -0.41
+              ]
+            },
+            {
+              "id": "motor-endplate",
+              "partId": "engine.cooling.radiator_motor_endplate",
+              "position": [
+                -0.125,
+                0.0,
+                -0.114
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.038,
+                0.0,
+                -0.44
+              ]
+            },
+            {
+              "id": "motor-connector",
+              "partId": "engine.cooling.radiator_motor_connector",
+              "position": [
+                -0.084,
+                0.0,
+                -0.109
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.0,
+                -0.42
+              ]
+            },
+            {
+              "id": "motor_screw_1",
+              "partId": "engine.cooling.radiator_motor_screw",
+              "position": [
+                -0.09,
+                0.0,
+                -0.116
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.017,
+                0.0,
+                -0.473
+              ]
+            },
+            {
+              "id": "motor_screw_2",
+              "partId": "engine.cooling.radiator_motor_screw",
+              "position": [
+                -0.1425,
+                0.03031089,
+                -0.116
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0655,
+                0.0476314,
+                -0.473
+              ]
+            },
+            {
+              "id": "motor_screw_3",
+              "partId": "engine.cooling.radiator_motor_screw",
+              "position": [
+                -0.1425,
+                -0.03031089,
+                -0.116
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0655,
+                -0.0476314,
+                -0.473
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cap",
+          "title": "Крышка радиатора и детали клапана",
+          "instances": [
+            {
+              "id": "pressure-cap-shell",
+              "partId": "engine.cooling.radiator_pressure_cap_shell",
+              "position": [
+                0.235,
+                0.222,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0.24,
+                0.0
+              ]
+            },
+            {
+              "id": "pressure-cap-seal",
+              "partId": "engine.cooling.radiator_pressure_cap_seal",
+              "position": [
+                0.235,
+                0.217,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0.205,
+                0.0
+              ]
+            },
+            {
+              "id": "pressure-cap-valve",
+              "partId": "engine.cooling.radiator_pressure_cap_valve",
+              "position": [
+                0.235,
+                0.196,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0.125,
+                0.0
+              ]
+            },
+            {
+              "id": "pressure-cap-valve-seal",
+              "partId": "engine.cooling.radiator_pressure_cap_valve_seal",
+              "position": [
+                0.235,
+                0.194,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0.105,
+                0.0
+              ]
+            },
+            {
+              "id": "pressure-cap-spring",
+              "partId": "engine.cooling.radiator_pressure_cap_spring",
+              "position": [
+                0.235,
+                0.197,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0.155,
+                0.0
+              ]
+            },
+            {
+              "id": "pressure-cap-pin",
+              "partId": "engine.cooling.radiator_pressure_cap_pin",
+              "position": [
+                0.235,
+                0.195,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0.175,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mounts",
+          "title": "Верхние и нижние опоры",
+          "instances": [
+            {
+              "id": "upper_support_1",
+              "partId": "engine.cooling.radiator_upper_support",
+              "position": [
+                -0.315,
+                0.219,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.18,
+                0.0
+              ]
+            },
+            {
+              "id": "support_bolt_1",
+              "partId": "engine.cooling.radiator_support_bolt",
+              "position": [
+                -0.342,
+                0.222,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.215,
+                0.0
+              ]
+            },
+            {
+              "id": "lower_support_1",
+              "partId": "engine.cooling.radiator_lower_support",
+              "position": [
+                -0.295,
+                -0.224,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                -0.186,
+                0.0
+              ]
+            },
+            {
+              "id": "upper_support_2",
+              "partId": "engine.cooling.radiator_upper_support",
+              "position": [
+                0.275,
+                0.219,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.18,
+                0.0
+              ]
+            },
+            {
+              "id": "support_bolt_2",
+              "partId": "engine.cooling.radiator_support_bolt",
+              "position": [
+                0.248,
+                0.222,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.215,
+                0.0
+              ]
+            },
+            {
+              "id": "lower_support_2",
+              "partId": "engine.cooling.radiator_lower_support",
+              "position": [
+                0.295,
+                -0.224,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                -0.186,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "at_cooler",
+          "title": "Внутренний теплообменник АКПП",
+          "instances": [
+            {
+              "id": "at-oil-cooler",
+              "partId": "engine.cooling.radiator_at_oil_cooler",
+              "position": [
+                0.0,
+                -0.185,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.22,
+                0.0
+              ]
+            },
+            {
+              "id": "at-cooler-fitting_1",
+              "partId": "engine.cooling.radiator_at_cooler_fitting",
+              "position": [
+                -0.21,
+                -0.205,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.245,
+                0.0
+              ]
+            },
+            {
+              "id": "at-cooler-oring_1",
+              "partId": "engine.cooling.radiator_at_cooler_oring",
+              "position": [
+                -0.21,
+                -0.206,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.266,
+                0.0
+              ]
+            },
+            {
+              "id": "at-cooler-washer_1",
+              "partId": "engine.cooling.radiator_at_cooler_washer",
+              "position": [
+                -0.21,
+                -0.209,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.287,
+                0.0
+              ]
+            },
+            {
+              "id": "at-cooler-nut_1",
+              "partId": "engine.cooling.radiator_at_cooler_nut",
+              "position": [
+                -0.21,
+                -0.218,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.306,
+                0.0
+              ]
+            },
+            {
+              "id": "at-cooler-fitting_2",
+              "partId": "engine.cooling.radiator_at_cooler_fitting",
+              "position": [
+                0.21,
+                -0.205,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.245,
+                0.0
+              ]
+            },
+            {
+              "id": "at-cooler-oring_2",
+              "partId": "engine.cooling.radiator_at_cooler_oring",
+              "position": [
+                0.21,
+                -0.206,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.266,
+                0.0
+              ]
+            },
+            {
+              "id": "at-cooler-washer_2",
+              "partId": "engine.cooling.radiator_at_cooler_washer",
+              "position": [
+                0.21,
+                -0.209,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.287,
+                0.0
+              ]
+            },
+            {
+              "id": "at-cooler-nut_2",
+              "partId": "engine.cooling.radiator_at_cooler_nut",
+              "position": [
+                0.21,
+                -0.218,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.306,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "tube_01",
+        "tube_02",
+        "tube_03",
+        "tube_04",
+        "tube_05",
+        "tube_06",
+        "tube_07",
+        "tube_08",
+        "tube_09",
+        "tube_10",
+        "tube_11",
+        "tube_12",
+        "tube_13",
+        "tube_14",
+        "tube_15",
+        "tube_16",
+        "tube_17",
+        "tube_18",
+        "tube_19",
+        "tube_20",
+        "tube_21",
+        "tube_22",
+        "tube_23",
+        "tube_24",
+        "tube_25",
+        "tube_26",
+        "tube_27",
+        "tube_28",
+        "tube_29",
+        "tube_30",
+        "tube_31",
+        "tube_32",
+        "tube_33",
+        "tube_34",
+        "tube_35",
+        "tube_36",
+        "tube_37",
+        "tube_38",
+        "tube_39",
+        "tube_40",
+        "tube_41",
+        "tube_42",
+        "tube_43",
+        "tube_44",
+        "tube_45",
+        "tube_46",
+        "tube_47",
+        "tube_48",
+        "tube_49",
+        "tube_50",
+        "tube_51",
+        "tube_52",
+        "tube_53",
+        "tube_54",
+        "tube_55",
+        "tube_56",
+        "tube_57",
+        "tube_58",
+        "tube_59",
+        "tube_60",
+        "tube_61",
+        "tube_62",
+        "tube_63",
+        "tube_64",
+        "tube_65",
+        "tube_66",
+        "tube_67",
+        "tube_68",
+        "tube_69",
+        "tube_70",
+        "fin_strip_01",
+        "fin_strip_02",
+        "fin_strip_03",
+        "fin_strip_04",
+        "fin_strip_05",
+        "fin_strip_06",
+        "fin_strip_07",
+        "fin_strip_08",
+        "fin_strip_09",
+        "fin_strip_10",
+        "fin_strip_11",
+        "fin_strip_12",
+        "fin_strip_13",
+        "fin_strip_14",
+        "fin_strip_15",
+        "fin_strip_16",
+        "fin_strip_17",
+        "fin_strip_18",
+        "fin_strip_19",
+        "fin_strip_20",
+        "fin_strip_21",
+        "fin_strip_22",
+        "fin_strip_23",
+        "fin_strip_24",
+        "fin_strip_25",
+        "fin_strip_26",
+        "fin_strip_27",
+        "fin_strip_28",
+        "fin_strip_29",
+        "fin_strip_30",
+        "fin_strip_31",
+        "fin_strip_32",
+        "fin_strip_33",
+        "fin_strip_34",
+        "fin_strip_35",
+        "fin_strip_36",
+        "fin_strip_37",
+        "fin_strip_38",
+        "fin_strip_39",
+        "fin_strip_40",
+        "fin_strip_41",
+        "fin_strip_42",
+        "fin_strip_43",
+        "fin_strip_44",
+        "fin_strip_45",
+        "fin_strip_46",
+        "fin_strip_47",
+        "fin_strip_48",
+        "fin_strip_49",
+        "fin_strip_50",
+        "fin_strip_51",
+        "fin_strip_52",
+        "fin_strip_53",
+        "fin_strip_54",
+        "fin_strip_55",
+        "fin_strip_56",
+        "fin_strip_57",
+        "fin_strip_58",
+        "fin_strip_59",
+        "fin_strip_60",
+        "fin_strip_61",
+        "fin_strip_62",
+        "fin_strip_63",
+        "fin_strip_64",
+        "fin_strip_65",
+        "fin_strip_66",
+        "fin_strip_67",
+        "fin_strip_68",
+        "fin_strip_69",
+        "header_1",
+        "side_rail_1",
+        "header_2",
+        "side_rail_2",
+        "upper-tank",
+        "lower-tank",
+        "tank_gasket_1",
+        "crimp_1_-1_1",
+        "crimp_1_1_1",
+        "crimp_1_-1_2",
+        "crimp_1_1_2",
+        "crimp_1_-1_3",
+        "crimp_1_1_3",
+        "crimp_1_-1_4",
+        "crimp_1_1_4",
+        "crimp_1_-1_5",
+        "crimp_1_1_5",
+        "crimp_1_-1_6",
+        "crimp_1_1_6",
+        "crimp_1_-1_7",
+        "crimp_1_1_7",
+        "crimp_1_-1_8",
+        "crimp_1_1_8",
+        "crimp_1_-1_9",
+        "crimp_1_1_9",
+        "crimp_1_-1_10",
+        "crimp_1_1_10",
+        "crimp_1_-1_11",
+        "crimp_1_1_11",
+        "crimp_1_-1_12",
+        "crimp_1_1_12",
+        "crimp_1_-1_13",
+        "crimp_1_1_13",
+        "crimp_1_-1_14",
+        "crimp_1_1_14",
+        "crimp_1_-1_15",
+        "crimp_1_1_15",
+        "crimp_1_-1_16",
+        "crimp_1_1_16",
+        "crimp_1_-1_17",
+        "crimp_1_1_17",
+        "crimp_1_-1_18",
+        "crimp_1_1_18",
+        "crimp_1_-1_19",
+        "crimp_1_1_19",
+        "crimp_1_-1_20",
+        "crimp_1_1_20",
+        "crimp_1_-1_21",
+        "crimp_1_1_21",
+        "crimp_1_-1_22",
+        "crimp_1_1_22",
+        "tank_gasket_2",
+        "crimp_2_-1_1",
+        "crimp_2_1_1",
+        "crimp_2_-1_2",
+        "crimp_2_1_2",
+        "crimp_2_-1_3",
+        "crimp_2_1_3",
+        "crimp_2_-1_4",
+        "crimp_2_1_4",
+        "crimp_2_-1_5",
+        "crimp_2_1_5",
+        "crimp_2_-1_6",
+        "crimp_2_1_6",
+        "crimp_2_-1_7",
+        "crimp_2_1_7",
+        "crimp_2_-1_8",
+        "crimp_2_1_8",
+        "crimp_2_-1_9",
+        "crimp_2_1_9",
+        "crimp_2_-1_10",
+        "crimp_2_1_10",
+        "crimp_2_-1_11",
+        "crimp_2_1_11",
+        "crimp_2_-1_12",
+        "crimp_2_1_12",
+        "crimp_2_-1_13",
+        "crimp_2_1_13",
+        "crimp_2_-1_14",
+        "crimp_2_1_14",
+        "crimp_2_-1_15",
+        "crimp_2_1_15",
+        "crimp_2_-1_16",
+        "crimp_2_1_16",
+        "crimp_2_-1_17",
+        "crimp_2_1_17",
+        "crimp_2_-1_18",
+        "crimp_2_1_18",
+        "crimp_2_-1_19",
+        "crimp_2_1_19",
+        "crimp_2_-1_20",
+        "crimp_2_1_20",
+        "crimp_2_-1_21",
+        "crimp_2_1_21",
+        "crimp_2_-1_22",
+        "crimp_2_1_22",
+        "fan-shroud",
+        "fan-wheel",
+        "fan-nut",
+        "shroud_bolt_1",
+        "shroud_bolt_2",
+        "shroud_bolt_3",
+        "shroud_bolt_4",
+        "motor-can",
+        "motor-endplate",
+        "motor-connector",
+        "motor_screw_1",
+        "motor_screw_2",
+        "motor_screw_3",
+        "pressure-cap-shell",
+        "upper_support_1",
+        "support_bolt_1",
+        "lower_support_1",
+        "upper_support_2",
+        "support_bolt_2",
+        "lower_support_2",
+        "at-cooler-nut_1",
+        "at-cooler-nut_2"
+      ]
+    },
+    {
+      "id": "coolant_reservoir",
+      "title": "Расширительный бачок и шланг охлаждения",
+      "subtitle": "Бачок · крышка · шланг · крепления",
+      "group": "cooling",
+      "description": "Физические детали расширительного бачка и его крепления по EXZ10 EPC. Форма бачка и трубки, размеры, материал и положение крепления визуально оценочные. Отдельные магистрали радиатора, входной и перепускной шланги доступны в каталоге; их трассы будут уточняться в общей компоновке.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahssk-912732/radiator-water-outlet-17761680"
+      ],
+      "direction": [
+        1,
+        0.65,
+        1.4
+      ],
+      "groups": [
+        {
+          "id": "reservoir",
+          "title": "Расширительный бачок, крышка и кронштейн",
+          "instances": [
+            {
+              "id": "tank",
+              "partId": "engine.cooling.radiator_reserve_tank",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "cap",
+              "partId": "engine.cooling.radiator_reserve_cap",
+              "position": [
+                0.0,
+                0.171,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.074,
+                0.0
+              ]
+            },
+            {
+              "id": "bracket",
+              "partId": "engine.cooling.radiator_reserve_bracket",
+              "position": [
+                0.0,
+                0.06,
+                -0.039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0.0,
+                -0.08
+              ]
+            },
+            {
+              "id": "bracket_bolt",
+              "partId": "engine.cooling.radiator_support_bolt",
+              "position": [
+                0.0,
+                0.102,
+                -0.042
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0.0,
+                -0.11
+              ]
+            },
+            {
+              "id": "reserve_hose",
+              "partId": "engine.cooling.radiator_hose_reserve",
+              "position": [
+                0.0,
+                0.188,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.09,
+                0.065
+              ]
+            },
+            {
+              "id": "reserve_clamp",
+              "partId": "engine.cooling.radiator_reserve_hose_clamp",
+              "position": [
+                0.0,
+                0.187,
+                -0.003
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.115,
+                0.035
+              ]
+            },
+            {
+              "id": "reserve_clamp_far",
+              "partId": "engine.cooling.radiator_reserve_hose_clamp",
+              "position": [
+                0.165,
+                0.282,
+                -0.13
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0.03,
+                0.05,
+                -0.025
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

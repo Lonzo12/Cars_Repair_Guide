@@ -62,7 +62,7 @@ for p in parts:
  if p['id']==pid('pump-impeller'):p['viewDirection']=[-1.6,.8,1.1]
  if p['id']==pid('pump-coupling'):p['viewDirection']=[1.8,.7,1.2]
 assert all((P.parent.parent/p['asset']).is_file() for p in parts)
-m['parts']=[p for p in m['parts'] if not p['id'].startswith('engine.cooling.')]+parts
+m['parts']=[p for p in m['parts'] if p['id'] not in {item['id'] for item in parts}]+parts
 path.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
 def newgroups():
  gs=[]

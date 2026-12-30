@@ -19,7 +19,9 @@
     "test:timing": "node test-timing-oilpump-assemblies.mjs",
     "test:engine": "node test-engine-hierarchy.mjs",
     "test:cooling": "node test-cooling-assemblies.mjs",
-    "test:engine-cache": "node test-engine-first-cache.mjs"
+    "test:engine-cache": "node test-engine-first-cache.mjs",
+    "test:radiator": "node test-radiator-assembly.mjs",
+    "test:engine-heavy": "node test-engine-heavy-navigation.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^6.0.0",

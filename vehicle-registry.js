@@ -152,11 +152,24 @@ export function validateAssembly(vehicleId, assembly) {
       )
         throw new Error("Invalid assembly transform: " + instance.id);
   }
+  if (
+    Array.isArray(assembly.initialVisible) &&
+    (!assembly.initialVisible.length ||
+      new Set(assembly.initialVisible).size !==
+        assembly.initialVisible.length ||
+      assembly.initialVisible.some((id) => !ids.has(id)))
+  )
+    throw new Error("Invalid assembly overview");
   if (assembly.sections) {
     const groups = new Set(assembly.groups.map((g) => g.id));
-    const covered = new Set(), sectionIds = new Set();
+    const covered = new Set(),
+      sectionIds = new Set();
     for (const section of assembly.sections) {
-      if (sectionIds.has(section.id) || !getAssembly(vehicleId, section.sourceAssembly) || section.sourceAssembly === assembly.id)
+      if (
+        sectionIds.has(section.id) ||
+        !getAssembly(vehicleId, section.sourceAssembly) ||
+        section.sourceAssembly === assembly.id
+      )
         throw new Error("Invalid assembly section: " + section.id);
       sectionIds.add(section.id);
       for (const group of section.groupIds) {
@@ -167,15 +180,25 @@ export function validateAssembly(vehicleId, assembly) {
     }
     if (covered.size !== groups.size)
       throw new Error("Incomplete section coverage");
-    if (!Array.isArray(assembly.initialVisible) || !assembly.initialVisible.length ||
-      new Set(assembly.initialVisible).size !== assembly.initialVisible.length ||
-      assembly.initialVisible.some((id) => !ids.has(id)))
+    if (
+      !Array.isArray(assembly.initialVisible) ||
+      !assembly.initialVisible.length ||
+      new Set(assembly.initialVisible).size !==
+        assembly.initialVisible.length ||
+      assembly.initialVisible.some((id) => !ids.has(id))
+    )
       throw new Error("Invalid assembly overview");
     for (const inst of assemblyInstances(assembly)) {
-      if (!Array.isArray(inst.sectionExplode) || inst.sectionExplode.length !== 3 || !inst.sectionExplode.every(Number.isFinite))
+      if (
+        !Array.isArray(inst.sectionExplode) ||
+        inst.sectionExplode.length !== 3 ||
+        !inst.sectionExplode.every(Number.isFinite)
+      )
         throw new Error("Invalid assembly section transform: " + inst.id);
     }
-    for (const [alias, canonical] of Object.entries(assembly.physicalAliases || {})) {
+    for (const [alias, canonical] of Object.entries(
+      assembly.physicalAliases || {},
+    )) {
       if (ids.has(alias) || !ids.has(canonical) || alias === canonical)
         throw new Error("Invalid physical alias: " + alias);
     }

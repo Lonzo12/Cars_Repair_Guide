@@ -454,6 +454,7 @@ function assemblyPage(main, vehicle, assembly) {
   const instances = assemblyInstances(assembly);
   const unique = new Set(instances.map((i) => i.partId));
   const progressive = Array.isArray(assembly.initialVisible);
+  const hierarchical = progressive && Array.isArray(assembly.sections);
   const groupsById = new Map(assembly.groups.map((g) => [g.id, g]));
   const sectionInstances = (section) =>
     section.groupIds.flatMap((id) => groupsById.get(id).instances);
@@ -480,7 +481,7 @@ function assemblyPage(main, vehicle, assembly) {
   <div class="part-detail-heading"><span class="parts-kicker">${esc(vehicle.title)} · ${esc(vehicle.shortSpec)} · РАЗБОРНАЯ СБОРКА</span><h1>${esc(assembly.title)}</h1><p>${esc(assembly.subtitle)} · ${unique.size} моделей · ${instances.length} экземпляров</p></div>
   <section class="part-detail-layout assembly-layout">
     <div class="part-model-panel"><div class="part-model-frame"><div class="part-model-canvas" data-part-state="loading" data-assembly-id="${esc(assembly.id)}"></div><strong class="part-view-badge">${icon(Package)} СБОРКА</strong><div class="part-view-controls">${["Приблизить", "Отдалить", "Исходный вид"].map((name, i) => `<button aria-label="${name}" disabled type="button">${icon([Plus, Minus, RotateCcw][i])}</button>`).join("")}</div><span class="part-view-status" role="status">Загрузка деталей…</span><div class="part-view-note">Вращайте, приближайте, выбирайте детали</div></div>
-      <div class="assembly-explode"><label for="assembly-explode">${progressive ? "Разобрать видимые детали" : "Разобрать сборку"}</label>${progressive ? `<div class="assembly-mode-row" aria-label="Режим разборки"><button type="button" data-explode-mode="sections" aria-pressed="true" disabled>По узлам</button><button type="button" data-explode-mode="parts" aria-pressed="false" disabled>По деталям</button></div>` : ""}<input id="assembly-explode" type="range" min="0" max="100" value="0" disabled aria-label="Разобрать сборку"><div><span>Собрана</span><b id="assembly-percent">0%</b><span>Разобрана</span></div><div class="assembly-action-row"><button type="button" id="assembly-assemble" disabled>Собрать</button><button type="button" id="assembly-disassemble" disabled>Разобрать</button></div></div>
+      <div class="assembly-explode"><label for="assembly-explode">${progressive ? "Разобрать видимые детали" : "Разобрать сборку"}</label>${hierarchical ? `<div class="assembly-mode-row" aria-label="Режим разборки"><button type="button" data-explode-mode="sections" aria-pressed="true" disabled>По узлам</button><button type="button" data-explode-mode="parts" aria-pressed="false" disabled>По деталям</button></div>` : ""}<input id="assembly-explode" type="range" min="0" max="100" value="0" disabled aria-label="Разобрать сборку"><div><span>Собрана</span><b id="assembly-percent">0%</b><span>Разобрана</span></div><div class="assembly-action-row"><button type="button" id="assembly-assemble" disabled>Собрать</button><button type="button" id="assembly-disassemble" disabled>Разобрать</button></div></div>
       <div class="part-model-caption"><span>${icon(Info)} Учебная сборка, не заводская CAD</span><button id="part-retry" type="button">${icon(RotateCcw)} Загрузить заново</button></div>
     </div>
     <div class="part-detail-info">
@@ -494,7 +495,7 @@ function assemblyPage(main, vehicle, assembly) {
   </section>`;
   const allIds = instances.map((i) => i.id);
   const selected = new Set(progressive ? assembly.initialVisible : allIds);
-  let explodeMode = progressive ? "sections" : "parts";
+  let explodeMode = hierarchical ? "sections" : "parts";
   const controls = main.querySelectorAll(
     "#assembly-explode, #assembly-assemble, #assembly-disassemble, #assembly-show-all, #assembly-overview, [data-explode-mode], [data-group-check], [data-section-check], [data-instance-check], [data-isolate], [data-isolate-group], [data-isolate-section]",
   );
@@ -601,7 +602,7 @@ function assemblyPage(main, vehicle, assembly) {
       selected.clear();
       assembly.initialVisible.forEach((id) => selected.add(id));
       slider.value = "0";
-      chooseMode("sections");
+      chooseMode(hierarchical ? "sections" : "parts");
       update();
     };
   slider.oninput = () => changeExplode(slider.value);
