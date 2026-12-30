@@ -21909,6 +21909,538 @@
       ],
       "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов.",
       "minimumTriangles": 48
+    },
+    {
+      "id": "engine.suspension.front_strut_shell_lh",
+      "nameRu": "Левый корпус передней стойки с интегральной чашкой и двухболтовой вилкой",
+      "nameEn": "Left MacPherson strut outer shell with integrated seat and clevis",
+      "asset": "public/parts/raum-5efe/front-strut-shell-lh.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; KYB KST5580L; альтернатива 48520-49095, OE стойка в сборе",
+      "oemReference": "48520-49096",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_shell_rh",
+      "nameRu": "Правый корпус передней стойки с интегральной чашкой и двухболтовой вилкой",
+      "nameEn": "Right MacPherson strut outer shell with integrated seat and clevis",
+      "asset": "public/parts/raum-5efe/front-strut-shell-rh.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; KYB KST5580R; альтернатива 48510-49095, OE стойка в сборе",
+      "oemReference": "48510-49096",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_working_cylinder",
+      "nameRu": "Полый рабочий цилиндр типового двухтрубного амортизатора",
+      "nameEn": "Representative damper inner working cylinder",
+      "asset": "public/parts/raum-5efe/front-strut-working-cylinder.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; внутренность стойки, не подтверждена отдельно",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_rod",
+      "nameRu": "Хромированный ступенчатый шток передней стойки",
+      "nameEn": "Representative stepped damper piston rod",
+      "asset": "public/parts/raum-5efe/front-strut-rod.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; внутренность стойки, размеры условны",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_piston",
+      "nameRu": "Поршень амортизатора с открытыми условными каналами",
+      "nameEn": "Representative damper piston",
+      "asset": "public/parts/raum-5efe/front-strut-piston.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; внутренность, каналы не рабочая схема",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_piston_shim",
+      "nameRu": "Отдельная клапанная шайба поршня",
+      "nameEn": "Representative damper piston valve shim",
+      "asset": "public/parts/raum-5efe/front-strut-piston-shim.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; внутренность, число шайб условно",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.suspension.front_strut_base_shim",
+      "nameRu": "Клапанная шайба донного клапана",
+      "nameEn": "Representative damper base valve shim",
+      "asset": "public/parts/raum-5efe/front-strut-base-shim.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; внутренность, число шайб условно",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.suspension.front_strut_piston_seal_band",
+      "nameRu": "Уплотнительная лента поршня",
+      "nameEn": "Representative damper piston seal band",
+      "asset": "public/parts/raum-5efe/front-strut-piston-seal-band.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; внутренность",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_piston_nut",
+      "nameRu": "Гайка крепления поршня к штоку",
+      "nameEn": "Representative damper piston retaining nut",
+      "asset": "public/parts/raum-5efe/front-strut-piston-nut.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; внутренность",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.suspension.front_strut_base_valve",
+      "nameRu": "Полый донный клапан с условными каналами",
+      "nameEn": "Representative damper base valve body",
+      "asset": "public/parts/raum-5efe/front-strut-base-valve.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; внутренность, каналы не рабочая схема",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_base_retainer",
+      "nameRu": "Упорное кольцо донного клапана",
+      "nameEn": "Representative damper base valve retainer",
+      "asset": "public/parts/raum-5efe/front-strut-base-retainer.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; внутренность",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_rod_guide",
+      "nameRu": "Направляющая втулка штока",
+      "nameEn": "Representative damper rod guide",
+      "asset": "public/parts/raum-5efe/front-strut-rod-guide.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; внутренность",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_rod_seal",
+      "nameRu": "Радиальное уплотнение штока",
+      "nameEn": "Representative damper rod seal",
+      "asset": "public/parts/raum-5efe/front-strut-rod-seal.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; внутренность",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_rod_guide_ring",
+      "nameRu": "Удерживающее кольцо направляющей штока",
+      "nameEn": "Representative damper rod guide retaining ring",
+      "asset": "public/parts/raum-5efe/front-strut-rod-guide-ring.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; внутренность",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_coil_spring",
+      "nameRu": "Винтовая пружина передней подвески",
+      "nameEn": "Front coil spring",
+      "asset": "public/parts/raum-5efe/front-strut-coil-spring.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; одна модель обеих сторон; длина под нагрузкой и число витков оценочные",
+      "oemReference": "48131-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_spring_lower_insulator",
+      "nameRu": "Нижняя резиновая прокладка передней пружины",
+      "nameEn": "Front coil spring lower insulator",
+      "asset": "public/parts/raum-5efe/front-strut-spring-lower-insulator.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "48158-16030",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_spring_upper_insulator",
+      "nameRu": "Верхняя резиновая прокладка передней пружины",
+      "nameEn": "Front coil spring upper insulator",
+      "asset": "public/parts/raum-5efe/front-strut-spring-upper-insulator.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "48157-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_spring_upper_seat",
+      "nameRu": "Верхняя штампованная тарелка передней пружины",
+      "nameEn": "Front coil spring upper seat",
+      "asset": "public/parts/raum-5efe/front-strut-spring-upper-seat.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "48044-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_bump_stop",
+      "nameRu": "Эластомерный отбойник передней стойки",
+      "nameEn": "Front suspension jounce bumper",
+      "asset": "public/parts/raum-5efe/front-strut-bump-stop.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "48331-12140",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_dust_bellows",
+      "nameRu": "Полый гофрированный защитный чехол штока передней стойки",
+      "nameEn": "Representative front strut dust bellows",
+      "asset": "public/parts/raum-5efe/front-strut-dust-bellows.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; представительная форма, отдельный артикул не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_top_mount_shell",
+      "nameRu": "Металлический корпус верхней опоры стойки с тремя отверстиями",
+      "nameEn": "Front strut upper support steel shell",
+      "asset": "public/parts/raum-5efe/front-strut-top-mount-shell.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; узел опоры в сборе, разделён учебно",
+      "oemReference": "48609-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_top_mount_rubber",
+      "nameRu": "Резиновый упругий вкладыш верхней опоры стойки",
+      "nameEn": "Front strut upper support isolator",
+      "asset": "public/parts/raum-5efe/front-strut-top-mount-rubber.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; узел опоры в сборе",
+      "oemReference": "48609-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_top_bearing_outer",
+      "nameRu": "Наружная обойма условного опорного подшипника",
+      "nameEn": "Representative top support bearing outer race",
+      "asset": "public/parts/raum-5efe/front-strut-top-bearing-outer.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; внутренность опоры, тип не доказан",
+      "oemReference": "48609-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_top_bearing_inner",
+      "nameRu": "Внутренняя обойма условного опорного подшипника",
+      "nameEn": "Representative top support bearing inner race",
+      "asset": "public/parts/raum-5efe/front-strut-top-bearing-inner.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; внутренность опоры",
+      "oemReference": "48609-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_top_bearing_cage",
+      "nameRu": "Сепаратор условного опорного подшипника",
+      "nameEn": "Representative top support bearing cage",
+      "asset": "public/parts/raum-5efe/front-strut-top-bearing-cage.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; внутренность опоры",
+      "oemReference": "48609-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_top_bearing_ball",
+      "nameRu": "Отдельный условный шарик опорного подшипника",
+      "nameEn": "Representative top support bearing ball",
+      "asset": "public/parts/raum-5efe/front-strut-top-bearing-ball.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; количество условно",
+      "oemReference": "48609-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_top_dust_seal",
+      "nameRu": "Пылезащитное уплотнение опоры стойки",
+      "nameEn": "Front suspension support dust seal",
+      "asset": "public/parts/raum-5efe/front-strut-top-dust-seal.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; вариант 90303-22049",
+      "oemReference": "90303-22002",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_top_dust_cap",
+      "nameRu": "Верхняя пылезащитная крышка опоры стойки",
+      "nameEn": "Front strut support dust cover",
+      "asset": "public/parts/raum-5efe/front-strut-top-dust-cap.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; варианты 48684-32010/-52010",
+      "oemReference": "48684-12070",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_mount_stud",
+      "nameRu": "Шпилька верхней опоры передней стойки",
+      "nameEn": "Front strut support stud",
+      "asset": "public/parts/raum-5efe/front-strut-mount-stud.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; условно выделенная часть опоры",
+      "oemReference": "48609-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
+    },
+    {
+      "id": "engine.suspension.front_strut_mount_nut",
+      "nameRu": "Гайка шпильки верхней опоры стойки",
+      "nameEn": "Front suspension top support nut",
+      "asset": "public/parts/raum-5efe/front-strut-mount-nut.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "90179-08206",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.suspension.front_strut_rod_top_nut",
+      "nameRu": "Гайка верхнего конца штока передней стойки",
+      "nameEn": "Front strut rod top nut",
+      "asset": "public/parts/raum-5efe/front-strut-rod-top-nut.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "94182-11400",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины.",
+      "minimumTriangles": 48
     }
   ],
   "integration": {
