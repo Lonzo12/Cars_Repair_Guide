@@ -112,9 +112,9 @@ for n,x in enumerate(mounts,1):
   i(ex,'head-stud-ten',[x,-7,0],[x*.13,-80,5],f'exhaust_stud_{n}',(-pi/2,0,0))
   i(ex,'head-nut-ten',[x,-18,0],[x*.13,-135,5],f'exhaust_nut_{n}',(-pi/2,0,0))
 heat=g('shield','Тепловой экран и крепления')
-i(heat,'heat-shield',[0,-145,-42],[0,-190,20],'heat-shield')
+i(heat,'heat-shield',[0,-155,-42],[0,-190,20],'heat-shield')
 for n,(x,z) in enumerate([(-130,43),(130,43),(-47,-54),(47,-54)],1):
- i(heat,'shield-bolt',[x,-147,z-42],[x*.12,-240,z*.1],f'shield_bolt_{n}',(-pi/2,0,0))
+ i(heat,'shield-bolt',[x,-157,z-42],[x*.12,-240,z*.1],f'shield_bolt_{n}',(-pi/2,0,0))
 st=g('support','Опора коллектора и крепления')
 i(st,'exhaust-support',[25,-94,-110],[90,-75,-80],'exhaust-support',(.35,0,0))
 for n,z in enumerate([-151,-69],1):i(st,'stay-bolt',[25,-99,z],[115,-95,-90],f'exhaust_support_bolt_{n}',(-pi/2,0,0))

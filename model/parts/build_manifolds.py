@@ -189,15 +189,22 @@ objs.append(lathe('exhaust.manifold.oxygen_sensor_thread_boss',[(8.5,-78),(13,-7
 save('exhaust-casting',objs)
 save('exhaust-gasket',[flange('exhaust.gasket.open_stainless_gasket',0,1.6,metal_gasket,15.5)])
 # Stamped rounded, three actual vent apertures and return lips.
-sh=block('exhaust.heat_shield.pressed_face',(0,0,0),(310,3,145),shieldmat,8)
-# corners rounded by bevel constrained to thickness; slots are real bores
+outline=[(-150,40),(-142,63),(-123,73),(123,73),(142,63),(150,40),(143,15),(126,-23),(89,-56),(43,-73),(-43,-73),(-89,-56),(-126,-23),(-143,15)]
+n=len(outline)
+v=[(x,y,z) for y in [-1.5,1.5] for x,z in outline]
+f=[tuple(range(n-1,-1,-1)),tuple(range(n,2*n))]+[(i,(i+1)%n,(i+1)%n+n,i+n) for i in range(n)]
+sh=mesh('exhaust.heat_shield.pressed_face',v,f,shieldmat,False)
+# Three slots are real cutouts in an approximately stamped tapered plate.
 for x,z,w,h in [(-73,24,65,17),(73,24,65,17),(0,-9,17,61)]:
  cut(sh,block('_vent_open_slot',(x,0,z),(w,16,h),shieldmat,4))
 for x,z in [(-130,43),(130,43),(-47,-54),(47,-54)]:cut(sh,cylinder('_shield_screw_hole',3.5,16,(x,0,z),shieldmat,'Y',56))
-objs=[sh]
-for x in [-151,151]:objs.append(block('exhaust.heat_shield.turned_side_lip',(x,13,0),(3,26,125),shieldmat,1))
-for z in [-70,70]:objs.append(block('exhaust.heat_shield.turned_horizontal_edge',(0,11,z),(296,22,3),shieldmat,1))
-save('heat-shield',objs)
+# Formed return lip follows the tapered perimeter, not straight box walls.
+v=[];f=[]
+for y,scale in [(-1.5,1),(17,.97),(17,.955),(.8,.985)]:
+ v.extend((x*scale,y,z*scale) for x,z in outline)
+for band in range(4):
+ for j in range(n):f.append((band*n+j,band*n+(j+1)%n,((band+1)%4)*n+(j+1)%n,((band+1)%4)*n+j))
+save('heat-shield',[sh,mesh('exhaust.heat_shield.formed_perimeter_return',v,f,shieldmat,False)])
 # Tiny fasteners individually inspectable. Studs in visual sizes; no thread
 # specification is asserted without exact source.
 def bolt(name,r,L,head,h,pitch=1):
