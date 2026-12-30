@@ -14,7 +14,8 @@
     "test:ignition": "node test-ignition-catalog.mjs && node test-ignition-guide.mjs",
     "test:starter": "node test-starter-assembly.mjs",
     "test:alternator": "node test-alternator-assembly.mjs",
-    "test:shortblock": "node test-shortblock-assembly.mjs"
+    "test:shortblock": "node test-shortblock-assembly.mjs",
+    "test:cylinderhead": "node test-cylinderhead-assembly.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^6.0.0",

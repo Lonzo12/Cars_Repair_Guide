@@ -1992,3 +1992,31 @@ button:disabled {
     height: min(550px, 60vh);
   }
 }
+
+/* Compact, independently isolatable groups for large exploded assemblies. */
+.assembly-group summary::before {
+  content: "▸";
+  color: #8b4b2b;
+  flex: none;
+  margin-right: 5px;
+}
+.assembly-group[open] summary::before {
+  content: "▾";
+}
+.assembly-group-actions {
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: 7px;
+  margin-left: 7px;
+}
+.assembly-group-actions button {
+  font-size: 10px;
+  padding: 5px 6px;
+  white-space: nowrap;
+}
+.assembly-group-actions button[aria-pressed="true"] {
+  background: #b95222;
+  border-color: #b95222;
+  color: white;
+}

@@ -2,7 +2,7 @@ import bpy, math, json
 from mathutils import Vector
 from pathlib import Path
 P=Path(__file__).resolve().parent
-rotating_assets=[(Path(p['asset']).name,None) for p in json.loads((P/'parts.json').read_text())['parts'] if p['id'].startswith(('engine.starter.','engine.charging.','engine.shortblock.'))]
+rotating_assets=[(Path(p['asset']).name,None) for p in json.loads((P/'parts.json').read_text())['parts'] if p['id'].startswith(('engine.starter.','engine.charging.','engine.shortblock.','engine.cylinderhead.'))]
 for name,expected in [('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',(19,19,30.2)),('drain-washer.glb',(21,21,1.4)),('oil-filler-cap.glb',None),('oil-filler-gasket.glb',None),('oil-level-gauge.glb',None),('oil-level-guide.glb',None),('oil-pan.glb',None),('air-filter-a1165.glb',(180,167,51)),('air-cleaner-case.glb',None),('air-cleaner-cap.glb',None),('air-cleaner-clip.glb',None),('air-intake-hose.glb',None),('air-hose-clamp.glb',None),('air-inlet-snorkel.glb',None),('air-resonator.glb',None),('battery-b19r.glb',(187,127,227)),('battery-carrier.glb',None),('battery-hold-down.glb',None),('battery-clamp-rod-a.glb',None),('battery-clamp-rod-b.glb',None),('battery-clamp-nut.glb',None),('battery-terminal-positive.glb',None),('battery-terminal-negative.glb',None),('battery-positive-cover.glb',None),('wiper-frame-rh550.glb',None),('wiper-frame-lh450.glb',None),('wiper-rubber-rh550.glb',(550,None,None)),('wiper-rubber-lh450.glb',(450,None,None)),('wiper-rail-rh550.glb',None),('wiper-rail-lh450.glb',None),('wiper-arm-rh.glb',None),('wiper-arm-lh.glb',None),('wiper-hook-adapter.glb',None),('wiper-release-tab.glb',None),('wiper-arm-nut.glb',None),('wiper-arm-cap.glb',None),('wiper-protection-context.glb',None),('headlamp-h4.glb',(None,None,82)),('headlamp-dust-boot.glb',None),('headlamp-h4-connector.glb',None),('headlamp-bulb-holder.glb',None),('headlamp-retaining-spring.glb',None),('headlamp-housing-lh.glb',None),('headlamp-lens-lh.glb',None),('headlamp-reflectors-lh.glb',None),('washer-reservoir.glb',None),('washer-reservoir-cap.glb',None),('washer-pump-grommet.glb',None),('washer-front-pump.glb',None),('washer-hose-main.glb',None),('washer-tee.glb',None),('washer-hose-branch1-a.glb',None),('washer-inline-joint.glb',None),('washer-hose-branch1-b.glb',None),('washer-hose-branch2-a.glb',None),('washer-elbow.glb',None),('washer-hose-branch2-b.glb',None),('washer-nozzle.glb',None),('washer-repair-hose.glb',None),('washer-route-clip.glb',None),('washer-fluid-context.glb',None),('washer-brush-context.glb',None),('washer-spray-glass-context.glb',None),('washer-spray-context.glb',None),('oil-cylinder-head-cover.glb',None),('oil-cylinder-head-cover-gasket.glb',None),('oil-spark-tube-gasket.glb',None),('oil-cover-cap-nut.glb',None),('oil-cover-seal-washer.glb',None),('oil-filter-union.glb',None),('oil-pressure-switch.glb',None),('oil-filter-mount-context.glb',None),('oil-preparation-context.glb',None),('oil-drain-tray-context.glb',None),('oil-drain-stream-context.glb',None),('oil-funnel-context.glb',None),('oil-pour-context.glb',None),('oil-warning-context.glb',None),('oil-drain-seat-context.glb',None)]+[(f'ignition-{name}.glb',None) for name in ['spark-plug','coil-14','coil-23','lead-1','lead-2','lead-3','lead-4','tower-holder','cord-clamp-1','cord-clamp-3','coil-bracket','bolt','coil-mount-bolt','bracket-bolt','bracket-stud','bracket-nut','socket-context','seat-context']]+rotating_assets:
  bpy.ops.wm.read_factory_settings(use_empty=True)
  bpy.ops.import_scene.gltf(filepath=str(P.parent.parent/'public'/'parts'/'raum-5efe'/name))
@@ -218,4 +218,39 @@ for name,expected in [('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',
   assert hit and pt.z>.02,'piston skirt not hollow'
  if name=='shortblock-piston-pin.glb':
   assert not ray('shortblock.wrist_pin.open_hollow_steel',(-.05,0,0),(1,0,0))[0],'wrist pin bore blocked'
+ if name=='cylinderhead-casting.glb':
+  for x in [-.132,-.044,.044,.132]:
+   assert not ray('cylinderhead.casting.hollow_machined_body',(x,0,.15),(0,0,-1))[0],'spark plug through bore blocked'
+   assert not ray('cylinderhead.machined_deck_face',(x,0,-.01),(0,0,1))[0],'combustion chamber deck blocked'
+   for s in [-1,1]:
+    hit,pt=ray('cylinderhead.casting.hollow_machined_body',(x,s*.12,.038),(0,-s,0))
+    assert not hit or s*pt.y<.065,'manifold mouth is blocked'
+    for dx in [-.016,.016]:
+     a=Vector((x,s*.047,.037));b=Vector((x+dx,s*.017,.010));hit,pt=ray('cylinderhead.casting.hollow_machined_body',a,b-a)
+     assert not hit or pt.z<.025,'illustrative port branch blocked near entry'
+  assert not ray('cylinderhead.cast_open_cover_perimeter',(0,0,.16),(0,0,-1))[0],'perimeter rail filled central opening'
+ if name=='cylinderhead-gasket.glb':
+  for x in [-.132,-.044,.044,.132]:
+   assert not ray('cylinderhead.gasket.open_layered_sheet',(x,0,.012),(0,0,-1))[0],'gasket cylinder aperture blocked'
+ if name in ('cylinderhead-guide-intake.glb','cylinderhead-guide-exhaust.glb'):
+  pref='intake_guide' if 'intake' in name else 'exhaust_guide'
+  assert not ray(pref,(0,0,-.02),(0,0,1))[0],'guide bore blocked'
+  expect=38.5 if 'intake' in name else 40.5
+  assert abs(dims[2]-expect)<.1
+ if name in ('cylinderhead-valve-intake.glb','cylinderhead-valve-exhaust.glb'):
+  expect=93.45 if 'intake' in name else 93.89
+  assert abs(dims[2]-expect)<.1
+ if name=='cylinderhead-lifter.glb':
+  hit,pt=ray('valve_lifter_13751_11010.hollow_bucket',(.006,0,-.02),(0,0,1))
+  assert hit and pt.z>.01,'bucket interior filled'
+ if name=='cylinderhead-valve-spring.glb':
+  assert abs(dims[2]-39.8)<.4,'free spring envelope mismatch'
+ if name in ('cylinderhead-cam-intake.glb','cylinderhead-cam-exhaust.glb'):
+  pref='camshaft_intake' if 'intake' in name else 'camshaft_exhaust'
+  for suffix,n in [('.polished_journal',5),('.eccentric_lobe',8)]:
+   assert len([o for o in bpy.context.scene.objects if o.type=='MESH' and o.name.startswith(pref) and suffix in o.name])==n
+ if name in ('cylinderhead-cam-cap-first.glb','cylinderhead-cam-cap.glb'):
+  pref='camshaft_first_bearing_cap_physical' if 'first' in name else 'camshaft_bearing_cap_physical'
+  for y in [-.015,.015]:
+   assert not ray(pref+'.upper_bridge',(0,y,-.01),(0,0,1))[0],'cam cap bolt passage blocked'
 print('ALL_IMPORTED_AND_BOUNDS_CHECKED',flush=True)

@@ -458,8 +458,8 @@ function assemblyPage(main, vehicle, assembly) {
       <section class="part-detail-card assembly-tree"><h2>Состав сборки</h2><p id="assembly-count" role="status">${instances.length} из ${instances.length} видимы</p><button type="button" id="assembly-show-all" disabled>Показать всё</button>
       ${assembly.groups
         .map(
-          (g) =>
-            `<details class="assembly-group" open><summary><label><input type="checkbox" data-group-check="${esc(g.id)}" checked disabled> ${esc(g.title)}</label><small>${g.instances.length}</small></summary><div class="assembly-group-items">${g.instances
+          (g, index) =>
+            `<details class="assembly-group" ${instances.length <= 200 || index === 0 ? "open" : ""}><summary><label><input type="checkbox" data-group-check="${esc(g.id)}" checked disabled> ${esc(g.title)}</label><span class="assembly-group-actions"><small>${g.instances.length}</small><button type="button" data-isolate-group="${esc(g.id)}" aria-label="Изолировать узел ${esc(g.title)}" aria-pressed="false" disabled>Только узел</button></span></summary><div class="assembly-group-items">${g.instances
               .map((inst) => {
                 const p = getPart(vehicle.id, inst.partId);
                 return `<div class="assembly-instance"><label><input type="checkbox" data-instance-check="${esc(inst.id)}" checked disabled><span>${esc(inst.nameRu || p.nameRu)}<small>${esc(p.oemReference || inst.id)} · ${esc(inst.id)}</small></span></label><button data-isolate="${esc(inst.id)}" type="button" aria-label="Изолировать ${esc(p.nameRu)}" disabled>Только</button><a href="${partHref(vehicle.id, p.id)}" aria-label="Модель ${esc(p.nameRu)}">${icon(ArrowUpRight)}</a></div>`;
@@ -475,7 +475,7 @@ function assemblyPage(main, vehicle, assembly) {
   const allIds = instances.map((i) => i.id);
   const selected = new Set(allIds);
   const controls = main.querySelectorAll(
-    "#assembly-explode, #assembly-assemble, #assembly-disassemble, #assembly-show-all, [data-group-check], [data-instance-check], [data-isolate]",
+    "#assembly-explode, #assembly-assemble, #assembly-disassemble, #assembly-show-all, [data-group-check], [data-instance-check], [data-isolate], [data-isolate-group]",
   );
   const slider = main.querySelector("#assembly-explode");
   const host = main.querySelector(".part-model-canvas");
@@ -493,6 +493,18 @@ function assemblyPage(main, vehicle, assembly) {
       const n = g.instances.filter((i) => selected.has(i.id)).length;
       c.checked = n === g.instances.length;
       c.indeterminate = n > 0 && n < g.instances.length;
+    }
+    for (const b of main.querySelectorAll("[data-isolate-group]")) {
+      const group = assembly.groups.find(
+        (g) => g.id === b.dataset.isolateGroup,
+      );
+      b.setAttribute(
+        "aria-pressed",
+        String(
+          selected.size === group.instances.length &&
+            group.instances.every((i) => selected.has(i.id)),
+        ),
+      );
     }
     if (ready) disposeViewer?.setVisible(selected);
   }
@@ -528,6 +540,18 @@ function assemblyPage(main, vehicle, assembly) {
     b.onclick = () => {
       selected.clear();
       selected.add(b.dataset.isolate);
+      update();
+    };
+  for (const b of main.querySelectorAll("[data-isolate-group]"))
+    b.onclick = (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      const group = assembly.groups.find(
+        (g) => g.id === b.dataset.isolateGroup,
+      );
+      selected.clear();
+      group.instances.forEach((i) => selected.add(i.id));
+      b.closest("details").open = true;
       update();
     };
   async function launch() {
