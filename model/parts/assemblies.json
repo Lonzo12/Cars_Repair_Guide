@@ -64187,6 +64187,2446 @@
           ]
         }
       ]
+    },
+    {
+      "id": "power_steering_pump",
+      "title": "Насос ГУР и бачок Toyota Raum EXZ10",
+      "subtitle": "Лопастной насос Toyoda Koki, клапан расхода, крепление и бачок",
+      "group": "pspump",
+      "description": "Разборная учебная модель насоса 44320-16260 и бачка, сделанная по EPC 450544-C, 450545-D, руководству Toyota Raum и фотографиям снятых деталей. Ротор, лопасти и статор представлены условным комплектом без маркировки, клапан — условная группа A; существующие сервисные маркировки требуют проверки конкретного насоса. Число лопаток и большинство размеров, внутренние каналы, посадки, положения бачка, кронштейна и маршрут шланга визуально оценочные. Указанные в карточках 4×28, 4×43, осевая длина лопатки 14,997 и размеры кольца 19,2/22,3 мм — номиналы из EPC. Не чертёж, не инструкция по ремонту или проверке давления.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/vane-pump-reservoir-power-steering-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/89f/89f425a8602fc75964f3ba2023d29c94.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/power-steering-tube-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/261/261b0fdd0096fcfcb8786d7990769b1a.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/vane-pump-reservoir-power-steering-17761736",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=115",
+        "https://baza.drom.ru/g17486676205.html",
+        "https://baza.drom.ru/g16668266459.html",
+        "https://www.oota-bihin.com/kensaku/p/44320-16260.html"
+      ],
+      "direction": [
+        1.5,
+        0.9,
+        1.3
+      ],
+      "groups": [
+        {
+          "id": "drive",
+          "title": "Четырёхручьевой шкив, вал, шпонка и уплотнение",
+          "instances": [
+            {
+              "id": "pulley",
+              "partId": "engine.pspump.pulley",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "pulley-nut",
+              "partId": "engine.pspump.pulley_nut",
+              "position": [
+                0.011,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "woodruff-key",
+              "partId": "engine.pspump.woodruff_key",
+              "position": [
+                0.0,
+                0.009,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "shaft",
+              "partId": "engine.pspump.shaft",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.07,
+                0
+              ]
+            },
+            {
+              "id": "shaft-seal",
+              "partId": "engine.pspump.shaft_seal",
+              "position": [
+                -0.018,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "shaft-bush",
+              "partId": "engine.pspump.shaft_bush",
+              "position": [
+                -0.027,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                0.045,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "housing",
+          "title": "Передний корпус, уплотнения и задняя крышка",
+          "instances": [
+            {
+              "id": "front-housing",
+              "partId": "engine.pspump.front_housing",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-inner-ring",
+              "partId": "engine.pspump.front_inner_ring",
+              "position": [
+                -0.0315,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "front-outer-ring",
+              "partId": "engine.pspump.housing_ring",
+              "position": [
+                -0.0315,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.055,
+                0.035
+              ]
+            },
+            {
+              "id": "rear-side-ring",
+              "partId": "engine.pspump.rear_side_ring",
+              "position": [
+                -0.0577,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.045,
+                0.04
+              ]
+            },
+            {
+              "id": "rear-cover-o-ring",
+              "partId": "engine.pspump.housing_ring",
+              "position": [
+                -0.06,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0.03,
+                0
+              ]
+            },
+            {
+              "id": "wave-washer",
+              "partId": "engine.pspump.wave_washer",
+              "position": [
+                -0.0588,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.0,
+                0.055
+              ]
+            },
+            {
+              "id": "rear-cover",
+              "partId": "engine.pspump.rear_cover",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.19,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "snap-cover",
+              "partId": "engine.pspump.snap_cover",
+              "position": [
+                -0.067,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.225,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vane_mechanism",
+          "title": "Ротор, десять лопаток, статорное кольцо и распределительные диски",
+          "instances": [
+            {
+              "id": "front-side-plate",
+              "partId": "engine.pspump.front_side_plate",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "rotor",
+              "partId": "engine.pspump.rotor",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "cam-ring",
+              "partId": "engine.pspump.cam_ring",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                -0.09,
+                0.07
+              ]
+            },
+            {
+              "id": "rear-side-plate",
+              "partId": "engine.pspump.rear_side_plate",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.135,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "snap-shaft",
+              "partId": "engine.pspump.snap_shaft",
+              "position": [
+                -0.0526,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                -0.09,
+                -0.045
+              ]
+            },
+            {
+              "id": "vane-1",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                0.0,
+                -0.0196
+              ],
+              "rotation": [
+                0.0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.09,
+                -0.04
+              ]
+            },
+            {
+              "id": "vane-2",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                0.010789521628408431,
+                -0.01485050249987406
+              ],
+              "rotation": [
+                0.6283185307179586,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.06648858990830107,
+                -0.032360679774997896
+              ]
+            },
+            {
+              "id": "vane-3",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                0.015543848398324865,
+                -0.005050502499874064
+              ],
+              "rotation": [
+                1.2566370614359172,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.05195773934819385,
+                -0.012360679774997899
+              ]
+            },
+            {
+              "id": "vane-4",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                0.015543848398324867,
+                0.005050502499874062
+              ],
+              "rotation": [
+                1.8849555921538759,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.05195773934819385,
+                0.012360679774997893
+              ]
+            },
+            {
+              "id": "vane-5",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                0.010789521628408433,
+                0.014850502499874059
+              ],
+              "rotation": [
+                2.5132741228718345,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.06648858990830106,
+                0.032360679774997896
+              ]
+            },
+            {
+              "id": "vane-6",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                2.4003077263288117e-18,
+                0.0196
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.09,
+                0.04
+              ]
+            },
+            {
+              "id": "vane-7",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                -0.010789521628408431,
+                0.014850502499874066
+              ],
+              "rotation": [
+                3.7699111843077517,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.11351141009169892,
+                0.0323606797749979
+              ]
+            },
+            {
+              "id": "vane-8",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                -0.015543848398324865,
+                0.005050502499874066
+              ],
+              "rotation": [
+                4.39822971502571,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.12804226065180613,
+                0.012360679774997902
+              ]
+            },
+            {
+              "id": "vane-9",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                -0.015543848398324867,
+                -0.00505050249987406
+              ],
+              "rotation": [
+                5.026548245743669,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.12804226065180613,
+                -0.01236067977499789
+              ]
+            },
+            {
+              "id": "vane-10",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                -0.010789521628408434,
+                -0.014850502499874059
+              ],
+              "rotation": [
+                5.654866776461628,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.11351141009169893,
+                -0.032360679774997896
+              ]
+            },
+            {
+              "id": "pin-short",
+              "partId": "engine.pspump.pin_short",
+              "position": [
+                -0.0445,
+                0.0265,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.05,
+                0.095
+              ]
+            },
+            {
+              "id": "pin-long",
+              "partId": "engine.pspump.pin_long",
+              "position": [
+                -0.043,
+                -0.0265,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.13,
+                0.095
+              ]
+            }
+          ]
+        },
+        {
+          "id": "flow",
+          "title": "Клапан расхода, нагнетательный и всасывающий штуцеры",
+          "instances": [
+            {
+              "id": "pressure-union",
+              "partId": "engine.pspump.pressure_union",
+              "position": [
+                -0.039,
+                0.0575,
+                -0.023
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.125,
+                0
+              ]
+            },
+            {
+              "id": "pressure-seal",
+              "partId": "engine.pspump.pressure_seal",
+              "position": [
+                -0.039,
+                0.046,
+                -0.023
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.105,
+                0
+              ]
+            },
+            {
+              "id": "flow-valve",
+              "partId": "engine.pspump.flow_valve",
+              "position": [
+                -0.039,
+                0.0355,
+                -0.023
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.085,
+                0
+              ]
+            },
+            {
+              "id": "flow-spring",
+              "partId": "engine.pspump.flow_spring",
+              "position": [
+                -0.039,
+                0.0185,
+                -0.023
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "suction-union",
+              "partId": "engine.pspump.suction_union",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.025,
+                0.1
+              ]
+            },
+            {
+              "id": "suction-ring",
+              "partId": "engine.pspump.suction_ring",
+              "position": [
+                -0.045,
+                -0.008,
+                0.041
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.025,
+                0.065
+              ]
+            },
+            {
+              "id": "suction-bolt-1",
+              "partId": "engine.pspump.bolt_suction",
+              "position": [
+                -0.057,
+                -0.008,
+                0.044
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.02,
+                0.025,
+                0.12
+              ]
+            },
+            {
+              "id": "suction-bolt-2",
+              "partId": "engine.pspump.bolt_suction",
+              "position": [
+                -0.033,
+                -0.008,
+                0.044
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.02,
+                0.025,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mount",
+          "title": "Кронштейн насоса, регулировочная планка и крепёж",
+          "instances": [
+            {
+              "id": "pump-bracket",
+              "partId": "engine.pspump.pump_bracket",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.12,
+                -0.07
+              ]
+            },
+            {
+              "id": "adjusting-strut",
+              "partId": "engine.pspump.adjusting_strut",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.005,
+                -0.07,
+                -0.1
+              ]
+            },
+            {
+              "id": "mount-spacer",
+              "partId": "engine.pspump.mount_spacer",
+              "position": [
+                -0.018,
+                0.043,
+                0.029
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.08,
+                -0.05
+              ]
+            },
+            {
+              "id": "pivot-bolt",
+              "partId": "engine.pspump.bolt_pivot",
+              "position": [
+                -0.02,
+                0.043,
+                0.029
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.14,
+                0.08,
+                -0.05
+              ]
+            },
+            {
+              "id": "lower-pump-mount-bolt",
+              "partId": "engine.pspump.bolt_mount",
+              "position": [
+                -0.042,
+                -0.031,
+                -0.037
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.095,
+                -0.08,
+                -0.07
+              ]
+            },
+            {
+              "id": "adjusting-bolt",
+              "partId": "engine.pspump.bolt_adjust",
+              "position": [
+                -0.043,
+                0.008,
+                -0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.1,
+                -0.11,
+                -0.09
+              ]
+            },
+            {
+              "id": "strut-bolt-1",
+              "partId": "engine.pspump.bolt_strut",
+              "position": [
+                -0.043,
+                -0.031,
+                -0.037
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.09,
+                -0.075,
+                -0.11
+              ]
+            },
+            {
+              "id": "strut-bolt-2",
+              "partId": "engine.pspump.bolt_strut",
+              "position": [
+                -0.043,
+                0.02,
+                -0.062
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.09,
+                -0.075,
+                -0.11
+              ]
+            },
+            {
+              "id": "bracket-bolt-1",
+              "partId": "engine.pspump.bolt_pump_bracket",
+              "position": [
+                -0.077,
+                0.043,
+                0.029
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.14,
+                0.095,
+                -0.1
+              ]
+            },
+            {
+              "id": "bracket-bolt-2",
+              "partId": "engine.pspump.bolt_pump_bracket",
+              "position": [
+                -0.077,
+                -0.031,
+                -0.037
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.14,
+                0.095,
+                -0.1
+              ]
+            },
+            {
+              "id": "bracket-bolt-3",
+              "partId": "engine.pspump.bolt_pump_bracket",
+              "position": [
+                -0.077,
+                0.0,
+                -0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.14,
+                0.095,
+                -0.1
+              ]
+            },
+            {
+              "id": "adjust-nut-1",
+              "partId": "engine.pspump.adjust_nut",
+              "position": [
+                -0.082,
+                0.007,
+                -0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.13,
+                -0.1,
+                -0.12
+              ]
+            },
+            {
+              "id": "adjust-nut-2",
+              "partId": "engine.pspump.adjust_nut",
+              "position": [
+                -0.082,
+                -0.006,
+                -0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.13,
+                -0.1,
+                -0.12
+              ]
+            },
+            {
+              "id": "lock-nut",
+              "partId": "engine.pspump.lock_nut",
+              "position": [
+                -0.092,
+                0.008,
+                -0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.175,
+                -0.1,
+                -0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reservoir",
+          "title": "Бачок, крышка, крепёж и подушки",
+          "instances": [
+            {
+              "id": "reservoir",
+              "partId": "engine.pspump.reservoir",
+              "position": [
+                -0.115,
+                0.1,
+                0.115
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.02
+              ]
+            },
+            {
+              "id": "reservoir-cap",
+              "partId": "engine.pspump.reservoir_cap",
+              "position": [
+                -0.115,
+                0.15,
+                0.115
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                0.02
+              ]
+            },
+            {
+              "id": "cap-seal",
+              "partId": "engine.pspump.cap_seal",
+              "position": [
+                -0.115,
+                0.145,
+                0.115
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.06,
+                0.02
+              ]
+            },
+            {
+              "id": "reservoir-bracket",
+              "partId": "engine.pspump.reservoir_bracket",
+              "position": [
+                -0.115,
+                0.1,
+                0.115
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                -0.025,
+                0.035
+              ]
+            },
+            {
+              "id": "reservoir-cushion-1",
+              "partId": "engine.pspump.reservoir_cushion",
+              "position": [
+                -0.057,
+                0.092,
+                0.129
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.025,
+                0.04
+              ]
+            },
+            {
+              "id": "reservoir-spacer-1",
+              "partId": "engine.pspump.reservoir_spacer",
+              "position": [
+                -0.057,
+                0.092,
+                0.129
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                -0.025,
+                0.04
+              ]
+            },
+            {
+              "id": "reservoir-bolt-1",
+              "partId": "engine.pspump.bolt_reservoir",
+              "position": [
+                -0.057,
+                0.0965,
+                0.129
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.045,
+                0.04
+              ]
+            },
+            {
+              "id": "reservoir-cushion-2",
+              "partId": "engine.pspump.reservoir_cushion",
+              "position": [
+                -0.057,
+                0.092,
+                0.115
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.025,
+                0.04
+              ]
+            },
+            {
+              "id": "reservoir-spacer-2",
+              "partId": "engine.pspump.reservoir_spacer",
+              "position": [
+                -0.057,
+                0.092,
+                0.115
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                -0.025,
+                0.04
+              ]
+            },
+            {
+              "id": "reservoir-bolt-2",
+              "partId": "engine.pspump.bolt_reservoir",
+              "position": [
+                -0.057,
+                0.0965,
+                0.115
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.045,
+                0.04
+              ]
+            },
+            {
+              "id": "reservoir-cushion-3",
+              "partId": "engine.pspump.reservoir_cushion",
+              "position": [
+                -0.057,
+                0.092,
+                0.101
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.025,
+                0.04
+              ]
+            },
+            {
+              "id": "reservoir-spacer-3",
+              "partId": "engine.pspump.reservoir_spacer",
+              "position": [
+                -0.057,
+                0.092,
+                0.101
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                -0.025,
+                0.04
+              ]
+            },
+            {
+              "id": "reservoir-bolt-3",
+              "partId": "engine.pspump.bolt_reservoir",
+              "position": [
+                -0.057,
+                0.0965,
+                0.101
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.045,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hose",
+          "title": "Всасывающий шланг и два хомута (условный маршрут)",
+          "instances": [
+            {
+              "id": "suction-hose",
+              "partId": "engine.pspump.suction_hose",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.075
+              ]
+            },
+            {
+              "id": "hose-clip-1",
+              "partId": "engine.pspump.hose_clip",
+              "position": [
+                -0.115,
+                0.049,
+                0.115
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0.025,
+                0.065,
+                0.085
+              ]
+            },
+            {
+              "id": "hose-clip-2",
+              "partId": "engine.pspump.hose_clip",
+              "position": [
+                -0.045,
+                0.039,
+                0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0.025,
+                0.065,
+                0.085
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "power_steering_pump_core",
+      "title": "Лопастной насос ГУР Toyota Raum EXZ10",
+      "subtitle": "Насос, привод, клапаны и крепления без удалённого бачка",
+      "group": "pspump",
+      "description": "Разборная учебная модель насоса 44320-16260 и бачка, сделанная по EPC 450544-C, 450545-D, руководству Toyota Raum и фотографиям снятых деталей. Ротор, лопасти и статор представлены условным комплектом без маркировки, клапан — условная группа A; существующие сервисные маркировки требуют проверки конкретного насоса. Число лопаток и большинство размеров, внутренние каналы, посадки, положения бачка, кронштейна и маршрут шланга визуально оценочные. Указанные в карточках 4×28, 4×43, осевая длина лопатки 14,997 и размеры кольца 19,2/22,3 мм — номиналы из EPC. Не чертёж, не инструкция по ремонту или проверке давления.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/vane-pump-reservoir-power-steering-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/89f/89f425a8602fc75964f3ba2023d29c94.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/power-steering-tube-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/261/261b0fdd0096fcfcb8786d7990769b1a.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/vane-pump-reservoir-power-steering-17761736",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=115",
+        "https://baza.drom.ru/g17486676205.html",
+        "https://baza.drom.ru/g16668266459.html",
+        "https://www.oota-bihin.com/kensaku/p/44320-16260.html"
+      ],
+      "direction": [
+        1.5,
+        0.9,
+        1.3
+      ],
+      "groups": [
+        {
+          "id": "drive",
+          "title": "Четырёхручьевой шкив, вал, шпонка и уплотнение",
+          "instances": [
+            {
+              "id": "pulley",
+              "partId": "engine.pspump.pulley",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "pulley-nut",
+              "partId": "engine.pspump.pulley_nut",
+              "position": [
+                0.011,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "woodruff-key",
+              "partId": "engine.pspump.woodruff_key",
+              "position": [
+                0.0,
+                0.009,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "shaft",
+              "partId": "engine.pspump.shaft",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.07,
+                0
+              ]
+            },
+            {
+              "id": "shaft-seal",
+              "partId": "engine.pspump.shaft_seal",
+              "position": [
+                -0.018,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "shaft-bush",
+              "partId": "engine.pspump.shaft_bush",
+              "position": [
+                -0.027,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                0.045,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "housing",
+          "title": "Передний корпус, уплотнения и задняя крышка",
+          "instances": [
+            {
+              "id": "front-housing",
+              "partId": "engine.pspump.front_housing",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-inner-ring",
+              "partId": "engine.pspump.front_inner_ring",
+              "position": [
+                -0.0315,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "front-outer-ring",
+              "partId": "engine.pspump.housing_ring",
+              "position": [
+                -0.0315,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.055,
+                0.035
+              ]
+            },
+            {
+              "id": "rear-side-ring",
+              "partId": "engine.pspump.rear_side_ring",
+              "position": [
+                -0.0577,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.045,
+                0.04
+              ]
+            },
+            {
+              "id": "rear-cover-o-ring",
+              "partId": "engine.pspump.housing_ring",
+              "position": [
+                -0.06,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0.03,
+                0
+              ]
+            },
+            {
+              "id": "wave-washer",
+              "partId": "engine.pspump.wave_washer",
+              "position": [
+                -0.0588,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.0,
+                0.055
+              ]
+            },
+            {
+              "id": "rear-cover",
+              "partId": "engine.pspump.rear_cover",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.19,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "snap-cover",
+              "partId": "engine.pspump.snap_cover",
+              "position": [
+                -0.067,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.225,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vane_mechanism",
+          "title": "Ротор, десять лопаток, статорное кольцо и распределительные диски",
+          "instances": [
+            {
+              "id": "front-side-plate",
+              "partId": "engine.pspump.front_side_plate",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "rotor",
+              "partId": "engine.pspump.rotor",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "cam-ring",
+              "partId": "engine.pspump.cam_ring",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                -0.09,
+                0.07
+              ]
+            },
+            {
+              "id": "rear-side-plate",
+              "partId": "engine.pspump.rear_side_plate",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.135,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "snap-shaft",
+              "partId": "engine.pspump.snap_shaft",
+              "position": [
+                -0.0526,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                -0.09,
+                -0.045
+              ]
+            },
+            {
+              "id": "vane-1",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                0.0,
+                -0.0196
+              ],
+              "rotation": [
+                0.0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.09,
+                -0.04
+              ]
+            },
+            {
+              "id": "vane-2",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                0.010789521628408431,
+                -0.01485050249987406
+              ],
+              "rotation": [
+                0.6283185307179586,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.06648858990830107,
+                -0.032360679774997896
+              ]
+            },
+            {
+              "id": "vane-3",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                0.015543848398324865,
+                -0.005050502499874064
+              ],
+              "rotation": [
+                1.2566370614359172,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.05195773934819385,
+                -0.012360679774997899
+              ]
+            },
+            {
+              "id": "vane-4",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                0.015543848398324867,
+                0.005050502499874062
+              ],
+              "rotation": [
+                1.8849555921538759,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.05195773934819385,
+                0.012360679774997893
+              ]
+            },
+            {
+              "id": "vane-5",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                0.010789521628408433,
+                0.014850502499874059
+              ],
+              "rotation": [
+                2.5132741228718345,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.06648858990830106,
+                0.032360679774997896
+              ]
+            },
+            {
+              "id": "vane-6",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                2.4003077263288117e-18,
+                0.0196
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.09,
+                0.04
+              ]
+            },
+            {
+              "id": "vane-7",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                -0.010789521628408431,
+                0.014850502499874066
+              ],
+              "rotation": [
+                3.7699111843077517,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.11351141009169892,
+                0.0323606797749979
+              ]
+            },
+            {
+              "id": "vane-8",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                -0.015543848398324865,
+                0.005050502499874066
+              ],
+              "rotation": [
+                4.39822971502571,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.12804226065180613,
+                0.012360679774997902
+              ]
+            },
+            {
+              "id": "vane-9",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                -0.015543848398324867,
+                -0.00505050249987406
+              ],
+              "rotation": [
+                5.026548245743669,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.12804226065180613,
+                -0.01236067977499789
+              ]
+            },
+            {
+              "id": "vane-10",
+              "partId": "engine.pspump.vane",
+              "position": [
+                -0.0445,
+                -0.010789521628408434,
+                -0.014850502499874059
+              ],
+              "rotation": [
+                5.654866776461628,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.11351141009169893,
+                -0.032360679774997896
+              ]
+            },
+            {
+              "id": "pin-short",
+              "partId": "engine.pspump.pin_short",
+              "position": [
+                -0.0445,
+                0.0265,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.05,
+                0.095
+              ]
+            },
+            {
+              "id": "pin-long",
+              "partId": "engine.pspump.pin_long",
+              "position": [
+                -0.043,
+                -0.0265,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.13,
+                0.095
+              ]
+            }
+          ]
+        },
+        {
+          "id": "flow",
+          "title": "Клапан расхода, нагнетательный и всасывающий штуцеры",
+          "instances": [
+            {
+              "id": "pressure-union",
+              "partId": "engine.pspump.pressure_union",
+              "position": [
+                -0.039,
+                0.0575,
+                -0.023
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.125,
+                0
+              ]
+            },
+            {
+              "id": "pressure-seal",
+              "partId": "engine.pspump.pressure_seal",
+              "position": [
+                -0.039,
+                0.046,
+                -0.023
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.105,
+                0
+              ]
+            },
+            {
+              "id": "flow-valve",
+              "partId": "engine.pspump.flow_valve",
+              "position": [
+                -0.039,
+                0.0355,
+                -0.023
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.085,
+                0
+              ]
+            },
+            {
+              "id": "flow-spring",
+              "partId": "engine.pspump.flow_spring",
+              "position": [
+                -0.039,
+                0.0185,
+                -0.023
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "suction-union",
+              "partId": "engine.pspump.suction_union",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.025,
+                0.1
+              ]
+            },
+            {
+              "id": "suction-ring",
+              "partId": "engine.pspump.suction_ring",
+              "position": [
+                -0.045,
+                -0.008,
+                0.041
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.025,
+                0.065
+              ]
+            },
+            {
+              "id": "suction-bolt-1",
+              "partId": "engine.pspump.bolt_suction",
+              "position": [
+                -0.057,
+                -0.008,
+                0.044
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.02,
+                0.025,
+                0.12
+              ]
+            },
+            {
+              "id": "suction-bolt-2",
+              "partId": "engine.pspump.bolt_suction",
+              "position": [
+                -0.033,
+                -0.008,
+                0.044
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.02,
+                0.025,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mount",
+          "title": "Кронштейн насоса, регулировочная планка и крепёж",
+          "instances": [
+            {
+              "id": "pump-bracket",
+              "partId": "engine.pspump.pump_bracket",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.12,
+                -0.07
+              ]
+            },
+            {
+              "id": "adjusting-strut",
+              "partId": "engine.pspump.adjusting_strut",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.005,
+                -0.07,
+                -0.1
+              ]
+            },
+            {
+              "id": "mount-spacer",
+              "partId": "engine.pspump.mount_spacer",
+              "position": [
+                -0.018,
+                0.043,
+                0.029
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.08,
+                -0.05
+              ]
+            },
+            {
+              "id": "pivot-bolt",
+              "partId": "engine.pspump.bolt_pivot",
+              "position": [
+                -0.02,
+                0.043,
+                0.029
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.14,
+                0.08,
+                -0.05
+              ]
+            },
+            {
+              "id": "lower-pump-mount-bolt",
+              "partId": "engine.pspump.bolt_mount",
+              "position": [
+                -0.042,
+                -0.031,
+                -0.037
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.095,
+                -0.08,
+                -0.07
+              ]
+            },
+            {
+              "id": "adjusting-bolt",
+              "partId": "engine.pspump.bolt_adjust",
+              "position": [
+                -0.043,
+                0.008,
+                -0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.1,
+                -0.11,
+                -0.09
+              ]
+            },
+            {
+              "id": "strut-bolt-1",
+              "partId": "engine.pspump.bolt_strut",
+              "position": [
+                -0.043,
+                -0.031,
+                -0.037
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.09,
+                -0.075,
+                -0.11
+              ]
+            },
+            {
+              "id": "strut-bolt-2",
+              "partId": "engine.pspump.bolt_strut",
+              "position": [
+                -0.043,
+                0.02,
+                -0.062
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.09,
+                -0.075,
+                -0.11
+              ]
+            },
+            {
+              "id": "bracket-bolt-1",
+              "partId": "engine.pspump.bolt_pump_bracket",
+              "position": [
+                -0.077,
+                0.043,
+                0.029
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.14,
+                0.095,
+                -0.1
+              ]
+            },
+            {
+              "id": "bracket-bolt-2",
+              "partId": "engine.pspump.bolt_pump_bracket",
+              "position": [
+                -0.077,
+                -0.031,
+                -0.037
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.14,
+                0.095,
+                -0.1
+              ]
+            },
+            {
+              "id": "bracket-bolt-3",
+              "partId": "engine.pspump.bolt_pump_bracket",
+              "position": [
+                -0.077,
+                0.0,
+                -0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.14,
+                0.095,
+                -0.1
+              ]
+            },
+            {
+              "id": "adjust-nut-1",
+              "partId": "engine.pspump.adjust_nut",
+              "position": [
+                -0.082,
+                0.007,
+                -0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.13,
+                -0.1,
+                -0.12
+              ]
+            },
+            {
+              "id": "adjust-nut-2",
+              "partId": "engine.pspump.adjust_nut",
+              "position": [
+                -0.082,
+                -0.006,
+                -0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.13,
+                -0.1,
+                -0.12
+              ]
+            },
+            {
+              "id": "lock-nut",
+              "partId": "engine.pspump.lock_nut",
+              "position": [
+                -0.092,
+                0.008,
+                -0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.175,
+                -0.1,
+                -0.12
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

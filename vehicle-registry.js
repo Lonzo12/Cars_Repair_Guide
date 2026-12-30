@@ -66,6 +66,7 @@ const groupDefinitions = [
   ["drive", "Привод агрегатов", "other"],
   ["mounting", "Опоры двигателя и коробки", "other"],
   ["aircon", "Кондиционер", "other"],
+  ["pspump", "Насос ГУР", "other"],
   ["fuel", "Топливная система", "other"],
   ["exhaust", "Выпуск", "other"],
   ["brakes", "Тормоза", "other"],
