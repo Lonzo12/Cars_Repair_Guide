@@ -180,7 +180,7 @@ async function repair(g) {
         ? '<a class="stage-assembly-link" href="' +
           assemblyHref(
             DEFAULT_VEHICLE_ID,
-            id === "filter" ? "air_cleaner" : "ignition_on_head",
+            id === "filter" ? "air_cleaner_with_iat" : "ignition_on_head",
           ) +
           '">' +
           (id === "filter"

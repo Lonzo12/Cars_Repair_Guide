@@ -11,7 +11,7 @@ assert.deepEqual(assemblyInstances(tank).filter(x=>x.id.startsWith('module/pump/
 assert.deepEqual(assemblyInstances(module).filter(x=>x.id.startsWith('pump/')).map(x=>x.partId).sort(),pumpIds);
 assert.equal(assemblyInstances(tank).filter(x=>x.partId==='engine.fuel.tank_side_spacer').length,4);
 assert.equal(assemblyInstances(tank).filter(x=>x.partId==='engine.fuel.tank_pump_plate_screw').length,13);
-assert.equal(validateAssembly(vid,getAssembly(vid,'engine_bay')),1238);
+assert.equal(validateAssembly(vid,getAssembly(vid,'engine_bay')),1260);
 const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:['--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});
 const root=process.env.TEST_URL||'http://127.0.0.1:4173';
 try{

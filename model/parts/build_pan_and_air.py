@@ -3,12 +3,12 @@ Only the A-1165 filter element envelope is manufacturer-dimensioned. The sump,
 cleaner shell, clips and their placement are interpreted from catalogue images.
 They are NOT production drawings, fitment/torque data or a factory repair manual.
 """
-import bpy, math, bmesh
+import bpy, math, bmesh, os
 from mathutils import Vector
 from pathlib import Path
 from math import pi, sin, cos, sqrt
 P=Path(__file__).resolve().parent
-OUT=P.parent.parent/'public'/'parts'/'raum-5efe'; R=P.parent.parent/'docs'/'parts'
+OUT=Path(os.environ.get('PAN_AIR_OUTPUT_DIR',P.parent.parent/'public'/'parts'/'raum-5efe')); OUT.mkdir(parents=True,exist_ok=True); R=P.parent.parent/'docs'/'parts'
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.context.scene.unit_settings.system='METRIC'
 S=.001
@@ -69,7 +69,10 @@ def group(name,objs,file):
  for o in objs:o.parent=e
  bpy.ops.object.select_all(action='DESELECT');e.select_set(True)
  for o in e.children_recursive:o.select_set(True)
- bpy.context.view_layer.objects.active=e;bpy.ops.export_scene.gltf(filepath=str(OUT/file),export_format='GLB',use_selection=True,export_apply=True,export_yup=True);return e
+ bpy.context.view_layer.objects.active=e
+ only=os.environ.get('PAN_AIR_ONLY','').split(',')
+ if only==[''] or file in only:bpy.ops.export_scene.gltf(filepath=str(OUT/file),export_format='GLB',use_selection=True,export_apply=True,export_yup=True)
+ return e
 
 # A structured rounded-rectangle grid gives a non-self-intersecting continuous
 # stamped wall and a floor with longitudinally varying depth. Outer and inner
@@ -197,9 +200,13 @@ def roof(x,y):return 59-12*smoothstep(25,87,x)-4*(abs(y)/78)**2
 lid=loft('air_cleaner.upper_hollow_cap',(86,77,12,lambda x,y:(x,y,roof(x,y))),(83.5,74.5,10,lambda x,y:(x,y,roof(x,y)-2.5)),[
  (91,83,12,lambda x,y:(x,y,roof(x,y)-5)),(94,88,12,lambda x,y:(x,y,17)),(95,89,12,lambda x,y:(x,y,5)),(98,92,12,lambda x,y:(x,y,5)),(98,92,12,lambda x,y:(x,y,0)),(91,84,10,lambda x,y:(x,y,0)),(91,84,10,lambda x,y:(x,y,6)),(91.5,85.5,10,lambda x,y:(x,y,17)),(88.5,80.5,10,lambda x,y:(x,y,roof(x,y)-7))],plastic)
 cut(lid,cylinder('_outlet_void',25,45,(-94,0,31),plastic,axis='X'))
-lidparts=[lid,lathe('air_cleaner.open_outlet',[(25,-23),(29,-23),(30,-19),(29,-17),(29,0),(27,2),(25,2)],edge,centre=(-94,0,31),axis='X')]
+cut(lid,cylinder('_iat_sensor_seating_bore',7.55,28,(-60,-48,60),plastic,verts=96))
+lidparts=[lid,lathe('air_cleaner.open_iat_mounting_boss',[(7.55,56),(10,56),(10,60),(7.55,60)],edge,centre=(-60,-48,0),n=96),lathe('air_cleaner.open_outlet',[(25,-23),(29,-23),(30,-19),(29,-17),(29,0),(27,2),(25,2)],edge,centre=(-94,0,31),axis='X')]
 for y in (-57,-39,-21,-3,15,33,51):
- pts=[(x,y,roof(x,y)+.8) for x in range(-77,81,5)];lidparts.append(path('air_cleaner.top_reinforcing_rib',pts,2.5,edge))
+ spans=[(-77,-74),(-46,81)] if y in (-57,-39) else [(-77,81)]
+ for a,b in spans:
+  if b-a<8:continue
+  pts=[(x,y,roof(x,y)+.8) for x in range(a,b,5)]+[(b,y,roof(b,y)+.8)];lidparts.append(path('air_cleaner.top_reinforcing_rib',pts,2.5,edge))
 for x in (-63,63):
  lidparts.append(block('air_cleaner.hook_seat',(x,-91,8),(25,13,8),edge,2))
  lidparts.append(block('air_cleaner.rear_locating_tongue',(x,92,-2),(21,12,4),edge,1.5))
@@ -208,6 +215,8 @@ caproot=group('raum_5efe_air_cleaner_upper_cap',lidparts,'air-cleaner-cap.glb')
 clip=[path('air_cleaner.clip.spring_wire',[(-9,0,0),(-9,-4,7),(-9,-4,23),(-8,0,32),(8,0,32),(9,-4,23),(9,-4,7),(9,0,0)],1.75,clipmat),block('air_cleaner.clip.overcentre_lever',(0,-5,12),(21,4,18),clipmat,1.4),path('air_cleaner.clip.pivot_bar',[(-11,0,0),(11,0,0)],2.1,clipmat)]
 cliproot=group('raum_5efe_air_cleaner_clip',clip,'air-cleaner-clip.glb')
 
+if os.environ.get('PAN_AIR_NO_RENDER')=='1':
+ print('SELECTED PAN AIR ASSETS EXPORTED');__import__('sys').exit(0)
 # Studio renders for verification, separately from GLBs. No external textures.
 roots=(panroot,airroot,baseroot,caproot,cliproot)
 scene=bpy.context.scene;scene.render.engine='CYCLES';scene.cycles.samples=24;scene.cycles.use_denoising=False;scene.render.resolution_x=1000;scene.render.resolution_y=800;scene.render.resolution_percentage=100;scene.render.image_settings.file_format='JPEG';scene.render.image_settings.quality=90

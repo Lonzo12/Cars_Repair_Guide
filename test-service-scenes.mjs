@@ -310,7 +310,7 @@ try {
       );
       assert.equal(
         await page.locator(".scene").getAttribute("data-stage-instances"),
-        "19",
+        "23",
       );
       if (process.env.DOCS === "1")
         await page

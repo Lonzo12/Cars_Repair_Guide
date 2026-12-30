@@ -178,6 +178,7 @@ for k,x in enumerate(stations):
  side=-1 if x<0 else 1
  end=12+side*(22 if abs(x)>50 else 7)
  objs.append(tube('exhaust.manifold.hollow_cast_runner',[(x,-8,0),(x,-31,-3),(x*.94,-63,-18),(x*.62,-91,-40),(end,-104,-75),(end,-104,-98)],(20,18),15,oxide))
+cut(coll,cylinder('_oxygen_sensor_probe_opening',8.6,37,(24,-132,-86),oxide,'Z',96))
 objs.append(coll)
 out=block('exhaust.manifold.outlet_flange',(12,-104,-135),(85,68,8),oxide,6)
 cut(out,cylinder('_exhaust_collector_open_bore',24,26,(12,-104,-135),oxide,'Z',92))
@@ -185,7 +186,7 @@ out_mounts=[(-21,-104),(43,-104)]
 for x,y in out_mounts:cut(out,cylinder('_exhaust_flange_stud_hole',5.8,25,(x,y,-135),oxide,verts=56))
 objs.append(out)
 # Sensor threaded boss visual, no pinout or calibration.
-objs.append(lathe('exhaust.manifold.oxygen_sensor_thread_boss',[(8.5,-78),(13,-78),(13,-63),(8.5,-63)],oxide,n=64,centre=(24,-132,0)))
+objs.append(lathe('exhaust.manifold.oxygen_sensor_thread_boss',[(8.5,-83),(13,-83),(13,-58),(8.5,-58)],oxide,n=64,centre=(24,-132,0)))
 save('exhaust-casting',objs)
 save('exhaust-gasket',[flange('exhaust.gasket.open_stainless_gasket',0,1.6,metal_gasket,15.5)])
 # Stamped rounded, three actual vent apertures and return lips.

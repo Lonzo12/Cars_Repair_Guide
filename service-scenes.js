@@ -207,6 +207,10 @@ export const serviceParts = {
   },
   "engine.air.case": { title: "Нижний корпус", file: "air-cleaner-case.glb" },
   "engine.air.cap": { title: "Верхняя крышка", file: "air-cleaner-cap.glb" },
+  "engine.electrical.sensor_air_temp_body": { title: "Корпус датчика температуры воздуха", file: "vacuum-air-temp-body.glb" },
+  "engine.electrical.sensor_air_temp_element": { title: "Чувствительный элемент датчика воздуха", file: "vacuum-air-temp-element.glb" },
+  "engine.electrical.sensor_air_temp_connector": { title: "Разъём датчика воздуха", file: "vacuum-air-temp-connector.glb" },
+  "engine.electrical.sensor_air_temp_grommet": { title: "Уплотняющая втулка датчика воздуха", file: "vacuum-air-temp-grommet.glb" },
   "engine.air.clip": { title: "Защёлка", file: "air-cleaner-clip.glb" },
   "engine.air.hose": { title: "Патрубок", file: "air-intake-hose.glb" },
   "engine.air.hose_clamp": {
@@ -659,7 +663,19 @@ export const oilScenes = [
 
 // The case layout is reconstructed locally from the catalogue illustration.
 // The clips are repeated instances of one independent asset, not duplicate files.
-const airIds = [airCase, airCap, airFilter, airClip];
+const airIat = [
+  "engine.electrical.sensor_air_temp_body",
+  "engine.electrical.sensor_air_temp_element",
+  "engine.electrical.sensor_air_temp_connector",
+  "engine.electrical.sensor_air_temp_grommet",
+];
+const iatPose = (height=0) => Object.fromEntries(airIat.map((id,j)=>[
+  id,{position:[-.060,(j===3?.060:.066)+height,.048]}
+]));
+const iatMove = (height,timing={}) => Object.fromEntries(airIat.map(id=>[
+  id,{offset:[0,height,0],...timing}
+]));
+const airIds = [airCase, airCap, airFilter, airClip, ...airIat];
 const clipPose = (angle = 0) =>
   [-0.063, 0.063].map((x) => ({
     position: [x, -0.027, 0.101],
@@ -670,6 +686,7 @@ const airBase = {
   ids: airIds,
   direction: [1.2, 0.8, 1.6],
   fitScale: 1.35,
+  transforms: iatPose(),
   instances: { [airClip]: clipPose() },
 };
 const airHardware = [
@@ -687,6 +704,7 @@ const fullAir = {
   ids: [...airIds, airHose, airHoseClamp, airInlet, airRes, ...airHardware],
   direction: [1.1, 0.8, 1.8],
   transforms: {
+    ...iatPose(),
     [airHose]: { position: [-0.105, 0.031, 0] },
     [airInlet]: { position: [0, -0.067, 0.105] },
     [airRes]: {
@@ -736,7 +754,7 @@ export const airScenes = [
   {
     ...airBase,
     title: "Открытие корпуса",
-    info: "Сначала освободите фиксаторы, затем приподнимите крышку. Движение показано на условной местной сборке без патрубка для наглядности. Это не указание снять его: проверьте свободный ход проводки и патрубка по руководству.",
+    info: "Сначала освободите фиксаторы, затем приподнимите крышку. Датчик температуры воздуха с уплотнением перемещается вместе с крышкой; проводка не показана. Движение показано на условной местной сборке без патрубка для наглядности. Это не указание снять его: проверьте свободный ход проводки и патрубка по руководству.",
     motion: {
       title: "Открытие крышки",
       labelStart: "Закрыто",
@@ -744,13 +762,14 @@ export const airScenes = [
       items: {
         [airClip]: { rotation: [0.85, 0, 0], to: 0.35 },
         [airCap]: { offset: [0, 0.145, 0], from: 0.35 },
+        ...iatMove(.145,{from:.35}),
       },
     },
   },
   {
     ...airBase,
     title: "Извлечение фильтра",
-    transforms: { [airCap]: { position: [0, 0.165, 0] } },
+    transforms: { ...iatPose(.165), [airCap]: { position: [0, 0.165, 0] } },
     instances: { [airClip]: clipPose(0.85) },
     info: "Поднимите элемент из посадочного места. Сравните его размер и контур уплотнения с новым. Модель A-1165 имеет указанный производителем внешний габарит 180 × 167 × 51 мм; форма внутренних складок ориентировочная.",
     motion: {
@@ -764,6 +783,7 @@ export const airScenes = [
     ...airBase,
     title: "Установка фильтра и крышки",
     transforms: {
+      ...iatPose(.165),
       [airCap]: { position: [0, 0.165, 0] },
       [airFilter]: { position: [0, 0.09, 0] },
     },
@@ -776,6 +796,7 @@ export const airScenes = [
       items: {
         [airFilter]: { offset: [0, -0.09, 0], to: 0.4 },
         [airCap]: { offset: [0, -0.165, 0], from: 0.4, to: 0.8 },
+        ...iatMove(-.165,{from:.4,to:.8}),
         [airClip]: { rotation: [-0.85, 0, 0], from: 0.8 },
       },
     },

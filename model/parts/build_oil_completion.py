@@ -1,10 +1,10 @@
 """Original educational 5E-FE service geometry with visual estimates."""
-import bpy, math, bmesh
+import bpy, math, bmesh, os
 from mathutils import Vector
 from pathlib import Path
 from math import pi, sin, cos, sqrt
 P=Path(__file__).resolve().parent
-OUT=P.parent.parent/'public'/'parts'/'raum-5efe'; R=P.parent.parent/'docs'/'parts'
+OUT=Path(os.environ.get('OIL_COMPLETION_OUTPUT_DIR',P.parent.parent/'public'/'parts'/'raum-5efe')); OUT.mkdir(parents=True,exist_ok=True); R=P.parent.parent/'docs'/'parts'
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.context.scene.unit_settings.system='METRIC'
 S=.001
@@ -65,7 +65,10 @@ def group(name,objs,file):
  for o in objs:o.parent=e
  bpy.ops.object.select_all(action='DESELECT');e.select_set(True)
  for o in e.children_recursive:o.select_set(True)
- bpy.context.view_layer.objects.active=e;bpy.ops.export_scene.gltf(filepath=str(OUT/file),export_format='GLB',use_selection=True,export_apply=True,export_yup=True);return e
+ bpy.context.view_layer.objects.active=e
+ only=os.environ.get('OIL_COMPLETION_ONLY','').split(',')
+ if only==[''] or file in only:bpy.ops.export_scene.gltf(filepath=str(OUT/file),export_format='GLB',use_selection=True,export_apply=True,export_yup=True)
+ return e
 
 # A structured rounded-rectangle grid gives a non-self-intersecting continuous
 # stamped wall and a floor with longitudinally varying depth. Outer and inner
@@ -205,7 +208,11 @@ for y in [-29,-35,-41,-47,-53,-59]:
 objs.append(label('head_cover.cast_TOYOTA_wordmark','TOYOTA',(111,-43,52.2),23.5,alloy))
 # Breather/PCV stubs shown locally with open bores. Exact fitting types and
 # routing are not assigned separate part numbers here.
-for x,y,r in [(157,49,5),(177,58,6.5)]:
+# First aperture is a real seating bore for the separate 90480-18006
+# PCV grommet. Second breather tube remains the integral open stub.
+cut(cover,cylinder('_pcv_grommet_seating_bore',7.95,40,(157,49,48),alloy,verts=96))
+objs.append(lathe('head_cover.open_pcv_mounting_boss',[(7.95,48),(10.2,48),(10.2,52),(7.95,52)],alloy,centre=(157,49,0),n=96))
+for x,y,r in [(177,58,6.5)]:
  cut(cover,cylinder('_breather_hole',r-2,40,(x,y,48),alloy,verts=48))
  objs.append(lathe('head_cover.open_breather_stub',[(r-2,49),(r,49),(r+1,54),(r,58),(r,66),(r+1,67),(r-2,67)],alloy,centre=(x,y,0),n=48))
 # Thin underside baffle with four true openings, fastener/rivet relief.
@@ -335,6 +342,8 @@ warn.append(path('oil_warning.oil_can_outline',[(-18,-6,1),(-18,9,1),(-4,9,1),(5
 warn.append(path('oil_warning.handle',[(-18,0,1),(-25,0,1),(-25,9,1),(-18,9,1)],1.65,red))
 warn.append(path('oil_warning.drop',[(25,4,1),(22.8,-3,1),(24,-6,1),(27,-6,1),(28,-3,1),(25,4,1)],1.65,red))
 warnroot=group('oil_pressure_warning_symbol_context',warn,'oil-warning-context.glb')
+if os.environ.get('OIL_COMPLETION_NO_RENDER')=='1':
+ print('SELECTED OIL COMPLETION ASSETS EXPORTED');sys_exit=__import__('sys').exit;sys_exit(0)
 roots=(coverroot,gasketroot,wellroot,nutroot,coverwasherroot,unionroot,mountroot,switchroot,preproot,trayroot,seatroot,driproot,funnelroot,pourroot,warnroot)
 scene=bpy.context.scene;scene.render.engine='CYCLES';scene.cycles.samples=24;scene.cycles.use_denoising=False;scene.render.resolution_x=1200;scene.render.resolution_y=820;scene.render.resolution_percentage=100;scene.render.image_settings.file_format='JPEG';scene.render.image_settings.quality=90
 scene.world=bpy.data.worlds.new('Studio');scene.world.use_nodes=True;scene.world.node_tree.nodes['Background'].inputs[0].default_value=(.32,.35,.40,1);scene.world.node_tree.nodes['Background'].inputs[1].default_value=.65;scene.view_settings.view_transform='AgX'

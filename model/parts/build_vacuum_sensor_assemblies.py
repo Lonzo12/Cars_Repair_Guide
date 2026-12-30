@@ -154,7 +154,7 @@ g,add,i=groups();s=add('pcv','Клапан вентиляции картера �
 for n,pos,ex in [('pcv-body',(0,0,0),(0,-45,0)),('pcv-elbow',(0,0,0),(0,65,0)),('pcv-pintle',(0,0,0),(-40,30,0)),('pcv-spring',(0,0,0),(-60,45,0)),('pcv-grommet',(0,-3,0),(40,-50,0))]:i(s,n,n,pos,ex)
 h=add('hoses','Шланги и отдельная металлическая вентиляционная трубка')
 i(h,'hose-two','pcv-hose-two',(0,28,-22),(0,85,-40))
-for j,pos in enumerate([(0,28,-22),(-83,50,-102)],1):i(h,f'clip-{j}','ventilation-clamp',pos,(35,80,-50),(pi/2,0,0))
+for j,pos in enumerate([(0,28,-22),(-90,55,-149)],1):i(h,f'clip-{j}','ventilation-clamp',pos,(35,80,-50),(pi/2 if j==1 else 0,0,0))
 i(h,'breather-hose','ventilation-hose',(40,-3,0),(-30,-55,-75));i(h,'breather-pipe','ventilation-pipe',(-165,31,-74),(-70,-100,-75))
 newa.append(assembly('crankcase_ventilation','Вентиляция картера Toyota Raum','Клапан PCV · втулка · трубка · шланги',g,[VENT,VENTPIC,PCVREF],'Трасса к крышке и впуску показана условно, пока не совмещена с моторным отсеком.'))
 g,add,i=groups();s=add('map','Датчик абсолютного давления, разъём и плата')

@@ -102,7 +102,7 @@ def sweep(n,pts,outer,inner,m,segments=48):
    ref=Vector((0,0,1)) if abs(tangent.z)<.95 else Vector((0,1,0));u=tangent.cross(ref).normalized()
   else:u=(last_u-tangent*last_u.dot(tangent)).normalized()
   last_u=u;v=tangent.cross(u).normalized()
-  for r in [outer,inner]:
+  for r in [outer(i,N) if callable(outer) else outer,inner(i,N) if callable(inner) else inner]:
    for j in range(segments):
     q=Vector(p)+r*(cos(2*pi*j/segments)*u+sin(2*pi*j/segments)*v);vs.append(tuple(q))
  for i in range(N-1):
@@ -230,7 +230,12 @@ save('map-hose',[tube('map.manifold_hollow_hose',[(0,0,0),(0,30,0),(-22,65,12),(
 save('gas-filter-hose',[tube('map.short_hollow_filter_hose',[(0,0,0),(0,10,0),(0,16,-20),(0,22,-40),(0,32,-40)])])
 save('air-control-hose',[tube('air_control.hollow_feed_one',[(0,0,0),(0,22,12),(35,35,32),(68,48,46),(118,52,43)],5.9,4.4),tube('air_control.hollow_feed_two',[(-10,0,0),(-10,22,12),(25,35,32),(58,48,54),(108,52,57)],5.9,4.4)])
 save('vacuum-hose-clamp',[sectors('vacuum.open_spring_clamp',4.3,5.8,-2,2,.22,2*pi-.22,zinc,64),block('vacuum.clip_ear',(6.4,2,0),(3,2,6),zinc,.5)])
-save('pcv-hose-two',[tube('pcv.hollow_elbow_outlet_hose',[(0,0,0),(0,0,-18),(-16,10,-43),(-44,21,-65),(-85,22,-80)],6.4,5.0)])
+# Shared PCV elbow / manifold take-off fit, glTF millimetres relative
+# to elbow mouth [160,417,-71]. Larger moulded end fits existing nipple.
+PCV_HOSE_PATH=[(0,0,0),(0,0,-18),(-12,15,-38),(-40,40,-75),(-75,56,-105),(-90,45,-127),(-90,27,-127)]
+def last_cuff(a,b):
+ return lambda i,N:a+(b-a)*max(0,min(1,(i/(N-1)-.78)/.20))
+save('pcv-hose-two',[sweep('pcv.hollow_tapered_elbow_to_manifold_hose',[local_blender(q) for q in smooth(PCV_HOSE_PATH,14)],last_cuff(6.4,7.8),last_cuff(5.0,6.1),rubber,64)])
 save('ventilation-hose',[tube('pcv.main_breather_hollow_hose',[(0,0,0),(0,22,0),(-52,34,-16),(-120,33,-55),(-178,34,-74),(-205,34,-74)],7.6,6.2)])
 save('ventilation-pipe',[tube('pcv.open_metal_breather_pipe',[(0,0,0),(-18,0,0),(-36,0,-8),(-57,0,-8)],6.3,4.7,zinc)])
 save('ventilation-clamp',[sectors('pcv.open_spring_clip',6.5,8.1,-2,2,.22,2*pi-.22,zinc,72),block('pcv.spring_clip_ear',(9,2,0),(3,2,6),zinc,.7)])
@@ -272,7 +277,7 @@ save('oxygen-upper-shell',[lathe('oxygen.upper_crimped_steel_body',[(5,12),(9,12
 save('oxygen-wire-grommet',[ring('oxygen.wire_exit_grommet',3,5.5,7,0,rubber)])
 # Cable path and connector represent the four-terminal replacement family,
 # not a verified Toyota pinout or precise harness length.
-save('oxygen-cable',[tube('oxygen.flexible_insulated_lead',[(0,30,0),(0,43,0),(13,65,2),(37,88,10),(78,105,18),(118,114,18),(160,110,18)],3.8,2.8)])
+save('oxygen-cable',[tube('oxygen.flexible_insulated_lead',[(0,30,0),(0,40,0),(0,52,-10),(15,67,-22),(45,90,-14),(90,112,0),(160,110,18)],3.8,2.8)])
 o=block('oxygen.four_terminal_connector',(0,0,0),(26,19,22),plastic,2.5)
 cut(o,block('_four_terminal_open_socket',(0,0,5),(19,13,16),plastic,1.7))
 save('oxygen-connector',[o,*[block('oxygen.connector_flat_terminal',(x,y,5),(1.6,1,9),brass,.2) for x in [-4,4] for y in [-3,3]]])

@@ -28,8 +28,8 @@ function at(i){
 
 const bay=getAssembly(vid,'engine_bay'), air=getAssembly(vid,'air_cleaner'), comparison=getAssembly(vid,'air_intake_interface');
 assert.equal(validateAssembly(vid,air),19);assert.equal(validateAssembly(vid,comparison),20);assert.equal(new Set(assemblyInstances(air).map(i=>i.partId)).size,15);
-assert.equal(filterParts(getVehicle(vid)).length,716);assert.equal(validateAssembly(vid,bay),1238);
-assert.equal(bay.initialVisible.length,549);assert.equal(bay.sections.length,20);
+assert.equal(filterParts(getVehicle(vid)).length,716);assert.equal(validateAssembly(vid,bay),1260);
+assert.equal(bay.initialVisible.length,565);assert.equal(bay.sections.length,23);
 const ai=assemblyInstances(bay).filter(x=>x.id.startsWith('air_cleaner/')), others=assemblyInstances(bay).filter(x=>!x.id.startsWith('air_cleaner/')&&!x.id.startsWith('cooling_hose_set/')&&x.id!=='fuel_filter_supply/supply-hose');
 assert.equal(ai.length,19);assert.equal(bay.initialVisible.filter(x=>x.startsWith('air_cleaner/')).length,18);
 assert.equal(ai.filter(i=>i.partId==='engine.air.clip').length,2);
@@ -41,6 +41,8 @@ for (const i of ai) {
  for(const j of others){
   const overlap=b.clone().intersect(at(j));
   if(overlap.isEmpty()||Math.min(...overlap.getSize(new T.Vector3()).toArray())<=.003) continue;
+  // IAT probe fits the new true lid bore; dedicated mesh test checks this joint.
+  if(i.id==='air_cleaner/cap'&&j.id.startsWith('intake_air_temperature_interface/'))continue;
   assert(['air_cleaner/hose','air_cleaner/clamp-throttle'].includes(i.id)&&j.id==='throttle_body/housing', 'unexpected visual overlap '+i.id+' '+j.id);
   assert(overlap.getSize(new T.Vector3()).x<.012,'unexpectedly deep overlap');fits++;
  }
@@ -54,8 +56,8 @@ const transformed=new T.Vector3(...local.position).applyQuaternion(rot).add(new 
 assert(transformed.distanceTo(new T.Vector3(...global.position))<1e-7);
 assert(rot.clone().multiply(new T.Quaternion().setFromEuler(new T.Euler(...local.rotation))).angleTo(new T.Quaternion())<1e-7);
 for(const scene of [airScenes[0], airScenes.at(-1)]){
- const local=assemblyInstances(air);
- assert.equal(scene.ids.length,15);
+ const local=assemblyInstances(getAssembly(vid,"air_cleaner_with_iat"));
+ assert.equal(scene.ids.length,19);
  for(const id of scene.ids){
   const poses=scene.instances?.[id]||[scene.transforms?.[id]||{}];
   const matches=local.filter(i=>i.partId===id);
@@ -66,4 +68,7 @@ for(const scene of [airScenes[0], airScenes.at(-1)]){
   }
  }
 }
-console.log('AIR_LAYOUT_QA_PASS: 19/15 standalone, 20 comparison, 1238/453 bay, 549 overview, same physical throttle, no unrelated >3mm visual AABB overlaps');
+const sensorIds=airScenes[0].ids.filter(id=>id.startsWith('engine.electrical.sensor_air_temp_'));
+assert.equal(sensorIds.length,4);
+for(const id of sensorIds){assert.deepEqual(airScenes[1].motion.items[id],airScenes[1].motion.items['engine.air.cap']);assert.deepEqual(airScenes[3].motion.items[id],airScenes[3].motion.items['engine.air.cap']);}
+console.log('AIR_LAYOUT_QA_PASS: 19/15 standalone, 20 comparison, 1260/474 bay, 565 overview, same physical throttle, no unrelated >3mm visual AABB overlaps');
