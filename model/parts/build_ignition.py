@@ -1,10 +1,12 @@
 """Original educational EXZ10 5E-FE ignition geometry with visual estimates."""
-import bpy, math, bmesh
+import bpy, math, bmesh, os, sys
 from mathutils import Vector
 from pathlib import Path
 from math import pi, sin, cos, sqrt
 P=Path(__file__).resolve().parent
-OUT=P.parent.parent/'public'/'parts'/'raum-5efe'; R=P.parent.parent/'docs'/'parts'
+sys.path.insert(0,str(P))
+from ignition_datum import ROUTES,TOWERS,COIL_END_Y,local_blender,smooth,MOUNT_HOLES,HEAD_HOLES
+OUT=Path(os.environ.get('IGNITION_OUTPUT_DIR',P.parent.parent/'public'/'parts'/'raum-5efe')); OUT.mkdir(parents=True,exist_ok=True); R=P.parent.parent/'docs'/'parts'
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.context.scene.unit_settings.system='METRIC'
 S=.001
@@ -57,7 +59,10 @@ def group(name,objs,file):
  for o in objs:o.parent=e
  bpy.ops.object.select_all(action='DESELECT');e.select_set(True)
  for o in e.children_recursive:o.select_set(True)
- bpy.context.view_layer.objects.active=e;bpy.ops.export_scene.gltf(filepath=str(OUT/file),export_format='GLB',use_selection=True,export_apply=True,export_yup=True);return e
+ bpy.context.view_layer.objects.active=e
+ selected=os.environ.get('IGNITION_ONLY','').split(',')
+ if selected==[''] or file in selected:bpy.ops.export_scene.gltf(filepath=str(OUT/file),export_format='GLB',use_selection=True,export_apply=True,export_yup=True)
+ return e
 
 def helix(name,r0,r1,start,end,pitch,m):
  vs=[];fs=[];n=math.ceil((end-start)/pitch*72)
@@ -79,6 +84,7 @@ cer=mat('Glazed alumina ceramic',(.91,.9,.84),.05,.24)
 steel=mat('Plated steel shell',(.55,.57,.60),.82,.25)
 nickel=mat('Nickel electrode',(.45,.47,.49),.87,.37)
 dark=mat('Moulded ignition polymer',(.032,.037,.045),.04,.43)
+grayconnector=mat('Grey NO.1/4 low voltage connector',(.29,.31,.32),.03,.43)
 rubber=mat('Silicone insulating boot',(.035,.039,.042),.0,.66)
 wire=mat('Black high-voltage silicone cable',(.043,.051,.058),.0,.44)
 lam=mat('Laminated magnetic core steel',(.23,.25,.27),.72,.43)
@@ -132,41 +138,47 @@ def coil(pair,part,side):
   objs.append(lathe('coil.open_high_voltage_tower',[(5.5,42),(10.2,42),(11.2,46),(10.1,51),(9.5,63),(9.7,67),(8.7,70),(5.5,70)],dark,centre=(x,0,0),n=72))
   objs.append(lathe('coil.recessed_contact',[(1.5,52),(3.1,52),(3.1,59),(1.5,59)],bright,centre=(x,0,0),n=48))
   objs.append(lathe('coil.tower_sealing_rib',[(9.1,59),(10.2,59.4),(10.2,61),(9.1,61.4)],dark,centre=(x,0,0),n=64))
- # Connector housing with cavity only; number/arrangement of contacts not
- # asserted (no measured connector/pinout).
+ # Connector cavity with four visible recessed contacts per manual;
+ # exact contact dimensions and pinout are not asserted.
  y=-29*side
- socket=block('coil.low_voltage_connector_shell',(7,y,19),(28,23,18),dark,2.7)
+ connector=grayconnector if pair=='14' else dark
+ socket=block('coil.low_voltage_connector_shell',(7,y,19),(28,23,18),connector,2.7)
  cut(socket,block('_connector_opening',(7,y-5*side,19),(22,23,12),dark,1.5));objs.append(socket)
- objs.append(block('coil.connector_lock_tab',(7,y,29),(15,15,3),dark,1))
+ # Raum manual p69 depicts four contacts; visual blades, no pinout or
+ # connector dimensions asserted. They are part of the potted coil unit.
+ for j,px in enumerate([-.5,4.5,9.5,14.5],1):
+  objs.append(block('coil.recessed_connector_contact_'+str(j),(px,y+1.5*side,19),(1.3,10,2.3),bright,.22))
+ objs.append(block('coil.connector_lock_tab',(7,y,29),(15,15,3),connector,1))
  for z in [14,20,26,32]:objs.append(block('coil.moulded_rib',(0,21*side,z),(61,3.2,2),dark,.7))
  text=label('coil.reference_mark',part,(0,-23.2,29),4,white);text.rotation_euler.x=pi/2;objs.append(text)
  group('raum_5efe_ignition_coil_'+pair,objs,'ignition-coil-'+pair+'.glb')
 coil('14','90919-02226',1)
 coil('23','90919-02220',-1)
 
-# Four resistive leads: long hollow plug boots, square splash covers, cable,
-# elbow coil-end boot with an open socket. Flexible relaxed shapes and lengths
-# are estimates, not claimed vehicle routing or measured electrical values.
-def lead(n,length):
+# Four physical leads: relaxed installed routes share the exact visual
+# endpoint datum with the coil bracket. These are not measured cable lengths.
+def lead(n):
  objs=[]
- objs.append(lathe('lead.plug_boot_open_bore',[(5,-94),(8.5,-94),(9.8,-91),(9.8,-82),(8,-78),(7.4,-15),(11,-8),(11,0),(7,4),(5,1)],rubber,n=64))
- for z in [-91,-87,-83]:objs.append(lathe('lead.plug_boot_seal_rib',[(8.8,z-1),(10.1,z-.4),(10.1,z+.6),(8.8,z+1)],rubber,n=48))
+ # Boot sleeve reaches the plug terminal inside the project's 152mm well.
+ objs.append(lathe('lead.plug_boot_open_bore',[(5,-104),(8.5,-104),(9.8,-101),(9.8,-92),(8,-88),(7.4,-15),(11,-8),(11,0),(7,4),(5,1)],rubber,n=64))
+ for z in [-101,-97,-93]:objs.append(lathe('lead.plug_boot_seal_rib',[(8.8,z-1),(10.1,z-.4),(10.1,z+.6),(8.8,z+1)],rubber,n=48))
  splash=block('lead.square_splash_cover',(0,0,-1),(39,36,5),rubber,5)
  cut(splash,cylinder('_splash_cable_hole',6.8,10,(0,0,-1),rubber));objs.append(splash)
  objs.append(lathe('lead.top_strain_relief',[(3.7,-3),(8,-3),(8,4),(6.6,9),(5.8,15),(3.7,15)],rubber,n=64))
- L=length
- points=[]
- for i in range(101):
-  t=i/100
-  points.append((L*t, (38+6*n)*sin(pi*t)*sin(pi*t), 14+19*sin(pi*t)-t*3))
+ points=[local_blender(q,n) for q in smooth(ROUTES[n-1])]
  objs.append(path('lead.relaxed_resistive_cable',points,3.55,wire))
- # socket at the cable's far end: vertical cavity facing downward, elbow.
- objs.append(path('lead.coil_end_elbow',[(L-10,0,11.5),(L,0,11),(L+6,0,8),(L+9,0,2),(L+9,0,-4)],7.4,rubber))
- objs.append(lathe('lead.coil_socket_open_bore',[(5.4,-23),(11,-23),(11.5,-20),(11,-5),(10.4,1),(5.4,1)],rubber,centre=(L+9,0,0),n=64))
- objs.append(lathe('lead.recessed_spring_contact',[(1.9,-15),(3.0,-15),(3,-6),(1.9,-6)],bright,centre=(L+9,0,0),n=48))
- for z in [-19,-16]:objs.append(lathe('lead.coil_boot_grip_rib',[(10.5,z-1),(12,z-.5),(12,z+.5),(10.5,z+1)],rubber,centre=(L+9,0,0),n=48))
+ # Cable-end cylindrical boot fits over open tower rather than blocking it.
+ centre=local_blender((TOWERS[n-1][0],COIL_END_Y,TOWERS[n-1][2]),n)
+ x,y,z=centre
+ objs.append(path('lead.coil_end_elbow',[(x+11,y,z+16),(x+4,y,z+14),(x,y,z+11),(x,y,z+3)],6.6,rubber))
+ objs.append(lathe('lead.coil_socket_open_bore',[(9.7,-23),(12.2,-23),(13,-20),(12.2,-5),(10.4,1),(6.3,7),(3.6,7),(3.6,0),(9.7,0)],rubber,centre=centre,n=64))
+ objs.append(lathe('lead.recessed_spring_contact',[(1.9,-29),(3.0,-29),(3,-7),(1.9,-7)],bright,centre=centre,n=48))
+ for zz in [-19,-16]:objs.append(lathe('lead.coil_boot_grip_rib',[(12,zz-1),(13,zz-.5),(13,zz+.5),(12,zz+1)],rubber,centre=centre,n=48))
+ # An identification sleeve denotes the cylinder lead without claiming a pinout.
+ mark=label('lead.cylinder_identification',str(n),(10,0,2),5,white)
+ objs.append(mark)
  group('raum_5efe_resistive_cord_'+str(n),objs,'ignition-lead-'+str(n)+'.glb')
-for n,L in enumerate([260,216,174,132],1):lead(n,L)
+for n in range(1,5):lead(n)
 
 # Tower holder and the two cable clamps are independent plastic pieces, with
 # open cable retention geometry as in the catalogue illustration.
@@ -187,24 +199,34 @@ def clip(name,positions,width,file,foot=False):
   tab=block(name+'.mount_tab',(positions[-1]+12,0,1.7),(20,width+3,4),dark,2)
   cut(tab,cylinder('_bolt_bore',3.5,8,(positions[-1]+15,0,1.7),dark));objs.append(tab)
  group(name,objs,file)
-clip('lead_holder_19539_11020',[0],12,'ignition-tower-holder.glb')
+# Four independent connector retainers at the high-voltage towers; shape
+# interpreted as an open keyed collar with two opposing retaining ears.
+holder=lathe('tower_holder.open_keyed_collar',[(10.0,0),(13.7,0),(14.5,2),(14.5,7),(13.2,9),(12.9,9),(12.9,4),(10.0,4)],dark,n=80)
+cut(holder,block('_holder_slot',(0,-14,6),(5,9,10),dark,.4))
+holders=[holder]
+for x in [-15,15]:
+ holders.append(block('tower_holder.locking_lug',(x,0,4),(6,9,5),dark,1.5))
+group('lead_holder_19539_11020',holders,'ignition-tower-holder.glb')
 clip('resistive_clamp_90929_01258',[-14,0,14],13,'ignition-cord-clamp-1.glb',True)
 clip('resistive_clamp_90464_00561',[-7,7],10,'ignition-cord-clamp-3.glb')
 
-# Folded sheet bracket with both coil pads and open attachment holes. Local
-# mockup of EPC silhouette, not engine mounting or exact bend dimensions.
-plate=block('bracket.stamped_base',(0,0,0),(163,61,3.2),zinc,7)
-for x in [-60,-20,20,60]:
- cut(plate,cylinder('_coil_mount_hole',4.3,12,(x,0,0),zinc))
+# Formed sheet carrier, coordinated mounting foot and side face datums.
+# Two bolts plus one stud/nut attach to the cylinder head end in EPC 190368B.
+plate=block('bracket.stamped_base',(0,0,0),(199,61,3.2),zinc,6)
+for x in MOUNT_HOLES:cut(plate,cylinder('_coil_mount_hole',4.3,12,(x,0,0),zinc))
 objs=[plate]
-for y in [-30,30]:
- lip=block('bracket.upturned_flange',(0,y,9),(142,3,19),zinc,1)
- for x in [-58,58]:cut(lip,cylinder('_flange_bore',4.5,12,(x,y,11),zinc,axis='Y'))
- objs.append(lip)
- for x in [-40,0,40]:objs.append(block('bracket.pressed_stiffener',(x,y*.7,2),(27,5,2.2),zinc,.9))
-for x in [-78,78]:
- ear=block('bracket.end_attachment_ear',(x,0,-3),(28,36,4),zinc,4)
- cut(ear,cylinder('_bracket_end_bore',5.1,12,(x,0,-3),zinc));objs.append(ear)
+# Non-mounting rolled edge and pressed stiffeners outside the coil feet.
+objs.append(block('bracket.outer_return_edge',(0,29.5,-6),(179,3,12),zinc,1))
+for x in [-55,55]:objs.append(block('bracket.pressed_stiffener',(x,24,-2),(36,4,3),zinc,.8))
+# In local Blender -Y points to engine end (+X after layout rotation).
+# Three bent attachment tongues extend to the head plane, with open holes.
+for x in HEAD_HOLES:
+ arm=block('bracket.offset_attachment_arm',(x,-44,-1.5),(26,32,3.6),zinc,3);objs.append(arm)
+ flange=block('bracket.vertical_head_attachment_ear',(x,-60,-12),(26,3.4,26),zinc,3)
+ cut(flange,cylinder('_bracket_head_bore',4.5,12,(x,-60,-15),zinc,axis='Y'))
+ objs.append(flange)
+ # Small pressed gusset at each bend.
+ objs.append(block('bracket.bend_gusset',(x+8,-54,-5),(5,12,9),zinc,.8))
 group('raum_ignition_bracket_19968_11030',objs,'ignition-coil-bracket.glb')
 
 # One separately identifiable small bolt; other catalogue hardware can be

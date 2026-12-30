@@ -166,6 +166,8 @@ for name,expected in checks:
    assert abs(gap-1.1)<.05,(side,gap)
   assert len([o for o in bpy.context.scene.objects if o.type=='MESH' and o.name.startswith('plug.double_ground_electrode')])==2
  if name in ('ignition-coil-14.glb','ignition-coil-23.glb'):
+  contacts=[o for o in bpy.context.scene.objects if o.type=='MESH' and o.name.startswith('coil.recessed_connector_contact_')]
+  assert len(contacts)==4, 'four visible connector contacts'
   for x in [-.016,.016]:
    # Both round tower rims are open; no closed lid at the sockets.
    towers=[o for o in bpy.context.scene.objects if o.type=='MESH' and o.name.startswith('coil.open_high_voltage_tower')]
@@ -176,7 +178,17 @@ for name,expected in checks:
  if name.startswith('ignition-lead-'):
   assert not ray('lead.plug_boot_open_bore',(0,0,-.110),(0,0,1))[0], 'plug boot bore closed'
  if name=='ignition-coil-bracket.glb':
-  assert not ray('bracket.stamped_base',(-.060,0,.020),(0,0,-1))[0], 'bracket mounting aperture obstructed'
+  for x in [-.087,-.011,.011,.087]:
+   assert not ray('bracket.stamped_base',(x,0,.020),(0,0,-1))[0], 'bracket mounting aperture obstructed'
+  ears=[o for o in bpy.context.scene.objects if o.type=='MESH' and o.name.startswith('bracket.vertical_head_attachment_ear')]
+  assert len(ears)==3
+  for x in [-.065,0,.065]:
+   for o in ears:
+    inv=o.matrix_world.inverted()
+    hit,*_=o.ray_cast(inv@Vector((x,-.080,-.015)),(inv.to_3x3()@Vector((0,1,0))).normalized())
+    assert not hit,'bracket head bolt hole blocked'
+ if name=='ignition-tower-holder.glb':
+  assert not ray('tower_holder.open_keyed_collar',(0,0,-.02),(0,0,1))[0], 'tower holder bore blocked'
  if name=='ignition-bracket-nut.glb':
   assert not ray('bracket_nut.open_hex_body',(0,0,-.02),(0,0,1))[0], 'nut through bore closed'
  if name=='ignition-seat-context.glb':

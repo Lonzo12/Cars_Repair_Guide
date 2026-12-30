@@ -7,7 +7,7 @@
       "title": "Моторный отсек Toyota Raum — компоновка систем",
       "subtitle": "Двигатель · впуск · выпуск · топливо · ремённый привод · охлаждение",
       "group": "engine_core",
-      "description": "Предварительная единая учебная компоновка уже созданных физических узлов: ядро двигателя, впускной и выпускной коллекторы, дроссельный узел, воздушный фильтр с впускным трактом, топливная рампа, водяной насос, термостат, стартер, генератор, оба ременных привода 4PK820 и 4PK1100, насос ГУР, компрессор кондиционера, радиатор и расширительный бачок. Узлы размещены ориентировочно по каталожным позициям и прежней наглядной модели 5E-FE; точные посадочные координаты не подтверждены. Схема двух ремней по руководству; насос ГУР и кондиционер расположены по другую сторону генератора и помпы, визуальные межосевые расстояния скомпонованы без измерения заводских координат. Воздушный тракт совмещён с условным входным горлом дросселя, посадки и расположение креплений кузова оценочные. Картер коробки передач, бачок ГУР и его магистрали, выпускная магистраль, кузов и фактическая трасса шлангов ещё предстоят; шланги и хомуты представлены отдельной раскладкой вне начального вида; неподключённый шланг бачка также скрыт по умолчанию. Разборка и независимый выбор всех имеющихся физических компонентов доступны; шесть общих шкивов двух ременных приводов сведены к исходным физическим экземплярам, без дублирования. Не заводской CAD, не полная машина и не регламент ремонта.",
+      "description": "Предварительная единая учебная компоновка уже созданных физических узлов: ядро двигателя, система зажигания DIS-2, впускной и выпускной коллекторы, дроссельный узел, воздушный фильтр с впускным трактом, топливная рампа, водяной насос, термостат, стартер, генератор, оба ременных привода 4PK820 и 4PK1100, насос ГУР, компрессор кондиционера, радиатор и расширительный бачок. Узлы размещены ориентировочно по каталожным позициям и прежней наглядной модели 5E-FE; точные посадочные координаты не подтверждены. Схема двух ремней по руководству; насос ГУР и кондиционер расположены по другую сторону генератора и помпы, визуальные межосевые расстояния скомпонованы без измерения заводских координат. Воздушный тракт совмещён с условным входным горлом дросселя, посадки и расположение креплений кузова оценочные. Картер коробки передач, бачок ГУР и его магистрали, выпускная магистраль, кузов и фактическая трасса шлангов ещё предстоят; шланги и хомуты представлены отдельной раскладкой вне начального вида; неподключённый шланг бачка также скрыт по умолчанию. Разборка и независимый выбор всех имеющихся физических компонентов доступны; шесть общих шкивов двух ременных приводов и четыре свечи зажигания сведены к исходным физическим экземплярам, без дублирования. Не заводской CAD, не полная машина и не регламент ремонта.",
       "sources": [
         "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705",
@@ -22,6 +22,14 @@
         "https://www.jikiu.jp/catalogue/113731",
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31",
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50",
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/190368B.webp",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=35",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=69",
+        "https://dub-se7en.toyotagtturbo.com/useful_info/OTHER_PDFS/5EFE_Engine_info.pdf#page=1",
+        "https://aftermarket.hitachiastemo.com/japan/ja/automotive/assets/docs/IGCOIL_application_2023_2024.pdf#page=35",
+        "https://am.denso.com/search/plug/4wplug/4wjp_data.cgi?filename=maker6jpn.txt&m=5&name=%E3%83%A9%E3%82%A6%E3%83%A0",
+        "https://www.denso.com/global/en/products-and-services/automotive-service-parts-and-accessories/plug/type/",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/manifold-05-1997-9705-5efe-exz10",
         "https://partsouq.com/en/catalog/toyota/diagram/JP/1997/RAUM/EXZ10-AHSXK/catalog/146110/category/1/diagram/1701/illustration/170708A",
         "https://autoparts.beforward.jp/detail/Engine---Components/Engines/PA01605806/",
@@ -9807,7 +9815,8 @@
                 0,
                 -0.06,
                 -0.27
-              ]
+              ],
+              "nameRu": "Свеча цилиндра №4"
             },
             {
               "id": "engine_core/cylinderhead/plug_seal_2",
@@ -9859,7 +9868,8 @@
                 0,
                 -0.06,
                 -0.27
-              ]
+              ],
+              "nameRu": "Свеча цилиндра №3"
             },
             {
               "id": "engine_core/cylinderhead/plug_seal_3",
@@ -9911,7 +9921,8 @@
                 0,
                 -0.06,
                 -0.27
-              ]
+              ],
+              "nameRu": "Свеча цилиндра №2"
             },
             {
               "id": "engine_core/cylinderhead/plug_seal_4",
@@ -9963,7 +9974,8 @@
                 0,
                 -0.06,
                 -0.27
-              ]
+              ],
+              "nameRu": "Свеча цилиндра №1"
             },
             {
               "id": "engine_core/cylinderhead/cover_stud_1",
@@ -12721,6 +12733,606 @@
                 0,
                 -0.06,
                 -0.27
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ignition_system__leads",
+          "title": "Высоковольтные провода и фиксаторы",
+          "instances": [
+            {
+              "id": "ignition_system/lead-1",
+              "partId": "engine.ignition.lead_1",
+              "position": [
+                0.132,
+                0.382,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.36,
+                0.3476,
+                -0.00625
+              ],
+              "nameRu": "Провод цилиндра №1",
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "lead-1",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            },
+            {
+              "id": "ignition_system/lead-2",
+              "partId": "engine.ignition.lead_2",
+              "position": [
+                0.044,
+                0.382,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.36,
+                0.3686,
+                0.01125
+              ],
+              "nameRu": "Провод цилиндра №2",
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "lead-2",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            },
+            {
+              "id": "ignition_system/lead-3",
+              "partId": "engine.ignition.lead_3",
+              "position": [
+                -0.044,
+                0.382,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.36,
+                0.3896,
+                0.02875
+              ],
+              "nameRu": "Провод цилиндра №3",
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "lead-3",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            },
+            {
+              "id": "ignition_system/lead-4",
+              "partId": "engine.ignition.lead_4",
+              "position": [
+                -0.132,
+                0.382,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.36,
+                0.4106,
+                0.04625
+              ],
+              "nameRu": "Провод цилиндра №4",
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "lead-4",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            },
+            {
+              "id": "ignition_system/holder-1",
+              "partId": "engine.ignition.tower_holder",
+              "position": [
+                -0.275,
+                0.371,
+                0.08
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.381,
+                0.3574,
+                -0.0094
+              ],
+              "nameRu": "Фиксатор вывода №1",
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "holder-1",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            },
+            {
+              "id": "ignition_system/holder-2",
+              "partId": "engine.ignition.tower_holder",
+              "position": [
+                -0.275,
+                0.371,
+                -0.05
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.381,
+                0.3693,
+                0.0102
+              ],
+              "nameRu": "Фиксатор вывода №2",
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "holder-2",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            },
+            {
+              "id": "ignition_system/holder-3",
+              "partId": "engine.ignition.tower_holder",
+              "position": [
+                -0.275,
+                0.371,
+                -0.018
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.381,
+                0.3812,
+                0.0298
+              ],
+              "nameRu": "Фиксатор вывода №3",
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "holder-3",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            },
+            {
+              "id": "ignition_system/holder-4",
+              "partId": "engine.ignition.tower_holder",
+              "position": [
+                -0.275,
+                0.371,
+                0.048
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.381,
+                0.3931,
+                0.0494
+              ],
+              "nameRu": "Фиксатор вывода №4",
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "holder-4",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            },
+            {
+              "id": "ignition_system/clamp-three",
+              "partId": "engine.ignition.clamp_1",
+              "position": [
+                -0.09,
+                0.381,
+                0.025
+              ],
+              "rotation": [
+                0.0,
+                1.570796327,
+                0
+              ],
+              "explode": [
+                -0.2865,
+                0.363,
+                0.0585
+              ],
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "clamp-three",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            },
+            {
+              "id": "ignition_system/clamp-two",
+              "partId": "engine.ignition.clamp_3",
+              "position": [
+                -0.19,
+                0.421,
+                0.058
+              ],
+              "rotation": [
+                0.0,
+                1.570796327,
+                0
+              ],
+              "explode": [
+                -0.3635,
+                0.384,
+                0.0655
+              ],
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "clamp-two",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            },
+            {
+              "id": "ignition_system/clamp-bolt",
+              "partId": "engine.ignition.bolt",
+              "position": [
+                -0.09,
+                0.385,
+                -0.004
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.2725,
+                0.4085,
+                0.055
+              ],
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "clamp-bolt",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ignition_system__coils",
+          "title": "Две катушки и четыре крепёжных болта",
+          "instances": [
+            {
+              "id": "ignition_system/coil-14",
+              "partId": "engine.ignition.coil_14",
+              "position": [
+                -0.275,
+                0.312,
+                0.064
+              ],
+              "rotation": [
+                0.0,
+                1.570796327,
+                0
+              ],
+              "explode": [
+                -0.416,
+                0.3455,
+                0.09
+              ],
+              "nameRu": "Катушка цилиндров №1 и №4",
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "coil-14",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            },
+            {
+              "id": "ignition_system/coil-14-bolt-1",
+              "partId": "engine.ignition.coil_mount_bolt",
+              "position": [
+                -0.275,
+                0.3179,
+                0.102
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.4125,
+                0.4085,
+                0.0998
+              ],
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "coil-14-bolt-1",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            },
+            {
+              "id": "ignition_system/coil-14-bolt-2",
+              "partId": "engine.ignition.coil_mount_bolt",
+              "position": [
+                -0.275,
+                0.3179,
+                0.026
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.4125,
+                0.4085,
+                0.1152
+              ],
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "coil-14-bolt-2",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            },
+            {
+              "id": "ignition_system/coil-23",
+              "partId": "engine.ignition.coil_23",
+              "position": [
+                -0.275,
+                0.312,
+                -0.034
+              ],
+              "rotation": [
+                0.0,
+                1.570796327,
+                0
+              ],
+              "explode": [
+                -0.416,
+                0.3455,
+                -0.05
+              ],
+              "nameRu": "Катушка цилиндров №2 и №3",
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "coil-23",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            },
+            {
+              "id": "ignition_system/coil-23-bolt-1",
+              "partId": "engine.ignition.coil_mount_bolt",
+              "position": [
+                -0.275,
+                0.3179,
+                0.004
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.4125,
+                0.4085,
+                -0.0752
+              ],
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "coil-23-bolt-1",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            },
+            {
+              "id": "ignition_system/coil-23-bolt-2",
+              "partId": "engine.ignition.coil_mount_bolt",
+              "position": [
+                -0.275,
+                0.3179,
+                -0.072
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.4125,
+                0.4085,
+                -0.0598
+              ],
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "coil-23-bolt-2",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ignition_system__bracket",
+          "title": "Кронштейн, два болта, шпилька и гайка",
+          "instances": [
+            {
+              "id": "ignition_system/bracket",
+              "partId": "engine.ignition.coil_bracket",
+              "position": [
+                -0.275,
+                0.3104,
+                0.015
+              ],
+              "rotation": [
+                0.0,
+                1.570796327,
+                0
+              ],
+              "explode": [
+                -0.4615,
+                0.279,
+                0.02
+              ],
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "bracket",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            },
+            {
+              "id": "ignition_system/bracket-bolt-1",
+              "partId": "engine.ignition.bracket_bolt",
+              "position": [
+                -0.2167,
+                0.2954,
+                0.08
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                1.570796327
+              ],
+              "explode": [
+                -0.479,
+                0.2895,
+                0.0564
+              ],
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "bracket-bolt-1",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            },
+            {
+              "id": "ignition_system/bracket-bolt-2",
+              "partId": "engine.ignition.bracket_bolt",
+              "position": [
+                -0.2167,
+                0.2954,
+                -0.05
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                1.570796327
+              ],
+              "explode": [
+                -0.479,
+                0.2895,
+                -0.0164
+              ],
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "bracket-bolt-2",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            },
+            {
+              "id": "ignition_system/bracket-stud",
+              "partId": "engine.ignition.bracket_stud",
+              "position": [
+                -0.214,
+                0.2954,
+                0.015
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                1.570796327
+              ],
+              "explode": [
+                -0.43,
+                0.251,
+                0.02
+              ],
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "bracket-stud",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
+              ]
+            },
+            {
+              "id": "ignition_system/bracket-nut",
+              "partId": "engine.ignition.bracket_nut",
+              "position": [
+                -0.2167,
+                0.2954,
+                0.015
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                1.570796327
+              ],
+              "explode": [
+                -0.507,
+                0.251,
+                0.02
+              ],
+              "sourceAssembly": "ignition_system",
+              "sourceInstanceId": "bracket-nut",
+              "sectionExplode": [
+                -0.36,
+                0.3,
+                0.02
               ]
             }
           ]
@@ -31575,6 +32187,22 @@
           ]
         },
         {
+          "id": "ignition_system",
+          "title": "Зажигание DIS-2 — катушки, провода, свечи",
+          "sourceAssembly": "ignition_system",
+          "groupIds": [
+            "ignition_system__leads",
+            "ignition_system__coils",
+            "ignition_system__bracket"
+          ],
+          "sharedInstanceIds": [
+            "engine_core/cylinderhead/spark_plug_4",
+            "engine_core/cylinderhead/spark_plug_3",
+            "engine_core/cylinderhead/spark_plug_2",
+            "engine_core/cylinderhead/spark_plug_1"
+          ]
+        },
+        {
           "id": "intake_manifold",
           "title": "Впускной коллектор",
           "sourceAssembly": "intake_manifold",
@@ -31820,6 +32448,28 @@
         "engine_core/oil_pump/strainer-cup",
         "engine_core/oil_pump/strainer-screen",
         "engine_core/oil_pump/crank-sensor",
+        "ignition_system/lead-1",
+        "ignition_system/lead-2",
+        "ignition_system/lead-3",
+        "ignition_system/lead-4",
+        "ignition_system/holder-1",
+        "ignition_system/holder-2",
+        "ignition_system/holder-3",
+        "ignition_system/holder-4",
+        "ignition_system/clamp-three",
+        "ignition_system/clamp-two",
+        "ignition_system/clamp-bolt",
+        "ignition_system/coil-14",
+        "ignition_system/coil-14-bolt-1",
+        "ignition_system/coil-14-bolt-2",
+        "ignition_system/coil-23",
+        "ignition_system/coil-23-bolt-1",
+        "ignition_system/coil-23-bolt-2",
+        "ignition_system/bracket",
+        "ignition_system/bracket-bolt-1",
+        "ignition_system/bracket-bolt-2",
+        "ignition_system/bracket-stud",
+        "ignition_system/bracket-nut",
         "intake_manifold/casting",
         "intake_manifold/gasket",
         "intake_manifold/intake_stud_1",
@@ -32270,6 +32920,10 @@
         "coolant_reservoir/bracket_bolt"
       ],
       "physicalAliases": {
+        "ignition_system/plug-1": "engine_core/cylinderhead/spark_plug_4",
+        "ignition_system/plug-2": "engine_core/cylinderhead/spark_plug_3",
+        "ignition_system/plug-3": "engine_core/cylinderhead/spark_plug_2",
+        "ignition_system/plug-4": "engine_core/cylinderhead/spark_plug_1",
         "accessory_drive/crank-pulley": "engine_core/timing_drive/engine.shortblock.crank_pulley",
         "accessory_drive/pump-pulley": "water_pump/pump-pulley",
         "accessory_drive/alternator-pulley": "alternator_70/pulley",
@@ -71661,6 +72315,1148 @@
                 -0.31,
                 0.01,
                 0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ignition_system",
+      "title": "Система зажигания DIS-2 двигателя 5E-FE",
+      "subtitle": "Четыре свечи · провода · две катушки · крепёж",
+      "group": "ignition",
+      "description": "Оригинальная разборная визуальная схема зажигания Toyota Raum EXZ10 5E-FE. Две выносные катушки обслуживают цилиндры 1/4 (серый разъём) и 2/3 (чёрный); цилиндр №1 со стороны ремня ГРМ. Четыре свечи DENSO K16TR11 и четыре провода, отдельные фиксаторы выводов, два зажима, два болта на каждую катушку, общий кронштейн с двумя болтами, шпилькой и гайкой. Комплект проводов не дублируется отдельной физической деталью. Схема размещения и номера подтверждены EPC и руководством, размеры и маршруты проводов, монтажная геометрия и форма внутренних деталей оценочные. Не заводские координаты, не электрическая схема подключения и не инструкция затяжки.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/190368B.webp",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=35",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=69",
+        "https://dub-se7en.toyotagtturbo.com/useful_info/OTHER_PDFS/5EFE_Engine_info.pdf#page=1",
+        "https://aftermarket.hitachiastemo.com/japan/ja/automotive/assets/docs/IGCOIL_application_2023_2024.pdf#page=35",
+        "https://am.denso.com/search/plug/4wplug/4wjp_data.cgi?filename=maker6jpn.txt&m=5&name=%E3%83%A9%E3%82%A6%E3%83%A0",
+        "https://www.denso.com/global/en/products-and-services/automotive-service-parts-and-accessories/plug/type/"
+      ],
+      "direction": [
+        1,
+        0.95,
+        -1.6
+      ],
+      "groups": [
+        {
+          "id": "plugs",
+          "title": "Четыре свечи · нумерация от ремня ГРМ",
+          "instances": [
+            {
+              "id": "plug-1",
+              "partId": "engine.ignition.spark_plug",
+              "position": [
+                0.132,
+                0.23,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01584,
+                -0.11,
+                0.0
+              ],
+              "nameRu": "Свеча цилиндра №1"
+            },
+            {
+              "id": "plug-2",
+              "partId": "engine.ignition.spark_plug",
+              "position": [
+                0.044,
+                0.23,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.00528,
+                -0.11,
+                0.0
+              ],
+              "nameRu": "Свеча цилиндра №2"
+            },
+            {
+              "id": "plug-3",
+              "partId": "engine.ignition.spark_plug",
+              "position": [
+                -0.044,
+                0.23,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.00528,
+                -0.11,
+                0.0
+              ],
+              "nameRu": "Свеча цилиндра №3"
+            },
+            {
+              "id": "plug-4",
+              "partId": "engine.ignition.spark_plug",
+              "position": [
+                -0.132,
+                0.23,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01584,
+                -0.11,
+                0.0
+              ],
+              "nameRu": "Свеча цилиндра №4"
+            }
+          ]
+        },
+        {
+          "id": "leads",
+          "title": "Высоковольтные провода и фиксаторы",
+          "instances": [
+            {
+              "id": "lead-1",
+              "partId": "engine.ignition.lead_1",
+              "position": [
+                0.132,
+                0.382,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.068,
+                -0.0375
+              ],
+              "nameRu": "Провод цилиндра №1"
+            },
+            {
+              "id": "lead-2",
+              "partId": "engine.ignition.lead_2",
+              "position": [
+                0.044,
+                0.382,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.098,
+                -0.0125
+              ],
+              "nameRu": "Провод цилиндра №2"
+            },
+            {
+              "id": "lead-3",
+              "partId": "engine.ignition.lead_3",
+              "position": [
+                -0.044,
+                0.382,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.128,
+                0.0125
+              ],
+              "nameRu": "Провод цилиндра №3"
+            },
+            {
+              "id": "lead-4",
+              "partId": "engine.ignition.lead_4",
+              "position": [
+                -0.132,
+                0.382,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.158,
+                0.0375
+              ],
+              "nameRu": "Провод цилиндра №4"
+            },
+            {
+              "id": "holder-1",
+              "partId": "engine.ignition.tower_holder",
+              "position": [
+                -0.275,
+                0.371,
+                0.08
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.082,
+                -0.042
+              ],
+              "nameRu": "Фиксатор вывода №1"
+            },
+            {
+              "id": "holder-2",
+              "partId": "engine.ignition.tower_holder",
+              "position": [
+                -0.275,
+                0.371,
+                -0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.099,
+                -0.014
+              ],
+              "nameRu": "Фиксатор вывода №2"
+            },
+            {
+              "id": "holder-3",
+              "partId": "engine.ignition.tower_holder",
+              "position": [
+                -0.275,
+                0.371,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.116,
+                0.014
+              ],
+              "nameRu": "Фиксатор вывода №3"
+            },
+            {
+              "id": "holder-4",
+              "partId": "engine.ignition.tower_holder",
+              "position": [
+                -0.275,
+                0.371,
+                0.048
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.133,
+                0.042
+              ],
+              "nameRu": "Фиксатор вывода №4"
+            },
+            {
+              "id": "clamp-three",
+              "partId": "engine.ignition.clamp_1",
+              "position": [
+                -0.09,
+                0.381,
+                0.025
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.09,
+                0.055
+              ]
+            },
+            {
+              "id": "clamp-two",
+              "partId": "engine.ignition.clamp_3",
+              "position": [
+                -0.19,
+                0.421,
+                0.058
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.005,
+                0.12,
+                0.065
+              ]
+            },
+            {
+              "id": "clamp-bolt",
+              "partId": "engine.ignition.bolt",
+              "position": [
+                -0.09,
+                0.385,
+                -0.004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.125,
+                0.155,
+                0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "coils",
+          "title": "Две катушки и четыре крепёжных болта",
+          "instances": [
+            {
+              "id": "coil-14",
+              "partId": "engine.ignition.coil_14",
+              "position": [
+                -0.275,
+                0.312,
+                0.064
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.065,
+                0.1
+              ],
+              "nameRu": "Катушка цилиндров №1 и №4"
+            },
+            {
+              "id": "coil-14-bolt-1",
+              "partId": "engine.ignition.coil_mount_bolt",
+              "position": [
+                -0.275,
+                0.3179,
+                0.102
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.155,
+                0.114
+              ]
+            },
+            {
+              "id": "coil-14-bolt-2",
+              "partId": "engine.ignition.coil_mount_bolt",
+              "position": [
+                -0.275,
+                0.3179,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.155,
+                0.136
+              ]
+            },
+            {
+              "id": "coil-23",
+              "partId": "engine.ignition.coil_23",
+              "position": [
+                -0.275,
+                0.312,
+                -0.034
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.065,
+                -0.1
+              ],
+              "nameRu": "Катушка цилиндров №2 и №3"
+            },
+            {
+              "id": "coil-23-bolt-1",
+              "partId": "engine.ignition.coil_mount_bolt",
+              "position": [
+                -0.275,
+                0.3179,
+                0.004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.155,
+                -0.136
+              ]
+            },
+            {
+              "id": "coil-23-bolt-2",
+              "partId": "engine.ignition.coil_mount_bolt",
+              "position": [
+                -0.275,
+                0.3179,
+                -0.072
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.155,
+                -0.114
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bracket",
+          "title": "Кронштейн, два болта, шпилька и гайка",
+          "instances": [
+            {
+              "id": "bracket",
+              "partId": "engine.ignition.coil_bracket",
+              "position": [
+                -0.275,
+                0.3104,
+                0.015
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.145,
+                -0.03,
+                0.0
+              ]
+            },
+            {
+              "id": "bracket-bolt-1",
+              "partId": "engine.ignition.bracket_bolt",
+              "position": [
+                -0.2167,
+                0.2954,
+                0.08
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.17,
+                -0.015,
+                0.052
+              ]
+            },
+            {
+              "id": "bracket-bolt-2",
+              "partId": "engine.ignition.bracket_bolt",
+              "position": [
+                -0.2167,
+                0.2954,
+                -0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.17,
+                -0.015,
+                -0.052
+              ]
+            },
+            {
+              "id": "bracket-stud",
+              "partId": "engine.ignition.bracket_stud",
+              "position": [
+                -0.214,
+                0.2954,
+                0.015
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.1,
+                -0.07,
+                0.0
+              ]
+            },
+            {
+              "id": "bracket-nut",
+              "partId": "engine.ignition.bracket_nut",
+              "position": [
+                -0.2167,
+                0.2954,
+                0.015
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.21,
+                -0.07,
+                0.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ignition_on_head",
+      "title": "Зажигание на крышке головки блока",
+      "subtitle": "Провода по местам свечей · две катушки",
+      "group": "ignition",
+      "description": "Оригинальная разборная визуальная схема зажигания Toyota Raum EXZ10 5E-FE. Две выносные катушки обслуживают цилиндры 1/4 (серый разъём) и 2/3 (чёрный); цилиндр №1 со стороны ремня ГРМ. Четыре свечи DENSO K16TR11 и четыре провода, отдельные фиксаторы выводов, два зажима, два болта на каждую катушку, общий кронштейн с двумя болтами, шпилькой и гайкой. Комплект проводов не дублируется отдельной физической деталью. Схема размещения и номера подтверждены EPC и руководством, размеры и маршруты проводов, монтажная геометрия и форма внутренних деталей оценочные. Не заводские координаты, не электрическая схема подключения и не инструкция затяжки. Крышка ГБЦ показана в том же условном положении, что и в моторном отсеке, без дублирования её при полной сборке.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/190368B.webp",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=35",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=69",
+        "https://dub-se7en.toyotagtturbo.com/useful_info/OTHER_PDFS/5EFE_Engine_info.pdf#page=1",
+        "https://aftermarket.hitachiastemo.com/japan/ja/automotive/assets/docs/IGCOIL_application_2023_2024.pdf#page=35",
+        "https://am.denso.com/search/plug/4wplug/4wjp_data.cgi?filename=maker6jpn.txt&m=5&name=%E3%83%A9%E3%82%A6%E3%83%A0",
+        "https://www.denso.com/global/en/products-and-services/automotive-service-parts-and-accessories/plug/type/",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/9c3/9c34ca7c799acc99cb69373381d839f5.png",
+        "https://baza.drom.ru/krasnoyarsk/sell_spare_parts/kryshka-golovki-bloka-cilindrov-toyota-raum-2001-1120111030-exz10-5e-fe-g18571478126.html",
+        "https://static.baza.drom.ru/drom/1792029764531_bulletin",
+        "https://static.baza.drom.ru/drom/1792029764562_bulletin"
+      ],
+      "direction": [
+        1,
+        1.1,
+        -1.6
+      ],
+      "groups": [
+        {
+          "id": "head-cover-context",
+          "title": "Крышка ГБЦ — физическая деталь",
+          "instances": [
+            {
+              "id": "head-cover",
+              "partId": "engine.oil.head_cover",
+              "position": [
+                0.003,
+                0.33,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.135,
+                -0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "plugs",
+          "title": "Четыре свечи · нумерация от ремня ГРМ",
+          "instances": [
+            {
+              "id": "plug-1",
+              "partId": "engine.ignition.spark_plug",
+              "position": [
+                0.132,
+                0.23,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01584,
+                -0.11,
+                0.0
+              ],
+              "nameRu": "Свеча цилиндра №1"
+            },
+            {
+              "id": "plug-2",
+              "partId": "engine.ignition.spark_plug",
+              "position": [
+                0.044,
+                0.23,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.00528,
+                -0.11,
+                0.0
+              ],
+              "nameRu": "Свеча цилиндра №2"
+            },
+            {
+              "id": "plug-3",
+              "partId": "engine.ignition.spark_plug",
+              "position": [
+                -0.044,
+                0.23,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.00528,
+                -0.11,
+                0.0
+              ],
+              "nameRu": "Свеча цилиндра №3"
+            },
+            {
+              "id": "plug-4",
+              "partId": "engine.ignition.spark_plug",
+              "position": [
+                -0.132,
+                0.23,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01584,
+                -0.11,
+                0.0
+              ],
+              "nameRu": "Свеча цилиндра №4"
+            }
+          ]
+        },
+        {
+          "id": "leads",
+          "title": "Высоковольтные провода и фиксаторы",
+          "instances": [
+            {
+              "id": "lead-1",
+              "partId": "engine.ignition.lead_1",
+              "position": [
+                0.132,
+                0.382,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.068,
+                -0.0375
+              ],
+              "nameRu": "Провод цилиндра №1"
+            },
+            {
+              "id": "lead-2",
+              "partId": "engine.ignition.lead_2",
+              "position": [
+                0.044,
+                0.382,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.098,
+                -0.0125
+              ],
+              "nameRu": "Провод цилиндра №2"
+            },
+            {
+              "id": "lead-3",
+              "partId": "engine.ignition.lead_3",
+              "position": [
+                -0.044,
+                0.382,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.128,
+                0.0125
+              ],
+              "nameRu": "Провод цилиндра №3"
+            },
+            {
+              "id": "lead-4",
+              "partId": "engine.ignition.lead_4",
+              "position": [
+                -0.132,
+                0.382,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.158,
+                0.0375
+              ],
+              "nameRu": "Провод цилиндра №4"
+            },
+            {
+              "id": "holder-1",
+              "partId": "engine.ignition.tower_holder",
+              "position": [
+                -0.275,
+                0.371,
+                0.08
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.082,
+                -0.042
+              ],
+              "nameRu": "Фиксатор вывода №1"
+            },
+            {
+              "id": "holder-2",
+              "partId": "engine.ignition.tower_holder",
+              "position": [
+                -0.275,
+                0.371,
+                -0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.099,
+                -0.014
+              ],
+              "nameRu": "Фиксатор вывода №2"
+            },
+            {
+              "id": "holder-3",
+              "partId": "engine.ignition.tower_holder",
+              "position": [
+                -0.275,
+                0.371,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.116,
+                0.014
+              ],
+              "nameRu": "Фиксатор вывода №3"
+            },
+            {
+              "id": "holder-4",
+              "partId": "engine.ignition.tower_holder",
+              "position": [
+                -0.275,
+                0.371,
+                0.048
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.133,
+                0.042
+              ],
+              "nameRu": "Фиксатор вывода №4"
+            },
+            {
+              "id": "clamp-three",
+              "partId": "engine.ignition.clamp_1",
+              "position": [
+                -0.09,
+                0.381,
+                0.025
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.09,
+                0.055
+              ]
+            },
+            {
+              "id": "clamp-two",
+              "partId": "engine.ignition.clamp_3",
+              "position": [
+                -0.19,
+                0.421,
+                0.058
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.005,
+                0.12,
+                0.065
+              ]
+            },
+            {
+              "id": "clamp-bolt",
+              "partId": "engine.ignition.bolt",
+              "position": [
+                -0.09,
+                0.385,
+                -0.004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.125,
+                0.155,
+                0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "coils",
+          "title": "Две катушки и четыре крепёжных болта",
+          "instances": [
+            {
+              "id": "coil-14",
+              "partId": "engine.ignition.coil_14",
+              "position": [
+                -0.275,
+                0.312,
+                0.064
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.065,
+                0.1
+              ],
+              "nameRu": "Катушка цилиндров №1 и №4"
+            },
+            {
+              "id": "coil-14-bolt-1",
+              "partId": "engine.ignition.coil_mount_bolt",
+              "position": [
+                -0.275,
+                0.3179,
+                0.102
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.155,
+                0.114
+              ]
+            },
+            {
+              "id": "coil-14-bolt-2",
+              "partId": "engine.ignition.coil_mount_bolt",
+              "position": [
+                -0.275,
+                0.3179,
+                0.026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.155,
+                0.136
+              ]
+            },
+            {
+              "id": "coil-23",
+              "partId": "engine.ignition.coil_23",
+              "position": [
+                -0.275,
+                0.312,
+                -0.034
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.065,
+                -0.1
+              ],
+              "nameRu": "Катушка цилиндров №2 и №3"
+            },
+            {
+              "id": "coil-23-bolt-1",
+              "partId": "engine.ignition.coil_mount_bolt",
+              "position": [
+                -0.275,
+                0.3179,
+                0.004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.155,
+                -0.136
+              ]
+            },
+            {
+              "id": "coil-23-bolt-2",
+              "partId": "engine.ignition.coil_mount_bolt",
+              "position": [
+                -0.275,
+                0.3179,
+                -0.072
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.155,
+                -0.114
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bracket",
+          "title": "Кронштейн, два болта, шпилька и гайка",
+          "instances": [
+            {
+              "id": "bracket",
+              "partId": "engine.ignition.coil_bracket",
+              "position": [
+                -0.275,
+                0.3104,
+                0.015
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.145,
+                -0.03,
+                0.0
+              ]
+            },
+            {
+              "id": "bracket-bolt-1",
+              "partId": "engine.ignition.bracket_bolt",
+              "position": [
+                -0.2167,
+                0.2954,
+                0.08
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.17,
+                -0.015,
+                0.052
+              ]
+            },
+            {
+              "id": "bracket-bolt-2",
+              "partId": "engine.ignition.bracket_bolt",
+              "position": [
+                -0.2167,
+                0.2954,
+                -0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.17,
+                -0.015,
+                -0.052
+              ]
+            },
+            {
+              "id": "bracket-stud",
+              "partId": "engine.ignition.bracket_stud",
+              "position": [
+                -0.214,
+                0.2954,
+                0.015
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.1,
+                -0.07,
+                0.0
+              ]
+            },
+            {
+              "id": "bracket-nut",
+              "partId": "engine.ignition.bracket_nut",
+              "position": [
+                -0.2167,
+                0.2954,
+                0.015
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.21,
+                -0.07,
+                0.0
               ]
             }
           ]

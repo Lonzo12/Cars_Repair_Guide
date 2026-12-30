@@ -35,10 +35,16 @@ try {
     const spec = ignitionScenes[i];
     await ready(spec);
     assert.equal(await page.locator("#step h2").textContent(), guide[6][i][0]);
+    if ([1, 5].includes(i)) {
+      assert.equal(
+        await page.locator(".scene").getAttribute("data-stage-focus"),
+        "plug_boot_open_bore",
+      );
+    }
     if (i === 0) {
       assert.equal(
         await page.locator(".scene").getAttribute("data-stage-instances"),
-        "9",
+        "27",
       );
       await page.locator(".modes button:last-child").click();
       await ready(spec);

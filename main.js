@@ -176,10 +176,16 @@ async function repair(g) {
       spec.info +
       "</p>" +
       '<button class="stage-open active" type="button">Показать этот шаг в 3D</button>' +
-      (id === "filter"
+      (["filter", "ignition"].includes(id)
         ? '<a class="stage-assembly-link" href="' +
-          assemblyHref(DEFAULT_VEHICLE_ID, "air_cleaner") +
-          '">Открыть полную разборную сборку впуска ' +
+          assemblyHref(
+            DEFAULT_VEHICLE_ID,
+            id === "filter" ? "air_cleaner" : "ignition_on_head",
+          ) +
+          '">' +
+          (id === "filter"
+            ? "Открыть полную разборную сборку впуска "
+            : "Открыть разборную систему зажигания ") +
           icon(Box) +
           "</a>"
         : "") +

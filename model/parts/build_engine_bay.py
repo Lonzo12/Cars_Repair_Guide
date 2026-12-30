@@ -60,6 +60,7 @@ ac_offset=[SECONDARY_X,*secondary_centres[1][1:]]
 ps_offset=[SECONDARY_X,*secondary_centres[2][1:]]
 specs=[
  ('engine_core','Двигатель — блок, ГБЦ, ГРМ, масляный насос',[0,0,0],[0,0,0],[0,-.06,-.27],.60,None),
+ ('ignition_system','Зажигание DIS-2 — катушки, провода, свечи',[0,0,0],[0,0,0],[-.36,.30,.02],.7,None),
  ('intake_manifold','Впускной коллектор',[0,.242,-.093],[0,0,0],[0,.13,-.35],.7,None),
  ('throttle_body','Дроссельный узел',[-.153,.386,-.198],[0,0,0],[-.34,.15,-.31],.72,{'housing','gasket','cam','spring','shaft-washer','shaft-nut','TPS','isc-housing','isc-cover','throttle_nut_1','throttle_nut_4','throttle_bolt_2','throttle_bolt_3'}),
  ('air_cleaner','Воздушный фильтр и воздухозабор',[-.492,.343,-.204],[0,pi,0],[-.40,.09,-.20],.68,{'case','cap','clip-1','clip-2','hose','inlet','resonator','clamp-cleaner','clamp-throttle','clamp-resonator','case-bolt-1','case-bolt-2','inlet-bracket','inlet-bolt','bracket-bolt','connector-bracket','connector-bolt','connector-nut'}),
@@ -82,6 +83,7 @@ groups=[];sections=[];initial=[];ids=set(); by_id={}
 # pump and alternator instances. In the drive's separate illustration they
 # are reused, not three extra physical pulleys in this engine bay.
 aliases={
+ **{f'ignition_system/plug-{n}':f'engine_core/cylinderhead/spark_plug_{5-n}' for n in range(1,5)},
  'accessory_drive/crank-pulley':'engine_core/timing_drive/engine.shortblock.crank_pulley',
  'accessory_drive/pump-pulley':'water_pump/pump-pulley',
  'accessory_drive/alternator-pulley':'alternator_70/pulley',
@@ -89,7 +91,7 @@ aliases={
  'secondary_accessory_drive/compressor-pulley':'ac_compressor/clutch-rotor',
  'secondary_accessory_drive/ps-pulley':'power_steering_pump_core/pulley',
 }
-for key in aliases:assert key.startswith(('accessory_drive/','secondary_accessory_drive/'))
+for key in aliases:assert key.startswith(('accessory_drive/','secondary_accessory_drive/','ignition_system/'))
 
 for source,title,offset,rot,explode,scale,overview in specs:
  a=by[source];r=mat_xyz(rot)
@@ -107,6 +109,7 @@ for source,title,offset,rot,explode,scale,overview in specs:
    if id in aliases:
     actual=by_id[aliases[id]]
     assert actual['partId']==i['partId'],(id,actual)
+    if i.get('nameRu'):actual['nameRu']=i['nameRu']
     assert max(abs(x-y) for x,y in zip(actual['position'],[x+y for x,y in zip(pos,offset)]))<1e-6,(id,actual['position'],pos)
     continue
    ids.add(id)
@@ -117,7 +120,7 @@ for source,title,offset,rot,explode,scale,overview in specs:
   if g['instances']:groups.append(g);sec['groupIds'].append(g['id'])
 raw=sum(len(g['instances']) for source,*_ in specs for g in by[source]['groups'])
 assert raw-len(aliases)==len(ids) and len(initial)==len(set(initial)) and set(initial)<=ids
-bay=dict(id='engine_bay',title='Моторный отсек Toyota Raum — компоновка систем',subtitle='Двигатель · впуск · выпуск · топливо · ремённый привод · охлаждение',group='engine_core',description='Предварительная единая учебная компоновка уже созданных физических узлов: ядро двигателя, впускной и выпускной коллекторы, дроссельный узел, воздушный фильтр с впускным трактом, топливная рампа, водяной насос, термостат, стартер, генератор, оба ременных привода 4PK820 и 4PK1100, насос ГУР, компрессор кондиционера, радиатор и расширительный бачок. Узлы размещены ориентировочно по каталожным позициям и прежней наглядной модели 5E-FE; точные посадочные координаты не подтверждены. Схема двух ремней по руководству; насос ГУР и кондиционер расположены по другую сторону генератора и помпы, визуальные межосевые расстояния скомпонованы без измерения заводских координат. Воздушный тракт совмещён с условным входным горлом дросселя, посадки и расположение креплений кузова оценочные. Картер коробки передач, бачок ГУР и его магистрали, выпускная магистраль, кузов и фактическая трасса шлангов ещё предстоят; шланги и хомуты представлены отдельной раскладкой вне начального вида; неподключённый шланг бачка также скрыт по умолчанию. Разборка и независимый выбор всех имеющихся физических компонентов доступны; шесть общих шкивов двух ременных приводов сведены к исходным физическим экземплярам, без дублирования. Не заводской CAD, не полная машина и не регламент ремонта.',sources=list(dict.fromkeys(s for source,*_ in specs for s in by[source].get('sources',[]))),direction=[1.3,.9,-1.6],groups=groups,sections=sections,initialVisible=initial,physicalAliases=aliases)
+bay=dict(id='engine_bay',title='Моторный отсек Toyota Raum — компоновка систем',subtitle='Двигатель · впуск · выпуск · топливо · ремённый привод · охлаждение',group='engine_core',description='Предварительная единая учебная компоновка уже созданных физических узлов: ядро двигателя, система зажигания DIS-2, впускной и выпускной коллекторы, дроссельный узел, воздушный фильтр с впускным трактом, топливная рампа, водяной насос, термостат, стартер, генератор, оба ременных привода 4PK820 и 4PK1100, насос ГУР, компрессор кондиционера, радиатор и расширительный бачок. Узлы размещены ориентировочно по каталожным позициям и прежней наглядной модели 5E-FE; точные посадочные координаты не подтверждены. Схема двух ремней по руководству; насос ГУР и кондиционер расположены по другую сторону генератора и помпы, визуальные межосевые расстояния скомпонованы без измерения заводских координат. Воздушный тракт совмещён с условным входным горлом дросселя, посадки и расположение креплений кузова оценочные. Картер коробки передач, бачок ГУР и его магистрали, выпускная магистраль, кузов и фактическая трасса шлангов ещё предстоят; шланги и хомуты представлены отдельной раскладкой вне начального вида; неподключённый шланг бачка также скрыт по умолчанию. Разборка и независимый выбор всех имеющихся физических компонентов доступны; шесть общих шкивов двух ременных приводов и четыре свечи зажигания сведены к исходным физическим экземплярам, без дублирования. Не заводской CAD, не полная машина и не регламент ремонта.',sources=list(dict.fromkeys(s for source,*_ in specs for s in by[source].get('sources',[]))),direction=[1.3,.9,-1.6],groups=groups,sections=sections,initialVisible=initial,physicalAliases=aliases)
 m['assemblies']=[x for x in m['assemblies'] if x['id'] not in (bay['id'],hoses['id'])]
 m['assemblies'].append(hoses)
 m['assemblies'].insert(0,bay)

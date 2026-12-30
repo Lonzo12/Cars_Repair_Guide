@@ -2124,6 +2124,22 @@ button:disabled {
   color: #6a5546;
   font-size: 11px;
 }
+.assembly-shared-row {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: space-between;
+}
+.assembly-shared-row .assembly-section-link {
+  flex: 1;
+  min-width: 0;
+}
+.assembly-shared-row button {
+  flex: none;
+  font-size: 11px;
+  padding: 7px;
+  height: auto;
+}
 .assembly-shared-parts .assembly-section-link {
   padding: 5px;
   overflow-wrap: anywhere;

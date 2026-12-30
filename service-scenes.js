@@ -1,3 +1,10 @@
+import {
+  DEFAULT_VEHICLE_ID,
+  getAssembly,
+  getPart,
+  assemblyInstances,
+} from "./vehicle-registry.js";
+
 // Stable part IDs are independent of step numbers and vehicle-specific assets.
 export const serviceParts = {
   "engine.ignition.spark_plug": {
@@ -1365,40 +1372,50 @@ const sparkPlug = "engine.ignition.spark_plug";
 const sparkLeadIds = [1, 2, 3, 4].map((n) => "engine.ignition.lead_" + n);
 const sparkSeat = "context.ignition.seat";
 const sparkSocket = "context.ignition.socket";
-const wellXs = [-0.135, -0.047, 0.041, 0.129];
-const sparkAssembly = {
-  [sparkPlug]: wellXs.map((x) => oilPose(x, -0.04, 0)),
-};
-const wireTransforms = Object.fromEntries(
-  sparkLeadIds.map((id, n) => [
-    id,
-    oilPose(wellXs[n], 0.052, 0, 0, -Math.PI / 2, 0),
-  ]),
-);
+// The first step uses the exact physical identities and poses of the
+// installed illustrative DIS-2 comparison, not a second disconnected layout.
+const ignitionFull = getAssembly(DEFAULT_VEHICLE_ID, "ignition_on_head");
+const ignitionFullInstances = {};
+for (const inst of assemblyInstances(ignitionFull)) {
+  const part = getPart(DEFAULT_VEHICLE_ID, inst.partId);
+  if (!serviceParts[part.id])
+    serviceParts[part.id] = {
+      title: part.nameRu,
+      file: part.asset.split("/").at(-1),
+    };
+  (ignitionFullInstances[inst.partId] ??= []).push({
+    position: inst.position,
+    rotation: inst.rotation,
+  });
+}
 const sparkInfo =
   "Учебный разрез, не заводские посадки и не схема подключения. Сверяйте по номеру кузова и руководству.";
 export const ignitionScenes = [
   {
     mode: 5,
-    ids: [headCover, sparkPlug, ...sparkLeadIds],
-    instances: sparkAssembly,
-    transforms: wireTransforms,
-    title: "Четыре свечи и наконечника",
+    ids: Object.keys(ignitionFullInstances),
+    instances: ignitionFullInstances,
+    title: "Четыре свечи, провода и две катушки DIS-2",
     direction: [0.8, 1.35, 1.8],
     fitScale: 1.18,
     info:
-      "Четыре экземпляра K16TR11; провода расположены условно, не по заводской трассе. Промаркируйте их и работайте по одному цилиндру. " +
+      "Четыре экземпляра K16TR11, две катушки, провода и отдельный крепёж. Цилиндр №1 со стороны ГРМ; пары 1/4 и 2/3. Маршруты проводов условные; промаркируйте их и работайте по одному цилиндру. " +
       sparkInfo,
   },
   {
     mode: 5,
     ids: [sparkSeat, sparkPlug, sparkLeadIds[0]],
-    transforms: { [sparkLeadIds[0]]: oilPose(0, 0.096, 0, 0, -Math.PI / 2, 0) },
+    transforms: { [sparkLeadIds[0]]: oilPose(0, 0.152, 0, 0, -Math.PI / 2, 0) },
     title: "Снятие наконечника",
+    localFocus: {
+      part: sparkLeadIds[0],
+      node: "plug_boot_open_bore",
+      padding: 0.012,
+    },
     direction: [1.5, 0.65, 1.5],
     fitScale: 1.22,
     info:
-      "Удерживайте корпус наконечника и снимите его с колодца, затем очистите область. " +
+      "Удерживайте корпус наконечника и снимите его с колодца, затем очистите область. Показан укороченный учебный разрез колодца крупным планом; для просмотра провода целиком выберите его отдельно. " +
       sparkInfo,
     motion: {
       title: "Снять наконечник",
@@ -1497,13 +1514,18 @@ export const ignitionScenes = [
     mode: 5,
     ids: [sparkSeat, sparkPlug, sparkLeadIds[0]],
     transforms: {
-      [sparkLeadIds[0]]: oilPose(0.055, 0.142, 0, 0, -Math.PI / 2, 0),
+      [sparkLeadIds[0]]: oilPose(0.055, 0.198, 0, 0, -Math.PI / 2, 0),
     },
     title: "Установка наконечника",
+    localFocus: {
+      part: sparkLeadIds[0],
+      node: "plug_boot_open_bore",
+      padding: 0.012,
+    },
     direction: [1.5, 0.65, 1.5],
     fitScale: 1.25,
     info:
-      "Верните соответствующий промаркированный наконечник; повторите по одному цилиндру. " +
+      "Верните соответствующий промаркированный наконечник; повторите по одному цилиндру. Провод можно отдельно осмотреть целиком. " +
       sparkInfo,
     motion: {
       title: "Вернуть наконечник",

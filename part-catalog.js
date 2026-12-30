@@ -467,7 +467,8 @@ function assemblyPage(main, vehicle, assembly) {
     if (!shared.length) return "";
     return `<div class="assembly-shared-parts"><small>Общие детали (без дубликатов):</small>${shared.map((i) => {
       const p = getPart(vehicle.id, i.partId);
-      return `<a class="assembly-section-link" href="${partHref(vehicle.id,p.id)}">${esc(p.nameRu)} ${icon(ArrowUpRight)}</a>`;
+      const label = i.nameRu || p.nameRu;
+      return `<div class="assembly-shared-row"><a class="assembly-section-link" href="${partHref(vehicle.id,p.id)}">${esc(label)} ${icon(ArrowUpRight)}</a><button type="button" data-isolate="${esc(i.id)}" aria-label="Изолировать ${esc(label)}" disabled>Только</button></div>`;
     }).join("")}</div>`;
   };
   const renderGroup = (g, open = false) =>

@@ -26,12 +26,12 @@ function at(i){
 }
 const bay=getAssembly(vid,"engine_bay"),sec=getAssembly(vid,"secondary_accessory_drive"),dual=getAssembly(vid,"dual_accessory_drive");
 assert.equal(filterParts(getVehicle(vid)).length,514);
-assert.equal(validateAssembly(vid,bay),1187);
+assert.equal(validateAssembly(vid,bay),1209);
 assert.equal(validateAssembly(vid,sec),4);
 assert.equal(validateAssembly(vid,dual),8);
-assert.equal(bay.initialVisible.length,504);
-assert.equal(new Set(assemblyInstances(bay).map(i=>i.partId)).size,416);
-assert.equal(Object.keys(bay.physicalAliases).length,6);
+assert.equal(bay.initialVisible.length,526);
+assert.equal(new Set(assemblyInstances(bay).map(i=>i.partId)).size,431);
+assert.equal(Object.keys(bay.physicalAliases).length,10);
 const map=new Map(assemblyInstances(bay).map(i=>[i.id,i]));
 for (const [alias,canon] of Object.entries(bay.physicalAliases)){
  assert(!map.has(alias));assert(map.has(canon));
@@ -62,4 +62,4 @@ for(const i of newParts){
   if(!over.isEmpty()) assert(Math.min(...over.getSize(new T.Vector3()).toArray())<3*mm, "Illustrative bulk AABB collision: "+i.id+" / "+j.id);
  }
 }
-console.log("SECONDARY_LAYOUT_QA_PASS 1187/416, 6 canonical pulley links, 504 overview, two separate planes and no >3mm visual AABB overlap of added assemblies with existing placed parts");
+console.log("SECONDARY_LAYOUT_QA_PASS 1209/431, 10 canonical pulley/plug links, 526 overview, two separate planes and no >3mm visual AABB overlap of added assemblies with existing placed parts");
