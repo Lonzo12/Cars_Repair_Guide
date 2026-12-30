@@ -22,7 +22,7 @@ up=load('upper-body')
 # Genuine shallow grooves in opposing faces; compare channel centre and
 # adjacent solid region. Schematic channels, not actual hydraulic paths.
 u=hits(up,(-65,-27,-12));assert u and 1.5<u[0][2]<4.5,u
-for y in [-21,0,26]:
+for y in [-18,0,18]:
  h=hits(up,(-110,y,12),(1,0,0));assert not h or h[0][0]>-83,(y,h)
 low=load('lower-body');l=hits(low,(-68,-25,15),(0,0,-1));assert l and -8<l[0][2]<-4,l
 # Round filter outlet and lower cover opening overlap real feed socket.

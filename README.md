@@ -368,3 +368,10 @@ The first integrated 5E-FE core combines the shortblock, cylinder head, timing d
 
 <img src="docs/a244l_valve_body_core-exploded.png" width="520" alt="Разборка гидроблока, пластин и аккумуляторов"> <img src="docs/a244l-vb-castings-group.png" width="520" alt="Полые геометрические каналы корпуса">
 <img src="docs/a244l_atf_strainer-exploded.png" width="520" alt="Фильтр ATF с отдельной сеткой"> <img src="docs/a244l_accumulators-exploded.png" width="520" alt="Пять гидроаккумуляторов">
+
+### АКПП A244L: золотники, трубки и электромагнитный клапан
+
+101 новая самостоятельная модель. Полный учебный гидроблок теперь имеет 147 типов деталей и 182 физических экземпляра. 24 раздельных ступенчатых золотника, 16 отдельных пружин, четыре открытые втулки с поперечными отверстиями, пробки, фиксаторы, штифты, шарики, кулачок, девять полых изогнутых трубок и один разборный электромагнитный клапан с проводкой. Выбор отдельной группы позволяет рассмотреть клапан с его собственной пружиной/втулкой, а обзор показывает 174 экземпляра; восемь деталей без подтверждённых посадочных мест доступны через «Показать все детали». Источники: [каталог гидроблока](https://xparts.kbsr.co.jp/chassis/EXZ10/valve-body-oil-strainer-atm-05-1997-a244l-a244f-9705) и [каталог электромагнитного клапана/проводки](https://xparts.kbsr.co.jp/chassis/EXZ10/overdrive-electronic-controlled-transmission-05-1997-9705). Каналы, распределение золотников по гнёздам, порядок пружин, маршруты трубок, физические размеры и внутренности электромагнитного клапана учебные; не заводская CAD, не гидравлическая/электрическая схема и не регламент ремонта. Проверка: `npm run test:a244l-valves`, `blender -b --python model/parts/validate_a244l_valves_geometry.py`.
+
+<img src="docs/a244l-valve-body-overview.png" width="520" alt="Обзор гидроблока с трубками и аккумуляторами"> <img src="docs/a244l_valve_body-exploded.png" width="520" alt="Разборка гидроблока со всеми золотниками">
+<img src="docs/a244l-vb-upper-spools.png" width="520" alt="Изолированный первичный регулятор и втулки"> <img src="docs/a244l_transmission_solenoid-exploded.png" width="520" alt="Разборка электромагнитного клапана и проводки">

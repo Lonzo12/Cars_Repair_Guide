@@ -258,8 +258,8 @@ BODY=[(-94,-43),(-76,-59),(-48,-59),(-48,-67),(54,-67),(54,-55),(88,-55),(91,-29
 BOLTS=[(-85,-35),(-70,-48),(-36,-56),(-8,-56),(26,-56),(64,-45),(83,-30),(86,23),(72,46),(35,48),(-5,45),(-42,43),(-80,36),(-63,-9),(-30,13),(6,-17),(35,15),(65,5)]
 PORTS=[(-54,-30,6),(-29,-34,4.5),(-5,-26,5),(20,-36,4.4),(47,-25,6),(69,-10,4.2),(-57,10,4.2),(-20,28,5),(8,31,4.2),(43,30,5),(63,34,4.3),(15,-3,4),(31,-5,3.5),(-47,-6,4.5),(72,-35,4.2),(0,-44,3.5)]
 # side bore entrances used as shared illustrative alignment next batch.
-UPPER_SIDES=[(-88,14),(-68,-38),(-94,-21),(-94,0),(-94,26),(98,-18),(98,4),(98,26),(98,46)]
-LOWER_SIDES=[(-94,-36),(-94,-17),(-94,5),(-94,27),(98,-24),(98,-3),(98,18),(98,39)]
+from a244l_valve_datum import UPPER as UPPER_SIDES, LOWER as LOWER_SIDES
+
 def prism(n,poly,z0,z1,m):
  N=len(poly);v=[(x,y,z) for z in (z0,z1) for x,y in poly];f=[tuple(reversed(range(N))),tuple(range(N,2*N))]
  f += [(k,(k+1)%N,(k+1)%N+N,k+N) for k in range(N)]
@@ -305,8 +305,10 @@ def grooved_body(n,poly,z0,z1,face,channels,side,m):
  for j,(x,y) in enumerate(side):
   sign=1 if x>0 else -1
   z=(z0+z1)/2;r=5.0+(j%4)*.6
-  cx=x-sign*10
-  cut(o,cylinder('_valve_side_bore',r,34,(cx,y,z),m,'X',64))
+  depth=76 if n.endswith('upper') and j in (0,2) else 58
+  if n.endswith('upper') and j==0:r=6.1
+  cx=x-sign*(depth/2-7)
+  cut(o,cylinder('_valve_side_bore',r,depth,(cx,y,z),m,'X',64))
   # Cast rim around bore, welded into one visual housing GLB.
   side_parts.append(axial_ring(n+f'.cast_port_rim_{j+1}',r,r+2.7,7,x-sign*1.5,m,(y,z)))
  if n.endswith('lower'):cut(o,cylinder('_strainer_outlet_socket',17.3,14,(47,-6,-23),m,verts=96))
