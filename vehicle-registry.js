@@ -62,6 +62,7 @@ const groupDefinitions = [
   ["cylinderhead", "Головка блока цилиндров", "other"],
   ["cooling", "Охлаждение", "other"],
   ["timing", "ГРМ", "other"],
+  ["oilpump", "Масляный насос", "other"],
   ["drive", "Привод агрегатов", "other"],
   ["fuel", "Топливная система", "other"],
   ["exhaust", "Выпуск", "other"],

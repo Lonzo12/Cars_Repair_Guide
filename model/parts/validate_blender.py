@@ -1,9 +1,12 @@
-import bpy, math, json
+import bpy, math, json, os
 from mathutils import Vector
 from pathlib import Path
 P=Path(__file__).resolve().parent
-rotating_assets=[(Path(p['asset']).name,None) for p in json.loads((P/'parts.json').read_text())['parts'] if p['id'].startswith(('engine.starter.','engine.charging.','engine.shortblock.','engine.cylinderhead.'))]
-for name,expected in [('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',(19,19,30.2)),('drain-washer.glb',(21,21,1.4)),('oil-filler-cap.glb',None),('oil-filler-gasket.glb',None),('oil-level-gauge.glb',None),('oil-level-guide.glb',None),('oil-pan.glb',None),('air-filter-a1165.glb',(180,167,51)),('air-cleaner-case.glb',None),('air-cleaner-cap.glb',None),('air-cleaner-clip.glb',None),('air-intake-hose.glb',None),('air-hose-clamp.glb',None),('air-inlet-snorkel.glb',None),('air-resonator.glb',None),('battery-b19r.glb',(187,127,227)),('battery-carrier.glb',None),('battery-hold-down.glb',None),('battery-clamp-rod-a.glb',None),('battery-clamp-rod-b.glb',None),('battery-clamp-nut.glb',None),('battery-terminal-positive.glb',None),('battery-terminal-negative.glb',None),('battery-positive-cover.glb',None),('wiper-frame-rh550.glb',None),('wiper-frame-lh450.glb',None),('wiper-rubber-rh550.glb',(550,None,None)),('wiper-rubber-lh450.glb',(450,None,None)),('wiper-rail-rh550.glb',None),('wiper-rail-lh450.glb',None),('wiper-arm-rh.glb',None),('wiper-arm-lh.glb',None),('wiper-hook-adapter.glb',None),('wiper-release-tab.glb',None),('wiper-arm-nut.glb',None),('wiper-arm-cap.glb',None),('wiper-protection-context.glb',None),('headlamp-h4.glb',(None,None,82)),('headlamp-dust-boot.glb',None),('headlamp-h4-connector.glb',None),('headlamp-bulb-holder.glb',None),('headlamp-retaining-spring.glb',None),('headlamp-housing-lh.glb',None),('headlamp-lens-lh.glb',None),('headlamp-reflectors-lh.glb',None),('washer-reservoir.glb',None),('washer-reservoir-cap.glb',None),('washer-pump-grommet.glb',None),('washer-front-pump.glb',None),('washer-hose-main.glb',None),('washer-tee.glb',None),('washer-hose-branch1-a.glb',None),('washer-inline-joint.glb',None),('washer-hose-branch1-b.glb',None),('washer-hose-branch2-a.glb',None),('washer-elbow.glb',None),('washer-hose-branch2-b.glb',None),('washer-nozzle.glb',None),('washer-repair-hose.glb',None),('washer-route-clip.glb',None),('washer-fluid-context.glb',None),('washer-brush-context.glb',None),('washer-spray-glass-context.glb',None),('washer-spray-context.glb',None),('oil-cylinder-head-cover.glb',None),('oil-cylinder-head-cover-gasket.glb',None),('oil-spark-tube-gasket.glb',None),('oil-cover-cap-nut.glb',None),('oil-cover-seal-washer.glb',None),('oil-filter-union.glb',None),('oil-pressure-switch.glb',None),('oil-filter-mount-context.glb',None),('oil-preparation-context.glb',None),('oil-drain-tray-context.glb',None),('oil-drain-stream-context.glb',None),('oil-funnel-context.glb',None),('oil-pour-context.glb',None),('oil-warning-context.glb',None),('oil-drain-seat-context.glb',None)]+[(f'ignition-{name}.glb',None) for name in ['spark-plug','coil-14','coil-23','lead-1','lead-2','lead-3','lead-4','tower-holder','cord-clamp-1','cord-clamp-3','coil-bracket','bolt','coil-mount-bolt','bracket-bolt','bracket-stud','bracket-nut','socket-context','seat-context']]+rotating_assets:
+rotating_assets=[(Path(p['asset']).name,None) for p in json.loads((P/'parts.json').read_text())['parts'] if p['id'].startswith(('engine.starter.','engine.charging.','engine.shortblock.','engine.cylinderhead.','engine.timing.','engine.oilpump.'))]
+checks=[('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',(19,19,30.2)),('drain-washer.glb',(21,21,1.4)),('oil-filler-cap.glb',None),('oil-filler-gasket.glb',None),('oil-level-gauge.glb',None),('oil-level-guide.glb',None),('oil-pan.glb',None),('air-filter-a1165.glb',(180,167,51)),('air-cleaner-case.glb',None),('air-cleaner-cap.glb',None),('air-cleaner-clip.glb',None),('air-intake-hose.glb',None),('air-hose-clamp.glb',None),('air-inlet-snorkel.glb',None),('air-resonator.glb',None),('battery-b19r.glb',(187,127,227)),('battery-carrier.glb',None),('battery-hold-down.glb',None),('battery-clamp-rod-a.glb',None),('battery-clamp-rod-b.glb',None),('battery-clamp-nut.glb',None),('battery-terminal-positive.glb',None),('battery-terminal-negative.glb',None),('battery-positive-cover.glb',None),('wiper-frame-rh550.glb',None),('wiper-frame-lh450.glb',None),('wiper-rubber-rh550.glb',(550,None,None)),('wiper-rubber-lh450.glb',(450,None,None)),('wiper-rail-rh550.glb',None),('wiper-rail-lh450.glb',None),('wiper-arm-rh.glb',None),('wiper-arm-lh.glb',None),('wiper-hook-adapter.glb',None),('wiper-release-tab.glb',None),('wiper-arm-nut.glb',None),('wiper-arm-cap.glb',None),('wiper-protection-context.glb',None),('headlamp-h4.glb',(None,None,82)),('headlamp-dust-boot.glb',None),('headlamp-h4-connector.glb',None),('headlamp-bulb-holder.glb',None),('headlamp-retaining-spring.glb',None),('headlamp-housing-lh.glb',None),('headlamp-lens-lh.glb',None),('headlamp-reflectors-lh.glb',None),('washer-reservoir.glb',None),('washer-reservoir-cap.glb',None),('washer-pump-grommet.glb',None),('washer-front-pump.glb',None),('washer-hose-main.glb',None),('washer-tee.glb',None),('washer-hose-branch1-a.glb',None),('washer-inline-joint.glb',None),('washer-hose-branch1-b.glb',None),('washer-hose-branch2-a.glb',None),('washer-elbow.glb',None),('washer-hose-branch2-b.glb',None),('washer-nozzle.glb',None),('washer-repair-hose.glb',None),('washer-route-clip.glb',None),('washer-fluid-context.glb',None),('washer-brush-context.glb',None),('washer-spray-glass-context.glb',None),('washer-spray-context.glb',None),('oil-cylinder-head-cover.glb',None),('oil-cylinder-head-cover-gasket.glb',None),('oil-spark-tube-gasket.glb',None),('oil-cover-cap-nut.glb',None),('oil-cover-seal-washer.glb',None),('oil-filter-union.glb',None),('oil-pressure-switch.glb',None),('oil-filter-mount-context.glb',None),('oil-preparation-context.glb',None),('oil-drain-tray-context.glb',None),('oil-drain-stream-context.glb',None),('oil-funnel-context.glb',None),('oil-pour-context.glb',None),('oil-warning-context.glb',None),('oil-drain-seat-context.glb',None)]+[(f'ignition-{name}.glb',None) for name in ['spark-plug','coil-14','coil-23','lead-1','lead-2','lead-3','lead-4','tower-holder','cord-clamp-1','cord-clamp-3','coil-bracket','bolt','coil-mount-bolt','bracket-bolt','bracket-stud','bracket-nut','socket-context','seat-context']]+rotating_assets
+selected_prefixes=tuple(filter(None,os.environ.get('VALIDATE_ASSET_PREFIXES','').split(',')))
+for name,expected in checks:
+ if selected_prefixes and not name.startswith(selected_prefixes):continue
  bpy.ops.wm.read_factory_settings(use_empty=True)
  bpy.ops.import_scene.gltf(filepath=str(P.parent.parent/'public'/'parts'/'raum-5efe'/name))
  v=[o.matrix_world@Vector(c) for o in bpy.context.scene.objects if o.type=='MESH' for c in o.bound_box]
@@ -253,4 +256,43 @@ for name,expected in [('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',
   pref='camshaft_first_bearing_cap_physical' if 'first' in name else 'camshaft_bearing_cap_physical'
   for y in [-.015,.015]:
    assert not ray(pref+'.upper_bridge',(0,y,-.01),(0,0,1))[0],'cam cap bolt passage blocked'
+ if name=='timing-belt.glb':
+  assert abs(dims[0]-26)<.15,'nominal belt width'
+  teeth=next(o for o in bpy.context.scene.objects if o.type=='MESH' and o.name.startswith('timing_belt.128_raised_teeth'))
+  assert sum(len(p.vertices)-2 for p in teeth.data.polygons)==128*12,'128 independent raised tooth geometries required'
+  band=next(o for o in bpy.context.scene.objects if o.type=='MESH' and o.name.startswith('timing_belt.continuous_26mm_band'))
+  assert len(band.data.polygons)>2000,'continuous closed belt mesh missing'
+ if name=='shortblock-crank-timing-pulley.glb':
+  assert dims[0]>=26,'timing sprocket must visually span belt nominal width'
+  assert not ray('shortblock.crank_timing_pulley.visual_teeth',(-.03,0,0),(1,0,0))[0],'crank timing sprocket bore blocked'
+ if name in ('timing-cam-pulley.glb','timing-oil-pump-pulley.glb'):
+  pref='camshaft_timing_pulley_13523_11020_visual' if 'cam' in name else 'oil_pump_drive_pulley_13524_11020_visual'
+  for suffix in ['.toothed_wheel','.stepped_open_hub']:
+   assert not ray(pref+suffix,(-.05,0,0),(1,0,0))[0],'timing pulley hub bore blocked'
+ if name in ('timing-idler-one.glb','timing-idler-two.glb'):
+  pref='timing_idler_no1' if 'one' in name else 'timing_idler_no2'
+  for suffix in ['.smooth_bearing_outer_race','.independent_open_bearing_in']:
+   o=next(o for o in bpy.context.scene.objects if o.type=='MESH' and o.name.startswith(pref) and suffix in o.name)
+   assert not ray(o.name,(-.05,0,0),(1,0,0))[0],'idler bore blocked'
+ if name=='timing-cover-upper.glb':
+  hit,pt=ray('timing_cover_upper_11302_11100_visual.moulded_shell',(-.03,0,.320),(1,0,0))
+  assert hit and pt.x>.012,'upper timing cover back not hollow'
+ if name=='timing-cover-lower.glb':
+  assert not ray('timing_cover_lower_11303_11031_visual.moulded_shell',(-.04,0,0),(1,0,0))[0],'lower timing cover shaft opening blocked'
+ if name=='oilpump-housing.glb':
+  assert not ray('oilpump.casting.hollow_irregular_body',(-.06,0,0),(1,0,0))[0],'crankshaft bore blocked'
+  assert not ray('oilpump.casting.hollow_irregular_body',(-.06,-.08766877,.035),(1,0,0))[0],'drive shaft bore blocked'
+  hit,pt=ray('oilpump.casting.hollow_irregular_body',(-.06,-.071,.035),(1,0,0))
+  assert hit and pt.x>-.037,'rotor pocket not hollow'
+ if name=='oilpump-rotor-inner.glb':
+  assert not ray('oilpump.inner_rotor.four_rounded_lobes',(-.02,0,0),(1,0,0))[0],'rotor square drive hole blocked'
+ if name=='oilpump-rotor-outer.glb':
+  assert not ray('oilpump.outer_rotor.five_lobed_open_bore',(-.02,0,0),(1,0,0))[0],'outer rotor cavity blocked'
+ if name=='oilpump-strainer-cup.glb':
+  assert not ray('oilpump.pickup_cup.hollow_pressed_shell',(0,0,-.03),(0,0,1))[0],'pickup inlet blocked'
+ if name=='oilpump-strainer-screen.glb':
+  assert len([o for o in bpy.context.scene.objects if o.type=='MESH' and o.name.startswith('oilpump.pickup_screen.woven_wire')])==54
+ if name=='oilpump-strainer-tube.glb':
+  hit,pt=ray('oilpump.pickup_tube.open_bent_pipe',(0,0,.01),(0,0,-1))
+  assert not hit or pt.z<-.012,'pickup pipe inlet blocked'
 print('ALL_IMPORTED_AND_BOUNDS_CHECKED',flush=True)
