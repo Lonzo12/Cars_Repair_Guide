@@ -2150,7 +2150,8 @@ button:disabled {
 }
 
 .motor-assembly-link,
-.motor-bay-link {
+.motor-bay-link,
+.motor-system-link {
   display: flex;
   width: fit-content;
   max-width: 100%;
@@ -2167,19 +2168,22 @@ button:disabled {
   pointer-events: auto;
   text-decoration: none;
 }
-.motor-bay-link {
+.motor-bay-link,
+.motor-system-link {
   background: #fff5e7;
   margin-top: 5px;
 }
 .motor-assembly-link svg,
-.motor-bay-link svg {
+.motor-bay-link svg,
+.motor-system-link svg {
   flex: none;
   width: 17px;
   height: 17px;
 }
 @media (max-width: 740px) {
   .motor-assembly-link,
-  .motor-bay-link {
+  .motor-bay-link,
+  .motor-system-link {
     font-size: 12px;
     margin-top: 7px;
     padding: 6px 8px;

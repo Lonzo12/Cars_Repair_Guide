@@ -9,7 +9,7 @@ for i,r in enumerate(ROUTES):
  for j,t in enumerate(ROUTES[:i]):
   assert min(dist(a,b) for a in smooth(r,30) for b in smooth(t,30))>7.1,(i,j,'wire centerline interference')
 assert len(ROUTES)==4
-a=json.load(open(P/'assemblies.json'))['assemblies'][0]
+a=next(a for a in json.load(open(P/'assemblies.json'))['assemblies'] if a['id']=='engine_bay')
 parts={p['id']:p for p in json.load(open(P/'parts.json'))['parts']}
 items=[i for g in a['groups'] for i in g['instances'] if any(s in i['id'] for s in ['engine_core/cylinderhead/engine.oil.head_cover','engine_core/cylinderhead/engine.oil.filler_cap','engine_core/cylinderhead/cover_nut','throttle_body/housing','intake_manifold/casting','air_cleaner/hose','ignition_system/coil-14','ignition_system/coil-23']) and not 'bolt' in i['id'] and not 'gasket' in i['id']]
 C=Matrix(((1,0,0,0),(0,0,-1,0),(0,1,0,0),(0,0,0,1)))

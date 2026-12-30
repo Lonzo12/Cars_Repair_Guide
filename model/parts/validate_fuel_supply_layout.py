@@ -4,7 +4,7 @@ from mathutils import Vector,Matrix
 from mathutils.bvhtree import BVHTree
 P=Path(__file__).resolve().parent;sys.path.insert(0,str(P))
 from fuel_supply_datum import FILTER,HOSE_PATH,smooth
-a=json.load(open(P/'assemblies.json'))['assemblies'][0]
+a=next(a for a in json.load(open(P/'assemblies.json'))['assemblies'] if a['id']=='engine_bay')
 parts={p['id']:p for p in json.load(open(P/'parts.json'))['parts']}
 ids=['engine_core/shortblock/cylinder-block','intake_manifold/casting','intake_manifold/intake_stud_1','intake_manifold/intake_nut_1','throttle_body/TPS','throttle_body/TPS_screw_1','throttle_body/TPS_screw_2','throttle_body/isc-housing','throttle_body/isc-pintle','throttle_body/isc-coil','throttle_body/isc-cover','throttle_body/isc_screw_1','throttle_body/isc_screw_2','throttle_body/isc_screw_3','throttle_body/isc_screw_4','air_cleaner/case','fuel_delivery/damper']
 C=Matrix(((1,0,0,0),(0,0,-1,0),(0,1,0,0),(0,0,0,1)))
