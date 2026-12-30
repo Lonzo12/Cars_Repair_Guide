@@ -106,7 +106,13 @@ function viewOptions(part) {
         };
       }
     }
-  return {};
+  const direction = part.viewDirection;
+  return Array.isArray(direction) &&
+    direction.length === 3 &&
+    direction.every(Number.isFinite) &&
+    direction.some((v) => v !== 0)
+    ? { direction }
+    : {};
 }
 function sourceMarkup(part) {
   const sources = (part.sources || []).map(safeSource).filter(Boolean);

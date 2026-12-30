@@ -197,6 +197,30 @@ export function partViewer(host, url, options = {}) {
         throw err;
       }
       if (dead) throw new DOMException("Aborted", "AbortError");
+      // The first catalogue navigation can precede service-worker control.
+      // Persist already validated versioned bytes even in that case. This
+      // also completes the cache write before declaring the model ready.
+      // Storage denial/quota failure must not prevent an online inspection.
+      const absolute = new URL(src, location.href);
+      if (
+        absolute.origin === location.origin &&
+        /^[a-f0-9]{64}$/.test(absolute.searchParams.get("v") || "") &&
+        "caches" in window
+      ) {
+        try {
+          const cache = await caches.open(MODEL_CACHE);
+          if (!(await cache.match(absolute.href)))
+            await cache.put(
+              absolute.href,
+              new Response(data, {
+                headers: { "Content-Type": "model/gltf-binary" },
+              }),
+            );
+        } catch {
+          // Cache persistence is best effort in restricted browsers.
+        }
+      }
+      if (dead) throw new DOMException("Aborted", "AbortError");
       const gltf = await new GLTFLoader().parseAsync(
         data,
         new URL(".", response.url || location.href).href,

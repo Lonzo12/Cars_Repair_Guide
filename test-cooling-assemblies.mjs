@@ -119,8 +119,8 @@ try {
       assert.equal(await visible(), String(c.groupCount));
       assert.equal(await focus.getAttribute("aria-pressed"), "true");
       await shot("group-desktop");
-      const individual = a.groups.find(g => g.id === c.group).instances[0];
-      await page.locator('[data-isolate="'+individual.id+'"]').click();
+      const individual = a.groups.find((g) => g.id === c.group).instances[0];
+      await page.locator('[data-isolate="' + individual.id + '"]').click();
       assert.equal(await visible(), "1");
       await page.locator("#assembly-show-all").click();
       assert.equal(await visible(), String(c.count));

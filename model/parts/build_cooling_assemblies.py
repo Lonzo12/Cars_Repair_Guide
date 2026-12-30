@@ -57,6 +57,10 @@ for name,ru,en,oem,source,detail in rows:
  if name=='thermostat-frame':
   source_list.append(E);dims={'equivalentNominalFlangeDiameter':48}
  parts.append(dict(id=pid(name),nameRu=ru,nameEn=en,asset='public/parts/raum-5efe/cooling-'+name+'.glb',variant=variant,oemReference=oem,dimensionsMm=dims,origin='local datum; glTF Y-up, metres',sources=source_list,geometryCertainty='Original educational geometry. Only thermostat reference equivalent flange diameter sourced; other dimensions, vane/ball counts, material choices, routing, flange patterns, mating positions and fasteners illustrative. No hydraulic, thermal or repair specification.'))
+# Inspect the real vane face first, not the back of the impeller.
+for p in parts:
+ if p['id']==pid('pump-impeller'):p['viewDirection']=[-1.6,.8,1.1]
+ if p['id']==pid('pump-coupling'):p['viewDirection']=[1.8,.7,1.2]
 assert all((P.parent.parent/p['asset']).is_file() for p in parts)
 m['parts']=[p for p in m['parts'] if not p['id'].startswith('engine.cooling.')]+parts
 path.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')

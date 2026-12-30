@@ -120,6 +120,21 @@ try {
   // saved overview must remain openable, rather than losing all geometry.
   await page.evaluate(() => navigator.serviceWorker.ready);
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
+  const missingOverview = await page.evaluate(
+    async (paths) => {
+      const saved = new Set();
+      for (const key of await caches.keys())
+        for (const entry of await (await caches.open(key)).keys())
+          saved.add(new URL(entry.url).pathname.slice(1));
+      return paths.filter((path) => !saved.has(path));
+    },
+    [...initPaths],
+  );
+  assert.deepEqual(
+    missingOverview,
+    [],
+    "first-view models must be saved even before SW control",
+  );
   const head = page
     .locator("details.assembly-section")
     .filter({ has: page.locator('[data-isolate-section="cylinderhead"]') });
