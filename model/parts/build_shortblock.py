@@ -259,8 +259,8 @@ def timing_gear(name,teeth,r0,r1,width,m,bore):
  for i in range(n):f.append((i,(i+1)%n,(i+1)%n+n,i+n))
  f.extend([tuple(range(n-1,-1,-1)),tuple(range(n,n*2))])
  o=mesh(name,v,f,m,False);cut(o,cylinder('_timing_gear_bore',bore,width+8,(0,0,0),m,axis='X',verts=96));return o
-tg=timing_gear('shortblock.crank_timing_pulley.visual_teeth',20,24,28,19,steel,14.2)
-cut(tg,block('_timing_pulley_keyway',(0,14,0),(26,5.2,5.5),steel))
+tg=timing_gear('shortblock.crank_timing_pulley.visual_teeth',20,24,28,27,steel,14.2)
+cut(tg,block('_timing_pulley_keyway',(0,14,0),(35,5.2,5.5),steel))
 group('crankshaft_timing_pulley_13521_11030',[tg],'shortblock-crank-timing-pulley.glb')
 group('crankshaft_timing_guide_13566_11020',[lathe('shortblock.timing_guide.open_rim_plate',[(14.2,-1.2),(28,-1.2),(31,-2.5),(32,-1),(31,.3),(28,1.2),(14.2,1.2)],steel,n=104,axis='X')],'shortblock-crank-timing-guide.glb')
 key=block('shortblock.crank.segment_key',(0,0,0),(13,5,4.5),steel,1)

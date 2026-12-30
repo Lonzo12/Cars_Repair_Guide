@@ -3652,7 +3652,7 @@
               "id": "crank-timing-guide",
               "partId": "engine.shortblock.crank_timing_guide",
               "position": [
-                0.224,
+                0.23,
                 0,
                 0
               ],
@@ -3690,7 +3690,7 @@
               "id": "crank-pulley",
               "partId": "engine.shortblock.crank_pulley",
               "position": [
-                0.241,
+                0.247,
                 0,
                 0
               ],
@@ -3709,7 +3709,7 @@
               "id": "crank-pulley-secondary",
               "partId": "engine.shortblock.crank_pulley_secondary",
               "position": [
-                0.261,
+                0.267,
                 0,
                 0
               ],
@@ -3728,7 +3728,7 @@
               "id": "crank-pulley-bolt",
               "partId": "engine.shortblock.crank_pulley_bolt",
               "position": [
-                0.274,
+                0.28,
                 0,
                 0
               ],
@@ -3747,7 +3747,7 @@
               "id": "secondary_bolt_1",
               "partId": "engine.shortblock.secondary_pulley_bolt",
               "position": [
-                0.269,
+                0.275,
                 0.029,
                 0.0
               ],
@@ -3766,7 +3766,7 @@
               "id": "secondary_bolt_2",
               "partId": "engine.shortblock.secondary_pulley_bolt",
               "position": [
-                0.269,
+                0.275,
                 1.775737858763662e-18,
                 0.029
               ],
@@ -3785,7 +3785,7 @@
               "id": "secondary_bolt_3",
               "partId": "engine.shortblock.secondary_pulley_bolt",
               "position": [
-                0.269,
+                0.275,
                 -0.029,
                 3.551475717527324e-18
               ],
@@ -3804,7 +3804,7 @@
               "id": "secondary_bolt_4",
               "partId": "engine.shortblock.secondary_pulley_bolt",
               "position": [
-                0.269,
+                0.275,
                 -5.327213576290986e-18,
                 -0.029
               ],
@@ -9666,6 +9666,1772 @@
                 0.01392,
                 0.625,
                 -0.034999999999999996
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "timing_drive",
+      "title": "Газораспределительный механизм 5E-FE",
+      "subtitle": "Зубчатый ремень · 128 зубьев · 26 мм",
+      "group": "timing",
+      "description": "Непрерывный ремень с 128 отдельными геометрическими зубьями, три зубчатых шкива, два ролика, пружина, крышки и крепёж. Ремень номинально 26 мм, шаг 8 мм, длина по линии шага 1024 мм (аналог JIKIU 128MY26). Расположение шкивов, форма зубьев, размеры болтов и трасса визуально оценочные, не инструкция установки фаз или регулировки натяжения. Проушины подъёма двигателя находятся в каталоге отдельно. Детали коленчатого вала используются повторно, без дублирования файлов.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/timing-gear-cover-rear-end-plate-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://www.jikiu.jp/catalogue/113731",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "direction": [
+        1.8,
+        0.45,
+        0.85
+      ],
+      "groups": [
+        {
+          "id": "belt",
+          "title": "Зубчатый ремень",
+          "instances": [
+            {
+              "id": "belt",
+              "partId": "engine.timing.belt",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.24,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sprockets",
+          "title": "Зубчатые шкивы и крепления",
+          "instances": [
+            {
+              "id": "cam-pulley",
+              "partId": "engine.timing.cam_pulley",
+              "position": [
+                0,
+                0.33,
+                0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "cam-pin",
+              "partId": "engine.timing.cam_pin",
+              "position": [
+                0.014,
+                0.352,
+                0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.18,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "cam-washer",
+              "partId": "engine.timing.cam_washer",
+              "position": [
+                0.017,
+                0.33,
+                0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.19,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "cam-bolt",
+              "partId": "engine.timing.cam_bolt",
+              "position": [
+                0.02,
+                0.33,
+                0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.22,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "oil-pump-pulley",
+              "partId": "engine.timing.oil_pump_pulley",
+              "position": [
+                0,
+                0.035,
+                0.08766876813167855
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "engine.oilpump.pulley_nut",
+              "partId": "engine.oilpump.pulley_nut",
+              "position": [
+                0.018,
+                0.035,
+                0.08766876813167855
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.21,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "engine.shortblock.crank_timing_pulley",
+              "partId": "engine.shortblock.crank_timing_pulley",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "engine.shortblock.crank_timing_guide",
+              "partId": "engine.shortblock.crank_timing_guide",
+              "position": [
+                0.017,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.17,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "engine.shortblock.crank_key",
+              "partId": "engine.shortblock.crank_key",
+              "position": [
+                0.002,
+                0,
+                -0.014
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "engine.shortblock.crank_pulley",
+              "partId": "engine.shortblock.crank_pulley",
+              "position": [
+                0.034,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.32,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "engine.shortblock.crank_pulley_secondary",
+              "partId": "engine.shortblock.crank_pulley_secondary",
+              "position": [
+                0.054,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.37,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "engine.shortblock.crank_pulley_bolt",
+              "partId": "engine.shortblock.crank_pulley_bolt",
+              "position": [
+                0.067,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.43,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "aux_pulley_bolt_1",
+              "partId": "engine.shortblock.secondary_pulley_bolt",
+              "position": [
+                0.062,
+                0.029,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.42,
+                0.025,
+                0.0
+              ]
+            },
+            {
+              "id": "aux_pulley_bolt_2",
+              "partId": "engine.shortblock.secondary_pulley_bolt",
+              "position": [
+                0.062,
+                1.775737858763662e-18,
+                0.029
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.42,
+                1.5308084989341916e-18,
+                0.025
+              ]
+            },
+            {
+              "id": "aux_pulley_bolt_3",
+              "partId": "engine.shortblock.secondary_pulley_bolt",
+              "position": [
+                0.062,
+                -0.029,
+                3.551475717527324e-18
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.42,
+                -0.025,
+                3.061616997868383e-18
+              ]
+            },
+            {
+              "id": "aux_pulley_bolt_4",
+              "partId": "engine.shortblock.secondary_pulley_bolt",
+              "position": [
+                0.062,
+                -5.327213576290986e-18,
+                -0.029
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.42,
+                -4.592425496802574e-18,
+                -0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tensioners",
+          "title": "Ролики, пружина и крепления",
+          "instances": [
+            {
+              "id": "idler-one",
+              "partId": "engine.timing.idler_one",
+              "position": [
+                0,
+                0.095,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "idler_washer_1",
+              "partId": "engine.timing.idler_washer",
+              "position": [
+                0.015,
+                0.095,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.19,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "idler_bolt_1",
+              "partId": "engine.timing.idler_bolt",
+              "position": [
+                0.018,
+                0.095,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.23,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "idler-two",
+              "partId": "engine.timing.idler_two",
+              "position": [
+                0,
+                0.2,
+                0.035
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "idler_washer_2",
+              "partId": "engine.timing.idler_washer",
+              "position": [
+                0.015,
+                0.2,
+                0.035
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.19,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "idler_bolt_2",
+              "partId": "engine.timing.idler_bolt",
+              "position": [
+                0.018,
+                0.2,
+                0.035
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.23,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "tension-arm",
+              "partId": "engine.timing.tension_arm",
+              "position": [
+                -0.018,
+                0.095,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0,
+                -0.02
+              ]
+            },
+            {
+              "id": "tension-spring",
+              "partId": "engine.timing.tension_spring",
+              "position": [
+                -0.018,
+                0.126,
+                -0.052
+              ],
+              "rotation": [
+                -0.81,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0,
+                -0.05
+              ]
+            },
+            {
+              "id": "tension-bracket",
+              "partId": "engine.timing.tension_bracket",
+              "position": [
+                -0.018,
+                0.144,
+                -0.082
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shields",
+          "title": "Крышки, уплотнения и крепёж",
+          "instances": [
+            {
+              "id": "cover-upper",
+              "partId": "engine.timing.cover_upper",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.43,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "cover-lower",
+              "partId": "engine.timing.cover_lower",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.43,
+                -0.05,
+                0
+              ]
+            },
+            {
+              "id": "cover-back",
+              "partId": "engine.timing.cover_back",
+              "position": [
+                -0.022,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "cover-gasket-one",
+              "partId": "engine.timing.cover_gasket_one",
+              "position": [
+                -0.016,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.05,
+                0
+              ]
+            },
+            {
+              "id": "cover-gasket-two",
+              "partId": "engine.timing.cover_gasket_two",
+              "position": [
+                -0.016,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "cover_washer_1",
+              "partId": "engine.timing.cover_washer",
+              "position": [
+                0.03,
+                0.26,
+                -0.04
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.48,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "cover_bolt_1",
+              "partId": "engine.timing.cover_bolt",
+              "position": [
+                0.032,
+                0.26,
+                -0.04
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.52,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "cover_washer_2",
+              "partId": "engine.timing.cover_washer",
+              "position": [
+                0.03,
+                0.382,
+                0.049
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.48,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "cover_bolt_2",
+              "partId": "engine.timing.cover_bolt",
+              "position": [
+                0.032,
+                0.382,
+                0.049
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.52,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "cover_washer_3",
+              "partId": "engine.timing.cover_washer",
+              "position": [
+                0.03,
+                0.34,
+                0.086
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.48,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "cover_bolt_3",
+              "partId": "engine.timing.cover_bolt",
+              "position": [
+                0.032,
+                0.34,
+                0.086
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.52,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "cover_washer_4",
+              "partId": "engine.timing.cover_washer",
+              "position": [
+                0.03,
+                0.245,
+                0.056
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.48,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "cover_bolt_4",
+              "partId": "engine.timing.cover_bolt",
+              "position": [
+                0.032,
+                0.245,
+                0.056
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.52,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "cover_washer_5",
+              "partId": "engine.timing.cover_washer",
+              "position": [
+                0.022,
+                0.075,
+                -0.045
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.48,
+                -0.05,
+                0
+              ]
+            },
+            {
+              "id": "cover_bolt_5",
+              "partId": "engine.timing.cover_bolt",
+              "position": [
+                0.024,
+                0.075,
+                -0.045
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.52,
+                -0.05,
+                0
+              ]
+            },
+            {
+              "id": "cover_washer_6",
+              "partId": "engine.timing.cover_washer",
+              "position": [
+                0.022,
+                0.225,
+                -0.035
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.48,
+                -0.05,
+                0
+              ]
+            },
+            {
+              "id": "cover_bolt_6",
+              "partId": "engine.timing.cover_bolt",
+              "position": [
+                0.024,
+                0.225,
+                -0.035
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.52,
+                -0.05,
+                0
+              ]
+            },
+            {
+              "id": "cover_washer_7",
+              "partId": "engine.timing.cover_washer",
+              "position": [
+                0.022,
+                0.225,
+                0.058
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.48,
+                -0.05,
+                0
+              ]
+            },
+            {
+              "id": "cover_bolt_7",
+              "partId": "engine.timing.cover_bolt",
+              "position": [
+                0.024,
+                0.225,
+                0.058
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.52,
+                -0.05,
+                0
+              ]
+            },
+            {
+              "id": "cover_washer_8",
+              "partId": "engine.timing.cover_washer",
+              "position": [
+                0.022,
+                0.048,
+                0.111
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.48,
+                -0.05,
+                0
+              ]
+            },
+            {
+              "id": "cover_bolt_8",
+              "partId": "engine.timing.cover_bolt",
+              "position": [
+                0.024,
+                0.048,
+                0.111
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.52,
+                -0.05,
+                0
+              ]
+            },
+            {
+              "id": "cover_washer_9",
+              "partId": "engine.timing.cover_washer",
+              "position": [
+                0.022,
+                -0.025,
+                0.072
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.48,
+                -0.05,
+                0
+              ]
+            },
+            {
+              "id": "cover_bolt_9",
+              "partId": "engine.timing.cover_bolt",
+              "position": [
+                0.024,
+                -0.025,
+                0.072
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.52,
+                -0.05,
+                0
+              ]
+            },
+            {
+              "id": "backplate_bolt_1",
+              "partId": "engine.timing.backplate_bolt",
+              "position": [
+                -0.017,
+                0.25,
+                -0.035
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.095,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "backplate_bolt_2",
+              "partId": "engine.timing.backplate_bolt",
+              "position": [
+                -0.017,
+                0.348,
+                0.08
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.095,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "backplate_bolt_3",
+              "partId": "engine.timing.backplate_bolt",
+              "position": [
+                -0.017,
+                0.375,
+                0.045
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.095,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "backplate_bolt_4",
+              "partId": "engine.timing.backplate_bolt",
+              "position": [
+                -0.017,
+                0.233,
+                0.066
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.095,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oil_pump",
+      "title": "Масляный насос 5E-FE",
+      "subtitle": "Роторная камера · редукционный клапан · маслоприёмник",
+      "group": "oilpump",
+      "description": "Визуальная разборная реконструкция корпуса, открытой камеры, ведущего и ведомого роторов, вала, крышки, редукционного клапана, маслоприёмника с отдельной сеткой, датчика и крепежа. Ведущий/ведомый ротор и подкомпоненты регулятора и маслоприёмника представлены как физические части комплектов. Сальник коленвала и приводной шкив повторно использованы. Точные размеры, сопряжения, число и форма лопастей, масляные каналы и расположение датчика условные; модель не моделирует поток масла, не задаёт давление и не заменяет руководство по ремонту.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "direction": [
+        1.7,
+        0.54,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "casting",
+          "title": "Корпус и уплотнения",
+          "instances": [
+            {
+              "id": "housing",
+              "partId": "engine.oilpump.housing",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "engine.shortblock.front_crank_seal",
+              "partId": "engine.shortblock.front_crank_seal",
+              "position": [
+                -0.017,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "shaft-seal",
+              "partId": "engine.oilpump.shaft_seal",
+              "position": [
+                -0.016,
+                0.035,
+                0.08766876813167855
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "pump_dowel_1",
+              "partId": "engine.oilpump.ring_dowel",
+              "position": [
+                -0.041,
+                0.076,
+                -0.023
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "pump_dowel_2",
+              "partId": "engine.oilpump.ring_dowel",
+              "position": [
+                -0.041,
+                0.067,
+                0.11
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "body_bolt_1",
+              "partId": "engine.oilpump.body_bolt",
+              "position": [
+                -0.018,
+                -0.012,
+                -0.042
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "body_bolt_2",
+              "partId": "engine.oilpump.body_bolt",
+              "position": [
+                -0.018,
+                0.076,
+                -0.023
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "body_bolt_3",
+              "partId": "engine.oilpump.body_bolt",
+              "position": [
+                -0.018,
+                0.086,
+                0.008
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "body_bolt_4",
+              "partId": "engine.oilpump.body_bolt",
+              "position": [
+                -0.018,
+                0.061,
+                0.044
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "body_bolt_5",
+              "partId": "engine.oilpump.body_bolt",
+              "position": [
+                -0.018,
+                0.067,
+                0.11
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "body_bolt_6",
+              "partId": "engine.oilpump.body_bolt",
+              "position": [
+                -0.018,
+                0.019,
+                0.122
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "body_bolt_7",
+              "partId": "engine.oilpump.body_bolt",
+              "position": [
+                -0.018,
+                -0.019,
+                0.068
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "body_bolt_8",
+              "partId": "engine.oilpump.body_bolt",
+              "position": [
+                -0.018,
+                -0.035,
+                0.009
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rotors",
+          "title": "Роторная камера, вал и привод",
+          "instances": [
+            {
+              "id": "rotor-inner",
+              "partId": "engine.oilpump.rotor_inner",
+              "position": [
+                -0.04,
+                0.035,
+                0.08766876813167855
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0.005
+              ]
+            },
+            {
+              "id": "rotor-outer",
+              "partId": "engine.oilpump.rotor_outer",
+              "position": [
+                -0.04,
+                0.035,
+                0.08906876813167855
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.23,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-cover",
+              "partId": "engine.oilpump.rear_cover",
+              "position": [
+                -0.046,
+                0.035,
+                0.08906876813167855
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.32,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "cover-oring",
+              "partId": "engine.oilpump.cover_oring",
+              "position": [
+                -0.044,
+                0.035,
+                0.08906876813167855
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.27,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "pump_cover_screw_1",
+              "partId": "engine.oilpump.cover_screw",
+              "position": [
+                -0.049,
+                0.051250000000000004,
+                0.06092294250868429
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.36,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "pump_cover_screw_2",
+              "partId": "engine.oilpump.cover_screw",
+              "position": [
+                -0.049,
+                0.051250000000000004,
+                0.1172145937546728
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.36,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "pump_cover_screw_3",
+              "partId": "engine.oilpump.cover_screw",
+              "position": [
+                -0.049,
+                0.0025000000000000022,
+                0.08906876813167855
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.36,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "shaft",
+              "partId": "engine.oilpump.shaft",
+              "position": [
+                -0.025,
+                0.035,
+                0.08766876813167855
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "engine.timing.oil_pump_pulley",
+              "partId": "engine.timing.oil_pump_pulley",
+              "position": [
+                0,
+                0.035,
+                0.08766876813167855
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.24,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "pulley-nut",
+              "partId": "engine.oilpump.pulley_nut",
+              "position": [
+                0.018,
+                0.035,
+                0.08766876813167855
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.29,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "regulator",
+          "title": "Редукционный клапан",
+          "instances": [
+            {
+              "id": "relief-plunger",
+              "partId": "engine.oilpump.relief_plunger",
+              "position": [
+                -0.032,
+                -0.004,
+                0.115
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.065,
+                0.075
+              ]
+            },
+            {
+              "id": "relief-spring",
+              "partId": "engine.oilpump.relief_spring",
+              "position": [
+                -0.032,
+                -0.029,
+                0.115
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.12,
+                0.075
+              ]
+            },
+            {
+              "id": "relief-seat",
+              "partId": "engine.oilpump.relief_seat",
+              "position": [
+                -0.032,
+                -0.033,
+                0.115
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.18,
+                0.075
+              ]
+            },
+            {
+              "id": "relief-clip",
+              "partId": "engine.oilpump.relief_clip",
+              "position": [
+                -0.032,
+                -0.036,
+                0.115
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.205,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pickup",
+          "title": "Маслоприёмник",
+          "instances": [
+            {
+              "id": "strainer-tube",
+              "partId": "engine.oilpump.strainer_tube",
+              "position": [
+                -0.032,
+                -0.018,
+                0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "strainer-oring",
+              "partId": "engine.oilpump.strainer_oring",
+              "position": [
+                -0.032,
+                -0.015,
+                0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "pickup_bolt_1",
+              "partId": "engine.oilpump.strainer_bolt",
+              "position": [
+                -0.0445,
+                -0.02,
+                0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.035,
+                -0.18,
+                0.02
+              ]
+            },
+            {
+              "id": "pickup_bolt_2",
+              "partId": "engine.oilpump.strainer_bolt",
+              "position": [
+                -0.0195,
+                -0.02,
+                0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.035,
+                -0.18,
+                0.02
+              ]
+            },
+            {
+              "id": "strainer-cup",
+              "partId": "engine.oilpump.strainer_cup",
+              "position": [
+                -0.11,
+                -0.106,
+                0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                -0.16,
+                0
+              ]
+            },
+            {
+              "id": "strainer-screen",
+              "partId": "engine.oilpump.strainer_screen",
+              "position": [
+                -0.11,
+                -0.106,
+                0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                -0.22,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sensor",
+          "title": "Датчик положения коленвала",
+          "instances": [
+            {
+              "id": "crank-sensor",
+              "partId": "engine.oilpump.crank_sensor",
+              "position": [
+                -0.008,
+                0.063,
+                0.014
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.17,
+                0.1,
+                -0.05
+              ]
+            },
+            {
+              "id": "sensor-bolt",
+              "partId": "engine.oilpump.sensor_bolt",
+              "position": [
+                0.01,
+                0.064,
+                0.014
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.19,
+                0.1,
+                -0.05
               ]
             }
           ]

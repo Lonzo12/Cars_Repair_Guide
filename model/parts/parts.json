@@ -3656,6 +3656,687 @@
         "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
       ],
       "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.timing.belt",
+      "nameRu": "Ремень ГРМ",
+      "nameEn": "Timing belt",
+      "asset": "public/parts/raum-5efe/timing-belt.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; JIKIU 128MY26 эквивалент, подтверждены номинальные ширина, длина шага, шаг и число зубьев; трасса условная",
+      "oemReference": "13568-19116",
+      "dimensionsMm": {
+        "nominalWidth": 26,
+        "nominalPitch": 8,
+        "nominalPitchLength": 1024,
+        "toothCount": 128
+      },
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31",
+        "https://www.jikiu.jp/catalogue/113731"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.cam_pulley",
+      "nameRu": "Зубчатый шкив распредвала",
+      "nameEn": "Camshaft timing pulley",
+      "asset": "public/parts/raum-5efe/timing-cam-pulley.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "13523-11020",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.oil_pump_pulley",
+      "nameRu": "Шкив привода масляного насоса",
+      "nameEn": "Oil pump drive pulley",
+      "asset": "public/parts/raum-5efe/timing-oil-pump-pulley.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "13524-11020",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.idler_one",
+      "nameRu": "Натяжной ролик ГРМ №1",
+      "nameEn": "Timing belt tensioner No.1",
+      "asset": "public/parts/raum-5efe/timing-idler-one.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "13505-11040",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.idler_two",
+      "nameRu": "Обводной ролик ГРМ №2",
+      "nameEn": "Timing belt idler No.2",
+      "asset": "public/parts/raum-5efe/timing-idler-two.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "13503-11030",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.cover_upper",
+      "nameRu": "Верхняя крышка ГРМ",
+      "nameEn": "Upper timing belt cover",
+      "asset": "public/parts/raum-5efe/timing-cover-upper.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "11302-11100",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/timing-gear-cover-rear-end-plate-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.cover_lower",
+      "nameRu": "Нижняя крышка ГРМ",
+      "nameEn": "Lower timing belt cover",
+      "asset": "public/parts/raum-5efe/timing-cover-lower.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "11303-11031",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/timing-gear-cover-rear-end-plate-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.cover_back",
+      "nameRu": "Задняя крышка ГРМ",
+      "nameEn": "Rear timing belt cover",
+      "asset": "public/parts/raum-5efe/timing-cover-back.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "11323-10011",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/timing-gear-cover-rear-end-plate-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.cover_gasket_one",
+      "nameRu": "Уплотнение крышки ГРМ №1",
+      "nameEn": "Timing cover gasket No.1",
+      "asset": "public/parts/raum-5efe/timing-cover-gasket-one.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "11328-11061",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/timing-gear-cover-rear-end-plate-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.cover_gasket_two",
+      "nameRu": "Уплотнение крышки ГРМ №2",
+      "nameEn": "Timing cover gasket No.2",
+      "asset": "public/parts/raum-5efe/timing-cover-gasket-two.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "11329-11010",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/timing-gear-cover-rear-end-plate-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.tension_spring",
+      "nameRu": "Пружина натяжителя ГРМ",
+      "nameEn": "Timing tensioner spring",
+      "asset": "public/parts/raum-5efe/timing-tension-spring.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90506-15003",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.tension_bracket",
+      "nameRu": "Кронштейн пружины натяжителя",
+      "nameEn": "Tensioner spring bracket",
+      "asset": "public/parts/raum-5efe/timing-tension-bracket.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "13558-11050",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.tension_arm",
+      "nameRu": "Рычаг крепления натяжного ролика",
+      "nameEn": "Tensioner support arm",
+      "asset": "public/parts/raum-5efe/timing-tension-arm.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физическая часть ролика 13505-11040, отдельный артикул не утверждается",
+      "oemReference": "13505-11040",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.cam_bolt",
+      "nameRu": "Болт шкива распредвала",
+      "nameEn": "Camshaft pulley bolt",
+      "asset": "public/parts/raum-5efe/timing-cam-bolt.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул/вариант крепежа не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.cam_washer",
+      "nameRu": "Шайба болта шкива распредвала",
+      "nameEn": "Camshaft pulley bolt washer",
+      "asset": "public/parts/raum-5efe/timing-cam-washer.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "13579-74010",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.cam_pin",
+      "nameRu": "Установочный штифт шкива распредвала",
+      "nameEn": "Camshaft pulley locating pin",
+      "asset": "public/parts/raum-5efe/timing-cam-pin.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул/вариант крепежа не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.idler_bolt",
+      "nameRu": "Болт крепления ролика ГРМ",
+      "nameEn": "Timing idler bolt",
+      "asset": "public/parts/raum-5efe/timing-idler-bolt.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул/вариант крепежа не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.idler_washer",
+      "nameRu": "Шайба крепления ролика",
+      "nameEn": "Timing idler washer",
+      "asset": "public/parts/raum-5efe/timing-idler-washer.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул/вариант крепежа не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.cover_bolt",
+      "nameRu": "Болт крышки ГРМ",
+      "nameEn": "Timing cover bolt",
+      "asset": "public/parts/raum-5efe/timing-cover-bolt.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул/вариант крепежа не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/timing-gear-cover-rear-end-plate-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.cover_washer",
+      "nameRu": "Шайба болта крышки ГРМ",
+      "nameEn": "Timing cover bolt washer",
+      "asset": "public/parts/raum-5efe/timing-cover-washer.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул/вариант крепежа не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/timing-gear-cover-rear-end-plate-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.backplate_bolt",
+      "nameRu": "Болт задней крышки ГРМ",
+      "nameEn": "Timing backplate bolt",
+      "asset": "public/parts/raum-5efe/timing-backplate-bolt.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул/вариант крепежа не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/timing-gear-cover-rear-end-plate-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.engine_hanger_one",
+      "nameRu": "Проушина подъёма двигателя №1",
+      "nameEn": "Engine lifting hanger No.1",
+      "asset": "public/parts/raum-5efe/timing-engine-hanger-one.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "12281-11031",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/timing-gear-cover-rear-end-plate-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.timing.engine_hanger_two",
+      "nameRu": "Проушина подъёма двигателя №2",
+      "nameEn": "Engine lifting hanger No.2",
+      "asset": "public/parts/raum-5efe/timing-engine-hanger-two.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "12282-11062",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/timing-gear-cover-rear-end-plate-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.housing",
+      "nameRu": "Корпус масляного насоса",
+      "nameEn": "Oil pump housing",
+      "asset": "public/parts/raum-5efe/oilpump-housing.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отливка узла 15100-11110",
+      "oemReference": "15100-11110",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.rear_cover",
+      "nameRu": "Крышка роторной камеры масляного насоса",
+      "nameEn": "Oil pump gerotor chamber cover",
+      "asset": "public/parts/raum-5efe/oilpump-rear-cover.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул/вариант крепежа не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.rotor_inner",
+      "nameRu": "Ведущий ротор масляного насоса",
+      "nameEn": "Inner driven gerotor",
+      "asset": "public/parts/raum-5efe/oilpump-rotor-inner.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физическая часть комплекта 15102-11080, отдельный номер не утверждается",
+      "oemReference": "15102-11080",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.rotor_outer",
+      "nameRu": "Ведомый ротор масляного насоса",
+      "nameEn": "Outer gerotor",
+      "asset": "public/parts/raum-5efe/oilpump-rotor-outer.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физическая часть комплекта 15102-11080, отдельный номер не утверждается",
+      "oemReference": "15102-11080",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.shaft",
+      "nameRu": "Вал привода масляного насоса",
+      "nameEn": "Oil pump drive shaft",
+      "asset": "public/parts/raum-5efe/oilpump-shaft.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул/вариант крепежа не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.cover_oring",
+      "nameRu": "Кольцевое уплотнение роторной камеры",
+      "nameEn": "Oil pump cover O-ring",
+      "asset": "public/parts/raum-5efe/oilpump-cover-oring.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90301-62006",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.shaft_seal",
+      "nameRu": "Уплотнение вала масляного насоса",
+      "nameEn": "Oil pump drive shaft seal",
+      "asset": "public/parts/raum-5efe/oilpump-shaft-seal.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90029-21020",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.ring_dowel",
+      "nameRu": "Установочная втулка масляного насоса",
+      "nameEn": "Oil pump locating dowel",
+      "asset": "public/parts/raum-5efe/oilpump-ring-dowel.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90253-09001",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.relief_plunger",
+      "nameRu": "Плунжер редукционного клапана",
+      "nameEn": "Oil relief valve plunger",
+      "asset": "public/parts/raum-5efe/oilpump-relief-plunger.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физическая часть узла 15310-10010, отдельный номер не утверждается",
+      "oemReference": "15310-10010",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.relief_spring",
+      "nameRu": "Пружина редукционного клапана",
+      "nameEn": "Oil relief valve spring",
+      "asset": "public/parts/raum-5efe/oilpump-relief-spring.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физическая часть узла 15310-10010, отдельный номер не утверждается",
+      "oemReference": "15310-10010",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.relief_seat",
+      "nameRu": "Упорная тарелка редукционного клапана",
+      "nameEn": "Oil relief valve spring seat",
+      "asset": "public/parts/raum-5efe/oilpump-relief-seat.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физическая часть узла 15310-10010, отдельный номер не утверждается",
+      "oemReference": "15310-10010",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.relief_clip",
+      "nameRu": "Стопорное кольцо редукционного клапана",
+      "nameEn": "Oil relief valve circlip",
+      "asset": "public/parts/raum-5efe/oilpump-relief-clip.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физическая часть узла 15310-10010, отдельный номер не утверждается",
+      "oemReference": "15310-10010",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.strainer_tube",
+      "nameRu": "Трубка с фланцем маслоприёмника",
+      "nameEn": "Oil strainer pickup tube and flange",
+      "asset": "public/parts/raum-5efe/oilpump-strainer-tube.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физическая часть маслоприёмника 15104-11180, не отдельная каталожная позиция",
+      "oemReference": "15104-11180",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.strainer_cup",
+      "nameRu": "Корпус сетки маслоприёмника",
+      "nameEn": "Oil strainer pressed cup",
+      "asset": "public/parts/raum-5efe/oilpump-strainer-cup.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физическая часть маслоприёмника 15104-11180, не отдельная каталожная позиция",
+      "oemReference": "15104-11180",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.strainer_screen",
+      "nameRu": "Сетка маслоприёмника",
+      "nameEn": "Oil strainer mesh screen",
+      "asset": "public/parts/raum-5efe/oilpump-strainer-screen.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; физическая часть маслоприёмника 15104-11180, не отдельная каталожная позиция",
+      "oemReference": "15104-11180",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.strainer_oring",
+      "nameRu": "Уплотнительное кольцо маслоприёмника",
+      "nameEn": "Oil strainer O-ring",
+      "asset": "public/parts/raum-5efe/oilpump-strainer-oring.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "96721-24015",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.crank_sensor",
+      "nameRu": "Датчик положения коленвала",
+      "nameEn": "Crankshaft position sensor",
+      "asset": "public/parts/raum-5efe/oilpump-crank-sensor.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90919-05018",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.body_bolt",
+      "nameRu": "Болт корпуса масляного насоса",
+      "nameEn": "Oil pump mounting bolt",
+      "asset": "public/parts/raum-5efe/oilpump-body-bolt.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул/вариант крепежа не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.cover_screw",
+      "nameRu": "Винт крышки роторной камеры",
+      "nameEn": "Oil pump rotor cover screw",
+      "asset": "public/parts/raum-5efe/oilpump-cover-screw.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул/вариант крепежа не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.sensor_bolt",
+      "nameRu": "Болт датчика положения коленвала",
+      "nameEn": "Crank sensor mounting bolt",
+      "asset": "public/parts/raum-5efe/oilpump-sensor-bolt.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул/вариант крепежа не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.strainer_bolt",
+      "nameRu": "Болт фланца маслоприёмника",
+      "nameEn": "Oil strainer flange bolt",
+      "asset": "public/parts/raum-5efe/oilpump-strainer-bolt.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул/вариант крепежа не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
+    },
+    {
+      "id": "engine.oilpump.pulley_nut",
+      "nameRu": "Гайка шкива масляного насоса",
+      "nameEn": "Oil pump pulley nut",
+      "asset": "public/parts/raum-5efe/oilpump-pulley-nut.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90179-09004",
+      "dimensionsMm": null,
+      "origin": "local part datum; assembly positions in metres, glTF Y-up",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50"
+      ],
+      "geometryCertainty": "Documented belt nominal dimensions only; all other geometry, positions, tooth profiles, gear lobe counts, fit, machining, flows, clearances and fasteners illustrative. Not factory CAD or repair/timing specification."
     }
   ],
   "integration": {
