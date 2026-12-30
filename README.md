@@ -108,11 +108,11 @@ Serve the contents of `dist/` at the root of an HTTPS site. Use the production b
 
 ## Самостоятельный 3D-каталог / Standalone 3D part library
 
-Откройте вкладку **Детали** в приложении: 110 отдельных автомобильных моделей (15 учебных контекстов можно включить отдельно). Поиск работает по русскому и английскому названию, артикулу с дефисом или без него, стабильному ID и вариантам. Можно отфильтровать узел, открыть отдельную модель, вращать и приближать её, увидеть подтверждённую каталожную информацию, оговорки и связанные инструкции. Просмотр одной детали загружает только её GLB, без создания полной машины или двигателя. Например, `#part/toyota-raum-exz10-2000-5efe/engine.oil.head_cover` открывает клапанную крышку. Неподтверждённые размеры и артикулы не выдаются за заводские данные.
+Откройте вкладку **Детали** в приложении: 143 отдельных автомобильных моделей (15 учебных контекстов можно включить отдельно). Поиск работает по русскому и английскому названию, артикулу с дефисом или без него, стабильному ID и вариантам. Можно отфильтровать узел, открыть отдельную модель, вращать и приближать её, увидеть подтверждённую каталожную информацию, оговорки и связанные инструкции. Просмотр одной детали загружает только её GLB, без создания полной машины или двигателя. Например, `#part/toyota-raum-exz10-2000-5efe/engine.oil.head_cover` открывает клапанную крышку. Неподтверждённые размеры и артикулы не выдаются за заводские данные.
 
 В каталоге отдельная строка «Офлайн-набор автомобиля» показывает **фактическое наличие моделей в Cache Storage**, а не просто успешную установку PWA. Все модели, используемые в текущих инструкциях, входят в базовый версионированный precache. Новые каталоговые детали, ещё не привязанные к инструкциям, загружаются по выбору и хранятся с SHA-256-версией содержимого; при желании их можно скачать пакетом. Очистка дополнительных файлов не затрагивает исходные инструкции, другие машины или избранное. Не требуется серверная учётная запись.
 
-The **Parts** tab provides the standalone 3D library: 110 vehicle parts, plus 15 teaching contexts. Filter by subsystem and search Russian/English names, OEM references (including digits without hyphens), IDs or variants. Deep links open a single lightweight GLB viewer, including source links, dimensional caveats and related guides. The complete car and the standalone 5E-FE viewer remain separate. Rotate, zoom or reset the view.
+The **Parts** tab provides the standalone 3D library: 143 vehicle parts, plus 15 teaching contexts. Filter by subsystem and search Russian/English names, OEM references (including digits without hyphens), IDs or variants. Deep links open a single lightweight GLB viewer, including source links, dimensional caveats and related guides. The complete car and the standalone 5E-FE viewer remain separate. Rotate, zoom or reset the view.
 
 The offline panel checks actual browser cache availability. Guide-critical models remain in the versioned precache; catalogue-only additions are fetched on demand with their SHA-256 content versions or downloaded as a vehicle pack. Selective clearing only removes optional files for the chosen vehicle, never the guide precache. Additional vehicle manifests can be registered without automatically pre-caching every future model.
 
@@ -140,6 +140,15 @@ Open **Starter 5E-FE** in the catalogue, reference 28100-11150 (12 V, 0.8 kW). T
 
 <img src="docs/starter-assembled-desktop.png" width="520" alt="Starter assembled overview"> <img src="docs/starter-exploded-desktop.png" width="520" alt="Exploded starter assembly with component groups">
 <img src="docs/starter-isolated-desktop.png" width="520" alt="Isolated starter armature"> <img src="docs/starter-exploded-mobile.png" width="220" alt="Starter assembly on mobile">
+
+### Разборный генератор / Exploded alternator assembly
+
+Генератор 27060-11281, 12 В 70 А (референс DENSO 101211-5970) — 33 отдельно просматриваемые модели и 52 именованных экземпляра в сборке. Вентилируемые корпуса и крышка имеют настоящие открытые окна, ротор — чередующиеся когтеобразные полюса, обмотку и контактные кольца, статор — открытый пакет железа и визуальные медные обмотки. Отдельны шкив, подшипники, диодный мост, регулятор, щёткодержатель, изоляторы, крепёж и пружины. Статор и физические подкомпоненты щёткодержателя имеют отдельные учебные модели без неподтверждённого OEM номера. Ранний вариант 2000 года согласно EPC 190359-B; номер заменяемого и заменяющего элемента указан в метаданных, но взаимозаменяемость не проверена. Точные размеры, пазы, витки, электрические контакты и зазоры не воспроизведены как заводские сведения; это не схема подключения и не руководство по ремонту.
+
+The 70 A alternator (Toyota 27060-11281, DENSO 101211-5970 observed on a reference unit) adds 33 separately viewable physical components and 52 assembly instances. True perforations, interleaved claw-pole rotor, copper stator loops, bearing races, rectifier, regulator, pulley, brush holder and hardware. The stator and brush subcomponents are separately modeled physical pieces without a verified individual OEM number. Placement, dimensions, internal construction, groove and slot counts, and electrical topology are illustrative; no claim of production tolerances or interchangeability. The assembly uses the reusable exploded-view interface.
+
+<img src="docs/alternator-assembled-desktop.png" width="520" alt="Alternator assembled overview"> <img src="docs/alternator-exploded-desktop.png" width="520" alt="Alternator exploded 52-instance view">
+<img src="docs/alternator-isolated-desktop.png" width="520" alt="Isolated alternator rotor"> <img src="docs/alternator-exploded-mobile.png" width="220" alt="Alternator assembly on mobile">
 
 План постепенной полной разборной модели: [coverage and assembly roadmap](model/parts/ROADMAP.md).
 

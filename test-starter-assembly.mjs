@@ -64,7 +64,10 @@ try {
     0,
     "catalogue should not download assemblies automatically",
   );
-  await page.locator(".assembly-feature").click();
+  await page
+    .locator(".assembly-feature")
+    .filter({ hasText: "Стартер 5E-FE" })
+    .click();
   await ready();
   assert.equal(
     await page

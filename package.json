@@ -12,7 +12,8 @@
     "test:catalog": "node test-part-catalog.mjs",
     "test:pack": "node test-offline-pack.mjs",
     "test:ignition": "node test-ignition-catalog.mjs && node test-ignition-guide.mjs",
-    "test:starter": "node test-starter-assembly.mjs"
+    "test:starter": "node test-starter-assembly.mjs",
+    "test:alternator": "node test-alternator-assembly.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^6.0.0",
