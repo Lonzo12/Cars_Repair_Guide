@@ -16,3 +16,9 @@
 
 ## English
 First standalone asset batch for the Toyota Raum 2000 / 5E-FE repair guide: a manufacturer-catalogue equivalent spin-on oil filter, magnetic drain plug and separate washer. All meshes are original procedural geometry, with PBR materials and real-world metre units. Fitment, exact factory shape and mounting transforms are unverified; use for visual education only, not as engineering drawings or repair specifications. The app uses separate part scenes; physical mounting transforms remain unverified. See parts.json for dimensions, primary manufacturer references, stable IDs and candidate scene mapping. Open/import GLB files in a glTF viewer or Blender. Source: build_parts.py.
+
+## Партия 2 / Batch 2
+
+Отдельные крышка маслозаливной горловины (12180-55010), прокладка (90430-37140), щуп (15301-11050) и условный локальный участок его направляющей (11452-11041). Номера подтверждены по каталогу EXZ10, но подбор по номеру кузова обязателен. Крышка имеет шесть захватов, полую резьбовую часть, литое обозначение масла; щуп имеет открытое кольцо рукояти и геометрические метки. Размеры второй партии **ориентировочные**, метки некалиброванные, направляющая не отображает всю реальную трассировку. Исходник `build_oil_access.py`, фотографии-референсы и каталоги указаны в `parts.json`.
+
+The second batch contains the filler cap, its separate seal, dipstick and a local hollow teaching section of the dipstick guide. Catalogue part IDs and photographs informed the geometry; exact dimensions, calibration, installed placement and full tube routing are not verified. Run `blender -b --factory-startup --python model/parts/build_oil_access.py` to regenerate these GLBs and JPEG previews. Both batches can be validated with `python model/parts/validate_assets.py` and `blender -b --factory-startup --python model/parts/validate_blender.py`.

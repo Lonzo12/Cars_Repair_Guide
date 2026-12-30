@@ -68,6 +68,69 @@
         "https://masuma.parts/find-car-parts/toyota-raum-15l-5e-fe-exz10-1598/engine-oil-drain-plug-washer-115/"
       ],
       "geometryCertainty": "manufacturer nominal dimensions; surface and edge finish interpreted"
+    },
+    {
+      "id": "engine.oil.filler_cap",
+      "nameRu": "Маслозаливная крышка",
+      "nameEn": "Oil filler cap",
+      "asset": "public/parts/raum-5efe/oil-filler-cap.glb",
+      "variant": "Photo-based six-lobe screw cap",
+      "oemReference": "12180-55010",
+      "dimensionsMm": null,
+      "origin": "Gasket seat; +Y toward top of grip",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705",
+        "https://www.shopraddcruisers.ca/cap-oil-filler-toyota-12180-55010.html",
+        "https://baza.drom.ru/irkutsk/sell_spare_parts/dvigatel-toyota-raum-1900011800-exz10-5e-fe-g18098724146.html"
+      ],
+      "geometryCertainty": "Catalogue part ID and visible six-ear design; all dimensions and thread profile estimated"
+    },
+    {
+      "id": "engine.oil.filler_gasket",
+      "nameRu": "Прокладка маслозаливной крышки",
+      "nameEn": "Oil filler cap gasket",
+      "asset": "public/parts/raum-5efe/oil-filler-gasket.glb",
+      "variant": "Separate flat elastomer seal",
+      "oemReference": "90430-37140",
+      "dimensionsMm": null,
+      "origin": "Lower face; +Y toward upper face",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705",
+        "https://www.rideround.nl/en/product/oil-filler-cap-gasket/",
+        "https://www.shopraddcruisers.ca/cap-oil-filler-toyota-12180-55010.html"
+      ],
+      "geometryCertainty": "Catalogue part ID and ring form; exact diameter and thickness unmeasured"
+    },
+    {
+      "id": "engine.oil.level_gauge",
+      "nameRu": "Масляный щуп",
+      "nameEn": "Oil level gauge",
+      "asset": "public/parts/raum-5efe/oil-level-gauge.glb",
+      "variant": "Yellow loop and steel blade visual model",
+      "oemReference": "15301-11050",
+      "dimensionsMm": null,
+      "origin": "Grip stop; blade extends toward -Y",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705",
+        "https://www.partsnext.com/toyota/15301-11050-gage-sub-assy-oil-level/",
+        "https://baza.drom.ru/irkutsk/sell_spare_parts/dvigatel-toyota-raum-1900011800-exz10-5e-fe-g18098724146.html"
+      ],
+      "geometryCertainty": "Catalogue ID and photographed yellow loop; length, blade and indicator mark locations illustrative, not calibrated"
+    },
+    {
+      "id": "engine.oil.level_guide",
+      "nameRu": "Направляющая щупа",
+      "nameEn": "Oil level gauge guide",
+      "asset": "public/parts/raum-5efe/oil-level-guide.glb",
+      "variant": "Straight local tubular teaching section, not full routed assembly",
+      "oemReference": "11452-11041",
+      "dimensionsMm": null,
+      "origin": "Tube mouth; opening extends toward -Y",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705",
+        "https://www.partsnext.com/toyota/11452-11041-guide-oil-level-gage/"
+      ],
+      "geometryCertainty": "Catalogue ID; local hollow guide shape only, exact routing, length and bracket not verified"
     }
   ],
   "integration": {
@@ -97,6 +160,6 @@
         "intent": "Inspect gasket on filter base"
       }
     ],
-    "missing": "Oil pan, filler cap, dipstick, and exact factory mounting transforms still need verification. First guide uses independent scenes where assets are ready."
+    "missing": "Oil pan and exact factory locations/guide routing remain unverified. Cap and gauge have reference-based visual geometry only; levels and screw travel are illustrative."
   }
 }
