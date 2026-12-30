@@ -108,11 +108,11 @@ Serve the contents of `dist/` at the root of an HTTPS site. Use the production b
 
 ## Самостоятельный 3D-каталог / Standalone 3D part library
 
-Откройте вкладку **Детали** в приложении: 67 отдельных автомобильных моделей (13 учебных контекстов можно включить отдельно). Поиск работает по русскому и английскому названию, артикулу с дефисом или без него, стабильному ID и вариантам. Можно отфильтровать узел, открыть отдельную модель, вращать и приближать её, увидеть подтверждённую каталожную информацию, оговорки и связанные инструкции. Просмотр одной детали загружает только её GLB, без создания полной машины или двигателя. Например, `#part/toyota-raum-exz10-2000-5efe/engine.oil.head_cover` открывает клапанную крышку. Неподтверждённые размеры и артикулы не выдаются за заводские данные.
+Откройте вкладку **Детали** в приложении: 79 отдельных автомобильных моделей (13 учебных контекстов можно включить отдельно). Поиск работает по русскому и английскому названию, артикулу с дефисом или без него, стабильному ID и вариантам. Можно отфильтровать узел, открыть отдельную модель, вращать и приближать её, увидеть подтверждённую каталожную информацию, оговорки и связанные инструкции. Просмотр одной детали загружает только её GLB, без создания полной машины или двигателя. Например, `#part/toyota-raum-exz10-2000-5efe/engine.oil.head_cover` открывает клапанную крышку. Неподтверждённые размеры и артикулы не выдаются за заводские данные.
 
 В каталоге отдельная строка «Офлайн-набор автомобиля» показывает **фактическое наличие моделей в Cache Storage**, а не просто успешную установку PWA. Все модели, используемые в текущих инструкциях, входят в базовый версионированный precache. Новые каталоговые детали, ещё не привязанные к инструкциям, загружаются по выбору и хранятся с SHA-256-версией содержимого; при желании их можно скачать пакетом. Очистка дополнительных файлов не затрагивает исходные инструкции, другие машины или избранное. Не требуется серверная учётная запись.
 
-The **Parts** tab provides the standalone 3D library: 67 vehicle parts, plus 13 optional teaching contexts. Filter by subsystem and search Russian/English names, OEM references (including digits without hyphens), IDs or variants. Deep links open a single lightweight GLB viewer, including source links, dimensional caveats and related guides. The complete car and the standalone 5E-FE viewer remain separate. Rotate, zoom or reset the view.
+The **Parts** tab provides the standalone 3D library: 79 vehicle parts, plus 13 optional teaching contexts. Filter by subsystem and search Russian/English names, OEM references (including digits without hyphens), IDs or variants. Deep links open a single lightweight GLB viewer, including source links, dimensional caveats and related guides. The complete car and the standalone 5E-FE viewer remain separate. Rotate, zoom or reset the view.
 
 The offline panel checks actual browser cache availability. Guide-critical models remain in the versioned precache; catalogue-only additions are fetched on demand with their SHA-256 content versions or downloaded as a vehicle pack. Selective clearing only removes optional files for the chosen vehicle, never the guide precache. Additional vehicle manifests can be registered without automatically pre-caching every future model.
 
@@ -120,6 +120,18 @@ The offline panel checks actual browser cache availability. Guide-critical model
 ![Individual valve cover on mobile](docs/parts-catalog-detail-mobile.png)
 ![Catalogue on desktop](docs/parts-catalog-list-desktop.png)
 ![Individual filter on desktop](docs/parts-catalog-detail-desktop.png)
+
+### Система зажигания / Ignition system
+
+Добавлены 12 самостоятельных моделей: свеча Denso K16TR11 (90919-01192), две отдельные катушки для цилиндров 1–4 и 2–3, четыре высоковольтных провода, фиксатор наконечника, два крепления проводов, кронштейн и болт. Свеча имеет рельеф резьбы, керамические рёбра, два отдельных боковых электрода и уплотнительную шайбу. Модели доступны в группе «Зажигание» без загрузки полного двигателя. Каталожные размеры свечи сверены по Denso; остальные размеры и проводка условны. Связанные инструкции и оставшийся крепёж ещё в работе.
+
+Twelve independently viewable ignition assets with OEM references from EPC 190368B and DENSO application tables. The spark plug has a modeled thread, ceramic ribs, two distinct side electrodes and a sealing gasket. Coil bodies and lead routing are visual estimates, not wiring diagrams or verified fitment. All twelve are catalogue-only, optional downloads; related service scenes and remaining hardware are a subsequent stage.
+
+<img src="docs/ignition-plug-desktop.png" width="480" alt="Independent spark plug model and catalogue dimensions"> <img src="docs/ignition-coil-desktop.png" width="480" alt="Independent two-tower ignition coil model">
+<img src="docs/ignition-lead-desktop.png" width="480" alt="Independently inspectable resistive lead"> <img src="docs/ignition-plug-mobile.png" width="180" alt="Ignition part mobile view">
+
+План постепенной полной разборной модели: [coverage and assembly roadmap](model/parts/ROADMAP.md).
+
 
 ```sh
 # With production preview on :4173:

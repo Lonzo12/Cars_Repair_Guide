@@ -19,6 +19,7 @@ import { serviceParts } from "./service-scenes.js";
 const v = getVehicle(vid);
 const realCount = v.parts.filter((p) => !isContext(p)).length;
 const allCount = v.parts.length;
+const coreCount = v.parts.filter(p => corePartPaths.has(partAssetPath(vid,p.id))).length;
 assert.equal(filterParts(v).length, realCount);
 assert.equal(filterParts(v, { showContexts: true }).length, allCount);
 assert.deepEqual(
@@ -81,13 +82,13 @@ try {
   await page.getByRole("link", { name: "Детали", exact: true }).click();
   assert.equal(await page.locator(".part-card").count(), realCount);
   await page.waitForFunction(
-    (n) =>
+    ([n,total]) =>
       document
         .querySelector("#pack-status")
-        ?.textContent.includes(`Доступно офлайн: ${n} из ${n}`),
-    allCount,
+        ?.textContent.includes(`${n} из ${total}`),
+    [coreCount,allCount],
   );
-  assert(await page.locator("#pack-download").isDisabled());
+  assert.equal(await page.locator("#pack-download").isDisabled(), coreCount===allCount);
   assert(await page.locator("#pack-clear").isDisabled());
   assert.equal(
     modelRequests.length,

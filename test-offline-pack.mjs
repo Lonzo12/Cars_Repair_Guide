@@ -21,6 +21,7 @@ import {
   partHref,
   catalogHref,
 } from "./vehicle-registry.js";
+import { corePartPaths } from "./model-assets.js";
 const source = resolve(".");
 const fixtureId = "engine.oil.test_fixture_optional";
 const path = "parts/raum-5efe/optional-test-fixture.glb";
@@ -42,6 +43,7 @@ try {
   const mf = join(tmp, "model/parts/parts.json");
   const manifest = JSON.parse(readFileSync(mf, "utf8"));
   const n = manifest.parts.length;
+  const core = corePartPaths.size;
   manifest.parts.push({
     ...manifest.parts[0],
     id: fixtureId,
@@ -94,11 +96,11 @@ try {
   await page.evaluate(() => navigator.serviceWorker.ready);
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
   await page.waitForFunction(
-    ([n]) =>
+    ([core,n]) =>
       document
         .querySelector("#pack-status")
-        ?.textContent.includes(n + " из " + (n + 1) + " моделей"),
-    [n],
+        ?.textContent.includes(core + " из " + (n + 1) + " моделей"),
+    [core,n],
   );
   await page.locator("#parts-pack summary").click();
   assert(await page.locator("#pack-download").isEnabled());
@@ -126,11 +128,11 @@ try {
   await page.locator("#parts-pack summary").click();
   await page.locator("#pack-clear").click();
   await page.waitForFunction(
-    ([n]) =>
+    ([core,n]) =>
       document
         .querySelector("#pack-status")
-        ?.textContent.includes(n + " из " + (n + 1) + " моделей"),
-    [n],
+        ?.textContent.includes(core + " из " + (n + 1) + " моделей"),
+    [core,n],
   );
   await page.goto(root + "/" + partHref(vid, fixtureId));
   await page.waitForSelector('.part-model-canvas[data-part-state="error"]');

@@ -135,6 +135,11 @@ function dimensions(part) {
     gasketOuterDiameter: "Наружный диаметр уплотнения",
     outerDiameter: "Наружный диаметр",
     innerDiameter: "Внутренний диаметр",
+    threadDiameter: "Диаметр резьбы",
+    threadReach: "Длина резьбовой части",
+    wrench: "Размер под ключ",
+    electrodeGap: "Номинальный электродный зазор",
+    threadPitch: "Шаг резьбы",
   };
   return (
     '<p class="part-hint">Указаны только размеры из реестра; не допуски для изготовления.</p><dl class="part-dims">' +
