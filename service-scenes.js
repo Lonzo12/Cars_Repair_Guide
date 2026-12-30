@@ -1,5 +1,21 @@
 // Stable part IDs are independent of step numbers and vehicle-specific assets.
 export const serviceParts = {
+  "engine.ignition.spark_plug": {
+    title: "Свеча зажигания",
+    file: "ignition-spark-plug.glb",
+  },
+  "engine.ignition.lead_1": { title: "Провод №1", file: "ignition-lead-1.glb" },
+  "engine.ignition.lead_2": { title: "Провод №2", file: "ignition-lead-2.glb" },
+  "engine.ignition.lead_3": { title: "Провод №3", file: "ignition-lead-3.glb" },
+  "engine.ignition.lead_4": { title: "Провод №4", file: "ignition-lead-4.glb" },
+  "context.ignition.socket": {
+    title: "Свечная головка",
+    file: "ignition-socket-context.glb",
+  },
+  "context.ignition.seat": {
+    title: "Местный разрез колодца",
+    file: "ignition-seat-context.glb",
+  },
   "context.oil.drain_seat": {
     title: "Посадка сливной пробки",
     file: "oil-drain-seat-context.glb",
@@ -1279,7 +1295,171 @@ export const washerScenes = [
   },
 ];
 
+// Separate local ignition scene, using the existing four-well cover and
+// repeated plug instances. The flexible leads are explicitly staged, not
+// a complete vehicle routing diagram or pinout.
+const sparkPlug = "engine.ignition.spark_plug";
+const sparkLeadIds = [1, 2, 3, 4].map((n) => "engine.ignition.lead_" + n);
+const sparkSeat = "context.ignition.seat";
+const sparkSocket = "context.ignition.socket";
+const wellXs = [-0.135, -0.047, 0.041, 0.129];
+const sparkAssembly = {
+  [sparkPlug]: wellXs.map((x) => oilPose(x, -0.04, 0)),
+};
+const wireTransforms = Object.fromEntries(
+  sparkLeadIds.map((id, n) => [
+    id,
+    oilPose(wellXs[n], 0.052, 0, 0, -Math.PI / 2, 0),
+  ]),
+);
+const sparkInfo =
+  "Учебный разрез, не заводские посадки и не схема подключения. Сверяйте по номеру кузова и руководству.";
+export const ignitionScenes = [
+  {
+    mode: 5,
+    ids: [headCover, sparkPlug, ...sparkLeadIds],
+    instances: sparkAssembly,
+    transforms: wireTransforms,
+    title: "Четыре свечи и наконечника",
+    direction: [0.8, 1.35, 1.8],
+    fitScale: 1.18,
+    info:
+      "Четыре экземпляра K16TR11; провода расположены условно, не по заводской трассе. Промаркируйте их и работайте по одному цилиндру. " +
+      sparkInfo,
+  },
+  {
+    mode: 5,
+    ids: [sparkSeat, sparkPlug, sparkLeadIds[0]],
+    transforms: { [sparkLeadIds[0]]: oilPose(0, 0.096, 0, 0, -Math.PI / 2, 0) },
+    title: "Снятие наконечника",
+    direction: [1.5, 0.65, 1.5],
+    fitScale: 1.22,
+    info:
+      "Удерживайте корпус наконечника и снимите его с колодца, затем очистите область. " +
+      sparkInfo,
+    motion: {
+      title: "Снять наконечник",
+      labelStart: "Установлен",
+      labelEnd: "Отведён",
+      items: {
+        [sparkLeadIds[0]]: {
+          segments: [
+            { offset: [0, 0.04, 0], to: 0.58 },
+            { offset: [0.055, 0.006, 0], from: 0.58 },
+          ],
+        },
+      },
+    },
+  },
+  {
+    mode: 5,
+    ids: [sparkSeat, sparkPlug, sparkSocket],
+    transforms: { [sparkSocket]: oilPose(0, 0.003, 0) },
+    title: "Выворачивание свечи",
+    direction: [1.5, 0.46, 1.65],
+    fitScale: 1.5,
+    info:
+      "Головка движется по оси и вращается вместе со свечой после ослабления. Движение пояснительное, не шаг резьбы или момент затяжки. " +
+      sparkInfo,
+    motion: {
+      title: "Вывернуть и поднять",
+      labelStart: "Свеча установлена",
+      labelEnd: "Свеча снята",
+      items: {
+        [sparkPlug]: {
+          segments: [
+            { offset: [0, 0.025, 0], rotation: [0, Math.PI * 2, 0], to: 0.58 },
+            { offset: [0, 0.075, 0], from: 0.58 },
+          ],
+        },
+        [sparkSocket]: {
+          segments: [
+            { offset: [0, 0.025, 0], rotation: [0, Math.PI * 2, 0], to: 0.58 },
+            { offset: [0, 0.075, 0], from: 0.58 },
+          ],
+        },
+      },
+    },
+  },
+  {
+    mode: 5,
+    ids: [sparkPlug],
+    title: "Конструкция свечи K16TR11",
+    direction: [1.2, 0.1, 1.5],
+    fitScale: 1.65,
+    info: "DENSO K16TR11 (90919-01192): два боковых электрода, керамический изолятор, металлическая резьба и шайба. Сверьте фактическую модель и состояние новой свечи. Это не шаблон регулировки зазора.",
+  },
+  {
+    mode: 5,
+    ids: [sparkSeat, sparkPlug, sparkSocket],
+    transforms: {
+      [sparkPlug]: oilPose(0, 0.1, 0),
+      [sparkSocket]: oilPose(0, 0.103, 0),
+    },
+    title: "Установка новой свечи",
+    direction: [1.5, 0.45, 1.65],
+    fitScale: 1.5,
+    info:
+      "Опустите по оси и наживляйте рукой, затем затяните по руководству. Анимация не рассчитывает момент затяжки. " +
+      sparkInfo,
+    motion: {
+      title: "Опустить и наживить",
+      labelStart: "Новая свеча",
+      labelEnd: "Установлена",
+      items: {
+        [sparkPlug]: {
+          segments: [
+            { offset: [0, -0.075, 0], to: 0.58 },
+            {
+              offset: [0, -0.025, 0],
+              rotation: [0, -Math.PI * 2, 0],
+              from: 0.58,
+            },
+          ],
+        },
+        [sparkSocket]: {
+          segments: [
+            { offset: [0, -0.075, 0], to: 0.58 },
+            {
+              offset: [0, -0.025, 0],
+              rotation: [0, -Math.PI * 2, 0],
+              from: 0.58,
+            },
+          ],
+        },
+      },
+    },
+  },
+  {
+    mode: 5,
+    ids: [sparkSeat, sparkPlug, sparkLeadIds[0]],
+    transforms: {
+      [sparkLeadIds[0]]: oilPose(0.055, 0.142, 0, 0, -Math.PI / 2, 0),
+    },
+    title: "Установка наконечника",
+    direction: [1.5, 0.65, 1.5],
+    fitScale: 1.25,
+    info:
+      "Верните соответствующий промаркированный наконечник; повторите по одному цилиндру. " +
+      sparkInfo,
+    motion: {
+      title: "Вернуть наконечник",
+      labelStart: "Отведён",
+      labelEnd: "Установлен",
+      items: {
+        [sparkLeadIds[0]]: {
+          segments: [
+            { offset: [-0.055, -0.006, 0], to: 0.4 },
+            { offset: [0, -0.04, 0], from: 0.4 },
+          ],
+        },
+      },
+    },
+  },
+];
+
 const scenesByGuide = {
+  ignition: ignitionScenes,
   washer: washerScenes,
   lamp: lampScenes,
   oil: oilScenes,

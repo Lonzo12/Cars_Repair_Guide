@@ -37,6 +37,9 @@ const parts = {
     "M2 11h5l9 6 10-6h3L18 24H9L2 15zM12 14V9m-4 0h8M28 18q-4 6 0 6t0-6z",
   ),
   filter: icon(Wind),
+  ignition: line(
+    "M13 3h6v9l3 3-3 3v7h-6v-7l-3-3 3-3zM13 7h6M13 10h6M13 21h6M13 25v4m6-4v4",
+  ),
   battery: icon(CarBattery),
   lamp: line("M17 6Q37 16 17 26Q12 16 17 6ZM3 11l9-2M2 17l9-2M3 23l9-2"),
   washer: line(

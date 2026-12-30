@@ -10,7 +10,8 @@
     "model": "node model/build.mjs",
     "test:parts": "node test-service-scenes.mjs",
     "test:catalog": "node test-part-catalog.mjs",
-    "test:pack": "node test-offline-pack.mjs"
+    "test:pack": "node test-offline-pack.mjs",
+    "test:ignition": "node test-ignition-catalog.mjs && node test-ignition-guide.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^6.0.0",

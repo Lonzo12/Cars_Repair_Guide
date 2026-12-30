@@ -297,6 +297,12 @@ export function viewer(host, id) {
   const tabs = host.parentNode.querySelector(".modes");
   function reset() {
     renderer.shadowMap.needsUpdate = true;
+    // New catalogue-only guides need no fake placeholder in the legacy car.
+    // The Detail tab opens their stage; when the guide is complete, use
+    // the engine overview rather than reading a missing legacy object.
+    if (mode === 4 && !parts[id]) {
+      mode = stepSpec?.mode === 5 ? 5 : 3;
+    }
     const visual = mode === 5;
     stage.visible = visual;
     host.parentElement.classList.toggle("service-stage", visual);
@@ -354,7 +360,7 @@ export function viewer(host, id) {
       p.visible = detail ? key === id : engine || exterior || cutaway;
       if (cutaway && exterior && key !== id) p.visible = false;
     }
-    parts[id].traverse((o) => {
+    parts[id]?.traverse((o) => {
       if (o.material) o.material.emissive.set(cutaway ? 0xa43400 : 0);
     });
     const target = detail
@@ -405,6 +411,7 @@ export function viewer(host, id) {
     b.onclick = () => {
       mode = i;
       reset();
+      if (mode === 5 && stepSpec) populateStage(stepSpec, single);
     };
     tabs.append(b);
   });

@@ -8,6 +8,7 @@ import {
   wiperScenes,
   lampScenes,
   washerScenes,
+  ignitionScenes,
   getStepScene,
 } from "./service-scenes.js";
 import { guides } from "./guides.js";
@@ -30,6 +31,7 @@ for (const spec of [
   ...wiperScenes,
   ...lampScenes,
   ...washerScenes,
+  ...ignitionScenes,
 ])
   for (const id of spec.ids || []) {
     assert(serviceParts[id]);
@@ -39,6 +41,14 @@ assert.equal(getStepScene("unimplemented", 0), null);
 assert.equal(
   washerScenes.length,
   guides.find((g) => g[0] === "washer")[6].length,
+);
+assert.equal(
+  ignitionScenes.length,
+  guides.find((g) => g[0] === "ignition")[6].length,
+);
+assert.equal(
+  ignitionScenes[0].instances["engine.ignition.spark_plug"].length,
+  4,
 );
 const washerNozzle = "body.washer.nozzle";
 const repairHose = "body.washer.repair_hose";

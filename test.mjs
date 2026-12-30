@@ -146,7 +146,7 @@ try {
   }
   assert.deepEqual(errors, []);
   console.log(
-    "6 guides, offline reload, saved state, rotation, mobile and desktop widths OK",
+    `${guides.length} guides, offline reload, saved state, rotation, mobile and desktop widths OK`,
   );
 } finally {
   await browser.close();
