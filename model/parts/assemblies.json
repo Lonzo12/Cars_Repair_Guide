@@ -97861,6 +97861,2649 @@
         "clip-4",
         "bolt-4"
       ]
+    },
+    {
+      "id": "brake_pedal",
+      "title": "Педаль тормоза Toyota Raum EXZ10",
+      "subtitle": "Кронштейн · рычаг · втулки · ось · возвратная пружина · датчики",
+      "group": "controls",
+      "description": "Оригинальная учебная реконструкция педальных узлов праворульной Toyota Raum EXZ10 2000 2WD АКПП по EPC и иллюстрациям руководства. Размеры, положение кузовных креплений, профили, положения пружин и резьб, зазоры оценочные; внутренние механизмы не измерены. Не заводская CAD, не спецификация ремонта и не расчёт прочности или работоспособности. Вилка усилителя уже создана в тормозной системе; в общей машине повторно не дублируется.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/brake-pedal-bracket-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/d8c/d8c4491ce696c1947bb29f7d22fc4781.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/switch-relay-computer-05-1997-instrument-panel-cowl-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/abs-vsc-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=119",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=132"
+      ],
+      "direction": [
+        1.4,
+        0.8,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "support",
+          "title": "Опора педали, болты и гайка",
+          "instances": [
+            {
+              "id": "support",
+              "partId": "engine.controls.pedal_brake_support",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.075,
+                0.03
+              ]
+            },
+            {
+              "id": "support-bolt-1",
+              "partId": "engine.controls.pedal_support_bolt",
+              "position": [
+                -0.027,
+                0.027,
+                0.013
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.054,
+                0.108,
+                0.035
+              ]
+            },
+            {
+              "id": "support-bolt-2",
+              "partId": "engine.controls.pedal_support_bolt",
+              "position": [
+                0.027,
+                0.027,
+                0.013
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.054,
+                0.108,
+                0.035
+              ]
+            },
+            {
+              "id": "support-nut",
+              "partId": "engine.controls.pedal_support_nut",
+              "position": [
+                0.027,
+                0.018,
+                0.013
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                0.125,
+                0.035
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pedal",
+          "title": "Рычаг, резиновая накладка и упоры",
+          "instances": [
+            {
+              "id": "arm",
+              "partId": "engine.controls.pedal_brake_arm",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                -0.015,
+                0.0
+              ]
+            },
+            {
+              "id": "pad",
+              "partId": "engine.controls.pedal_brake_pad",
+              "position": [
+                0.0,
+                -0.2723,
+                -0.1139
+              ],
+              "rotation": [
+                -0.55,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                -0.055,
+                -0.03
+              ]
+            },
+            {
+              "id": "cushion-1",
+              "partId": "engine.controls.pedal_stop_cushion_one",
+              "position": [
+                0.0,
+                -0.044,
+                -0.015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.04,
+                0.052
+              ]
+            },
+            {
+              "id": "cushion-2",
+              "partId": "engine.controls.pedal_stop_cushion_two",
+              "position": [
+                0.0,
+                -0.125,
+                0.008
+              ],
+              "rotation": [
+                0,
+                3.141592654,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.04,
+                0.052
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pivot",
+          "title": "Ось, втулки, распорка, шайба и гайка",
+          "instances": [
+            {
+              "id": "bush-1",
+              "partId": "engine.controls.pedal_brake_pivot_bush",
+              "position": [
+                -0.0085,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0765,
+                0.025,
+                0.0
+              ]
+            },
+            {
+              "id": "bush-2",
+              "partId": "engine.controls.pedal_brake_pivot_bush",
+              "position": [
+                0.0085,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                3.141592654,
+                0
+              ],
+              "explode": [
+                0.0765,
+                0.025,
+                0.0
+              ]
+            },
+            {
+              "id": "collar",
+              "partId": "engine.controls.pedal_brake_pivot_collar",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.135,
+                0.0
+              ]
+            },
+            {
+              "id": "pivot-bolt",
+              "partId": "engine.controls.pedal_brake_pivot_bolt",
+              "position": [
+                0.023,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                0.165,
+                0.02,
+                0.0
+              ]
+            },
+            {
+              "id": "washer",
+              "partId": "engine.controls.pedal_brake_pivot_washer",
+              "position": [
+                0.022,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                0.112,
+                0.01,
+                0.0
+              ]
+            },
+            {
+              "id": "nut",
+              "partId": "engine.controls.pedal_brake_pivot_nut",
+              "position": [
+                -0.0248,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                -0.155,
+                0.015,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "clevis",
+          "title": "Шток усилителя, палец вилки, шплинт и возвратная пружина",
+          "instances": [
+            {
+              "id": "clevis-context",
+              "partId": "engine.brakes.hydraulic_booster_clevis",
+              "position": [
+                0.0,
+                -0.09,
+                0.009
+              ],
+              "rotation": [
+                0,
+                -1.570796327,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "clevis-pin",
+              "partId": "engine.controls.pedal_clevis_pin",
+              "position": [
+                0.0,
+                -0.09,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                -0.04,
+                0.03
+              ]
+            },
+            {
+              "id": "clevis-clip",
+              "partId": "engine.controls.pedal_clevis_clip",
+              "position": [
+                -0.013,
+                -0.09,
+                0.0
+              ],
+              "rotation": [
+                1.570796327,
+                3.141592654,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "return-spring",
+              "partId": "engine.controls.pedal_brake_return_spring",
+              "position": [
+                0.007,
+                -0.0075,
+                0.0235
+              ],
+              "rotation": [
+                0,
+                -1.570796327,
+                0.845930183
+              ],
+              "explode": [
+                0.065,
+                0.06,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "switches",
+          "title": "Выключатель стоп-сигнала, датчик перемещения и крепёж",
+          "instances": [
+            {
+              "id": "stop-switch",
+              "partId": "engine.controls.pedal_stop_switch",
+              "position": [
+                0.0,
+                -0.044,
+                -0.045
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.125,
+                0.0,
+                0.04
+              ]
+            },
+            {
+              "id": "switch-nut",
+              "partId": "engine.controls.pedal_stop_switch_nut",
+              "position": [
+                0.0,
+                -0.044,
+                -0.0385
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0.01,
+                0.035
+              ]
+            },
+            {
+              "id": "stroke-sensor",
+              "partId": "engine.controls.pedal_stroke_sensor",
+              "position": [
+                0.034,
+                -0.024,
+                -0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0.09,
+                0.01
+              ]
+            },
+            {
+              "id": "stroke-arm",
+              "partId": "engine.controls.pedal_stroke_sensor_arm",
+              "position": [
+                0.0205,
+                -0.024,
+                -0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.08,
+                0.04
+              ]
+            },
+            {
+              "id": "stroke-screw-1",
+              "partId": "engine.controls.pedal_stroke_sensor_bolt",
+              "position": [
+                0.036,
+                -0.04,
+                -0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                0.155,
+                -0.12,
+                0.035
+              ]
+            },
+            {
+              "id": "stroke-screw-2",
+              "partId": "engine.controls.pedal_stroke_sensor_bolt",
+              "position": [
+                0.036,
+                -0.008,
+                -0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                0.155,
+                -0.024,
+                0.035
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "support",
+        "support-bolt-1",
+        "support-bolt-2",
+        "support-nut",
+        "arm",
+        "pad",
+        "cushion-1",
+        "cushion-2",
+        "pivot-bolt",
+        "washer",
+        "nut",
+        "clevis-context",
+        "clevis-pin",
+        "clevis-clip",
+        "return-spring",
+        "stop-switch",
+        "switch-nut",
+        "stroke-sensor",
+        "stroke-arm",
+        "stroke-screw-1",
+        "stroke-screw-2"
+      ]
+    },
+    {
+      "id": "parking_brake_pedal",
+      "title": "Ножная педаль стояночного тормоза Toyota Raum",
+      "subtitle": "Кронштейн · педаль · храповой сектор · пружины · контрольный выключатель",
+      "group": "controls",
+      "description": "Оригинальная учебная реконструкция педальных узлов праворульной Toyota Raum EXZ10 2000 2WD АКПП по EPC и иллюстрациям руководства. Размеры, положение кузовных креплений, профили, положения пружин и резьб, зазоры оценочные; внутренние механизмы не измерены. Не заводская CAD, не спецификация ремонта и не расчёт прочности или работоспособности. Форма храпового сектора и собачки — общая иллюстрация фиксатора, не подтверждённая заводская деталировка. Тросы добавляются отдельно.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/brake-pedal-bracket-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/d8c/d8c4491ce696c1947bb29f7d22fc4781.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/switch-relay-computer-05-1997-instrument-panel-cowl-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/abs-vsc-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=119",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=132"
+      ],
+      "direction": [
+        1.4,
+        0.8,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "parking-support",
+          "title": "Кронштейн ножной стояночной педали и крепление",
+          "instances": [
+            {
+              "id": "bracket",
+              "partId": "engine.controls.pedal_parking_bracket",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.055,
+                0.025
+              ]
+            },
+            {
+              "id": "mount-nut-1",
+              "partId": "engine.brakes.hydraulic_booster_firewall_nut",
+              "position": [
+                -0.026,
+                -0.038,
+                0.0364
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.052,
+                0.06,
+                0.065
+              ]
+            },
+            {
+              "id": "mount-nut-2",
+              "partId": "engine.brakes.hydraulic_booster_firewall_nut",
+              "position": [
+                0.026,
+                -0.038,
+                0.0364
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.052,
+                0.06,
+                0.065
+              ]
+            },
+            {
+              "id": "mount-nut-3",
+              "partId": "engine.brakes.hydraulic_booster_firewall_nut",
+              "position": [
+                0.0,
+                0.035,
+                0.0364
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.06,
+                0.065
+              ]
+            },
+            {
+              "id": "upper-bolt-1",
+              "partId": "engine.controls.pedal_parking_mount_bolt",
+              "position": [
+                -0.024,
+                0.046,
+                0.025
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.072,
+                0.115,
+                0.03
+              ]
+            },
+            {
+              "id": "upper-bolt-2",
+              "partId": "engine.controls.pedal_parking_mount_bolt",
+              "position": [
+                0.024,
+                0.046,
+                0.025
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.072,
+                0.115,
+                0.03
+              ]
+            }
+          ]
+        },
+        {
+          "id": "parking-lever",
+          "title": "Рычаг, накладка и ось",
+          "instances": [
+            {
+              "id": "arm",
+              "partId": "engine.controls.pedal_parking_arm",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.01,
+                -0.015
+              ]
+            },
+            {
+              "id": "pad",
+              "partId": "engine.controls.pedal_parking_pad",
+              "position": [
+                0.0,
+                -0.2401,
+                -0.0765
+              ],
+              "rotation": [
+                -0.48,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                -0.042,
+                -0.02
+              ]
+            },
+            {
+              "id": "bush-1",
+              "partId": "engine.controls.pedal_parking_pivot_bush",
+              "position": [
+                -0.007,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.077,
+                0.04,
+                0.0
+              ]
+            },
+            {
+              "id": "bush-2",
+              "partId": "engine.controls.pedal_parking_pivot_bush",
+              "position": [
+                0.007,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                3.141592654,
+                0
+              ],
+              "explode": [
+                0.077,
+                0.04,
+                0.0
+              ]
+            },
+            {
+              "id": "pivot-bolt",
+              "partId": "engine.controls.pedal_parking_pivot_bolt",
+              "position": [
+                0.021,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                0.135,
+                0.025,
+                0.0
+              ]
+            },
+            {
+              "id": "pivot-nut",
+              "partId": "engine.controls.pedal_brake_pivot_nut",
+              "position": [
+                -0.0228,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                -0.13,
+                0.02,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "parking-ratchet",
+          "title": "Фиксатор и пружины (условный принцип работы)",
+          "instances": [
+            {
+              "id": "ratchet",
+              "partId": "engine.controls.pedal_parking_ratchet",
+              "position": [
+                0.01,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.055,
+                0.0
+              ]
+            },
+            {
+              "id": "pawl",
+              "partId": "engine.controls.pedal_parking_pawl",
+              "position": [
+                0.009,
+                0.02,
+                0.021
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.065,
+                0.03
+              ]
+            },
+            {
+              "id": "pawl-pin",
+              "partId": "engine.controls.pedal_parking_pawl_pin",
+              "position": [
+                0.0,
+                0.02,
+                0.023
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.125,
+                0.07,
+                0.025
+              ]
+            },
+            {
+              "id": "pawl-spring",
+              "partId": "engine.controls.pedal_parking_pawl_spring",
+              "position": [
+                0.024,
+                0.024,
+                0.005
+              ],
+              "rotation": [
+                0,
+                -1.570796327,
+                0.165148677
+              ],
+              "explode": [
+                0.095,
+                0.125,
+                0.055
+              ]
+            },
+            {
+              "id": "return-spring",
+              "partId": "engine.controls.pedal_parking_return_spring",
+              "position": [
+                -0.027,
+                -0.0025,
+                0.011
+              ],
+              "rotation": [
+                0,
+                -1.570796327,
+                0.952652101
+              ],
+              "explode": [
+                -0.05,
+                0.1,
+                0.065
+              ]
+            },
+            {
+              "id": "damper",
+              "partId": "engine.controls.pedal_parking_spring_damper",
+              "position": [
+                -0.027,
+                -0.0025,
+                0.011
+              ],
+              "rotation": [
+                0,
+                -1.570796327,
+                0.952652101
+              ],
+              "explode": [
+                -0.07,
+                0.125,
+                0.085
+              ]
+            },
+            {
+              "id": "stop",
+              "partId": "engine.controls.pedal_parking_stop",
+              "position": [
+                0.0,
+                -0.039,
+                0.036
+              ],
+              "rotation": [
+                0,
+                3.141592654,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.01,
+                0.08
+              ]
+            },
+            {
+              "id": "switch",
+              "partId": "engine.controls.pedal_parking_switch",
+              "position": [
+                0.029,
+                -0.019,
+                0.025
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.015,
+                0.075
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "bracket",
+        "mount-nut-1",
+        "mount-nut-2",
+        "mount-nut-3",
+        "upper-bolt-1",
+        "upper-bolt-2",
+        "arm",
+        "pad",
+        "pivot-bolt",
+        "pivot-nut",
+        "ratchet",
+        "pawl",
+        "pawl-pin",
+        "pawl-spring",
+        "return-spring",
+        "damper",
+        "stop",
+        "switch"
+      ]
+    },
+    {
+      "id": "accelerator_pedal",
+      "title": "Педаль акселератора Toyota Raum EXZ10",
+      "subtitle": "Рычаг и накладка · опора · ось · пружина · кольцо",
+      "group": "controls",
+      "description": "Оригинальная учебная реконструкция педальных узлов праворульной Toyota Raum EXZ10 2000 2WD АКПП по EPC и иллюстрациям руководства. Размеры, положение кузовных креплений, профили, положения пружин и резьб, зазоры оценочные; внутренние механизмы не измерены. Не заводская CAD, не спецификация ремонта и не расчёт прочности или работоспособности. Трос акселератора к дросселю добавляется отдельно.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/brake-pedal-bracket-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/d8c/d8c4491ce696c1947bb29f7d22fc4781.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/switch-relay-computer-05-1997-instrument-panel-cowl-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/abs-vsc-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=119",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=132"
+      ],
+      "direction": [
+        1.4,
+        0.8,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "accelerator",
+          "title": "Педальный рычаг акселератора и крепление",
+          "instances": [
+            {
+              "id": "rod",
+              "partId": "engine.controls.pedal_accelerator_rod",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                -0.025,
+                -0.02
+              ]
+            },
+            {
+              "id": "support",
+              "partId": "engine.controls.pedal_accelerator_support",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.055,
+                0.02
+              ]
+            },
+            {
+              "id": "pivot-pin",
+              "partId": "engine.controls.pedal_accelerator_pivot_pin",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.092,
+                0.028,
+                0.0
+              ]
+            },
+            {
+              "id": "return",
+              "partId": "engine.controls.pedal_accelerator_return_spring",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.06,
+                0.015
+              ]
+            },
+            {
+              "id": "clip",
+              "partId": "engine.controls.pedal_accelerator_clip",
+              "position": [
+                -0.017,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.094,
+                0.04,
+                0.0
+              ]
+            },
+            {
+              "id": "support-bolt-1",
+              "partId": "engine.controls.pedal_accelerator_mount_bolt",
+              "position": [
+                0.0,
+                -0.016,
+                0.023
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                -0.032,
+                0.06
+              ]
+            },
+            {
+              "id": "support-bolt-2",
+              "partId": "engine.controls.pedal_accelerator_mount_bolt",
+              "position": [
+                0.0,
+                0.016,
+                0.023
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                0.032,
+                0.06
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rod",
+        "support",
+        "pivot-pin",
+        "return",
+        "clip",
+        "support-bolt-1",
+        "support-bolt-2"
+      ]
+    },
+    {
+      "id": "pedal_controls",
+      "title": "Педали Toyota Raum EXZ10 — правый руль",
+      "subtitle": "Рабочий тормоз · ножной стояночный тормоз · акселератор · датчики",
+      "group": "controls",
+      "description": "Оригинальная учебная реконструкция педальных узлов праворульной Toyota Raum EXZ10 2000 2WD АКПП по EPC и иллюстрациям руководства. Размеры, положение кузовных креплений, профили, положения пружин и резьб, зазоры оценочные; внутренние механизмы не измерены. Не заводская CAD, не спецификация ремонта и не расчёт прочности или работоспособности. Педаль рабочего тормоза совмещена с ранее созданной вилкой штока вакуумного усилителя. Кузовная панель, тросы и окончательные крепления добавляются отдельно.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/brake-pedal-bracket-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/d8c/d8c4491ce696c1947bb29f7d22fc4781.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/e70/e70917df01f446adfb678e7b0084cfe9.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b05/b057c5757c5ecdd679002aa0fe025c68.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/switch-relay-computer-05-1997-instrument-panel-cowl-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/abs-vsc-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=119",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=125",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=132"
+      ],
+      "direction": [
+        1.25,
+        0.65,
+        1.45
+      ],
+      "groups": [
+        {
+          "id": "brake__support",
+          "title": "Опора педали, болты и гайка",
+          "instances": [
+            {
+              "id": "brake/support",
+              "partId": "engine.controls.pedal_brake_support",
+              "position": [
+                0.43,
+                0.47,
+                -0.682
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.075,
+                0.03
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "support",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "brake/support-bolt-1",
+              "partId": "engine.controls.pedal_support_bolt",
+              "position": [
+                0.403,
+                0.497,
+                -0.669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.054,
+                0.108,
+                0.035
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "support-bolt-1",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "brake/support-bolt-2",
+              "partId": "engine.controls.pedal_support_bolt",
+              "position": [
+                0.457,
+                0.497,
+                -0.669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.054,
+                0.108,
+                0.035
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "support-bolt-2",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "brake/support-nut",
+              "partId": "engine.controls.pedal_support_nut",
+              "position": [
+                0.457,
+                0.488,
+                -0.669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                0.125,
+                0.035
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "support-nut",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            }
+          ]
+        },
+        {
+          "id": "brake__pedal",
+          "title": "Рычаг, резиновая накладка и упоры",
+          "instances": [
+            {
+              "id": "brake/arm",
+              "partId": "engine.controls.pedal_brake_arm",
+              "position": [
+                0.43,
+                0.47,
+                -0.682
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                -0.015,
+                0.0
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "arm",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "brake/pad",
+              "partId": "engine.controls.pedal_brake_pad",
+              "position": [
+                0.43,
+                0.1977,
+                -0.7959
+              ],
+              "rotation": [
+                -0.55,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                -0.055,
+                -0.03
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "pad",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "brake/cushion-1",
+              "partId": "engine.controls.pedal_stop_cushion_one",
+              "position": [
+                0.43,
+                0.426,
+                -0.697
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.04,
+                0.052
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "cushion-1",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "brake/cushion-2",
+              "partId": "engine.controls.pedal_stop_cushion_two",
+              "position": [
+                0.43,
+                0.345,
+                -0.674
+              ],
+              "rotation": [
+                0,
+                3.141592654,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.04,
+                0.052
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "cushion-2",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            }
+          ]
+        },
+        {
+          "id": "brake__pivot",
+          "title": "Ось, втулки, распорка, шайба и гайка",
+          "instances": [
+            {
+              "id": "brake/bush-1",
+              "partId": "engine.controls.pedal_brake_pivot_bush",
+              "position": [
+                0.4215,
+                0.47,
+                -0.682
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0765,
+                0.025,
+                0.0
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "bush-1",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "brake/bush-2",
+              "partId": "engine.controls.pedal_brake_pivot_bush",
+              "position": [
+                0.4385,
+                0.47,
+                -0.682
+              ],
+              "rotation": [
+                0,
+                3.141592654,
+                0
+              ],
+              "explode": [
+                0.0765,
+                0.025,
+                0.0
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "bush-2",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "brake/collar",
+              "partId": "engine.controls.pedal_brake_pivot_collar",
+              "position": [
+                0.43,
+                0.47,
+                -0.682
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.135,
+                0.0
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "collar",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "brake/pivot-bolt",
+              "partId": "engine.controls.pedal_brake_pivot_bolt",
+              "position": [
+                0.453,
+                0.47,
+                -0.682
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                0.165,
+                0.02,
+                0.0
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "pivot-bolt",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "brake/washer",
+              "partId": "engine.controls.pedal_brake_pivot_washer",
+              "position": [
+                0.452,
+                0.47,
+                -0.682
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                0.112,
+                0.01,
+                0.0
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "washer",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "brake/nut",
+              "partId": "engine.controls.pedal_brake_pivot_nut",
+              "position": [
+                0.4052,
+                0.47,
+                -0.682
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                -0.155,
+                0.015,
+                0.0
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "nut",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            }
+          ]
+        },
+        {
+          "id": "brake__clevis",
+          "title": "Шток усилителя, палец вилки, шплинт и возвратная пружина",
+          "instances": [
+            {
+              "id": "brake/clevis-context",
+              "partId": "engine.brakes.hydraulic_booster_clevis",
+              "position": [
+                0.43,
+                0.38,
+                -0.673
+              ],
+              "rotation": [
+                0,
+                -1.570796327,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.02,
+                0.075
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "clevis-context",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "brake/clevis-pin",
+              "partId": "engine.controls.pedal_clevis_pin",
+              "position": [
+                0.43,
+                0.38,
+                -0.682
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                -0.04,
+                0.03
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "clevis-pin",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "brake/clevis-clip",
+              "partId": "engine.controls.pedal_clevis_clip",
+              "position": [
+                0.417,
+                0.38,
+                -0.682
+              ],
+              "rotation": [
+                1.570796327,
+                3.141592654,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.04,
+                0.035
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "clevis-clip",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "brake/return-spring",
+              "partId": "engine.controls.pedal_brake_return_spring",
+              "position": [
+                0.437,
+                0.4625,
+                -0.6585
+              ],
+              "rotation": [
+                0,
+                -1.570796327,
+                0.845930183
+              ],
+              "explode": [
+                0.065,
+                0.06,
+                0.075
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "return-spring",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            }
+          ]
+        },
+        {
+          "id": "brake__switches",
+          "title": "Выключатель стоп-сигнала, датчик перемещения и крепёж",
+          "instances": [
+            {
+              "id": "brake/stop-switch",
+              "partId": "engine.controls.pedal_stop_switch",
+              "position": [
+                0.43,
+                0.426,
+                -0.727
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.125,
+                0.0,
+                0.04
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "stop-switch",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "brake/switch-nut",
+              "partId": "engine.controls.pedal_stop_switch_nut",
+              "position": [
+                0.43,
+                0.426,
+                -0.7205
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0.01,
+                0.035
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "switch-nut",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "brake/stroke-sensor",
+              "partId": "engine.controls.pedal_stroke_sensor",
+              "position": [
+                0.464,
+                0.446,
+                -0.702
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0.09,
+                0.01
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "stroke-sensor",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "brake/stroke-arm",
+              "partId": "engine.controls.pedal_stroke_sensor_arm",
+              "position": [
+                0.4505,
+                0.446,
+                -0.702
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.08,
+                0.04
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "stroke-arm",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "brake/stroke-screw-1",
+              "partId": "engine.controls.pedal_stroke_sensor_bolt",
+              "position": [
+                0.466,
+                0.43,
+                -0.702
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                0.155,
+                -0.12,
+                0.035
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "stroke-screw-1",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "brake/stroke-screw-2",
+              "partId": "engine.controls.pedal_stroke_sensor_bolt",
+              "position": [
+                0.466,
+                0.462,
+                -0.702
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                0.155,
+                -0.024,
+                0.035
+              ],
+              "sourceAssembly": "brake_pedal",
+              "sourceInstanceId": "stroke-screw-2",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            }
+          ]
+        },
+        {
+          "id": "parking__parking-support",
+          "title": "Кронштейн ножной стояночной педали и крепление",
+          "instances": [
+            {
+              "id": "parking/bracket",
+              "partId": "engine.controls.pedal_parking_bracket",
+              "position": [
+                0.27,
+                0.42,
+                -0.69
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.055,
+                0.025
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "bracket",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "parking/mount-nut-1",
+              "partId": "engine.brakes.hydraulic_booster_firewall_nut",
+              "position": [
+                0.244,
+                0.382,
+                -0.6536
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.052,
+                0.06,
+                0.065
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "mount-nut-1",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "parking/mount-nut-2",
+              "partId": "engine.brakes.hydraulic_booster_firewall_nut",
+              "position": [
+                0.296,
+                0.382,
+                -0.6536
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.052,
+                0.06,
+                0.065
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "mount-nut-2",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "parking/mount-nut-3",
+              "partId": "engine.brakes.hydraulic_booster_firewall_nut",
+              "position": [
+                0.27,
+                0.455,
+                -0.6536
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.06,
+                0.065
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "mount-nut-3",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "parking/upper-bolt-1",
+              "partId": "engine.controls.pedal_parking_mount_bolt",
+              "position": [
+                0.246,
+                0.466,
+                -0.665
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.072,
+                0.115,
+                0.03
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "upper-bolt-1",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "parking/upper-bolt-2",
+              "partId": "engine.controls.pedal_parking_mount_bolt",
+              "position": [
+                0.294,
+                0.466,
+                -0.665
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.072,
+                0.115,
+                0.03
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "upper-bolt-2",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            }
+          ]
+        },
+        {
+          "id": "parking__parking-lever",
+          "title": "Рычаг, накладка и ось",
+          "instances": [
+            {
+              "id": "parking/arm",
+              "partId": "engine.controls.pedal_parking_arm",
+              "position": [
+                0.27,
+                0.42,
+                -0.69
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.01,
+                -0.015
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "arm",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "parking/pad",
+              "partId": "engine.controls.pedal_parking_pad",
+              "position": [
+                0.27,
+                0.1799,
+                -0.7665
+              ],
+              "rotation": [
+                -0.48,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                -0.042,
+                -0.02
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "pad",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "parking/bush-1",
+              "partId": "engine.controls.pedal_parking_pivot_bush",
+              "position": [
+                0.263,
+                0.42,
+                -0.69
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.077,
+                0.04,
+                0.0
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "bush-1",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "parking/bush-2",
+              "partId": "engine.controls.pedal_parking_pivot_bush",
+              "position": [
+                0.277,
+                0.42,
+                -0.69
+              ],
+              "rotation": [
+                0,
+                3.141592654,
+                0
+              ],
+              "explode": [
+                0.077,
+                0.04,
+                0.0
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "bush-2",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "parking/pivot-bolt",
+              "partId": "engine.controls.pedal_parking_pivot_bolt",
+              "position": [
+                0.291,
+                0.42,
+                -0.69
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                0.135,
+                0.025,
+                0.0
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "pivot-bolt",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "parking/pivot-nut",
+              "partId": "engine.controls.pedal_brake_pivot_nut",
+              "position": [
+                0.2472,
+                0.42,
+                -0.69
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                -0.13,
+                0.02,
+                0.0
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "pivot-nut",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            }
+          ]
+        },
+        {
+          "id": "parking__parking-ratchet",
+          "title": "Фиксатор и пружины (условный принцип работы)",
+          "instances": [
+            {
+              "id": "parking/ratchet",
+              "partId": "engine.controls.pedal_parking_ratchet",
+              "position": [
+                0.28,
+                0.42,
+                -0.69
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.055,
+                0.0
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "ratchet",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "parking/pawl",
+              "partId": "engine.controls.pedal_parking_pawl",
+              "position": [
+                0.279,
+                0.44,
+                -0.669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.065,
+                0.03
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "pawl",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "parking/pawl-pin",
+              "partId": "engine.controls.pedal_parking_pawl_pin",
+              "position": [
+                0.27,
+                0.44,
+                -0.667
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.125,
+                0.07,
+                0.025
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "pawl-pin",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "parking/pawl-spring",
+              "partId": "engine.controls.pedal_parking_pawl_spring",
+              "position": [
+                0.294,
+                0.444,
+                -0.685
+              ],
+              "rotation": [
+                0,
+                -1.570796327,
+                0.165148677
+              ],
+              "explode": [
+                0.095,
+                0.125,
+                0.055
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "pawl-spring",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "parking/return-spring",
+              "partId": "engine.controls.pedal_parking_return_spring",
+              "position": [
+                0.243,
+                0.4175,
+                -0.679
+              ],
+              "rotation": [
+                0,
+                -1.570796327,
+                0.952652101
+              ],
+              "explode": [
+                -0.05,
+                0.1,
+                0.065
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "return-spring",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "parking/damper",
+              "partId": "engine.controls.pedal_parking_spring_damper",
+              "position": [
+                0.243,
+                0.4175,
+                -0.679
+              ],
+              "rotation": [
+                0,
+                -1.570796327,
+                0.952652101
+              ],
+              "explode": [
+                -0.07,
+                0.125,
+                0.085
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "damper",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "parking/stop",
+              "partId": "engine.controls.pedal_parking_stop",
+              "position": [
+                0.27,
+                0.381,
+                -0.654
+              ],
+              "rotation": [
+                0,
+                3.141592654,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.01,
+                0.08
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "stop",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "parking/switch",
+              "partId": "engine.controls.pedal_parking_switch",
+              "position": [
+                0.299,
+                0.401,
+                -0.665
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.015,
+                0.075
+              ],
+              "sourceAssembly": "parking_brake_pedal",
+              "sourceInstanceId": "switch",
+              "sectionExplode": [
+                -0.16,
+                0.14,
+                -0.28
+              ]
+            }
+          ]
+        },
+        {
+          "id": "accelerator__accelerator",
+          "title": "Педальный рычаг акселератора и крепление",
+          "instances": [
+            {
+              "id": "accelerator/rod",
+              "partId": "engine.controls.pedal_accelerator_rod",
+              "position": [
+                0.56,
+                0.36,
+                -0.66
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                -0.025,
+                -0.02
+              ],
+              "sourceAssembly": "accelerator_pedal",
+              "sourceInstanceId": "rod",
+              "sectionExplode": [
+                0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "accelerator/support",
+              "partId": "engine.controls.pedal_accelerator_support",
+              "position": [
+                0.56,
+                0.36,
+                -0.66
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.055,
+                0.02
+              ],
+              "sourceAssembly": "accelerator_pedal",
+              "sourceInstanceId": "support",
+              "sectionExplode": [
+                0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "accelerator/pivot-pin",
+              "partId": "engine.controls.pedal_accelerator_pivot_pin",
+              "position": [
+                0.56,
+                0.36,
+                -0.66
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.092,
+                0.028,
+                0.0
+              ],
+              "sourceAssembly": "accelerator_pedal",
+              "sourceInstanceId": "pivot-pin",
+              "sectionExplode": [
+                0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "accelerator/return",
+              "partId": "engine.controls.pedal_accelerator_return_spring",
+              "position": [
+                0.56,
+                0.36,
+                -0.66
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.06,
+                0.015
+              ],
+              "sourceAssembly": "accelerator_pedal",
+              "sourceInstanceId": "return",
+              "sectionExplode": [
+                0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "accelerator/clip",
+              "partId": "engine.controls.pedal_accelerator_clip",
+              "position": [
+                0.543,
+                0.36,
+                -0.66
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.094,
+                0.04,
+                0.0
+              ],
+              "sourceAssembly": "accelerator_pedal",
+              "sourceInstanceId": "clip",
+              "sectionExplode": [
+                0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "accelerator/support-bolt-1",
+              "partId": "engine.controls.pedal_accelerator_mount_bolt",
+              "position": [
+                0.56,
+                0.344,
+                -0.637
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                -0.032,
+                0.06
+              ],
+              "sourceAssembly": "accelerator_pedal",
+              "sourceInstanceId": "support-bolt-1",
+              "sectionExplode": [
+                0.16,
+                0.14,
+                -0.28
+              ]
+            },
+            {
+              "id": "accelerator/support-bolt-2",
+              "partId": "engine.controls.pedal_accelerator_mount_bolt",
+              "position": [
+                0.56,
+                0.376,
+                -0.637
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                0.032,
+                0.06
+              ],
+              "sourceAssembly": "accelerator_pedal",
+              "sourceInstanceId": "support-bolt-2",
+              "sectionExplode": [
+                0.16,
+                0.14,
+                -0.28
+              ]
+            }
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "brake",
+          "title": "Педаль тормоза Toyota Raum EXZ10",
+          "sourceAssembly": "brake_pedal",
+          "groupIds": [
+            "brake__support",
+            "brake__pedal",
+            "brake__pivot",
+            "brake__clevis",
+            "brake__switches"
+          ]
+        },
+        {
+          "id": "parking",
+          "title": "Ножная педаль стояночного тормоза Toyota Raum",
+          "sourceAssembly": "parking_brake_pedal",
+          "groupIds": [
+            "parking__parking-support",
+            "parking__parking-lever",
+            "parking__parking-ratchet"
+          ]
+        },
+        {
+          "id": "accelerator",
+          "title": "Педаль акселератора Toyota Raum EXZ10",
+          "sourceAssembly": "accelerator_pedal",
+          "groupIds": [
+            "accelerator__accelerator"
+          ]
+        }
+      ],
+      "initialVisible": [
+        "brake/support",
+        "brake/support-bolt-1",
+        "brake/support-bolt-2",
+        "brake/support-nut",
+        "brake/arm",
+        "brake/pad",
+        "brake/cushion-1",
+        "brake/cushion-2",
+        "brake/pivot-bolt",
+        "brake/washer",
+        "brake/nut",
+        "brake/clevis-context",
+        "brake/clevis-pin",
+        "brake/clevis-clip",
+        "brake/return-spring",
+        "brake/stop-switch",
+        "brake/switch-nut",
+        "brake/stroke-sensor",
+        "brake/stroke-arm",
+        "brake/stroke-screw-1",
+        "brake/stroke-screw-2",
+        "parking/bracket",
+        "parking/mount-nut-1",
+        "parking/mount-nut-2",
+        "parking/mount-nut-3",
+        "parking/upper-bolt-1",
+        "parking/upper-bolt-2",
+        "parking/arm",
+        "parking/pad",
+        "parking/pivot-bolt",
+        "parking/pivot-nut",
+        "parking/ratchet",
+        "parking/pawl",
+        "parking/pawl-pin",
+        "parking/pawl-spring",
+        "parking/return-spring",
+        "parking/damper",
+        "parking/stop",
+        "parking/switch",
+        "accelerator/rod",
+        "accelerator/support",
+        "accelerator/pivot-pin",
+        "accelerator/return",
+        "accelerator/clip",
+        "accelerator/support-bolt-1",
+        "accelerator/support-bolt-2"
+      ]
     }
   ]
 }

@@ -544,3 +544,14 @@ The first integrated 5E-FE core combines the shortblock, cylinder head, timing d
 
 <img src="docs/brake-lines-overview.png" width="520" alt="Оценочная укладка трубок и шлангов"> <img src="docs/brake-lines-front-hoses.png" width="520" alt="Передние гибкие шланги и крепления">
 <img src="docs/brake-pressure-valve.png" width="520" alt="Отдельный регулятор давления и крепёж"> <img src="docs/brake-lines-unplaced.png" width="520" alt="Отдельные неустановленные трубки №3 и №8">
+
+### Педальный блок, праворульный EXZ10
+
+40 новых физических моделей: педаль рабочего тормоза с кронштейном, втулками, осью, возвратной пружиной, наконечником штока вакуумного усилителя, реальным отверстием пальца, стопорной скобой, выключателем стоп-сигнала и датчиком хода; ножной стояночный тормоз с храповиком, собачкой, пружинами, осью, упором, выключателем и крепежом; педаль акселератора с кронштейном, осью, пружиной и фиксатором. Сборки `brake_pedal` (24/21), `parking_brake_pedal` (20/18), `accelerator_pedal` (7/7), общий `pedal_controls` (51/46 экземпляров всего/в обзоре, 42 типа). Общий наконечник штока усилителя не дублируется в полной машине, крепёж переиспользуется только при совпадении каталожного номера.
+
+Источники: [EPC рабочего тормоза](https://xparts.kbsr.co.jp/chassis/EXZ10/brake-pedal-bracket-05-1997-9705), [ножного стояночного тормоза](https://xparts.kbsr.co.jp/chassis/EXZ10/parking-brake-cable-05-1997-9705-exz10), [акселератора](https://xparts.kbsr.co.jp/chassis/EXZ10/accelerator-link-05-1997-9705), руководство по ремонту, стр. 119, 125, 132. Профили деталей, размеры и размещение оценочные; кинематика храповика, выключателей, датчика и заводские посадки не валидированы. Тросы, кузовные крепления и электропроводка остаются для следующих этапов.
+
+Каталог: 1 580 физических моделей (+15 контекстных); общая компоновка 3 809 экземпляров, 1 462 типа, 1 357 в обзоре, 71 раздел, 74 общие ссылки. Проверки: `npm run test:pedals`, `npm run test:vehicle-systems`, `node test-pedal-layout.mjs`, `blender -b --python model/parts/validate_pedal_geometry.py`, `validate_pedal_layout.py`. Генераторы: `build_pedals.py`, `build_pedal_assemblies.py`.
+
+<img src="docs/pedals-pedal_controls-overview.png" width="520" alt="Три педальных механизма на праворульной компоновке"> <img src="docs/pedals-brake_pedal-exploded.png" width="520" alt="Разборка рабочего тормоза">
+<img src="docs/pedals-parking-ratchet.png" width="520" alt="Отдельный храповой механизм стояночного тормоза"> <img src="docs/pedals-brake-sensors.png" width="520" alt="Выключатели и датчик хода">

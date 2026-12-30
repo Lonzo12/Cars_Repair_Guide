@@ -72,6 +72,7 @@ const groupDefinitions = [
   ["fuel", "Топливная система", "other"],
   ["exhaust", "Выпуск", "other"],
   ["brakes", "Тормоза", "other"],
+  ["controls", "Органы управления", "other"],
   ["suspension", "Подвеска", "other"],
   ["steering", "Рулевое управление", "other"],
   ["transmission", "Трансмиссия", "other"],
