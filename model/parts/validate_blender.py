@@ -2,7 +2,7 @@ import bpy, math, json, os
 from mathutils import Vector
 from pathlib import Path
 P=Path(__file__).resolve().parent
-rotating_assets=[(Path(p['asset']).name,None) for p in json.loads((P/'parts.json').read_text())['parts'] if p['id'].startswith(('engine.starter.','engine.charging.','engine.shortblock.','engine.cylinderhead.','engine.timing.','engine.oilpump.','engine.cooling.','engine.air.manifold_','engine.exhaust.manifold_','engine.fuel.manifold_','engine.drive.','engine.mounting.','engine.aircon.','engine.pspump.'))]
+rotating_assets=[(Path(p['asset']).name,None) for p in json.loads((P/'parts.json').read_text())['parts'] if p['id'].startswith(('engine.starter.','engine.charging.','engine.shortblock.','engine.cylinderhead.','engine.timing.','engine.oilpump.','engine.cooling.','engine.air.manifold_','engine.exhaust.manifold_','engine.fuel.manifold_','engine.fuel.supply_','engine.fuel.pump_','engine.drive.','engine.mounting.','engine.aircon.','engine.pspump.'))]
 checks=[('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',(19,19,30.2)),('drain-washer.glb',(21,21,1.4)),('oil-filler-cap.glb',None),('oil-filler-gasket.glb',None),('oil-level-gauge.glb',None),('oil-level-guide.glb',None),('oil-pan.glb',None),('air-filter-a1165.glb',(180,167,51)),('air-cleaner-case.glb',None),('air-cleaner-cap.glb',None),('air-cleaner-clip.glb',None),('air-intake-hose.glb',None),('air-hose-clamp.glb',None),('air-inlet-snorkel.glb',None),('air-resonator.glb',None),('battery-b19r.glb',(187,127,227)),('battery-carrier.glb',None),('battery-hold-down.glb',None),('battery-clamp-rod-a.glb',None),('battery-clamp-rod-b.glb',None),('battery-clamp-nut.glb',None),('battery-terminal-positive.glb',None),('battery-terminal-negative.glb',None),('battery-positive-cover.glb',None),('wiper-frame-rh550.glb',None),('wiper-frame-lh450.glb',None),('wiper-rubber-rh550.glb',(550,None,None)),('wiper-rubber-lh450.glb',(450,None,None)),('wiper-rail-rh550.glb',None),('wiper-rail-lh450.glb',None),('wiper-arm-rh.glb',None),('wiper-arm-lh.glb',None),('wiper-hook-adapter.glb',None),('wiper-release-tab.glb',None),('wiper-arm-nut.glb',None),('wiper-arm-cap.glb',None),('wiper-protection-context.glb',None),('headlamp-h4.glb',(None,None,82)),('headlamp-dust-boot.glb',None),('headlamp-h4-connector.glb',None),('headlamp-bulb-holder.glb',None),('headlamp-retaining-spring.glb',None),('headlamp-housing-lh.glb',None),('headlamp-lens-lh.glb',None),('headlamp-reflectors-lh.glb',None),('washer-reservoir.glb',None),('washer-reservoir-cap.glb',None),('washer-pump-grommet.glb',None),('washer-front-pump.glb',None),('washer-hose-main.glb',None),('washer-tee.glb',None),('washer-hose-branch1-a.glb',None),('washer-inline-joint.glb',None),('washer-hose-branch1-b.glb',None),('washer-hose-branch2-a.glb',None),('washer-elbow.glb',None),('washer-hose-branch2-b.glb',None),('washer-nozzle.glb',None),('washer-repair-hose.glb',None),('washer-route-clip.glb',None),('washer-fluid-context.glb',None),('washer-brush-context.glb',None),('washer-spray-glass-context.glb',None),('washer-spray-context.glb',None),('oil-cylinder-head-cover.glb',None),('oil-cylinder-head-cover-gasket.glb',None),('oil-spark-tube-gasket.glb',None),('oil-cover-cap-nut.glb',None),('oil-cover-seal-washer.glb',None),('oil-filter-union.glb',None),('oil-pressure-switch.glb',None),('oil-filter-mount-context.glb',None),('oil-preparation-context.glb',None),('oil-drain-tray-context.glb',None),('oil-drain-stream-context.glb',None),('oil-funnel-context.glb',None),('oil-pour-context.glb',None),('oil-warning-context.glb',None),('oil-drain-seat-context.glb',None)]+[(f'ignition-{name}.glb',None) for name in ['spark-plug','coil-14','coil-23','lead-1','lead-2','lead-3','lead-4','tower-holder','cord-clamp-1','cord-clamp-3','coil-bracket','bolt','coil-mount-bolt','bracket-bolt','bracket-stud','bracket-nut','socket-context','seat-context']]+rotating_assets
 checks += [(f'air-hardware-{name}.glb',None) for name in ['inlet-bracket','connector-bracket','resonator-clamp','bolt-m6-short','bolt-m6-case','bolt-m8-bracket','nut-m6']]
 selected_prefixes=tuple(filter(None,os.environ.get('VALIDATE_ASSET_PREFIXES','').split(',')))
@@ -416,6 +416,32 @@ for name,expected in checks:
   assert hit and .031 < pt.y <.032, ('visual inlet bead radius',pt)
  if name=='manifold-throttle-gasket.glb':
   assert not ray('throttle.gasket.open_mating_flange',(-.02,0,0),(1,0,0))[0],'throttle gasket closed'
+ if name=='fuel-filter-shell.glb':
+  assert abs(dims[0]-56)<.1
+  hit,pt=ray('filter.shell.open_stamped_cylinder',(0.018,0,-.065),(0,0,1))
+  assert hit and pt.z>.034, 'filter shell not hollow'
+ if name=='fuel-filter-base.glb':
+  assert abs(max(dims[:2])-71)<.1
+  assert not ray('filter.base.lower_crimped_cap',(0,0,-.07),(0,0,1))[0], 'filter base inlet closed'
+ if name=='fuel-filter-outlet.glb':
+  assert not ray('filter.outlet.open_hex_adapter',(0,0,.03),(0,0,1))[0], 'filter outlet bore closed'
+ if name=='fuel-filter-union-bolt.glb':
+  assert not ray('filter.union.hollow_shank',(0,0,-.035),(0,0,1))[0], 'union passage blocked'
+  assert not ray('filter.union.hollow_shank',(-.012,0,-.006),(1,0,0))[0], 'union cross bore closed'
+ if name=='fuel-filter-gasket.glb':
+  assert not ray('filter.copper_crush_ring',(0,0,-.01),(0,0,1))[0], 'gasket hole closed'
+ if name=='fuel-filter-supply-hose.glb':
+  assert not ray('filter.supply_hose.filter_banjo_eye',(0,0,.040),(0,0,1))[0], 'filter eye closed'
+  assert not ray('filter.supply_hose.rail_banjo_eye',(.210,-.185,.173),(1,0,0))[0], 'rail eye closed'
+ if name=='fuel-pump-shell.glb':
+  assert not ray('pump.shell.open_metal_sleeve',(0,0,-.06),(0,0,1))[0], 'pump shell blocked'
+ if name=='fuel-pump-impeller.glb':
+  assert not ray('pump.impeller.hub_disc',(0,0,-.05),(0,0,1))[0], 'impeller shaft bore blocked'
+  assert len([o for o in bpy.context.scene.objects if o.type=='MESH' and o.name.startswith('pump.impeller.curved_vane')])==24
+ if name=='fuel-pump-valve-seat.glb':
+  assert not ray('pump.outlet.check_valve_open_seat',(0,0,-.01),(0,0,1))[0], 'valve seat blocked'
+ if name=='fuel-pump-strainer.glb':
+  assert not ray('pump.strainer.open_neck',(0,0,-.02),(0,0,1))[0], 'strainer neck blocked'
  if name=='manifold-fuel-rail.glb':
   assert not ray('fuel.rail.hollow_delivery_pipe',(-.18,0,0),(1,0,0))[0],'fuel delivery pipe bore obstructed'
   assert len([o for o in bpy.context.scene.objects if o.name.startswith('fuel.rail.open_injector_cup')])==4

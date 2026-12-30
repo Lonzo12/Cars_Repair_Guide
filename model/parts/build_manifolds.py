@@ -318,5 +318,5 @@ bolt('fuel-rail-bolt',3.65,27,6.6,5,1.25)
 reg=[lathe('fuel.regulator.pressed_shell',[(.1,-5),(23,-5),(25,-2),(25,6),(21,12),(17,14),(10,14),(10,8),(15,7),(19,3),(19,0),(.1,0)],mach,n=112),lathe('fuel.regulator.vacuum_nipple',[(2,14),(4,14),(4,27),(2,27)],zinc,n=64),lathe('fuel.regulator.rail_connector_open',[(4,-21),(8,-21),(9,-17),(9,-5),(4,-5)],mach,n=80)]
 save('fuel-regulator',reg)
 save('fuel-regulator-diaphragm',[lathe('fuel.regulator.flexible_diaphragm',[(.1,-1),(13,-1),(21,-2),(22,0),(21,2),(13,1),(.1,1)],rubber,n=96)])
-save('fuel-damper',[lathe('fuel.pulsation_damper.pressed_shell',[(.1,-5),(19,-5),(21,-2),(21,8),(18,12),(.1,12),(.1,8),(15,8),(16,3),(16,0),(.1,0)],steel,n=96),lathe('fuel.pulsation_damper.open_connector',[(3.2,-17),(7,-17),(8,-13),(8,-5),(3.2,-5)],mach,n=80)])
+save('fuel-damper',[lathe('fuel.pulsation_damper.pressed_shell',[(.1,-5),(19,-5),(21,-2),(21,8),(18,12),(.1,12),(.1,8),(15,8),(16,3),(16,0),(.1,0)],steel,n=96),lathe('fuel.pulsation_damper.open_connector',[(3.2,-21),(7,-21),(7,-13),(8,-9),(10.4,-8),(10.4,-5),(3.2,-5)],mach,n=80)])
 print('MANIFOLD_ALL_COMPONENTS_GENERATED',flush=True)

@@ -7,7 +7,7 @@
       "title": "Моторный отсек Toyota Raum — компоновка систем",
       "subtitle": "Двигатель · впуск · выпуск · топливо · ремённый привод · охлаждение",
       "group": "engine_core",
-      "description": "Предварительная единая учебная компоновка уже созданных физических узлов: ядро двигателя, система зажигания DIS-2, впускной и выпускной коллекторы, дроссельный узел, воздушный фильтр с впускным трактом, топливная рампа, водяной насос, термостат, стартер, генератор, оба ременных привода 4PK820 и 4PK1100, насос ГУР, компрессор кондиционера, радиатор и расширительный бачок. Узлы размещены ориентировочно по каталожным позициям и прежней наглядной модели 5E-FE; точные посадочные координаты не подтверждены. Схема двух ремней по руководству; насос ГУР и кондиционер расположены по другую сторону генератора и помпы, визуальные межосевые расстояния скомпонованы без измерения заводских координат. Воздушный тракт совмещён с условным входным горлом дросселя, посадки и расположение креплений кузова оценочные. Картер коробки передач, бачок ГУР и его магистрали, выпускная магистраль, кузов и фактическая трасса шлангов ещё предстоят; шланги и хомуты представлены отдельной раскладкой вне начального вида; неподключённый шланг бачка также скрыт по умолчанию. Разборка и независимый выбор всех имеющихся физических компонентов доступны; шесть общих шкивов двух ременных приводов и четыре свечи зажигания сведены к исходным физическим экземплярам, без дублирования. Не заводской CAD, не полная машина и не регламент ремонта.",
+      "description": "Предварительная единая учебная компоновка уже созданных физических узлов: ядро двигателя, система зажигания DIS-2, впускной и выпускной коллекторы, дроссельный узел, воздушный фильтр с впускным трактом, топливная рампа, фильтр и подающая магистраль, водяной насос, термостат, стартер, генератор, оба ременных привода 4PK820 и 4PK1100, насос ГУР, компрессор кондиционера, радиатор и расширительный бачок. Узлы размещены ориентировочно по каталожным позициям и прежней наглядной модели 5E-FE; точные посадочные координаты не подтверждены. Схема двух ремней по руководству; насос ГУР и кондиционер расположены по другую сторону генератора и помпы, визуальные межосевые расстояния скомпонованы без измерения заводских координат. Воздушный тракт совмещён с условным входным горлом дросселя, посадки и расположение креплений кузова оценочные. Картер коробки передач, бачок ГУР и его магистрали, выпускная магистраль, кузов и фактическая трасса шлангов ещё предстоят; шланги и хомуты представлены отдельной раскладкой вне начального вида; неподключённый шланг бачка также скрыт по умолчанию. Разборка и независимый выбор всех имеющихся физических компонентов доступны; шесть общих шкивов двух ременных приводов, четыре свечи зажигания и три детали топливной рампы сведены к исходным физическим экземплярам, без дублирования. Не заводской CAD, не полная машина и не регламент ремонта.",
       "sources": [
         "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705",
@@ -49,6 +49,9 @@
         "https://toyotaepc.com/part/90119-06770",
         "https://toyotaepc.com/part/91635-60820",
         "https://toyotaepc.com/part/90179-06216",
+        "https://toyotaepc.com/diagrams/JP_A2/220292B.webp",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=26",
+        "https://www.mann-filter.com/en/catalog/search-results/product.html/wk614/24x_mann-filter.html",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/water-pump-05-1997-9705",
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=51",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
@@ -15652,7 +15655,7 @@
               "id": "fuel_delivery/damper",
               "partId": "engine.fuel.manifold_fuel_damper",
               "position": [
-                -0.153,
+                -0.1712,
                 0.323,
                 -0.115
               ],
@@ -15672,6 +15675,556 @@
                 0,
                 0.24,
                 -0.25
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fuel_filter_supply__housing",
+          "title": "Наружный корпус и завальцованные крышки",
+          "instances": [
+            {
+              "id": "fuel_filter_supply/shell",
+              "partId": "engine.fuel.supply_filter_shell",
+              "position": [
+                -0.39,
+                0.15,
+                -0.3
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.1988,
+                -0.052,
+                -0.32
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "shell",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
+              ]
+            },
+            {
+              "id": "fuel_filter_supply/base",
+              "partId": "engine.fuel.supply_filter_base",
+              "position": [
+                -0.39,
+                0.15,
+                -0.3
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.26,
+                -0.2016,
+                -0.32
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "base",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
+              ]
+            },
+            {
+              "id": "fuel_filter_supply/outlet",
+              "partId": "engine.fuel.supply_filter_outlet",
+              "position": [
+                -0.39,
+                0.15,
+                -0.3
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.26,
+                -0.0146,
+                -0.32
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "outlet",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fuel_filter_supply__media",
+          "title": "Учебный разрез неразборного фильтра",
+          "instances": [
+            {
+              "id": "fuel_filter_supply/media",
+              "partId": "engine.fuel.supply_filter_media",
+              "position": [
+                -0.39,
+                0.15,
+                -0.3
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.3076,
+                -0.0622,
+                -0.32
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "media",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
+              ]
+            },
+            {
+              "id": "fuel_filter_supply/core",
+              "partId": "engine.fuel.supply_filter_core",
+              "position": [
+                -0.39,
+                0.15,
+                -0.3
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.3586,
+                -0.0656,
+                -0.32
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "core",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
+              ]
+            },
+            {
+              "id": "fuel_filter_supply/endplate-1",
+              "partId": "engine.fuel.supply_filter_endplate",
+              "position": [
+                -0.39,
+                0.117,
+                -0.3
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.26,
+                -0.1846,
+                -0.28736
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "endplate-1",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
+              ]
+            },
+            {
+              "id": "fuel_filter_supply/element-seal-1",
+              "partId": "engine.fuel.supply_filter_element_seal",
+              "position": [
+                -0.39,
+                0.1148,
+                -0.3
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.26,
+                -0.2084,
+                -0.2724
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "element-seal-1",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
+              ]
+            },
+            {
+              "id": "fuel_filter_supply/endplate-2",
+              "partId": "engine.fuel.supply_filter_endplate",
+              "position": [
+                -0.39,
+                0.183,
+                -0.3
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.26,
+                -0.0554,
+                -0.28736
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "endplate-2",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
+              ]
+            },
+            {
+              "id": "fuel_filter_supply/element-seal-2",
+              "partId": "engine.fuel.supply_filter_element_seal",
+              "position": [
+                -0.39,
+                0.1852,
+                -0.3
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.26,
+                -0.0316,
+                -0.2724
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "element-seal-2",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fuel_filter_supply__mounts",
+          "title": "Обжимная лента и крепления",
+          "instances": [
+            {
+              "id": "fuel_filter_supply/bracket",
+              "partId": "engine.fuel.supply_filter_bracket",
+              "position": [
+                -0.39,
+                0.138,
+                -0.3
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.3348,
+                -0.1268,
+                -0.3506
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "bracket",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
+              ]
+            },
+            {
+              "id": "fuel_filter_supply/mount-bolt-1",
+              "partId": "engine.fuel.supply_filter_mount_bolt",
+              "position": [
+                -0.425,
+                0.138,
+                -0.32
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                -0.3654,
+                -0.1506,
+                -0.3472
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "mount-bolt-1",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
+              ]
+            },
+            {
+              "id": "fuel_filter_supply/mount-bolt-2",
+              "partId": "engine.fuel.supply_filter_mount_bolt",
+              "position": [
+                -0.425,
+                0.138,
+                -0.28
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                -0.3654,
+                -0.1506,
+                -0.2928
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "mount-bolt-2",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
+              ]
+            },
+            {
+              "id": "fuel_filter_supply/band-bolt",
+              "partId": "engine.fuel.supply_filter_band_bolt",
+              "position": [
+                -0.355,
+                0.138,
+                -0.2932
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.1818,
+                -0.154,
+                -0.2588
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "band-bolt",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
+              ]
+            },
+            {
+              "id": "fuel_filter_supply/band-nut",
+              "partId": "engine.fuel.supply_filter_band_nut",
+              "position": [
+                -0.355,
+                0.138,
+                -0.3068
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.1818,
+                -0.154,
+                -0.3812
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "band-nut",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fuel_filter_supply__union",
+          "title": "Штуцер и медные уплотнения",
+          "instances": [
+            {
+              "id": "fuel_filter_supply/filter-union-bolt",
+              "partId": "engine.fuel.supply_filter_union_bolt",
+              "position": [
+                -0.39,
+                0.2104,
+                -0.3
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.26,
+                0.0194,
+                -0.32
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "filter-union-bolt",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
+              ]
+            },
+            {
+              "id": "fuel_filter_supply/filter-gasket-1",
+              "partId": "engine.fuel.supply_filter_gasket",
+              "position": [
+                -0.39,
+                0.2006,
+                -0.3
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.2328,
+                -0.0044,
+                -0.32
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "filter-gasket-1",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
+              ]
+            },
+            {
+              "id": "fuel_filter_supply/filter-gasket-2",
+              "partId": "engine.fuel.supply_filter_gasket",
+              "position": [
+                -0.39,
+                0.2098,
+                -0.3
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.2328,
+                0.0228,
+                -0.32
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "filter-gasket-2",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fuel_filter_supply__feed-hose",
+          "title": "Подающая магистраль с двумя соединительными проушинами",
+          "instances": [
+            {
+              "id": "fuel_filter_supply/supply-hose",
+              "partId": "engine.fuel.supply_filter_supply_hose",
+              "position": [
+                -0.39,
+                0.15,
+                -0.3
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.26,
+                -0.0248,
+                -0.252
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "supply-hose",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
+              ]
+            },
+            {
+              "id": "fuel_filter_supply/rail-gasket-1",
+              "partId": "engine.fuel.supply_rail_gasket",
+              "position": [
+                -0.1534,
+                0.323,
+                -0.115
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                1.570796327
+              ],
+              "explode": [
+                -0.214712,
+                -0.0418,
+                -0.2758
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "rail-gasket-1",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
+              ]
+            },
+            {
+              "id": "fuel_filter_supply/rail-gasket-2",
+              "partId": "engine.fuel.supply_rail_gasket",
+              "position": [
+                -0.1626,
+                0.323,
+                -0.115
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                1.570796327
+              ],
+              "explode": [
+                -0.220968,
+                -0.018,
+                -0.2758
+              ],
+              "sourceAssembly": "fuel_filter_supply",
+              "sourceInstanceId": "rail-gasket-2",
+              "sectionExplode": [
+                -0.26,
+                -0.12,
+                -0.32
               ]
             }
           ]
@@ -32243,6 +32796,23 @@
           ]
         },
         {
+          "id": "fuel_filter_supply",
+          "title": "Топливный фильтр и подающая магистраль",
+          "sourceAssembly": "fuel_filter_supply",
+          "groupIds": [
+            "fuel_filter_supply__housing",
+            "fuel_filter_supply__media",
+            "fuel_filter_supply__mounts",
+            "fuel_filter_supply__union",
+            "fuel_filter_supply__feed-hose"
+          ],
+          "sharedInstanceIds": [
+            "fuel_delivery/rail",
+            "fuel_delivery/damper",
+            "fuel_delivery/regulator"
+          ]
+        },
+        {
           "id": "exhaust_manifold",
           "title": "Выпускной коллектор и теплоэкран",
           "sourceAssembly": "exhaust_manifold",
@@ -32539,6 +33109,20 @@
         "fuel_delivery/injector_insulator_4",
         "fuel_delivery/regulator",
         "fuel_delivery/damper",
+        "fuel_filter_supply/shell",
+        "fuel_filter_supply/base",
+        "fuel_filter_supply/outlet",
+        "fuel_filter_supply/bracket",
+        "fuel_filter_supply/mount-bolt-1",
+        "fuel_filter_supply/mount-bolt-2",
+        "fuel_filter_supply/band-bolt",
+        "fuel_filter_supply/band-nut",
+        "fuel_filter_supply/filter-union-bolt",
+        "fuel_filter_supply/filter-gasket-1",
+        "fuel_filter_supply/filter-gasket-2",
+        "fuel_filter_supply/supply-hose",
+        "fuel_filter_supply/rail-gasket-1",
+        "fuel_filter_supply/rail-gasket-2",
         "exhaust_manifold/casting",
         "exhaust_manifold/gasket",
         "exhaust_manifold/exhaust_stud_1",
@@ -32920,6 +33504,9 @@
         "coolant_reservoir/bracket_bolt"
       ],
       "physicalAliases": {
+        "fuel_filter_supply/shared-rail": "fuel_delivery/rail",
+        "fuel_filter_supply/shared-damper": "fuel_delivery/damper",
+        "fuel_filter_supply/shared-regulator": "fuel_delivery/regulator",
         "ignition_system/plug-1": "engine_core/cylinderhead/spark_plug_4",
         "ignition_system/plug-2": "engine_core/cylinderhead/spark_plug_3",
         "ignition_system/plug-3": "engine_core/cylinderhead/spark_plug_2",
@@ -66154,7 +66741,7 @@
               "id": "damper",
               "partId": "engine.fuel.manifold_fuel_damper",
               "position": [
-                -0.153,
+                -0.1712,
                 0.0,
                 0.0
               ],
@@ -73457,6 +74044,1566 @@
                 -0.21,
                 -0.07,
                 0.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fuel_filter",
+      "title": "Топливный фильтр Toyota Raum 5E-FE",
+      "subtitle": "Корпус · фильтрующий элемент · кронштейн · крепёж",
+      "group": "fuel",
+      "description": "Оригинальная разборная учебная модель металлического фильтра 23300-19395. Наружный габарит интерпретирован по аналогу MANN WK 614/24 x: 56 мм корпус, 71 мм завальцовка, высота 122 мм. Корпус и завальцованные крышки, бумажный элемент, перфорированная трубка, уплотнения показаны раздельно только для понимания устройства герметичного сменного узла. Монтажная лента и крепёж по EPC; соединительный болт с шайбами показаны в отдельной сборке подачи и схематическим посадкам; число/форма внутренних частей оценочны. Не инструкция разгерметизации или ремонта.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/fuel-injection-system?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/220292B.webp",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/fuel-injection-system-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=26",
+        "https://www.mann-filter.com/en/catalog/search-results/product.html/wk614/24x_mann-filter.html"
+      ],
+      "direction": [
+        1.25,
+        0.8,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "housing",
+          "title": "Наружный корпус и завальцованные крышки",
+          "instances": [
+            {
+              "id": "shell",
+              "partId": "engine.fuel.supply_filter_shell",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "base",
+              "partId": "engine.fuel.supply_filter_base",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.12,
+                0.0
+              ]
+            },
+            {
+              "id": "outlet",
+              "partId": "engine.fuel.supply_filter_outlet",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.155,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "media",
+          "title": "Учебный разрез неразборного фильтра",
+          "instances": [
+            {
+              "id": "media",
+              "partId": "engine.fuel.supply_filter_media",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.085,
+                0.0
+              ]
+            },
+            {
+              "id": "core",
+              "partId": "engine.fuel.supply_filter_core",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0.08,
+                0.0
+              ]
+            },
+            {
+              "id": "endplate-1",
+              "partId": "engine.fuel.supply_filter_endplate",
+              "position": [
+                0.0,
+                -0.033,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.095,
+                0.048
+              ]
+            },
+            {
+              "id": "element-seal-1",
+              "partId": "engine.fuel.supply_filter_element_seal",
+              "position": [
+                0.0,
+                -0.0352,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.13,
+                0.07
+              ]
+            },
+            {
+              "id": "endplate-2",
+              "partId": "engine.fuel.supply_filter_endplate",
+              "position": [
+                0.0,
+                0.033,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.095,
+                0.048
+              ]
+            },
+            {
+              "id": "element-seal-2",
+              "partId": "engine.fuel.supply_filter_element_seal",
+              "position": [
+                0.0,
+                0.0352,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.13,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mounts",
+          "title": "Обжимная лента и крепления",
+          "instances": [
+            {
+              "id": "bracket",
+              "partId": "engine.fuel.supply_filter_bracket",
+              "position": [
+                0.0,
+                -0.012,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.01,
+                -0.045
+              ]
+            },
+            {
+              "id": "mount-bolt-1",
+              "partId": "engine.fuel.supply_filter_mount_bolt",
+              "position": [
+                -0.035,
+                -0.012,
+                -0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.155,
+                -0.045,
+                -0.04
+              ]
+            },
+            {
+              "id": "mount-bolt-2",
+              "partId": "engine.fuel.supply_filter_mount_bolt",
+              "position": [
+                -0.035,
+                -0.012,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.155,
+                -0.045,
+                0.04
+              ]
+            },
+            {
+              "id": "band-bolt",
+              "partId": "engine.fuel.supply_filter_band_bolt",
+              "position": [
+                0.035,
+                -0.012,
+                0.0068
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.115,
+                -0.05,
+                0.09
+              ]
+            },
+            {
+              "id": "band-nut",
+              "partId": "engine.fuel.supply_filter_band_nut",
+              "position": [
+                0.035,
+                -0.012,
+                -0.0068
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.115,
+                -0.05,
+                -0.09
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fuel_filter_supply",
+      "title": "Топливный фильтр и подача к рампе",
+      "subtitle": "Фильтр · подающий шланг · соединения рампы",
+      "group": "fuel",
+      "description": "Оригинальная разборная учебная модель металлического фильтра 23300-19395. Наружный габарит интерпретирован по аналогу MANN WK 614/24 x: 56 мм корпус, 71 мм завальцовка, высота 122 мм. Корпус и завальцованные крышки, бумажный элемент, перфорированная трубка, уплотнения показаны раздельно только для понимания устройства герметичного сменного узла. Монтажная лента и крепёж по EPC; соединительный болт с шайбами показаны в отдельной сборке подачи и схематическим посадкам; число/форма внутренних частей оценочны. Не инструкция разгерметизации или ремонта. Шланг 23271-11300 имеет две открытые проушины; модель согласована с условными посадками фильтра и демпфера рампы, кузовная прокладка не измерена. Рампа, регулятор и демпфер повторно используются по каноническим ссылкам в моторном отсеке, без увеличения физического числа. Не является регламентом ремонта, гидравлической схемой или спецификацией давления.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/fuel-injection-system?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/220292B.webp",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/fuel-injection-system-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=26",
+        "https://www.mann-filter.com/en/catalog/search-results/product.html/wk614/24x_mann-filter.html"
+      ],
+      "direction": [
+        1.1,
+        0.9,
+        -1.65
+      ],
+      "groups": [
+        {
+          "id": "housing",
+          "title": "Наружный корпус и завальцованные крышки",
+          "instances": [
+            {
+              "id": "shell",
+              "partId": "engine.fuel.supply_filter_shell",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "base",
+              "partId": "engine.fuel.supply_filter_base",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.12,
+                0.0
+              ]
+            },
+            {
+              "id": "outlet",
+              "partId": "engine.fuel.supply_filter_outlet",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.155,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "media",
+          "title": "Учебный разрез неразборного фильтра",
+          "instances": [
+            {
+              "id": "media",
+              "partId": "engine.fuel.supply_filter_media",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.085,
+                0.0
+              ]
+            },
+            {
+              "id": "core",
+              "partId": "engine.fuel.supply_filter_core",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0.08,
+                0.0
+              ]
+            },
+            {
+              "id": "endplate-1",
+              "partId": "engine.fuel.supply_filter_endplate",
+              "position": [
+                0.0,
+                -0.033,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.095,
+                0.048
+              ]
+            },
+            {
+              "id": "element-seal-1",
+              "partId": "engine.fuel.supply_filter_element_seal",
+              "position": [
+                0.0,
+                -0.0352,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.13,
+                0.07
+              ]
+            },
+            {
+              "id": "endplate-2",
+              "partId": "engine.fuel.supply_filter_endplate",
+              "position": [
+                0.0,
+                0.033,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.095,
+                0.048
+              ]
+            },
+            {
+              "id": "element-seal-2",
+              "partId": "engine.fuel.supply_filter_element_seal",
+              "position": [
+                0.0,
+                0.0352,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.13,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mounts",
+          "title": "Обжимная лента и крепления",
+          "instances": [
+            {
+              "id": "bracket",
+              "partId": "engine.fuel.supply_filter_bracket",
+              "position": [
+                0.0,
+                -0.012,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.01,
+                -0.045
+              ]
+            },
+            {
+              "id": "mount-bolt-1",
+              "partId": "engine.fuel.supply_filter_mount_bolt",
+              "position": [
+                -0.035,
+                -0.012,
+                -0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.155,
+                -0.045,
+                -0.04
+              ]
+            },
+            {
+              "id": "mount-bolt-2",
+              "partId": "engine.fuel.supply_filter_mount_bolt",
+              "position": [
+                -0.035,
+                -0.012,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.155,
+                -0.045,
+                0.04
+              ]
+            },
+            {
+              "id": "band-bolt",
+              "partId": "engine.fuel.supply_filter_band_bolt",
+              "position": [
+                0.035,
+                -0.012,
+                0.0068
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.115,
+                -0.05,
+                0.09
+              ]
+            },
+            {
+              "id": "band-nut",
+              "partId": "engine.fuel.supply_filter_band_nut",
+              "position": [
+                0.035,
+                -0.012,
+                -0.0068
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.115,
+                -0.05,
+                -0.09
+              ]
+            }
+          ]
+        },
+        {
+          "id": "union",
+          "title": "Штуцер и медные уплотнения",
+          "instances": [
+            {
+              "id": "filter-union-bolt",
+              "partId": "engine.fuel.supply_filter_union_bolt",
+              "position": [
+                0.0,
+                0.0604,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.205,
+                0.0
+              ]
+            },
+            {
+              "id": "filter-gasket-1",
+              "partId": "engine.fuel.supply_filter_gasket",
+              "position": [
+                0.0,
+                0.0506,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.17,
+                0.0
+              ]
+            },
+            {
+              "id": "filter-gasket-2",
+              "partId": "engine.fuel.supply_filter_gasket",
+              "position": [
+                0.0,
+                0.0598,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.21,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "feed-hose",
+          "title": "Подающая магистраль с двумя соединительными проушинами",
+          "instances": [
+            {
+              "id": "supply-hose",
+              "partId": "engine.fuel.supply_filter_supply_hose",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.14,
+                0.1
+              ]
+            },
+            {
+              "id": "rail-gasket-1",
+              "partId": "engine.fuel.supply_rail_gasket",
+              "position": [
+                0.2366,
+                0.173,
+                0.185
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0.0666,
+                0.115,
+                0.065
+              ]
+            },
+            {
+              "id": "rail-gasket-2",
+              "partId": "engine.fuel.supply_rail_gasket",
+              "position": [
+                0.2274,
+                0.173,
+                0.185
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0.0574,
+                0.15,
+                0.065
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rail-interface",
+          "title": "Те же физические детали рампы",
+          "instances": [
+            {
+              "id": "shared-rail",
+              "partId": "engine.fuel.manifold_fuel_rail",
+              "position": [
+                0.39,
+                0.173,
+                0.185
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.1,
+                0.1
+              ]
+            },
+            {
+              "id": "shared-regulator",
+              "partId": "engine.fuel.manifold_fuel_regulator",
+              "position": [
+                0.543,
+                0.173,
+                0.185
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.15,
+                0.1,
+                0.1
+              ]
+            },
+            {
+              "id": "shared-damper",
+              "partId": "engine.fuel.manifold_fuel_damper",
+              "position": [
+                0.2188,
+                0.173,
+                0.185
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0.15,
+                0.1,
+                0.1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fuel_return_pipe",
+      "title": "Топливная трубка и соединения",
+      "subtitle": "Трубка №1 · полый болт и шайбы",
+      "group": "fuel",
+      "description": "Отдельная учебная компоновка номенклатуры 23801-11120, 90401-08004, 90430-08014×2 по EPC. Точные изгибы, соединения с трубопроводами и кузовная трасса не измерены; до проверки не включены в общую компоновку. Не схема монтажа или спецификация давления.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/fuel-injection-system?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/220292B.webp",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/fuel-injection-system-05-1997-9705"
+      ],
+      "direction": [
+        1.15,
+        0.85,
+        1.7
+      ],
+      "groups": [
+        {
+          "id": "return",
+          "title": "Трубка, полый болт и две уплотнительные шайбы",
+          "instances": [
+            {
+              "id": "pipe",
+              "partId": "engine.fuel.supply_return_pipe",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.04,
+                0.0
+              ]
+            },
+            {
+              "id": "union",
+              "partId": "engine.fuel.supply_return_union_bolt",
+              "position": [
+                -0.006,
+                0.0046,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0.09,
+                0.0
+              ]
+            },
+            {
+              "id": "gasket-1",
+              "partId": "engine.fuel.supply_return_gasket",
+              "position": [
+                -0.006,
+                -0.0035,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0.06,
+                0.0
+              ]
+            },
+            {
+              "id": "gasket-2",
+              "partId": "engine.fuel.supply_return_gasket",
+              "position": [
+                -0.006,
+                0.0035,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0.085,
+                0.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fuel_pump",
+      "title": "Погружной бензонасос Toyota Raum",
+      "subtitle": "Электродвигатель · насосная часть · сетка · крепления",
+      "group": "fuel",
+      "description": "Внешний образ электронасоса 23221-11050 (замена -11070) на основе HKT GIP-502 и каталога EXZ10; сетка 23217-74030, стопор, резиновая опора, шланг и хомуты по EPC. Типовой учебный разрез электромотора и насосной части на основе общего разреза HELLA: отдельные обойма, вал, ротор, обмотка, магниты, коллектор, щётки, пружины, втулки, крыльчатка, крышки, клапан и уплотнения. Герметичный насос показан разборным только в учебных целях. Конкретная внутренняя конструкция, число лопаток, геометрия и размеры не подтверждены производителем; не заводской CAD, не инструкция разборки/ремонта, не гидравлическая или электрическая спецификация. Узел пока показан отдельно от бака.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/fuel-injection-system-05-1997-9705",
+        "https://toyotaepc.com/toyota/raum/JP/fuel-injection-system?model_dir=146110",
+        "https://www.hkt-jp.com/en/images/In_tank_pump_catalog.pdf#page=37",
+        "https://www.hkt-jp.com/en/images/In_tank_pump_catalog.pdf#page=4",
+        "https://www.hella.com/partnerworld/assets/documents/1835_Kurz-Info_Fuel_Feed_Unit_EN.pdf#page=1",
+        "https://masuma.parts/find-car-parts/toyota-raum-exz10-1598/fuel-pump-118/?fromCMF=1"
+      ],
+      "direction": [
+        1.15,
+        0.8,
+        1.45
+      ],
+      "groups": [
+        {
+          "id": "shell",
+          "title": "Оболочка, входная и выходная крышки",
+          "instances": [
+            {
+              "id": "outer-shell",
+              "partId": "engine.fuel.pump_shell",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "inlet-cover",
+              "partId": "engine.fuel.pump_inlet_cover",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.105,
+                0.0
+              ]
+            },
+            {
+              "id": "outlet-cover",
+              "partId": "engine.fuel.pump_outlet_cover",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.14,
+                0.0
+              ]
+            },
+            {
+              "id": "end-seal-1",
+              "partId": "engine.fuel.pump_seal",
+              "position": [
+                0.0,
+                -0.041,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.085,
+                0.0
+              ]
+            },
+            {
+              "id": "end-seal-2",
+              "partId": "engine.fuel.pump_seal",
+              "position": [
+                0.0,
+                0.04,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.085,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pumping",
+          "title": "Нижняя насосная часть и обратный клапан",
+          "instances": [
+            {
+              "id": "chamber",
+              "partId": "engine.fuel.pump_chamber",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                -0.058,
+                0.0
+              ]
+            },
+            {
+              "id": "impeller",
+              "partId": "engine.fuel.pump_impeller",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                -0.028,
+                0.0
+              ]
+            },
+            {
+              "id": "partition",
+              "partId": "engine.fuel.pump_partition",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "id": "valve-seat",
+              "partId": "engine.fuel.pump_valve_seat",
+              "position": [
+                0.0,
+                0.049,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.1,
+                0.02
+              ]
+            },
+            {
+              "id": "valve-ball",
+              "partId": "engine.fuel.pump_valve_ball",
+              "position": [
+                0.0,
+                0.0515,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.13,
+                0.02
+              ]
+            },
+            {
+              "id": "valve-spring",
+              "partId": "engine.fuel.pump_valve_spring",
+              "position": [
+                0.0,
+                0.055,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.16,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "motor",
+          "title": "Электродвигатель · ротор и статор",
+          "instances": [
+            {
+              "id": "shaft",
+              "partId": "engine.fuel.pump_shaft",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.045,
+                0.0
+              ]
+            },
+            {
+              "id": "rotor-core",
+              "partId": "engine.fuel.pump_rotor_core",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.03,
+                0.0
+              ]
+            },
+            {
+              "id": "winding",
+              "partId": "engine.fuel.pump_windings",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.015,
+                0.045
+              ]
+            },
+            {
+              "id": "commutator",
+              "partId": "engine.fuel.pump_commutator",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.09,
+                0.0
+              ]
+            },
+            {
+              "id": "magnet-1",
+              "partId": "engine.fuel.pump_magnet",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.015,
+                -0.085
+              ]
+            },
+            {
+              "id": "magnet-2",
+              "partId": "engine.fuel.pump_magnet",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.015,
+                0.085
+              ]
+            },
+            {
+              "id": "bushing-1",
+              "partId": "engine.fuel.pump_bushing",
+              "position": [
+                0.0,
+                -0.028,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                -0.11,
+                0.04
+              ]
+            },
+            {
+              "id": "bushing-2",
+              "partId": "engine.fuel.pump_bushing",
+              "position": [
+                0.0,
+                0.0367,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0.11,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "contacts",
+          "title": "Щётки, щёткодержатель и два вывода",
+          "instances": [
+            {
+              "id": "brush-carrier",
+              "partId": "engine.fuel.pump_brush_carrier",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.1,
+                0.07
+              ]
+            },
+            {
+              "id": "brush-1",
+              "partId": "engine.fuel.pump_brush",
+              "position": [
+                -0.0088,
+                0.028,
+                0.0
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.09,
+                0.03
+              ]
+            },
+            {
+              "id": "brush-spring-1",
+              "partId": "engine.fuel.pump_brush_spring",
+              "position": [
+                -0.0132,
+                0.028,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.105,
+                0.09,
+                0.03
+              ]
+            },
+            {
+              "id": "brush-2",
+              "partId": "engine.fuel.pump_brush",
+              "position": [
+                0.0088,
+                0.028,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.09,
+                0.03
+              ]
+            },
+            {
+              "id": "brush-spring-2",
+              "partId": "engine.fuel.pump_brush_spring",
+              "position": [
+                0.0132,
+                0.028,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0.105,
+                0.09,
+                0.03
+              ]
+            },
+            {
+              "id": "terminal-1",
+              "partId": "engine.fuel.pump_terminal",
+              "position": [
+                -0.01,
+                0.053,
+                -0.004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.15,
+                -0.025
+              ]
+            },
+            {
+              "id": "terminal-2",
+              "partId": "engine.fuel.pump_terminal",
+              "position": [
+                -0.004,
+                0.053,
+                -0.004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.028,
+                0.15,
+                -0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mount",
+          "title": "Сетчатый фильтр, хомуты и опора",
+          "instances": [
+            {
+              "id": "strainer",
+              "partId": "engine.fuel.pump_strainer",
+              "position": [
+                0.0,
+                -0.06,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                -0.145,
+                0.03
+              ]
+            },
+            {
+              "id": "strainer-clip",
+              "partId": "engine.fuel.pump_strainer_clip",
+              "position": [
+                0.0,
+                -0.0525,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.125,
+                0.0
+              ]
+            },
+            {
+              "id": "cushion",
+              "partId": "engine.fuel.pump_cushion",
+              "position": [
+                0.0,
+                -0.043,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                -0.075,
+                0.0
+              ]
+            },
+            {
+              "id": "pump-hose",
+              "partId": "engine.fuel.pump_hose",
+              "position": [
+                0.0,
+                0.056,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.185,
+                0.045
+              ]
+            },
+            {
+              "id": "hose-clip-1",
+              "partId": "engine.fuel.pump_hose_clip",
+              "position": [
+                0.0,
+                0.059,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.18,
+                0.06
+              ]
+            },
+            {
+              "id": "hose-clip-2",
+              "partId": "engine.fuel.pump_hose_clip",
+              "position": [
+                0.0,
+                0.097,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.215,
+                0.06
               ]
             }
           ]

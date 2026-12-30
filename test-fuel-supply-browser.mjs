@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import {chromium} from 'playwright';
+import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref} from './vehicle-registry.js';
+const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:['--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});
+const root=process.env.TEST_URL||'http://127.0.0.1:4173';
+try{
+ const p=await b.newPage({viewport:{width:1360,height:1000}});p.setDefaultTimeout(180000);const errors=[];p.on('pageerror',e=>errors.push(e.message));
+ const host=p.locator('.part-model-canvas');
+ const ready=async(n,h=false)=>p.waitForFunction(({n,h})=>{const e=document.querySelector('.part-model-canvas');return e?.dataset[h?'selectionState':'partState']==='ready'&&+e.dataset.visibleInstances===n},{n,h});
+ const shot=async n=>{if(process.env.DOCS==='1')await p.screenshot({path:'docs/'+n+'.png'})};
+ const route=async(id,n)=>{await p.goto(root+'/'+assemblyHref(vid,id));await ready(n);console.log('ready',id,n)};
+ const explode=async name=>{const a=await host.locator('canvas').screenshot();await p.locator('#assembly-disassemble').click();await p.waitForSelector('.part-model-canvas[data-explode="1"]');assert(!a.equals(await host.locator('canvas').screenshot()));await shot(name)};
+ await route('fuel_filter',14);await shot('fuel-filter-assembled-desktop');await explode('fuel-filter-exploded-desktop');
+ await p.locator('[data-isolate-group="media"]').click();await ready(6);
+ await p.locator('[data-isolate="media"]').click();await ready(1);
+ await route('fuel_filter_supply',23);await shot('fuel-supply-desktop');
+ await p.locator('[data-isolate-group="feed-hose"]').click();await ready(3);
+ await route('fuel_return_pipe',4);await shot('fuel-return-desktop');
+ await route('fuel_pump',32);await shot('fuel-pump-assembled-desktop');await explode('fuel-pump-exploded-desktop');
+ await p.locator('[data-isolate-group="motor"]').click();await ready(8);
+ await p.locator('[data-isolate="impeller"]').click();await ready(1);
+ await p.goto(root+'/'+partHref(vid,'engine.fuel.pump_impeller'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert((await host.locator('canvas').screenshot()).length>2000);await shot('fuel-pump-impeller-desktop');
+ await route('fuel_pump',32);await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot('fuel-pump-mobile');
+ await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await route('fuel_pump',32);await p.context().setOffline(false);
+ await p.setViewportSize({width:1200,height:900});await p.goto(root+'/'+assemblyHref(vid,'engine_bay'));await ready(540,true);await shot('fuel-bay-overview-desktop');
+ const sec=p.locator('.assembly-section').filter({has:p.locator('[data-isolate-section="fuel_filter_supply"]')});
+ await sec.locator('[data-isolate-section="fuel_filter_supply"]').click();await ready(23,true);await shot('fuel-bay-isolated-desktop');
+ assert.equal(await sec.locator('.assembly-shared-row').count(),3);await sec.locator('.assembly-shared-row').first().locator('button').click();await ready(1,true);
+ await p.locator('#assembly-show-all').click();await ready(1229,true);console.log('all bay 1229 loaded');
+ await p.locator('#assembly-overview').click();await ready(540,true);assert.deepEqual(errors,[]);
+ console.log('FUEL_BROWSER_PASS: filter/feed/return/pump, explosion and isolation, mobile/offline, canonical rail, full 1229 engine bay');
+}finally{await b.close()}

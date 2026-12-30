@@ -163,7 +163,7 @@ for n,x in enumerate([-132,-44,44,132],1):
 pressure=g('pressure','Регулятор и демпфер пульсаций')
 i(pressure,'fuel-regulator',[153,0,0],[140,0,0],'regulator',(0,0,-pi/2))
 i(pressure,'fuel-regulator-diaphragm',[162,0,0],[190,0,0],'regulator-diaphragm',(0,0,-pi/2))
-i(pressure,'fuel-damper',[-153,0,0],[-140,0,0],'damper',(0,0,pi/2))
+i(pressure,'fuel-damper',[-171.2,0,0],[-140,0,0],'damper',(0,0,pi/2))
 fuel=dict(id='fuel_delivery',title='Топливная рампа и форсунки 5E-FE',subtitle='Четыре форсунки · уплотнения · регулятор и демпфер',group='fuel',description='Визуальная учебная реконструкция рампы, четырёх одинаковых форсунок, отдельных колец, изоляторов, проставок, крепежа, регулятора давления и демпфера пульсаций. Внутренние детали и проходы, размеры, посадки и исполнение оценочные. Не спецификация давления, производительности или обслуживания топливной системы.',sources=[F,T,PHOTO],direction=[1.1,.8,1.7],groups=gs)
 am=P/'assemblies.json';m=json.loads(am.read_text());ids={a['id'] for a in [intake,exhaust,throttle,fuel]};m['assemblies']=[a for a in m['assemblies'] if a['id'] not in ids]+[intake,exhaust,throttle,fuel];am.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
 for a in (intake,exhaust,throttle,fuel):

@@ -59,10 +59,10 @@ const bay = getAssembly(vid, "engine_bay"),
 assert.equal(validateAssembly(vid, ign), 26);
 assert.equal(validateAssembly(vid, head), 27);
 assert.equal(new Set(assemblyInstances(ign).map((i) => i.partId)).size, 16);
-assert.equal(filterParts(getVehicle(vid)).length, 514);
-assert.equal(validateAssembly(vid, bay), 1209);
-assert.equal(bay.initialVisible.length, 526);
-assert.equal(bay.sections.length, 18);
+assert.equal(filterParts(getVehicle(vid)).length, 557);
+assert.equal(validateAssembly(vid, bay), 1229);
+assert.equal(bay.initialVisible.length, 540);
+assert.equal(bay.sections.length, 19);
 const all = assemblyInstances(bay),
   own = all.filter((i) => i.id.startsWith("ignition_system/")),
   others = all.filter(
@@ -128,5 +128,5 @@ for (const i of own.filter((i) => !i.id.includes("/lead-"))) {
   }
 }
 console.log(
-  "IGNITION_LAYOUT_PASS: 26/16, 27 comparison, 1209/431 engine bay, 526 overview, 4 canonical plugs with correct cylinder order",
+  "IGNITION_LAYOUT_PASS: 26/16, 27 comparison, 1229/446 engine bay, 540 overview, 4 canonical plugs with correct cylinder order",
 );
