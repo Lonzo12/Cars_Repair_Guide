@@ -65,6 +65,7 @@ const groupDefinitions = [
   ["oilpump", "Масляный насос", "other"],
   ["drive", "Привод агрегатов", "other"],
   ["mounting", "Опоры двигателя и коробки", "other"],
+  ["aircon", "Кондиционер", "other"],
   ["fuel", "Топливная система", "other"],
   ["exhaust", "Выпуск", "other"],
   ["brakes", "Тормоза", "other"],

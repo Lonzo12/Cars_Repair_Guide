@@ -62620,6 +62620,1573 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ac_compressor",
+      "title": "Компрессор кондиционера и муфта Toyota Raum EXZ10",
+      "subtitle": "Четырёхручьевой шкив, разборная муфта и учебный спиральный механизм",
+      "group": "aircon",
+      "description": "Наружный вид и отдельные крепления восстановлены по EPC 871293 и фотографиям EXZ10 с OEM 88320-10521 (вариант 88320-16461 также встречается). Внутренний механизм представляет учебную реконструкцию семейства SC08C со спиралями; для конкретного VIN тип и конструкция не подтверждены, родственный TV12C использует ту же муфту. Число шариков, роликов и заклёпок, размеры, форма деталей и положения крепежа условны. Номера составных компонентов не выдаются за индивидуальные товарные артикулы. Не заводской чертёж, не инструкция по ремонту, сборке под давлением или работе с хладагентом. Узел пока не привязан к моторному отсеку.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/heating-air-conditioning-compressor-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3da/3da49628a1df49a954dc7d00b705c672.png",
+        "https://baza.drom.ru/g18458760525.html",
+        "https://baza.drom.ru/g18515458665.html",
+        "https://www.oota-bihin.com/kensaku/p/88320-10521.html",
+        "https://www.toyotapartsandservice.com/wp-content/uploads/2021/08/01_AC_Compressor2021_hi.pdf",
+        "https://www.jdmfsm.info/Auto/Japan/Toyota/Paseo/EL54%20Paseo%20Cynos%20%281995-1999%29/1997%20Paseo%20Tercel%20New%20Car%20Features%20USDM.pdf#page=8",
+        "https://www.fivercompressor.com/product/Air-conditioning-compressor-88320-10541--88320-10521-88320-10551-Toyota-Tercel.html"
+      ],
+      "direction": [
+        1.45,
+        0.8,
+        1.35
+      ],
+      "groups": [
+        {
+          "id": "clutch",
+          "title": "Электромагнитная муфта и шкив (наружные детали)",
+          "instances": [
+            {
+              "id": "clutch-rotor",
+              "partId": "engine.aircon.clutch_rotor",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "clutch-friction-disc",
+              "partId": "engine.aircon.clutch_friction_disc",
+              "position": [
+                0.013,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.19,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "clutch-hub",
+              "partId": "engine.aircon.clutch_hub",
+              "position": [
+                0.014,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.24,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "clutch-strap-1",
+              "partId": "engine.aircon.clutch_strap",
+              "position": [
+                0.017,
+                0.0,
+                -0.0275
+              ],
+              "rotation": [
+                0.0,
+                0,
+                0
+              ],
+              "explode": [
+                0.225,
+                0.0,
+                -0.044
+              ]
+            },
+            {
+              "id": "clutch-rivet-1-1",
+              "partId": "engine.aircon.clutch_rivet",
+              "position": [
+                0.019,
+                0.0,
+                -0.016
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.255,
+                0.0,
+                -0.065
+              ]
+            },
+            {
+              "id": "clutch-rivet-1-2",
+              "partId": "engine.aircon.clutch_rivet",
+              "position": [
+                0.019,
+                0.0,
+                -0.0395
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.255,
+                0.0,
+                -0.065
+              ]
+            },
+            {
+              "id": "clutch-strap-2",
+              "partId": "engine.aircon.clutch_strap",
+              "position": [
+                0.017,
+                0.023815698604072063,
+                0.013749999999999995
+              ],
+              "rotation": [
+                2.0943951023931953,
+                0,
+                0
+              ],
+              "explode": [
+                0.225,
+                0.0381051177665153,
+                0.02199999999999999
+              ]
+            },
+            {
+              "id": "clutch-rivet-2-1",
+              "partId": "engine.aircon.clutch_rivet",
+              "position": [
+                0.019,
+                0.013856406460551019,
+                0.007999999999999997
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.255,
+                0.05629165124598852,
+                0.03249999999999999
+              ]
+            },
+            {
+              "id": "clutch-rivet-2-2",
+              "partId": "engine.aircon.clutch_rivet",
+              "position": [
+                0.019,
+                0.03420800344948533,
+                0.019749999999999993
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.255,
+                0.05629165124598852,
+                0.03249999999999999
+              ]
+            },
+            {
+              "id": "clutch-strap-3",
+              "partId": "engine.aircon.clutch_strap",
+              "position": [
+                0.017,
+                -0.023815698604072053,
+                0.013750000000000012
+              ],
+              "rotation": [
+                4.1887902047863905,
+                0,
+                0
+              ],
+              "explode": [
+                0.225,
+                -0.03810511776651529,
+                0.02200000000000002
+              ]
+            },
+            {
+              "id": "clutch-rivet-3-1",
+              "partId": "engine.aircon.clutch_rivet",
+              "position": [
+                0.019,
+                -0.013856406460551014,
+                0.008000000000000007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.255,
+                -0.0562916512459885,
+                0.03250000000000003
+              ]
+            },
+            {
+              "id": "clutch-rivet-3-2",
+              "partId": "engine.aircon.clutch_rivet",
+              "position": [
+                0.019,
+                -0.03420800344948532,
+                0.019750000000000018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.255,
+                -0.0562916512459885,
+                0.03250000000000003
+              ]
+            },
+            {
+              "id": "clutch-shim",
+              "partId": "engine.aircon.clutch_shim",
+              "position": [
+                0.0208,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.28,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "centre-bolt",
+              "partId": "engine.aircon.bolt_clutch",
+              "position": [
+                0.0238,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.31,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "clutch_bearing",
+          "title": "Подшипник шкива, кольца и сепаратор",
+          "instances": [
+            {
+              "id": "bearing-outer",
+              "partId": "engine.aircon.bearing_outer",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.1,
+                0.055
+              ]
+            },
+            {
+              "id": "bearing-inner",
+              "partId": "engine.aircon.bearing_inner",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.12,
+                0.09
+              ]
+            },
+            {
+              "id": "bearing-cage",
+              "partId": "engine.aircon.bearing_cage",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.1,
+                0.075
+              ]
+            },
+            {
+              "id": "bearing-ball-1",
+              "partId": "engine.aircon.bearing_ball",
+              "position": [
+                0.0,
+                0.0,
+                -0.01745
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.1,
+                0.047
+              ]
+            },
+            {
+              "id": "bearing-ball-2",
+              "partId": "engine.aircon.bearing_ball",
+              "position": [
+                0.0,
+                0.010256852652503656,
+                -0.014117346551842833
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.11645798706418925,
+                0.05234752415750147
+              ]
+            },
+            {
+              "id": "bearing-ball-3",
+              "partId": "engine.aircon.bearing_ball",
+              "position": [
+                0.0,
+                0.016595936209350428,
+                -0.005392346551842833
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.1266295824562643,
+                0.06634752415750148
+              ]
+            },
+            {
+              "id": "bearing-ball-4",
+              "partId": "engine.aircon.bearing_ball",
+              "position": [
+                0.0,
+                0.01659593620935043,
+                0.005392346551842831
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.12662958245626432,
+                0.08365247584249852
+              ]
+            },
+            {
+              "id": "bearing-ball-5",
+              "partId": "engine.aircon.bearing_ball",
+              "position": [
+                0.0,
+                0.010256852652503659,
+                0.014117346551842831
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.11645798706418925,
+                0.09765247584249853
+              ]
+            },
+            {
+              "id": "bearing-ball-6",
+              "partId": "engine.aircon.bearing_ball",
+              "position": [
+                0.0,
+                2.137008664512131e-18,
+                0.01745
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.1,
+                0.103
+              ]
+            },
+            {
+              "id": "bearing-ball-7",
+              "partId": "engine.aircon.bearing_ball",
+              "position": [
+                0.0,
+                -0.010256852652503654,
+                0.014117346551842835
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.08354201293581076,
+                0.09765247584249853
+              ]
+            },
+            {
+              "id": "bearing-ball-8",
+              "partId": "engine.aircon.bearing_ball",
+              "position": [
+                0.0,
+                -0.016595936209350428,
+                0.005392346551842835
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.0733704175437357,
+                0.08365247584249853
+              ]
+            },
+            {
+              "id": "bearing-ball-9",
+              "partId": "engine.aircon.bearing_ball",
+              "position": [
+                0.0,
+                -0.01659593620935043,
+                -0.005392346551842829
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.0733704175437357,
+                0.06634752415750148
+              ]
+            },
+            {
+              "id": "bearing-ball-10",
+              "partId": "engine.aircon.bearing_ball",
+              "position": [
+                0.0,
+                -0.01025685265250366,
+                -0.014117346551842831
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.08354201293581075,
+                0.05234752415750147
+              ]
+            },
+            {
+              "id": "bearing-shield-1",
+              "partId": "engine.aircon.bearing_shield",
+              "position": [
+                -0.0086,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0.1,
+                0.07
+              ]
+            },
+            {
+              "id": "bearing-shield-2",
+              "partId": "engine.aircon.bearing_shield",
+              "position": [
+                0.0086,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.19,
+                0.1,
+                0.07
+              ]
+            },
+            {
+              "id": "snap-bearing",
+              "partId": "engine.aircon.snap_bearing",
+              "position": [
+                0.0094,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.09,
+                0.08
+              ]
+            },
+            {
+              "id": "snap-stator",
+              "partId": "engine.aircon.snap_stator",
+              "position": [
+                0.0088,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.21,
+                0.09,
+                0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stator",
+          "title": "Неподвижный электромагнит, обмотка и разъём",
+          "instances": [
+            {
+              "id": "stator-case",
+              "partId": "engine.aircon.stator_case",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.022,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "stator-bobbin",
+              "partId": "engine.aircon.stator_bobbin",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.12,
+                0
+              ]
+            },
+            {
+              "id": "stator-coil",
+              "partId": "engine.aircon.stator_coil",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.15,
+                0
+              ]
+            },
+            {
+              "id": "stator-connector",
+              "partId": "engine.aircon.stator_connector",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.09,
+                -0.06
+              ]
+            },
+            {
+              "id": "stator-lead",
+              "partId": "engine.aircon.stator_lead",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.1,
+                -0.065
+              ]
+            },
+            {
+              "id": "stator-pin-1",
+              "partId": "engine.aircon.stator_pin",
+              "position": [
+                -0.019,
+                0.0,
+                -0.059
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.1,
+                -0.1
+              ]
+            },
+            {
+              "id": "stator-pin-2",
+              "partId": "engine.aircon.stator_pin",
+              "position": [
+                -0.013,
+                0.0,
+                -0.059
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.1,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body",
+          "title": "Корпус компрессора, рабочая камера и задняя крышка",
+          "instances": [
+            {
+              "id": "front-housing",
+              "partId": "engine.aircon.front_housing",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "chamber",
+              "partId": "engine.aircon.chamber",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-cover",
+              "partId": "engine.aircon.rear_cover",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.22,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "shaft-seal",
+              "partId": "engine.aircon.shaft_seal",
+              "position": [
+                -0.022,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.06,
+                0.045
+              ]
+            },
+            {
+              "id": "housing-gasket-1",
+              "partId": "engine.aircon.housing_gasket",
+              "position": [
+                -0.079,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.077,
+                0,
+                0.055
+              ]
+            },
+            {
+              "id": "housing-gasket-2",
+              "partId": "engine.aircon.housing_gasket",
+              "position": [
+                -0.125,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.129,
+                0,
+                0.055
+              ]
+            },
+            {
+              "id": "cap-bolt-1",
+              "partId": "engine.aircon.bolt_case",
+              "position": [
+                -0.145,
+                0.034648232278140824,
+                -0.03464823227814083
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.27,
+                0.017677669529663688,
+                -0.01767766952966369
+              ]
+            },
+            {
+              "id": "cap-bolt-2",
+              "partId": "engine.aircon.bolt_case",
+              "position": [
+                -0.145,
+                0.03464823227814083,
+                0.034648232278140824
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.27,
+                0.01767766952966369,
+                0.017677669529663688
+              ]
+            },
+            {
+              "id": "cap-bolt-3",
+              "partId": "engine.aircon.bolt_case",
+              "position": [
+                -0.145,
+                -0.034648232278140824,
+                0.03464823227814084
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.27,
+                -0.017677669529663688,
+                0.01767766952966369
+              ]
+            },
+            {
+              "id": "cap-bolt-4",
+              "partId": "engine.aircon.bolt_case",
+              "position": [
+                -0.145,
+                -0.03464823227814084,
+                -0.03464823227814082
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.27,
+                -0.01767766952966369,
+                -0.017677669529663684
+              ]
+            }
+          ]
+        },
+        {
+          "id": "scroll",
+          "title": "Спиральный механизм SC08C (представительный, не проверен по VIN)",
+          "instances": [
+            {
+              "id": "crankshaft",
+              "partId": "engine.aircon.crankshaft",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "counterweight",
+              "partId": "engine.aircon.counterweight",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.14,
+                0.055
+              ]
+            },
+            {
+              "id": "anti-rotation-ring",
+              "partId": "engine.aircon.anti_rotation_ring",
+              "position": [
+                -0.087,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.14,
+                -0.07
+              ]
+            },
+            {
+              "id": "orbiting-scroll",
+              "partId": "engine.aircon.orbiting_scroll",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                -0.13,
+                0
+              ]
+            },
+            {
+              "id": "fixed-scroll",
+              "partId": "engine.aircon.fixed_scroll",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                -0.13,
+                0
+              ]
+            },
+            {
+              "id": "discharge-valve",
+              "partId": "engine.aircon.discharge_valve",
+              "position": [
+                -0.12459999999999999,
+                0.0,
+                -0.007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.19,
+                -0.13,
+                -0.04
+              ]
+            },
+            {
+              "id": "discharge-stop",
+              "partId": "engine.aircon.discharge_stop",
+              "position": [
+                -0.1265,
+                0.0,
+                -0.007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.21,
+                -0.13,
+                -0.04
+              ]
+            },
+            {
+              "id": "discharge-reed-bolt",
+              "partId": "engine.aircon.bolt_reed",
+              "position": [
+                -0.128,
+                0.0,
+                -0.017
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.23,
+                -0.13,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "needle_bearing",
+          "title": "Игольчатый подшипник эксцентрика (учебный)",
+          "instances": [
+            {
+              "id": "needle-outer",
+              "partId": "engine.aircon.needle_outer",
+              "position": [
+                -0.0875,
+                0.0,
+                -0.0014
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02,
+                -0.22,
+                0.095
+              ]
+            },
+            {
+              "id": "needle-inner",
+              "partId": "engine.aircon.needle_inner",
+              "position": [
+                -0.0875,
+                0.0,
+                -0.0014
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02,
+                -0.22,
+                0.095
+              ]
+            },
+            {
+              "id": "needle-cage",
+              "partId": "engine.aircon.needle_cage",
+              "position": [
+                -0.0875,
+                0.0,
+                -0.0014
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                0.095
+              ]
+            },
+            {
+              "id": "needle-roller-1",
+              "partId": "engine.aircon.needle_roller",
+              "position": [
+                -0.0875,
+                0.0,
+                -0.01085
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                -0.22,
+                0.075
+              ]
+            },
+            {
+              "id": "needle-roller-2",
+              "partId": "engine.aircon.needle_roller",
+              "position": [
+                -0.0875,
+                0.004724999999999999,
+                -0.009583940065762946
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                -0.21,
+                0.07767949192431123
+              ]
+            },
+            {
+              "id": "needle-roller-3",
+              "partId": "engine.aircon.needle_roller",
+              "position": [
+                -0.0875,
+                0.008183940065762943,
+                -0.006125
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                -0.20267949192431123,
+                0.08499999999999999
+              ]
+            },
+            {
+              "id": "needle-roller-4",
+              "partId": "engine.aircon.needle_roller",
+              "position": [
+                -0.0875,
+                0.00945,
+                -0.0014000000000000006
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                -0.2,
+                0.095
+              ]
+            },
+            {
+              "id": "needle-roller-5",
+              "partId": "engine.aircon.needle_roller",
+              "position": [
+                -0.0875,
+                0.008183940065762944,
+                0.003324999999999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                -0.20267949192431123,
+                0.105
+              ]
+            },
+            {
+              "id": "needle-roller-6",
+              "partId": "engine.aircon.needle_roller",
+              "position": [
+                -0.0875,
+                0.004724999999999999,
+                0.006783940065762945
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                -0.21,
+                0.11232050807568877
+              ]
+            },
+            {
+              "id": "needle-roller-7",
+              "partId": "engine.aircon.needle_roller",
+              "position": [
+                -0.0875,
+                1.1572912251942486e-18,
+                0.008049999999999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                -0.22,
+                0.115
+              ]
+            },
+            {
+              "id": "needle-roller-8",
+              "partId": "engine.aircon.needle_roller",
+              "position": [
+                -0.0875,
+                -0.0047249999999999966,
+                0.006783940065762947
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                -0.22999999999999998,
+                0.11232050807568877
+              ]
+            },
+            {
+              "id": "needle-roller-9",
+              "partId": "engine.aircon.needle_roller",
+              "position": [
+                -0.0875,
+                -0.008183940065762941,
+                0.003325000000000004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                -0.23732050807568877,
+                0.10500000000000001
+              ]
+            },
+            {
+              "id": "needle-roller-10",
+              "partId": "engine.aircon.needle_roller",
+              "position": [
+                -0.0875,
+                -0.00945,
+                -0.001399999999999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                -0.24,
+                0.095
+              ]
+            },
+            {
+              "id": "needle-roller-11",
+              "partId": "engine.aircon.needle_roller",
+              "position": [
+                -0.0875,
+                -0.008183940065762943,
+                -0.006125
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                -0.23732050807568877,
+                0.08499999999999999
+              ]
+            },
+            {
+              "id": "needle-roller-12",
+              "partId": "engine.aircon.needle_roller",
+              "position": [
+                -0.0875,
+                -0.004725000000000004,
+                -0.009583940065762941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                -0.23,
+                0.07767949192431123
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mount",
+          "title": "Кронштейн, три длинных болта и четыре крепёжных болта",
+          "instances": [
+            {
+              "id": "mount-bracket",
+              "partId": "engine.aircon.mount_bracket",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.28,
+                0.08,
+                0.065
+              ]
+            },
+            {
+              "id": "compressor-bolt-1",
+              "partId": "engine.aircon.bolt_compressor",
+              "position": [
+                -0.0585,
+                -0.038,
+                0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.07,
+                -0.055,
+                0.05
+              ]
+            },
+            {
+              "id": "compressor-bolt-2",
+              "partId": "engine.aircon.bolt_compressor",
+              "position": [
+                -0.0585,
+                -0.038,
+                -0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.07,
+                -0.055,
+                -0.05
+              ]
+            },
+            {
+              "id": "compressor-bolt-3",
+              "partId": "engine.aircon.bolt_compressor",
+              "position": [
+                -0.0585,
+                0.038,
+                -0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.07,
+                0.055,
+                -0.05
+              ]
+            },
+            {
+              "id": "bracket-bolt-1",
+              "partId": "engine.aircon.bolt_bracket",
+              "position": [
+                -0.147,
+                -0.019,
+                0.096
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.3,
+                0.12,
+                0.065
+              ]
+            },
+            {
+              "id": "bracket-bolt-2",
+              "partId": "engine.aircon.bolt_bracket",
+              "position": [
+                -0.147,
+                0.019,
+                0.096
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.3,
+                0.12,
+                0.065
+              ]
+            },
+            {
+              "id": "bracket-bolt-3",
+              "partId": "engine.aircon.bolt_bracket",
+              "position": [
+                -0.147,
+                -0.019,
+                0.066
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.3,
+                0.12,
+                0.065
+              ]
+            },
+            {
+              "id": "bracket-bolt-4",
+              "partId": "engine.aircon.bolt_bracket",
+              "position": [
+                -0.147,
+                0.019,
+                0.066
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.3,
+                0.12,
+                0.065
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
