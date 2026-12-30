@@ -1,3 +1,4 @@
+import { cockpit, markings, upholstery } from "./cabin.js";
 import { engine } from "./engine.js";
 import * as T from "three";
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
@@ -59,7 +60,9 @@ export function raum() {
     return mesh(
       p,
       c,
-      Math.min(w,h,d)<.011? new T.BoxGeometry(w,h,d):new RoundedBoxGeometry(w,h,d,1,r),
+      Math.min(w, h, d) < 0.011
+        ? new T.BoxGeometry(w, h, d)
+        : new RoundedBoxGeometry(w, h, d, 1, r),
       x,
       y,
       z,
@@ -504,56 +507,20 @@ export function raum() {
       }
       box(frame, 0x747371, x + 0.31, 1.275, z, 0.151, 0.183, 0.307, 0.067);
     }
-  box(frame, 0x59585a, -0.804, 0.732, 0, 0.339, 0.42, 1.418, 0.071);
-  box(frame, trim, -0.807, 0.941, 0, 0.366, 0.092, 1.44, 0.042);
-  box(frame, rubber, -0.608, 0.94, -0.399, 0.154, 0.211, 0.466, 0.065);
-  for (const z of [-0.514, -0.347]) {
-    disk(frame, alloy, -0.527, 0.945, z, 0.073, 0.019, "x");
-    disk(frame, rubber, -0.515, 0.945, z, 0.066, 0.013, "x");
-    box(frame, red, -0.5, 0.961, z, 0.011, 0.064, 0.005).rotation.x = 0.72;
-  }
-  box(frame, trim, -0.599, 0.837, 0, 0.137, 0.393, 0.32, 0.037);
-  box(frame, glass, -0.526, 0.958, 0, 0.017, 0.113, 0.253);
-  for (let i = -2; i <= 2; i++)
-    box(frame, rubber, -0.526, 0.841 + 0.014 * i, 0, 0.016, 0.007, 0.279);
-  for (const z of [-0.09, 0, 0.09])
-    disk(frame, alloy, -0.521, 0.732, z, 0.037, 0.034, "x");
-  for (const z of [-0.514, -0.347]) {
-    for (let j = -10; j <= 10; j++) {
-      const theta = j * 0.214;
-      box(
-        frame,
-        chrome,
-        -0.505,
-        0.945 + 0.055 * Math.cos(theta),
-        z + 0.055 * Math.sin(theta),
-        0.003,
-        j % 2 ? 0.006 : 0.012,
-        0.002,
-      ).rotation.x = theta;
-    }
-  }
-  for (const z of [-0.61, 0.57]) {
-    box(frame, rubber, -0.624, 0.86, z, 0.029, 0.096, 0.118);
-    for (let i = -2; i <= 2; i++)
-      box(frame, alloy, -0.608, 0.86 + i * 0.016, z, 0.005, 0.004, 0.104);
-  }
-  box(frame, trim, -0.621, 0.712, 0.376, 0.054, 0.237, 0.51);
-  box(frame, alloy, -0.587, 0.782, 0.376, 0.021, 0.023, 0.095);
-  for (const z of [-0.09, 0, 0.09]) {
-    disk(frame, trim, -0.503, 0.732, z, 0.03, 0.019, "x");
-    box(frame, chrome, -0.489, 0.753, z, 0.005, 0.013, 0.004);
-  }
-  const steering = new T.Group();
-  frame.add(steering);
-  steering.position.set(-0.357, 0.896, -0.381);
-  steering.rotation.z = 0.44;
-  mesh(steering, rubber, new T.TorusGeometry(0.162, 0.018, 10, 44)).rotation.y =
-    Math.PI / 2;
-  box(steering, trim, 0, 0, 0, 0.07, 0.11, 0.159, 0.03);
-  box(steering, trim, 0, 0, 0, 0.036, 0.034, 0.32);
-  box(steering, trim, 0, -0.09, 0, 0.036, 0.145, 0.043);
-  disk(steering, trim, -0.132, 0, 0, 0.043, 0.251, "x");
+  cockpit({
+    frame,
+    shell,
+    box,
+    disk,
+    pipe,
+    mesh,
+    surface,
+    trim,
+    rubber,
+    alloy,
+    chrome,
+    red,
+  });
   engine({
     frame,
     part,
@@ -568,8 +535,6 @@ export function raum() {
     red,
   });
   // Batch fixed meshes by surface finish and visibility group for mobile.
-  while (steering.children.length) frame.attach(steering.children[0]);
-  frame.remove(steering);
   for (const parent of [shell, frame, bonnet, ...Object.values(parts)]) {
     const batches = new Map();
     for (const obj of [...parent.children]) {
@@ -583,6 +548,10 @@ export function raum() {
       parent.remove(obj);
     }
     for (const [c, gs] of batches) mesh(parent, c, mergeGeometries(gs));
+  }
+  if (typeof document !== "undefined") {
+    markings(frame);
+    upholstery(frame);
   }
   const hinge = new T.Group();
   hinge.position.set(-1.11, 0.948, 0);
