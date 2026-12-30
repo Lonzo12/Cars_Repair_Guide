@@ -1,3 +1,4 @@
+import { engine } from "./engine.js";
 import * as T from "three";
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
@@ -55,7 +56,14 @@ export function raum() {
     return o;
   }
   function box(p, c, x, y, z, w, h, d, r = 0.012) {
-    return mesh(p, c, new RoundedBoxGeometry(w, h, d, 1, r), x, y, z);
+    return mesh(
+      p,
+      c,
+      Math.min(w,h,d)<.011? new T.BoxGeometry(w,h,d):new RoundedBoxGeometry(w,h,d,1,r),
+      x,
+      y,
+      z,
+    );
   }
   function disk(p, c, x, y, z, r, d, axis = "z") {
     const o = mesh(p, c, new T.CylinderGeometry(r, r, d, 36), x, y, z);
@@ -160,9 +168,9 @@ export function raum() {
   // Low bonnet, raked screen, crowned roof and curved hatch.
   const pane = (x, y, z) => [x, y, z * (0.798 - 0.226 * (y - 0.95))];
   const roofEdge = specs.height - 0.035;
-  surface(shell, paint, 44, 16, (u, v) => {
-    const t = 2 * u - 1,
-      x = mix(-2.005 + 0.059 * t * t, -1.126 + 0.058 * t * t, v);
+  const bonnet = new T.Group();
+  const hoodPoint = (t, v) => {
+    const x = mix(-2.005 + 0.059 * t * t, -1.126 + 0.058 * t * t, v);
     return [
       x,
       mix(
@@ -172,7 +180,33 @@ export function raum() {
       ),
       t * side(x, belt(x)),
     ];
-  });
+  };
+  const split = (v) => 0.585 + 0.299 * Math.sin((v * Math.PI) / 2);
+  surface(bonnet, paint, 48, 24, (u, v) =>
+    hoodPoint((u * 2 - 1) * split(v), v),
+  );
+  for (const s of [-1, 1]) {
+    surface(shell, paint, 14, 24, (u, v) =>
+      hoodPoint(s * mix(split(v), 1, u), v),
+    );
+    pipe(
+      shell,
+      trim,
+      0.0026,
+      ...Array.from({ length: 25 }, (_, j) =>
+        hoodPoint(s * split(j / 24), j / 24),
+      ),
+    );
+    pipe(
+      bonnet,
+      paint,
+      0.018,
+      ...[0.12, 0.39, 0.63, 0.84, 0.94].map((v) => {
+        const [x, y, z] = hoodPoint(s * split(v) * 0.76, v);
+        return [x, y - 0.019, z];
+      }),
+    );
+  }
   surface(shell, glass, 40, 15, (u, v) => {
     const t = 2 * u - 1,
       y = mix(0.952, roofEdge, v);
@@ -289,21 +323,6 @@ export function raum() {
     }
   }
   for (const s of [-1, 1]) {
-    const seam = Array.from({ length: 20 }, (_, i) => {
-      const v = i / 19,
-        t = 0.51 + 0.37 * v,
-        x = mix(-2.005 + 0.059 * t * t, -1.126 + 0.058 * t * t, v);
-      return [
-        x,
-        mix(
-          0.77 - 0.009 * t * t,
-          belt(x) + 0.032 * (1 - t * t),
-          Math.min(1, v * 6),
-        ) + 0.002,
-        s * t * side(x, belt(x)),
-      ];
-    });
-    pipe(shell, trim, 0.003, ...seam);
     box(shell, paint, -2.014, 0.361, s * 0.298, 0.014, 0.141, 0.023);
     box(shell, red, 1.973, 0.406, s * 0.602, 0.025, 0.044, 0.134);
     pipe(
@@ -535,76 +554,23 @@ export function raum() {
   box(steering, trim, 0, 0, 0, 0.036, 0.034, 0.32);
   box(steering, trim, 0, -0.09, 0, 0.036, 0.145, 0.043);
   disk(steering, trim, -0.132, 0, 0, 0.043, 0.251, "x");
-  // Approximate service parts. Positions are illustrative.
-  box(frame, alloy, -1.351, 0.534, 0, 0.538, 0.433, 0.677);
-  box(frame, trim, -1.787, 0.531, 0, 0.066, 0.408, 1.225);
-  for (let j = -23; j <= 23; j++)
-    box(frame, alloy, -1.821, 0.53, j * 0.025, 0.01, 0.351, 0.006);
-  const oil = part("oil", -1.333, 0.768, -0.038);
-  box(oil, alloy, 0, 0, 0, 0.372, 0.108, 0.591, 0.035);
-  for (const x of [-0.112, 0.112])
-    box(oil, chrome, x, 0.056, 0, 0.114, 0.051, 0.512, 0.024);
-  for (let i = 0; i < 4; i++) {
-    const z = i * 0.115 - 0.172;
-    pipe(
-      frame,
-      alloy,
-      0.037,
-      [-1.53, 0.652, z],
-      [-1.65, 0.587, z],
-      [-1.645, 0.406, z * 0.436],
-      [-1.52, 0.26, 0],
-    );
-    disk(oil, rubber, 0, 0.059, z, 0.031, 0.051, "y");
-    pipe(
-      oil,
-      trim,
-      0.009,
-      [0, 0.085, z],
-      [0.03, 0.106, z],
-      [0.127, 0.095, 0.243],
-      [0.221, 0.031, 0.27],
-    );
-  }
-  disk(oil, rubber, -0.107, 0.096, 0.165, 0.051, 0.039, "y");
-  const battery = part("battery", -1.472, 0.626, 0.505);
-  box(battery, 0xe6e4dc, 0, 0, 0, 0.295, 0.207, 0.179);
-  box(battery, rubber, 0, 0.111, 0, 0.302, 0.033, 0.185);
-  box(battery, trim, 0, 0.141, 0, 0.045, 0.021, 0.2);
-  for (const s of [-1, 1]) {
-    disk(battery, alloy, s * 0.109, 0.148, 0.047, 0.017, 0.041, "y");
-    if (s > 0) box(battery, red, 0.109, 0.153, 0.047, 0.059, 0.041, 0.061);
-    pipe(
-      frame,
-      s > 0 ? red : rubber,
-      0.011,
-      [-1.472 + s * 0.109, 0.778, 0.552],
-      [-1.46 + s * 0.127, 0.739, 0.638],
-      [-1.222, 0.512, 0.61],
-    );
-  }
-  const filter = part("filter", -1.247, 0.697, -0.506);
-  box(filter, trim, 0, 0, 0, 0.315, 0.176, 0.235);
-  box(filter, rubber, 0, 0.028, 0, 0.333, 0.019, 0.251);
-  for (let i = -4; i <= 4; i++)
-    box(filter, rubber, i * 0.031, 0.091, 0, 0.012, 0.012, 0.196);
-  pipe(
+  engine({
     frame,
+    part,
+    box,
+    disk,
+    pipe,
+    paint,
+    chrome,
+    alloy,
+    trim,
     rubber,
-    0.055,
-    [-1.1, 0.714, -0.52],
-    [-1.027, 0.738, -0.473],
-    [-1.024, 0.744, -0.223],
-    [-1.174, 0.734, -0.169],
-  );
-  const washer = part("washer", -1.072, 0.66, 0.515);
-  box(washer, 0xe7f7ff, 0, 0, 0, 0.218, 0.241, 0.176, 0.043);
-  disk(washer, 0xe7f7ff, 0, 0.139, 0, 0.043, 0.117, "y");
-  disk(washer, 0x2455ab, 0, 0.205, 0, 0.053, 0.023, "y");
+    red,
+  });
   // Batch fixed meshes by surface finish and visibility group for mobile.
   while (steering.children.length) frame.attach(steering.children[0]);
   frame.remove(steering);
-  for (const parent of [shell, frame, ...Object.values(parts)]) {
+  for (const parent of [shell, frame, bonnet, ...Object.values(parts)]) {
     const batches = new Map();
     for (const obj of [...parent.children]) {
       obj.updateMatrix();
@@ -618,5 +584,10 @@ export function raum() {
     }
     for (const [c, gs] of batches) mesh(parent, c, mergeGeometries(gs));
   }
-  return { shell, frame, parts };
+  const hinge = new T.Group();
+  hinge.position.set(-1.11, 0.948, 0);
+  bonnet.position.copy(hinge.position).negate();
+  hinge.add(bonnet);
+  shell.add(hinge);
+  return { shell, frame, parts, hinge };
 }

@@ -29,9 +29,8 @@ export function viewer(host, id) {
   const light = new T.DirectionalLight(0xfff9ee, 2.15);
   light.position.set(-4, 7, 4);
   scene.add(light, new T.HemisphereLight(0xffffff, 0xb2b7cf, 1.12));
-  const { shell, frame, parts } = raum();
+  const { shell, frame, parts, hinge } = raum();
   scene.add(shell, frame, ...Object.values(parts));
-  const orange = 0xff5900;
   const shade = document.createElement("canvas");
   shade.width = shade.height = 128;
   const ctx = shade.getContext("2d"),
@@ -51,12 +50,7 @@ export function viewer(host, id) {
   );
   shadow.rotation.x = -Math.PI / 2;
   frame.add(shadow);
-  parts[id].traverse((o) => {
-    if (o.material) {
-      o.material.color.lerp(new T.Color(orange), 0.58);
-      o.material.emissive.set(0x471500);
-    }
-  });
+  const modes = ["Кузов", "Внутри", "Салон", "Мотор", "Деталь"];
   let mode = 0;
   const draw = () => renderer.render(scene, camera);
   controls.addEventListener("change", draw);
@@ -66,19 +60,39 @@ export function viewer(host, id) {
     host.parentElement.classList.toggle("cabin", cabin);
     camera.fov = cabin ? 94 : 36;
     camera.updateProjectionMatrix();
-    shell.visible = mode === 0 || cabin;
-    frame.visible = mode !== 3;
-    for (const [k, p] of Object.entries(parts))
-      p.visible =
-        mode === 3
-          ? k === id
-          : mode === 1
-            ? !["lamp", "wiper"].includes(k) || k === id
-            : ["lamp", "wiper"].includes(k);
-    const target = mode === 3 ? parts[id].position : new T.Vector3(0, 0.8, 0);
+    const engine = mode === 3,
+      detail = mode === 4,
+      cutaway = mode === 1;
+    host.parentElement.classList.toggle("engine", engine);
+    hinge.rotation.z = engine ? -1.17 : 0;
+    shell.visible = !detail && !cutaway;
+    frame.visible = !detail;
+    for (const [key, p] of Object.entries(parts)) {
+      const exterior = ["lamp", "wiper"].includes(key);
+      p.visible = detail ? key === id : engine || exterior || cutaway;
+      if (cutaway && exterior && key !== id) p.visible = false;
+    }
+    parts[id].traverse((o) => {
+      if (o.material) o.material.emissive.set(cutaway ? 0xa43400 : 0);
+    });
+    const target = detail
+      ? parts[id].position
+      : engine
+        ? new T.Vector3(-1.456, 0.724, 0)
+        : new T.Vector3(0, 0.8, 0);
     controls.target.copy(target);
-    const size =
-      mode === 3 ? { lamp: 2, wiper: 1.55, oil: 1 }[id] || 0.75 : 4.8;
+    const size = detail
+      ? {
+          lamp: 1.92,
+          wiper: 1.44,
+          oil: 0.74,
+          battery: 0.52,
+          filter: 0.48,
+          washer: 0.57,
+        }[id]
+      : engine
+        ? 1.77
+        : 4.8;
     const dist =
       (size * (mode === 1 ? 1.98 : 1.67)) / Math.min(camera.aspect, 1.23);
     controls.minDistance = dist * 0.18;
@@ -87,6 +101,10 @@ export function viewer(host, id) {
       .set(-1.45, mode === 1 ? 2.2 : 0.55, 1.65)
       .setLength(dist)
       .add(target);
+    if (engine) {
+      camera.position.set(-1.17, 1.78, -0.164).setLength(dist).add(target);
+      controls.maxPolarAngle = 1.35;
+    } else controls.maxPolarAngle = Math.PI;
     if (cabin) {
       controls.minDistance = 0.27;
       controls.maxDistance = 0.61;
@@ -99,7 +117,7 @@ export function viewer(host, id) {
     );
     draw();
   }
-  ["Кузов", "Внутри", "Салон", "Деталь"].forEach((name, i) => {
+  modes.forEach((name, i) => {
     const b = document.createElement("button");
     b.textContent = name;
     b.onclick = () => {
