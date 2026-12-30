@@ -3,7 +3,7 @@ import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
 const counts={a244l_case:74,a244l_differential:106,a244l_transaxle_partial:340};
 for(const [id,n] of Object.entries(counts))assert.equal(validateAssembly(vid,getAssembly(vid,id)),n);
-assert.equal(filterParts(getVehicle(vid)).length,1252);
+assert.equal(filterParts(getVehicle(vid)).length,1276);
 const all=assemblyInstances(getAssembly(vid,'a244l_transaxle_partial'));
 assert.equal(new Set(all.map(x=>x.partId)).size,90);
 for(const [id,prefix] of [['a244l_case','case/'],['a244l_differential','differential/'],['a244l_converter_interface','converter/']]){

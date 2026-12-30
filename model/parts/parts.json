@@ -21469,6 +21469,446 @@
         "https://ecom.eraspares.com/EC/print.asp?referenza=J3302123"
       ],
       "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 2WD по EPC и размерам аналогов. Диаметры аналога явно указаны; контуры кулака, размеры отдельных деталей, число шариков и вентиляционных лопаток, посадки и зазоры оценочные. Не заводская CAD, не регламент ремонта."
+    },
+    {
+      "id": "engine.brakes.front_brake_body_lh",
+      "nameRu": "Левый плавающий корпус переднего суппорта с открытым цилиндром",
+      "nameEn": "Left front floating caliper hollow housing",
+      "asset": "public/parts/raum-5efe/front-brake-body-lh.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; OE цилиндр в сборе; корпус разделён с остальными деталями",
+      "oemReference": "47750-10111",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов."
+    },
+    {
+      "id": "engine.brakes.front_brake_body_rh",
+      "nameRu": "Правый плавающий корпус переднего суппорта с открытым цилиндром",
+      "nameEn": "Right front floating caliper hollow housing",
+      "asset": "public/parts/raum-5efe/front-brake-body-rh.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; OE цилиндр в сборе; корпус разделён с остальными деталями",
+      "oemReference": "47730-10111",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов."
+    },
+    {
+      "id": "engine.brakes.front_brake_carrier",
+      "nameRu": "Скоба переднего суппорта с пазами колодок и отверстиями направляющих",
+      "nameEn": "Front caliper mounting carrier",
+      "asset": "public/parts/raum-5efe/front-brake-carrier.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; один каталожный номер для обеих сторон",
+      "oemReference": "47721-10010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов."
+    },
+    {
+      "id": "engine.brakes.front_brake_piston",
+      "nameRu": "Полый стальной поршень переднего суппорта",
+      "nameEn": "Front caliper hollow steel piston",
+      "asset": "public/parts/raum-5efe/front-brake-piston.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; D51 по аналогу Febest; высота оценочная",
+      "oemReference": "47731-12150",
+      "dimensionsMm": {
+        "outerDiameter": 51
+      },
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов."
+    },
+    {
+      "id": "engine.brakes.front_brake_piston_pressure_seal",
+      "nameRu": "Кольцевая манжета гидравлического поршня",
+      "nameEn": "Brake caliper piston pressure seal",
+      "asset": "public/parts/raum-5efe/front-brake-piston-pressure-seal.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; деталь комплекта цилиндра",
+      "oemReference": "04479-12091",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов."
+    },
+    {
+      "id": "engine.brakes.front_brake_piston_dust_boot",
+      "nameRu": "Эластичный защитный пыльник поршня",
+      "nameEn": "Caliper piston dust boot",
+      "asset": "public/parts/raum-5efe/front-brake-piston-dust-boot.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; деталь комплекта цилиндра",
+      "oemReference": "04479-12091",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов."
+    },
+    {
+      "id": "engine.brakes.front_brake_piston_boot_ring",
+      "nameRu": "Разрезное кольцо фиксации пыльника поршня",
+      "nameEn": "Caliper piston boot retaining ring",
+      "asset": "public/parts/raum-5efe/front-brake-piston-boot-ring.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "90522-61001",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов."
+    },
+    {
+      "id": "engine.brakes.front_brake_pad",
+      "nameRu": "Тормозная колодка переднего диска с отдельной геометрией накладки и стальной основы",
+      "nameEn": "Front disc brake bonded friction pad",
+      "asset": "public/parts/raum-5efe/front-brake-pad.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; OE комплект колодок; толщина и форма оценочные",
+      "oemReference": "04465-16120",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов."
+    },
+    {
+      "id": "engine.brakes.front_brake_shim_flat",
+      "nameRu": "Плоская антискрипная накладка тормозной колодки",
+      "nameEn": "Flat brake pad anti-squeal shim",
+      "asset": "public/parts/raum-5efe/front-brake-shim-flat.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; деталь комплекта",
+      "oemReference": "04945-13020",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.brakes.front_brake_shim_slotted",
+      "nameRu": "Прорезная антискрипная пружинная накладка",
+      "nameEn": "Slotted brake pad anti-squeal shim",
+      "asset": "public/parts/raum-5efe/front-brake-shim-slotted.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; деталь комплекта",
+      "oemReference": "04945-13020",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.brakes.front_brake_pad_support_one",
+      "nameRu": "Пружинная опорная пластина колодки №1",
+      "nameEn": "Front brake pad support plate No.1",
+      "asset": "public/parts/raum-5efe/front-brake-pad-support-one.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "47716-20140",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.brakes.front_brake_pad_support_two",
+      "nameRu": "Пружинная опорная пластина колодки №2",
+      "nameEn": "Front brake pad support plate No.2",
+      "asset": "public/parts/raum-5efe/front-brake-pad-support-two.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "47717-20140",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.brakes.front_brake_pad_wear_indicator",
+      "nameRu": "Пружинный механический индикатор износа колодки",
+      "nameEn": "Brake pad wear indicator",
+      "asset": "public/parts/raum-5efe/front-brake-pad-wear-indicator.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "47771-12050",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.brakes.front_brake_slide_bush_one",
+      "nameRu": "Полая втулка направляющей суппорта №1",
+      "nameEn": "Caliper sliding guide sleeve No.1",
+      "asset": "public/parts/raum-5efe/front-brake-slide-bush-one.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "47769-12030",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов."
+    },
+    {
+      "id": "engine.brakes.front_brake_slide_bush_two",
+      "nameRu": "Полая втулка направляющей суппорта №2",
+      "nameEn": "Caliper sliding guide sleeve No.2",
+      "asset": "public/parts/raum-5efe/front-brake-slide-bush-two.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "47779-16010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов."
+    },
+    {
+      "id": "engine.brakes.front_brake_slide_bolt_one",
+      "nameRu": "Болт направляющей суппорта №1",
+      "nameEn": "Caliper cylinder slide bolt No.1",
+      "asset": "public/parts/raum-5efe/front-brake-slide-bolt-one.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "90119-09003",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов."
+    },
+    {
+      "id": "engine.brakes.front_brake_slide_bolt_two",
+      "nameRu": "Болт направляющей суппорта №2",
+      "nameEn": "Caliper cylinder slide bolt No.2",
+      "asset": "public/parts/raum-5efe/front-brake-slide-bolt-two.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "90119-09004",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов."
+    },
+    {
+      "id": "engine.brakes.front_brake_slide_dust_boot",
+      "nameRu": "Полый резиновый пыльник втулки направляющей",
+      "nameEn": "Caliper slide guide dust boot",
+      "asset": "public/parts/raum-5efe/front-brake-slide-dust-boot.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "47775-32010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов."
+    },
+    {
+      "id": "engine.brakes.front_brake_mount_bolt",
+      "nameRu": "Болт крепления скобы суппорта к поворотному кулаку",
+      "nameEn": "Front caliper mounting hex bolt",
+      "asset": "public/parts/raum-5efe/front-brake-mount-bolt.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "90119-12040",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов."
+    },
+    {
+      "id": "engine.brakes.front_brake_bleeder",
+      "nameRu": "Штуцер прокачки с открытым продольным каналом",
+      "nameEn": "Brake caliper hollow bleeder plug",
+      "asset": "public/parts/raum-5efe/front-brake-bleeder.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; геометрия канала оценочная",
+      "oemReference": "47547-20010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов."
+    },
+    {
+      "id": "engine.brakes.front_brake_bleeder_cap",
+      "nameRu": "Резиновый защитный колпачок штуцера прокачки",
+      "nameEn": "Bleeder protective rubber cap",
+      "asset": "public/parts/raum-5efe/front-brake-bleeder-cap.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "31478-30010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов."
+    },
+    {
+      "id": "engine.brakes.front_brake_dust_shield_lh",
+      "nameRu": "Левый защитный щиток переднего тормозного диска",
+      "nameEn": "Left front brake dust shield",
+      "asset": "public/parts/raum-5efe/front-brake-dust-shield-lh.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "47782-10070",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов."
+    },
+    {
+      "id": "engine.brakes.front_brake_dust_shield_rh",
+      "nameRu": "Правый защитный щиток переднего тормозного диска",
+      "nameEn": "Right front brake dust shield",
+      "asset": "public/parts/raum-5efe/front-brake-dust-shield-rh.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "47781-10070",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов."
+    },
+    {
+      "id": "engine.brakes.front_brake_dust_shield_bolt",
+      "nameRu": "Малый болт крепления защитного щитка",
+      "nameEn": "Brake dust shield mounting bolt",
+      "asset": "public/parts/raum-5efe/front-brake-dust-shield-bolt.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "90109-06134",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X axial, local Y radial for caliper; centre around pad or part",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-disc-brake-caliper-dust-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/676/676b38f5c069e537a8cafe9aa722f313.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/2/diagram/4705/illustration/470462",
+        "https://febest.co.ke/site/products/page/152/sort/code.desc",
+        "https://www.frenkit.es/files/2020/02/figures.pdf#page=37"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 по EPC. Диаметр поршня 51 мм по каталогу аналога Febest 0176-AE110F с OE 47731-12150. Остальные размеры, профили, внутренние каналы, форма фрикционных накладок и позиции оценочные. Не заводская CAD, не руководство ремонта или проверки тормозов.",
+      "minimumTriangles": 48
     }
   ],
   "integration": {
