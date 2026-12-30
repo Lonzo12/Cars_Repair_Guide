@@ -402,9 +402,9 @@ for name,expected in checks:
   # two X levels centered at ±1.78 and ±5.34 mm.
   for centre in [-5.34,-1.78,1.78,5.34]:
    assert any(abs(1000*x.x-(centre-.52))<.05 for x in v),'rib crown profile missing'
- if name in ('shortblock-crank-pulley.glb','cooling-pump-pulley.glb','alternator-pulley.glb'):
-  prefix={'shortblock-crank-pulley.glb':'shortblock.crank_pulley.visual_poly_v_track','cooling-pump-pulley.glb':'cooling.pump.pulley.pressed_grooved_rim','alternator-pulley.glb':'alternator.pulley.visual_poly_v_grooves'}[name]
-  root={'shortblock-crank-pulley.glb':.053,'cooling-pump-pulley.glb':.052,'alternator-pulley.glb':.026}[name]
+ if name in ('shortblock-crank-pulley.glb','shortblock-crank-pulley-secondary.glb','cooling-pump-pulley.glb','alternator-pulley.glb'):
+  prefix={'shortblock-crank-pulley.glb':'shortblock.crank_pulley.visual_poly_v_track','shortblock-crank-pulley-secondary.glb':'shortblock.crank_pulley2.open_four_pk_cup','cooling-pump-pulley.glb':'cooling.pump.pulley.pressed_grooved_rim','alternator-pulley.glb':'alternator.pulley.visual_poly_v_grooves'}[name]
+  root={'shortblock-crank-pulley.glb':.053,'shortblock-crank-pulley-secondary.glb':.053,'cooling-pump-pulley.glb':.052,'alternator-pulley.glb':.026}[name]
   for centre in [-.00534,-.00178,.00178,.00534]:
    if name.startswith('alternator'):hit,pt=ray(prefix,(.075,0,centre),(-1,0,0));rad=pt.x if hit else 0
    else:hit,pt=ray(prefix,(centre,.075,0),(0,-1,0));rad=pt.y if hit else 0

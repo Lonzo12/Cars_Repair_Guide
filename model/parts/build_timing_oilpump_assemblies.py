@@ -98,11 +98,11 @@ inst(g,'engine.shortblock.crank_timing_pulley',[0,0,0],[.13,0,0])
 inst(g,'engine.shortblock.crank_timing_guide',[.017,0,0],[.17,0,0])
 inst(g,'engine.shortblock.crank_key',[.002,0,-.014],[.18,.045,0])
 inst(g,'engine.shortblock.crank_pulley',[.034,0,0],[.32,0,0])
-inst(g,'engine.shortblock.crank_pulley_secondary',[.054,0,0],[.37,0,0])
-inst(g,'engine.shortblock.crank_pulley_bolt',[.067,0,0],[.43,0,0],r=(0,0,-pi/2))
+inst(g,'engine.shortblock.crank_pulley_secondary',[.060,0,0],[.37,0,0])
+inst(g,'engine.shortblock.crank_pulley_bolt',[.065,0,0],[.43,0,0],r=(0,0,-pi/2))
 for i in range(4):
  a=i*pi/2
- inst(g,'engine.shortblock.secondary_pulley_bolt',[.062,.029*math.cos(a),.029*math.sin(a)],[.42,.025*math.cos(a),.025*math.sin(a)],f'aux_pulley_bolt_{i+1}',(0,0,-pi/2))
+ inst(g,'engine.shortblock.secondary_pulley_bolt',[.065,.029*math.cos(a),.029*math.sin(a)],[.42,.025*math.cos(a),.025*math.sin(a)],f'aux_pulley_bolt_{i+1}',(0,0,-pi/2))
 g=group('tensioners','Ролики, пружина и крепления')
 for i,(part,y,z) in enumerate([('idler-one',.095,-.018),('idler-two',.200,.035)],1):
  inst(g,part,[0,y,z],[.13,0,0])

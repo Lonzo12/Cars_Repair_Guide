@@ -279,10 +279,13 @@ for i in range(4):
  # actual holes in machined hub beyond bore, count/position visual.
  cut(pulley[0],cylinder('_pulley_mount_bore',4.2,39,(0,y,z),steel,axis='X',verts=56))
 group('crankshaft_pulley_13470_11030',pulley,'shortblock-crank-pulley.glb')
-second=[lathe('shortblock.crank_pulley2.open_cup',[(14.2,-3),(33,-3),(36,-4),(53,-4),(56,-1),(56,2),(51,5),(45,7),(36,6),(34,2),(14.2,2)],steel,n=104,axis='X')]
+import sys
+sys.path.insert(0,str(P))
+from secondary_drive_datum import secondary_profile
+second=[lathe('shortblock.crank_pulley2.open_four_pk_cup',secondary_profile(),steel,n=128,axis='X')]
 for i in range(4):
  a=2*pi*i/4;y,z=29*cos(a),29*sin(a)
- cut(second[0],cylinder('_secondary_pulley_bore',4.2,20,(0,y,z),steel,axis='X',verts=56))
+ cut(second[0],cylinder('_secondary_pulley_bore',4.2,40,(0,y,z),steel,axis='X',verts=56))
 group('crankshaft_secondary_pulley_44319_10011',second,'shortblock-crank-pulley-secondary.glb')
 # Radial lip seals and rear carrier. Visual lip cross sections and mount holes;
 # no verified tolerances or installation advice.

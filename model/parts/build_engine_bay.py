@@ -5,6 +5,7 @@ Hose inventory is deliberately kept as a separate layout until routing and
 mounts can be validated, rather than displaying impossible hose connections.
 """
 import json,math
+from secondary_drive_datum import centres,SECONDARY_X
 from pathlib import Path
 P=Path(__file__).resolve().parent
 path=P/'assemblies.json';m=json.loads(path.read_text())
@@ -54,6 +55,9 @@ def angles(a):
  else:x=math.atan2(a[2][1],a[1][1]);z=0
  return [round(v,9) for v in [x,y,z]]
 def R(v):return [round(x,8) for x in v]
+secondary_centres=centres()
+ac_offset=[SECONDARY_X,*secondary_centres[1][1:]]
+ps_offset=[SECONDARY_X,*secondary_centres[2][1:]]
 specs=[
  ('engine_core','Двигатель — блок, ГБЦ, ГРМ, масляный насос',[0,0,0],[0,0,0],[0,-.06,-.27],.60,None),
  ('intake_manifold','Впускной коллектор',[0,.242,-.093],[0,0,0],[0,.13,-.35],.7,None),
@@ -64,6 +68,9 @@ specs=[
  ('thermostat_inlet','Термостат и входная трубка',[-.218,.145,-.115],[0,pi,0],[-.32,.04,-.1],.68,{'thermostat-housing','thermostat-inlet','inlet-pipe','inlet-pipe-clamp','inlet-pipe-bolt','cover_bolt_1','cover_bolt_2'}),
  ('alternator_70','Генератор 70 А',[.240,.12997985,.17172520],[0,0,-pi/2],[.30,.10,.22],.70,{'front_frame','rear_frame','rear_cover','pulley','pulley_nut','stator'}),
  ('accessory_drive','Привод генератора и помпы 4PK820',[.263,0,0],[0,0,0],[.32,.13,.12],.70,None),
+ ('ac_compressor','Компрессор кондиционера и муфта',ac_offset,[0,0,0],[.12,-.16,-.43],.68,{'clutch-rotor','clutch-friction-disc','clutch-hub','centre-bolt','front-housing','chamber','rear-cover','stator-case','stator-connector','stator-lead','mount-bracket',*(f'clutch-strap-{i}' for i in range(1,4)),*(f'clutch-rivet-{i}-{j}' for i in range(1,4) for j in [1,2]),*(f'cap-bolt-{i}' for i in range(1,5)),*(f'compressor-bolt-{i}' for i in range(1,4)),*(f'bracket-bolt-{i}' for i in range(1,5))}),
+ ('power_steering_pump_core','Насос ГУР и его крепления',ps_offset,[0,0,0],[.22,.22,-.40],.68,{'pulley','pulley-nut','front-housing','rear-cover','snap-cover','pressure-union','suction-union','pump-bracket','adjusting-strut','mount-spacer','pivot-bolt','lower-pump-mount-bolt','adjusting-bolt','lock-nut',*(f'suction-bolt-{i}' for i in range(1,3)),*(f'strut-bolt-{i}' for i in range(1,3)),*(f'bracket-bolt-{i}' for i in range(1,4)),*(f'adjust-nut-{i}' for i in range(1,3))}),
+ ('secondary_accessory_drive','Привод ГУР и кондиционера 4PK1100',[SECONDARY_X,0,0],[0,0,0],[.42,0,-.24],.68,None),
  ('starter_08','Стартер — рядом с картером маховика',[-.235,.02,.145],[0,0,-pi/2],[-.35,-.04,.19],.70,{'drive_housing','yoke','rear_frame','rear_cover','solenoid','terminal_nut'}),
  ('radiator_module','Радиатор, вентилятор и теплообменник АКПП',[0,.125,.390],[0,0,0],[0,0,.46],.64,None),
  ('coolant_reservoir','Расширительный бачок',[.360,-.075,.280],[0,-pi/2,0],[.34,.03,.30],.60,{'tank','cap','bracket','bracket_bolt'}),
@@ -77,8 +84,11 @@ aliases={
  'accessory_drive/crank-pulley':'engine_core/timing_drive/engine.shortblock.crank_pulley',
  'accessory_drive/pump-pulley':'water_pump/pump-pulley',
  'accessory_drive/alternator-pulley':'alternator_70/pulley',
+ 'secondary_accessory_drive/secondary-crank-pulley':'engine_core/timing_drive/engine.shortblock.crank_pulley_secondary',
+ 'secondary_accessory_drive/compressor-pulley':'ac_compressor/clutch-rotor',
+ 'secondary_accessory_drive/ps-pulley':'power_steering_pump_core/pulley',
 }
-for key in aliases:assert key.startswith('accessory_drive/')
+for key in aliases:assert key.startswith(('accessory_drive/','secondary_accessory_drive/'))
 
 for source,title,offset,rot,explode,scale,overview in specs:
  a=by[source];r=mat_xyz(rot)
@@ -86,6 +96,8 @@ for source,title,offset,rot,explode,scale,overview in specs:
  # Some standalone catalog IDs are the full stable part ID rather than slug.
  # Include physical instances by name explicitly, never by part count.
  sec={'id':source,'title':title,'sourceAssembly':source,'groupIds':[]};sections.append(sec)
+ shared=[v for k,v in aliases.items() if k.startswith(source+'/')]
+ if shared:sec['sharedInstanceIds']=shared
  for orig in a['groups']:
   g=dict(id=source+'__'+orig['id'],title=orig['title'],instances=[])
   for i in orig['instances']:
@@ -104,7 +116,7 @@ for source,title,offset,rot,explode,scale,overview in specs:
   if g['instances']:groups.append(g);sec['groupIds'].append(g['id'])
 raw=sum(len(g['instances']) for source,*_ in specs for g in by[source]['groups'])
 assert raw-len(aliases)==len(ids) and len(initial)==len(set(initial)) and set(initial)<=ids
-bay=dict(id='engine_bay',title='Моторный отсек Toyota Raum — компоновка систем',subtitle='Двигатель · впуск · выпуск · топливо · ремённый привод · охлаждение',group='engine_core',description='Предварительная единая учебная компоновка уже созданных физических узлов: ядро двигателя, впускной и выпускной коллекторы, дроссельный узел, топливная рампа, водяной насос, термостат, стартер, генератор, ремённый привод 4PK820, радиатор и расширительный бачок. Узлы размещены ориентировочно по каталожным позициям и прежней наглядной модели 5E-FE; точные посадочные координаты не подтверждены. Картер коробки передач, компрессор кондиционера и насос ГУР со вторым ремнём, воздушный короб, выпускная магистраль, кузов и фактическая трасса шлангов ещё предстоят; шланги и хомуты представлены отдельной раскладкой вне начального вида; неподключённый шланг бачка также скрыт по умолчанию. Разборка и независимый выбор всех имеющихся физических компонентов доступны; три общих шкива ремённого привода сведены к исходным физическим экземплярам, без дублирования. Не заводской CAD, не полная машина и не регламент ремонта.',sources=list(dict.fromkeys(s for source,*_ in specs for s in by[source].get('sources',[]))),direction=[1.3,.9,-1.6],groups=groups,sections=sections,initialVisible=initial,physicalAliases=aliases)
+bay=dict(id='engine_bay',title='Моторный отсек Toyota Raum — компоновка систем',subtitle='Двигатель · впуск · выпуск · топливо · ремённый привод · охлаждение',group='engine_core',description='Предварительная единая учебная компоновка уже созданных физических узлов: ядро двигателя, впускной и выпускной коллекторы, дроссельный узел, топливная рампа, водяной насос, термостат, стартер, генератор, оба ременных привода 4PK820 и 4PK1100, насос ГУР, компрессор кондиционера, радиатор и расширительный бачок. Узлы размещены ориентировочно по каталожным позициям и прежней наглядной модели 5E-FE; точные посадочные координаты не подтверждены. Схема двух ремней по руководству; насос ГУР и кондиционер расположены по другую сторону генератора и помпы, визуальные межосевые расстояния скомпонованы без измерения заводских координат. Картер коробки передач, бачок ГУР и его магистрали, воздушный короб, выпускная магистраль, кузов и фактическая трасса шлангов ещё предстоят; шланги и хомуты представлены отдельной раскладкой вне начального вида; неподключённый шланг бачка также скрыт по умолчанию. Разборка и независимый выбор всех имеющихся физических компонентов доступны; шесть общих шкивов двух ременных приводов сведены к исходным физическим экземплярам, без дублирования. Не заводской CAD, не полная машина и не регламент ремонта.',sources=list(dict.fromkeys(s for source,*_ in specs for s in by[source].get('sources',[]))),direction=[1.3,.9,-1.6],groups=groups,sections=sections,initialVisible=initial,physicalAliases=aliases)
 m['assemblies']=[x for x in m['assemblies'] if x['id'] not in (bay['id'],hoses['id'])]
 m['assemblies'].append(hoses)
 m['assemblies'].insert(0,bay)

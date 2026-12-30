@@ -2113,6 +2113,22 @@ button:disabled {
 .assembly-section-link svg {
   flex: none;
 }
+.assembly-shared-parts {
+  border-top: 1px solid #e7d0b8;
+  margin-top: 8px;
+  padding: 8px 3px 0;
+}
+.assembly-shared-parts > small {
+  display: block;
+  padding: 0 5px;
+  color: #6a5546;
+  font-size: 11px;
+}
+.assembly-shared-parts .assembly-section-link {
+  padding: 5px;
+  overflow-wrap: anywhere;
+}
+
 .assembly-section .assembly-group summary label {
   overflow-wrap: anywhere;
 }

@@ -26,7 +26,8 @@
     "test:accessory": "node test-accessory-drive.mjs",
     "test:mounts": "node test-engine-mounts.mjs",
     "test:aircon": "node test-ac-compressor.mjs",
-    "test:ps": "node test-ps-pump.mjs"
+    "test:ps": "node test-ps-pump.mjs",
+    "test:secondary": "node test-secondary-drive-layout.mjs && node test-secondary-drive-browser.mjs && node test-secondary-bay.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^6.0.0",

@@ -456,8 +456,20 @@ function assemblyPage(main, vehicle, assembly) {
   const progressive = Array.isArray(assembly.initialVisible);
   const hierarchical = progressive && Array.isArray(assembly.sections);
   const groupsById = new Map(assembly.groups.map((g) => [g.id, g]));
+  const instancesById = new Map(instances.map((i) => [i.id, i]));
   const sectionInstances = (section) =>
-    section.groupIds.flatMap((id) => groupsById.get(id).instances);
+    section.groupIds.flatMap((id) => groupsById.get(id).instances)
+      .concat((section.sharedInstanceIds || []).map((id) => instancesById.get(id)));
+  // A belt and another subsystem can use the same physical pulley. Reuse
+  // its canonical ID for section visibility, never instantiate another mesh.
+  const renderShared = (section) => {
+    const shared = (section.sharedInstanceIds || []).map((id) => instancesById.get(id));
+    if (!shared.length) return "";
+    return `<div class="assembly-shared-parts"><small>Общие детали (без дубликатов):</small>${shared.map((i) => {
+      const p = getPart(vehicle.id, i.partId);
+      return `<a class="assembly-section-link" href="${partHref(vehicle.id,p.id)}">${esc(p.nameRu)} ${icon(ArrowUpRight)}</a>`;
+    }).join("")}</div>`;
+  };
   const renderGroup = (g, open = false) =>
     `<details class="assembly-group" ${open ? "open" : ""}><summary><input type="checkbox" data-group-check="${esc(g.id)}" aria-label="Показать детали узла ${esc(g.title)}" checked disabled><span class="assembly-group-title">${esc(g.title)}</span><span class="assembly-group-actions"><small>${g.instances.length}</small><button type="button" data-isolate-group="${esc(g.id)}" aria-label="Изолировать узел ${esc(g.title)}" aria-pressed="false" disabled>Только узел</button></span></summary><div class="assembly-group-items">${g.instances
       .map((inst) => {
@@ -469,7 +481,7 @@ function assemblyPage(main, vehicle, assembly) {
     ? assembly.sections
         .map(
           (section) =>
-            `<details class="assembly-section"><summary><input type="checkbox" data-section-check="${esc(section.id)}" aria-label="Показать детали системы ${esc(section.title)}" disabled><span class="assembly-section-title">${esc(section.title)}</span><span class="assembly-group-actions"><small>${sectionInstances(section).length}</small><button type="button" data-isolate-section="${esc(section.id)}" aria-label="Изолировать систему ${esc(section.title)}" aria-pressed="false" disabled>Только узел</button></span></summary><div class="assembly-section-items"><a class="assembly-section-link" href="${assemblyHref(vehicle.id, section.sourceAssembly)}">Открыть отдельную сборку ${icon(ArrowUpRight)}</a>${section.groupIds.map((id) => renderGroup(groupsById.get(id))).join("")}</div></details>`,
+            `<details class="assembly-section"><summary><input type="checkbox" data-section-check="${esc(section.id)}" aria-label="Показать детали системы ${esc(section.title)}" disabled><span class="assembly-section-title">${esc(section.title)}</span><span class="assembly-group-actions"><small>${sectionInstances(section).length}</small><button type="button" data-isolate-section="${esc(section.id)}" aria-label="Изолировать систему ${esc(section.title)}" aria-pressed="false" disabled>Только узел</button></span></summary><div class="assembly-section-items"><a class="assembly-section-link" href="${assemblyHref(vehicle.id, section.sourceAssembly)}">Открыть отдельную сборку ${icon(ArrowUpRight)}</a>${section.groupIds.map((id) => renderGroup(groupsById.get(id))).join("")}${renderShared(section)}</div></details>`,
         )
         .join("")
     : assembly.groups

@@ -175,6 +175,14 @@ export function validateAssembly(vehicleId, assembly) {
       )
         throw new Error("Invalid assembly section: " + section.id);
       sectionIds.add(section.id);
+      if (section.sharedInstanceIds != null) {
+        const shared = section.sharedInstanceIds;
+        const own = new Set(section.groupIds.flatMap((g) =>
+          assembly.groups.find((x) => x.id === g)?.instances.map((x) => x.id) || []));
+        if (!Array.isArray(shared) || new Set(shared).size !== shared.length ||
+            shared.some((id) => !ids.has(id) || own.has(id)))
+          throw new Error("Invalid shared section instances: " + section.id);
+      }
       for (const group of section.groupIds) {
         if (!groups.has(group) || covered.has(group))
           throw new Error("Invalid section group: " + group);

@@ -124,7 +124,10 @@ def belt(name,base,target):
  save(name,[o])
  print(name,'nominal effective path',length(w),'visual wheel centers',w,flush=True)
 belt('alternator-belt',[(0,0,56),(186,65,55),(137,181,29)],820)
-belt('ac-ps-belt',[(0,0,56),(245,140,45),(0,180,55)],1100)
+import sys
+sys.path.insert(0,str(P))
+from secondary_drive_datum import SECONDARY_BASE,SECONDARY_LENGTH
+belt('ac-ps-belt',SECONDARY_BASE,SECONDARY_LENGTH)
 # Stamped generator adjusting bar with elongated arcuate slot, fixed eye.
 # Original illustrative positions, based on EPC 16381-11030.
 outline=[(-15,-12),(-15,55),(-7,83),(4,121),(10,159),(38,159),(42,145),(36,121),(30,79),(13,49),(13,-12)]

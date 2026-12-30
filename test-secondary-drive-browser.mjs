@@ -1,0 +1,30 @@
+import assert from "node:assert/strict";
+import {chromium} from "playwright";
+import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref} from "./vehicle-registry.js";
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||"/usr/bin/chromium",args:["--enable-unsafe-swiftshader","--use-gl=angle","--use-angle=swiftshader"]});
+const root=process.env.TEST_URL||"http://127.0.0.1:4173";
+try{
+ const p=await browser.newPage({viewport:{width:1360,height:1000}});p.setDefaultTimeout(180000);
+ const errors=[];p.on("pageerror",e=>errors.push(e.message));
+ const host=p.locator(".part-model-canvas");
+ const settle=async(n)=>p.waitForFunction((n)=>{let e=document.querySelector(".part-model-canvas");return e?.dataset.partState==="ready"&&Number(e.dataset.visibleInstances)===n},n);
+ const shot=async(name)=>{if(process.env.DOCS==="1")await p.screenshot({path:"docs/"+name+".png"});};
+ await p.goto(root+"/"+assemblyHref(vid,"secondary_accessory_drive"));await settle(4);
+ await shot("secondary-drive-assembled-desktop");
+ const screenshot=await host.locator("canvas").screenshot();await p.locator("#assembly-disassemble").click();
+ await p.waitForSelector('.part-model-canvas[data-explode="1"]');assert(!screenshot.equals(await host.locator("canvas").screenshot()));
+ await shot("secondary-drive-exploded-desktop");
+ await p.locator('[data-isolate="secondary-crank-pulley"]').click();await settle(1);
+ await p.goto(root+"/"+partHref(vid,"engine.shortblock.crank_pulley_secondary"));
+ await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');
+ assert((await host.locator("canvas").screenshot()).length>2000);
+ await p.goto(root+"/"+assemblyHref(vid,"dual_accessory_drive"));await settle(8);
+ await shot("dual-accessory-drive-desktop");
+ await p.locator('[data-isolate-group="primary"]').click();await settle(4);
+ await p.locator('[data-isolate-group="secondary"]').click();await settle(4);
+ await p.locator("#assembly-show-all").click();await settle(8);
+ await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot("dual-accessory-drive-mobile");
+ await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);
+ await p.context().setOffline(true);await p.goto(root+"/"+assemblyHref(vid,"dual_accessory_drive"));await settle(8);await p.context().setOffline(false);
+ assert.deepEqual(errors,[]);console.log("SECONDARY_BROWSER_PASS: 4/8 instance routes, explode, isolated pulley and both belts, mobile/offline");
+}finally{await browser.close()}
