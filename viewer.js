@@ -1,6 +1,8 @@
 import * as T from "three";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { serviceParts } from "./service-scenes.js";
+import { DEFAULT_VEHICLE_ID } from "./vehicle-registry.js";
+import { modelUrl } from "./model-assets.js";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { raum } from "./raum.js";
 
@@ -99,9 +101,10 @@ export function viewer(host, id) {
       });
     });
   function asset(key) {
-    if (!assetCache.has(key)) {
-      const path =
-        import.meta.env.BASE_URL + "parts/raum-5efe/" + serviceParts[key].file;
+    const vehicleId = stepSpec?.vehicleId || DEFAULT_VEHICLE_ID;
+    const cacheKey = vehicleId + "::" + key;
+    if (!assetCache.has(cacheKey)) {
+      const path = modelUrl(vehicleId, key);
       const pending = loader
         .loadAsync(path)
         .then((gltf) => {
@@ -112,12 +115,12 @@ export function viewer(host, id) {
           return gltf.scene;
         })
         .catch((e) => {
-          assetCache.delete(key);
+          assetCache.delete(cacheKey);
           throw e;
         });
-      assetCache.set(key, pending);
+      assetCache.set(cacheKey, pending);
     }
-    return assetCache.get(key);
+    return assetCache.get(cacheKey);
   }
   function applyStageMotion(progress) {
     const motion = single === "all" ? stepSpec?.motion : null;

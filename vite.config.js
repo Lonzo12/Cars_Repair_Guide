@@ -1,12 +1,44 @@
 import { defineConfig } from "vite";
 import { VitePWA } from "vite-plugin-pwa";
+import { readFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { corePartPaths, listedPartPaths, MODEL_CACHE } from "./model-assets.js";
+
+const revisions = Object.fromEntries(
+  [...listedPartPaths].map((path) => [
+    path,
+    createHash("sha256")
+      .update(readFileSync(new URL("./public/" + path, import.meta.url)))
+      .digest("hex"),
+  ]),
+);
 export default defineConfig({
+  define: { __PART_VERSIONS__: JSON.stringify(revisions) },
   plugins: [
     VitePWA({
       registerType: "autoUpdate",
       workbox: {
         maximumFileSizeToCacheInBytes: 4000000,
-        globPatterns: ["**/*.{js,css,html,woff2,webp,png,glb}"],
+        // Keep the shell and the original root engine model, and explicitly
+        // precache only catalogue assets referenced by existing guides.
+        globPatterns: ["**/*.{js,css,html,woff2,webp,png}", "*.glb"],
+        additionalManifestEntries: [...corePartPaths].map((url) => ({
+          url,
+          revision: revisions[url],
+        })),
+        cleanupOutdatedCaches: true,
+        runtimeCaching: [
+          {
+            urlPattern: ({ url }) =>
+              url.origin === self.location.origin &&
+              /\/parts\/[a-zA-Z0-9_/-]+\.glb$/.test(url.pathname),
+            handler: "CacheFirst",
+            options: {
+              cacheName: MODEL_CACHE,
+              cacheableResponse: { statuses: [200] },
+            },
+          },
+        ],
       },
       manifest: {
         name: "АвтоГид — Toyota Raum",

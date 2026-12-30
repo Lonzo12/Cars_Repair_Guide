@@ -1,0 +1,136 @@
+// Each future vehicle supplies its own reviewed parts manifest and asset root.
+// The original Toyota Raum EXZ10 is intentionally the only available vehicle.
+import raumManifest from "./model/parts/parts.json" with { type: "json" };
+
+export const DEFAULT_VEHICLE_ID = "toyota-raum-exz10-2000-5efe";
+export const vehicleRegistry = Object.freeze({
+  [DEFAULT_VEHICLE_ID]: Object.freeze({
+    id: DEFAULT_VEHICLE_ID,
+    title: "Toyota Raum",
+    shortSpec: "2000 · EXZ10 · 5E-FE",
+    image: "raum.webp",
+    assetRoot: "parts/raum-5efe/",
+    manifest: raumManifest,
+    parts: Object.freeze(raumManifest.parts),
+  }),
+});
+
+const indexes = new Map();
+for (const v of Object.values(vehicleRegistry)) {
+  const index = new Map();
+  for (const part of v.parts) {
+    if (index.has(part.id)) throw new Error("Duplicate part ID: " + part.id);
+    index.set(part.id, part);
+  }
+  indexes.set(v.id, index);
+}
+export const getVehicle = (id = DEFAULT_VEHICLE_ID) =>
+  Object.hasOwn(vehicleRegistry, id) ? vehicleRegistry[id] : null;
+export const getPart = (vehicleId, partId) =>
+  indexes.get(vehicleId)?.get(partId) || null;
+
+// The manifest owns the file path, not a viewer's model-specific literal.
+export function partAssetPath(vehicleId, partId) {
+  const vehicle = getVehicle(vehicleId),
+    part = getPart(vehicleId, partId);
+  if (!vehicle || !part) return null;
+  const path = part.asset.replace(/^public\//, "");
+  if (
+    !path.startsWith(vehicle.assetRoot) ||
+    !/^[a-zA-Z0-9_/-]+\.glb$/.test(path) ||
+    path.includes("..")
+  ) {
+    throw new Error("Invalid part asset: " + part.id);
+  }
+  return path;
+}
+export const isContext = (part) => part.id.startsWith("context.");
+
+const groupDefinitions = [
+  ["oil", "Система смазки", "oil"],
+  ["air", "Воздушный впуск", "air"],
+  ["battery", "Аккумулятор", "battery"],
+  ["wiper", "Стеклоочиститель", "wiper"],
+  ["headlamp", "Фары", "headlamp"],
+  ["washer", "Омыватель", "washer"],
+  ["ignition", "Зажигание", "other"],
+  ["starter", "Стартер", "other"],
+  ["charging", "Генератор", "other"],
+  ["cooling", "Охлаждение", "other"],
+  ["timing", "ГРМ", "other"],
+  ["drive", "Привод агрегатов", "other"],
+  ["fuel", "Топливная система", "other"],
+  ["exhaust", "Выпуск", "other"],
+  ["brakes", "Тормоза", "other"],
+  ["suspension", "Подвеска", "other"],
+  ["steering", "Рулевое управление", "other"],
+  ["transmission", "Трансмиссия", "other"],
+  ["interior", "Салон", "other"],
+];
+export const partGroups = Object.freeze(
+  groupDefinitions
+    .map(([id, title, icon]) => ({ id, title, icon }))
+    .concat([{ id: "other", title: "Другие узлы", icon: "other" }]),
+);
+export function partGroup(part) {
+  const section = part.category || part.id.split(".")[1];
+  return partGroups.find((g) => g.id === section) || partGroups.at(-1);
+}
+export function normalizeSearch(value) {
+  return String(value ?? "")
+    .toLowerCase()
+    .replaceAll("ё", "е")
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
+    .trim();
+}
+export function compactSearch(value) {
+  return normalizeSearch(value).replaceAll(" ", "");
+}
+export function filterParts(
+  vehicle,
+  { query = "", group = "all", showContexts = false } = {},
+) {
+  const words = normalizeSearch(query).split(" ").filter(Boolean);
+  const compact = compactSearch(query);
+  return vehicle.parts.filter((part) => {
+    if (!showContexts && isContext(part)) return false;
+    if (group !== "all" && partGroup(part).id !== group) return false;
+    if (!words.length) return true;
+    const values = [
+      part.nameRu,
+      part.nameEn,
+      part.id,
+      part.oemReference,
+      part.variant,
+      partGroup(part).title,
+    ];
+    const hay = normalizeSearch(values.join(" "));
+    return (
+      words.every((word) => hay.includes(word)) ||
+      (compact && values.some((v) => compactSearch(v).includes(compact)))
+    );
+  });
+}
+export function catalogHref(vehicleId = DEFAULT_VEHICLE_ID) {
+  return "#parts/" + encodeURIComponent(vehicleId);
+}
+export function partHref(vehicleId, partId) {
+  return (
+    "#part/" + encodeURIComponent(vehicleId) + "/" + encodeURIComponent(partId)
+  );
+}
+export function parsePartsRoute(hash) {
+  if (hash === "#parts") return { type: "list", vehicleId: DEFAULT_VEHICLE_ID };
+  try {
+    const segments = hash.slice(1).split("/").map(decodeURIComponent);
+    if (segments[0] === "parts" && segments.length === 2)
+      return { type: "list", vehicleId: segments[1] };
+    if (segments[0] === "part" && segments.length === 3)
+      return { type: "detail", vehicleId: segments[1], partId: segments[2] };
+    if (segments[0] === "part" || segments[0] === "parts")
+      return { type: "invalid" };
+  } catch {
+    if (/^#parts?(\/|$)/.test(hash)) return { type: "invalid" };
+  }
+  return null;
+}
