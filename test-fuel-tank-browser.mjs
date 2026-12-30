@@ -1,0 +1,36 @@
+import assert from 'node:assert/strict';
+import {chromium} from 'playwright';
+import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
+const counts={fuel_pump_carrier:61,fuel_filler:30,fuel_tank:118};
+for(const [id,n] of Object.entries(counts))assert.equal(validateAssembly(vid,getAssembly(vid,id)),n);
+const tank=getAssembly(vid,'fuel_tank'),module=getAssembly(vid,'fuel_pump_carrier'),pump=getAssembly(vid,'fuel_pump');
+assert.equal(filterParts(getVehicle(vid)).length,644);
+assert.equal(new Set(assemblyInstances(tank).map(i=>i.partId)).size,75);
+const pumpIds=assemblyInstances(pump).map(x=>x.partId).sort();
+assert.deepEqual(assemblyInstances(tank).filter(x=>x.id.startsWith('module/pump/')).map(x=>x.partId).sort(),pumpIds);
+assert.deepEqual(assemblyInstances(module).filter(x=>x.id.startsWith('pump/')).map(x=>x.partId).sort(),pumpIds);
+assert.equal(assemblyInstances(tank).filter(x=>x.partId==='engine.fuel.tank_side_spacer').length,4);
+assert.equal(assemblyInstances(tank).filter(x=>x.partId==='engine.fuel.tank_pump_plate_screw').length,13);
+assert.equal(validateAssembly(vid,getAssembly(vid,'engine_bay')),1238);
+const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:['--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});
+const root=process.env.TEST_URL||'http://127.0.0.1:4173';
+try{
+ const p=await b.newPage({viewport:{width:1360,height:1000}});p.setDefaultTimeout(180000);const errors=[];p.on('pageerror',e=>errors.push(e.message));
+ const host=p.locator('.part-model-canvas');
+ const ready=async n=>p.waitForFunction(n=>{const e=document.querySelector('.part-model-canvas');return e?.dataset.partState==='ready'&&+e.dataset.visibleInstances===n},n);
+ const shot=async n=>{if(process.env.DOCS==='1')await p.screenshot({path:'docs/'+n+'.png'})};
+ const route=async(id,n)=>{await p.goto(root+'/'+assemblyHref(vid,id));await ready(n);console.log('ready',id,n)};
+ const explode=async name=>{const a=await host.locator('canvas').screenshot();await p.locator('#assembly-disassemble').click();await p.waitForSelector('.part-model-canvas[data-explode="1"]');assert(!a.equals(await host.locator('canvas').screenshot()));await shot(name)};
+ await route('fuel_pump_carrier',61);await shot('tank-pump-carrier-desktop');await explode('tank-pump-carrier-exploded-desktop');
+ await p.locator('[data-isolate-group="sender"]').click();await ready(7);await shot('tank-sender-group');
+ await p.locator('[data-isolate="float-arm"]').click();await ready(1);
+ await route('fuel_filler',30);await shot('tank-filler-desktop');await explode('tank-filler-exploded-desktop');
+ await p.locator('[data-isolate-group="cap"]').click();await ready(5);await shot('tank-cap-group');
+ await route('fuel_tank',118);await shot('tank-system-desktop');await explode('tank-system-exploded-desktop');
+ await p.locator('[data-isolate-group="tank-shell"]').click();await ready(10);await shot('tank-shell-group');
+ await p.locator('[data-isolate="upper-shell"]').click();await ready(1);await shot('tank-upper-shell');
+ await p.goto(root+'/'+partHref(vid,'engine.fuel.tank_sender_float_arm'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert((await host.locator('canvas').screenshot()).length>2000);
+ await route('fuel_tank',118);await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot('tank-system-mobile');
+ await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await route('fuel_tank',118);await p.context().setOffline(false);assert.deepEqual(errors,[]);
+ console.log('FUEL_TANK_BROWSER_PASS: carrier, filler, tank, explosion and isolation, individual details, mobile/offline, shared pump physical inventory');
+}finally{await b.close()}
