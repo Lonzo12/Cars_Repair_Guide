@@ -131,6 +131,88 @@
         "https://www.partsnext.com/toyota/11452-11041-guide-oil-level-gage/"
       ],
       "geometryCertainty": "Catalogue ID; local hollow guide shape only, exact routing, length and bracket not verified"
+    },
+    {
+      "id": "engine.oil.pan",
+      "nameRu": "Поддон двигателя",
+      "nameEn": "Engine oil sump",
+      "asset": "public/parts/raum-5efe/oil-pan.glb",
+      "variant": "EXZ10 catalogue/photo-based visual reconstruction; 12101-11090 separately catalogued, no interchange claim",
+      "oemReference": "12101-11060",
+      "dimensionsMm": null,
+      "origin": "Top flange; local drain seat (-.120,-.1302,-.040) m in glTF",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/a35/a3597dcf72bf6b3c260f17251cd09bd8.png",
+        "https://www.yam6carparts.co.uk/genuine-toyota-oil-sump-pan-12101-11060-91539-p.asp"
+      ],
+      "geometryCertainty": "Hollow shell, stepped well, flange holes, ribs and bottom drain from diagram/photo; overall dimensions and hole locations estimated, not manufacturing geometry"
+    },
+    {
+      "id": "engine.air.filter",
+      "nameRu": "Воздушный фильтр",
+      "nameEn": "Air filter element",
+      "asset": "public/parts/raum-5efe/air-filter-a1165.glb",
+      "variant": "Sakura A-1165 compatible catalogue equivalent",
+      "oemReference": "17801-11050",
+      "dimensionsMm": {
+        "length": 180,
+        "width": 167,
+        "height": 51
+      },
+      "origin": "Upper sealing plane; body extends -Y",
+      "sources": [
+        "https://www.sakurafilter.com/products/sak001-a-1165",
+        "https://www.sakurafilter.com/products/sak001-a-1165/export?type=pdf",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/air-cleaner-05-1997-9705",
+        "https://partschai.com/product/Air-Filter-17801-11050-d3swf"
+      ],
+      "geometryCertainty": "Manufacturer envelope; pleat count, inner shape and seal contour interpreted from product photos"
+    },
+    {
+      "id": "engine.air.case",
+      "nameRu": "Нижняя часть корпуса фильтра",
+      "nameEn": "Air cleaner lower case",
+      "asset": "public/parts/raum-5efe/air-cleaner-case.glb",
+      "variant": "Local lower housing reconstructed from 170800B diagram",
+      "oemReference": "17700-11860 / 17700-11861 (complete cleaner assembly)",
+      "dimensionsMm": null,
+      "origin": "Upper seam; case extends -Y",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/air-cleaner-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/176/1762be81d861003449248d7582cd0cf0.png"
+      ],
+      "geometryCertainty": "Hollow case, front rectangular inlet, pivots, mounting ears and ribs interpreted; standalone lower housing part number and fit unverified"
+    },
+    {
+      "id": "engine.air.cap",
+      "nameRu": "Верхняя крышка корпуса фильтра",
+      "nameEn": "Air cleaner cap",
+      "asset": "public/parts/raum-5efe/air-cleaner-cap.glb",
+      "variant": "Catalogue diagram 170800B visual reconstruction",
+      "oemReference": "17705-11570",
+      "dimensionsMm": null,
+      "origin": "Lower seam; cap extends +Y",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/air-cleaner-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/176/1762be81d861003449248d7582cd0cf0.png"
+      ],
+      "geometryCertainty": "Hollow cap, open lateral outlet, top ribs and locator tongues interpreted; dimensions and routing estimated"
+    },
+    {
+      "id": "engine.air.clip",
+      "nameRu": "Защёлка корпуса фильтра",
+      "nameEn": "Air cleaner retaining clip",
+      "asset": "public/parts/raum-5efe/air-cleaner-clip.glb",
+      "variant": "Illustrative retaining hardware visible in assembly diagram; not separate confirmed OEM SKU",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Local pivot; clip extends +Y",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/air-cleaner-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/176/1762be81d861003449248d7582cd0cf0.png"
+      ],
+      "geometryCertainty": "Folded spring and overcentre lever illustrative; exact number, dimensions, movement and part number not verified"
     }
   ],
   "integration": {
@@ -160,6 +242,6 @@
         "intent": "Inspect gasket on filter base"
       }
     ],
-    "missing": "Oil pan and exact factory locations/guide routing remain unverified. Cap and gauge have reference-based visual geometry only; levels and screw travel are illustrative."
+    "missing": "Factory mounting locations, pan and air-cleaner dimensions, full guide routing, dipstick calibration, and actual clip kinematics remain unverified. Local part assembly scenes illustrate access and movement without factory specifications."
   }
 }
