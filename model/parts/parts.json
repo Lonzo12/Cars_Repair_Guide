@@ -15482,6 +15482,990 @@
       ],
       "geometryCertainty": "Оригинальная учебная визуальная реконструкция по EPC, не заводская CAD. Размеры, шлицы, число пластин/пружин/роликов, форма прокладок, порядок и посадки условны. Не инструкция ремонта, не параметры гидравлики или фрикционных зазоров.",
       "minimumTriangles": 80
+    },
+    {
+      "id": "engine.transmission.a244l_planet_front_carrier_front",
+      "nameRu": "Передняя пластина водила переднего планетарного ряда",
+      "nameEn": "front planetary carrier front plate",
+      "asset": "public/parts/raum-5efe/a244l-planet-front-carrier-front.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе; также 35720-17010/-32010, разновидность уточнить по VIN",
+      "oemReference": "35720-12030",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_front_carrier_rear",
+      "nameRu": "Задняя пластина водила переднего планетарного ряда",
+      "nameEn": "front planetary carrier rear plate",
+      "asset": "public/parts/raum-5efe/a244l-planet-front-carrier-rear.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе; также 35720-17010/-32010, разновидность уточнить по VIN",
+      "oemReference": "35720-12030",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_front_pin",
+      "nameRu": "Ось сателлита переднего планетарного ряда",
+      "nameEn": "front planetary pin shaft",
+      "asset": "public/parts/raum-5efe/a244l-planet-front-pin.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе; также 35720-17010/-32010, разновидность уточнить по VIN",
+      "oemReference": "35720-12030",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_front_gear",
+      "nameRu": "Отдельный сателлит переднего планетарного ряда",
+      "nameEn": "front individual planetary pinion",
+      "asset": "public/parts/raum-5efe/a244l-planet-front-gear.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе; также 35720-17010/-32010, разновидность уточнить по VIN",
+      "oemReference": "35720-12030",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_front_needle_cage",
+      "nameRu": "Сепаратор игольчатого подшипника сателлита переднего ряда",
+      "nameEn": "front planet needle cage",
+      "asset": "public/parts/raum-5efe/a244l-planet-front-needle-cage.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе; также 35720-17010/-32010, разновидность уточнить по VIN",
+      "oemReference": "35720-12030",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_front_needle_roller",
+      "nameRu": "Отдельная игла подшипника сателлита переднего ряда",
+      "nameEn": "front individual planet needle roller",
+      "asset": "public/parts/raum-5efe/a244l-planet-front-needle-roller.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе; также 35720-17010/-32010, разновидность уточнить по VIN",
+      "oemReference": "35720-12030",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта.",
+      "minimumTriangles": 80
+    },
+    {
+      "id": "engine.transmission.a244l_planet_front_thrust",
+      "nameRu": "Упорная шайба сателлита переднего ряда",
+      "nameEn": "front planet pin thrust washer",
+      "asset": "public/parts/raum-5efe/a244l-planet-front-thrust.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе; также 35720-17010/-32010, разновидность уточнить по VIN",
+      "oemReference": "35720-12030",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_front_ring_gear",
+      "nameRu": "Коронная шестерня переднего планетарного ряда",
+      "nameEn": "front internal planetary ring gear",
+      "asset": "public/parts/raum-5efe/a244l-planet-front-ring-gear.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "35743-32040",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_front_ring_flange",
+      "nameRu": "Фланец коронной шестерни переднего ряда",
+      "nameEn": "front planetary ring flange",
+      "asset": "public/parts/raum-5efe/a244l-planet-front-ring-flange.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "35076-32011",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_front_ring_snap",
+      "nameRu": "Стопор фланца коронной шестерни переднего ряда",
+      "nameEn": "front ring flange snap ring",
+      "asset": "public/parts/raum-5efe/a244l-planet-front-ring-snap.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "90521-99014",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_rear_carrier_front",
+      "nameRu": "Передняя пластина водила заднего планетарного ряда",
+      "nameEn": "rear planetary carrier front plate",
+      "asset": "public/parts/raum-5efe/a244l-planet-rear-carrier-front.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "35760-12020",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_rear_carrier_rear",
+      "nameRu": "Задняя пластина водила заднего планетарного ряда",
+      "nameEn": "rear planetary carrier rear plate",
+      "asset": "public/parts/raum-5efe/a244l-planet-rear-carrier-rear.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "35760-12020",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_rear_pin",
+      "nameRu": "Ось сателлита заднего планетарного ряда",
+      "nameEn": "rear planetary pin shaft",
+      "asset": "public/parts/raum-5efe/a244l-planet-rear-pin.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "35760-12020",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_rear_gear",
+      "nameRu": "Отдельный сателлит заднего планетарного ряда",
+      "nameEn": "rear individual planetary pinion",
+      "asset": "public/parts/raum-5efe/a244l-planet-rear-gear.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "35760-12020",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_rear_needle_cage",
+      "nameRu": "Сепаратор игольчатого подшипника сателлита заднего ряда",
+      "nameEn": "rear planet needle cage",
+      "asset": "public/parts/raum-5efe/a244l-planet-rear-needle-cage.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "35760-12020",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_rear_needle_roller",
+      "nameRu": "Отдельная игла подшипника сателлита заднего ряда",
+      "nameEn": "rear individual planet needle roller",
+      "asset": "public/parts/raum-5efe/a244l-planet-rear-needle-roller.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "35760-12020",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта.",
+      "minimumTriangles": 80
+    },
+    {
+      "id": "engine.transmission.a244l_planet_rear_thrust",
+      "nameRu": "Упорная шайба сателлита заднего ряда",
+      "nameEn": "rear planet pin thrust washer",
+      "asset": "public/parts/raum-5efe/a244l-planet-rear-thrust.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "35760-12020",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_rear_ring_gear",
+      "nameRu": "Коронная шестерня заднего планетарного ряда",
+      "nameEn": "rear internal planetary ring gear",
+      "asset": "public/parts/raum-5efe/a244l-planet-rear-ring-gear.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "35761-32010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_rear_ring_flange",
+      "nameRu": "Фланец коронной шестерни заднего ряда",
+      "nameEn": "rear planetary ring flange",
+      "asset": "public/parts/raum-5efe/a244l-planet-rear-ring-flange.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "35762-32010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_rear_ring_snap",
+      "nameRu": "Стопор фланца коронной шестерни заднего ряда",
+      "nameEn": "rear ring flange snap ring",
+      "asset": "public/parts/raum-5efe/a244l-planet-rear-ring-snap.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "90521-90001",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_front_flange_thrust_race",
+      "nameRu": "Упорная дорожка подшипника фланца передней коронной шестерни",
+      "nameEn": "front flange thrust race",
+      "asset": "public/parts/raum-5efe/a244l-planet-front-flange-thrust-race.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "35789-32050",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_front_flange_thrust_cage",
+      "nameRu": "Сепаратор упорного игольчатого подшипника фланца передней коронной шестерни",
+      "nameEn": "front flange thrust needle bearing cage",
+      "asset": "public/parts/raum-5efe/a244l-planet-front-flange-thrust-cage.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; также 90374-22005",
+      "oemReference": "90374-22001",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_front_flange_thrust_needle",
+      "nameRu": "Отдельный игольчатый ролик подшипника фланца передней коронной шестерни",
+      "nameEn": "front flange individual thrust needle",
+      "asset": "public/parts/raum-5efe/a244l-planet-front-flange-thrust-needle.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; также 90374-22005",
+      "oemReference": "90374-22001",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта.",
+      "minimumTriangles": 80
+    },
+    {
+      "id": "engine.transmission.a244l_planet_front_row_thrust_race",
+      "nameRu": "Упорная дорожка подшипника переднего планетарного ряда",
+      "nameEn": "front planetary thrust race",
+      "asset": "public/parts/raum-5efe/a244l-planet-front-row-thrust-race.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "35789-32060",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_front_row_thrust_cage",
+      "nameRu": "Сепаратор упорного игольчатого подшипника переднего планетарного ряда",
+      "nameEn": "front planetary thrust needle bearing cage",
+      "asset": "public/parts/raum-5efe/a244l-planet-front-row-thrust-cage.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "90374-22009",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_front_row_thrust_needle",
+      "nameRu": "Отдельный игольчатый ролик подшипника переднего планетарного ряда",
+      "nameEn": "front planetary individual thrust needle",
+      "asset": "public/parts/raum-5efe/a244l-planet-front-row-thrust-needle.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "90374-22009",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта.",
+      "minimumTriangles": 80
+    },
+    {
+      "id": "engine.transmission.a244l_planet_rear_flange_thrust_race",
+      "nameRu": "Упорная дорожка подшипника фланца заднего ряда",
+      "nameEn": "rear flange thrust race",
+      "asset": "public/parts/raum-5efe/a244l-planet-rear-flange-thrust-race.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "35789-32080",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_rear_flange_thrust_cage",
+      "nameRu": "Сепаратор упорного игольчатого подшипника фланца заднего ряда",
+      "nameEn": "rear flange thrust needle bearing cage",
+      "asset": "public/parts/raum-5efe/a244l-planet-rear-flange-thrust-cage.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "90374-24002",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_rear_flange_thrust_needle",
+      "nameRu": "Отдельный игольчатый ролик подшипника фланца заднего ряда",
+      "nameEn": "rear flange individual thrust needle",
+      "asset": "public/parts/raum-5efe/a244l-planet-rear-flange-thrust-needle.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "90374-24002",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта.",
+      "minimumTriangles": 80
+    },
+    {
+      "id": "engine.transmission.a244l_planet_carrier_washer_two",
+      "nameRu": "Упорная шайба водила №2",
+      "nameEn": "Carrier thrust washer No.2",
+      "asset": "public/parts/raum-5efe/a244l-planet-carrier-washer-two.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "35738-12010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_carrier_washer_three",
+      "nameRu": "Упорная шайба водила №3",
+      "nameEn": "Carrier thrust washer No.3",
+      "asset": "public/parts/raum-5efe/a244l-planet-carrier-washer-three.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "35739-32011",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_intermediate_seal",
+      "nameRu": "Разрезное кольцо уплотнения промежуточного вала",
+      "nameEn": "Intermediate shaft seal ring",
+      "asset": "public/parts/raum-5efe/a244l-planet-intermediate-seal.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "35748-32010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_oneway_two_inner",
+      "nameRu": "Внутренняя обойма муфты свободного хода №2",
+      "nameEn": "No.2 one-way clutch inner race",
+      "asset": "public/parts/raum-5efe/a244l-planet-oneway-two-inner.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "35792-32011",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_oneway_two_outer",
+      "nameRu": "Зубчатая наружная обойма муфты свободного хода №2",
+      "nameEn": "No.2 one-way clutch outer race",
+      "asset": "public/parts/raum-5efe/a244l-planet-oneway-two-outer.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "35795-32010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_oneway_two_sprag",
+      "nameRu": "Отдельный элемент муфты свободного хода №2",
+      "nameEn": "No.2 one-way clutch individual sprag",
+      "asset": "public/parts/raum-5efe/a244l-planet-oneway-two-sprag.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "35792-32011",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта.",
+      "minimumTriangles": 80
+    },
+    {
+      "id": "engine.transmission.a244l_planet_oneway_two_cage",
+      "nameRu": "Сепаратор муфты свободного хода №2",
+      "nameEn": "No.2 one-way clutch cage",
+      "asset": "public/parts/raum-5efe/a244l-planet-oneway-two-cage.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "35792-32011",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_oneway_two_snap",
+      "nameRu": "Стопор муфты свободного хода №2",
+      "nameEn": "No.2 one-way clutch snap ring",
+      "asset": "public/parts/raum-5efe/a244l-planet-oneway-two-snap.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "90521-99010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_oneway_outer_snap",
+      "nameRu": "Стопор наружной обоймы муфты",
+      "nameEn": "Outer race snap ring",
+      "asset": "public/parts/raum-5efe/a244l-planet-oneway-outer-snap.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "90521-99011",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_reverse_piston",
+      "nameRu": "Кольцевой поршень тормоза первой и задней передач",
+      "nameEn": "1st and reverse brake piston",
+      "asset": "public/parts/raum-5efe/a244l-planet-reverse-piston.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "35623-12040",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/brake-no-3-1st-reverse-brake-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/743/7437deda9d3858fcc588978271926d69.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_reverse_inner_seal",
+      "nameRu": "Внутреннее уплотнение поршня тормоза первой и задней передач",
+      "nameEn": "Reverse brake piston inner O-ring",
+      "asset": "public/parts/raum-5efe/a244l-planet-reverse-inner-seal.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "90301-94001",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/brake-no-3-1st-reverse-brake-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/743/7437deda9d3858fcc588978271926d69.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_reverse_outer_seal",
+      "nameRu": "Наружное уплотнение поршня тормоза первой и задней передач",
+      "nameEn": "Reverse brake piston outer O-ring",
+      "asset": "public/parts/raum-5efe/a244l-planet-reverse-outer-seal.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "90301-99022",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/brake-no-3-1st-reverse-brake-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/743/7437deda9d3858fcc588978271926d69.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_reverse_return_retainer",
+      "nameRu": "Обойма пружин тормоза первой и задней передач",
+      "nameEn": "Reverse brake return spring retainer",
+      "asset": "public/parts/raum-5efe/a244l-planet-reverse-return-retainer.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "35068-20010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/brake-no-3-1st-reverse-brake-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/743/7437deda9d3858fcc588978271926d69.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_reverse_return_spring",
+      "nameRu": "Отдельная возвратная пружина тормоза первой и задней передач",
+      "nameEn": "Reverse brake individual return spring",
+      "asset": "public/parts/raum-5efe/a244l-planet-reverse-return-spring.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "35068-20010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/brake-no-3-1st-reverse-brake-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/743/7437deda9d3858fcc588978271926d69.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_reverse_snap",
+      "nameRu": "Стопорное кольцо возвратных пружин тормоза",
+      "nameEn": "Reverse brake return spring snap ring",
+      "asset": "public/parts/raum-5efe/a244l-planet-reverse-snap.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "90520-90001",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/brake-no-3-1st-reverse-brake-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/743/7437deda9d3858fcc588978271926d69.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_reverse_friction",
+      "nameRu": "Фрикционный диск тормоза первой и задней передач",
+      "nameEn": "1st and reverse brake friction disc",
+      "asset": "public/parts/raum-5efe/a244l-planet-reverse-friction.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "35677-12060",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/brake-no-3-1st-reverse-brake-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/743/7437deda9d3858fcc588978271926d69.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_reverse_steel",
+      "nameRu": "Стальной диск тормоза первой и задней передач",
+      "nameEn": "1st and reverse brake steel plate",
+      "asset": "public/parts/raum-5efe/a244l-planet-reverse-steel.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия",
+      "oemReference": "35648-32020",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/brake-no-3-1st-reverse-brake-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/743/7437deda9d3858fcc588978271926d69.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_counter_drive_shaft",
+      "nameRu": "Вал с ведущей шестернёй промежуточной передачи",
+      "nameEn": "Counter drive gear shaft",
+      "asset": "public/parts/raum-5efe/a244l-planet-counter-drive-shaft.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "35097-16010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_counter_driven_gear",
+      "nameRu": "Ведомая шестерня промежуточной передачи",
+      "nameEn": "Counter driven gear",
+      "asset": "public/parts/raum-5efe/a244l-planet-counter-driven-gear.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "35097-16010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_counter_nut",
+      "nameRu": "Гайка ведомой шестерни промежуточной передачи",
+      "nameEn": "Counter driven gear nut",
+      "asset": "public/parts/raum-5efe/a244l-planet-counter-nut.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "90179-20013",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_counter_bearing_inner",
+      "nameRu": "Внутренняя обойма шарикового подшипника",
+      "nameEn": "Counter ball bearing inner race",
+      "asset": "public/parts/raum-5efe/a244l-planet-counter-bearing-inner.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "90363-40024",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_counter_bearing_outer",
+      "nameRu": "Наружная обойма шарикового подшипника",
+      "nameEn": "Counter ball bearing outer race",
+      "asset": "public/parts/raum-5efe/a244l-planet-counter-bearing-outer.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "90363-40024",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_counter_ball",
+      "nameRu": "Отдельный шарик подшипника",
+      "nameEn": "Counter bearing individual ball",
+      "asset": "public/parts/raum-5efe/a244l-planet-counter-ball.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "90363-40024",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_counter_ball_cage",
+      "nameRu": "Сепаратор шарикового подшипника",
+      "nameEn": "Counter ball bearing cage",
+      "asset": "public/parts/raum-5efe/a244l-planet-counter-ball-cage.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "90363-40024",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_counter_bearing_snap",
+      "nameRu": "Стопор шарикового подшипника",
+      "nameEn": "Counter bearing retaining snap",
+      "asset": "public/parts/raum-5efe/a244l-planet-counter-bearing-snap.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "90521-76003",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_counter_roller_cup",
+      "nameRu": "Наружная обойма роликового подшипника ведомой шестерни",
+      "nameEn": "Counter driven gear roller outer ring",
+      "asset": "public/parts/raum-5efe/a244l-planet-counter-roller-cup.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "90365-37001",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_counter_roller_cone",
+      "nameRu": "Внутренняя обойма роликового подшипника",
+      "nameEn": "Counter driven gear roller inner ring",
+      "asset": "public/parts/raum-5efe/a244l-planet-counter-roller-cone.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "90365-37001",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_counter_roller",
+      "nameRu": "Отдельный цилиндрический ролик подшипника",
+      "nameEn": "Counter individual cylindrical roller",
+      "asset": "public/parts/raum-5efe/a244l-planet-counter-roller.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "90365-37001",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта.",
+      "minimumTriangles": 80
+    },
+    {
+      "id": "engine.transmission.a244l_planet_counter_roller_cage",
+      "nameRu": "Сепаратор цилиндрического роликового подшипника",
+      "nameEn": "Counter driven gear roller cage",
+      "asset": "public/parts/raum-5efe/a244l-planet-counter-roller-cage.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "90365-37001",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_counter_thrust_race",
+      "nameRu": "Упорная дорожка подшипника ведомой шестерни",
+      "nameEn": "Counter driven thrust race",
+      "asset": "public/parts/raum-5efe/a244l-planet-counter-thrust-race.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "90374-41001",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_counter_thrust_cage",
+      "nameRu": "Сепаратор упорного игольчатого подшипника ведомой шестерни",
+      "nameEn": "Counter driven thrust needle cage",
+      "asset": "public/parts/raum-5efe/a244l-planet-counter-thrust-cage.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "90374-41001",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта."
+    },
+    {
+      "id": "engine.transmission.a244l_planet_counter_thrust_needle",
+      "nameRu": "Отдельная игла упорного подшипника ведомой шестерни",
+      "nameEn": "Counter individual thrust needle",
+      "asset": "public/parts/raum-5efe/a244l-planet-counter-thrust-needle.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; A244L-01A, иллюстративная геометрия; артикул может относиться к заводскому узлу в сборе",
+      "oemReference": "90374-41001",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; X along shaft",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/planetary-gear-reverse-piston-counter-gear-atm-05-1997-a244l-a244f-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/933/933f74d25d6961135f31e1428b36d36e.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=80"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по каталогу. Геометрия зубьев, число зубьев и повторных компонентов, размеры, положения и передаточные отношения не подтверждены; не заводская CAD, расчёт или регламент ремонта.",
+      "minimumTriangles": 80
     }
   ],
   "integration": {

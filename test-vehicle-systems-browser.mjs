@@ -3,7 +3,7 @@ import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,getAssembly,validateAssembly,filterParts,getVehicle} from './vehicle-registry.js';
 const expected={fuel_long_lines:56,underbody_fuel_exhaust:257,vehicle_systems:1507};
 for(const [id,n] of Object.entries(expected))assert.equal(validateAssembly(vid,getAssembly(vid,id)),n);
-assert.equal(filterParts(getVehicle(vid)).length,892);
+assert.equal(filterParts(getVehicle(vid)).length,953);
 const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:['--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});
 const root=process.env.TEST_URL||'http://127.0.0.1:4173';
 try{
