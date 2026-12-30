@@ -4429,6 +4429,5248 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cylinderhead",
+      "title": "Головка блока цилиндров 5E-FE",
+      "subtitle": "DOHC · 16 клапанов · 4 цилиндра",
+      "group": "cylinderhead",
+      "description": "Разборная визуальная реконструкция алюминиевой головки с камерами сгорания, проходами, направляющими, впускными и выпускными клапанами, тарелками, пружинами, сухарями, толкателями, шайбами, двумя распредвалами и их опорами. Фазы, углы, размеры клапанных тарелок, внутренние каналы, зазоры и взаимодействие деталей условны. Крышка и свечи повторно используются из каталога; ГРМ и остальной двигатель будут связаны отдельными сборками. Это не заводская CAD-модель, схема фаз или инструкция ремонта.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=37",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=38",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=39"
+      ],
+      "direction": [
+        0.65,
+        0.58,
+        1.7
+      ],
+      "groups": [
+        {
+          "id": "casting",
+          "title": "ГБЦ, прокладка и установочные детали",
+          "instances": [
+            {
+              "id": "casting",
+              "partId": "engine.cylinderhead.casting",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.03,
+                -0.23
+              ]
+            },
+            {
+              "id": "gasket",
+              "partId": "engine.cylinderhead.gasket",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.24,
+                -0.1
+              ]
+            },
+            {
+              "id": "head_bolt_1_1",
+              "partId": "engine.cylinderhead.head_bolt",
+              "position": [
+                -0.174,
+                0.094,
+                -0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.022619999999999998,
+                0.09,
+                -0.2849
+              ]
+            },
+            {
+              "id": "head_washer_1_1",
+              "partId": "engine.cylinderhead.head_washer",
+              "position": [
+                -0.174,
+                0.0913,
+                -0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.022619999999999998,
+                0.045,
+                -0.2849
+              ]
+            },
+            {
+              "id": "head_bolt_1_2",
+              "partId": "engine.cylinderhead.head_bolt_long",
+              "position": [
+                -0.174,
+                0.094,
+                0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.022619999999999998,
+                0.09,
+                -0.1751
+              ]
+            },
+            {
+              "id": "head_washer_1_2",
+              "partId": "engine.cylinderhead.head_washer",
+              "position": [
+                -0.174,
+                0.0913,
+                0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.022619999999999998,
+                0.045,
+                -0.1751
+              ]
+            },
+            {
+              "id": "head_bolt_2_1",
+              "partId": "engine.cylinderhead.head_bolt",
+              "position": [
+                -0.088,
+                0.094,
+                -0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01144,
+                0.09,
+                -0.2849
+              ]
+            },
+            {
+              "id": "head_washer_2_1",
+              "partId": "engine.cylinderhead.head_washer",
+              "position": [
+                -0.088,
+                0.0913,
+                -0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01144,
+                0.045,
+                -0.2849
+              ]
+            },
+            {
+              "id": "head_bolt_2_2",
+              "partId": "engine.cylinderhead.head_bolt_long",
+              "position": [
+                -0.088,
+                0.094,
+                0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01144,
+                0.09,
+                -0.1751
+              ]
+            },
+            {
+              "id": "head_washer_2_2",
+              "partId": "engine.cylinderhead.head_washer",
+              "position": [
+                -0.088,
+                0.0913,
+                0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01144,
+                0.045,
+                -0.1751
+              ]
+            },
+            {
+              "id": "head_bolt_3_1",
+              "partId": "engine.cylinderhead.head_bolt",
+              "position": [
+                0,
+                0.094,
+                -0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.09,
+                -0.2849
+              ]
+            },
+            {
+              "id": "head_washer_3_1",
+              "partId": "engine.cylinderhead.head_washer",
+              "position": [
+                0,
+                0.0913,
+                -0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.045,
+                -0.2849
+              ]
+            },
+            {
+              "id": "head_bolt_3_2",
+              "partId": "engine.cylinderhead.head_bolt_long",
+              "position": [
+                0,
+                0.094,
+                0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.09,
+                -0.1751
+              ]
+            },
+            {
+              "id": "head_washer_3_2",
+              "partId": "engine.cylinderhead.head_washer",
+              "position": [
+                0,
+                0.0913,
+                0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.045,
+                -0.1751
+              ]
+            },
+            {
+              "id": "head_bolt_4_1",
+              "partId": "engine.cylinderhead.head_bolt",
+              "position": [
+                0.088,
+                0.094,
+                -0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01144,
+                0.09,
+                -0.2849
+              ]
+            },
+            {
+              "id": "head_washer_4_1",
+              "partId": "engine.cylinderhead.head_washer",
+              "position": [
+                0.088,
+                0.0913,
+                -0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01144,
+                0.045,
+                -0.2849
+              ]
+            },
+            {
+              "id": "head_bolt_4_2",
+              "partId": "engine.cylinderhead.head_bolt_long",
+              "position": [
+                0.088,
+                0.094,
+                0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01144,
+                0.09,
+                -0.1751
+              ]
+            },
+            {
+              "id": "head_washer_4_2",
+              "partId": "engine.cylinderhead.head_washer",
+              "position": [
+                0.088,
+                0.0913,
+                0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01144,
+                0.045,
+                -0.1751
+              ]
+            },
+            {
+              "id": "head_bolt_5_1",
+              "partId": "engine.cylinderhead.head_bolt",
+              "position": [
+                0.174,
+                0.094,
+                -0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.022619999999999998,
+                0.09,
+                -0.2849
+              ]
+            },
+            {
+              "id": "head_washer_5_1",
+              "partId": "engine.cylinderhead.head_washer",
+              "position": [
+                0.174,
+                0.0913,
+                -0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.022619999999999998,
+                0.045,
+                -0.2849
+              ]
+            },
+            {
+              "id": "head_bolt_5_2",
+              "partId": "engine.cylinderhead.head_bolt_long",
+              "position": [
+                0.174,
+                0.094,
+                0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.022619999999999998,
+                0.09,
+                -0.1751
+              ]
+            },
+            {
+              "id": "head_washer_5_2",
+              "partId": "engine.cylinderhead.head_washer",
+              "position": [
+                0.174,
+                0.0913,
+                0.061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.022619999999999998,
+                0.045,
+                -0.1751
+              ]
+            },
+            {
+              "id": "head_dowel_1",
+              "partId": "engine.cylinderhead.ring_dowel",
+              "position": [
+                -0.17,
+                0,
+                0.06
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.017,
+                -0.12,
+                -0.13
+              ]
+            },
+            {
+              "id": "head_dowel_2",
+              "partId": "engine.cylinderhead.ring_dowel",
+              "position": [
+                0.17,
+                0,
+                0.06
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.017,
+                -0.12,
+                -0.13
+              ]
+            },
+            {
+              "id": "screw-plug",
+              "partId": "engine.cylinderhead.screw_plug",
+              "position": [
+                0.16,
+                0.035,
+                0.094
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.03,
+                0.17
+              ]
+            },
+            {
+              "id": "plug-gasket",
+              "partId": "engine.cylinderhead.plug_gasket",
+              "position": [
+                0.16,
+                0.035,
+                0.094
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.03,
+                0.13
+              ]
+            },
+            {
+              "id": "core-plug",
+              "partId": "engine.cylinderhead.core_plug",
+              "position": [
+                -0.16,
+                0.035,
+                -0.094
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                -0.03,
+                -0.19
+              ]
+            }
+          ]
+        },
+        {
+          "id": "intake_1",
+          "title": "Цилиндр 1 — впуск (2 клапана)",
+          "instances": [
+            {
+              "id": "intake_1_1_valve-intake",
+              "partId": "engine.cylinderhead.valve_intake",
+              "position": [
+                -0.14800000000000002,
+                0.007,
+                0.0135
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                -0.225,
+                0.22
+              ]
+            },
+            {
+              "id": "intake_1_1_seat-intake",
+              "partId": "engine.cylinderhead.seat_intake",
+              "position": [
+                -0.14800000000000002,
+                0.009954423259036624,
+                0.014020944533000792
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                -0.115,
+                0.215
+              ]
+            },
+            {
+              "id": "intake_1_1_guide-intake",
+              "partId": "engine.cylinderhead.guide_intake",
+              "position": [
+                -0.14800000000000002,
+                0.03752904034337845,
+                0.01888309350767484
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                -0.05,
+                0.20500000000000002
+              ]
+            },
+            {
+              "id": "intake_1_1_seal-intake",
+              "partId": "engine.cylinderhead.seal_intake",
+              "position": [
+                -0.14800000000000002,
+                0.07298211945181794,
+                0.025134427903684333
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                0.045,
+                0.20500000000000002
+              ]
+            },
+            {
+              "id": "intake_1_1_spring-seat",
+              "partId": "engine.cylinderhead.spring_seat",
+              "position": [
+                -0.14800000000000002,
+                0.06116442641567144,
+                0.02305064977168117
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                0.08,
+                0.225
+              ]
+            },
+            {
+              "id": "intake_1_1_valve-spring",
+              "partId": "engine.cylinderhead.valve_spring",
+              "position": [
+                -0.14800000000000002,
+                0.06264163804518975,
+                0.023311122038181566
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                0.105,
+                0.23
+              ]
+            },
+            {
+              "id": "intake_1_1_spring-retainer",
+              "partId": "engine.cylinderhead.spring_retainer",
+              "position": [
+                -0.14800000000000002,
+                0.09267827451206209,
+                0.028607391457022936
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                0.19,
+                0.23
+              ]
+            },
+            {
+              "id": "intake_1_1_valve-keeper",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                -0.14800000000000002,
+                0.0931706783885682,
+                0.028694215545856404
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                0.225,
+                0.243
+              ]
+            },
+            {
+              "id": "intake_1_1_lifter",
+              "partId": "engine.cylinderhead.lifter",
+              "position": [
+                -0.14800000000000002,
+                0.09464789001808652,
+                0.0289546878123568
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                0.27,
+                0.25
+              ]
+            },
+            {
+              "id": "intake_1_1_shim",
+              "partId": "engine.cylinderhead.shim",
+              "position": [
+                -0.14800000000000002,
+                0.10942000631326963,
+                0.03155941047736075
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                0.325,
+                0.255
+              ]
+            },
+            {
+              "id": "intake_1_1_keeper_half2",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                -0.14800000000000002,
+                0.0931706783885682,
+                0.028694215545856404
+              ],
+              "rotation": [
+                0.17453292519943295,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.04796,
+                0.236,
+                0.243
+              ]
+            },
+            {
+              "id": "intake_1_2_valve-intake",
+              "partId": "engine.cylinderhead.valve_intake",
+              "position": [
+                -0.116,
+                0.007,
+                0.0135
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                -0.225,
+                0.22
+              ]
+            },
+            {
+              "id": "intake_1_2_seat-intake",
+              "partId": "engine.cylinderhead.seat_intake",
+              "position": [
+                -0.116,
+                0.009954423259036624,
+                0.014020944533000792
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                -0.115,
+                0.215
+              ]
+            },
+            {
+              "id": "intake_1_2_guide-intake",
+              "partId": "engine.cylinderhead.guide_intake",
+              "position": [
+                -0.116,
+                0.03752904034337845,
+                0.01888309350767484
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                -0.05,
+                0.20500000000000002
+              ]
+            },
+            {
+              "id": "intake_1_2_seal-intake",
+              "partId": "engine.cylinderhead.seal_intake",
+              "position": [
+                -0.116,
+                0.07298211945181794,
+                0.025134427903684333
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                0.045,
+                0.20500000000000002
+              ]
+            },
+            {
+              "id": "intake_1_2_spring-seat",
+              "partId": "engine.cylinderhead.spring_seat",
+              "position": [
+                -0.116,
+                0.06116442641567144,
+                0.02305064977168117
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                0.08,
+                0.225
+              ]
+            },
+            {
+              "id": "intake_1_2_valve-spring",
+              "partId": "engine.cylinderhead.valve_spring",
+              "position": [
+                -0.116,
+                0.06264163804518975,
+                0.023311122038181566
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                0.105,
+                0.23
+              ]
+            },
+            {
+              "id": "intake_1_2_spring-retainer",
+              "partId": "engine.cylinderhead.spring_retainer",
+              "position": [
+                -0.116,
+                0.09267827451206209,
+                0.028607391457022936
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                0.19,
+                0.23
+              ]
+            },
+            {
+              "id": "intake_1_2_valve-keeper",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                -0.116,
+                0.0931706783885682,
+                0.028694215545856404
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                0.225,
+                0.243
+              ]
+            },
+            {
+              "id": "intake_1_2_lifter",
+              "partId": "engine.cylinderhead.lifter",
+              "position": [
+                -0.116,
+                0.09464789001808652,
+                0.0289546878123568
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                0.27,
+                0.25
+              ]
+            },
+            {
+              "id": "intake_1_2_shim",
+              "partId": "engine.cylinderhead.shim",
+              "position": [
+                -0.116,
+                0.10942000631326963,
+                0.03155941047736075
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                0.325,
+                0.255
+              ]
+            },
+            {
+              "id": "intake_1_2_keeper_half2",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                -0.116,
+                0.0931706783885682,
+                0.028694215545856404
+              ],
+              "rotation": [
+                0.17453292519943295,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.022360000000000005,
+                0.236,
+                0.243
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exhaust_1",
+          "title": "Цилиндр 1 — выпуск (2 клапана)",
+          "instances": [
+            {
+              "id": "exhaust_1_1_valve-exhaust",
+              "partId": "engine.cylinderhead.valve_exhaust",
+              "position": [
+                -0.14800000000000002,
+                0.007,
+                -0.0135
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                -0.225,
+                -0.22
+              ]
+            },
+            {
+              "id": "exhaust_1_1_seat-exhaust",
+              "partId": "engine.cylinderhead.seat_exhaust",
+              "position": [
+                -0.14800000000000002,
+                0.009954423259036624,
+                -0.014020944533000792
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                -0.115,
+                -0.215
+              ]
+            },
+            {
+              "id": "exhaust_1_1_guide-exhaust",
+              "partId": "engine.cylinderhead.guide_exhaust",
+              "position": [
+                -0.14800000000000002,
+                0.03752904034337845,
+                -0.01888309350767484
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                -0.05,
+                -0.20500000000000002
+              ]
+            },
+            {
+              "id": "exhaust_1_1_seal-exhaust",
+              "partId": "engine.cylinderhead.seal_exhaust",
+              "position": [
+                -0.14800000000000002,
+                0.07298211945181794,
+                -0.025134427903684333
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                0.045,
+                -0.20500000000000002
+              ]
+            },
+            {
+              "id": "exhaust_1_1_spring-seat",
+              "partId": "engine.cylinderhead.spring_seat",
+              "position": [
+                -0.14800000000000002,
+                0.06116442641567144,
+                -0.02305064977168117
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                0.08,
+                -0.225
+              ]
+            },
+            {
+              "id": "exhaust_1_1_valve-spring",
+              "partId": "engine.cylinderhead.valve_spring",
+              "position": [
+                -0.14800000000000002,
+                0.06264163804518975,
+                -0.023311122038181566
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                0.105,
+                -0.23
+              ]
+            },
+            {
+              "id": "exhaust_1_1_spring-retainer",
+              "partId": "engine.cylinderhead.spring_retainer",
+              "position": [
+                -0.14800000000000002,
+                0.09267827451206209,
+                -0.028607391457022936
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                0.19,
+                -0.23
+              ]
+            },
+            {
+              "id": "exhaust_1_1_valve-keeper",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                -0.14800000000000002,
+                0.0931706783885682,
+                -0.028694215545856404
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                0.225,
+                -0.243
+              ]
+            },
+            {
+              "id": "exhaust_1_1_lifter",
+              "partId": "engine.cylinderhead.lifter",
+              "position": [
+                -0.14800000000000002,
+                0.09464789001808652,
+                -0.0289546878123568
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                0.27,
+                -0.25
+              ]
+            },
+            {
+              "id": "exhaust_1_1_shim",
+              "partId": "engine.cylinderhead.shim",
+              "position": [
+                -0.14800000000000002,
+                0.10942000631326963,
+                -0.03155941047736075
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06296,
+                0.325,
+                -0.255
+              ]
+            },
+            {
+              "id": "exhaust_1_1_keeper_half2",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                -0.14800000000000002,
+                0.0931706783885682,
+                -0.028694215545856404
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.04796,
+                0.236,
+                -0.243
+              ]
+            },
+            {
+              "id": "exhaust_1_2_valve-exhaust",
+              "partId": "engine.cylinderhead.valve_exhaust",
+              "position": [
+                -0.116,
+                0.007,
+                -0.0135
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                -0.225,
+                -0.22
+              ]
+            },
+            {
+              "id": "exhaust_1_2_seat-exhaust",
+              "partId": "engine.cylinderhead.seat_exhaust",
+              "position": [
+                -0.116,
+                0.009954423259036624,
+                -0.014020944533000792
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                -0.115,
+                -0.215
+              ]
+            },
+            {
+              "id": "exhaust_1_2_guide-exhaust",
+              "partId": "engine.cylinderhead.guide_exhaust",
+              "position": [
+                -0.116,
+                0.03752904034337845,
+                -0.01888309350767484
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                -0.05,
+                -0.20500000000000002
+              ]
+            },
+            {
+              "id": "exhaust_1_2_seal-exhaust",
+              "partId": "engine.cylinderhead.seal_exhaust",
+              "position": [
+                -0.116,
+                0.07298211945181794,
+                -0.025134427903684333
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                0.045,
+                -0.20500000000000002
+              ]
+            },
+            {
+              "id": "exhaust_1_2_spring-seat",
+              "partId": "engine.cylinderhead.spring_seat",
+              "position": [
+                -0.116,
+                0.06116442641567144,
+                -0.02305064977168117
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                0.08,
+                -0.225
+              ]
+            },
+            {
+              "id": "exhaust_1_2_valve-spring",
+              "partId": "engine.cylinderhead.valve_spring",
+              "position": [
+                -0.116,
+                0.06264163804518975,
+                -0.023311122038181566
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                0.105,
+                -0.23
+              ]
+            },
+            {
+              "id": "exhaust_1_2_spring-retainer",
+              "partId": "engine.cylinderhead.spring_retainer",
+              "position": [
+                -0.116,
+                0.09267827451206209,
+                -0.028607391457022936
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                0.19,
+                -0.23
+              ]
+            },
+            {
+              "id": "exhaust_1_2_valve-keeper",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                -0.116,
+                0.0931706783885682,
+                -0.028694215545856404
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                0.225,
+                -0.243
+              ]
+            },
+            {
+              "id": "exhaust_1_2_lifter",
+              "partId": "engine.cylinderhead.lifter",
+              "position": [
+                -0.116,
+                0.09464789001808652,
+                -0.0289546878123568
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                0.27,
+                -0.25
+              ]
+            },
+            {
+              "id": "exhaust_1_2_shim",
+              "partId": "engine.cylinderhead.shim",
+              "position": [
+                -0.116,
+                0.10942000631326963,
+                -0.03155941047736075
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.037360000000000004,
+                0.325,
+                -0.255
+              ]
+            },
+            {
+              "id": "exhaust_1_2_keeper_half2",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                -0.116,
+                0.0931706783885682,
+                -0.028694215545856404
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.022360000000000005,
+                0.236,
+                -0.243
+              ]
+            }
+          ]
+        },
+        {
+          "id": "intake_2",
+          "title": "Цилиндр 2 — впуск (2 клапана)",
+          "instances": [
+            {
+              "id": "intake_2_1_valve-intake",
+              "partId": "engine.cylinderhead.valve_intake",
+              "position": [
+                -0.06,
+                0.007,
+                0.0135
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                -0.225,
+                0.22
+              ]
+            },
+            {
+              "id": "intake_2_1_seat-intake",
+              "partId": "engine.cylinderhead.seat_intake",
+              "position": [
+                -0.06,
+                0.009954423259036624,
+                0.014020944533000792
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                -0.115,
+                0.215
+              ]
+            },
+            {
+              "id": "intake_2_1_guide-intake",
+              "partId": "engine.cylinderhead.guide_intake",
+              "position": [
+                -0.06,
+                0.03752904034337845,
+                0.01888309350767484
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                -0.05,
+                0.20500000000000002
+              ]
+            },
+            {
+              "id": "intake_2_1_seal-intake",
+              "partId": "engine.cylinderhead.seal_intake",
+              "position": [
+                -0.06,
+                0.07298211945181794,
+                0.025134427903684333
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                0.045,
+                0.20500000000000002
+              ]
+            },
+            {
+              "id": "intake_2_1_spring-seat",
+              "partId": "engine.cylinderhead.spring_seat",
+              "position": [
+                -0.06,
+                0.06116442641567144,
+                0.02305064977168117
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                0.08,
+                0.225
+              ]
+            },
+            {
+              "id": "intake_2_1_valve-spring",
+              "partId": "engine.cylinderhead.valve_spring",
+              "position": [
+                -0.06,
+                0.06264163804518975,
+                0.023311122038181566
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                0.105,
+                0.23
+              ]
+            },
+            {
+              "id": "intake_2_1_spring-retainer",
+              "partId": "engine.cylinderhead.spring_retainer",
+              "position": [
+                -0.06,
+                0.09267827451206209,
+                0.028607391457022936
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                0.19,
+                0.23
+              ]
+            },
+            {
+              "id": "intake_2_1_valve-keeper",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                -0.06,
+                0.0931706783885682,
+                0.028694215545856404
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                0.225,
+                0.243
+              ]
+            },
+            {
+              "id": "intake_2_1_lifter",
+              "partId": "engine.cylinderhead.lifter",
+              "position": [
+                -0.06,
+                0.09464789001808652,
+                0.0289546878123568
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                0.27,
+                0.25
+              ]
+            },
+            {
+              "id": "intake_2_1_shim",
+              "partId": "engine.cylinderhead.shim",
+              "position": [
+                -0.06,
+                0.10942000631326963,
+                0.03155941047736075
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                0.325,
+                0.255
+              ]
+            },
+            {
+              "id": "intake_2_1_keeper_half2",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                -0.06,
+                0.0931706783885682,
+                0.028694215545856404
+              ],
+              "rotation": [
+                0.17453292519943295,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.014519999999999998,
+                0.236,
+                0.243
+              ]
+            },
+            {
+              "id": "intake_2_2_valve-intake",
+              "partId": "engine.cylinderhead.valve_intake",
+              "position": [
+                -0.027999999999999997,
+                0.007,
+                0.0135
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                -0.225,
+                0.22
+              ]
+            },
+            {
+              "id": "intake_2_2_seat-intake",
+              "partId": "engine.cylinderhead.seat_intake",
+              "position": [
+                -0.027999999999999997,
+                0.009954423259036624,
+                0.014020944533000792
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                -0.115,
+                0.215
+              ]
+            },
+            {
+              "id": "intake_2_2_guide-intake",
+              "partId": "engine.cylinderhead.guide_intake",
+              "position": [
+                -0.027999999999999997,
+                0.03752904034337845,
+                0.01888309350767484
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                -0.05,
+                0.20500000000000002
+              ]
+            },
+            {
+              "id": "intake_2_2_seal-intake",
+              "partId": "engine.cylinderhead.seal_intake",
+              "position": [
+                -0.027999999999999997,
+                0.07298211945181794,
+                0.025134427903684333
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                0.045,
+                0.20500000000000002
+              ]
+            },
+            {
+              "id": "intake_2_2_spring-seat",
+              "partId": "engine.cylinderhead.spring_seat",
+              "position": [
+                -0.027999999999999997,
+                0.06116442641567144,
+                0.02305064977168117
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                0.08,
+                0.225
+              ]
+            },
+            {
+              "id": "intake_2_2_valve-spring",
+              "partId": "engine.cylinderhead.valve_spring",
+              "position": [
+                -0.027999999999999997,
+                0.06264163804518975,
+                0.023311122038181566
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                0.105,
+                0.23
+              ]
+            },
+            {
+              "id": "intake_2_2_spring-retainer",
+              "partId": "engine.cylinderhead.spring_retainer",
+              "position": [
+                -0.027999999999999997,
+                0.09267827451206209,
+                0.028607391457022936
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                0.19,
+                0.23
+              ]
+            },
+            {
+              "id": "intake_2_2_valve-keeper",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                -0.027999999999999997,
+                0.0931706783885682,
+                0.028694215545856404
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                0.225,
+                0.243
+              ]
+            },
+            {
+              "id": "intake_2_2_lifter",
+              "partId": "engine.cylinderhead.lifter",
+              "position": [
+                -0.027999999999999997,
+                0.09464789001808652,
+                0.0289546878123568
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                0.27,
+                0.25
+              ]
+            },
+            {
+              "id": "intake_2_2_shim",
+              "partId": "engine.cylinderhead.shim",
+              "position": [
+                -0.027999999999999997,
+                0.10942000631326963,
+                0.03155941047736075
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                0.325,
+                0.255
+              ]
+            },
+            {
+              "id": "intake_2_2_keeper_half2",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                -0.027999999999999997,
+                0.0931706783885682,
+                0.028694215545856404
+              ],
+              "rotation": [
+                0.17453292519943295,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.011080000000000001,
+                0.236,
+                0.243
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exhaust_2",
+          "title": "Цилиндр 2 — выпуск (2 клапана)",
+          "instances": [
+            {
+              "id": "exhaust_2_1_valve-exhaust",
+              "partId": "engine.cylinderhead.valve_exhaust",
+              "position": [
+                -0.06,
+                0.007,
+                -0.0135
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                -0.225,
+                -0.22
+              ]
+            },
+            {
+              "id": "exhaust_2_1_seat-exhaust",
+              "partId": "engine.cylinderhead.seat_exhaust",
+              "position": [
+                -0.06,
+                0.009954423259036624,
+                -0.014020944533000792
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                -0.115,
+                -0.215
+              ]
+            },
+            {
+              "id": "exhaust_2_1_guide-exhaust",
+              "partId": "engine.cylinderhead.guide_exhaust",
+              "position": [
+                -0.06,
+                0.03752904034337845,
+                -0.01888309350767484
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                -0.05,
+                -0.20500000000000002
+              ]
+            },
+            {
+              "id": "exhaust_2_1_seal-exhaust",
+              "partId": "engine.cylinderhead.seal_exhaust",
+              "position": [
+                -0.06,
+                0.07298211945181794,
+                -0.025134427903684333
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                0.045,
+                -0.20500000000000002
+              ]
+            },
+            {
+              "id": "exhaust_2_1_spring-seat",
+              "partId": "engine.cylinderhead.spring_seat",
+              "position": [
+                -0.06,
+                0.06116442641567144,
+                -0.02305064977168117
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                0.08,
+                -0.225
+              ]
+            },
+            {
+              "id": "exhaust_2_1_valve-spring",
+              "partId": "engine.cylinderhead.valve_spring",
+              "position": [
+                -0.06,
+                0.06264163804518975,
+                -0.023311122038181566
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                0.105,
+                -0.23
+              ]
+            },
+            {
+              "id": "exhaust_2_1_spring-retainer",
+              "partId": "engine.cylinderhead.spring_retainer",
+              "position": [
+                -0.06,
+                0.09267827451206209,
+                -0.028607391457022936
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                0.19,
+                -0.23
+              ]
+            },
+            {
+              "id": "exhaust_2_1_valve-keeper",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                -0.06,
+                0.0931706783885682,
+                -0.028694215545856404
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                0.225,
+                -0.243
+              ]
+            },
+            {
+              "id": "exhaust_2_1_lifter",
+              "partId": "engine.cylinderhead.lifter",
+              "position": [
+                -0.06,
+                0.09464789001808652,
+                -0.0289546878123568
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                0.27,
+                -0.25
+              ]
+            },
+            {
+              "id": "exhaust_2_1_shim",
+              "partId": "engine.cylinderhead.shim",
+              "position": [
+                -0.06,
+                0.10942000631326963,
+                -0.03155941047736075
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.029519999999999998,
+                0.325,
+                -0.255
+              ]
+            },
+            {
+              "id": "exhaust_2_1_keeper_half2",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                -0.06,
+                0.0931706783885682,
+                -0.028694215545856404
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.014519999999999998,
+                0.236,
+                -0.243
+              ]
+            },
+            {
+              "id": "exhaust_2_2_valve-exhaust",
+              "partId": "engine.cylinderhead.valve_exhaust",
+              "position": [
+                -0.027999999999999997,
+                0.007,
+                -0.0135
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                -0.225,
+                -0.22
+              ]
+            },
+            {
+              "id": "exhaust_2_2_seat-exhaust",
+              "partId": "engine.cylinderhead.seat_exhaust",
+              "position": [
+                -0.027999999999999997,
+                0.009954423259036624,
+                -0.014020944533000792
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                -0.115,
+                -0.215
+              ]
+            },
+            {
+              "id": "exhaust_2_2_guide-exhaust",
+              "partId": "engine.cylinderhead.guide_exhaust",
+              "position": [
+                -0.027999999999999997,
+                0.03752904034337845,
+                -0.01888309350767484
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                -0.05,
+                -0.20500000000000002
+              ]
+            },
+            {
+              "id": "exhaust_2_2_seal-exhaust",
+              "partId": "engine.cylinderhead.seal_exhaust",
+              "position": [
+                -0.027999999999999997,
+                0.07298211945181794,
+                -0.025134427903684333
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                0.045,
+                -0.20500000000000002
+              ]
+            },
+            {
+              "id": "exhaust_2_2_spring-seat",
+              "partId": "engine.cylinderhead.spring_seat",
+              "position": [
+                -0.027999999999999997,
+                0.06116442641567144,
+                -0.02305064977168117
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                0.08,
+                -0.225
+              ]
+            },
+            {
+              "id": "exhaust_2_2_valve-spring",
+              "partId": "engine.cylinderhead.valve_spring",
+              "position": [
+                -0.027999999999999997,
+                0.06264163804518975,
+                -0.023311122038181566
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                0.105,
+                -0.23
+              ]
+            },
+            {
+              "id": "exhaust_2_2_spring-retainer",
+              "partId": "engine.cylinderhead.spring_retainer",
+              "position": [
+                -0.027999999999999997,
+                0.09267827451206209,
+                -0.028607391457022936
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                0.19,
+                -0.23
+              ]
+            },
+            {
+              "id": "exhaust_2_2_valve-keeper",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                -0.027999999999999997,
+                0.0931706783885682,
+                -0.028694215545856404
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                0.225,
+                -0.243
+              ]
+            },
+            {
+              "id": "exhaust_2_2_lifter",
+              "partId": "engine.cylinderhead.lifter",
+              "position": [
+                -0.027999999999999997,
+                0.09464789001808652,
+                -0.0289546878123568
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                0.27,
+                -0.25
+              ]
+            },
+            {
+              "id": "exhaust_2_2_shim",
+              "partId": "engine.cylinderhead.shim",
+              "position": [
+                -0.027999999999999997,
+                0.10942000631326963,
+                -0.03155941047736075
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                -0.003919999999999998,
+                0.325,
+                -0.255
+              ]
+            },
+            {
+              "id": "exhaust_2_2_keeper_half2",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                -0.027999999999999997,
+                0.0931706783885682,
+                -0.028694215545856404
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.011080000000000001,
+                0.236,
+                -0.243
+              ]
+            }
+          ]
+        },
+        {
+          "id": "intake_3",
+          "title": "Цилиндр 3 — впуск (2 клапана)",
+          "instances": [
+            {
+              "id": "intake_3_1_valve-intake",
+              "partId": "engine.cylinderhead.valve_intake",
+              "position": [
+                0.027999999999999997,
+                0.007,
+                0.0135
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                -0.225,
+                0.22
+              ]
+            },
+            {
+              "id": "intake_3_1_seat-intake",
+              "partId": "engine.cylinderhead.seat_intake",
+              "position": [
+                0.027999999999999997,
+                0.009954423259036624,
+                0.014020944533000792
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                -0.115,
+                0.215
+              ]
+            },
+            {
+              "id": "intake_3_1_guide-intake",
+              "partId": "engine.cylinderhead.guide_intake",
+              "position": [
+                0.027999999999999997,
+                0.03752904034337845,
+                0.01888309350767484
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                -0.05,
+                0.20500000000000002
+              ]
+            },
+            {
+              "id": "intake_3_1_seal-intake",
+              "partId": "engine.cylinderhead.seal_intake",
+              "position": [
+                0.027999999999999997,
+                0.07298211945181794,
+                0.025134427903684333
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                0.045,
+                0.20500000000000002
+              ]
+            },
+            {
+              "id": "intake_3_1_spring-seat",
+              "partId": "engine.cylinderhead.spring_seat",
+              "position": [
+                0.027999999999999997,
+                0.06116442641567144,
+                0.02305064977168117
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                0.08,
+                0.225
+              ]
+            },
+            {
+              "id": "intake_3_1_valve-spring",
+              "partId": "engine.cylinderhead.valve_spring",
+              "position": [
+                0.027999999999999997,
+                0.06264163804518975,
+                0.023311122038181566
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                0.105,
+                0.23
+              ]
+            },
+            {
+              "id": "intake_3_1_spring-retainer",
+              "partId": "engine.cylinderhead.spring_retainer",
+              "position": [
+                0.027999999999999997,
+                0.09267827451206209,
+                0.028607391457022936
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                0.19,
+                0.23
+              ]
+            },
+            {
+              "id": "intake_3_1_valve-keeper",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                0.027999999999999997,
+                0.0931706783885682,
+                0.028694215545856404
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                0.225,
+                0.243
+              ]
+            },
+            {
+              "id": "intake_3_1_lifter",
+              "partId": "engine.cylinderhead.lifter",
+              "position": [
+                0.027999999999999997,
+                0.09464789001808652,
+                0.0289546878123568
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                0.27,
+                0.25
+              ]
+            },
+            {
+              "id": "intake_3_1_shim",
+              "partId": "engine.cylinderhead.shim",
+              "position": [
+                0.027999999999999997,
+                0.10942000631326963,
+                0.03155941047736075
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                0.325,
+                0.255
+              ]
+            },
+            {
+              "id": "intake_3_1_keeper_half2",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                0.027999999999999997,
+                0.0931706783885682,
+                0.028694215545856404
+              ],
+              "rotation": [
+                0.17453292519943295,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.01892,
+                0.236,
+                0.243
+              ]
+            },
+            {
+              "id": "intake_3_2_valve-intake",
+              "partId": "engine.cylinderhead.valve_intake",
+              "position": [
+                0.06,
+                0.007,
+                0.0135
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                -0.225,
+                0.22
+              ]
+            },
+            {
+              "id": "intake_3_2_seat-intake",
+              "partId": "engine.cylinderhead.seat_intake",
+              "position": [
+                0.06,
+                0.009954423259036624,
+                0.014020944533000792
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                -0.115,
+                0.215
+              ]
+            },
+            {
+              "id": "intake_3_2_guide-intake",
+              "partId": "engine.cylinderhead.guide_intake",
+              "position": [
+                0.06,
+                0.03752904034337845,
+                0.01888309350767484
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                -0.05,
+                0.20500000000000002
+              ]
+            },
+            {
+              "id": "intake_3_2_seal-intake",
+              "partId": "engine.cylinderhead.seal_intake",
+              "position": [
+                0.06,
+                0.07298211945181794,
+                0.025134427903684333
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                0.045,
+                0.20500000000000002
+              ]
+            },
+            {
+              "id": "intake_3_2_spring-seat",
+              "partId": "engine.cylinderhead.spring_seat",
+              "position": [
+                0.06,
+                0.06116442641567144,
+                0.02305064977168117
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                0.08,
+                0.225
+              ]
+            },
+            {
+              "id": "intake_3_2_valve-spring",
+              "partId": "engine.cylinderhead.valve_spring",
+              "position": [
+                0.06,
+                0.06264163804518975,
+                0.023311122038181566
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                0.105,
+                0.23
+              ]
+            },
+            {
+              "id": "intake_3_2_spring-retainer",
+              "partId": "engine.cylinderhead.spring_retainer",
+              "position": [
+                0.06,
+                0.09267827451206209,
+                0.028607391457022936
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                0.19,
+                0.23
+              ]
+            },
+            {
+              "id": "intake_3_2_valve-keeper",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                0.06,
+                0.0931706783885682,
+                0.028694215545856404
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                0.225,
+                0.243
+              ]
+            },
+            {
+              "id": "intake_3_2_lifter",
+              "partId": "engine.cylinderhead.lifter",
+              "position": [
+                0.06,
+                0.09464789001808652,
+                0.0289546878123568
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                0.27,
+                0.25
+              ]
+            },
+            {
+              "id": "intake_3_2_shim",
+              "partId": "engine.cylinderhead.shim",
+              "position": [
+                0.06,
+                0.10942000631326963,
+                0.03155941047736075
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                0.325,
+                0.255
+              ]
+            },
+            {
+              "id": "intake_3_2_keeper_half2",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                0.06,
+                0.0931706783885682,
+                0.028694215545856404
+              ],
+              "rotation": [
+                0.17453292519943295,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.04452,
+                0.236,
+                0.243
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exhaust_3",
+          "title": "Цилиндр 3 — выпуск (2 клапана)",
+          "instances": [
+            {
+              "id": "exhaust_3_1_valve-exhaust",
+              "partId": "engine.cylinderhead.valve_exhaust",
+              "position": [
+                0.027999999999999997,
+                0.007,
+                -0.0135
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                -0.225,
+                -0.22
+              ]
+            },
+            {
+              "id": "exhaust_3_1_seat-exhaust",
+              "partId": "engine.cylinderhead.seat_exhaust",
+              "position": [
+                0.027999999999999997,
+                0.009954423259036624,
+                -0.014020944533000792
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                -0.115,
+                -0.215
+              ]
+            },
+            {
+              "id": "exhaust_3_1_guide-exhaust",
+              "partId": "engine.cylinderhead.guide_exhaust",
+              "position": [
+                0.027999999999999997,
+                0.03752904034337845,
+                -0.01888309350767484
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                -0.05,
+                -0.20500000000000002
+              ]
+            },
+            {
+              "id": "exhaust_3_1_seal-exhaust",
+              "partId": "engine.cylinderhead.seal_exhaust",
+              "position": [
+                0.027999999999999997,
+                0.07298211945181794,
+                -0.025134427903684333
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                0.045,
+                -0.20500000000000002
+              ]
+            },
+            {
+              "id": "exhaust_3_1_spring-seat",
+              "partId": "engine.cylinderhead.spring_seat",
+              "position": [
+                0.027999999999999997,
+                0.06116442641567144,
+                -0.02305064977168117
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                0.08,
+                -0.225
+              ]
+            },
+            {
+              "id": "exhaust_3_1_valve-spring",
+              "partId": "engine.cylinderhead.valve_spring",
+              "position": [
+                0.027999999999999997,
+                0.06264163804518975,
+                -0.023311122038181566
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                0.105,
+                -0.23
+              ]
+            },
+            {
+              "id": "exhaust_3_1_spring-retainer",
+              "partId": "engine.cylinderhead.spring_retainer",
+              "position": [
+                0.027999999999999997,
+                0.09267827451206209,
+                -0.028607391457022936
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                0.19,
+                -0.23
+              ]
+            },
+            {
+              "id": "exhaust_3_1_valve-keeper",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                0.027999999999999997,
+                0.0931706783885682,
+                -0.028694215545856404
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                0.225,
+                -0.243
+              ]
+            },
+            {
+              "id": "exhaust_3_1_lifter",
+              "partId": "engine.cylinderhead.lifter",
+              "position": [
+                0.027999999999999997,
+                0.09464789001808652,
+                -0.0289546878123568
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                0.27,
+                -0.25
+              ]
+            },
+            {
+              "id": "exhaust_3_1_shim",
+              "partId": "engine.cylinderhead.shim",
+              "position": [
+                0.027999999999999997,
+                0.10942000631326963,
+                -0.03155941047736075
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.003919999999999998,
+                0.325,
+                -0.255
+              ]
+            },
+            {
+              "id": "exhaust_3_1_keeper_half2",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                0.027999999999999997,
+                0.0931706783885682,
+                -0.028694215545856404
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.01892,
+                0.236,
+                -0.243
+              ]
+            },
+            {
+              "id": "exhaust_3_2_valve-exhaust",
+              "partId": "engine.cylinderhead.valve_exhaust",
+              "position": [
+                0.06,
+                0.007,
+                -0.0135
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                -0.225,
+                -0.22
+              ]
+            },
+            {
+              "id": "exhaust_3_2_seat-exhaust",
+              "partId": "engine.cylinderhead.seat_exhaust",
+              "position": [
+                0.06,
+                0.009954423259036624,
+                -0.014020944533000792
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                -0.115,
+                -0.215
+              ]
+            },
+            {
+              "id": "exhaust_3_2_guide-exhaust",
+              "partId": "engine.cylinderhead.guide_exhaust",
+              "position": [
+                0.06,
+                0.03752904034337845,
+                -0.01888309350767484
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                -0.05,
+                -0.20500000000000002
+              ]
+            },
+            {
+              "id": "exhaust_3_2_seal-exhaust",
+              "partId": "engine.cylinderhead.seal_exhaust",
+              "position": [
+                0.06,
+                0.07298211945181794,
+                -0.025134427903684333
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                0.045,
+                -0.20500000000000002
+              ]
+            },
+            {
+              "id": "exhaust_3_2_spring-seat",
+              "partId": "engine.cylinderhead.spring_seat",
+              "position": [
+                0.06,
+                0.06116442641567144,
+                -0.02305064977168117
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                0.08,
+                -0.225
+              ]
+            },
+            {
+              "id": "exhaust_3_2_valve-spring",
+              "partId": "engine.cylinderhead.valve_spring",
+              "position": [
+                0.06,
+                0.06264163804518975,
+                -0.023311122038181566
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                0.105,
+                -0.23
+              ]
+            },
+            {
+              "id": "exhaust_3_2_spring-retainer",
+              "partId": "engine.cylinderhead.spring_retainer",
+              "position": [
+                0.06,
+                0.09267827451206209,
+                -0.028607391457022936
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                0.19,
+                -0.23
+              ]
+            },
+            {
+              "id": "exhaust_3_2_valve-keeper",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                0.06,
+                0.0931706783885682,
+                -0.028694215545856404
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                0.225,
+                -0.243
+              ]
+            },
+            {
+              "id": "exhaust_3_2_lifter",
+              "partId": "engine.cylinderhead.lifter",
+              "position": [
+                0.06,
+                0.09464789001808652,
+                -0.0289546878123568
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                0.27,
+                -0.25
+              ]
+            },
+            {
+              "id": "exhaust_3_2_shim",
+              "partId": "engine.cylinderhead.shim",
+              "position": [
+                0.06,
+                0.10942000631326963,
+                -0.03155941047736075
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.029519999999999998,
+                0.325,
+                -0.255
+              ]
+            },
+            {
+              "id": "exhaust_3_2_keeper_half2",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                0.06,
+                0.0931706783885682,
+                -0.028694215545856404
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.04452,
+                0.236,
+                -0.243
+              ]
+            }
+          ]
+        },
+        {
+          "id": "intake_4",
+          "title": "Цилиндр 4 — впуск (2 клапана)",
+          "instances": [
+            {
+              "id": "intake_4_1_valve-intake",
+              "partId": "engine.cylinderhead.valve_intake",
+              "position": [
+                0.116,
+                0.007,
+                0.0135
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                -0.225,
+                0.22
+              ]
+            },
+            {
+              "id": "intake_4_1_seat-intake",
+              "partId": "engine.cylinderhead.seat_intake",
+              "position": [
+                0.116,
+                0.009954423259036624,
+                0.014020944533000792
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                -0.115,
+                0.215
+              ]
+            },
+            {
+              "id": "intake_4_1_guide-intake",
+              "partId": "engine.cylinderhead.guide_intake",
+              "position": [
+                0.116,
+                0.03752904034337845,
+                0.01888309350767484
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                -0.05,
+                0.20500000000000002
+              ]
+            },
+            {
+              "id": "intake_4_1_seal-intake",
+              "partId": "engine.cylinderhead.seal_intake",
+              "position": [
+                0.116,
+                0.07298211945181794,
+                0.025134427903684333
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                0.045,
+                0.20500000000000002
+              ]
+            },
+            {
+              "id": "intake_4_1_spring-seat",
+              "partId": "engine.cylinderhead.spring_seat",
+              "position": [
+                0.116,
+                0.06116442641567144,
+                0.02305064977168117
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                0.08,
+                0.225
+              ]
+            },
+            {
+              "id": "intake_4_1_valve-spring",
+              "partId": "engine.cylinderhead.valve_spring",
+              "position": [
+                0.116,
+                0.06264163804518975,
+                0.023311122038181566
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                0.105,
+                0.23
+              ]
+            },
+            {
+              "id": "intake_4_1_spring-retainer",
+              "partId": "engine.cylinderhead.spring_retainer",
+              "position": [
+                0.116,
+                0.09267827451206209,
+                0.028607391457022936
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                0.19,
+                0.23
+              ]
+            },
+            {
+              "id": "intake_4_1_valve-keeper",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                0.116,
+                0.0931706783885682,
+                0.028694215545856404
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                0.225,
+                0.243
+              ]
+            },
+            {
+              "id": "intake_4_1_lifter",
+              "partId": "engine.cylinderhead.lifter",
+              "position": [
+                0.116,
+                0.09464789001808652,
+                0.0289546878123568
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                0.27,
+                0.25
+              ]
+            },
+            {
+              "id": "intake_4_1_shim",
+              "partId": "engine.cylinderhead.shim",
+              "position": [
+                0.116,
+                0.10942000631326963,
+                0.03155941047736075
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                0.325,
+                0.255
+              ]
+            },
+            {
+              "id": "intake_4_1_keeper_half2",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                0.116,
+                0.0931706783885682,
+                0.028694215545856404
+              ],
+              "rotation": [
+                0.17453292519943295,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.052360000000000004,
+                0.236,
+                0.243
+              ]
+            },
+            {
+              "id": "intake_4_2_valve-intake",
+              "partId": "engine.cylinderhead.valve_intake",
+              "position": [
+                0.14800000000000002,
+                0.007,
+                0.0135
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                -0.225,
+                0.22
+              ]
+            },
+            {
+              "id": "intake_4_2_seat-intake",
+              "partId": "engine.cylinderhead.seat_intake",
+              "position": [
+                0.14800000000000002,
+                0.009954423259036624,
+                0.014020944533000792
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                -0.115,
+                0.215
+              ]
+            },
+            {
+              "id": "intake_4_2_guide-intake",
+              "partId": "engine.cylinderhead.guide_intake",
+              "position": [
+                0.14800000000000002,
+                0.03752904034337845,
+                0.01888309350767484
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                -0.05,
+                0.20500000000000002
+              ]
+            },
+            {
+              "id": "intake_4_2_seal-intake",
+              "partId": "engine.cylinderhead.seal_intake",
+              "position": [
+                0.14800000000000002,
+                0.07298211945181794,
+                0.025134427903684333
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                0.045,
+                0.20500000000000002
+              ]
+            },
+            {
+              "id": "intake_4_2_spring-seat",
+              "partId": "engine.cylinderhead.spring_seat",
+              "position": [
+                0.14800000000000002,
+                0.06116442641567144,
+                0.02305064977168117
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                0.08,
+                0.225
+              ]
+            },
+            {
+              "id": "intake_4_2_valve-spring",
+              "partId": "engine.cylinderhead.valve_spring",
+              "position": [
+                0.14800000000000002,
+                0.06264163804518975,
+                0.023311122038181566
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                0.105,
+                0.23
+              ]
+            },
+            {
+              "id": "intake_4_2_spring-retainer",
+              "partId": "engine.cylinderhead.spring_retainer",
+              "position": [
+                0.14800000000000002,
+                0.09267827451206209,
+                0.028607391457022936
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                0.19,
+                0.23
+              ]
+            },
+            {
+              "id": "intake_4_2_valve-keeper",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                0.14800000000000002,
+                0.0931706783885682,
+                0.028694215545856404
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                0.225,
+                0.243
+              ]
+            },
+            {
+              "id": "intake_4_2_lifter",
+              "partId": "engine.cylinderhead.lifter",
+              "position": [
+                0.14800000000000002,
+                0.09464789001808652,
+                0.0289546878123568
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                0.27,
+                0.25
+              ]
+            },
+            {
+              "id": "intake_4_2_shim",
+              "partId": "engine.cylinderhead.shim",
+              "position": [
+                0.14800000000000002,
+                0.10942000631326963,
+                0.03155941047736075
+              ],
+              "rotation": [
+                0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                0.325,
+                0.255
+              ]
+            },
+            {
+              "id": "intake_4_2_keeper_half2",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                0.14800000000000002,
+                0.0931706783885682,
+                0.028694215545856404
+              ],
+              "rotation": [
+                0.17453292519943295,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.07796,
+                0.236,
+                0.243
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exhaust_4",
+          "title": "Цилиндр 4 — выпуск (2 клапана)",
+          "instances": [
+            {
+              "id": "exhaust_4_1_valve-exhaust",
+              "partId": "engine.cylinderhead.valve_exhaust",
+              "position": [
+                0.116,
+                0.007,
+                -0.0135
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                -0.225,
+                -0.22
+              ]
+            },
+            {
+              "id": "exhaust_4_1_seat-exhaust",
+              "partId": "engine.cylinderhead.seat_exhaust",
+              "position": [
+                0.116,
+                0.009954423259036624,
+                -0.014020944533000792
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                -0.115,
+                -0.215
+              ]
+            },
+            {
+              "id": "exhaust_4_1_guide-exhaust",
+              "partId": "engine.cylinderhead.guide_exhaust",
+              "position": [
+                0.116,
+                0.03752904034337845,
+                -0.01888309350767484
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                -0.05,
+                -0.20500000000000002
+              ]
+            },
+            {
+              "id": "exhaust_4_1_seal-exhaust",
+              "partId": "engine.cylinderhead.seal_exhaust",
+              "position": [
+                0.116,
+                0.07298211945181794,
+                -0.025134427903684333
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                0.045,
+                -0.20500000000000002
+              ]
+            },
+            {
+              "id": "exhaust_4_1_spring-seat",
+              "partId": "engine.cylinderhead.spring_seat",
+              "position": [
+                0.116,
+                0.06116442641567144,
+                -0.02305064977168117
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                0.08,
+                -0.225
+              ]
+            },
+            {
+              "id": "exhaust_4_1_valve-spring",
+              "partId": "engine.cylinderhead.valve_spring",
+              "position": [
+                0.116,
+                0.06264163804518975,
+                -0.023311122038181566
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                0.105,
+                -0.23
+              ]
+            },
+            {
+              "id": "exhaust_4_1_spring-retainer",
+              "partId": "engine.cylinderhead.spring_retainer",
+              "position": [
+                0.116,
+                0.09267827451206209,
+                -0.028607391457022936
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                0.19,
+                -0.23
+              ]
+            },
+            {
+              "id": "exhaust_4_1_valve-keeper",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                0.116,
+                0.0931706783885682,
+                -0.028694215545856404
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                0.225,
+                -0.243
+              ]
+            },
+            {
+              "id": "exhaust_4_1_lifter",
+              "partId": "engine.cylinderhead.lifter",
+              "position": [
+                0.116,
+                0.09464789001808652,
+                -0.0289546878123568
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                0.27,
+                -0.25
+              ]
+            },
+            {
+              "id": "exhaust_4_1_shim",
+              "partId": "engine.cylinderhead.shim",
+              "position": [
+                0.116,
+                0.10942000631326963,
+                -0.03155941047736075
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.037360000000000004,
+                0.325,
+                -0.255
+              ]
+            },
+            {
+              "id": "exhaust_4_1_keeper_half2",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                0.116,
+                0.0931706783885682,
+                -0.028694215545856404
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.052360000000000004,
+                0.236,
+                -0.243
+              ]
+            },
+            {
+              "id": "exhaust_4_2_valve-exhaust",
+              "partId": "engine.cylinderhead.valve_exhaust",
+              "position": [
+                0.14800000000000002,
+                0.007,
+                -0.0135
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                -0.225,
+                -0.22
+              ]
+            },
+            {
+              "id": "exhaust_4_2_seat-exhaust",
+              "partId": "engine.cylinderhead.seat_exhaust",
+              "position": [
+                0.14800000000000002,
+                0.009954423259036624,
+                -0.014020944533000792
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                -0.115,
+                -0.215
+              ]
+            },
+            {
+              "id": "exhaust_4_2_guide-exhaust",
+              "partId": "engine.cylinderhead.guide_exhaust",
+              "position": [
+                0.14800000000000002,
+                0.03752904034337845,
+                -0.01888309350767484
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                -0.05,
+                -0.20500000000000002
+              ]
+            },
+            {
+              "id": "exhaust_4_2_seal-exhaust",
+              "partId": "engine.cylinderhead.seal_exhaust",
+              "position": [
+                0.14800000000000002,
+                0.07298211945181794,
+                -0.025134427903684333
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                0.045,
+                -0.20500000000000002
+              ]
+            },
+            {
+              "id": "exhaust_4_2_spring-seat",
+              "partId": "engine.cylinderhead.spring_seat",
+              "position": [
+                0.14800000000000002,
+                0.06116442641567144,
+                -0.02305064977168117
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                0.08,
+                -0.225
+              ]
+            },
+            {
+              "id": "exhaust_4_2_valve-spring",
+              "partId": "engine.cylinderhead.valve_spring",
+              "position": [
+                0.14800000000000002,
+                0.06264163804518975,
+                -0.023311122038181566
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                0.105,
+                -0.23
+              ]
+            },
+            {
+              "id": "exhaust_4_2_spring-retainer",
+              "partId": "engine.cylinderhead.spring_retainer",
+              "position": [
+                0.14800000000000002,
+                0.09267827451206209,
+                -0.028607391457022936
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                0.19,
+                -0.23
+              ]
+            },
+            {
+              "id": "exhaust_4_2_valve-keeper",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                0.14800000000000002,
+                0.0931706783885682,
+                -0.028694215545856404
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                0.225,
+                -0.243
+              ]
+            },
+            {
+              "id": "exhaust_4_2_lifter",
+              "partId": "engine.cylinderhead.lifter",
+              "position": [
+                0.14800000000000002,
+                0.09464789001808652,
+                -0.0289546878123568
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                0.27,
+                -0.25
+              ]
+            },
+            {
+              "id": "exhaust_4_2_shim",
+              "partId": "engine.cylinderhead.shim",
+              "position": [
+                0.14800000000000002,
+                0.10942000631326963,
+                -0.03155941047736075
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                0,
+                0
+              ],
+              "explode": [
+                0.06296,
+                0.325,
+                -0.255
+              ]
+            },
+            {
+              "id": "exhaust_4_2_keeper_half2",
+              "partId": "engine.cylinderhead.valve_keeper",
+              "position": [
+                0.14800000000000002,
+                0.0931706783885682,
+                -0.028694215545856404
+              ],
+              "rotation": [
+                -0.17453292519943295,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.07796,
+                0.236,
+                -0.243
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cams",
+          "title": "Распредвалы и опоры",
+          "instances": [
+            {
+              "id": "cam-intake",
+              "partId": "engine.cylinderhead.cam_intake",
+              "position": [
+                0,
+                0.126,
+                0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.36,
+                0.085
+              ]
+            },
+            {
+              "id": "intake_cap_1",
+              "partId": "engine.cylinderhead.cam_cap_first",
+              "position": [
+                -0.176,
+                0.126,
+                0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02288,
+                0.43,
+                0.085
+              ]
+            },
+            {
+              "id": "intake_cap_bolt_1_1",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                -0.176,
+                0.146,
+                0.017
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02288,
+                0.5,
+                0.07600000000000001
+              ]
+            },
+            {
+              "id": "intake_cap_bolt_1_2",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                -0.176,
+                0.146,
+                0.047
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02288,
+                0.5,
+                0.094
+              ]
+            },
+            {
+              "id": "intake_cap_2",
+              "partId": "engine.cylinderhead.cam_cap",
+              "position": [
+                -0.088,
+                0.126,
+                0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01144,
+                0.43,
+                0.085
+              ]
+            },
+            {
+              "id": "intake_cap_bolt_2_1",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                -0.088,
+                0.146,
+                0.017
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01144,
+                0.5,
+                0.07600000000000001
+              ]
+            },
+            {
+              "id": "intake_cap_bolt_2_2",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                -0.088,
+                0.146,
+                0.047
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01144,
+                0.5,
+                0.094
+              ]
+            },
+            {
+              "id": "intake_cap_3",
+              "partId": "engine.cylinderhead.cam_cap",
+              "position": [
+                0,
+                0.126,
+                0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.43,
+                0.085
+              ]
+            },
+            {
+              "id": "intake_cap_bolt_3_1",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                0,
+                0.146,
+                0.017
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.5,
+                0.07600000000000001
+              ]
+            },
+            {
+              "id": "intake_cap_bolt_3_2",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                0,
+                0.146,
+                0.047
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.5,
+                0.094
+              ]
+            },
+            {
+              "id": "intake_cap_4",
+              "partId": "engine.cylinderhead.cam_cap",
+              "position": [
+                0.088,
+                0.126,
+                0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01144,
+                0.43,
+                0.085
+              ]
+            },
+            {
+              "id": "intake_cap_bolt_4_1",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                0.088,
+                0.146,
+                0.017
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01144,
+                0.5,
+                0.07600000000000001
+              ]
+            },
+            {
+              "id": "intake_cap_bolt_4_2",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                0.088,
+                0.146,
+                0.047
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01144,
+                0.5,
+                0.094
+              ]
+            },
+            {
+              "id": "intake_cap_5",
+              "partId": "engine.cylinderhead.cam_cap",
+              "position": [
+                0.176,
+                0.126,
+                0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02288,
+                0.43,
+                0.085
+              ]
+            },
+            {
+              "id": "intake_cap_bolt_5_1",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                0.176,
+                0.146,
+                0.017
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02288,
+                0.5,
+                0.07600000000000001
+              ]
+            },
+            {
+              "id": "intake_cap_bolt_5_2",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                0.176,
+                0.146,
+                0.047
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02288,
+                0.5,
+                0.094
+              ]
+            },
+            {
+              "id": "cam-exhaust",
+              "partId": "engine.cylinderhead.cam_exhaust",
+              "position": [
+                0,
+                0.126,
+                -0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.36,
+                -0.085
+              ]
+            },
+            {
+              "id": "exhaust_cap_1",
+              "partId": "engine.cylinderhead.cam_cap_first",
+              "position": [
+                -0.176,
+                0.126,
+                -0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02288,
+                0.43,
+                -0.085
+              ]
+            },
+            {
+              "id": "exhaust_cap_bolt_1_1",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                -0.176,
+                0.146,
+                -0.047
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02288,
+                0.5,
+                -0.094
+              ]
+            },
+            {
+              "id": "exhaust_cap_bolt_1_2",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                -0.176,
+                0.146,
+                -0.017
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02288,
+                0.5,
+                -0.07600000000000001
+              ]
+            },
+            {
+              "id": "exhaust_cap_2",
+              "partId": "engine.cylinderhead.cam_cap",
+              "position": [
+                -0.088,
+                0.126,
+                -0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01144,
+                0.43,
+                -0.085
+              ]
+            },
+            {
+              "id": "exhaust_cap_bolt_2_1",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                -0.088,
+                0.146,
+                -0.047
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01144,
+                0.5,
+                -0.094
+              ]
+            },
+            {
+              "id": "exhaust_cap_bolt_2_2",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                -0.088,
+                0.146,
+                -0.017
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01144,
+                0.5,
+                -0.07600000000000001
+              ]
+            },
+            {
+              "id": "exhaust_cap_3",
+              "partId": "engine.cylinderhead.cam_cap",
+              "position": [
+                0,
+                0.126,
+                -0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.43,
+                -0.085
+              ]
+            },
+            {
+              "id": "exhaust_cap_bolt_3_1",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                0,
+                0.146,
+                -0.047
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.5,
+                -0.094
+              ]
+            },
+            {
+              "id": "exhaust_cap_bolt_3_2",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                0,
+                0.146,
+                -0.017
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.5,
+                -0.07600000000000001
+              ]
+            },
+            {
+              "id": "exhaust_cap_4",
+              "partId": "engine.cylinderhead.cam_cap",
+              "position": [
+                0.088,
+                0.126,
+                -0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01144,
+                0.43,
+                -0.085
+              ]
+            },
+            {
+              "id": "exhaust_cap_bolt_4_1",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                0.088,
+                0.146,
+                -0.047
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01144,
+                0.5,
+                -0.094
+              ]
+            },
+            {
+              "id": "exhaust_cap_bolt_4_2",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                0.088,
+                0.146,
+                -0.017
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01144,
+                0.5,
+                -0.07600000000000001
+              ]
+            },
+            {
+              "id": "exhaust_cap_5",
+              "partId": "engine.cylinderhead.cam_cap",
+              "position": [
+                0.176,
+                0.126,
+                -0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02288,
+                0.43,
+                -0.085
+              ]
+            },
+            {
+              "id": "exhaust_cap_bolt_5_1",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                0.176,
+                0.146,
+                -0.047
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02288,
+                0.5,
+                -0.094
+              ]
+            },
+            {
+              "id": "exhaust_cap_bolt_5_2",
+              "partId": "engine.cylinderhead.cam_cap_bolt",
+              "position": [
+                0.176,
+                0.146,
+                -0.017
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02288,
+                0.5,
+                -0.07600000000000001
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cam_drive",
+          "title": "Шестерня распредвала, шайба, стопор и уплотнения",
+          "instances": [
+            {
+              "id": "cam-subgear",
+              "partId": "engine.cylinderhead.cam_subgear",
+              "position": [
+                0.195,
+                0.126,
+                -0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.36,
+                -0.1
+              ]
+            },
+            {
+              "id": "cam-wave-washer",
+              "partId": "engine.cylinderhead.cam_wave_washer",
+              "position": [
+                0.199,
+                0.126,
+                -0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.36,
+                -0.1
+              ]
+            },
+            {
+              "id": "cam-snap-ring",
+              "partId": "engine.cylinderhead.cam_snap_ring",
+              "position": [
+                0.203,
+                0.126,
+                -0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.24,
+                0.36,
+                -0.1
+              ]
+            },
+            {
+              "id": "cam-seal",
+              "partId": "engine.cylinderhead.cam_seal",
+              "position": [
+                0.207,
+                0.126,
+                0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.23,
+                0.24,
+                0.08
+              ]
+            },
+            {
+              "id": "cam-plug",
+              "partId": "engine.cylinderhead.cam_plug",
+              "position": [
+                -0.2,
+                0.126,
+                0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0.24,
+                0.075
+              ]
+            },
+            {
+              "id": "half-plug",
+              "partId": "engine.cylinderhead.half_plug",
+              "position": [
+                -0.2,
+                0.126,
+                -0.032
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.18,
+                0.24,
+                -0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cover",
+          "title": "Клапанная крышка, свечи и уплотнения",
+          "instances": [
+            {
+              "id": "engine.oil.head_cover",
+              "partId": "engine.oil.head_cover",
+              "position": [
+                0.003,
+                0.126,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.49,
+                0
+              ]
+            },
+            {
+              "id": "engine.oil.head_cover_gasket",
+              "partId": "engine.oil.head_cover_gasket",
+              "position": [
+                0.003,
+                0.126,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.32,
+                0
+              ]
+            },
+            {
+              "id": "engine.oil.filler_cap",
+              "partId": "engine.oil.filler_cap",
+              "position": [
+                -0.17099999999999999,
+                0.2005,
+                -0.048
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.56,
+                -0.03
+              ]
+            },
+            {
+              "id": "engine.oil.filler_gasket",
+              "partId": "engine.oil.filler_gasket",
+              "position": [
+                -0.17099999999999999,
+                0.198,
+                -0.048
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.51,
+                -0.03
+              ]
+            },
+            {
+              "id": "plug_seal_1",
+              "partId": "engine.oil.spark_tube_gasket",
+              "position": [
+                -0.132,
+                0.174,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01584,
+                0.57,
+                0
+              ]
+            },
+            {
+              "id": "spark_plug_1",
+              "partId": "engine.ignition.spark_plug",
+              "position": [
+                -0.132,
+                0.026,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03036,
+                0.32,
+                0
+              ]
+            },
+            {
+              "id": "plug_seal_2",
+              "partId": "engine.oil.spark_tube_gasket",
+              "position": [
+                -0.044,
+                0.174,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.005279999999999999,
+                0.57,
+                0
+              ]
+            },
+            {
+              "id": "spark_plug_2",
+              "partId": "engine.ignition.spark_plug",
+              "position": [
+                -0.044,
+                0.026,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01012,
+                0.32,
+                0
+              ]
+            },
+            {
+              "id": "plug_seal_3",
+              "partId": "engine.oil.spark_tube_gasket",
+              "position": [
+                0.044,
+                0.174,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.005279999999999999,
+                0.57,
+                0
+              ]
+            },
+            {
+              "id": "spark_plug_3",
+              "partId": "engine.ignition.spark_plug",
+              "position": [
+                0.044,
+                0.026,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01012,
+                0.32,
+                0
+              ]
+            },
+            {
+              "id": "plug_seal_4",
+              "partId": "engine.oil.spark_tube_gasket",
+              "position": [
+                0.132,
+                0.174,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01584,
+                0.57,
+                0
+              ]
+            },
+            {
+              "id": "spark_plug_4",
+              "partId": "engine.ignition.spark_plug",
+              "position": [
+                0.132,
+                0.026,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03036,
+                0.32,
+                0
+              ]
+            },
+            {
+              "id": "cover_stud_1",
+              "partId": "engine.cylinderhead.cover_stud",
+              "position": [
+                -0.131,
+                0.111,
+                0.048
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01572,
+                0.43,
+                0.0336
+              ]
+            },
+            {
+              "id": "cover_washer_1",
+              "partId": "engine.oil.cover_seal_washer",
+              "position": [
+                -0.131,
+                0.1775,
+                0.048
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01572,
+                0.57,
+                0.0336
+              ]
+            },
+            {
+              "id": "cover_nut_1",
+              "partId": "engine.oil.cover_cap_nut",
+              "position": [
+                -0.131,
+                0.1796,
+                0.048
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.01572,
+                0.625,
+                0.0336
+              ]
+            },
+            {
+              "id": "cover_stud_2",
+              "partId": "engine.cylinderhead.cover_stud",
+              "position": [
+                0.046,
+                0.111,
+                0.048
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.00552,
+                0.43,
+                0.0336
+              ]
+            },
+            {
+              "id": "cover_washer_2",
+              "partId": "engine.oil.cover_seal_washer",
+              "position": [
+                0.046,
+                0.1775,
+                0.048
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.00552,
+                0.57,
+                0.0336
+              ]
+            },
+            {
+              "id": "cover_nut_2",
+              "partId": "engine.oil.cover_cap_nut",
+              "position": [
+                0.046,
+                0.1796,
+                0.048
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.00552,
+                0.625,
+                0.0336
+              ]
+            },
+            {
+              "id": "cover_stud_3",
+              "partId": "engine.cylinderhead.cover_stud",
+              "position": [
+                0.176,
+                0.111,
+                0.048
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.021119999999999996,
+                0.43,
+                0.0336
+              ]
+            },
+            {
+              "id": "cover_washer_3",
+              "partId": "engine.oil.cover_seal_washer",
+              "position": [
+                0.176,
+                0.1775,
+                0.048
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.021119999999999996,
+                0.57,
+                0.0336
+              ]
+            },
+            {
+              "id": "cover_nut_3",
+              "partId": "engine.oil.cover_cap_nut",
+              "position": [
+                0.176,
+                0.1796,
+                0.048
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.021119999999999996,
+                0.625,
+                0.0336
+              ]
+            },
+            {
+              "id": "cover_stud_4",
+              "partId": "engine.cylinderhead.cover_stud",
+              "position": [
+                -0.122,
+                0.111,
+                -0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.014639999999999999,
+                0.43,
+                -0.034999999999999996
+              ]
+            },
+            {
+              "id": "cover_washer_4",
+              "partId": "engine.oil.cover_seal_washer",
+              "position": [
+                -0.122,
+                0.1775,
+                -0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.014639999999999999,
+                0.57,
+                -0.034999999999999996
+              ]
+            },
+            {
+              "id": "cover_nut_4",
+              "partId": "engine.oil.cover_cap_nut",
+              "position": [
+                -0.122,
+                0.1796,
+                -0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.014639999999999999,
+                0.625,
+                -0.034999999999999996
+              ]
+            },
+            {
+              "id": "cover_stud_5",
+              "partId": "engine.cylinderhead.cover_stud",
+              "position": [
+                0.07,
+                0.111,
+                -0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.008400000000000001,
+                0.43,
+                -0.034999999999999996
+              ]
+            },
+            {
+              "id": "cover_washer_5",
+              "partId": "engine.oil.cover_seal_washer",
+              "position": [
+                0.07,
+                0.1775,
+                -0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.008400000000000001,
+                0.57,
+                -0.034999999999999996
+              ]
+            },
+            {
+              "id": "cover_nut_5",
+              "partId": "engine.oil.cover_cap_nut",
+              "position": [
+                0.07,
+                0.1796,
+                -0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.008400000000000001,
+                0.625,
+                -0.034999999999999996
+              ]
+            },
+            {
+              "id": "cover_stud_6",
+              "partId": "engine.cylinderhead.cover_stud",
+              "position": [
+                0.116,
+                0.111,
+                -0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01392,
+                0.43,
+                -0.034999999999999996
+              ]
+            },
+            {
+              "id": "cover_washer_6",
+              "partId": "engine.oil.cover_seal_washer",
+              "position": [
+                0.116,
+                0.1775,
+                -0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01392,
+                0.57,
+                -0.034999999999999996
+              ]
+            },
+            {
+              "id": "cover_nut_6",
+              "partId": "engine.oil.cover_cap_nut",
+              "position": [
+                0.116,
+                0.1796,
+                -0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.01392,
+                0.625,
+                -0.034999999999999996
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

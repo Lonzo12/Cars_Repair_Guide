@@ -3113,6 +3113,549 @@
         "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705"
       ],
       "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.cylinderhead.casting",
+      "nameRu": "Головка блока цилиндров",
+      "nameEn": "Cylinder head casting",
+      "asset": "public/parts/raum-5efe/cylinderhead-casting.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "11101-19436",
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.gasket",
+      "nameRu": "Прокладка ГБЦ",
+      "nameEn": "Cylinder head gasket",
+      "asset": "public/parts/raum-5efe/cylinderhead-gasket.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "11115-11071",
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.valve_intake",
+      "nameRu": "Впускной клапан",
+      "nameEn": "Intake valve",
+      "asset": "public/parts/raum-5efe/cylinderhead-valve-intake.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "13711-11012",
+      "dimensionsMm": {
+        "nominalLengthMin": 93.15,
+        "nominalLengthMax": 93.75
+      },
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=37",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=38",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=39"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.valve_exhaust",
+      "nameRu": "Выпускной клапан",
+      "nameEn": "Exhaust valve",
+      "asset": "public/parts/raum-5efe/cylinderhead-valve-exhaust.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "13715-11030",
+      "dimensionsMm": {
+        "nominalLengthMin": 93.59,
+        "nominalLengthMax": 94.19
+      },
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=37",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=38",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=39"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.guide_intake",
+      "nameRu": "Направляющая впускного клапана",
+      "nameEn": "Intake valve guide",
+      "asset": "public/parts/raum-5efe/cylinderhead-guide-intake.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "11122-15030",
+      "dimensionsMm": {
+        "nominalLength": 38.5
+      },
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=37",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=38",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=39"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.guide_exhaust",
+      "nameRu": "Направляющая выпускного клапана",
+      "nameEn": "Exhaust valve guide",
+      "asset": "public/parts/raum-5efe/cylinderhead-guide-exhaust.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул или точный вариант не подтверждён; EPC 11122-10040 вероятный референс, назначение требует проверки",
+      "oemReference": null,
+      "dimensionsMm": {
+        "nominalLength": 40.5
+      },
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=37",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=38",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=39"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.seat_intake",
+      "nameRu": "Седло впускного клапана",
+      "nameEn": "Intake valve seat",
+      "asset": "public/parts/raum-5efe/cylinderhead-seat-intake.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "11131-11020",
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.seat_exhaust",
+      "nameRu": "Седло выпускного клапана",
+      "nameEn": "Exhaust valve seat",
+      "asset": "public/parts/raum-5efe/cylinderhead-seat-exhaust.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "11135-11020",
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.seal_intake",
+      "nameRu": "Маслосъёмный колпачок впускного клапана",
+      "nameEn": "Intake valve stem seal",
+      "asset": "public/parts/raum-5efe/cylinderhead-seal-intake.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул или точный вариант не подтверждён; EPC 90913-02086/02088, соответствие цвета и стороны не подтверждено",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.seal_exhaust",
+      "nameRu": "Маслосъёмный колпачок выпускного клапана",
+      "nameEn": "Exhaust valve stem seal",
+      "asset": "public/parts/raum-5efe/cylinderhead-seal-exhaust.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул или точный вариант не подтверждён; EPC 90913-02086/02088, соответствие цвета и стороны не подтверждено",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.valve_spring",
+      "nameRu": "Пружина клапана",
+      "nameEn": "Valve spring",
+      "asset": "public/parts/raum-5efe/cylinderhead-valve-spring.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90501-25049",
+      "dimensionsMm": {
+        "nominalFreeLength": 39.8
+      },
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=37",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=38",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=39"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.spring_seat",
+      "nameRu": "Опорная шайба пружины клапана",
+      "nameEn": "Valve spring seat",
+      "asset": "public/parts/raum-5efe/cylinderhead-spring-seat.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90201-16020",
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.spring_retainer",
+      "nameRu": "Тарелка пружины клапана",
+      "nameEn": "Valve spring retainer",
+      "asset": "public/parts/raum-5efe/cylinderhead-spring-retainer.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "13741-16010",
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.valve_keeper",
+      "nameRu": "Сухарь клапана (половина)",
+      "nameEn": "Valve split keeper",
+      "asset": "public/parts/raum-5efe/cylinderhead-valve-keeper.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул или точный вариант не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.lifter",
+      "nameRu": "Толкатель клапана",
+      "nameEn": "Valve lifter bucket",
+      "asset": "public/parts/raum-5efe/cylinderhead-lifter.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "13751-11010",
+      "dimensionsMm": {
+        "nominalDiameterMin": 27.975,
+        "nominalDiameterMax": 27.985
+      },
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=37",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=38",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=39"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.shim",
+      "nameRu": "Регулировочная шайба клапана",
+      "nameEn": "Valve adjustment shim",
+      "asset": "public/parts/raum-5efe/cylinderhead-shim.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул или точный вариант не подтверждён; один визуальный пример семейства 13753, не подбор толщины",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.cam_intake",
+      "nameRu": "Распределительный вал впускных клапанов",
+      "nameEn": "Intake camshaft",
+      "asset": "public/parts/raum-5efe/cylinderhead-cam-intake.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "13501-11050",
+      "dimensionsMm": {
+        "nominalLobeHeightMin": 42.31,
+        "nominalLobeHeightMax": 42.41,
+        "nominalFirstJournalDiameterMin": 24.949,
+        "nominalFirstJournalDiameterMax": 24.965,
+        "nominalOtherJournalDiameterMin": 22.949,
+        "nominalOtherJournalDiameterMax": 22.965
+      },
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=37",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=38",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=39"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.cam_exhaust",
+      "nameRu": "Распределительный вал выпускных клапанов",
+      "nameEn": "Exhaust camshaft",
+      "asset": "public/parts/raum-5efe/cylinderhead-cam-exhaust.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул или точный вариант не подтверждён; EPC 13502-11010/13502-11050, выбор по дате/VIN не проверен",
+      "oemReference": null,
+      "dimensionsMm": {
+        "nominalLobeHeightMin": 41.61,
+        "nominalLobeHeightMax": 41.71,
+        "nominalFirstJournalDiameterMin": 24.949,
+        "nominalFirstJournalDiameterMax": 24.965,
+        "nominalOtherJournalDiameterMin": 22.949,
+        "nominalOtherJournalDiameterMax": 22.965
+      },
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=37",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=38",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=39"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.cam_cap_first",
+      "nameRu": "Крышка первой опоры распредвала",
+      "nameEn": "First cam bearing cap",
+      "asset": "public/parts/raum-5efe/cylinderhead-cam-cap-first.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул или точный вариант не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.cam_cap",
+      "nameRu": "Крышка опоры распредвала",
+      "nameEn": "Camshaft journal bearing cap",
+      "asset": "public/parts/raum-5efe/cylinderhead-cam-cap.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул или точный вариант не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.cam_subgear",
+      "nameRu": "Вспомогательная шестерня распредвала",
+      "nameEn": "Camshaft anti-backlash subgear",
+      "asset": "public/parts/raum-5efe/cylinderhead-cam-subgear.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "13529-74900",
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.cam_wave_washer",
+      "nameRu": "Волнистая шайба шестерни распредвала",
+      "nameEn": "Camshaft subgear wave washer",
+      "asset": "public/parts/raum-5efe/cylinderhead-cam-wave-washer.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90206-42001",
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.cam_snap_ring",
+      "nameRu": "Стопорное кольцо вспомогательной шестерни",
+      "nameEn": "Camshaft subgear retaining ring",
+      "asset": "public/parts/raum-5efe/cylinderhead-cam-snap-ring.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул или точный вариант не подтверждён; EPC 90520-41004/47002, размерный вариант не проверен",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/camshaft-valve-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.cam_seal",
+      "nameRu": "Сальник распредвала",
+      "nameEn": "Camshaft oil seal",
+      "asset": "public/parts/raum-5efe/cylinderhead-cam-seal.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90311-35035",
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.half_plug",
+      "nameRu": "Полукруглая заглушка распредвала",
+      "nameEn": "Camshaft semicircular plug",
+      "asset": "public/parts/raum-5efe/cylinderhead-half-plug.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "11183-11010",
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.cam_plug",
+      "nameRu": "Заглушка корпуса распредвала",
+      "nameEn": "Camshaft housing plug",
+      "asset": "public/parts/raum-5efe/cylinderhead-cam-plug.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "11188-11010",
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.head_bolt",
+      "nameRu": "Болт ГБЦ вариант 1",
+      "nameEn": "Cylinder head bolt variant 1",
+      "asset": "public/parts/raum-5efe/cylinderhead-head-bolt.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отличие длины и расположение только условны",
+      "oemReference": "90910-02100",
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.head_bolt_long",
+      "nameRu": "Болт ГБЦ вариант 2",
+      "nameEn": "Cylinder head bolt variant 2",
+      "asset": "public/parts/raum-5efe/cylinderhead-head-bolt-long.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отличие длины и расположение только условны",
+      "oemReference": "90910-02101",
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.head_washer",
+      "nameRu": "Шайба болта ГБЦ",
+      "nameEn": "Cylinder head bolt washer",
+      "asset": "public/parts/raum-5efe/cylinderhead-head-washer.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90201-09024",
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.cam_cap_bolt",
+      "nameRu": "Болт крышки опоры распредвала",
+      "nameEn": "Camshaft bearing cap bolt",
+      "asset": "public/parts/raum-5efe/cylinderhead-cam-cap-bolt.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; отдельный артикул или точный вариант не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.cover_stud",
+      "nameRu": "Шпилька клапанной крышки",
+      "nameEn": "Cylinder head cover stud",
+      "asset": "public/parts/raum-5efe/cylinderhead-cover-stud.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90109-06080",
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.screw_plug",
+      "nameRu": "Резьбовая заглушка ГБЦ",
+      "nameEn": "Cylinder head screw plug",
+      "asset": "public/parts/raum-5efe/cylinderhead-screw-plug.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90341-20002",
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.plug_gasket",
+      "nameRu": "Шайба резьбовой заглушки",
+      "nameEn": "Cylinder head plug gasket",
+      "asset": "public/parts/raum-5efe/cylinderhead-plug-gasket.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90430-20004",
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.core_plug",
+      "nameRu": "Технологическая заглушка ГБЦ",
+      "nameEn": "Cylinder head core plug",
+      "asset": "public/parts/raum-5efe/cylinderhead-core-plug.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "96411-42800",
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
+    },
+    {
+      "id": "engine.cylinderhead.ring_dowel",
+      "nameRu": "Установочная втулка ГБЦ",
+      "nameEn": "Cylinder head ring dowel",
+      "asset": "public/parts/raum-5efe/cylinderhead-ring-dowel.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90253-08003",
+      "dimensionsMm": null,
+      "origin": "local part datum, glTF Y-up; assembly transforms are illustrative",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-head-05-1997-9705"
+      ],
+      "geometryCertainty": "Manual nominal dimensions documented only when listed; all other geometry, machining, offsets and placements visual estimates. Not factory CAD, fitment, valve timing, repair or machining advice."
     }
   ],
   "integration": {
