@@ -74,8 +74,20 @@ export function partViewer(host, url, options = {}) {
         }
     });
   }
+  let scheduledFrame = 0;
   const render = () => {
-    if (!dead) renderer?.render(scene, camera);
+    if (dead) return;
+    if (!progressive) {
+      renderer?.render(scene, camera);
+      return;
+    }
+    // Large hierarchies can receive multiple camera, visibility and fit
+    // updates in one tick. Render at most once per browser frame.
+    if (scheduledFrame) return;
+    scheduledFrame = requestAnimationFrame(() => {
+      scheduledFrame = 0;
+      if (!dead) renderer?.render(scene, camera);
+    });
   };
   function fit(preserve = false) {
     if (
@@ -393,6 +405,8 @@ export function partViewer(host, url, options = {}) {
   }
   const dispose = () => {
     dead = true;
+    if (scheduledFrame) cancelAnimationFrame(scheduledFrame);
+    scheduledFrame = 0;
     abort.abort();
     observer?.disconnect();
     controls?.dispose();
@@ -424,8 +438,12 @@ export function partViewer(host, url, options = {}) {
   }
   dispose.setExplode = (value, mode = explodeMode) => {
     if (!isAssembly || !model || dead) return;
-    explode = T.MathUtils.clamp(Number(value) || 0, 0, 1);
-    explodeMode = mode === "sections" ? "sections" : "parts";
+    const nextExplode = T.MathUtils.clamp(Number(value) || 0, 0, 1);
+    const nextMode = mode === "sections" ? "sections" : "parts";
+    if (progressive && explode === nextExplode && explodeMode === nextMode)
+      return;
+    explode = nextExplode;
+    explodeMode = nextMode;
     for (const { node, inst } of assemblyNodes.values())
       node.position
         .fromArray(inst.position)
