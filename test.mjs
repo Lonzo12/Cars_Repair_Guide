@@ -57,7 +57,7 @@ try {
   });
   // Software WebGL in headless CI can take longer to build the complete vehicle.
   page.setDefaultTimeout(30000);
-  await page.goto("http://localhost:4173");
+  await page.goto(process.env.TEST_URL || "http://127.0.0.1:4173");
   const shot = async (name) => {
     if (process.env.DOCS)
       await page.screenshot({ path: "docs/" + name + ".png" });

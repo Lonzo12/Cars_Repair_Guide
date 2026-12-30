@@ -22360,15 +22360,16 @@
       "nameRu": "Пылезащитное уплотнение опоры стойки",
       "nameEn": "Front suspension support dust seal",
       "asset": "public/parts/raum-5efe/front-strut-top-dust-seal.glb",
-      "variant": "Toyota Raum EXZ10 2WD 2000; вариант 90303-22049",
-      "oemReference": "90303-22002",
+      "variant": "Toyota Raum EXZ10 2WD 2000; EPC 05/1997–05/2002, поздний вариант 90303-22002",
+      "oemReference": "90303-22049",
       "dimensionsMm": null,
       "origin": "glTF metres Y up, damper local axis Y; shell integral wheel-end datum",
       "sources": [
         "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
         "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
         "https://www.kyb.co.jp/kybclub/repair/news/repair_14-11_EXZ10raum.pdf#page=1",
-        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
+        "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
       ],
       "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины."
     },
@@ -22440,6 +22441,582 @@
         "https://www.kyb.co.jp/kybclub/repair/tekigo/pdf/all.pdf#page=12"
       ],
       "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC и каталогу KYB. Контур, углы, диаметры, длины, витки, положения и внутренности амортизатора условны; типовая двухтрубная схема, не подтверждённая разборкой оригинальной детали. Не заводская CAD, не расчёт подвески, не инструкция по разборке пружины.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.suspension.front_arm_arm_lh",
+      "nameRu": "Левый нижний рычаг передней подвески с открытыми втулочными гнёздами",
+      "nameEn": "Left front lower control arm stamped body",
+      "asset": "public/parts/raum-5efe/front-arm-arm-lh.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; рычаг в сборе, сайлентблоки выделены учебно",
+      "oemReference": "48069-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_arm_rh",
+      "nameRu": "Правый нижний рычаг передней подвески с открытыми втулочными гнёздами",
+      "nameEn": "Right front lower control arm stamped body",
+      "asset": "public/parts/raum-5efe/front-arm-arm-rh.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; рычаг в сборе, сайлентблоки выделены учебно",
+      "oemReference": "48068-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_rear_bracket_lh",
+      "nameRu": "Левый кронштейн задней опоры нижнего рычага",
+      "nameEn": "Left front lower arm rear bracket",
+      "asset": "public/parts/raum-5efe/front-arm-rear-bracket-lh.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "48659-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_rear_bracket_rh",
+      "nameRu": "Правый кронштейн задней опоры нижнего рычага",
+      "nameEn": "Right front lower arm rear bracket",
+      "asset": "public/parts/raum-5efe/front-arm-rear-bracket-rh.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "48652-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_bushing_front",
+      "nameRu": "Резинометаллический передний сайлентблок рычага с открытой внутренней втулкой",
+      "nameEn": "Front lower arm front bonded bushing",
+      "asset": "public/parts/raum-5efe/front-arm-bushing-front.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; часть рычага в сборе, отдельный OEM не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_bushing_rear",
+      "nameRu": "Резинометаллический задний сайлентблок рычага с открытой внутренней втулкой",
+      "nameEn": "Front lower arm rear bonded bushing",
+      "asset": "public/parts/raum-5efe/front-arm-bushing-rear.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; часть рычага/кронштейна, отдельный OEM не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_ball_housing_lh",
+      "nameRu": "Левый полый корпус нижней шаровой опоры с монтажным фланцем",
+      "nameEn": "Left front lower ball joint hollow flanged housing",
+      "asset": "public/parts/raum-5efe/front-arm-ball-housing-lh.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; OE узел в сборе, разделён учебно",
+      "oemReference": "43340-19025",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_ball_housing_rh",
+      "nameRu": "Правый полый корпус нижней шаровой опоры с монтажным фланцем",
+      "nameEn": "Right front lower ball joint hollow flanged housing",
+      "asset": "public/parts/raum-5efe/front-arm-ball-housing-rh.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; OE узел в сборе, разделён учебно",
+      "oemReference": "43330-19085",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_ball_stud",
+      "nameRu": "Шаровой палец нижней опоры с интегральной сферой, конусом и отверстием под шплинт",
+      "nameEn": "Lower ball joint integral spherical stud",
+      "asset": "public/parts/raum-5efe/front-arm-ball-stud.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; представительная внутренняя деталь узлов 43330-19085/43340-19025",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_ball_boot",
+      "nameRu": "Полый пыльник нижней шаровой опоры",
+      "nameEn": "Lower ball joint hollow dust boot",
+      "asset": "public/parts/raum-5efe/front-arm-ball-boot.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; представительная деталь узла",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_ball_boot_large_ring",
+      "nameRu": "Большое разрезное кольцо пыльника шаровой",
+      "nameEn": "Lower ball joint large boot retaining ring",
+      "asset": "public/parts/raum-5efe/front-arm-ball-boot-large-ring.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; представительная деталь узла",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.suspension.front_arm_ball_boot_small_ring",
+      "nameRu": "Малое разрезное кольцо пыльника шаровой",
+      "nameEn": "Lower ball joint small boot retaining ring",
+      "asset": "public/parts/raum-5efe/front-arm-ball-boot-small-ring.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; представительная деталь узла",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.suspension.front_arm_ball_mount_stud",
+      "nameRu": "Интегральная монтажная шпилька фланца нижней шаровой",
+      "nameEn": "Lower ball joint flange stud",
+      "asset": "public/parts/raum-5efe/front-arm-ball-mount-stud.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; часть опоры; две на сторону по крепежу EPC",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_ball_mount_bolt",
+      "nameRu": "Болт крепления нижней шаровой опоры к рычагу",
+      "nameEn": "Lower ball joint mounting bolt",
+      "asset": "public/parts/raum-5efe/front-arm-ball-mount-bolt.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "90119-10785",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_ball_mount_nut",
+      "nameRu": "Гайка крепления нижней шаровой опоры к рычагу",
+      "nameEn": "Lower ball joint mounting nut",
+      "asset": "public/parts/raum-5efe/front-arm-ball-mount-nut.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "90179-10211",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.suspension.front_arm_ball_castle_nut",
+      "nameRu": "Корончатая гайка пальца нижней шаровой",
+      "nameEn": "Lower ball joint castellated stud nut",
+      "asset": "public/parts/raum-5efe/front-arm-ball-castle-nut.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "90171-12007",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.suspension.front_arm_ball_cotter",
+      "nameRu": "Разрезной шплинт корончатой гайки нижней шаровой",
+      "nameEn": "Lower ball joint split retaining pin",
+      "asset": "public/parts/raum-5efe/front-arm-ball-cotter.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; каталожный клип; форма учебная",
+      "oemReference": "90468-16022",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "engine.suspension.front_arm_arm_pivot_bolt",
+      "nameRu": "Болт передней оси нижнего рычага",
+      "nameEn": "Front lower control arm pivot bolt",
+      "asset": "public/parts/raum-5efe/front-arm-arm-pivot-bolt.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "90119-12099",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_bracket_bolt",
+      "nameRu": "Болт кронштейна задней опоры нижнего рычага",
+      "nameEn": "Lower arm rear bracket mounting bolt",
+      "asset": "public/parts/raum-5efe/front-arm-bracket-bolt.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "90901-19018",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_bracket_small_bolt",
+      "nameRu": "Малый болт кронштейна рычага",
+      "nameEn": "Lower arm bracket small bolt",
+      "asset": "public/parts/raum-5efe/front-arm-bracket-small-bolt.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; число и позиция учебные",
+      "oemReference": "90119-10647",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_arm_plug",
+      "nameRu": "Заглушка технологического отверстия нижнего рычага/крепления",
+      "nameEn": "Lower arm access hole plug",
+      "asset": "public/parts/raum-5efe/front-arm-arm-plug.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; вариант 90950-01453",
+      "oemReference": "90950-01269",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_arm_cover",
+      "nameRu": "Крышка малого технологического отверстия рычага",
+      "nameEn": "Lower arm access hole cover",
+      "asset": "public/parts/raum-5efe/front-arm-arm-cover.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "90950-01374",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_stabilizer_bar",
+      "nameRu": "Цельный изогнутый передний стабилизатор поперечной устойчивости с двумя ушами",
+      "nameEn": "Front anti-roll bar with integral end eyes",
+      "asset": "public/parts/raum-5efe/front-arm-stabilizer-bar.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; EXZ10 FF",
+      "oemReference": "48811-16251",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_stabilizer_bracket",
+      "nameRu": "Металлическая скоба переднего стабилизатора с двумя монтажными отверстиями",
+      "nameEn": "Front anti-roll bar bushing saddle bracket",
+      "asset": "public/parts/raum-5efe/front-arm-stabilizer-bracket.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "48824-20040",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_stabilizer_bush",
+      "nameRu": "Разрезная резиновая опорная втулка переднего стабилизатора",
+      "nameEn": "Split front anti-roll bar D-bushing",
+      "asset": "public/parts/raum-5efe/front-arm-stabilizer-bush.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "48815-10090",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_stabilizer_bracket_bolt",
+      "nameRu": "Болт крепления скобы стабилизатора",
+      "nameEn": "Front stabilizer bracket mounting bolt",
+      "asset": "public/parts/raum-5efe/front-arm-stabilizer-bracket-bolt.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "91611-B0822",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_stabilizer_link_bolt",
+      "nameRu": "Длинный двусторонний резьбовой болт стойки стабилизатора",
+      "nameEn": "Front stabilizer vertical threaded link bolt",
+      "asset": "public/parts/raum-5efe/front-arm-stabilizer-link-bolt.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; не шарнирная стойка; резиновые подушки EPC",
+      "oemReference": "48819-10010",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_stabilizer_link_cushion",
+      "nameRu": "Отдельная резиновая подушка стойки стабилизатора",
+      "nameEn": "Individual front stabilizer link rubber cushion",
+      "asset": "public/parts/raum-5efe/front-arm-stabilizer-link-cushion.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; 8 экземпляров на автомобиль",
+      "oemReference": "48817-10020",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_stabilizer_link_retainer",
+      "nameRu": "Чашечная шайба подушки стойки стабилизатора",
+      "nameEn": "Individual stabilizer cushion retainer",
+      "asset": "public/parts/raum-5efe/front-arm-stabilizer-link-retainer.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; 8 экземпляров на автомобиль",
+      "oemReference": "90948-02032",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта."
+    },
+    {
+      "id": "engine.suspension.front_arm_stabilizer_link_nut",
+      "nameRu": "Гайка стойки переднего стабилизатора",
+      "nameEn": "Front stabilizer link nut",
+      "asset": "public/parts/raum-5efe/front-arm-stabilizer-link-nut.glb",
+      "variant": "Toyota Raum EXZ10 2WD 2000; ",
+      "oemReference": "94182-10800",
+      "dimensionsMm": null,
+      "origin": "glTF metres Y up; lower arm wheel-end local datum or common engine datum for stabilizer bar",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c7f/c7f3d7a075b00919031c04f35dcb85d5.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/3af/3afbb1f2a9a1fcbabe585ca5271f0c25.png",
+        "https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 FF по EPC. Геометрия штамповок, втулок, шаровой опоры, углы, длины, крепёж, положение рычагов и трасса стабилизатора оценочные. Не заводская CAD, не расчёт прочности или кинематики и не руководство ремонта.",
       "minimumTriangles": 48
     }
   ],

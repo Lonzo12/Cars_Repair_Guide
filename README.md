@@ -432,3 +432,15 @@ The first integrated 5E-FE core combines the shortblock, cylinder head, timing d
 
 <img src="docs/front_strut_lh-overview.png" width="520" alt="Левая передняя стойка с поворотным кулаком"> <img src="docs/front_strut_lh-exploded.png" width="520" alt="Полная разборка стойки">
 <img src="docs/front_strut_lh-mount.png" width="520" alt="Верхняя опора с отдельными обоймами и шариками"> <img src="docs/front_struts-pair-overview.png" width="520" alt="Общая компоновка обеих передних стоек">
+
+### Нижние рычаги, шаровые опоры и передний стабилизатор
+
+30 новых физических моделей, четыре разборных сборки. Каждый рычаг с шаровой, сайлентблоками, кронштейном и существующим поворотным кулаком — 24 экземпляра; передний стабилизатор — 31 экземпляр, включая две стойки-болта, восемь резиновых подушек и восемь чашечных шайб, две опорные втулки и скобы. Общая нижняя подвеска — 79 экземпляров, 32 типа, 77 видимы в обзоре. Обе втулки рычага имеют истинные центральные отверстия, шаровая — полый корпус с закрытым дном, отдельный сферический палец с отверстием под шплинт, пыльник и стопорные кольца; у штанги стабилизатора открытые уши, у скоб — сквозные крепёжные отверстия.
+
+Источники: [EPC рычагов и поворотных кулаков](https://xparts.kbsr.co.jp/chassis/EXZ10/front-axle-arm-steering-knuckle-05-1997-9705), [количество крепежа рычагов](https://toyotaepc.com/toyota/raum/JP/front-axle-arm-steering-knuckle?model_dir=146110), [EPC стабилизатора и передних стоек](https://xparts.kbsr.co.jp/chassis/EXZ10/front-spring-shock-absorber-05-1997-9705), [количество элементов стабилизатора](https://toyotaepc.com/toyota/raum/JP/front-spring-shock-absorber?model_dir=146110). Геометрия, размеры, углы, положения и внутренние элементы — учебная реконструкция, а не измеренная заводская CAD, расчёт прочности, кинематика либо инструкция по ремонту. Реальные точки крепления подрамника ещё не созданы.
+
+Общая компоновка: 3 290 физических экземпляров, 1 223 типа, начальный обзор 1 092, 51 раздел, 62 общие ссылки (два кулака не продублированы). Каталог: 1 337 физических моделей (+15 контекстных). Для воспроизведения запускать `build_front_arm_assemblies.py` после сборки передних стоек. Проверки: `npm run test:front-arms`, `npm run test:vehicle-systems`, `blender -b --python model/parts/validate_front_arm_geometry.py`.
+
+<img src="docs/front_lower_arm_lh-overview.png" width="520" alt="Левый нижний рычаг с поворотным кулаком"> <img src="docs/front_lower_arm_lh-ball-joint.png" width="520" alt="Раздельные палец, корпус, пыльник, крепёж и стопоры шаровой">
+<img src="docs/front-stabilizer-overview.png" width="520" alt="Передний стабилизатор с опорными втулками и стойками"> <img src="docs/front-lower-suspension-overview.png" width="520" alt="Общая нижняя передняя подвеска">
+<img src="docs/front-lower-suspension-exploded.png" width="520" alt="Разборка всех деталей нижней подвески">

@@ -36,7 +36,7 @@ rows=[
 ('top-bearing-inner','Внутренняя обойма условного опорного подшипника','Representative top support bearing inner race','48609-46010','внутренность опоры'),
 ('top-bearing-cage','Сепаратор условного опорного подшипника','Representative top support bearing cage','48609-46010','внутренность опоры'),
 ('top-bearing-ball','Отдельный условный шарик опорного подшипника','Representative top support bearing ball','48609-46010','количество условно'),
-('top-dust-seal','Пылезащитное уплотнение опоры стойки','Front suspension support dust seal','90303-22002','вариант 90303-22049'),
+('top-dust-seal','Пылезащитное уплотнение опоры стойки','Front suspension support dust seal','90303-22049','до 05.2002; далее 90303-22002'),
 ('top-dust-cap','Верхняя пылезащитная крышка опоры стойки','Front strut support dust cover','48684-12070','варианты 48684-32010/-52010'),
 ('mount-stud','Шпилька верхней опоры передней стойки','Front strut support stud','48609-46010','условно выделенная часть опоры'),
 ('mount-nut','Гайка шпильки верхней опоры стойки','Front suspension top support nut','90179-08206',''),
