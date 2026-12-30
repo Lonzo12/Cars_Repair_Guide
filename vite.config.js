@@ -14,6 +14,21 @@ const revisions = Object.fromEntries(
 );
 export default defineConfig({
   define: { __PART_VERSIONS__: JSON.stringify(revisions) },
+  build: {
+    // Keep data chunks independently versioned and smaller than the service
+    // worker's per-file precache cap as the detailed catalogue grows.
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          const normalized = id.replaceAll("\\", "/");
+          const file = normalized.split("/").at(-1);
+          if (normalized.includes("/model/parts/") && file.endsWith(".json")) {
+            return "raum-data-" + file.replace(".json", "");
+          }
+        },
+      },
+    },
+  },
   plugins: [
     VitePWA({
       registerType: "autoUpdate",

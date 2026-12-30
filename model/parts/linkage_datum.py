@@ -6,7 +6,7 @@ points reuse the existing radiator_module visual datum, not a measured vehicle.
 # Rod terminal cam lies near the parking pawl; not verified with parking wheel.
 park_rod_path=[(-252,-26,-45),(-244,-15,-40),(-242,0,-37),(-260,20,-14),(-300,46,14),(-332,64,38),(-349,70,46)]
 # Illustrative Bowden cable ends near the throttle body and gearbox.
-throttle_path=[(-240,-12,142),(-230,-28,164),(-208,-44,185),(-168,-45,205),(-104,-23,216),(-28,17,220),(58,45,214),(130,54,200),(193,57,180),(232,55,162)]
+throttle_path=[(-240,-12,142),(-235,-6,183),(-226,18,236),(-210,45,292),(-180,87,352),(-124,120,395),(-64,142,425),(-5,157,432),(28,178,432),(41.5,198,432)]
 # Tube starts at gearbox union. The flexible portion ends just below the original
 # radiator cooler fittings at x world ±210, radiator world Y .125, Z .390.
 # Engine world X origin is 204.5 mm ahead of the gearbox flange.
