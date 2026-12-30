@@ -1461,6 +1461,98 @@
         "https://xparts.kbsr.co.jp/chassis/EXZ10/ignition-coil-spark-plug-05-1997-9705"
       ],
       "geometryCertainty": "Форма шестигранника, шайбы и резьбы оценочная. Не использовать для подбора крепежа."
+    },
+    {
+      "id": "engine.ignition.coil_mount_bolt",
+      "nameRu": "Болт крепления катушки",
+      "nameEn": "Coil mounting bolt",
+      "asset": "public/parts/raum-5efe/ignition-coil-mount-bolt.glb",
+      "variant": "EPC figure 190368B, replacement reference 91641-80616",
+      "oemReference": "91643-80620",
+      "dimensionsMm": null,
+      "origin": "Local origin; axis +Y glTF",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110",
+        "https://toyotaepc.com/part/91643-80620"
+      ],
+      "geometryCertainty": "Форма оценочная по EPC; размеры, шаг резьбы, исполнение и взаимозаменяемость не подтверждены.",
+      "quantityOnReferenceDiagram": 4
+    },
+    {
+      "id": "engine.ignition.bracket_bolt",
+      "nameRu": "Болт крепления кронштейна",
+      "nameEn": "Coil bracket bolt",
+      "asset": "public/parts/raum-5efe/ignition-bracket-bolt.glb",
+      "variant": "EPC figure 190368B, replacement reference 91641-80818",
+      "oemReference": "91645-80822",
+      "dimensionsMm": null,
+      "origin": "Local origin; axis +Y glTF",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110",
+        "https://toyotaepc.com/part/91645-80822"
+      ],
+      "geometryCertainty": "Форма оценочная по EPC; размеры, шаг резьбы, исполнение и взаимозаменяемость не подтверждены."
+    },
+    {
+      "id": "engine.ignition.bracket_stud",
+      "nameRu": "Двусторонний крепёж кронштейна",
+      "nameEn": "Bracket stud / bolt",
+      "asset": "public/parts/raum-5efe/ignition-bracket-stud.glb",
+      "variant": "Visual double-ended fastener, EPC figure 190368B",
+      "oemReference": "92112-80818",
+      "dimensionsMm": null,
+      "origin": "Local origin; axis +Y glTF",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110",
+        "https://toyotaepc.com/part/92112-80818"
+      ],
+      "geometryCertainty": "Форма оценочная по EPC; размеры, шаг резьбы, исполнение и взаимозаменяемость не подтверждены."
+    },
+    {
+      "id": "engine.ignition.bracket_nut",
+      "nameRu": "Гайка крепления кронштейна",
+      "nameEn": "Coil bracket nut",
+      "asset": "public/parts/raum-5efe/ignition-bracket-nut.glb",
+      "variant": "Nut reference identified on EPC figure 190368B",
+      "oemReference": "90179-08054",
+      "dimensionsMm": null,
+      "origin": "Local origin; axis +Y glTF",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110",
+        "https://toyotaepc.com/part/90179-08054"
+      ],
+      "geometryCertainty": "Форма оценочная по EPC; размеры, шаг резьбы, исполнение и взаимозаменяемость не подтверждены."
+    },
+    {
+      "id": "context.ignition.socket",
+      "nameRu": "Свечной ключ (учебный)",
+      "nameEn": "Deep spark plug socket illustration",
+      "asset": "public/parts/raum-5efe/ignition-socket-context.glb",
+      "variant": "Учебная головка под размер шестигранника K16TR11, не деталь автомобиля",
+      "oemReference": null,
+      "dimensionsMm": {
+        "wrench": 16
+      },
+      "origin": "Local origin; axis +Y glTF",
+      "sources": [
+        "https://am.denso.com/plug-global/basic/torque/"
+      ],
+      "geometryCertainty": "Размер 16 мм относится к шестиграннику свечи; исполнение головки условное, не рекомендация конкретного инструмента."
+    },
+    {
+      "id": "context.ignition.seat",
+      "nameRu": "Местный разрез свечного колодца",
+      "nameEn": "Local cutaway spark plug seat",
+      "asset": "public/parts/raum-5efe/ignition-seat-context.glb",
+      "variant": "Условный разрез цилиндровой головки, не отдельная деталь автомобиля",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "Plug seating face Y=0",
+      "sources": [
+        "https://am.denso.com/plug-global/basic/torque/",
+        "https://toyotaepc.com/toyota/raum/JP/ignition-coil-spark-plug-glow-plug?model_dir=146110"
+      ],
+      "geometryCertainty": "Разрез для понимания положения свечи, не заводская форма, глубина или посадка ГБЦ."
     }
   ],
   "integration": {
