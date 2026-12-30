@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,getAssembly,validateAssembly,filterParts,getVehicle} from './vehicle-registry.js';
-const expected={fuel_long_lines:56,underbody_fuel_exhaust:257,vehicle_systems:2773};
+const expected={fuel_long_lines:56,underbody_fuel_exhaust:257,vehicle_systems:2939};
 for(const [id,n] of Object.entries(expected))assert.equal(validateAssembly(vid,getAssembly(vid,id)),n);
-assert.equal(filterParts(getVehicle(vid)).length,1210);
+assert.equal(filterParts(getVehicle(vid)).length,1234);
 const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:['--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});
 const root=process.env.TEST_URL||'http://127.0.0.1:4173';
 try{
@@ -19,7 +19,7 @@ try{
  for(const [id,n] of [['exhaust_system',55],['fuel_tank',118],['fuel_long_lines',56],['evap_purge_system',28]]){
   await p.locator('[data-isolate-section="'+id+'"]').click();await ready(n);
  }
- await route('vehicle_systems',869);await shot('vehicle-system-overview');
+ await route('vehicle_systems',895);await shot('vehicle-system-overview');
  const sec=p.locator('.assembly-section').filter({has:p.locator('[data-isolate-section="exhaust_system"]')});
  await sec.locator('[data-isolate-section="exhaust_system"]').click();await ready(55);assert.equal(await sec.locator('.assembly-shared-row').count(),10);
  await sec.locator('.assembly-shared-row').first().locator('button').click();await ready(1);
@@ -29,12 +29,14 @@ try{
  const valve=getAssembly(vid,'a244l_transaxle').groups.filter(g=>g.id.startsWith('valvebody__')).reduce((n,g)=>n+g.instances.length,0);
  await p.locator('[data-isolate-section="at-valvebody"]').click();await ready(valve);await shot('vehicle-system-valvebody-isolate');
  await p.locator('[data-isolate-section="atcool-system"]').click();await ready(29);
- await p.locator('#assembly-show-all').click();await ready(2773);console.log('all vehicle systems 2773 loaded');
- await p.locator('#assembly-overview').click();await ready(869);
+ await p.locator('[data-isolate-section="axles-lh"]').click();await ready(83);
+ await p.locator('[data-isolate-section="axles-rh"]').click();await ready(85);
+ await p.locator('#assembly-show-all').click();await ready(2939);console.log('all vehicle systems 2939 loaded');
+ await p.locator('#assembly-overview').click();await ready(895);
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot('vehicle-system-mobile');
- await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await route('vehicle_systems',869);await p.context().setOffline(false);
+ await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await route('vehicle_systems',895);await p.context().setOffline(false);
  await p.goto(root+'/#engine');await p.waitForSelector('.motor-system-link');assert.equal(await p.locator('.motor-system-link').getAttribute('href'),assemblyHref(vid,'vehicle_systems'));assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot('vehicle-system-engine-link-mobile');
- await p.locator('.motor-system-link').click();await ready(869);
+ await p.locator('.motor-system-link').click();await ready(895);
  assert.deepEqual(errors,[]);
- console.log('VEHICLE_SYSTEMS_BROWSER_PASS: long lines, underbody, shared vehicle systems 2773, 869 overview, 10 canonical exhaust aliases, mobile/offline and new original engine link');
+ console.log('VEHICLE_SYSTEMS_BROWSER_PASS: long lines, underbody, shared vehicle systems 2939, 895 overview, 10 canonical exhaust aliases, mobile/offline and new original engine link');
 }finally{await b.close()}

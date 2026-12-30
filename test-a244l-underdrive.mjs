@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
 const counts={a244l_underdrive:205,a244l_governor:21};for(const [id,n] of Object.entries(counts))assert.equal(validateAssembly(vid,getAssembly(vid,id)),n);
-assert.equal(filterParts(getVehicle(vid)).length,1210);
+assert.equal(filterParts(getVehicle(vid)).length,1234);
 const under=assemblyInstances(getAssembly(vid,'a244l_underdrive')),gov=assemblyInstances(getAssembly(vid,'a244l_governor'));
 assert.equal(new Set(under.map(x=>x.partId)).size,54);assert.equal(new Set(gov.map(x=>x.partId)).size,15);
 for(const [name,n] of [['ud_planet_pinion',3],['ud_planet_needle',30],['ud_clutch_disc_one',4],['ud_clutch_disc_two',4],['ud_bearing_one_roller',16],['ud_bearing_two_roller',14],['ud_oneway_sprag',16]])assert.equal(under.filter(x=>x.partId==='engine.transmission.a244l_'+name).length,n);
