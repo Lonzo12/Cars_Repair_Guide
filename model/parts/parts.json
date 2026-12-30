@@ -2053,9 +2053,12 @@
       "sources": [
         "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705",
-        "https://baza.drom.ru/g18614088345.html"
+        "https://baza.drom.ru/g18614088345.html",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/v-belt-05-1997-9705",
+        "https://masuma.parts/product/drive-v-ribbed-belt-masuma-4pk-820-30303/",
+        "https://www.continental-industry.com/getmedia/f9f4795f-11e7-4c54-a170-75634f11afd0/ptg1013-deenesfritru-applicationguide.pdf#page=582"
       ],
-      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B и фотографиям снятого генератора. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
+      "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B и фотографиям снятого генератора. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж. Four visual matching 3.56 mm PK grooves based on 4PK820 nominal profile; pulley radius and actual installed position illustrative.",
       "quantityOnReferenceDiagram": 1
     },
     {
@@ -2816,9 +2819,12 @@
       "dimensionsMm": null,
       "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
       "sources": [
-        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705"
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/v-belt-05-1997-9705",
+        "https://masuma.parts/product/drive-v-ribbed-belt-masuma-4pk-820-30303/",
+        "https://www.continental-industry.com/getmedia/f9f4795f-11e7-4c54-a170-75634f11afd0/ptg1013-deenesfritru-applicationguide.pdf#page=582"
       ],
-      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification. Four visual matching 3.56 mm PK grooves based on 4PK820 nominal profile; pulley radius and actual installed position illustrative."
     },
     {
       "id": "engine.shortblock.crank_pulley_secondary",
@@ -4569,9 +4575,12 @@
       "origin": "local datum; glTF Y-up, metres",
       "sources": [
         "https://xparts.kbsr.co.jp/chassis/EXZ10/water-pump-05-1997-9705",
-        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=51"
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=51",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/v-belt-05-1997-9705",
+        "https://masuma.parts/product/drive-v-ribbed-belt-masuma-4pk-820-30303/",
+        "https://www.continental-industry.com/getmedia/f9f4795f-11e7-4c54-a170-75634f11afd0/ptg1013-deenesfritru-applicationguide.pdf#page=582"
       ],
-      "geometryCertainty": "Original educational geometry. Only thermostat reference equivalent flange diameter sourced; other dimensions, vane/ball counts, material choices, routing, flange patterns, mating positions and fasteners illustrative. No hydraulic, thermal or repair specification."
+      "geometryCertainty": "Original educational geometry. Only thermostat reference equivalent flange diameter sourced; other dimensions, vane/ball counts, material choices, routing, flange patterns, mating positions and fasteners illustrative. No hydraulic, thermal or repair specification. Four visual matching 3.56 mm PK grooves based on 4PK820 nominal profile; pulley radius and actual installed position illustrative."
     },
     {
       "id": "engine.cooling.pump_stud",
@@ -6323,6 +6332,132 @@
         "https://autoparts.beforward.jp/detail/Engine---Components/Engines/PA01605806/"
       ],
       "geometryCertainty": "Original educational geometry based on EPC and EXZ10 visual reference. Port alignment based on the project head model, dimensions/routing, internals, fastener sizes, electrical details and material estimates, not factory CAD or a repair, flow, fuel pressure or electrical specification."
+    },
+    {
+      "id": "engine.drive.alternator_belt",
+      "nameRu": "Ремень генератора и помпы 4PK820",
+      "nameEn": "Alternator and water pump accessory belt",
+      "asset": "public/parts/raum-5efe/accessory-alternator-belt.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; номинал по каталогу аналога; монтажная трасса демонстрационная",
+      "oemReference": "99364-20820",
+      "dimensionsMm": {
+        "nominalEffectiveLength": 820,
+        "ribPitch": 3.56,
+        "nominalVisualWidth": 14.24
+      },
+      "origin": "local visual datum, glTF Y-up metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/v-belt-05-1997-9705",
+        "https://masuma.parts/product/drive-v-ribbed-belt-masuma-4pk-820-30303/",
+        "https://masuma.parts/find-car-parts/toyota-raum-exz10-1598/accessory-drive-belt-141/",
+        "https://www.continental-industry.com/getmedia/f9f4795f-11e7-4c54-a170-75634f11afd0/ptg1013-deenesfritru-applicationguide.pdf#page=582"
+      ],
+      "geometryCertainty": "Original educational geometry. Nominal effective belt length from replacement manufacturer and PK pitch from standards catalogue; visual pulley diameters, centres, cross-section, materials, bracket dimensions and fastener geometry estimates. No repair tension, fit or factory dimensions asserted."
+    },
+    {
+      "id": "engine.drive.ac_ps_belt",
+      "nameRu": "Ремень кондиционера и ГУР 4PK1100",
+      "nameEn": "Air conditioning and power steering belt",
+      "asset": "public/parts/raum-5efe/accessory-ac-ps-belt.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; номинал по каталогу аналога; монтажная трасса демонстрационная; вариант с кондиционером и ГУР, точная комплектация по VIN",
+      "oemReference": "99364-91100",
+      "dimensionsMm": {
+        "nominalEffectiveLength": 1100,
+        "ribPitch": 3.56,
+        "nominalVisualWidth": 14.24
+      },
+      "origin": "local visual datum, glTF Y-up metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/v-belt-05-1997-9705",
+        "https://masuma.parts/find-car-parts/toyota-raum-exz10-1598/accessory-drive-belt-141/",
+        "https://www.continental-industry.com/getmedia/f9f4795f-11e7-4c54-a170-75634f11afd0/ptg1013-deenesfritru-applicationguide.pdf#page=582"
+      ],
+      "geometryCertainty": "Original educational geometry. Nominal effective belt length from replacement manufacturer and PK pitch from standards catalogue; visual pulley diameters, centres, cross-section, materials, bracket dimensions and fastener geometry estimates. No repair tension, fit or factory dimensions asserted."
+    },
+    {
+      "id": "engine.drive.adjusting_bar",
+      "nameRu": "Регулировочная планка генератора",
+      "nameEn": "Fan belt adjusting bar",
+      "asset": "public/parts/raum-5efe/accessory-adjusting-bar.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "16381-11030",
+      "dimensionsMm": null,
+      "origin": "local visual datum, glTF Y-up metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705"
+      ],
+      "geometryCertainty": "Original educational geometry. Nominal effective belt length from replacement manufacturer and PK pitch from standards catalogue; visual pulley diameters, centres, cross-section, materials, bracket dimensions and fastener geometry estimates. No repair tension, fit or factory dimensions asserted."
+    },
+    {
+      "id": "engine.drive.adjuster_bolt",
+      "nameRu": "Болт регулировочной планки",
+      "nameEn": "Alternator adjusting bolt",
+      "asset": "public/parts/raum-5efe/accessory-adjuster-bolt.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; размеры и исполнение крепежа оценочные",
+      "oemReference": "91511-60840",
+      "dimensionsMm": null,
+      "origin": "local visual datum, glTF Y-up metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/fuel-injection-system-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705"
+      ],
+      "geometryCertainty": "Original educational geometry. Nominal effective belt length from replacement manufacturer and PK pitch from standards catalogue; visual pulley diameters, centres, cross-section, materials, bracket dimensions and fastener geometry estimates. No repair tension, fit or factory dimensions asserted."
+    },
+    {
+      "id": "engine.drive.pivot_bolt",
+      "nameRu": "Поворотный болт генератора",
+      "nameEn": "Alternator pivot bolt",
+      "asset": "public/parts/raum-5efe/accessory-pivot-bolt.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; размеры и исполнение крепежа оценочные",
+      "oemReference": "90105-10111",
+      "dimensionsMm": null,
+      "origin": "local visual datum, glTF Y-up metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/mounting-05-1997-9705"
+      ],
+      "geometryCertainty": "Original educational geometry. Nominal effective belt length from replacement manufacturer and PK pitch from standards catalogue; visual pulley diameters, centres, cross-section, materials, bracket dimensions and fastener geometry estimates. No repair tension, fit or factory dimensions asserted."
+    },
+    {
+      "id": "engine.drive.pivot_spacer",
+      "nameRu": "Втулка кронштейна генератора",
+      "nameEn": "Alternator mounting bracket bush",
+      "asset": "public/parts/raum-5efe/accessory-pivot-spacer.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "90387-10013",
+      "dimensionsMm": null,
+      "origin": "local visual datum, glTF Y-up metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/mounting-05-1997-9705"
+      ],
+      "geometryCertainty": "Original educational geometry. Nominal effective belt length from replacement manufacturer and PK pitch from standards catalogue; visual pulley diameters, centres, cross-section, materials, bracket dimensions and fastener geometry estimates. No repair tension, fit or factory dimensions asserted."
+    },
+    {
+      "id": "engine.drive.alternator_bracket",
+      "nameRu": "Нижний кронштейн генератора №1",
+      "nameEn": "Alternator bracket No.1",
+      "asset": "public/parts/raum-5efe/accessory-alternator-bracket.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция",
+      "oemReference": "12511-11020",
+      "dimensionsMm": null,
+      "origin": "local visual datum, glTF Y-up metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/mounting-05-1997-9705"
+      ],
+      "geometryCertainty": "Original educational geometry. Nominal effective belt length from replacement manufacturer and PK pitch from standards catalogue; visual pulley diameters, centres, cross-section, materials, bracket dimensions and fastener geometry estimates. No repair tension, fit or factory dimensions asserted."
+    },
+    {
+      "id": "engine.drive.bracket_bolt",
+      "nameRu": "Болт кронштейна генератора",
+      "nameEn": "Alternator bracket fixing bolt",
+      "asset": "public/parts/raum-5efe/accessory-bracket-bolt.glb",
+      "variant": "EXZ10 5E-FE; визуальная реконструкция; размеры и исполнение крепежа оценочные",
+      "oemReference": "90119-08173",
+      "dimensionsMm": null,
+      "origin": "local visual datum, glTF Y-up metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/mounting-05-1997-9705"
+      ],
+      "geometryCertainty": "Original educational geometry. Nominal effective belt length from replacement manufacturer and PK pitch from standards catalogue; visual pulley diameters, centres, cross-section, materials, bracket dimensions and fastener geometry estimates. No repair tension, fit or factory dimensions asserted."
     }
   ],
   "integration": {

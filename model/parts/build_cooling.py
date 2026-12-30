@@ -182,7 +182,12 @@ cut(hub,cylinder('_shaft_opening',11.1,20,(0,0,0),mach,'X',80))
 for i in range(3):
  a=math.tau*i/3;cut(hub,cylinder('_stud_opening',4.05,20,(0,21*cos(a),21*sin(a)),mach,'X',56))
 save('pump-hub',[hub])
-pulley=lathe('cooling.pump.pulley.pressed_grooved_rim',[(13,-9),(31,-9),(43,-5),(53,-5),(55,-2),(55,0),(50,2),(46,6),(50,10),(55,12),(55,15),(52,17),(42,16),(35,5),(13,3)],dark,n=128,axis='X')
+profile=[(13,-9),(31,-9),(43,-5),(50,-11),(55,-9),(55,-7.12)]
+for i in range(4):
+ x=-7.12+i*3.56
+ profile.extend([(55,x+.35),(52,x+1.05),(52,x+2.51),(55,x+3.21),(55,x+3.56)])
+profile.extend([(55,9),(51,11),(44,8),(35,2),(13,3)])
+pulley=lathe('cooling.pump.pulley.pressed_grooved_rim',profile,dark,n=128,axis='X')
 for i in range(3):
  a=math.tau*i/3;cut(pulley,cylinder('_stud_bore',4.3,42,(0,21*cos(a),21*sin(a)),mach,'X',64))
 save('pump-pulley',[pulley])

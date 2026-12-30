@@ -56,15 +56,30 @@ def angles(a):
 def R(v):return [round(x,8) for x in v]
 specs=[
  ('engine_core','Двигатель — блок, ГБЦ, ГРМ, масляный насос',[0,0,0],[0,0,0],[0,-.06,-.27],.60,None),
- ('water_pump','Водяной насос',[.217,.186,.065],[0,0,0],[.31,.02,.09],.70,{'pump-coupling','pump-front','pump-gasket','pump-pulley','pump-hub',*(f'pulley_nut_{n}' for n in range(1,4)),*(f'front_bolt_{n}' for n in range(1,6))}),
+ ('intake_manifold','Впускной коллектор',[0,.242,-.093],[0,0,0],[0,.13,-.35],.7,None),
+ ('throttle_body','Дроссельный узел',[-.153,.386,-.198],[0,0,0],[-.34,.15,-.31],.72,{'housing','gasket','cam','spring','shaft-washer','shaft-nut','TPS','isc-housing','isc-cover','throttle_nut_1','throttle_nut_4','throttle_bolt_2','throttle_bolt_3'}),
+ ('fuel_delivery','Топливная рампа и форсунки',[0,.323,-.115],[0,0,0],[0,.24,-.25],.7,{'rail','regulator','damper',*(f'injector_{n}' for n in range(1,5)),*(f'injector_oring_{n}' for n in range(1,5)),*(f'injector_insulator_{n}' for n in range(1,5)),*(f'spacer_{n}' for n in range(1,3)),*(f'rail_bolt_{n}' for n in range(1,3))}),
+ ('exhaust_manifold','Выпускной коллектор и теплоэкран',[0,.242,.093],[0,0,0],[0,.05,.32],.68,None),
+ ('water_pump','Водяной насос',[.197,.17646899,.06166927],[0,0,0],[.31,.02,.09],.70,{'pump-coupling','pump-front','pump-gasket','pump-pulley','pump-hub',*(f'pulley_nut_{n}' for n in range(1,4)),*(f'front_bolt_{n}' for n in range(1,6))}),
  ('thermostat_inlet','Термостат и входная трубка',[-.218,.145,-.115],[0,pi,0],[-.32,.04,-.1],.68,{'thermostat-housing','thermostat-inlet','inlet-pipe','inlet-pipe-clamp','inlet-pipe-bolt','cover_bolt_1','cover_bolt_2'}),
- ('alternator_70','Генератор 70 А',[.254,.137,.181],[0,0,-pi/2],[.30,.10,.22],.70,{'front_frame','rear_frame','rear_cover','pulley','pulley_nut','stator'}),
+ ('alternator_70','Генератор 70 А',[.240,.12997985,.17172520],[0,0,-pi/2],[.30,.10,.22],.70,{'front_frame','rear_frame','rear_cover','pulley','pulley_nut','stator'}),
+ ('accessory_drive','Привод генератора и помпы 4PK820',[.263,0,0],[0,0,0],[.32,.13,.12],.70,None),
  ('starter_08','Стартер — рядом с картером маховика',[-.235,.02,.145],[0,0,-pi/2],[-.35,-.04,.19],.70,{'drive_housing','yoke','rear_frame','rear_cover','solenoid','terminal_nut'}),
  ('radiator_module','Радиатор, вентилятор и теплообменник АКПП',[0,.125,.390],[0,0,0],[0,0,.46],.64,None),
  ('coolant_reservoir','Расширительный бачок',[.360,-.075,.280],[0,-pi/2,0],[.34,.03,.30],.60,{'tank','cap','bracket','bracket_bolt'}),
  ('cooling_hose_set','Шланги и хомуты — отдельная раскладка, не монтаж',[-.34,.04,-.30],[0,0,0],[0,-.08,-.30],.72,set()),
 ]
-groups=[];sections=[];initial=[];ids=set()
+groups=[];sections=[];initial=[];ids=set(); by_id={}
+# Three physical pulleys are already present as the original engine,
+# pump and alternator instances. In the drive's separate illustration they
+# are reused, not three extra physical pulleys in this engine bay.
+aliases={
+ 'accessory_drive/crank-pulley':'engine_core/timing_drive/engine.shortblock.crank_pulley',
+ 'accessory_drive/pump-pulley':'water_pump/pump-pulley',
+ 'accessory_drive/alternator-pulley':'alternator_70/pulley',
+}
+for key in aliases:assert key.startswith('accessory_drive/')
+
 for source,title,offset,rot,explode,scale,overview in specs:
  a=by[source];r=mat_xyz(rot)
  if overview is None:overview=set(a.get('initialVisible') or (i['id'] for g in a['groups'] for i in g['instances']))
@@ -74,16 +89,22 @@ for source,title,offset,rot,explode,scale,overview in specs:
  for orig in a['groups']:
   g=dict(id=source+'__'+orig['id'],title=orig['title'],instances=[])
   for i in orig['instances']:
-   id=source+'/'+i['id'];assert id not in ids and i['partId'] in parts;ids.add(id)
+   id=source+'/'+i['id'];assert id not in ids and i['partId'] in parts
    pos=mv(r,i['position']);e=mv(r,i['explode'])
+   if id in aliases:
+    actual=by_id[aliases[id]]
+    assert actual['partId']==i['partId'],(id,actual)
+    assert max(abs(x-y) for x,y in zip(actual['position'],[x+y for x,y in zip(pos,offset)]))<1e-6,(id,actual['position'],pos)
+    continue
+   ids.add(id)
    j={**i,'id':id,'sourceAssembly':source,'sourceInstanceId':i['id'],'position':R([x+y for x,y in zip(pos,offset)]),'rotation':angles(mul(r,mat_xyz(i['rotation']))),'explode':R([x*scale+y for x,y in zip(e,explode)]),'sectionExplode':explode}
-   g['instances'].append(j)
+   g['instances'].append(j);by_id[id]=j
    # Source ID fallback for pump/thermostat uses same names from builder.
    if i['id'] in overview:initial.append(id)
   if g['instances']:groups.append(g);sec['groupIds'].append(g['id'])
 raw=sum(len(g['instances']) for source,*_ in specs for g in by[source]['groups'])
-assert raw==len(ids) and len(initial)==len(set(initial)) and set(initial)<=ids
-bay=dict(id='engine_bay',title='Моторный отсек Toyota Raum — компоновка систем',subtitle='Двигатель · стартер · генератор · охлаждение',group='engine_core',description='Предварительная единая учебная компоновка уже созданных физических узлов: ядро двигателя, водяной насос, термостат, стартер, генератор, радиатор и расширительный бачок. Узлы размещены ориентировочно по каталожным позициям и прежней наглядной модели 5E-FE; точные посадочные координаты не подтверждены. Картер коробки передач, привод навесных агрегатов, впуск, выпуск, кузов и фактическая трасса шлангов ещё предстоят; шланги и хомуты представлены отдельной раскладкой вне начального вида; неподключённый шланг бачка также скрыт по умолчанию. Разборка и независимый выбор всех имеющихся физических компонентов доступны; совпадающие позиции двигателя уже сведены в его исходной сборке. Не заводской CAD, не полная машина и не регламент ремонта.',sources=list(dict.fromkeys(s for source,*_ in specs for s in by[source].get('sources',[]))),direction=[1.3,.9,-1.6],groups=groups,sections=sections,initialVisible=initial)
+assert raw-len(aliases)==len(ids) and len(initial)==len(set(initial)) and set(initial)<=ids
+bay=dict(id='engine_bay',title='Моторный отсек Toyota Raum — компоновка систем',subtitle='Двигатель · впуск · выпуск · топливо · ремённый привод · охлаждение',group='engine_core',description='Предварительная единая учебная компоновка уже созданных физических узлов: ядро двигателя, впускной и выпускной коллекторы, дроссельный узел, топливная рампа, водяной насос, термостат, стартер, генератор, ремённый привод 4PK820, радиатор и расширительный бачок. Узлы размещены ориентировочно по каталожным позициям и прежней наглядной модели 5E-FE; точные посадочные координаты не подтверждены. Картер коробки передач, компрессор кондиционера и насос ГУР со вторым ремнём, воздушный короб, выпускная магистраль, кузов и фактическая трасса шлангов ещё предстоят; шланги и хомуты представлены отдельной раскладкой вне начального вида; неподключённый шланг бачка также скрыт по умолчанию. Разборка и независимый выбор всех имеющихся физических компонентов доступны; три общих шкива ремённого привода сведены к исходным физическим экземплярам, без дублирования. Не заводской CAD, не полная машина и не регламент ремонта.',sources=list(dict.fromkeys(s for source,*_ in specs for s in by[source].get('sources',[]))),direction=[1.3,.9,-1.6],groups=groups,sections=sections,initialVisible=initial,physicalAliases=aliases)
 m['assemblies']=[x for x in m['assemblies'] if x['id'] not in (bay['id'],hoses['id'])]
 m['assemblies'].append(hoses)
 m['assemblies'].insert(0,bay)

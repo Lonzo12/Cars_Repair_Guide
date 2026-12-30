@@ -5,9 +5,9 @@
     {
       "id": "engine_bay",
       "title": "Моторный отсек Toyota Raum — компоновка систем",
-      "subtitle": "Двигатель · стартер · генератор · охлаждение",
+      "subtitle": "Двигатель · впуск · выпуск · топливо · ремённый привод · охлаждение",
       "group": "engine_core",
-      "description": "Предварительная единая учебная компоновка уже созданных физических узлов: ядро двигателя, водяной насос, термостат, стартер, генератор, радиатор и расширительный бачок. Узлы размещены ориентировочно по каталожным позициям и прежней наглядной модели 5E-FE; точные посадочные координаты не подтверждены. Картер коробки передач, привод навесных агрегатов, впуск, выпуск, кузов и фактическая трасса шлангов ещё предстоят; шланги и хомуты представлены отдельной раскладкой вне начального вида; неподключённый шланг бачка также скрыт по умолчанию. Разборка и независимый выбор всех имеющихся физических компонентов доступны; совпадающие позиции двигателя уже сведены в его исходной сборке. Не заводской CAD, не полная машина и не регламент ремонта.",
+      "description": "Предварительная единая учебная компоновка уже созданных физических узлов: ядро двигателя, впускной и выпускной коллекторы, дроссельный узел, топливная рампа, водяной насос, термостат, стартер, генератор, ремённый привод 4PK820, радиатор и расширительный бачок. Узлы размещены ориентировочно по каталожным позициям и прежней наглядной модели 5E-FE; точные посадочные координаты не подтверждены. Картер коробки передач, компрессор кондиционера и насос ГУР со вторым ремнём, воздушный короб, выпускная магистраль, кузов и фактическая трасса шлангов ещё предстоят; шланги и хомуты представлены отдельной раскладкой вне начального вида; неподключённый шланг бачка также скрыт по умолчанию. Разборка и независимый выбор всех имеющихся физических компонентов доступны; три общих шкива ремённого привода сведены к исходным физическим экземплярам, без дублирования. Не заводской CAD, не полная машина и не регламент ремонта.",
       "sources": [
         "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705",
@@ -22,6 +22,13 @@
         "https://www.jikiu.jp/catalogue/113731",
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=31",
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=50",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/manifold-05-1997-9705-5efe-exz10",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1997/RAUM/EXZ10-AHSXK/catalog/146110/category/1/diagram/1701/illustration/170708A",
+        "https://autoparts.beforward.jp/detail/Engine---Components/Engines/PA01605806/",
+        "https://evomotus.ru/dvigatel-na-5e-fe-toyota-raum-exz10-toyota-raum/",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/fuel-injection-system-05-1997-9705",
+        "https://toyotaepc.com/toyota/raum/JP/fuel-injection-system?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/electronic-fuel-injection-system-05-1997-9705",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/water-pump-05-1997-9705",
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=51",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
@@ -29,6 +36,11 @@
         "https://toyotaepc.com/toyota/raum/JP/alternator?model_dir=146110",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/alternator-05-1997-12v-70a-9705",
         "https://baza.drom.ru/g18614088345.html",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/v-belt-05-1997-9705",
+        "https://masuma.parts/product/drive-v-ribbed-belt-masuma-4pk-820-30303/",
+        "https://masuma.parts/find-car-parts/toyota-raum-exz10-1598/accessory-drive-belt-141/",
+        "https://www.continental-industry.com/getmedia/f9f4795f-11e7-4c54-a170-75634f11afd0/ptg1013-deenesfritru-applicationguide.pdf#page=582",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/mounting-05-1997-9705",
         "https://toyotaepc.com/toyota/raum/JP/starter?model_dir=146110",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/starter-05-1997-12v-0-8kw-1-0kw-9705",
         "https://baza.drom.ru/g17621959727.html",
@@ -12683,6 +12695,2423 @@
           ]
         },
         {
+          "id": "intake_manifold__manifold",
+          "title": "Четыре канала, ресивер и прокладка",
+          "instances": [
+            {
+              "id": "intake_manifold/casting",
+              "partId": "engine.air.manifold_intake_casting",
+              "position": [
+                0.0,
+                0.242,
+                -0.093
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                0.1475,
+                -0.413
+              ],
+              "sourceAssembly": "intake_manifold",
+              "sourceInstanceId": "casting",
+              "sectionExplode": [
+                0,
+                0.13,
+                -0.35
+              ]
+            },
+            {
+              "id": "intake_manifold/gasket",
+              "partId": "engine.air.manifold_intake_gasket",
+              "position": [
+                0.0,
+                0.242,
+                -0.093
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                0.13,
+                -0.378
+              ],
+              "sourceAssembly": "intake_manifold",
+              "sourceInstanceId": "gasket",
+              "sectionExplode": [
+                0,
+                0.13,
+                -0.35
+              ]
+            },
+            {
+              "id": "intake_manifold/intake_stud_1",
+              "partId": "engine.air.manifold_head_stud_eight",
+              "position": [
+                -0.157,
+                0.242,
+                -0.099
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.016485,
+                0.13,
+                -0.4025
+              ],
+              "sourceAssembly": "intake_manifold",
+              "sourceInstanceId": "intake_stud_1",
+              "sectionExplode": [
+                0,
+                0.13,
+                -0.35
+              ]
+            },
+            {
+              "id": "intake_manifold/intake_nut_1",
+              "partId": "engine.cooling.pump_nut",
+              "position": [
+                -0.157,
+                0.242,
+                -0.107
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.016485,
+                0.13,
+                -0.4445
+              ],
+              "nameRu": "Гайка крепления впускного коллектора",
+              "sourceAssembly": "intake_manifold",
+              "sourceInstanceId": "intake_nut_1",
+              "sectionExplode": [
+                0,
+                0.13,
+                -0.35
+              ]
+            },
+            {
+              "id": "intake_manifold/intake_bolt_2",
+              "partId": "engine.air.manifold_stay_bolt",
+              "position": [
+                -0.107,
+                0.242,
+                -0.102
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.011235,
+                0.13,
+                -0.434
+              ],
+              "sourceAssembly": "intake_manifold",
+              "sourceInstanceId": "intake_bolt_2",
+              "sectionExplode": [
+                0,
+                0.13,
+                -0.35
+              ]
+            },
+            {
+              "id": "intake_manifold/intake_bolt_3",
+              "partId": "engine.air.manifold_stay_bolt",
+              "position": [
+                -0.069,
+                0.242,
+                -0.102
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.007245,
+                0.13,
+                -0.434
+              ],
+              "sourceAssembly": "intake_manifold",
+              "sourceInstanceId": "intake_bolt_3",
+              "sectionExplode": [
+                0,
+                0.13,
+                -0.35
+              ]
+            },
+            {
+              "id": "intake_manifold/intake_stud_4",
+              "partId": "engine.air.manifold_head_stud_eight",
+              "position": [
+                -0.019,
+                0.242,
+                -0.099
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.001995,
+                0.13,
+                -0.4025
+              ],
+              "sourceAssembly": "intake_manifold",
+              "sourceInstanceId": "intake_stud_4",
+              "sectionExplode": [
+                0,
+                0.13,
+                -0.35
+              ]
+            },
+            {
+              "id": "intake_manifold/intake_nut_4",
+              "partId": "engine.cooling.pump_nut",
+              "position": [
+                -0.019,
+                0.242,
+                -0.107
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.001995,
+                0.13,
+                -0.4445
+              ],
+              "nameRu": "Гайка крепления впускного коллектора",
+              "sourceAssembly": "intake_manifold",
+              "sourceInstanceId": "intake_nut_4",
+              "sectionExplode": [
+                0,
+                0.13,
+                -0.35
+              ]
+            },
+            {
+              "id": "intake_manifold/intake_bolt_5",
+              "partId": "engine.air.manifold_stay_bolt",
+              "position": [
+                0.019,
+                0.242,
+                -0.102
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.001995,
+                0.13,
+                -0.434
+              ],
+              "sourceAssembly": "intake_manifold",
+              "sourceInstanceId": "intake_bolt_5",
+              "sectionExplode": [
+                0,
+                0.13,
+                -0.35
+              ]
+            },
+            {
+              "id": "intake_manifold/intake_bolt_6",
+              "partId": "engine.air.manifold_stay_bolt",
+              "position": [
+                0.069,
+                0.242,
+                -0.102
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.007245,
+                0.13,
+                -0.434
+              ],
+              "sourceAssembly": "intake_manifold",
+              "sourceInstanceId": "intake_bolt_6",
+              "sectionExplode": [
+                0,
+                0.13,
+                -0.35
+              ]
+            },
+            {
+              "id": "intake_manifold/intake_bolt_7",
+              "partId": "engine.air.manifold_stay_bolt",
+              "position": [
+                0.107,
+                0.242,
+                -0.102
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.011235,
+                0.13,
+                -0.434
+              ],
+              "sourceAssembly": "intake_manifold",
+              "sourceInstanceId": "intake_bolt_7",
+              "sectionExplode": [
+                0,
+                0.13,
+                -0.35
+              ]
+            },
+            {
+              "id": "intake_manifold/intake_stud_8",
+              "partId": "engine.air.manifold_head_stud_eight",
+              "position": [
+                0.157,
+                0.242,
+                -0.099
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.016485,
+                0.13,
+                -0.4025
+              ],
+              "sourceAssembly": "intake_manifold",
+              "sourceInstanceId": "intake_stud_8",
+              "sectionExplode": [
+                0,
+                0.13,
+                -0.35
+              ]
+            },
+            {
+              "id": "intake_manifold/intake_nut_8",
+              "partId": "engine.cooling.pump_nut",
+              "position": [
+                0.157,
+                0.242,
+                -0.107
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.016485,
+                0.13,
+                -0.4445
+              ],
+              "nameRu": "Гайка крепления впускного коллектора",
+              "sourceAssembly": "intake_manifold",
+              "sourceInstanceId": "intake_nut_8",
+              "sectionExplode": [
+                0,
+                0.13,
+                -0.35
+              ]
+            }
+          ]
+        },
+        {
+          "id": "intake_manifold__stays",
+          "title": "Распорки и крепёж",
+          "instances": [
+            {
+              "id": "intake_manifold/manifold-stay",
+              "partId": "engine.air.manifold_manifold_stay",
+              "position": [
+                0.11,
+                0.251,
+                -0.187
+              ],
+              "rotation": [
+                -0.31,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0455,
+                0.0635,
+                -0.42
+              ],
+              "sourceAssembly": "intake_manifold",
+              "sourceInstanceId": "manifold-stay",
+              "sectionExplode": [
+                0,
+                0.13,
+                -0.35
+              ]
+            },
+            {
+              "id": "intake_manifold/surge-stay",
+              "partId": "engine.air.manifold_surge_stay",
+              "position": [
+                -0.105,
+                0.312,
+                -0.199
+              ],
+              "rotation": [
+                -0.3,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.0525,
+                0.0845,
+                -0.427
+              ],
+              "sourceAssembly": "intake_manifold",
+              "sourceInstanceId": "surge-stay",
+              "sectionExplode": [
+                0,
+                0.13,
+                -0.35
+              ]
+            },
+            {
+              "id": "intake_manifold/stay_bolt_1",
+              "partId": "engine.air.manifold_stay_bolt",
+              "position": [
+                0.11,
+                0.203,
+                -0.187
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0539,
+                0.123,
+                -0.4515
+              ],
+              "sourceAssembly": "intake_manifold",
+              "sourceInstanceId": "stay_bolt_1",
+              "sectionExplode": [
+                0,
+                0.13,
+                -0.35
+              ]
+            },
+            {
+              "id": "intake_manifold/stay_bolt_2",
+              "partId": "engine.air.manifold_stay_bolt",
+              "position": [
+                0.11,
+                0.299,
+                -0.187
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0539,
+                0.123,
+                -0.4515
+              ],
+              "sourceAssembly": "intake_manifold",
+              "sourceInstanceId": "stay_bolt_2",
+              "sectionExplode": [
+                0,
+                0.13,
+                -0.35
+              ]
+            },
+            {
+              "id": "intake_manifold/stay_bolt_3",
+              "partId": "engine.air.manifold_stay_bolt",
+              "position": [
+                -0.105,
+                0.277,
+                -0.199
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.05145,
+                0.123,
+                -0.4515
+              ],
+              "sourceAssembly": "intake_manifold",
+              "sourceInstanceId": "stay_bolt_3",
+              "sectionExplode": [
+                0,
+                0.13,
+                -0.35
+              ]
+            },
+            {
+              "id": "intake_manifold/stay_bolt_4",
+              "partId": "engine.air.manifold_stay_bolt",
+              "position": [
+                -0.105,
+                0.347,
+                -0.199
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.05145,
+                0.123,
+                -0.4515
+              ],
+              "sourceAssembly": "intake_manifold",
+              "sourceInstanceId": "stay_bolt_4",
+              "sectionExplode": [
+                0,
+                0.13,
+                -0.35
+              ]
+            }
+          ]
+        },
+        {
+          "id": "throttle_body__housing",
+          "title": "Корпус и крепёж",
+          "instances": [
+            {
+              "id": "throttle_body/housing",
+              "partId": "engine.air.manifold_throttle_housing",
+              "position": [
+                -0.153,
+                0.386,
+                -0.198
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.34,
+                0.15,
+                -0.31
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "housing",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/gasket",
+              "partId": "engine.air.manifold_throttle_gasket",
+              "position": [
+                -0.152,
+                0.386,
+                -0.198
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.30112,
+                0.15,
+                -0.31
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "gasket",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/throttle_stud_1",
+              "partId": "engine.air.manifold_throttle_mount_stud",
+              "position": [
+                -0.153,
+                0.356,
+                -0.168
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                -0.3004,
+                0.13488,
+                -0.29488
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "throttle_stud_1",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/throttle_nut_1",
+              "partId": "engine.cooling.pump_nut",
+              "position": [
+                -0.161,
+                0.356,
+                -0.168
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                1.570796327
+              ],
+              "explode": [
+                -0.38896,
+                0.13488,
+                -0.29488
+              ],
+              "nameRu": "Гайка дроссельного узла",
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "throttle_nut_1",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/throttle_bolt_2",
+              "partId": "engine.air.manifold_throttle_mount_bolt",
+              "position": [
+                -0.161,
+                0.416,
+                -0.168
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                1.570796327
+              ],
+              "explode": [
+                -0.39328,
+                0.16512,
+                -0.29488
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "throttle_bolt_2",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/throttle_bolt_3",
+              "partId": "engine.air.manifold_throttle_mount_bolt",
+              "position": [
+                -0.161,
+                0.356,
+                -0.228
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                1.570796327
+              ],
+              "explode": [
+                -0.39328,
+                0.13488,
+                -0.32512
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "throttle_bolt_3",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/throttle_stud_4",
+              "partId": "engine.air.manifold_throttle_mount_stud",
+              "position": [
+                -0.153,
+                0.416,
+                -0.228
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                -0.3004,
+                0.16512,
+                -0.32512
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "throttle_stud_4",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/throttle_nut_4",
+              "partId": "engine.cooling.pump_nut",
+              "position": [
+                -0.161,
+                0.416,
+                -0.228
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                1.570796327
+              ],
+              "explode": [
+                -0.38896,
+                0.16512,
+                -0.32512
+              ],
+              "nameRu": "Гайка дроссельного узла",
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "throttle_nut_4",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            }
+          ]
+        },
+        {
+          "id": "throttle_body__butterfly",
+          "title": "Заслонка, вал, трос и пружина",
+          "instances": [
+            {
+              "id": "throttle_body/butterfly-plate",
+              "partId": "engine.air.manifold_butterfly_plate",
+              "position": [
+                -0.186,
+                0.386,
+                -0.198
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.3904,
+                0.15,
+                -0.31
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "butterfly-plate",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/butterfly-shaft",
+              "partId": "engine.air.manifold_butterfly_shaft",
+              "position": [
+                -0.186,
+                0.386,
+                -0.198
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.34,
+                0.21624,
+                -0.31
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "butterfly-shaft",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/plate_screw_1",
+              "partId": "engine.air.manifold_butterfly_screw",
+              "position": [
+                -0.184,
+                0.3746,
+                -0.198
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                -0.39616,
+                0.1450752,
+                -0.31
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "plate_screw_1",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/plate_screw_2",
+              "partId": "engine.air.manifold_butterfly_screw",
+              "position": [
+                -0.184,
+                0.3974,
+                -0.198
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                -0.39616,
+                0.1549248,
+                -0.31
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "plate_screw_2",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/cam",
+              "partId": "engine.air.manifold_throttle_cam",
+              "position": [
+                -0.186,
+                0.429,
+                -0.198
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.34,
+                0.2328,
+                -0.31
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "cam",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/spring",
+              "partId": "engine.air.manifold_throttle_return_spring",
+              "position": [
+                -0.186,
+                0.419,
+                -0.198
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.34,
+                0.20976,
+                -0.32728
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "spring",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/shaft-washer",
+              "partId": "engine.air.manifold_throttle_shaft_washer",
+              "position": [
+                -0.186,
+                0.44,
+                -0.198
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.34,
+                0.25584,
+                -0.31
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "shaft-washer",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/shaft-nut",
+              "partId": "engine.air.manifold_throttle_shaft_nut",
+              "position": [
+                -0.186,
+                0.441,
+                -0.198
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.34,
+                0.27312,
+                -0.31
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "shaft-nut",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            }
+          ]
+        },
+        {
+          "id": "throttle_body__sensor",
+          "title": "Датчик положения дросселя",
+          "instances": [
+            {
+              "id": "throttle_body/TPS",
+              "partId": "engine.air.manifold_throttle_tps",
+              "position": [
+                -0.186,
+                0.342,
+                -0.198
+              ],
+              "rotation": [
+                3.141592654,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.34,
+                0.06648,
+                -0.31
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "TPS",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/TPS-rotor",
+              "partId": "engine.air.manifold_throttle_tps_rotor",
+              "position": [
+                -0.186,
+                0.341,
+                -0.198
+              ],
+              "rotation": [
+                3.141592654,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.34,
+                0.09096,
+                -0.3208
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "TPS-rotor",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/TPS_screw_1",
+              "partId": "engine.air.manifold_tps_screw",
+              "position": [
+                -0.203,
+                0.33,
+                -0.198
+              ],
+              "rotation": [
+                3.141592654,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.34,
+                0.0456,
+                -0.31
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "TPS_screw_1",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/TPS_screw_2",
+              "partId": "engine.air.manifold_tps_screw",
+              "position": [
+                -0.169,
+                0.33,
+                -0.198
+              ],
+              "rotation": [
+                3.141592654,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.34,
+                0.0456,
+                -0.31
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "TPS_screw_2",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            }
+          ]
+        },
+        {
+          "id": "throttle_body__isc",
+          "title": "Клапан холостого хода",
+          "instances": [
+            {
+              "id": "throttle_body/isc-gasket",
+              "partId": "engine.air.manifold_isc_gasket",
+              "position": [
+                -0.181,
+                0.347,
+                -0.198
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.33136,
+                0.11544,
+                -0.34456
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "isc-gasket",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/isc-housing",
+              "partId": "engine.air.manifold_isc_housing",
+              "position": [
+                -0.181,
+                0.346,
+                -0.198
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.3292,
+                0.09024,
+                -0.3496
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "isc-housing",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/isc-pintle",
+              "partId": "engine.air.manifold_isc_pintle",
+              "position": [
+                -0.181,
+                0.332,
+                -0.198
+              ],
+              "rotation": [
+                3.141592654,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.3292,
+                0.07728,
+                -0.3676
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "isc-pintle",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/isc-coil",
+              "partId": "engine.air.manifold_isc_coil",
+              "position": [
+                -0.181,
+                0.327,
+                -0.198
+              ],
+              "rotation": [
+                3.141592654,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.3292,
+                0.0564,
+                -0.38056
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "isc-coil",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/isc-cover",
+              "partId": "engine.air.manifold_isc_cover",
+              "position": [
+                -0.181,
+                0.316,
+                -0.198
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.3292,
+                0.03552,
+                -0.3928
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "isc-cover",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/isc_screw_1",
+              "partId": "engine.air.manifold_isc_screw",
+              "position": [
+                -0.199,
+                0.325,
+                -0.177
+              ],
+              "rotation": [
+                3.141592654,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.32848,
+                0.0348,
+                -0.337504
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "isc_screw_1",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/isc_screw_2",
+              "partId": "engine.air.manifold_isc_screw",
+              "position": [
+                -0.199,
+                0.325,
+                -0.219
+              ],
+              "rotation": [
+                3.141592654,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.32848,
+                0.0348,
+                -0.361696
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "isc_screw_2",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/isc_screw_3",
+              "partId": "engine.air.manifold_isc_screw",
+              "position": [
+                -0.163,
+                0.325,
+                -0.177
+              ],
+              "rotation": [
+                3.141592654,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.32848,
+                0.0348,
+                -0.337504
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "isc_screw_3",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            },
+            {
+              "id": "throttle_body/isc_screw_4",
+              "partId": "engine.air.manifold_isc_screw",
+              "position": [
+                -0.163,
+                0.325,
+                -0.219
+              ],
+              "rotation": [
+                3.141592654,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.32848,
+                0.0348,
+                -0.361696
+              ],
+              "sourceAssembly": "throttle_body",
+              "sourceInstanceId": "isc_screw_4",
+              "sectionExplode": [
+                -0.34,
+                0.15,
+                -0.31
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fuel_delivery__delivery",
+          "title": "Топливная рампа, проставки и крепёж",
+          "instances": [
+            {
+              "id": "fuel_delivery/rail",
+              "partId": "engine.fuel.manifold_fuel_rail",
+              "position": [
+                0.0,
+                0.323,
+                -0.115
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                0.2764,
+                -0.25
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "rail",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            },
+            {
+              "id": "fuel_delivery/spacer_1",
+              "partId": "engine.fuel.manifold_fuel_rail_spacer",
+              "position": [
+                -0.115,
+                0.316,
+                -0.141
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                0.2204,
+                -0.25
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "spacer_1",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            },
+            {
+              "id": "fuel_delivery/rail_bolt_1",
+              "partId": "engine.fuel.manifold_fuel_rail_bolt",
+              "position": [
+                -0.115,
+                0.326,
+                -0.141
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                0.2925,
+                -0.25
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "rail_bolt_1",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            },
+            {
+              "id": "fuel_delivery/spacer_2",
+              "partId": "engine.fuel.manifold_fuel_rail_spacer",
+              "position": [
+                0.115,
+                0.316,
+                -0.141
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                0.2204,
+                -0.25
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "spacer_2",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            },
+            {
+              "id": "fuel_delivery/rail_bolt_2",
+              "partId": "engine.fuel.manifold_fuel_rail_bolt",
+              "position": [
+                0.115,
+                0.326,
+                -0.141
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                0.2925,
+                -0.25
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "rail_bolt_2",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fuel_delivery__injectors",
+          "title": "Четыре форсунки и уплотнения",
+          "instances": [
+            {
+              "id": "fuel_delivery/injector_1",
+              "partId": "engine.fuel.manifold_injector_body",
+              "position": [
+                -0.132,
+                0.282,
+                -0.115
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.014784,
+                0.17,
+                -0.25
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "injector_1",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            },
+            {
+              "id": "fuel_delivery/injector_oring_1",
+              "partId": "engine.fuel.manifold_injector_oring",
+              "position": [
+                -0.132,
+                0.306,
+                -0.115
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.014784,
+                0.2155,
+                -0.2605
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "injector_oring_1",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            },
+            {
+              "id": "fuel_delivery/injector_insulator_1",
+              "partId": "engine.fuel.manifold_injector_insulator",
+              "position": [
+                -0.132,
+                0.255,
+                -0.115
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.014784,
+                0.1455,
+                -0.25
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "injector_insulator_1",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            },
+            {
+              "id": "fuel_delivery/injector_2",
+              "partId": "engine.fuel.manifold_injector_body",
+              "position": [
+                -0.044,
+                0.282,
+                -0.115
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.004928,
+                0.17,
+                -0.25
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "injector_2",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            },
+            {
+              "id": "fuel_delivery/injector_oring_2",
+              "partId": "engine.fuel.manifold_injector_oring",
+              "position": [
+                -0.044,
+                0.306,
+                -0.115
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.004928,
+                0.2155,
+                -0.2605
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "injector_oring_2",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            },
+            {
+              "id": "fuel_delivery/injector_insulator_2",
+              "partId": "engine.fuel.manifold_injector_insulator",
+              "position": [
+                -0.044,
+                0.255,
+                -0.115
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.004928,
+                0.1455,
+                -0.25
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "injector_insulator_2",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            },
+            {
+              "id": "fuel_delivery/injector_3",
+              "partId": "engine.fuel.manifold_injector_body",
+              "position": [
+                0.044,
+                0.282,
+                -0.115
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.004928,
+                0.17,
+                -0.25
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "injector_3",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            },
+            {
+              "id": "fuel_delivery/injector_oring_3",
+              "partId": "engine.fuel.manifold_injector_oring",
+              "position": [
+                0.044,
+                0.306,
+                -0.115
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.004928,
+                0.2155,
+                -0.2605
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "injector_oring_3",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            },
+            {
+              "id": "fuel_delivery/injector_insulator_3",
+              "partId": "engine.fuel.manifold_injector_insulator",
+              "position": [
+                0.044,
+                0.255,
+                -0.115
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.004928,
+                0.1455,
+                -0.25
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "injector_insulator_3",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            },
+            {
+              "id": "fuel_delivery/injector_4",
+              "partId": "engine.fuel.manifold_injector_body",
+              "position": [
+                0.132,
+                0.282,
+                -0.115
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.014784,
+                0.17,
+                -0.25
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "injector_4",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            },
+            {
+              "id": "fuel_delivery/injector_oring_4",
+              "partId": "engine.fuel.manifold_injector_oring",
+              "position": [
+                0.132,
+                0.306,
+                -0.115
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.014784,
+                0.2155,
+                -0.2605
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "injector_oring_4",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            },
+            {
+              "id": "fuel_delivery/injector_insulator_4",
+              "partId": "engine.fuel.manifold_injector_insulator",
+              "position": [
+                0.132,
+                0.255,
+                -0.115
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.014784,
+                0.1455,
+                -0.25
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "injector_insulator_4",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fuel_delivery__pressure",
+          "title": "Регулятор и демпфер пульсаций",
+          "instances": [
+            {
+              "id": "fuel_delivery/regulator",
+              "partId": "engine.fuel.manifold_fuel_regulator",
+              "position": [
+                0.153,
+                0.323,
+                -0.115
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                0.098,
+                0.24,
+                -0.25
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "regulator",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            },
+            {
+              "id": "fuel_delivery/regulator-diaphragm",
+              "partId": "engine.fuel.manifold_fuel_regulator_diaphragm",
+              "position": [
+                0.162,
+                0.323,
+                -0.115
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                0.133,
+                0.24,
+                -0.25
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "regulator-diaphragm",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            },
+            {
+              "id": "fuel_delivery/damper",
+              "partId": "engine.fuel.manifold_fuel_damper",
+              "position": [
+                -0.153,
+                0.323,
+                -0.115
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                1.570796327
+              ],
+              "explode": [
+                -0.098,
+                0.24,
+                -0.25
+              ],
+              "sourceAssembly": "fuel_delivery",
+              "sourceInstanceId": "damper",
+              "sectionExplode": [
+                0,
+                0.24,
+                -0.25
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exhaust_manifold__casting",
+          "title": "Выпускные каналы и прокладка",
+          "instances": [
+            {
+              "id": "exhaust_manifold/casting",
+              "partId": "engine.exhaust.manifold_exhaust_casting",
+              "position": [
+                0.0,
+                0.242,
+                0.093
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                0.0432,
+                0.388
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "casting",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            },
+            {
+              "id": "exhaust_manifold/gasket",
+              "partId": "engine.exhaust.manifold_exhaust_gasket",
+              "position": [
+                0.0,
+                0.242,
+                0.093
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                0.05,
+                0.34856
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "gasket",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            },
+            {
+              "id": "exhaust_manifold/exhaust_stud_1",
+              "partId": "engine.exhaust.manifold_head_stud_ten",
+              "position": [
+                -0.157,
+                0.242,
+                0.1
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.0138788,
+                0.0534,
+                0.3744
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "exhaust_stud_1",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            },
+            {
+              "id": "exhaust_manifold/exhaust_nut_1",
+              "partId": "engine.exhaust.manifold_head_nut_ten",
+              "position": [
+                -0.157,
+                0.242,
+                0.111
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.0138788,
+                0.0534,
+                0.4118
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "exhaust_nut_1",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            },
+            {
+              "id": "exhaust_manifold/exhaust_stud_2",
+              "partId": "engine.exhaust.manifold_head_stud_ten",
+              "position": [
+                -0.107,
+                0.242,
+                0.1
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.0094588,
+                0.0534,
+                0.3744
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "exhaust_stud_2",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            },
+            {
+              "id": "exhaust_manifold/exhaust_nut_2",
+              "partId": "engine.exhaust.manifold_head_nut_ten",
+              "position": [
+                -0.107,
+                0.242,
+                0.111
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.0094588,
+                0.0534,
+                0.4118
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "exhaust_nut_2",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            },
+            {
+              "id": "exhaust_manifold/exhaust_stud_4",
+              "partId": "engine.exhaust.manifold_head_stud_ten",
+              "position": [
+                -0.019,
+                0.242,
+                0.1
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.0016796,
+                0.0534,
+                0.3744
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "exhaust_stud_4",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            },
+            {
+              "id": "exhaust_manifold/exhaust_nut_4",
+              "partId": "engine.exhaust.manifold_head_nut_ten",
+              "position": [
+                -0.019,
+                0.242,
+                0.111
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.0016796,
+                0.0534,
+                0.4118
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "exhaust_nut_4",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            },
+            {
+              "id": "exhaust_manifold/exhaust_stud_5",
+              "partId": "engine.exhaust.manifold_head_stud_ten",
+              "position": [
+                0.019,
+                0.242,
+                0.1
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0016796,
+                0.0534,
+                0.3744
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "exhaust_stud_5",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            },
+            {
+              "id": "exhaust_manifold/exhaust_nut_5",
+              "partId": "engine.exhaust.manifold_head_nut_ten",
+              "position": [
+                0.019,
+                0.242,
+                0.111
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0016796,
+                0.0534,
+                0.4118
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "exhaust_nut_5",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            },
+            {
+              "id": "exhaust_manifold/exhaust_stud_7",
+              "partId": "engine.exhaust.manifold_head_stud_ten",
+              "position": [
+                0.107,
+                0.242,
+                0.1
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0094588,
+                0.0534,
+                0.3744
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "exhaust_stud_7",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            },
+            {
+              "id": "exhaust_manifold/exhaust_nut_7",
+              "partId": "engine.exhaust.manifold_head_nut_ten",
+              "position": [
+                0.107,
+                0.242,
+                0.111
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0094588,
+                0.0534,
+                0.4118
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "exhaust_nut_7",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            },
+            {
+              "id": "exhaust_manifold/exhaust_stud_8",
+              "partId": "engine.exhaust.manifold_head_stud_ten",
+              "position": [
+                0.157,
+                0.242,
+                0.1
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0138788,
+                0.0534,
+                0.3744
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "exhaust_stud_8",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            },
+            {
+              "id": "exhaust_manifold/exhaust_nut_8",
+              "partId": "engine.exhaust.manifold_head_nut_ten",
+              "position": [
+                0.157,
+                0.242,
+                0.111
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0138788,
+                0.0534,
+                0.4118
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "exhaust_nut_8",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exhaust_manifold__shield",
+          "title": "Тепловой экран и крепления",
+          "instances": [
+            {
+              "id": "exhaust_manifold/heat-shield",
+              "partId": "engine.exhaust.manifold_heat_shield",
+              "position": [
+                0.0,
+                0.2,
+                0.248
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                0.0636,
+                0.4492
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "heat-shield",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            },
+            {
+              "id": "exhaust_manifold/shield_bolt_1",
+              "partId": "engine.exhaust.manifold_shield_bolt",
+              "position": [
+                -0.13,
+                0.243,
+                0.25
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.010608,
+                0.052924,
+                0.4832
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "shield_bolt_1",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            },
+            {
+              "id": "exhaust_manifold/shield_bolt_2",
+              "partId": "engine.exhaust.manifold_shield_bolt",
+              "position": [
+                0.13,
+                0.243,
+                0.25
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.010608,
+                0.052924,
+                0.4832
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "shield_bolt_2",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            },
+            {
+              "id": "exhaust_manifold/shield_bolt_3",
+              "partId": "engine.exhaust.manifold_shield_bolt",
+              "position": [
+                -0.047,
+                0.146,
+                0.25
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.0038352,
+                0.046328,
+                0.4832
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "shield_bolt_3",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            },
+            {
+              "id": "exhaust_manifold/shield_bolt_4",
+              "partId": "engine.exhaust.manifold_shield_bolt",
+              "position": [
+                0.047,
+                0.146,
+                0.25
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0038352,
+                0.046328,
+                0.4832
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "shield_bolt_4",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exhaust_manifold__support",
+          "title": "Опора коллектора и крепления",
+          "instances": [
+            {
+              "id": "exhaust_manifold/exhaust-support",
+              "partId": "engine.exhaust.manifold_exhaust_support",
+              "position": [
+                0.025,
+                0.132,
+                0.187
+              ],
+              "rotation": [
+                0.35,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0612,
+                -0.0044,
+                0.371
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "exhaust-support",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            },
+            {
+              "id": "exhaust_manifold/exhaust_support_bolt_1",
+              "partId": "engine.air.manifold_stay_bolt",
+              "position": [
+                0.025,
+                0.091,
+                0.192
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0782,
+                -0.0112,
+                0.3846
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "exhaust_support_bolt_1",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            },
+            {
+              "id": "exhaust_manifold/exhaust_support_bolt_2",
+              "partId": "engine.air.manifold_stay_bolt",
+              "position": [
+                0.025,
+                0.173,
+                0.192
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0782,
+                -0.0112,
+                0.3846
+              ],
+              "sourceAssembly": "exhaust_manifold",
+              "sourceInstanceId": "exhaust_support_bolt_2",
+              "sectionExplode": [
+                0,
+                0.05,
+                0.32
+              ]
+            }
+          ]
+        },
+        {
           "id": "water_pump__castings",
           "title": "Корпуса, камера и прокладка",
           "instances": [
@@ -12690,9 +15119,9 @@
               "id": "water_pump/pump-coupling",
               "partId": "engine.cooling.pump_coupling",
               "position": [
-                0.217,
-                0.186,
-                0.065
+                0.197,
+                0.17646899,
+                0.06166927
               ],
               "rotation": [
                 -0.0,
@@ -12716,9 +15145,9 @@
               "id": "water_pump/pump-gasket",
               "partId": "engine.cooling.pump_gasket",
               "position": [
-                0.2168,
-                0.186,
-                0.065
+                0.1968,
+                0.17646899,
+                0.06166927
               ],
               "rotation": [
                 -0.0,
@@ -12742,9 +15171,9 @@
               "id": "water_pump/pump-front",
               "partId": "engine.cooling.pump_front",
               "position": [
-                0.217,
-                0.186,
-                0.065
+                0.197,
+                0.17646899,
+                0.06166927
               ],
               "rotation": [
                 -0.0,
@@ -12768,9 +15197,9 @@
               "id": "water_pump/front_bolt_1",
               "partId": "engine.cooling.pump_cover_bolt",
               "position": [
-                0.2236,
-                0.161,
-                0.113
+                0.2036,
+                0.15146899,
+                0.10966927
               ],
               "rotation": [
                 -0.0,
@@ -12794,9 +15223,9 @@
               "id": "water_pump/front_bolt_2",
               "partId": "engine.cooling.pump_cover_bolt",
               "position": [
-                0.2236,
-                0.216,
-                0.112
+                0.2036,
+                0.20646899,
+                0.10866927
               ],
               "rotation": [
                 -0.0,
@@ -12820,9 +15249,9 @@
               "id": "water_pump/front_bolt_3",
               "partId": "engine.cooling.pump_cover_bolt",
               "position": [
-                0.2236,
-                0.233,
-                0.053
+                0.2036,
+                0.22346899,
+                0.04966927
               ],
               "rotation": [
                 -0.0,
@@ -12846,9 +15275,9 @@
               "id": "water_pump/front_bolt_4",
               "partId": "engine.cooling.pump_cover_bolt",
               "position": [
-                0.2236,
-                0.201,
-                0.017
+                0.2036,
+                0.19146899,
+                0.01366927
               ],
               "rotation": [
                 -0.0,
@@ -12872,9 +15301,9 @@
               "id": "water_pump/front_bolt_5",
               "partId": "engine.cooling.pump_cover_bolt",
               "position": [
-                0.2236,
-                0.148,
-                0.03
+                0.2036,
+                0.13846899,
+                0.02666927
               ],
               "rotation": [
                 -0.0,
@@ -12898,9 +15327,9 @@
               "id": "water_pump/body_bolt_1",
               "partId": "engine.cooling.pump_mount_bolt",
               "position": [
-                0.177,
-                0.161,
-                0.113
+                0.157,
+                0.15146899,
+                0.10966927
               ],
               "rotation": [
                 -0.0,
@@ -12924,9 +15353,9 @@
               "id": "water_pump/body_bolt_2",
               "partId": "engine.cooling.pump_mount_bolt",
               "position": [
-                0.177,
-                0.216,
-                0.112
+                0.157,
+                0.20646899,
+                0.10866927
               ],
               "rotation": [
                 -0.0,
@@ -12950,9 +15379,9 @@
               "id": "water_pump/body_bolt_3",
               "partId": "engine.cooling.pump_mount_bolt",
               "position": [
-                0.177,
-                0.233,
-                0.053
+                0.157,
+                0.22346899,
+                0.04966927
               ],
               "rotation": [
                 -0.0,
@@ -12982,9 +15411,9 @@
               "id": "water_pump/pump-impeller",
               "partId": "engine.cooling.pump_impeller",
               "position": [
-                0.199,
-                0.186,
-                0.065
+                0.179,
+                0.17646899,
+                0.06166927
               ],
               "rotation": [
                 -0.0,
@@ -13008,9 +15437,9 @@
               "id": "water_pump/pump-shaft",
               "partId": "engine.cooling.pump_shaft",
               "position": [
-                0.217,
-                0.186,
-                0.065
+                0.197,
+                0.17646899,
+                0.06166927
               ],
               "rotation": [
                 -0.0,
@@ -13040,9 +15469,9 @@
               "id": "water_pump/pump-seal-cup",
               "partId": "engine.cooling.pump_seal_cup",
               "position": [
-                0.211,
-                0.186,
-                0.065
+                0.191,
+                0.17646899,
+                0.06166927
               ],
               "rotation": [
                 -0.0,
@@ -13066,9 +15495,9 @@
               "id": "water_pump/pump-seal-ceramic",
               "partId": "engine.cooling.pump_seal_ceramic",
               "position": [
-                0.214,
-                0.186,
-                0.065
+                0.194,
+                0.17646899,
+                0.06166927
               ],
               "rotation": [
                 -0.0,
@@ -13092,9 +15521,9 @@
               "id": "water_pump/pump-seal-carbon",
               "partId": "engine.cooling.pump_seal_carbon",
               "position": [
-                0.205,
-                0.186,
-                0.065
+                0.185,
+                0.17646899,
+                0.06166927
               ],
               "rotation": [
                 -0.0,
@@ -13118,9 +15547,9 @@
               "id": "water_pump/pump-seal-spring",
               "partId": "engine.cooling.pump_seal_spring",
               "position": [
-                0.197,
-                0.186,
-                0.065
+                0.177,
+                0.17646899,
+                0.06166927
               ],
               "rotation": [
                 -0.0,
@@ -13150,9 +15579,9 @@
               "id": "water_pump/pump-bearing-race",
               "partId": "engine.cooling.pump_bearing_race",
               "position": [
-                0.224,
-                0.186,
-                0.065
+                0.204,
+                0.17646899,
+                0.06166927
               ],
               "rotation": [
                 -0.0,
@@ -13176,9 +15605,9 @@
               "id": "water_pump/pump-bearing-inner",
               "partId": "engine.cooling.pump_bearing_inner",
               "position": [
-                0.224,
-                0.186,
-                0.065
+                0.204,
+                0.17646899,
+                0.06166927
               ],
               "rotation": [
                 -0.0,
@@ -13202,9 +15631,9 @@
               "id": "water_pump/bearing_ball_1_1",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.232,
-                0.186,
-                0.05365
+                0.212,
+                0.17646899,
+                0.05031927
               ],
               "rotation": [
                 -0.0,
@@ -13228,9 +15657,9 @@
               "id": "water_pump/bearing_ball_1_2",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.232,
-                0.19267136,
-                0.05581766
+                0.212,
+                0.18314035,
+                0.05248693
               ],
               "rotation": [
                 -0.0,
@@ -13254,9 +15683,9 @@
               "id": "water_pump/bearing_ball_1_3",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.232,
-                0.19679449,
-                0.06149266
+                0.212,
+                0.18726348,
+                0.05816193
               ],
               "rotation": [
                 -0.0,
@@ -13280,9 +15709,9 @@
               "id": "water_pump/bearing_ball_1_4",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.232,
-                0.19679449,
-                0.06850734
+                0.212,
+                0.18726348,
+                0.06517661
               ],
               "rotation": [
                 -0.0,
@@ -13306,9 +15735,9 @@
               "id": "water_pump/bearing_ball_1_5",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.232,
-                0.19267136,
-                0.07418234
+                0.212,
+                0.18314035,
+                0.07085161
               ],
               "rotation": [
                 -0.0,
@@ -13332,9 +15761,9 @@
               "id": "water_pump/bearing_ball_1_6",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.232,
-                0.186,
-                0.07635
+                0.212,
+                0.17646899,
+                0.07301927
               ],
               "rotation": [
                 -0.0,
@@ -13358,9 +15787,9 @@
               "id": "water_pump/bearing_ball_1_7",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.232,
-                0.17932864,
-                0.07418234
+                0.212,
+                0.16979763,
+                0.07085161
               ],
               "rotation": [
                 -0.0,
@@ -13384,9 +15813,9 @@
               "id": "water_pump/bearing_ball_1_8",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.232,
-                0.17520551,
-                0.06850734
+                0.212,
+                0.1656745,
+                0.06517661
               ],
               "rotation": [
                 -0.0,
@@ -13410,9 +15839,9 @@
               "id": "water_pump/bearing_ball_1_9",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.232,
-                0.17520551,
-                0.06149266
+                0.212,
+                0.1656745,
+                0.05816193
               ],
               "rotation": [
                 -0.0,
@@ -13436,9 +15865,9 @@
               "id": "water_pump/bearing_ball_1_10",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.232,
-                0.17932864,
-                0.05581766
+                0.212,
+                0.16979763,
+                0.05248693
               ],
               "rotation": [
                 -0.0,
@@ -13462,9 +15891,9 @@
               "id": "water_pump/bearing_ball_2_1",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.244,
-                0.186,
-                0.05365
+                0.224,
+                0.17646899,
+                0.05031927
               ],
               "rotation": [
                 -0.0,
@@ -13488,9 +15917,9 @@
               "id": "water_pump/bearing_ball_2_2",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.244,
-                0.19267136,
-                0.05581766
+                0.224,
+                0.18314035,
+                0.05248693
               ],
               "rotation": [
                 -0.0,
@@ -13514,9 +15943,9 @@
               "id": "water_pump/bearing_ball_2_3",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.244,
-                0.19679449,
-                0.06149266
+                0.224,
+                0.18726348,
+                0.05816193
               ],
               "rotation": [
                 -0.0,
@@ -13540,9 +15969,9 @@
               "id": "water_pump/bearing_ball_2_4",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.244,
-                0.19679449,
-                0.06850734
+                0.224,
+                0.18726348,
+                0.06517661
               ],
               "rotation": [
                 -0.0,
@@ -13566,9 +15995,9 @@
               "id": "water_pump/bearing_ball_2_5",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.244,
-                0.19267136,
-                0.07418234
+                0.224,
+                0.18314035,
+                0.07085161
               ],
               "rotation": [
                 -0.0,
@@ -13592,9 +16021,9 @@
               "id": "water_pump/bearing_ball_2_6",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.244,
-                0.186,
-                0.07635
+                0.224,
+                0.17646899,
+                0.07301927
               ],
               "rotation": [
                 -0.0,
@@ -13618,9 +16047,9 @@
               "id": "water_pump/bearing_ball_2_7",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.244,
-                0.17932864,
-                0.07418234
+                0.224,
+                0.16979763,
+                0.07085161
               ],
               "rotation": [
                 -0.0,
@@ -13644,9 +16073,9 @@
               "id": "water_pump/bearing_ball_2_8",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.244,
-                0.17520551,
-                0.06850734
+                0.224,
+                0.1656745,
+                0.06517661
               ],
               "rotation": [
                 -0.0,
@@ -13670,9 +16099,9 @@
               "id": "water_pump/bearing_ball_2_9",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.244,
-                0.17520551,
-                0.06149266
+                0.224,
+                0.1656745,
+                0.05816193
               ],
               "rotation": [
                 -0.0,
@@ -13696,9 +16125,9 @@
               "id": "water_pump/bearing_ball_2_10",
               "partId": "engine.cooling.pump_bearing_ball",
               "position": [
-                0.244,
-                0.17932864,
-                0.05581766
+                0.224,
+                0.16979763,
+                0.05248693
               ],
               "rotation": [
                 -0.0,
@@ -13722,9 +16151,9 @@
               "id": "water_pump/bearing_seal_1",
               "partId": "engine.cooling.pump_bearing_seal",
               "position": [
-                0.225,
-                0.186,
-                0.065
+                0.205,
+                0.17646899,
+                0.06166927
               ],
               "rotation": [
                 -0.0,
@@ -13748,9 +16177,9 @@
               "id": "water_pump/bearing_seal_2",
               "partId": "engine.cooling.pump_bearing_seal",
               "position": [
-                0.251,
-                0.186,
-                0.065
+                0.231,
+                0.17646899,
+                0.06166927
               ],
               "rotation": [
                 -0.0,
@@ -13780,9 +16209,9 @@
               "id": "water_pump/pump-hub",
               "partId": "engine.cooling.pump_hub",
               "position": [
-                0.27,
-                0.186,
-                0.065
+                0.25,
+                0.17646899,
+                0.06166927
               ],
               "rotation": [
                 -0.0,
@@ -13806,9 +16235,9 @@
               "id": "water_pump/pump-pulley",
               "partId": "engine.cooling.pump_pulley",
               "position": [
-                0.283,
-                0.186,
-                0.065
+                0.263,
+                0.17646899,
+                0.06166927
               ],
               "rotation": [
                 -0.0,
@@ -13832,9 +16261,9 @@
               "id": "water_pump/pulley_stud_1",
               "partId": "engine.cooling.pump_stud",
               "position": [
-                0.278,
-                0.186,
-                0.044
+                0.258,
+                0.17646899,
+                0.04066927
               ],
               "rotation": [
                 -0.0,
@@ -13858,9 +16287,9 @@
               "id": "water_pump/pulley_nut_1",
               "partId": "engine.cooling.pump_nut",
               "position": [
-                0.289,
-                0.186,
-                0.044
+                0.269,
+                0.17646899,
+                0.04066927
               ],
               "rotation": [
                 -0.0,
@@ -13884,9 +16313,9 @@
               "id": "water_pump/pulley_stud_2",
               "partId": "engine.cooling.pump_stud",
               "position": [
-                0.278,
-                0.20418653,
-                0.0755
+                0.258,
+                0.19465552,
+                0.07216927
               ],
               "rotation": [
                 -0.0,
@@ -13910,9 +16339,9 @@
               "id": "water_pump/pulley_nut_2",
               "partId": "engine.cooling.pump_nut",
               "position": [
-                0.289,
-                0.20418653,
-                0.0755
+                0.269,
+                0.19465552,
+                0.07216927
               ],
               "rotation": [
                 -0.0,
@@ -13936,9 +16365,9 @@
               "id": "water_pump/pulley_stud_3",
               "partId": "engine.cooling.pump_stud",
               "position": [
-                0.278,
-                0.16781347,
-                0.0755
+                0.258,
+                0.15828246,
+                0.07216927
               ],
               "rotation": [
                 -0.0,
@@ -13962,9 +16391,9 @@
               "id": "water_pump/pulley_nut_3",
               "partId": "engine.cooling.pump_nut",
               "position": [
-                0.289,
-                0.16781347,
-                0.0755
+                0.269,
+                0.15828246,
+                0.07216927
               ],
               "rotation": [
                 -0.0,
@@ -14402,9 +16831,9 @@
               "id": "alternator_70/front_frame",
               "partId": "engine.charging.front_frame",
               "position": [
-                0.254,
-                0.137,
-                0.181
+                0.24,
+                0.12997985,
+                0.1717252
               ],
               "rotation": [
                 -0.0,
@@ -14428,9 +16857,9 @@
               "id": "alternator_70/rear_frame",
               "partId": "engine.charging.rear_frame",
               "position": [
-                0.212,
-                0.137,
-                0.181
+                0.198,
+                0.12997985,
+                0.1717252
               ],
               "rotation": [
                 -0.0,
@@ -14454,9 +16883,9 @@
               "id": "alternator_70/rear_cover",
               "partId": "engine.charging.rear_cover",
               "position": [
-                0.173,
-                0.137,
-                0.181
+                0.159,
+                0.12997985,
+                0.1717252
               ],
               "rotation": [
                 -0.0,
@@ -14486,9 +16915,9 @@
               "id": "alternator_70/pulley",
               "partId": "engine.charging.pulley",
               "position": [
-                0.277,
-                0.137,
-                0.181
+                0.263,
+                0.12997985,
+                0.1717252
               ],
               "rotation": [
                 -0.0,
@@ -14512,9 +16941,9 @@
               "id": "alternator_70/pulley_nut",
               "partId": "engine.charging.pulley_nut",
               "position": [
-                0.291,
-                0.137,
-                0.181
+                0.277,
+                0.12997985,
+                0.1717252
               ],
               "rotation": [
                 -0.0,
@@ -14538,9 +16967,9 @@
               "id": "alternator_70/shaft_washer",
               "partId": "engine.charging.shaft_washer",
               "position": [
-                0.265,
-                0.137,
-                0.181
+                0.251,
+                0.12997985,
+                0.1717252
               ],
               "rotation": [
                 -0.0,
@@ -14564,9 +16993,9 @@
               "id": "alternator_70/front_bearing",
               "partId": "engine.charging.front_bearing",
               "position": [
-                0.261,
-                0.137,
-                0.181
+                0.247,
+                0.12997985,
+                0.1717252
               ],
               "rotation": [
                 -0.0,
@@ -14590,9 +17019,9 @@
               "id": "alternator_70/bearing_retainer",
               "partId": "engine.charging.bearing_retainer",
               "position": [
-                0.2545,
-                0.137,
-                0.181
+                0.2405,
+                0.12997985,
+                0.1717252
               ],
               "rotation": [
                 -0.0,
@@ -14616,9 +17045,9 @@
               "id": "alternator_70/rear_bearing",
               "partId": "engine.charging.rear_bearing",
               "position": [
-                0.177,
-                0.137,
-                0.181
+                0.163,
+                0.12997985,
+                0.1717252
               ],
               "rotation": [
                 -0.0,
@@ -14642,9 +17071,9 @@
               "id": "alternator_70/bearing_cover",
               "partId": "engine.charging.bearing_cover",
               "position": [
-                0.171,
-                0.137,
-                0.181
+                0.157,
+                0.12997985,
+                0.1717252
               ],
               "rotation": [
                 -0.0,
@@ -14674,9 +17103,9 @@
               "id": "alternator_70/rotor",
               "partId": "engine.charging.rotor",
               "position": [
-                0.214,
-                0.137,
-                0.181
+                0.2,
+                0.12997985,
+                0.1717252
               ],
               "rotation": [
                 -0.0,
@@ -14700,9 +17129,9 @@
               "id": "alternator_70/stator",
               "partId": "engine.charging.stator",
               "position": [
-                0.214,
-                0.137,
-                0.181
+                0.2,
+                0.12997985,
+                0.1717252
               ],
               "rotation": [
                 -0.0,
@@ -14732,9 +17161,9 @@
               "id": "alternator_70/rectifier",
               "partId": "engine.charging.rectifier",
               "position": [
-                0.171,
-                0.137,
-                0.181
+                0.157,
+                0.12997985,
+                0.1717252
               ],
               "rotation": [
                 3.141592654,
@@ -14758,9 +17187,9 @@
               "id": "alternator_70/regulator",
               "partId": "engine.charging.regulator",
               "position": [
-                0.171,
-                0.137,
-                0.181
+                0.157,
+                0.12997985,
+                0.1717252
               ],
               "rotation": [
                 3.141592654,
@@ -14784,9 +17213,9 @@
               "id": "alternator_70/terminal_insulator",
               "partId": "engine.charging.terminal_insulator",
               "position": [
-                0.153,
-                0.103,
-                0.203
+                0.139,
+                0.09597985,
+                0.1937252
               ],
               "rotation": [
                 3.141592654,
@@ -14810,9 +17239,9 @@
               "id": "alternator_70/plate_seal",
               "partId": "engine.charging.plate_seal",
               "position": [
-                0.173,
-                0.137,
-                0.181
+                0.159,
+                0.12997985,
+                0.1717252
               ],
               "rotation": [
                 -0.0,
@@ -14836,9 +17265,9 @@
               "id": "alternator_70/terminal_plate",
               "partId": "engine.charging.terminal_plate",
               "position": [
-                0.149,
-                0.103,
-                0.203
+                0.135,
+                0.09597985,
+                0.1937252
               ],
               "rotation": [
                 3.141592654,
@@ -14862,9 +17291,9 @@
               "id": "alternator_70/terminal_sleeve_1",
               "partId": "engine.charging.terminal_sleeve",
               "position": [
-                0.169,
-                0.11507969,
-                0.15907969
+                0.155,
+                0.10805954,
+                0.14980489
               ],
               "rotation": [
                 3.141592654,
@@ -14888,9 +17317,9 @@
               "id": "alternator_70/terminal_sleeve_2",
               "partId": "engine.charging.terminal_sleeve",
               "position": [
-                0.169,
-                0.15892031,
-                0.15907969
+                0.155,
+                0.15190016,
+                0.14980489
               ],
               "rotation": [
                 3.141592654,
@@ -14914,9 +17343,9 @@
               "id": "alternator_70/terminal_sleeve_3",
               "partId": "engine.charging.terminal_sleeve",
               "position": [
-                0.169,
-                0.15892031,
-                0.20292031
+                0.155,
+                0.15190016,
+                0.19364551
               ],
               "rotation": [
                 3.141592654,
@@ -14940,9 +17369,9 @@
               "id": "alternator_70/terminal_sleeve_4",
               "partId": "engine.charging.terminal_sleeve",
               "position": [
-                0.169,
-                0.11507969,
-                0.20292031
+                0.155,
+                0.10805954,
+                0.19364551
               ],
               "rotation": [
                 3.141592654,
@@ -14972,9 +17401,9 @@
               "id": "alternator_70/brush_holder",
               "partId": "engine.charging.brush_holder",
               "position": [
-                0.1705,
-                0.137,
-                0.181
+                0.1565,
+                0.12997985,
+                0.1717252
               ],
               "rotation": [
                 -0.0,
@@ -14998,9 +17427,9 @@
               "id": "alternator_70/brush_cover",
               "partId": "engine.charging.brush_cover",
               "position": [
-                0.163,
-                0.137,
-                0.181
+                0.149,
+                0.12997985,
+                0.1717252
               ],
               "rotation": [
                 -0.0,
@@ -15024,9 +17453,9 @@
               "id": "alternator_70/brush_1",
               "partId": "engine.charging.brush",
               "position": [
-                0.1745,
-                0.137,
-                0.169
+                0.1605,
+                0.12997985,
+                0.1597252
               ],
               "rotation": [
                 -0.0,
@@ -15050,9 +17479,9 @@
               "id": "alternator_70/brush_spring_1",
               "partId": "engine.charging.brush_spring",
               "position": [
-                0.1745,
-                0.137,
-                0.159
+                0.1605,
+                0.12997985,
+                0.1497252
               ],
               "rotation": [
                 1.570796327,
@@ -15076,9 +17505,9 @@
               "id": "alternator_70/brush_2",
               "partId": "engine.charging.brush",
               "position": [
-                0.1665,
-                0.137,
-                0.169
+                0.1525,
+                0.12997985,
+                0.1597252
               ],
               "rotation": [
                 -0.0,
@@ -15102,9 +17531,9 @@
               "id": "alternator_70/brush_spring_2",
               "partId": "engine.charging.brush_spring",
               "position": [
-                0.1665,
-                0.137,
-                0.159
+                0.1525,
+                0.12997985,
+                0.1497252
               ],
               "rotation": [
                 1.570796327,
@@ -15134,9 +17563,9 @@
               "id": "alternator_70/through_bolt_1",
               "partId": "engine.charging.through_bolt",
               "position": [
-                0.171,
-                0.09810913,
-                0.14210913
+                0.157,
+                0.09108898,
+                0.13283433
               ],
               "rotation": [
                 3.141592654,
@@ -15160,9 +17589,9 @@
               "id": "alternator_70/bearing_screw_1",
               "partId": "engine.charging.bearing_screw",
               "position": [
-                0.257,
-                0.1185,
-                0.181
+                0.243,
+                0.11147985,
+                0.1717252
               ],
               "rotation": [
                 -0.0,
@@ -15186,9 +17615,9 @@
               "id": "alternator_70/terminal_screw_1",
               "partId": "engine.charging.terminal_screw",
               "position": [
-                0.167,
-                0.11507969,
-                0.15907969
+                0.153,
+                0.10805954,
+                0.14980489
               ],
               "rotation": [
                 3.141592654,
@@ -15212,9 +17641,9 @@
               "id": "alternator_70/through_bolt_2",
               "partId": "engine.charging.through_bolt",
               "position": [
-                0.171,
-                0.17589087,
-                0.14210913
+                0.157,
+                0.16887072,
+                0.13283433
               ],
               "rotation": [
                 3.141592654,
@@ -15238,9 +17667,9 @@
               "id": "alternator_70/bearing_screw_2",
               "partId": "engine.charging.bearing_screw",
               "position": [
-                0.257,
-                0.137,
-                0.1625
+                0.243,
+                0.12997985,
+                0.1532252
               ],
               "rotation": [
                 -0.0,
@@ -15264,9 +17693,9 @@
               "id": "alternator_70/terminal_screw_2",
               "partId": "engine.charging.terminal_screw",
               "position": [
-                0.167,
-                0.15892031,
-                0.15907969
+                0.153,
+                0.15190016,
+                0.14980489
               ],
               "rotation": [
                 3.141592654,
@@ -15290,9 +17719,9 @@
               "id": "alternator_70/through_bolt_3",
               "partId": "engine.charging.through_bolt",
               "position": [
-                0.171,
-                0.17589087,
-                0.21989087
+                0.157,
+                0.16887072,
+                0.21061607
               ],
               "rotation": [
                 3.141592654,
@@ -15316,9 +17745,9 @@
               "id": "alternator_70/bearing_screw_3",
               "partId": "engine.charging.bearing_screw",
               "position": [
-                0.257,
-                0.1555,
-                0.181
+                0.243,
+                0.14847985,
+                0.1717252
               ],
               "rotation": [
                 -0.0,
@@ -15342,9 +17771,9 @@
               "id": "alternator_70/terminal_screw_3",
               "partId": "engine.charging.terminal_screw",
               "position": [
-                0.167,
-                0.15892031,
-                0.20292031
+                0.153,
+                0.15190016,
+                0.19364551
               ],
               "rotation": [
                 3.141592654,
@@ -15368,9 +17797,9 @@
               "id": "alternator_70/through_bolt_4",
               "partId": "engine.charging.through_bolt",
               "position": [
-                0.171,
-                0.09810913,
-                0.21989087
+                0.157,
+                0.09108898,
+                0.21061607
               ],
               "rotation": [
                 3.141592654,
@@ -15394,9 +17823,9 @@
               "id": "alternator_70/bearing_screw_4",
               "partId": "engine.charging.bearing_screw",
               "position": [
-                0.257,
-                0.137,
-                0.1995
+                0.243,
+                0.12997985,
+                0.1902252
               ],
               "rotation": [
                 -0.0,
@@ -15420,9 +17849,9 @@
               "id": "alternator_70/terminal_screw_4",
               "partId": "engine.charging.terminal_screw",
               "position": [
-                0.167,
-                0.11507969,
-                0.20292031
+                0.153,
+                0.10805954,
+                0.19364551
               ],
               "rotation": [
                 3.141592654,
@@ -15446,9 +17875,9 @@
               "id": "alternator_70/regulator_screw_1",
               "partId": "engine.charging.regulator_screw",
               "position": [
-                0.164,
-                0.13512134,
-                0.21795228
+                0.15,
+                0.12810119,
+                0.20867748
               ],
               "rotation": [
                 3.141592654,
@@ -15472,9 +17901,9 @@
               "id": "alternator_70/regulator_screw_2",
               "partId": "engine.charging.regulator_screw",
               "position": [
-                0.164,
-                0.16967401,
-                0.16363886
+                0.15,
+                0.16265386,
+                0.15436406
               ],
               "rotation": [
                 3.141592654,
@@ -15498,9 +17927,9 @@
               "id": "alternator_70/regulator_screw_3",
               "partId": "engine.charging.regulator_screw",
               "position": [
-                0.164,
-                0.16870488,
-                0.20007355
+                0.15,
+                0.16168473,
+                0.19079875
               ],
               "rotation": [
                 3.141592654,
@@ -15524,9 +17953,9 @@
               "id": "alternator_70/rectifier_screw_1",
               "partId": "engine.charging.rectifier_screw",
               "position": [
-                0.164,
-                0.11808942,
-                0.15154852
+                0.15,
+                0.11106927,
+                0.14227372
               ],
               "rotation": [
                 3.141592654,
@@ -15550,9 +17979,9 @@
               "id": "alternator_70/rectifier_screw_2",
               "partId": "engine.charging.rectifier_screw",
               "position": [
-                0.164,
-                0.11808942,
-                0.21045148
+                0.15,
+                0.11106927,
+                0.20117668
               ],
               "rotation": [
                 3.141592654,
@@ -15576,9 +18005,9 @@
               "id": "alternator_70/cover_screw",
               "partId": "engine.charging.cover_screw",
               "position": [
-                0.149,
-                0.103,
-                0.203
+                0.135,
+                0.09597985,
+                0.1937252
               ],
               "rotation": [
                 3.141592654,
@@ -15602,9 +18031,9 @@
               "id": "alternator_70/terminal_nut",
               "partId": "engine.charging.terminal_nut",
               "position": [
-                0.146,
-                0.103,
-                0.203
+                0.132,
+                0.09597985,
+                0.1937252
               ],
               "rotation": [
                 3.141592654,
@@ -15628,9 +18057,9 @@
               "id": "alternator_70/post_nut",
               "partId": "engine.charging.post_nut",
               "position": [
-                0.156,
-                0.103,
-                0.203
+                0.142,
+                0.09597985,
+                0.1937252
               ],
               "rotation": [
                 3.141592654,
@@ -15654,9 +18083,9 @@
               "id": "alternator_70/cover_nut_1",
               "partId": "engine.charging.cover_nut",
               "position": [
-                0.15,
-                0.12144365,
-                0.16544365
+                0.136,
+                0.1144235,
+                0.15616885
               ],
               "rotation": [
                 -0.0,
@@ -15680,9 +18109,9 @@
               "id": "alternator_70/cover_nut_2",
               "partId": "engine.charging.cover_nut",
               "position": [
-                0.15,
-                0.15825037,
-                0.17530598
+                0.136,
+                0.15123022,
+                0.16603118
               ],
               "rotation": [
                 -0.0,
@@ -15706,9 +18135,9 @@
               "id": "alternator_70/cover_nut_3",
               "partId": "engine.charging.cover_nut",
               "position": [
-                0.15,
-                0.13130598,
-                0.20225037
+                0.136,
+                0.12428583,
+                0.19297557
               ],
               "rotation": [
                 -0.0,
@@ -15732,9 +18161,9 @@
               "id": "alternator_70/mount_bolt",
               "partId": "engine.charging.mount_bolt",
               "position": [
-                0.247,
-                0.137,
-                0.116
+                0.233,
+                0.12997985,
+                0.1067252
               ],
               "rotation": [
                 -0.0,
@@ -15758,9 +18187,9 @@
               "id": "alternator_70/mount_nut",
               "partId": "engine.charging.mount_nut",
               "position": [
-                0.214,
-                0.137,
-                0.116
+                0.2,
+                0.12997985,
+                0.1067252
               ],
               "rotation": [
                 -0.0,
@@ -15778,6 +18207,258 @@
                 0.3,
                 0.1,
                 0.22
+              ]
+            }
+          ]
+        },
+        {
+          "id": "accessory_drive__belt",
+          "title": "Один замкнутый поликлиновой ремень и три шкива",
+          "instances": [
+            {
+              "id": "accessory_drive/belt",
+              "partId": "engine.drive.alternator_belt",
+              "position": [
+                0.263,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.467,
+                0.13,
+                0.12
+              ],
+              "sourceAssembly": "accessory_drive",
+              "sourceInstanceId": "belt",
+              "sectionExplode": [
+                0.32,
+                0.13,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "accessory_drive__adjuster",
+          "title": "Регулировочная планка и два болта",
+          "instances": [
+            {
+              "id": "accessory_drive/adjusting-bar",
+              "partId": "engine.drive.adjusting_bar",
+              "position": [
+                0.22,
+                0.237,
+                0.051
+              ],
+              "rotation": [
+                2.803964455,
+                1.570796327,
+                0
+              ],
+              "explode": [
+                0.201,
+                0.179,
+                0.127
+              ],
+              "sourceAssembly": "accessory_drive",
+              "sourceInstanceId": "adjusting-bar",
+              "sectionExplode": [
+                0.32,
+                0.13,
+                0.12
+              ]
+            },
+            {
+              "id": "accessory_drive/fixed-bolt",
+              "partId": "engine.drive.adjuster_bolt",
+              "position": [
+                0.232,
+                0.237,
+                0.051
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                0.404,
+                0.179,
+                0.127
+              ],
+              "sourceAssembly": "accessory_drive",
+              "sourceInstanceId": "fixed-bolt",
+              "sectionExplode": [
+                0.32,
+                0.13,
+                0.12
+              ]
+            },
+            {
+              "id": "accessory_drive/adjustment-bolt",
+              "partId": "engine.drive.adjuster_bolt",
+              "position": [
+                0.234,
+                0.12997985,
+                0.1087252
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                0.404,
+                0.144,
+                0.092
+              ],
+              "sourceAssembly": "accessory_drive",
+              "sourceInstanceId": "adjustment-bolt",
+              "sectionExplode": [
+                0.32,
+                0.13,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "accessory_drive__mount",
+          "title": "Нижний кронштейн, втулка и крепления",
+          "instances": [
+            {
+              "id": "accessory_drive/alternator-bracket",
+              "partId": "engine.drive.alternator_bracket",
+              "position": [
+                0.22,
+                0.12997985,
+                0.2347252
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.222,
+                0.1125,
+                0.1865
+              ],
+              "sourceAssembly": "accessory_drive",
+              "sourceInstanceId": "alternator-bracket",
+              "sectionExplode": [
+                0.32,
+                0.13,
+                0.12
+              ]
+            },
+            {
+              "id": "accessory_drive/pivot-bolt",
+              "partId": "engine.drive.pivot_bolt",
+              "position": [
+                0.254,
+                0.12997985,
+                0.2347252
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                0.432,
+                0.13,
+                0.19
+              ],
+              "sourceAssembly": "accessory_drive",
+              "sourceInstanceId": "pivot-bolt",
+              "sectionExplode": [
+                0.32,
+                0.13,
+                0.12
+              ]
+            },
+            {
+              "id": "accessory_drive/pivot-spacer",
+              "partId": "engine.drive.pivot_spacer",
+              "position": [
+                0.22,
+                0.12997985,
+                0.2347252
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                0.271,
+                0.1685,
+                0.19
+              ],
+              "sourceAssembly": "accessory_drive",
+              "sourceInstanceId": "pivot-spacer",
+              "sectionExplode": [
+                0.32,
+                0.13,
+                0.12
+              ]
+            },
+            {
+              "id": "accessory_drive/bracket-bolt-1",
+              "partId": "engine.drive.bracket_bolt",
+              "position": [
+                0.199,
+                0.12997985,
+                0.1247252
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.25,
+                0.109,
+                0.19
+              ],
+              "sourceAssembly": "accessory_drive",
+              "sourceInstanceId": "bracket-bolt-1",
+              "sectionExplode": [
+                0.32,
+                0.13,
+                0.12
+              ]
+            },
+            {
+              "id": "accessory_drive/bracket-bolt-2",
+              "partId": "engine.drive.bracket_bolt",
+              "position": [
+                0.241,
+                0.12997985,
+                0.1247252
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.25,
+                0.109,
+                0.19
+              ],
+              "sourceAssembly": "accessory_drive",
+              "sourceInstanceId": "bracket-bolt-2",
+              "sectionExplode": [
+                0.32,
+                0.13,
+                0.12
               ]
             }
           ]
@@ -24815,6 +27496,46 @@
           ]
         },
         {
+          "id": "intake_manifold",
+          "title": "Впускной коллектор",
+          "sourceAssembly": "intake_manifold",
+          "groupIds": [
+            "intake_manifold__manifold",
+            "intake_manifold__stays"
+          ]
+        },
+        {
+          "id": "throttle_body",
+          "title": "Дроссельный узел",
+          "sourceAssembly": "throttle_body",
+          "groupIds": [
+            "throttle_body__housing",
+            "throttle_body__butterfly",
+            "throttle_body__sensor",
+            "throttle_body__isc"
+          ]
+        },
+        {
+          "id": "fuel_delivery",
+          "title": "Топливная рампа и форсунки",
+          "sourceAssembly": "fuel_delivery",
+          "groupIds": [
+            "fuel_delivery__delivery",
+            "fuel_delivery__injectors",
+            "fuel_delivery__pressure"
+          ]
+        },
+        {
+          "id": "exhaust_manifold",
+          "title": "Выпускной коллектор и теплоэкран",
+          "sourceAssembly": "exhaust_manifold",
+          "groupIds": [
+            "exhaust_manifold__casting",
+            "exhaust_manifold__shield",
+            "exhaust_manifold__support"
+          ]
+        },
+        {
           "id": "water_pump",
           "title": "Водяной насос",
           "sourceAssembly": "water_pump",
@@ -24847,6 +27568,16 @@
             "alternator_70__electrical",
             "alternator_70__brushes",
             "alternator_70__fasteners"
+          ]
+        },
+        {
+          "id": "accessory_drive",
+          "title": "Привод генератора и помпы 4PK820",
+          "sourceAssembly": "accessory_drive",
+          "groupIds": [
+            "accessory_drive__belt",
+            "accessory_drive__adjuster",
+            "accessory_drive__mount"
           ]
         },
         {
@@ -24956,6 +27687,79 @@
         "engine_core/oil_pump/strainer-cup",
         "engine_core/oil_pump/strainer-screen",
         "engine_core/oil_pump/crank-sensor",
+        "intake_manifold/casting",
+        "intake_manifold/gasket",
+        "intake_manifold/intake_stud_1",
+        "intake_manifold/intake_nut_1",
+        "intake_manifold/intake_bolt_2",
+        "intake_manifold/intake_bolt_3",
+        "intake_manifold/intake_stud_4",
+        "intake_manifold/intake_nut_4",
+        "intake_manifold/intake_bolt_5",
+        "intake_manifold/intake_bolt_6",
+        "intake_manifold/intake_bolt_7",
+        "intake_manifold/intake_stud_8",
+        "intake_manifold/intake_nut_8",
+        "intake_manifold/manifold-stay",
+        "intake_manifold/surge-stay",
+        "intake_manifold/stay_bolt_1",
+        "intake_manifold/stay_bolt_2",
+        "intake_manifold/stay_bolt_3",
+        "intake_manifold/stay_bolt_4",
+        "throttle_body/housing",
+        "throttle_body/gasket",
+        "throttle_body/throttle_nut_1",
+        "throttle_body/throttle_bolt_2",
+        "throttle_body/throttle_bolt_3",
+        "throttle_body/throttle_nut_4",
+        "throttle_body/cam",
+        "throttle_body/spring",
+        "throttle_body/shaft-washer",
+        "throttle_body/shaft-nut",
+        "throttle_body/TPS",
+        "throttle_body/isc-housing",
+        "throttle_body/isc-cover",
+        "fuel_delivery/rail",
+        "fuel_delivery/spacer_1",
+        "fuel_delivery/rail_bolt_1",
+        "fuel_delivery/spacer_2",
+        "fuel_delivery/rail_bolt_2",
+        "fuel_delivery/injector_1",
+        "fuel_delivery/injector_oring_1",
+        "fuel_delivery/injector_insulator_1",
+        "fuel_delivery/injector_2",
+        "fuel_delivery/injector_oring_2",
+        "fuel_delivery/injector_insulator_2",
+        "fuel_delivery/injector_3",
+        "fuel_delivery/injector_oring_3",
+        "fuel_delivery/injector_insulator_3",
+        "fuel_delivery/injector_4",
+        "fuel_delivery/injector_oring_4",
+        "fuel_delivery/injector_insulator_4",
+        "fuel_delivery/regulator",
+        "fuel_delivery/damper",
+        "exhaust_manifold/casting",
+        "exhaust_manifold/gasket",
+        "exhaust_manifold/exhaust_stud_1",
+        "exhaust_manifold/exhaust_nut_1",
+        "exhaust_manifold/exhaust_stud_2",
+        "exhaust_manifold/exhaust_nut_2",
+        "exhaust_manifold/exhaust_stud_4",
+        "exhaust_manifold/exhaust_nut_4",
+        "exhaust_manifold/exhaust_stud_5",
+        "exhaust_manifold/exhaust_nut_5",
+        "exhaust_manifold/exhaust_stud_7",
+        "exhaust_manifold/exhaust_nut_7",
+        "exhaust_manifold/exhaust_stud_8",
+        "exhaust_manifold/exhaust_nut_8",
+        "exhaust_manifold/heat-shield",
+        "exhaust_manifold/shield_bolt_1",
+        "exhaust_manifold/shield_bolt_2",
+        "exhaust_manifold/shield_bolt_3",
+        "exhaust_manifold/shield_bolt_4",
+        "exhaust_manifold/exhaust-support",
+        "exhaust_manifold/exhaust_support_bolt_1",
+        "exhaust_manifold/exhaust_support_bolt_2",
         "water_pump/pump-coupling",
         "water_pump/pump-gasket",
         "water_pump/pump-front",
@@ -24982,6 +27786,15 @@
         "alternator_70/pulley",
         "alternator_70/pulley_nut",
         "alternator_70/stator",
+        "accessory_drive/belt",
+        "accessory_drive/adjusting-bar",
+        "accessory_drive/fixed-bolt",
+        "accessory_drive/adjustment-bolt",
+        "accessory_drive/alternator-bracket",
+        "accessory_drive/pivot-bolt",
+        "accessory_drive/pivot-spacer",
+        "accessory_drive/bracket-bolt-1",
+        "accessory_drive/bracket-bolt-2",
         "starter_08/drive_housing",
         "starter_08/yoke",
         "starter_08/rear_frame",
@@ -25249,7 +28062,12 @@
         "coolant_reservoir/cap",
         "coolant_reservoir/bracket",
         "coolant_reservoir/bracket_bolt"
-      ]
+      ],
+      "physicalAliases": {
+        "accessory_drive/crank-pulley": "engine_core/timing_drive/engine.shortblock.crank_pulley",
+        "accessory_drive/pump-pulley": "water_pump/pump-pulley",
+        "accessory_drive/alternator-pulley": "alternator_70/pulley"
+      }
     },
     {
       "id": "engine_core",
@@ -56628,339 +59446,6 @@
       ]
     },
     {
-      "id": "cooling_hose_set",
-      "title": "Шланги охлаждения и хомуты",
-      "subtitle": "Пять магистралей · десять хомутов",
-      "group": "cooling",
-      "description": "Раздельная учебная раскладка пяти шлангов и двух хомутов каждого по каталожной номенклатуре EXZ10. Это не штатная прокладка магистралей. Изгибы и посадки условные; точное расположение на машине будет уточняться по источникам. Шланг расширительного бачка находится в сборке самого бачка и здесь не повторяется.",
-      "sources": [
-        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
-        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705"
-      ],
-      "direction": [
-        0.65,
-        1.1,
-        1.45
-      ],
-      "groups": [
-        {
-          "id": "upper",
-          "title": "Верхний патрубок радиатора",
-          "instances": [
-            {
-              "id": "upper_hose",
-              "partId": "engine.cooling.radiator_hose_upper",
-              "position": [
-                0,
-                0,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                0
-              ],
-              "explode": [
-                0,
-                0,
-                0
-              ]
-            },
-            {
-              "id": "upper_clamp_1",
-              "partId": "engine.cooling.radiator_main_hose_clamp",
-              "position": [
-                0,
-                0,
-                0
-              ],
-              "rotation": [
-                1.5707963267948966,
-                0,
-                0
-              ],
-              "explode": [
-                -0.035,
-                0,
-                0.045
-              ]
-            },
-            {
-              "id": "upper_clamp_2",
-              "partId": "engine.cooling.radiator_main_hose_clamp",
-              "position": [
-                0.072,
-                0.104,
-                -0.078
-              ],
-              "rotation": [
-                0,
-                0,
-                0
-              ],
-              "explode": [
-                0.035,
-                0.035,
-                0
-              ]
-            }
-          ]
-        },
-        {
-          "id": "lower",
-          "title": "Нижний патрубок радиатора",
-          "instances": [
-            {
-              "id": "lower_hose",
-              "partId": "engine.cooling.radiator_hose_lower",
-              "position": [
-                0.16,
-                0,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                0
-              ],
-              "explode": [
-                0,
-                0,
-                0
-              ]
-            },
-            {
-              "id": "lower_clamp_1",
-              "partId": "engine.cooling.radiator_main_hose_clamp",
-              "position": [
-                0.16,
-                0,
-                0
-              ],
-              "rotation": [
-                1.5707963267948966,
-                0,
-                0
-              ],
-              "explode": [
-                -0.035,
-                0,
-                0.045
-              ]
-            },
-            {
-              "id": "lower_clamp_2",
-              "partId": "engine.cooling.radiator_main_hose_clamp",
-              "position": [
-                0.29300000000000004,
-                0.195,
-                -0.07
-              ],
-              "rotation": [
-                0,
-                0,
-                0
-              ],
-              "explode": [
-                0.035,
-                0.035,
-                0
-              ]
-            }
-          ]
-        },
-        {
-          "id": "inlet",
-          "title": "Входной шланг",
-          "instances": [
-            {
-              "id": "inlet_hose",
-              "partId": "engine.cooling.radiator_hose_inlet",
-              "position": [
-                0.33,
-                0,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                0
-              ],
-              "explode": [
-                0,
-                0,
-                0
-              ]
-            },
-            {
-              "id": "inlet_clamp_1",
-              "partId": "engine.cooling.radiator_inlet_hose_clamp",
-              "position": [
-                0.33,
-                0,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                -1.5707963267948966
-              ],
-              "explode": [
-                -0.035,
-                0,
-                0.045
-              ]
-            },
-            {
-              "id": "inlet_clamp_2",
-              "partId": "engine.cooling.radiator_inlet_hose_clamp",
-              "position": [
-                0.45,
-                0.08,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                -1.5707963267948966
-              ],
-              "explode": [
-                0.035,
-                0.035,
-                0
-              ]
-            }
-          ]
-        },
-        {
-          "id": "bypass_one",
-          "title": "Перепускной шланг №1",
-          "instances": [
-            {
-              "id": "bypass_one_hose",
-              "partId": "engine.cooling.bypass_hose",
-              "position": [
-                0.52,
-                0,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                0
-              ],
-              "explode": [
-                0,
-                0,
-                0
-              ]
-            },
-            {
-              "id": "bypass_one_clamp_1",
-              "partId": "engine.cooling.bypass_clamp",
-              "position": [
-                0.52,
-                0,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                0
-              ],
-              "explode": [
-                -0.035,
-                0,
-                0.045
-              ]
-            },
-            {
-              "id": "bypass_one_clamp_2",
-              "partId": "engine.cooling.bypass_clamp",
-              "position": [
-                0.579,
-                0.061,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                1.5707963267948966
-              ],
-              "explode": [
-                0.035,
-                0.035,
-                0
-              ]
-            }
-          ]
-        },
-        {
-          "id": "bypass_two",
-          "title": "Перепускной шланг №2",
-          "instances": [
-            {
-              "id": "bypass_two_hose",
-              "partId": "engine.cooling.radiator_hose_bypass_two",
-              "position": [
-                0.68,
-                0,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                0
-              ],
-              "explode": [
-                0,
-                0,
-                0
-              ]
-            },
-            {
-              "id": "bypass_two_clamp_1",
-              "partId": "engine.cooling.bypass_clamp",
-              "position": [
-                0.68,
-                0,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                0
-              ],
-              "explode": [
-                -0.035,
-                0,
-                0.045
-              ]
-            },
-            {
-              "id": "bypass_two_clamp_2",
-              "partId": "engine.cooling.bypass_clamp",
-              "position": [
-                0.788,
-                0.015,
-                0
-              ],
-              "rotation": [
-                0,
-                0,
-                1.5707963267948966
-              ],
-              "explode": [
-                0.035,
-                0.035,
-                0
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "intake_manifold",
       "title": "Впускной коллектор 5E-FE",
       "subtitle": "Четыре полых канала · ресивер · прокладка и крепёж",
@@ -58819,6 +61304,629 @@
                 -0.14,
                 0.0,
                 0.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accessory_drive",
+      "title": "Привод генератора и водяного насоса 5E-FE",
+      "subtitle": "4PK820 · четыре ручья · регулировка и крепление",
+      "group": "drive",
+      "description": "Учебная схема трёх шкивов и одного замкнутого четырёхручьевого ремня. Номинал 4PK820 и шаг 3,56 мм подтверждены каталогами аналогов; реальные диаметры и положение шкивов, механизм регулировки и размеры крепления визуальные. Второй ремень 4PK1100 для версии с кондиционером и ГУР представлен отдельно до моделирования компрессора и насоса. Нельзя использовать как заводской чертёж, инструкцию по натяжению или подтверждение совместимости.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/v-belt-05-1997-9705",
+        "https://masuma.parts/product/drive-v-ribbed-belt-masuma-4pk-820-30303/",
+        "https://masuma.parts/find-car-parts/toyota-raum-exz10-1598/accessory-drive-belt-141/",
+        "https://www.continental-industry.com/getmedia/f9f4795f-11e7-4c54-a170-75634f11afd0/ptg1013-deenesfritru-applicationguide.pdf#page=582",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/mounting-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/fuel-injection-system-05-1997-9705"
+      ],
+      "direction": [
+        1.75,
+        0.65,
+        1.2
+      ],
+      "groups": [
+        {
+          "id": "belt",
+          "title": "Один замкнутый поликлиновой ремень и три шкива",
+          "instances": [
+            {
+              "id": "belt",
+              "partId": "engine.drive.alternator_belt",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.21,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "crank-pulley",
+              "partId": "engine.shortblock.crank_pulley",
+              "position": [
+                0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "pump-pulley",
+              "partId": "engine.cooling.pump_pulley",
+              "position": [
+                0,
+                0.17646899,
+                0.06166927
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.06,
+                -0.03
+              ]
+            },
+            {
+              "id": "alternator-pulley",
+              "partId": "engine.charging.pulley",
+              "position": [
+                0,
+                0.12997985,
+                0.1717252
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.09,
+                0.01,
+                0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "adjuster",
+          "title": "Регулировочная планка и два болта",
+          "instances": [
+            {
+              "id": "adjusting-bar",
+              "partId": "engine.drive.adjusting_bar",
+              "position": [
+                -0.043,
+                0.237,
+                0.051
+              ],
+              "rotation": [
+                2.803964455,
+                1.570796327,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0.07,
+                0.01
+              ]
+            },
+            {
+              "id": "fixed-bolt",
+              "partId": "engine.drive.adjuster_bolt",
+              "position": [
+                -0.030999999999999996,
+                0.237,
+                0.051
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.12,
+                0.07,
+                0.01
+              ]
+            },
+            {
+              "id": "adjustment-bolt",
+              "partId": "engine.drive.adjuster_bolt",
+              "position": [
+                -0.028999999999999998,
+                0.12997985,
+                0.1087252
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.12,
+                0.02,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mount",
+          "title": "Нижний кронштейн, втулка и крепления",
+          "instances": [
+            {
+              "id": "alternator-bracket",
+              "partId": "engine.drive.alternator_bracket",
+              "position": [
+                -0.043,
+                0.12997985,
+                0.2347252
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                -0.025,
+                0.095
+              ]
+            },
+            {
+              "id": "pivot-bolt",
+              "partId": "engine.drive.pivot_bolt",
+              "position": [
+                -0.008999999999999994,
+                0.12997985,
+                0.2347252
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.16,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "pivot-spacer",
+              "partId": "engine.drive.pivot_spacer",
+              "position": [
+                -0.043,
+                0.12997985,
+                0.2347252
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.07,
+                0.055,
+                0.1
+              ]
+            },
+            {
+              "id": "bracket-bolt-1",
+              "partId": "engine.drive.bracket_bolt",
+              "position": [
+                -0.064,
+                0.12997985,
+                0.1247252
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.03,
+                0.1
+              ]
+            },
+            {
+              "id": "bracket-bolt-2",
+              "partId": "engine.drive.bracket_bolt",
+              "position": [
+                -0.021999999999999995,
+                0.12997985,
+                0.1247252
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.03,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "beltDatum": {
+        "nominalEffectiveLengthMm": 820,
+        "pulleyCenters": [
+          [
+            0,
+            0.0,
+            0.0
+          ],
+          [
+            0,
+            0.17646899,
+            0.06166927
+          ],
+          [
+            0,
+            0.12997985,
+            0.1717252
+          ]
+        ],
+        "visualPlaneX": 0.263
+      }
+    },
+    {
+      "id": "cooling_hose_set",
+      "title": "Шланги охлаждения и хомуты",
+      "subtitle": "Пять магистралей · десять хомутов",
+      "group": "cooling",
+      "description": "Раздельная учебная раскладка пяти шлангов и двух хомутов каждого по каталожной номенклатуре EXZ10. Это не штатная прокладка магистралей. Изгибы и посадки условные; точное расположение на машине будет уточняться по источникам. Шланг расширительного бачка находится в сборке самого бачка и здесь не повторяется.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705"
+      ],
+      "direction": [
+        0.65,
+        1.1,
+        1.45
+      ],
+      "groups": [
+        {
+          "id": "upper",
+          "title": "Верхний патрубок радиатора",
+          "instances": [
+            {
+              "id": "upper_hose",
+              "partId": "engine.cooling.radiator_hose_upper",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "upper_clamp_1",
+              "partId": "engine.cooling.radiator_main_hose_clamp",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0,
+                0.045
+              ]
+            },
+            {
+              "id": "upper_clamp_2",
+              "partId": "engine.cooling.radiator_main_hose_clamp",
+              "position": [
+                0.072,
+                0.104,
+                -0.078
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lower",
+          "title": "Нижний патрубок радиатора",
+          "instances": [
+            {
+              "id": "lower_hose",
+              "partId": "engine.cooling.radiator_hose_lower",
+              "position": [
+                0.16,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "lower_clamp_1",
+              "partId": "engine.cooling.radiator_main_hose_clamp",
+              "position": [
+                0.16,
+                0,
+                0
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0,
+                0.045
+              ]
+            },
+            {
+              "id": "lower_clamp_2",
+              "partId": "engine.cooling.radiator_main_hose_clamp",
+              "position": [
+                0.29300000000000004,
+                0.195,
+                -0.07
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "inlet",
+          "title": "Входной шланг",
+          "instances": [
+            {
+              "id": "inlet_hose",
+              "partId": "engine.cooling.radiator_hose_inlet",
+              "position": [
+                0.33,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "inlet_clamp_1",
+              "partId": "engine.cooling.radiator_inlet_hose_clamp",
+              "position": [
+                0.33,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                -0.035,
+                0,
+                0.045
+              ]
+            },
+            {
+              "id": "inlet_clamp_2",
+              "partId": "engine.cooling.radiator_inlet_hose_clamp",
+              "position": [
+                0.45,
+                0.08,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.035,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bypass_one",
+          "title": "Перепускной шланг №1",
+          "instances": [
+            {
+              "id": "bypass_one_hose",
+              "partId": "engine.cooling.bypass_hose",
+              "position": [
+                0.52,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "bypass_one_clamp_1",
+              "partId": "engine.cooling.bypass_clamp",
+              "position": [
+                0.52,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0,
+                0.045
+              ]
+            },
+            {
+              "id": "bypass_one_clamp_2",
+              "partId": "engine.cooling.bypass_clamp",
+              "position": [
+                0.579,
+                0.061,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0.035,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bypass_two",
+          "title": "Перепускной шланг №2",
+          "instances": [
+            {
+              "id": "bypass_two_hose",
+              "partId": "engine.cooling.radiator_hose_bypass_two",
+              "position": [
+                0.68,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "bypass_two_clamp_1",
+              "partId": "engine.cooling.bypass_clamp",
+              "position": [
+                0.68,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0,
+                0.045
+              ]
+            },
+            {
+              "id": "bypass_two_clamp_2",
+              "partId": "engine.cooling.bypass_clamp",
+              "position": [
+                0.788,
+                0.015,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0.035,
+                0.035,
+                0
               ]
             }
           ]

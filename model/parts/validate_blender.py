@@ -2,7 +2,7 @@ import bpy, math, json, os
 from mathutils import Vector
 from pathlib import Path
 P=Path(__file__).resolve().parent
-rotating_assets=[(Path(p['asset']).name,None) for p in json.loads((P/'parts.json').read_text())['parts'] if p['id'].startswith(('engine.starter.','engine.charging.','engine.shortblock.','engine.cylinderhead.','engine.timing.','engine.oilpump.','engine.cooling.','engine.air.manifold_','engine.exhaust.manifold_','engine.fuel.manifold_'))]
+rotating_assets=[(Path(p['asset']).name,None) for p in json.loads((P/'parts.json').read_text())['parts'] if p['id'].startswith(('engine.starter.','engine.charging.','engine.shortblock.','engine.cylinderhead.','engine.timing.','engine.oilpump.','engine.cooling.','engine.air.manifold_','engine.exhaust.manifold_','engine.fuel.manifold_','engine.drive.'))]
 checks=[('oil-filter-w68-3.glb',(66,66,75)),('drain-plug-m49.glb',(19,19,30.2)),('drain-washer.glb',(21,21,1.4)),('oil-filler-cap.glb',None),('oil-filler-gasket.glb',None),('oil-level-gauge.glb',None),('oil-level-guide.glb',None),('oil-pan.glb',None),('air-filter-a1165.glb',(180,167,51)),('air-cleaner-case.glb',None),('air-cleaner-cap.glb',None),('air-cleaner-clip.glb',None),('air-intake-hose.glb',None),('air-hose-clamp.glb',None),('air-inlet-snorkel.glb',None),('air-resonator.glb',None),('battery-b19r.glb',(187,127,227)),('battery-carrier.glb',None),('battery-hold-down.glb',None),('battery-clamp-rod-a.glb',None),('battery-clamp-rod-b.glb',None),('battery-clamp-nut.glb',None),('battery-terminal-positive.glb',None),('battery-terminal-negative.glb',None),('battery-positive-cover.glb',None),('wiper-frame-rh550.glb',None),('wiper-frame-lh450.glb',None),('wiper-rubber-rh550.glb',(550,None,None)),('wiper-rubber-lh450.glb',(450,None,None)),('wiper-rail-rh550.glb',None),('wiper-rail-lh450.glb',None),('wiper-arm-rh.glb',None),('wiper-arm-lh.glb',None),('wiper-hook-adapter.glb',None),('wiper-release-tab.glb',None),('wiper-arm-nut.glb',None),('wiper-arm-cap.glb',None),('wiper-protection-context.glb',None),('headlamp-h4.glb',(None,None,82)),('headlamp-dust-boot.glb',None),('headlamp-h4-connector.glb',None),('headlamp-bulb-holder.glb',None),('headlamp-retaining-spring.glb',None),('headlamp-housing-lh.glb',None),('headlamp-lens-lh.glb',None),('headlamp-reflectors-lh.glb',None),('washer-reservoir.glb',None),('washer-reservoir-cap.glb',None),('washer-pump-grommet.glb',None),('washer-front-pump.glb',None),('washer-hose-main.glb',None),('washer-tee.glb',None),('washer-hose-branch1-a.glb',None),('washer-inline-joint.glb',None),('washer-hose-branch1-b.glb',None),('washer-hose-branch2-a.glb',None),('washer-elbow.glb',None),('washer-hose-branch2-b.glb',None),('washer-nozzle.glb',None),('washer-repair-hose.glb',None),('washer-route-clip.glb',None),('washer-fluid-context.glb',None),('washer-brush-context.glb',None),('washer-spray-glass-context.glb',None),('washer-spray-context.glb',None),('oil-cylinder-head-cover.glb',None),('oil-cylinder-head-cover-gasket.glb',None),('oil-spark-tube-gasket.glb',None),('oil-cover-cap-nut.glb',None),('oil-cover-seal-washer.glb',None),('oil-filter-union.glb',None),('oil-pressure-switch.glb',None),('oil-filter-mount-context.glb',None),('oil-preparation-context.glb',None),('oil-drain-tray-context.glb',None),('oil-drain-stream-context.glb',None),('oil-funnel-context.glb',None),('oil-pour-context.glb',None),('oil-warning-context.glb',None),('oil-drain-seat-context.glb',None)]+[(f'ignition-{name}.glb',None) for name in ['spark-plug','coil-14','coil-23','lead-1','lead-2','lead-3','lead-4','tower-holder','cord-clamp-1','cord-clamp-3','coil-bracket','bolt','coil-mount-bolt','bracket-bolt','bracket-stud','bracket-nut','socket-context','seat-context']]+rotating_assets
 selected_prefixes=tuple(filter(None,os.environ.get('VALIDATE_ASSET_PREFIXES','').split(',')))
 for name,expected in checks:
@@ -370,4 +370,30 @@ for name,expected in checks:
  if name=='manifold-fuel-rail.glb':
   assert not ray('fuel.rail.hollow_delivery_pipe',(-.18,0,0),(1,0,0))[0],'fuel delivery pipe bore obstructed'
   assert len([o for o in bpy.context.scene.objects if o.name.startswith('fuel.rail.open_injector_cup')])==4
+
+ if name in ('accessory-alternator-belt.glb','accessory-ac-ps-belt.glb'):
+  assert abs(dims[0]-14.24)<.06,'4PK nominal width incorrect'
+  o=next(o for o in bpy.context.scene.objects if o.name=='accessory.'+name.replace('accessory-','').replace('.glb','')+'.continuous_four_rib_loop')
+  v=[o.matrix_world@p.co for p in o.data.vertices]
+  # Four distinct rib crowns on actual mesh, not a texture: each crown spans
+  # two X levels centered at ±1.78 and ±5.34 mm.
+  for centre in [-5.34,-1.78,1.78,5.34]:
+   assert any(abs(1000*x.x-(centre-.52))<.05 for x in v),'rib crown profile missing'
+ if name in ('shortblock-crank-pulley.glb','cooling-pump-pulley.glb','alternator-pulley.glb'):
+  prefix={'shortblock-crank-pulley.glb':'shortblock.crank_pulley.visual_poly_v_track','cooling-pump-pulley.glb':'cooling.pump.pulley.pressed_grooved_rim','alternator-pulley.glb':'alternator.pulley.visual_poly_v_grooves'}[name]
+  root={'shortblock-crank-pulley.glb':.053,'cooling-pump-pulley.glb':.052,'alternator-pulley.glb':.026}[name]
+  for centre in [-.00534,-.00178,.00178,.00534]:
+   if name.startswith('alternator'):hit,pt=ray(prefix,(.075,0,centre),(-1,0,0));rad=pt.x if hit else 0
+   else:hit,pt=ray(prefix,(centre,.075,0),(0,-1,0));rad=pt.y if hit else 0
+   assert hit and abs(rad-root)<.00025,(name,centre,rad)
+ if name=='accessory-adjusting-bar.glb':
+  assert not ray('accessory.adjuster.stamped_curved_bar',(0,-.024,0),(0,1,0))[0],'pivot eye blocked'
+  for x,z in [(.014,.085),(.0195,.115),(.025,.145)]:
+   assert not ray('accessory.adjuster.stamped_curved_bar',(x,-.024,z),(0,1,0))[0],'adjuster slot blocked'
+ if name=='accessory-alternator-bracket.glb':
+  for x in [-.021,.021]:
+   assert not ray('accessory.bracket.cast_mounting_flange',(x,.135,0),(0,-1,0))[0],'bracket flange bore blocked'
+  for o in bpy.context.scene.objects:
+   if o.name.startswith('accessory.bracket.pivot_machined_eye'):
+    assert not ray(o.name,(-.055,0,0),(1,0,0))[0],'pivot bracket eye blocked'
 print('ALL_IMPORTED_AND_BOUNDS_CHECKED',flush=True)

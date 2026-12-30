@@ -174,10 +174,10 @@ cap=[cover,disc,block('alternator.rear_cover.raised_central_end_shield',(0,-6,-2
 group('alternator_rear_end_cover_27039_55080',cap,'alternator-rear-cover.glb')
 
 # Poly-V pulley approximation from the exact exterior photo; open axial bore.
-profile=[(8,-11),(25,-11),(29,-10),(29,-8)]
+profile=[(8,-11),(25,-11),(29,-10),(29,-7.12)]
 for i in range(4):
- z=-8+i*4
- profile.extend([(29,z+.15),(26.3,z+1.35),(26.3,z+2.65),(29,z+3.85)])
+ z=-7.12+i*3.56
+ profile.extend([(29,z+.35),(26,z+1.05),(26,z+2.51),(29,z+3.21),(29,z+3.56)])
 profile.extend([(29,10),(27.6,11),(8,11)])
 pulley=[lathe('alternator.pulley.visual_poly_v_grooves',profile,steel,n=128),
 lathe('alternator.pulley.machined_bore',[(8,-11),(12,-11),(12,11),(8,11)],mach,n=96)]

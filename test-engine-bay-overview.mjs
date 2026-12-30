@@ -6,7 +6,7 @@ import {
   assemblyHref,
 } from "./vehicle-registry.js";
 const a = getAssembly(vid, "engine_bay");
-assert.equal(a.initialVisible.length, 349);
+assert.equal(a.initialVisible.length, 431);
 assert(
   !a.initialVisible.some(
     (id) => id.startsWith("coolant_reservoir/") && id.includes("hose"),
@@ -34,7 +34,7 @@ try {
       );
     }, n);
   await p.goto(route);
-  await settle(349);
+  await settle(431);
   assert.equal(
     await p
       .locator('[data-instance-check="coolant_reservoir/reserve_hose"]')
@@ -51,7 +51,7 @@ try {
       .isChecked(),
   );
   await p.locator("#assembly-overview").click();
-  await settle(349);
+  await settle(431);
   await p.setViewportSize({ width: 390, height: 844 });
   assert(
     await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
@@ -60,10 +60,10 @@ try {
   await p.waitForFunction(() => navigator.serviceWorker.controller !== null);
   await p.context().setOffline(true);
   await p.goto(route);
-  await settle(349);
+  await settle(431);
   await p.context().setOffline(false);
   console.log(
-    "Corrected 349-instance overview, 7-part reservoir section, restored overview, mobile layout and offline reload OK",
+    "Corrected 431-instance overview, 7-part reservoir section, restored overview, mobile layout and offline reload OK",
   );
 } finally {
   await browser.close();

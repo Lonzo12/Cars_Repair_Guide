@@ -268,11 +268,11 @@ group('crankshaft_key_90280_05005',[key],'shortblock-crank-key.glb')
 # Damper pulley: stepped hub, rubber interface, actual external belt grooves.
 pulley=[lathe('shortblock.crank_pulley.machined_hub',[(14.2,-15),(31,-15),(33,-12),(33,12),(30,15),(14.2,15)],steel,n=112,axis='X'),
 lathe('shortblock.crank_pulley.rubber_damper_ring',[(30,-11),(37,-11),(37,11),(30,11)],seal,n=112,axis='X')]
-profile=[(36,-14),(52,-14),(56,-12),(56,-10)]
-for i in range(5):
- x=-10+i*4
- profile.extend([(56,x+.15),(53,x+1.3),(53,x+2.7),(56,x+3.85)])
-profile.extend([(56,12),(52,14),(36,14)])
+profile=[(36,-14),(52,-14),(56,-11),(56,-7.12)]
+for i in range(4):
+ x=-7.12+i*3.56
+ profile.extend([(56,x+.35),(53,x+1.05),(53,x+2.51),(56,x+3.21),(56,x+3.56)])
+profile.extend([(56,11),(52,14),(36,14)])
 pulley.append(lathe('shortblock.crank_pulley.visual_poly_v_track',profile,steel,n=128,axis='X'))
 for i in range(4):
  a=2*pi*i/4;y,z=29*cos(a),29*sin(a)

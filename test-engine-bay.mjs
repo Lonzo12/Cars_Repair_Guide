@@ -11,15 +11,16 @@ import {
 const a = getAssembly(vid, "engine_bay"),
   all = assemblyInstances(a),
   unique = new Set(all.map((i) => i.partId));
-assert.equal(validateAssembly(vid, a), 936);
-assert.equal(unique.size, 272);
-assert.equal(a.initialVisible.length, 349);
-assert.equal(a.sections.length, 8);
+assert.equal(validateAssembly(vid, a), 1035);
+assert.equal(unique.size, 321);
+assert.equal(a.initialVisible.length, 431);
+assert.equal(a.sections.length, 13);
 const raw = a.sections.reduce(
   (n, s) => n + assemblyInstances(getAssembly(vid, s.sourceAssembly)).length,
   0,
 );
-assert.equal(raw, all.length);
+assert.equal(raw-3, all.length);
+assert.equal(Object.keys(a.physicalAliases).length,3);
 assert.equal(
   a.initialVisible.filter((x) => x.startsWith("cooling_hose_set/")).length,
   0,
@@ -70,12 +71,12 @@ try {
   };
   try {
     await p.goto(route);
-    console.log("bay initial", await settle(349));
+    console.log("bay initial", await settle(431));
     await shot("overview-desktop");
     await p.locator("#assembly-disassemble").click();
     await shot("sections-exploded");
     await p.locator("#assembly-overview").click();
-    await settle(349);
+    await settle(431);
     await p.locator('[data-isolate-section="water_pump"]').click();
     await settle(49);
     await p.locator('[data-explode-mode="parts"]').click();
@@ -86,7 +87,7 @@ try {
     await p.locator("#assembly-assemble").click();
     await shot("hoses-layout");
     await p.locator("#assembly-overview").click();
-    await settle(349);
+    await settle(431);
     await p.setViewportSize({ width: 390, height: 844 });
     assert(
       await p.evaluate(
@@ -97,15 +98,23 @@ try {
     await p.locator('[data-isolate-section="alternator_70"]').click();
     await settle(52);
     await shot("alternator-mobile");
+    await p.setViewportSize({ width: 1360, height: 1000 });
+    for (const [section, count] of [["intake_manifold",19],["exhaust_manifold",22],["throttle_body",29],["fuel_delivery",20],["accessory_drive",9]]) {
+      await p.locator('[data-isolate-section="' + section + '"]').click();
+      await settle(count);
+      await p.locator("#assembly-assemble").click();
+      await shot(section);
+      console.log("bay section", section, count);
+    }
     await p.locator("#assembly-show-all").click();
-    console.log("bay all", await settle(936));
+    console.log("bay all", await settle(1035));
     await p.locator("#assembly-overview").click();
-    await settle(349);
+    await settle(431);
     await p.evaluate(() => navigator.serviceWorker.ready);
     await p.waitForFunction(() => navigator.serviceWorker.controller !== null);
     await p.context().setOffline(true);
     await p.goto(route);
-    await settle(349);
+    await settle(431);
     await p.context().setOffline(false);
     await p.goto(root + "/#engine");
     await p.waitForSelector(".motor-bay-link");
@@ -114,10 +123,10 @@ try {
       assemblyHref(vid, a.id),
     );
     await p.locator(".motor-bay-link").click();
-    await settle(349);
+    await settle(431);
     assert.deepEqual(errors, []);
     console.log(
-      "936 physical instances, overview, sections, parts, mobile, full selection, offline and old link verified",
+      "1035 physical instances, overview, sections, parts, mobile, full selection, offline and old link verified",
     );
   } catch (e) {
     console.log(
