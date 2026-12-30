@@ -2523,6 +2523,596 @@
       ],
       "geometryCertainty": "Оригинальная учебная реконструкция по 190359-B. Форма, размеры, количество пазов, витков, шариков и крепления оценочные; не спецификация ремонта, электрическая схема, взаимозаменяемые детали или заводской чертёж.",
       "quantityOnReferenceDiagram": 1
+    },
+    {
+      "id": "engine.shortblock.cylinder_block",
+      "nameRu": "Блок цилиндров",
+      "nameEn": "Cylinder block",
+      "asset": "public/parts/raum-5efe/shortblock-cylinder-block.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "11401-19599",
+      "dimensionsMm": {
+        "nominalCylinderBore": 74
+      },
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.main_cap",
+      "nameRu": "Крышка коренного подшипника",
+      "nameEn": "Main bearing cap",
+      "asset": "public/parts/raum-5efe/shortblock-main-cap.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога; физическая часть узла, отдельный артикул не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.main_bearing_upper",
+      "nameRu": "Верхний коренной вкладыш",
+      "nameEn": "Upper main bearing shell",
+      "asset": "public/parts/raum-5efe/shortblock-main-bearing-upper.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога; условная размерная группа 01, не подбор детали",
+      "oemReference": "11701-11012-01",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.main_bearing_lower",
+      "nameRu": "Нижний коренной вкладыш",
+      "nameEn": "Lower main bearing shell",
+      "asset": "public/parts/raum-5efe/shortblock-main-bearing-lower.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога; условная размерная группа 01, не подбор детали",
+      "oemReference": "11701-11012-01",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.crankshaft",
+      "nameRu": "Коленчатый вал",
+      "nameEn": "Crankshaft",
+      "asset": "public/parts/raum-5efe/shortblock-crankshaft.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "13401-11040",
+      "dimensionsMm": {
+        "nominalMainJournalDiameter": 50,
+        "nominalRodJournalDiameter": 43,
+        "nominalStroke": 87
+      },
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.thrust_washer",
+      "nameRu": "Упорное полукольцо коленвала",
+      "nameEn": "Crankshaft thrust half washer",
+      "asset": "public/parts/raum-5efe/shortblock-thrust-washer.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "11011-11010",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.connecting_rod",
+      "nameRu": "Шатун",
+      "nameEn": "Connecting rod body",
+      "asset": "public/parts/raum-5efe/shortblock-connecting-rod.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "13201-19088",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.rod_cap",
+      "nameRu": "Крышка шатуна",
+      "nameEn": "Connecting rod cap",
+      "asset": "public/parts/raum-5efe/shortblock-rod-cap.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога; физическая часть узла, отдельный артикул не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.rod_bearing_upper",
+      "nameRu": "Верхний шатунный вкладыш",
+      "nameEn": "Upper rod bearing shell",
+      "asset": "public/parts/raum-5efe/shortblock-rod-bearing-upper.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога; условная размерная группа 01, не подбор детали",
+      "oemReference": "13041-11010-01",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.rod_bearing_lower",
+      "nameRu": "Нижний шатунный вкладыш",
+      "nameEn": "Lower rod bearing shell",
+      "asset": "public/parts/raum-5efe/shortblock-rod-bearing-lower.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога; условная размерная группа 01, не подбор детали",
+      "oemReference": "13041-11010-01",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.piston",
+      "nameRu": "Поршень",
+      "nameEn": "Piston body",
+      "asset": "public/parts/raum-5efe/shortblock-piston.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога; условная размерная группа 01, не подбор детали",
+      "oemReference": "13101-11121-01",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.piston_pin",
+      "nameRu": "Поршневой палец",
+      "nameEn": "Wrist pin",
+      "asset": "public/parts/raum-5efe/shortblock-piston-pin.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога; физическая часть узла, отдельный артикул не подтверждён",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.piston_ring_top",
+      "nameRu": "Первое компрессионное кольцо",
+      "nameEn": "Top compression ring",
+      "asset": "public/parts/raum-5efe/shortblock-piston-ring-top.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога; отдельная физическая часть комплекта колец, артикул комплекта",
+      "oemReference": "13011-11140",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.piston_ring_second",
+      "nameRu": "Второе компрессионное кольцо",
+      "nameEn": "Second compression ring",
+      "asset": "public/parts/raum-5efe/shortblock-piston-ring-second.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога; отдельная физическая часть комплекта колец, артикул комплекта",
+      "oemReference": "13011-11140",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.oil_ring_rail",
+      "nameRu": "Диск маслосъёмного кольца",
+      "nameEn": "Oil control ring rail",
+      "asset": "public/parts/raum-5efe/shortblock-oil-ring-rail.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога; отдельная физическая часть комплекта колец, артикул комплекта",
+      "oemReference": "13011-11140",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.oil_ring_expander",
+      "nameRu": "Расширитель маслосъёмного кольца",
+      "nameEn": "Oil ring expander",
+      "asset": "public/parts/raum-5efe/shortblock-oil-ring-expander.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога; отдельная физическая часть комплекта колец, артикул комплекта",
+      "oemReference": "13011-11140",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.crank_timing_pulley",
+      "nameRu": "Зубчатый шкив коленвала",
+      "nameEn": "Crank timing pulley",
+      "asset": "public/parts/raum-5efe/shortblock-crank-timing-pulley.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "13521-11030",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.crank_timing_guide",
+      "nameRu": "Направляющая ремня ГРМ",
+      "nameEn": "Timing belt guide",
+      "asset": "public/parts/raum-5efe/shortblock-crank-timing-guide.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "13566-11020",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.crank_key",
+      "nameRu": "Шпонка коленвала",
+      "nameEn": "Crankshaft key",
+      "asset": "public/parts/raum-5efe/shortblock-crank-key.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "90280-05005",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification.",
+      "minimumTriangles": 150
+    },
+    {
+      "id": "engine.shortblock.crank_pulley",
+      "nameRu": "Шкив коленвала",
+      "nameEn": "Crankshaft pulley",
+      "asset": "public/parts/raum-5efe/shortblock-crank-pulley.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "13470-11030",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.crank_pulley_secondary",
+      "nameRu": "Дополнительный шкив коленвала",
+      "nameEn": "Secondary crank pulley",
+      "asset": "public/parts/raum-5efe/shortblock-crank-pulley-secondary.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "44319-10011",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.front_crank_seal",
+      "nameRu": "Передний сальник коленвала",
+      "nameEn": "Front crankshaft oil seal",
+      "asset": "public/parts/raum-5efe/shortblock-front-crank-seal.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "90311-35040",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/engine-oil-pump-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.rear_crank_seal",
+      "nameRu": "Задний сальник коленвала",
+      "nameEn": "Rear crankshaft oil seal",
+      "asset": "public/parts/raum-5efe/shortblock-rear-crank-seal.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "90311-80012",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/timing-gear-cover-rear-end-plate-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.rear_seal_retainer",
+      "nameRu": "Держатель заднего сальника",
+      "nameEn": "Rear oil seal retainer",
+      "asset": "public/parts/raum-5efe/shortblock-rear-seal-retainer.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "11381-10021",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/timing-gear-cover-rear-end-plate-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.core_plug_1",
+      "nameRu": "Заглушка блока №1",
+      "nameEn": "Cylinder block core plug No.1",
+      "asset": "public/parts/raum-5efe/shortblock-core-plug-1.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "96411-62500",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.core_plug_2",
+      "nameRu": "Заглушка блока №2",
+      "nameEn": "Cylinder block core plug No.2",
+      "asset": "public/parts/raum-5efe/shortblock-core-plug-2.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "96411-63000",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.core_plug_3",
+      "nameRu": "Заглушка блока №3",
+      "nameEn": "Cylinder block core plug No.3",
+      "asset": "public/parts/raum-5efe/shortblock-core-plug-3.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "96411-63500",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.dowel_small",
+      "nameRu": "Малый установочный штифт",
+      "nameEn": "Small locating dowel",
+      "asset": "public/parts/raum-5efe/shortblock-dowel-small.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "90250-06068",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.dowel_large",
+      "nameRu": "Большой установочный штифт",
+      "nameEn": "Large locating dowel",
+      "asset": "public/parts/raum-5efe/shortblock-dowel-large.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "90250-10017",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.dowel_ring_large",
+      "nameRu": "Большая установочная втулка",
+      "nameEn": "Large ring dowel",
+      "asset": "public/parts/raum-5efe/shortblock-dowel-ring-large.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "90253-15003",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.dowel_ring_small",
+      "nameRu": "Малая установочная втулка",
+      "nameEn": "Small ring dowel",
+      "asset": "public/parts/raum-5efe/shortblock-dowel-ring-small.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "90253-12001",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.water_drain_cock",
+      "nameRu": "Кран слива ОЖ блока",
+      "nameEn": "Cylinder block water drain cock",
+      "asset": "public/parts/raum-5efe/shortblock-water-drain-cock.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "90345-52001",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.dipstick_guide_oring",
+      "nameRu": "Уплотнение трубки щупа",
+      "nameEn": "Dipstick guide O-ring",
+      "asset": "public/parts/raum-5efe/shortblock-dipstick-guide-oring.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "96721-19010",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.main_cap_bolt",
+      "nameRu": "Болт крышки коренного подшипника",
+      "nameEn": "Main bearing cap bolt",
+      "asset": "public/parts/raum-5efe/shortblock-main-cap-bolt.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "90105-10007",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.rod_bolt",
+      "nameRu": "Болт шатуна",
+      "nameEn": "Connecting rod bolt",
+      "asset": "public/parts/raum-5efe/shortblock-rod-bolt.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "13265-10022",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.rod_nut",
+      "nameRu": "Гайка шатуна",
+      "nameEn": "Connecting rod nut",
+      "asset": "public/parts/raum-5efe/shortblock-rod-nut.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "90179-08014",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.crank_pulley_bolt",
+      "nameRu": "Центральный болт шкива",
+      "nameEn": "Crankshaft pulley bolt",
+      "asset": "public/parts/raum-5efe/shortblock-crank-pulley-bolt.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "90105-12051",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.secondary_pulley_bolt",
+      "nameRu": "Болт дополнительного шкива",
+      "nameEn": "Secondary pulley bolt",
+      "asset": "public/parts/raum-5efe/shortblock-secondary-pulley-bolt.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "91611-60820",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/crankshaft-piston-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.oil_pan_bolt",
+      "nameRu": "Болт масляного поддона",
+      "nameEn": "Oil pan bolt",
+      "asset": "public/parts/raum-5efe/shortblock-oil-pan-bolt.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "90119-06719",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.oil_pan_stud",
+      "nameRu": "Шпилька масляного поддона",
+      "nameEn": "Oil pan stud",
+      "asset": "public/parts/raum-5efe/shortblock-oil-pan-stud.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "90116-06151",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
+    },
+    {
+      "id": "engine.shortblock.oil_pan_nut",
+      "nameRu": "Гайка масляного поддона",
+      "nameEn": "Oil pan nut",
+      "asset": "public/parts/raum-5efe/shortblock-oil-pan-nut.glb",
+      "variant": "EXZ10 5E-FE; визуальная интерпретация каталога",
+      "oemReference": "90179-06106",
+      "dimensionsMm": null,
+      "origin": "local component datum; assembled placement in assemblies.json; glTF metres",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cylinder-block-05-1997-9705"
+      ],
+      "geometryCertainty": "Nominal dimensions only where documented; all other shape, scale, machining, hole locations and placement illustrative. Not factory CAD or a dimensional/repair specification."
     }
   ],
   "integration": {
