@@ -328,7 +328,7 @@ async function repair(g) {
 async function motorPage() {
   main.innerHTML = `<section id="motor">
     <a href="#" class="motor-back">${icon(ArrowLeft)} К автомобилю</a>
-    <div class="motor-title"><strong>Toyota Raum · 2000</strong><h1>5E-FE</h1><span>1 496 см³ · DOHC · 16 клапанов</span><a class="motor-assembly-link" href="${assemblyHref(DEFAULT_VEHICLE_ID, "engine_core")}">${icon(Box)} Разобрать двигатель</a></div>
+    <div class="motor-title"><strong>Toyota Raum · 2000</strong><h1>5E-FE</h1><span>1 496 см³ · DOHC · 16 клапанов</span><a class="motor-assembly-link" href="${assemblyHref(DEFAULT_VEHICLE_ID, "engine_core")}">${icon(Box)} Разобрать двигатель</a><a class="motor-bay-link" href="${assemblyHref(DEFAULT_VEHICLE_ID, "engine_bay")}">${icon(Box)} Моторный отсек</a></div>
     <div class="motor-canvas"><span>Загрузка 5E-FE…</span></div>
     <div class="motor-zoom">${["Приблизить", "Отдалить", "Исходный вид"].map((n, i) => `<button aria-label="${n}">${icon([Plus, Minus, RotateCcw][i])}</button>`).join("")}</div>
     <div class="motor-views"></div>

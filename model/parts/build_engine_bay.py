@@ -1,0 +1,93 @@
+"""Compose the current EXZ10 engine bay visual layout from original physical assets.
+
+Positions are preliminary estimates in a shared chassis coordinate system.
+Hose inventory is deliberately kept as a separate layout until routing and
+mounts can be validated, rather than displaying impossible hose connections.
+"""
+import json,math
+from pathlib import Path
+P=Path(__file__).resolve().parent
+path=P/'assemblies.json';m=json.loads(path.read_text())
+by={a['id']:a for a in m['assemblies']}
+parts={p['id'] for p in json.loads((P/'parts.json').read_text())['parts']}
+pi=math.pi
+# A standalone physical inventory of five coolant hoses plus the actual
+# repeated clips listed in ToyotaEPC. Their engine bay routes are not claimed.
+def part(name):return 'engine.cooling.radiator_'+name.replace('-','_')
+def make(i,p,t,r=(0,0,0),e=(0,0,0)):
+ assert p in parts
+ return dict(id=i,partId=p,position=t,rotation=r,explode=e)
+hose_groups=[]
+# Separate layout locations in local metres; the second clip at each endpoint
+# follows the illustrative hose path, not the real chassis mounting.
+for id,title,pid,clip,a,end,rot0,rot1 in [
+ ('upper','Верхний патрубок радиатора',part('hose-upper'),part('main-hose-clamp'),[0,0,0],[.072,.104,-.078],(pi/2,0,0),(0,0,0)),
+ ('lower','Нижний патрубок радиатора',part('hose-lower'),part('main-hose-clamp'),[.16,0,0],[.133,.195,-.070],(pi/2,0,0),(0,0,0)),
+ ('inlet','Входной шланг',part('hose-inlet'),part('inlet-hose-clamp'),[.33,0,0],[.12,.080,0],(0,0,-pi/2),(0,0,-pi/2)),
+ ('bypass_one','Перепускной шланг №1','engine.cooling.bypass_hose','engine.cooling.bypass_clamp',[.52,0,0],[.059,.061,0],(0,0,0),(0,0,pi/2)),
+ ('bypass_two','Перепускной шланг №2',part('hose-bypass-two'),'engine.cooling.bypass_clamp',[.68,0,0],[.108,.015,0],(0,0,0),(0,0,pi/2)),
+]:
+ # Earlier clamp shape is X axis; new radiator clamp shapes are +Y axis.
+ el=[a[k]+end[k] for k in range(3)]
+ hose_groups.append(dict(id=id,title=title,instances=[
+  make(id+'_hose',pid,a,e=(0,0,0)),
+  make(id+'_clamp_1',clip,a,rot0,e=(-.035,0,.045)),
+  make(id+'_clamp_2',clip,el,rot1,e=(.035,.035,0))
+ ]))
+sources=['https://toyotaepc.com/toyota/raum/JP/radiator-water-outlet?model_dir=146110','https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-water-outlet-05-1997-9705']
+hoses=dict(id='cooling_hose_set',title='Шланги охлаждения и хомуты',subtitle='Пять магистралей · десять хомутов',group='cooling',description='Раздельная учебная раскладка пяти шлангов и двух хомутов каждого по каталожной номенклатуре EXZ10. Это не штатная прокладка магистралей. Изгибы и посадки условные; точное расположение на машине будет уточняться по источникам. Шланг расширительного бачка находится в сборке самого бачка и здесь не повторяется.',sources=sources,direction=[.65,1.1,1.45],groups=hose_groups)
+by[hoses['id']]=hoses
+# Coordinate basis shared by engine_core: X = crankshaft, Y = up, Z =
+# toward vehicle front (exhaust side). Water pump and alternator visual
+# datums start from original monolithic 5E-FE geometry, transformed to
+# the new positive-X timing face. Radiator, starter and reserve offsets
+# are rough visual placement, not chassis measurement.
+def mat_xyz(v):
+ x,y,z=v;c=math.cos;s=math.sin
+ a,b=c(x),s(x);d,e=c(y),s(y);f,g=c(z),s(z)
+ return [[d*f,-d*g,e],[a*g+b*e*f,a*f-b*e*g,-b*d],[b*g-a*e*f,b*f+a*e*g,a*d]]
+def mul(a,b):return [[sum(a[i][k]*b[k][j] for k in range(3)) for j in range(3)] for i in range(3)]
+def mv(a,v):return [sum(a[i][k]*v[k] for k in range(3)) for i in range(3)]
+def angles(a):
+ y=math.asin(max(-1,min(1,a[0][2])))
+ if abs(a[0][2])<.9999999:x=math.atan2(-a[1][2],a[2][2]);z=math.atan2(-a[0][1],a[0][0])
+ else:x=math.atan2(a[2][1],a[1][1]);z=0
+ return [round(v,9) for v in [x,y,z]]
+def R(v):return [round(x,8) for x in v]
+specs=[
+ ('engine_core','Двигатель — блок, ГБЦ, ГРМ, масляный насос',[0,0,0],[0,0,0],[0,-.06,-.27],.60,None),
+ ('water_pump','Водяной насос',[.217,.186,.065],[0,0,0],[.31,.02,.09],.70,{'pump-coupling','pump-front','pump-gasket','pump-pulley','pump-hub',*(f'pulley_nut_{n}' for n in range(1,4)),*(f'front_bolt_{n}' for n in range(1,6))}),
+ ('thermostat_inlet','Термостат и входная трубка',[-.218,.145,-.115],[0,pi,0],[-.32,.04,-.1],.68,{'thermostat-housing','thermostat-inlet','inlet-pipe','inlet-pipe-clamp','inlet-pipe-bolt','cover_bolt_1','cover_bolt_2'}),
+ ('alternator_70','Генератор 70 А',[.254,.137,.181],[0,0,-pi/2],[.30,.10,.22],.70,{'front_frame','rear_frame','rear_cover','pulley','pulley_nut','stator'}),
+ ('starter_08','Стартер — рядом с картером маховика',[-.235,.02,.145],[0,0,-pi/2],[-.35,-.04,.19],.70,{'drive_housing','yoke','rear_frame','rear_cover','solenoid','terminal_nut'}),
+ ('radiator_module','Радиатор, вентилятор и теплообменник АКПП',[0,.125,.390],[0,0,0],[0,0,.46],.64,None),
+ ('coolant_reservoir','Расширительный бачок',[.360,-.075,.280],[0,-pi/2,0],[.34,.03,.30],.60,None),
+ ('cooling_hose_set','Шланги и хомуты — отдельная раскладка, не монтаж',[-.34,.04,-.30],[0,0,0],[0,-.08,-.30],.72,set()),
+]
+groups=[];sections=[];initial=[];ids=set()
+for source,title,offset,rot,explode,scale,overview in specs:
+ a=by[source];r=mat_xyz(rot)
+ if overview is None:overview=set(a.get('initialVisible') or (i['id'] for g in a['groups'] for i in g['instances']))
+ # Some standalone catalog IDs are the full stable part ID rather than slug.
+ # Include physical instances by name explicitly, never by part count.
+ sec={'id':source,'title':title,'sourceAssembly':source,'groupIds':[]};sections.append(sec)
+ for orig in a['groups']:
+  g=dict(id=source+'__'+orig['id'],title=orig['title'],instances=[])
+  for i in orig['instances']:
+   id=source+'/'+i['id'];assert id not in ids and i['partId'] in parts;ids.add(id)
+   pos=mv(r,i['position']);e=mv(r,i['explode'])
+   j={**i,'id':id,'sourceAssembly':source,'sourceInstanceId':i['id'],'position':R([x+y for x,y in zip(pos,offset)]),'rotation':angles(mul(r,mat_xyz(i['rotation']))),'explode':R([x*scale+y for x,y in zip(e,explode)]),'sectionExplode':explode}
+   g['instances'].append(j)
+   # Source ID fallback for pump/thermostat uses same names from builder.
+   if i['id'] in overview:initial.append(id)
+  if g['instances']:groups.append(g);sec['groupIds'].append(g['id'])
+raw=sum(len(g['instances']) for source,*_ in specs for g in by[source]['groups'])
+assert raw==len(ids) and len(initial)==len(set(initial)) and set(initial)<=ids
+bay=dict(id='engine_bay',title='Моторный отсек Toyota Raum — компоновка систем',subtitle='Двигатель · стартер · генератор · охлаждение',group='engine_core',description='Предварительная единая учебная компоновка уже созданных физических узлов: ядро двигателя, водяной насос, термостат, стартер, генератор, радиатор и расширительный бачок. Узлы размещены ориентировочно по каталожным позициям и прежней наглядной модели 5E-FE; точные посадочные координаты не подтверждены. Картер коробки передач, привод навесных агрегатов, впуск, выпуск, кузов и фактическая трасса шлангов ещё предстоят; шланги и хомуты представлены отдельной раскладкой вне начального вида. Разборка и независимый выбор всех имеющихся физических компонентов доступны; совпадающие позиции двигателя уже сведены в его исходной сборке. Не заводской CAD, не полная машина и не регламент ремонта.',sources=list(dict.fromkeys(s for source,*_ in specs for s in by[source].get('sources',[]))),direction=[1.3,.9,-1.6],groups=groups,sections=sections,initialVisible=initial)
+m['assemblies']=[x for x in m['assemblies'] if x['id'] not in (bay['id'],hoses['id'])]
+m['assemblies'].append(hoses)
+m['assemblies'].insert(0,bay)
+path.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
+allinst=[i for g in groups for i in g['instances']]
+print('engine bay:',len(ids),'physical instances',len({i['partId'] for i in allinst}),'unique GLBs, overview',len(initial),'instances',len({i['partId'] for i in allinst if i['id'] in initial}),'unique')
+print('initial per system',[(s[0],sum(i.startswith(s[0]+'/') for i in initial)) for s in specs])
