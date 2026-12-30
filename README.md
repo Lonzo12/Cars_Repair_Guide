@@ -106,6 +106,28 @@ CHROMIUM_PATH=/usr/bin/chromium npm test
 
 Serve the contents of `dist/` at the root of an HTTPS site. Use the production build for installation and offline support.
 
+## Самостоятельный 3D-каталог / Standalone 3D part library
+
+Откройте вкладку **Детали** в приложении: 67 отдельных автомобильных моделей (13 учебных контекстов можно включить отдельно). Поиск работает по русскому и английскому названию, артикулу с дефисом или без него, стабильному ID и вариантам. Можно отфильтровать узел, открыть отдельную модель, вращать и приближать её, увидеть подтверждённую каталожную информацию, оговорки и связанные инструкции. Просмотр одной детали загружает только её GLB, без создания полной машины или двигателя. Например, `#part/toyota-raum-exz10-2000-5efe/engine.oil.head_cover` открывает клапанную крышку. Неподтверждённые размеры и артикулы не выдаются за заводские данные.
+
+В каталоге отдельная строка «Офлайн-набор автомобиля» показывает **фактическое наличие моделей в Cache Storage**, а не просто успешную установку PWA. Все модели, используемые в текущих инструкциях, входят в базовый версионированный precache. Новые каталоговые детали, ещё не привязанные к инструкциям, загружаются по выбору и хранятся с SHA-256-версией содержимого; при желании их можно скачать пакетом. Очистка дополнительных файлов не затрагивает исходные инструкции, другие машины или избранное. Не требуется серверная учётная запись.
+
+The **Parts** tab provides the standalone 3D library: 67 vehicle parts, plus 13 optional teaching contexts. Filter by subsystem and search Russian/English names, OEM references (including digits without hyphens), IDs or variants. Deep links open a single lightweight GLB viewer, including source links, dimensional caveats and related guides. The complete car and the standalone 5E-FE viewer remain separate. Rotate, zoom or reset the view.
+
+The offline panel checks actual browser cache availability. Guide-critical models remain in the versioned precache; catalogue-only additions are fetched on demand with their SHA-256 content versions or downloaded as a vehicle pack. Selective clearing only removes optional files for the chosen vehicle, never the guide precache. Additional vehicle manifests can be registered without automatically pre-caching every future model.
+
+![Catalogue on mobile](docs/parts-catalog-list-mobile.png)
+![Individual valve cover on mobile](docs/parts-catalog-detail-mobile.png)
+![Catalogue on desktop](docs/parts-catalog-list-desktop.png)
+![Individual filter on desktop](docs/parts-catalog-detail-desktop.png)
+
+```sh
+# With production preview on :4173:
+CHROMIUM_PATH=/usr/bin/chromium npm run test:catalog
+# Creates an isolated temporary build and removes it afterwards; no fixture in app:
+CHROMIUM_PATH=/usr/bin/chromium npm run test:pack
+```
+
 ## Поэтапные 3D-детали / Step-specific 3D parts
 
 **67 отдельных моделей автомобильных деталей + тринадцать учебных контекстов (80 GLB)** для шести инструкций. В масляной инструкции дополнительно появились 7 моделей: клапанная крышка, её прокладка, уплотнение свечной трубки, колпачковая гайка, уплотнительная шайба, сквозной штуцер фильтра и датчик давления. Восемь учебных контекстов поясняют упоры, местную посадку фильтра и сливной пробки, ёмкость, условный слив, воронку, условную заливку и лампу давления. Инструкция по маслу разделена на восемь наглядных этапов, со сборками и движениями там, где требуется действие. Не использовать геометрию как заводские размеры или моменты, а поток и символ давления как физические измерения. «Замена моторного масла» (15, включая прежние 8): фильтр, сливная пробка, шайба, крышка горловины, её уплотнение, щуп, локальный участок направляющей и полый стальной поддон. В крупном плане слива видны пробка, шайба и настоящее отверстие поддона; ползунок показывает извлечение. Каждую деталь можно осмотреть отдельно.

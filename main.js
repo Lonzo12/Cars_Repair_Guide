@@ -25,6 +25,8 @@ import {
 } from "lucide";
 import { guides } from "./guides";
 import { getStepScene, serviceParts } from "./service-scenes.js";
+import { parsePartsRoute } from "./vehicle-registry.js";
+import { renderPartsPage } from "./part-catalog.js";
 const $ = (q) => document.querySelector(q);
 const icon = (i) =>
   createElement(i, { width: 21, height: 21, "stroke-width": 1.85 }).outerHTML;
@@ -344,9 +346,14 @@ function render() {
     motorPage();
     return;
   }
+  const partRoute = parsePartsRoute(location.hash);
   const g = guides.find((x) => location.hash == "#" + x[0]);
   $("nav").innerHTML =
-    `<a href="#" class="${!fav() ? "current" : ""}">${icon(BookOpen)} Руководства</a><a href="#saved" class="${fav() ? "current" : ""}">${icon(Bookmark)} Избранное</a>`;
+    `<a href="#" class="${!fav() && !partRoute ? "current" : ""}">${icon(BookOpen)} Руководства</a><a href="#parts" class="${partRoute ? "current" : ""}">${icon(Box)} Детали</a><a href="#saved" class="${fav() ? "current" : ""}">${icon(Bookmark)} Избранное</a>`;
+  if (partRoute) {
+    dispose = renderPartsPage(main, partRoute);
+    return;
+  }
   if (g) {
     prevScroll = scrollY;
     repair(g);

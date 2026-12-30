@@ -8,7 +8,9 @@
     "preview": "vite preview",
     "test": "node model/test.mjs && node test.mjs",
     "model": "node model/build.mjs",
-    "test:parts": "node test-service-scenes.mjs"
+    "test:parts": "node test-service-scenes.mjs",
+    "test:catalog": "node test-part-catalog.mjs",
+    "test:pack": "node test-offline-pack.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^6.0.0",
