@@ -5,6 +5,7 @@ import {
   oilScenes,
   airScenes,
   batteryScenes,
+  wiperScenes,
   getStepScene,
 } from "./service-scenes.js";
 import { guides } from "./guides.js";
@@ -16,12 +17,33 @@ assert.equal(
   batteryScenes.length,
   guides.find((g) => g[0] === "battery")[6].length,
 );
-for (const spec of [...oilScenes, ...airScenes, ...batteryScenes])
+assert.equal(
+  wiperScenes.length,
+  guides.find((g) => g[0] === "wiper")[6].length,
+);
+for (const spec of [
+  ...oilScenes,
+  ...airScenes,
+  ...batteryScenes,
+  ...wiperScenes,
+])
   for (const id of spec.ids || []) {
     assert(serviceParts[id]);
     assert(existsSync("public/parts/raum-5efe/" + serviceParts[id].file));
   }
-assert.equal(getStepScene("wiper", 0), null);
+assert.equal(getStepScene("lamp", 0), null);
+const wRemove = wiperScenes[2].motion.items,
+  wInstall = wiperScenes[3].motion.items;
+assert.equal(
+  wRemove["body.wiper.frame_rh"].segments[0].rotation[2],
+  Math.PI / 2,
+);
+assert.equal(wRemove["body.wiper.tab"].segments[0].from, 0.28);
+assert.equal(wRemove["body.wiper.adapter"].segments[0].from, 0.45);
+assert.equal(
+  wInstall["body.wiper.frame_rh"].segments.at(-1).rotation[2],
+  -Math.PI / 2,
+);
 // Safe visual order and vertically clearing a post before moving aside.
 const remove = batteryScenes[2].motion.items,
   install = batteryScenes[4].motion.items;
@@ -62,8 +84,11 @@ try {
     if (m.type() === "error") console.log("console", m.text());
   });
   const batteryOnly = process.env.BATTERY_ONLY === "1";
-  await page.goto(`http://127.0.0.1:4173/#${batteryOnly ? "battery" : "oil"}`);
-  if (!batteryOnly) {
+  const wiperOnly = process.env.WIPER_ONLY === "1";
+  await page.goto(
+    `http://127.0.0.1:4173/#${wiperOnly ? "wiper" : batteryOnly ? "battery" : "oil"}`,
+  );
+  if (!batteryOnly && !wiperOnly) {
     await page.waitForSelector(".modes button:last-child");
     assert.equal(
       await page.locator("#step h2").textContent(),
@@ -337,109 +362,189 @@ try {
     await page.context().setOffline(true);
     await page.reload();
   }
-  await page.setViewportSize({ width: 390, height: 844 });
-  await page.evaluate(() => {
-    location.hash = "battery";
-  });
-  const ready = async (ids) => {
-    await page.waitForSelector(
-      `.scene[data-stage-state="ready"][data-stage-parts="${ids.join(",")}"]`,
-    );
-  };
-  const screenshot = async (name) => {
-    if (process.env.DOCS === "1")
-      await page
-        .locator(".viewer")
-        .screenshot({ path: `docs/parts-stage-${name}.png` });
-  };
-  const slide = async (v) => {
-    await page.locator("#stage-progress").fill(String(v));
-    await page.waitForSelector(`.scene[data-stage-motion="${v / 100}"]`);
-    return page.locator(".scene canvas").screenshot();
-  };
-  await ready(batteryScenes[0].ids);
-  await screenshot("battery");
-  await page.locator("#next").click();
-  await ready(batteryScenes[1].ids);
-  for (const key of [neg, pos, cover]) {
-    await page.locator(`[data-part="${key}"]`).click();
-    await ready([key]);
-  }
-  await page.locator("#next").click();
-  await ready(batteryScenes[2].ids);
-  await page.waitForSelector('.scene[data-stage-focus="_post"]');
-  const connected = await page.locator(".scene canvas").screenshot();
-  const liftNeg = await slide(18);
-  assert(!connected.equals(liftNeg));
-  const negativeOff = await slide(36);
-  assert(!liftNeg.equals(negativeOff));
-  await screenshot("battery-minus-off");
-  const capOff = await slide(61);
-  assert(!negativeOff.equals(capOff));
-  const terminalsOff = await slide(100);
-  assert(!capOff.equals(terminalsOff));
-  await screenshot("battery-disconnected");
-  await page.locator("#next").click();
-  await ready(batteryScenes[3].ids);
-  assert.equal(
-    await page.locator(".scene").getAttribute("data-stage-instances"),
-    "7",
-  );
-  const raised = await page.locator(".scene canvas").screenshot();
-  await screenshot("battery-mount-exploded");
-  const seated = await slide(40);
-  assert(!raised.equals(seated));
-  const secured = await slide(100);
-  assert(!seated.equals(secured));
-  await screenshot("battery-secured");
-  for (const key of [
-    "electric.battery.tray",
-    "electric.battery.hold_down",
-    "electric.battery.rod_a",
-    "electric.battery.rod_b",
-    "electric.battery.nut",
-  ]) {
-    await page.locator(`[data-part="${key}"]`).click();
-    await ready([key]);
+  if (!wiperOnly) {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.evaluate(() => {
+      location.hash = "battery";
+    });
+    const ready = async (ids) => {
+      await page.waitForSelector(
+        `.scene[data-stage-state="ready"][data-stage-parts="${ids.join(",")}"]`,
+      );
+    };
+    const screenshot = async (name) => {
+      if (process.env.DOCS === "1")
+        await page
+          .locator(".viewer")
+          .screenshot({ path: `docs/parts-stage-${name}.png` });
+    };
+    const slide = async (v) => {
+      await page.locator("#stage-progress").fill(String(v));
+      await page.waitForSelector(`.scene[data-stage-motion="${v / 100}"]`);
+      return page.locator(".scene canvas").screenshot();
+    };
+    await ready(batteryScenes[0].ids);
+    await screenshot("battery");
+    await page.locator("#next").click();
+    await ready(batteryScenes[1].ids);
+    for (const key of [neg, pos, cover]) {
+      await page.locator(`[data-part="${key}"]`).click();
+      await ready([key]);
+    }
+    await page.locator("#next").click();
+    await ready(batteryScenes[2].ids);
+    await page.waitForSelector('.scene[data-stage-focus="_post"]');
+    const connected = await page.locator(".scene canvas").screenshot();
+    const liftNeg = await slide(18);
+    assert(!connected.equals(liftNeg));
+    const negativeOff = await slide(36);
+    assert(!liftNeg.equals(negativeOff));
+    await screenshot("battery-minus-off");
+    const capOff = await slide(61);
+    assert(!negativeOff.equals(capOff));
+    const terminalsOff = await slide(100);
+    assert(!capOff.equals(terminalsOff));
+    await screenshot("battery-disconnected");
+    await page.locator("#next").click();
+    await ready(batteryScenes[3].ids);
     assert.equal(
       await page.locator(".scene").getAttribute("data-stage-instances"),
-      "1",
+      "7",
+    );
+    const raised = await page.locator(".scene canvas").screenshot();
+    await screenshot("battery-mount-exploded");
+    const seated = await slide(40);
+    assert(!raised.equals(seated));
+    const secured = await slide(100);
+    assert(!seated.equals(secured));
+    await screenshot("battery-secured");
+    for (const key of [
+      "electric.battery.tray",
+      "electric.battery.hold_down",
+      "electric.battery.rod_a",
+      "electric.battery.rod_b",
+      "electric.battery.nut",
+    ]) {
+      await page.locator(`[data-part="${key}"]`).click();
+      await ready([key]);
+      assert.equal(
+        await page.locator(".scene").getAttribute("data-stage-instances"),
+        "1",
+      );
+    }
+    await page.locator("#next").click();
+    await ready(batteryScenes[4].ids);
+    await page.waitForSelector('.scene[data-stage-focus="_post"]');
+    assert.equal(
+      await page.locator(".scene").getAttribute("data-stage-instances"),
+      "10",
+    );
+    const disconnected = await page.locator(".scene canvas").screenshot();
+    const positiveOn = await slide(36);
+    assert(!disconnected.equals(positiveOn));
+    await screenshot("battery-plus-on");
+    const insulated = await slide(63);
+    assert(!positiveOn.equals(insulated));
+    const allOn = await slide(100);
+    assert(!insulated.equals(allOn));
+    await screenshot("battery-connected");
+    await page.reload();
+    await ready(batteryScenes[4].ids);
+    for (const width of [320, 390, 768, 1280]) {
+      await page.setViewportSize({ width, height: 900 });
+      assert(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth <= innerWidth,
+        ),
+      );
+    }
+    await page.locator("#next").click();
+    assert.equal(
+      await page.locator("#step h2").textContent(),
+      "Работа завершена",
     );
   }
-  await page.locator("#next").click();
-  await ready(batteryScenes[4].ids);
-  await page.waitForSelector('.scene[data-stage-focus="_post"]');
-  assert.equal(
-    await page.locator(".scene").getAttribute("data-stage-instances"),
-    "10",
-  );
-  const disconnected = await page.locator(".scene canvas").screenshot();
-  const positiveOn = await slide(36);
-  assert(!disconnected.equals(positiveOn));
-  await screenshot("battery-plus-on");
-  const insulated = await slide(63);
-  assert(!positiveOn.equals(insulated));
-  const allOn = await slide(100);
-  assert(!insulated.equals(allOn));
-  await screenshot("battery-connected");
-  await page.reload();
-  await ready(batteryScenes[4].ids);
-  for (const width of [320, 390, 768, 1280]) {
-    await page.setViewportSize({ width, height: 900 });
-    assert(
-      await page.evaluate(
-        () => document.documentElement.scrollWidth <= innerWidth,
-      ),
+  if (!batteryOnly) {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.evaluate(() => {
+      location.hash = "wiper";
+    });
+    const ready = async (ids) => {
+      await page.waitForSelector(
+        `.scene[data-stage-state="ready"][data-stage-parts="${ids.join(",")}"]`,
+      );
+    };
+    const shot = async (name) => {
+      if (process.env.DOCS === "1")
+        await page
+          .locator(".viewer")
+          .screenshot({ path: `docs/parts-stage-${name}.png` });
+    };
+    const slide = async (v) => {
+      await page.locator("#stage-progress").fill(String(v));
+      await page.waitForSelector(`.scene[data-stage-motion="${v / 100}"]`);
+      return page.locator(".scene canvas").screenshot();
+    };
+    await ready(wiperScenes[0].ids);
+    assert.equal(
+      await page.locator(".scene").getAttribute("data-stage-instances"),
+      "18",
+    );
+    await shot("wiper-comparison");
+    for (const key of wiperScenes[0].ids) {
+      await page.locator(`[data-part="${key}"]`).click();
+      await ready([key]);
+      assert.equal(
+        await page.locator(".scene").getAttribute("data-stage-instances"),
+        "1",
+      );
+    }
+    await page.locator("#next").click();
+    await ready(wiperScenes[1].ids);
+    await shot("wiper-protection");
+    await page.locator('[data-part="context.wiper.protection"]').click();
+    await ready(["context.wiper.protection"]);
+    await page.locator("#next").click();
+    await ready(wiperScenes[2].ids);
+    await page.waitForSelector('.scene[data-stage-focus="j_hook"]');
+    const locked = await page.locator(".scene canvas").screenshot();
+    const pivoted = await slide(28);
+    assert(!locked.equals(pivoted));
+    await shot("wiper-pivot");
+    const pressed = await slide(45);
+    assert(!pivoted.equals(pressed));
+    await shot("wiper-tab");
+    const slid = await slide(76);
+    assert(!pressed.equals(slid));
+    const removed = await slide(100);
+    assert(!slid.equals(removed));
+    await shot("wiper-removed");
+    await page.locator("#next").click();
+    await ready(wiperScenes[3].ids);
+    await page.waitForSelector('.scene[data-stage-focus="j_hook"]');
+    const start = await page.locator(".scene canvas").screenshot();
+    const fixed = await slide(100);
+    assert(!start.equals(fixed));
+    await shot("wiper-locked");
+    await page.reload();
+    await ready(wiperScenes[3].ids);
+    for (const width of [320, 390, 768, 1280]) {
+      await page.setViewportSize({ width, height: 900 });
+      assert(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth <= innerWidth,
+        ),
+      );
+    }
+    await page.locator("#next").click();
+    assert.equal(
+      await page.locator("#step h2").textContent(),
+      "Работа завершена",
     );
   }
-  await page.locator("#next").click();
-  assert.equal(
-    await page.locator("#step h2").textContent(),
-    "Работа завершена",
-  );
   assert.deepEqual(errors, []);
   console.log(
-    `${batteryOnly ? "Battery" : "Oil, air and battery"} scenes, terminal order, phased actions, repeated hardware, individual GLBs, offline navigation and four viewports OK`,
+    `${wiperOnly ? "Wiper" : batteryOnly ? "Battery" : "Oil, air, battery and wiper"} scenes, phased actions, repeated hardware, individual GLBs, offline navigation and four viewports OK`,
   );
 } finally {
   await browser.close();

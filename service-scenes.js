@@ -69,6 +69,43 @@ export const serviceParts = {
     title: "Колпачок плюса",
     file: "battery-positive-cover.glb",
   },
+  "body.wiper.frame_rh": {
+    title: "Рама 550 мм",
+    file: "wiper-frame-rh550.glb",
+  },
+  "body.wiper.frame_lh": {
+    title: "Рама 450 мм",
+    file: "wiper-frame-lh450.glb",
+  },
+  "body.wiper.rubber_rh": {
+    title: "Резинка 550 мм",
+    file: "wiper-rubber-rh550.glb",
+  },
+  "body.wiper.rubber_lh": {
+    title: "Резинка 450 мм",
+    file: "wiper-rubber-lh450.glb",
+  },
+  "body.wiper.rail_rh": { title: "Рельс 550", file: "wiper-rail-rh550.glb" },
+  "body.wiper.rail_lh": { title: "Рельс 450", file: "wiper-rail-lh450.glb" },
+  "body.wiper.arm_rh": { title: "Правый поводок", file: "wiper-arm-rh.glb" },
+  "body.wiper.arm_lh": { title: "Левый поводок", file: "wiper-arm-lh.glb" },
+  "body.wiper.adapter": {
+    title: "Адаптер крючка",
+    file: "wiper-hook-adapter.glb",
+  },
+  "body.wiper.tab": {
+    title: "Язычок фиксатора",
+    file: "wiper-release-tab.glb",
+  },
+  "body.wiper.arm_nut": { title: "Гайка поводка", file: "wiper-arm-nut.glb" },
+  "body.wiper.arm_cap": {
+    title: "Колпачок поводка",
+    file: "wiper-arm-cap.glb",
+  },
+  "context.wiper.protection": {
+    title: "Полотенце и стекло",
+    file: "wiper-protection-context.glb",
+  },
   "engine.oil.level_guide": {
     title: "Направляющая щупа",
     file: "oil-level-guide.glb",
@@ -99,6 +136,19 @@ const nut = "electric.battery.nut";
 const posTerm = "electric.battery.positive";
 const negTerm = "electric.battery.negative";
 const posCover = "electric.battery.cover";
+const wFR = "body.wiper.frame_rh",
+  wFL = "body.wiper.frame_lh";
+const wRR = "body.wiper.rubber_rh",
+  wRL = "body.wiper.rubber_lh";
+const wRailR = "body.wiper.rail_rh",
+  wRailL = "body.wiper.rail_lh";
+const wArmR = "body.wiper.arm_rh",
+  wArmL = "body.wiper.arm_lh";
+const wAdapter = "body.wiper.adapter",
+  wTab = "body.wiper.tab";
+const wNut = "body.wiper.arm_nut",
+  wCap = "body.wiper.arm_cap",
+  wProtection = "context.wiper.protection";
 // All transform values use metres and radians. Local instructional arrangements,
 // not calibrated factory mounting locations, torque, displacement or oil level.
 export const oilScenes = [
@@ -421,10 +471,174 @@ export const batteryScenes = [
     },
   },
 ];
+// Conventional hook teaching assembly. Both blade lengths and the type of
+// attachment follow the manufacturer fitment table, not a measured arm scan.
+const pose = (x = 0, y = 0, z = 0, angle = 0) => ({
+  position: [x, y, z],
+  rotation: [0, 0, angle],
+});
+const railPoses = (x = 0, y = 0, z = 0, angle = 0) =>
+  [-0.0031, 0.0031].map((d) => pose(x, y, z + d, angle));
+const rightBlade = [wArmR, wFR, wRR, wRailR, wAdapter, wTab];
+const wiperComparisonIds = [
+  wArmR,
+  wArmL,
+  wFR,
+  wFL,
+  wRR,
+  wRL,
+  wRailR,
+  wRailL,
+  wAdapter,
+  wTab,
+  wNut,
+  wCap,
+];
+const wiperComparison = {
+  mode: 5,
+  ids: wiperComparisonIds,
+  direction: [0.25, 0.95, 1.8],
+  fitScale: 1.3,
+  transforms: {
+    [wArmR]: pose(0, 0, 0.075),
+    [wFR]: pose(0, 0, 0.075),
+    [wRR]: pose(0, 0, 0.075),
+    [wArmL]: pose(0, 0, -0.075),
+    [wFL]: pose(0, 0, -0.075),
+    [wRL]: pose(0, 0, -0.075),
+  },
+  instances: {
+    [wRailR]: railPoses(0, 0, 0.075),
+    [wRailL]: railPoses(0, 0, -0.075),
+    [wAdapter]: [pose(0, 0, 0.075), pose(0, 0, -0.075)],
+    [wTab]: [pose(0, 0, 0.075), pose(0, 0, -0.075)],
+    [wNut]: [pose(-0.365, 0.019, 0.059), pose(-0.31, 0.019, -0.063)],
+    [wCap]: [pose(-0.365, 0.019, 0.059), pose(-0.31, 0.019, -0.063)],
+  },
+};
+const raised = pose(0, 0.24, 0, 0.55);
+const wiperDetail = {
+  mode: 5,
+  ids: rightBlade,
+  direction: [1.3, -0.12, 1.75],
+  fitScale: 1.32,
+  instances: { [wRailR]: railPoses() },
+  localFocus: {
+    part: wArmR,
+    node: "j_hook",
+    padding: 0.012,
+    exclude: [wFR, wRR, wRailR],
+  },
+};
+// First rotate the blade around its pivot (while holding the arm), press
+// the illustrated release tab, slide toward the arm base and clear the hook.
+const bladeOut = {
+  segments: [
+    { rotation: [0, 0, Math.PI / 2], to: 0.28 },
+    { offset: [-0.036, 0, 0], from: 0.45, to: 0.76 },
+    { offset: [0, 0.032, 0.065], from: 0.76 },
+  ],
+};
+const adapterOut = {
+  segments: [
+    { offset: [-0.036, 0, 0], from: 0.45, to: 0.76 },
+    { offset: [0, 0.032, 0.065], from: 0.76 },
+  ],
+};
+const tabOut = {
+  segments: [
+    { offset: [0, 0.003, 0], from: 0.28, to: 0.45 },
+    ...adapterOut.segments,
+  ],
+};
+const bladeIn = {
+  segments: [
+    { offset: [0, -0.032, -0.065], to: 0.22 },
+    { offset: [0.036, 0, 0], from: 0.22, to: 0.57 },
+    { rotation: [0, 0, -Math.PI / 2], from: 0.72 },
+  ],
+};
+const adapterIn = {
+  segments: [
+    { offset: [0, -0.032, -0.065], to: 0.22 },
+    { offset: [0.036, 0, 0], from: 0.22, to: 0.57 },
+  ],
+};
+const tabIn = {
+  segments: [
+    ...adapterIn.segments,
+    { offset: [0, -0.003, 0], from: 0.57, to: 0.72 },
+  ],
+};
+export const wiperScenes = [
+  {
+    ...wiperComparison,
+    title: "Передние щётки и поводки",
+    info: "По таблице KIMBLADE для EXZ10/EXZ15 — правая водительская щётка 550 мм и левая пассажирская 450 мм, крепление крючком. Сверьте фактическую длину и замок. Рамки, резинки, пружинные рельсы, поводки и фиксаторы осматриваются отдельно; местная сборка и размеры замка условные.",
+  },
+  {
+    mode: 5,
+    ids: [...rightBlade, wProtection],
+    title: "Защита стекла и удержание поводка",
+    direction: [0.65, 0.9, 1.55],
+    fitScale: 1.35,
+    transforms: {
+      [wArmR]: raised,
+      [wFR]: raised,
+      [wRR]: raised,
+      [wAdapter]: raised,
+      [wTab]: raised,
+    },
+    instances: { [wRailR]: railPoses(0, 0.24, 0, 0.55) },
+    info: "Положите плотное полотенце на стекло и аккуратно удерживайте поднятый поводок рукой. Показан неподвижный учебный участок стекла; не отпускайте подпружиненный рычаг. Положение парковки и доступ к нему сверяйте с автомобилем.",
+  },
+  {
+    ...wiperDetail,
+    title: "Освобождение щётки из J-крючка",
+    info: "Удерживая поводок, поверните рамку поперёк крючка, нажмите язычок, сдвиньте адаптер к основанию поводка и снимите. Язычок выделен оранжевым, пример замка условный: для своего адаптера следуйте инструкции производителя. Выберите деталь для осмотра целиком.",
+    motion: {
+      title: "Снятие щётки",
+      labelStart: "Зафиксирована",
+      labelEnd: "Снята",
+      items: {
+        [wFR]: bladeOut,
+        [wRR]: bladeOut,
+        [wRailR]: bladeOut,
+        [wAdapter]: adapterOut,
+        [wTab]: tabOut,
+      },
+    },
+  },
+  {
+    ...wiperDetail,
+    title: "Установка и фиксация щётки",
+    transforms: {
+      [wFR]: pose(-0.036, 0.032, 0.065, Math.PI / 2),
+      [wRR]: pose(-0.036, 0.032, 0.065, Math.PI / 2),
+      [wAdapter]: pose(-0.036, 0.032, 0.065),
+      [wTab]: pose(-0.036, 0.035, 0.065),
+    },
+    instances: { [wRailR]: railPoses(-0.036, 0.032, 0.065, Math.PI / 2) },
+    info: "Заведите адаптер на крючок, сдвиньте до фиксации и верните рамку в рабочее положение. Удерживая рычаг, слегка потяните щётку обратно для проверки. Замки различаются: ориентируйтесь по упаковке фактической щётки. Повторите на другой стороне, плавно опустите рычаг и проверьте на мокром стекле.",
+    motion: {
+      title: "Установка щётки",
+      labelStart: "Снята",
+      labelEnd: "Зафиксирована",
+      items: {
+        [wFR]: bladeIn,
+        [wRR]: bladeIn,
+        [wRailR]: bladeIn,
+        [wAdapter]: adapterIn,
+        [wTab]: tabIn,
+      },
+    },
+  },
+];
 const scenesByGuide = {
   oil: oilScenes,
   filter: airScenes,
   battery: batteryScenes,
+  wiper: wiperScenes,
 };
 export function getStepScene(guideId, n) {
   return scenesByGuide[guideId]?.[n] || null;

@@ -108,13 +108,15 @@ Serve the contents of `dist/` at the root of an HTTPS site. Use the production b
 
 ## Поэтапные 3D-детали / Step-specific 3D parts
 
-**25 оригинальных GLB** для трёх инструкций. «Замена моторного масла» (8): фильтр, сливная пробка, шайба, крышка горловины, её уплотнение, щуп, локальный участок направляющей и полый стальной поддон. В крупном плане слива видны пробка, шайба и настоящее отверстие поддона; ползунок показывает извлечение. Каждую деталь можно осмотреть отдельно.
+**37 отдельных моделей автомобильных деталей + одна учебная сцена (38 GLB)** для четырёх инструкций. «Замена моторного масла» (8): фильтр, сливная пробка, шайба, крышка горловины, её уплотнение, щуп, локальный участок направляющей и полый стальной поддон. В крупном плане слива видны пробка, шайба и настоящее отверстие поддона; ползунок показывает извлечение. Каждую деталь можно осмотреть отдельно.
 
 «Замена воздушного фильтра» (8): элемент A-1165, нижняя часть корпуса, крышка, защёлка, гофрированный патрубок, проволочный хомут, впускной воздуховод и резонатор. Во всех пяти шагах доступны сборка, раздельные детали и действия; два экземпляра защёлок и два хомута используют по одному GLB. На первом и заключительном этапах виден воздушный впуск целиком в локальной сборке, на остальных — освобождение защёлок, подъём крышки, извлечение и установка фильтра.
 
 «Замена аккумулятора» (9): аккумулятор типоразмера B19R, площадка, прижимная планка, две отдельные тяги, гайка, плюсовая и минусовая клеммы и защитный колпачок. Ползунок показывает безопасный порядок отключения (минус перед плюсом), установку батареи и прижима и подключение (плюс перед минусом). Показан учебный экземпляр 40B19R с габаритами производителя 187 × 127 × 227 мм. Штатные варианты по таблице производителя для GF-EXZ10 — 34B19R (обычный) и 46B24R (холодный климат); сверяйте фактическую батарею. Короткие участки проводов и местная сборка условны, не полная схема проводки и не рекомендация покупки.
 
-**25 original GLBs** for three guides. Oil service includes eight models: filter, plug, washer, filler cap, seal, dipstick, local dipstick-guide section, and hollow stamped oil pan. Air service contains eight models, including the pleated filter, case, lid, retaining clip, bellows intake hose, double-wire clamp, snorkel and resonator. The first/last stages show the local intake assembly; the remaining stages show opening, removal, seating and reassembly. Battery service contains nine models: B19R example, carrier, hold-down, two J-rods, flanged nut, positive and negative terminal clamps, and protective boot. Staged actions show negative first when disconnecting, installation of the carrier/hold-down hardware, and positive first when reconnecting. The R polarity and manufacturer envelope of the 40B19R example (187 × 127 × 227 mm) are recorded; original 34B19R / cold-climate 46B24R variants must be checked on the actual car. Short cable stubs and local duct routing are illustrative.
+«Замена щёток стеклоочистителя» (12): рамные правую 550 мм и левую 450 мм с отдельными резинками и парными рельсами, оба поводка с открытыми крючками, адаптер, язычок, гайку и колпачок. Полотенце на локальном стекле — учебный контекст, не деталь автомобиля. Ползунок показывает поворот щётки, освобождение условного язычка, сдвиг и извлечение из крючка, затем обратную установку. Удерживайте поводок и сверяйте замок своей щётки; точная форма и размеры крепления не подтверждены.
+
+**37 separate vehicle part models plus one teaching context (38 GLBs)** for four guides. Oil service includes eight models: filter, plug, washer, filler cap, seal, dipstick, local dipstick-guide section, and hollow stamped oil pan. Air service contains eight models, including the pleated filter, case, lid, retaining clip, bellows intake hose, double-wire clamp, snorkel and resonator. The first/last stages show the local intake assembly; the remaining stages show opening, removal, seating and reassembly. Battery service contains nine models: B19R example, carrier, hold-down, two J-rods, flanged nut, positive and negative terminal clamps, and protective boot. Staged actions show negative first when disconnecting, installation of the carrier/hold-down hardware, and positive first when reconnecting. The R polarity and manufacturer envelope of the 40B19R example (187 × 127 × 227 mm) are recorded; original 34B19R / cold-climate 46B24R variants must be checked on the actual car. Short cable stubs and local duct routing are illustrative. Wiper service adds twelve models: RH/LH frames, nominal 550/450 mm rubber elements and backing rails, both open hook arms, local adapter and highlighted release tab, arm nut and cap. A separate protective towel/glass context illustrates safe handling. The slider pivots, releases, slides out and reinstalls the example J-hook blade. Confirm actual attachment/length and hold the raised arm; geometry is a visual approximation rather than factory mounting data.
 
 Оригинальные виды автомобиля и отдельная модель 5E-FE сохранены. Модели учебные: точные размеры деталей, местоположение и заводская трассировка не подтверждены (кроме явно указанных габаритов аналогов по каталогам); не использовать для изготовления, подбора или вместо руководства по ремонту. The original vehicle views and standalone engine remain unchanged. Catalogue envelope dimensions are recorded where available, but the geometry, target vehicle fitment, physical mounting locations and repair settings are not factory-verified.
 
@@ -160,5 +162,17 @@ Asset references and reproducible modeling script: [model/parts](model/parts/REA
 ![Battery and hold-down separated](docs/parts-stage-battery-mount-exploded.png)
 ![Positive terminal installed first](docs/parts-stage-battery-plus-on.png)
 ![Secured and reconnected](docs/parts-stage-battery-connected.png)
+
+### Передние дворники / Front wipers
+
+<img src="docs/parts/18-wiper-blades.jpg" width="300" alt="Original 550 and 450 mm conventional blades"> <img src="docs/parts/20-wiper-arms.jpg" width="300" alt="Separate open J-hook arms">
+
+<img src="docs/parts/19-wiper-hook-closeup.jpg" width="300" alt="Actual geometric hook and pivot close-up"> <img src="docs/parts/21-wiper-rubber-rail.jpg" width="300" alt="Rubber insert profile and separate steel backing rail">
+
+![Wiper comparison](docs/parts-stage-wiper-comparison.png)
+![Protective towel context](docs/parts-stage-wiper-protection.png)
+![Pivot and release tab](docs/parts-stage-wiper-tab.png)
+![Separated hook and blade](docs/parts-stage-wiper-removed.png)
+![Reinstalled blade](docs/parts-stage-wiper-locked.png)
 
 Проверка новых сцен / New scene test: start the production preview at port 4173 and run npm run test:parts. The test covers step transitions, separate part selection, staged action playback and slider, terminal order, repeatable duplicate hardware, offline PWA navigation and reload, original car Detail view, and responsive widths.
