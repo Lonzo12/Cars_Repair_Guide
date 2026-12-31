@@ -34680,7 +34680,7 @@
               "position": [
                 0.393,
                 0.343,
-                -0.638
+                -0.6435
               ],
               "rotation": [
                 1.570796327,
@@ -34706,7 +34706,7 @@
               "position": [
                 0.393,
                 0.417,
-                -0.638
+                -0.6435
               ],
               "rotation": [
                 1.570796327,
@@ -34732,7 +34732,7 @@
               "position": [
                 0.467,
                 0.343,
-                -0.638
+                -0.6435
               ],
               "rotation": [
                 1.570796327,
@@ -34758,7 +34758,7 @@
               "position": [
                 0.467,
                 0.417,
-                -0.638
+                -0.6435
               ],
               "rotation": [
                 1.570796327,
@@ -93219,7 +93219,7 @@
               "id": "firewall-nut-1",
               "partId": "engine.brakes.hydraulic_booster_firewall_nut",
               "position": [
-                -0.108,
+                -0.1135,
                 -0.037,
                 0.037
               ],
@@ -93238,7 +93238,7 @@
               "id": "firewall-nut-2",
               "partId": "engine.brakes.hydraulic_booster_firewall_nut",
               "position": [
-                -0.108,
+                -0.1135,
                 0.037,
                 0.037
               ],
@@ -93257,7 +93257,7 @@
               "id": "firewall-nut-3",
               "partId": "engine.brakes.hydraulic_booster_firewall_nut",
               "position": [
-                -0.108,
+                -0.1135,
                 -0.037,
                 -0.037
               ],
@@ -93276,7 +93276,7 @@
               "id": "firewall-nut-4",
               "partId": "engine.brakes.hydraulic_booster_firewall_nut",
               "position": [
-                -0.108,
+                -0.1135,
                 0.037,
                 -0.037
               ],
@@ -94572,7 +94572,7 @@
               "id": "booster/firewall-nut-1",
               "partId": "engine.brakes.hydraulic_booster_firewall_nut",
               "position": [
-                -0.108,
+                -0.1135,
                 -0.037,
                 0.037
               ],
@@ -94598,7 +94598,7 @@
               "id": "booster/firewall-nut-2",
               "partId": "engine.brakes.hydraulic_booster_firewall_nut",
               "position": [
-                -0.108,
+                -0.1135,
                 0.037,
                 0.037
               ],
@@ -94624,7 +94624,7 @@
               "id": "booster/firewall-nut-3",
               "partId": "engine.brakes.hydraulic_booster_firewall_nut",
               "position": [
-                -0.108,
+                -0.1135,
                 -0.037,
                 -0.037
               ],
@@ -94650,7 +94650,7 @@
               "id": "booster/firewall-nut-4",
               "partId": "engine.brakes.hydraulic_booster_firewall_nut",
               "position": [
-                -0.108,
+                -0.1135,
                 0.037,
                 -0.037
               ],
@@ -112087,6 +112087,424 @@
         "heater-rivet-2",
         "access-rivet-1",
         "access-rivet-2"
+      ]
+    },
+    {
+      "id": "body_dash_panel",
+      "title": "Щит моторного отсека Toyota Raum EXZ10",
+      "subtitle": "Перегородка · проход вала · крепления · шумоизоляция · заглушки",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по каталожной схеме EXZ10 и существующим моделям. Размеры оценочные, не заводская CAD; точную применяемость проверять по номеру кузова. Существующие накладки и крепёж показаны в локальной сборке и переиспользуют те же экземпляры в общей компоновке. Изоляция скрыта в общем обзоре, чтобы были видны крепления.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-fender-apron-dash-panel-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/e86/e86db66e5553998b854ed763d9197a38.png"
+      ],
+      "direction": [
+        1.2,
+        0.85,
+        -1.6
+      ],
+      "groups": [
+        {
+          "id": "panel",
+          "title": "Щит передка и изоляция",
+          "instances": [
+            {
+              "id": "panel",
+              "partId": "body.structure.dash_panel",
+              "position": [
+                -0.10345,
+                0.387874998,
+                -0.510392547
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.12
+              ]
+            },
+            {
+              "id": "insulator",
+              "partId": "body.structure.dash_insulator",
+              "position": [
+                -0.10345,
+                0.377574995,
+                -0.550335258
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.16
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hardware",
+          "title": "Заглушки и крепёж",
+          "instances": [
+            {
+              "id": "plate-plug-1",
+              "partId": "body.structure.dash_plate_plug",
+              "position": [
+                -0.445,
+                0.39,
+                -0.629009675
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.12
+              ]
+            },
+            {
+              "id": "plate-plug-2",
+              "partId": "body.structure.dash_plate_plug",
+              "position": [
+                -0.22,
+                0.415,
+                -0.629026619
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.12
+              ]
+            },
+            {
+              "id": "instrument-plug",
+              "partId": "body.structure.dash_instrument_plug",
+              "position": [
+                -0.61,
+                0.31,
+                -0.640864881
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.12
+              ]
+            },
+            {
+              "id": "service-plug",
+              "partId": "body.structure.dash_service_plug",
+              "position": [
+                -0.072,
+                0.415,
+                -0.629
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.12
+              ]
+            },
+            {
+              "id": "insulator-screw-1",
+              "partId": "body.structure.dash_insulator_screw",
+              "position": [
+                -0.65,
+                0.445,
+                -0.644800203
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.2
+              ]
+            },
+            {
+              "id": "insulator-screw-2",
+              "partId": "body.structure.dash_insulator_screw",
+              "position": [
+                0.085,
+                0.44,
+                -0.650400644
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mounts",
+          "title": "Существующие накладки, прокладка и крепёж узлов",
+          "instances": [
+            {
+              "partId": "engine.steering.column_floor_cover_one",
+              "position": [
+                0.3807,
+                0.34342,
+                -0.70186
+              ],
+              "rotation": [
+                -0.895342626,
+                0.0,
+                -0.584599718
+              ],
+              "explode": [
+                0.0,
+                -0.085,
+                0.0
+              ],
+              "id": "existing-steering-column-floor-cover-one"
+            },
+            {
+              "partId": "engine.steering.column_floor_cover_two",
+              "position": [
+                0.390633581,
+                0.352805521,
+                -0.713574775
+              ],
+              "rotation": [
+                -0.895342626,
+                0.0,
+                -0.584599718
+              ],
+              "explode": [
+                0.0,
+                0.085,
+                0.0
+              ],
+              "id": "existing-steering-column-floor-cover-two"
+            },
+            {
+              "partId": "engine.brakes.lines_tube_support_bolt",
+              "position": [
+                0.405141588,
+                0.337055665,
+                -0.693916195
+              ],
+              "rotation": [
+                -0.895342626,
+                0.0,
+                -0.584599718
+              ],
+              "explode": [
+                0.052,
+                0.09,
+                0.0
+              ],
+              "id": "existing-steering-column-floor-bolt-1"
+            },
+            {
+              "partId": "engine.brakes.lines_tube_support_bolt",
+              "position": [
+                0.361777069,
+                0.354998514,
+                -0.716312013
+              ],
+              "rotation": [
+                -0.895342626,
+                0.0,
+                -0.584599718
+              ],
+              "explode": [
+                -0.052,
+                0.09,
+                0.0
+              ],
+              "id": "existing-steering-column-floor-bolt-2"
+            },
+            {
+              "partId": "engine.brakes.lines_tube_support_bolt",
+              "position": [
+                0.383459328,
+                0.366318097,
+                -0.688857566
+              ],
+              "rotation": [
+                -0.895342626,
+                0.0,
+                -0.584599718
+              ],
+              "explode": [
+                0.0,
+                0.09,
+                0.052
+              ],
+              "id": "existing-steering-column-floor-bolt-3"
+            },
+            {
+              "partId": "engine.brakes.lines_tube_support_bolt",
+              "position": [
+                0.383459328,
+                0.325736082,
+                -0.721370642
+              ],
+              "rotation": [
+                -0.895342626,
+                0.0,
+                -0.584599718
+              ],
+              "explode": [
+                0.0,
+                0.09,
+                -0.052
+              ],
+              "id": "existing-steering-column-floor-bolt-4"
+            },
+            {
+              "partId": "engine.brakes.hydraulic_booster_firewall_gasket",
+              "position": [
+                0.43,
+                0.38,
+                -0.629
+              ],
+              "rotation": [
+                0.0,
+                -1.570796327,
+                0
+              ],
+              "explode": [
+                -0.0,
+                0.0,
+                -0.14
+              ],
+              "id": "existing-bay-hydraulics-booster-firewall-gasket"
+            },
+            {
+              "partId": "engine.brakes.hydraulic_booster_firewall_nut",
+              "position": [
+                0.393,
+                0.343,
+                -0.6435
+              ],
+              "rotation": [
+                1.570796327,
+                -1.570796327,
+                0
+              ],
+              "explode": [
+                -0.0629,
+                -0.0629,
+                -0.16
+              ],
+              "id": "existing-bay-hydraulics-booster-firewall-nut-1"
+            },
+            {
+              "partId": "engine.brakes.hydraulic_booster_firewall_nut",
+              "position": [
+                0.393,
+                0.417,
+                -0.6435
+              ],
+              "rotation": [
+                1.570796327,
+                -1.570796327,
+                0
+              ],
+              "explode": [
+                -0.0629,
+                0.0629,
+                -0.16
+              ],
+              "id": "existing-bay-hydraulics-booster-firewall-nut-2"
+            },
+            {
+              "partId": "engine.brakes.hydraulic_booster_firewall_nut",
+              "position": [
+                0.467,
+                0.343,
+                -0.6435
+              ],
+              "rotation": [
+                1.570796327,
+                -1.570796327,
+                0
+              ],
+              "explode": [
+                0.0629,
+                -0.0629,
+                -0.16
+              ],
+              "id": "existing-bay-hydraulics-booster-firewall-nut-3"
+            },
+            {
+              "partId": "engine.brakes.hydraulic_booster_firewall_nut",
+              "position": [
+                0.467,
+                0.417,
+                -0.6435
+              ],
+              "rotation": [
+                1.570796327,
+                -1.570796327,
+                0
+              ],
+              "explode": [
+                0.0629,
+                0.0629,
+                -0.16
+              ],
+              "id": "existing-bay-hydraulics-booster-firewall-nut-4"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "panel",
+        "insulator",
+        "plate-plug-1",
+        "plate-plug-2",
+        "instrument-plug",
+        "service-plug",
+        "insulator-screw-1",
+        "insulator-screw-2",
+        "existing-steering-column-floor-cover-one",
+        "existing-steering-column-floor-cover-two",
+        "existing-steering-column-floor-bolt-1",
+        "existing-steering-column-floor-bolt-2",
+        "existing-steering-column-floor-bolt-3",
+        "existing-steering-column-floor-bolt-4",
+        "existing-bay-hydraulics-booster-firewall-gasket",
+        "existing-bay-hydraulics-booster-firewall-nut-1",
+        "existing-bay-hydraulics-booster-firewall-nut-2",
+        "existing-bay-hydraulics-booster-firewall-nut-3",
+        "existing-bay-hydraulics-booster-firewall-nut-4"
       ]
     }
   ]

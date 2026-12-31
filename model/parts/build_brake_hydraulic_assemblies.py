@@ -124,7 +124,7 @@ put(control,'poppet-spring','booster-valve-spring',(-72,0,0),(-210,155,0),visibl
 put(control,'bellows','booster-rear-bellows',(-97,0,0),(-165,0,0))
 fire=g('firewall','Прокладка и гайки моторного щита, вилка педали')
 put(fire,'firewall-gasket','booster-firewall-gasket',(-99,0,0),(-140,0,0))
-for j,(y,z) in enumerate([(y,z) for y in (-37,37) for z in (-37,37)],1):at(fire,'firewall-nut-'+str(j),'booster-firewall-nut',-108,y,z,(-160,1.7*z,-1.7*y),(0,0,-pi/2))
+for j,(y,z) in enumerate([(y,z) for y in (-37,37) for z in (-37,37)],1):at(fire,'firewall-nut-'+str(j),'booster-firewall-nut',-113.5,y,z,(-160,1.7*z,-1.7*y),(0,0,-pi/2))
 put(fire,'clevis','booster-clevis',(-143,0,0),(-235,0,0))
 put(fire,'clevis-locknut','booster-clevis-nut',(-125,0,0),(-190,0,0),(0,0,-pi/2))
 vac=g('vacuum','Обратный клапан, втулка, шланг и хомуты')

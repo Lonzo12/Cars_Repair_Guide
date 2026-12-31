@@ -160,24 +160,24 @@ save('brake-arm',[arm,pivot,foot,hook,*cushions])
 save('brake-pad',footpad('brake_pedal',96,60,8))
 # Firewall mounting face and two reinforced channel cheeks. Actual four
 # booster stud apertures preserve its existing physical hardware.
-flange=rounded('brake_pedal.support.integral_firewall_mounting_plate',(0,-50,-90),(99,3,102),steel_p,4)
-cut(flange,cyl('_booster_pushrod_opening',23.5,12,(0,-50,-90),mach,'Y',80))
+flange=rounded('brake_pedal.support.integral_firewall_mounting_plate',(0,-46,-90),(99,3,102),steel_p,4)
+cut(flange,cyl('_booster_pushrod_opening',23.5,12,(0,-46,-90),mach,'Y',80))
 for x in (-37,37):
- for z in (-127,-53):cut(flange,cyl('_booster_stud_through_hole',4.5,12,(x,-50,z),mach,'Y'))
+ for z in (-127,-53):cut(flange,cyl('_booster_stud_through_hole',4.5,12,(x,-46,z),mach,'Y'))
 cheeks=[]
 for sg in (-1,1):
- q=side_plate('brake_pedal.support.integral_pivot_cheek',[(-49,-54),(-49,25),(-22,27),(15,14),(30,-1),(20,-27),(-30,-39)],sg*19-2,sg*19+2,steel_p,2)
+ q=side_plate('brake_pedal.support.integral_pivot_cheek',[(-45,-54),(-45,25),(-22,27),(15,14),(30,-1),(20,-27),(-30,-39)],sg*19-2,sg*19+2,steel_p,2)
  cut(q,cyl('_support_pivot_through_bore',5.3,10,(sg*19,0,0),mach,'X',64))
  if sg==1:
   for z in (-40,-8):cut(q,cyl('_stroke_sensor_mount_hole',2.7,10,(sg*19,20,z),mach,'X'))
   cut(q,cyl('_stroke_sensor_shaft_clearance',7.3,10,(sg*19,20,-24),mach,'X'))
  cheeks.append(q)
-top=rounded('brake_pedal.support.integral_under_dash_flange',(0,-20,24),(67,64,4),steel_p,2)
+top=rounded('brake_pedal.support.integral_under_dash_flange',(0,-16,24),(67,56,4),steel_p,2)
 for x in (-27,27):cut(top,cyl('_dash_bolt_through_hole',4.2,12,(x,-13,24),mach))
 tabs=[]
 for y,z in [(34,-44),(-25,-125)]:
  t=rounded('brake_pedal.support.integral_switch_mount',(0,y,z),(44,4,23),steel_p,2);cut(t,cyl('_switch_through_mount',6.3,13,(0,y,z),mach,'Y',64));tabs.append(t)
- for x in (-18,18):tabs.append(rounded('brake_pedal.support.integral_switch_tab_brace',(x,(y-49.2)/2,z),(4,abs(y+49.2)+3,8),steel_p,1))
+ for x in (-18,18):tabs.append(rounded('brake_pedal.support.integral_switch_tab_brace',(x,(y-45.2)/2,z),(4,abs(y+45.2)+3,8),steel_p,1))
 sensormount=rounded('brake_pedal.support.integral_stroke_sensor_mount',(22,20,-24),(3,21,43),steel_p,1)
 cut(sensormount,cyl('_stroke_sensor_pivot_clearance',7.3,9,(22,20,-24),mach,'X'))
 for z in (-40,-8):cut(sensormount,cyl('_stroke_sensor_bolt_through',2.7,9,(22,20,z),mach,'X'))
