@@ -107,6 +107,8 @@ q=sheet('dash.stamped_panel',panelpt,128,64,(0,0,-1.7),metal)
 # Accelerator cable and two mounting fasteners.
 for x,y,r in [(430,380,23.5),(393,343,4.8),(393,417,4.8),(467,343,4.8),(467,417,4.8),(560,344,4),(560,376,4),(560,399,15.5),(-445,390,15.5),(-220,415,15.5),(-610,310,9),(-72,415,13)]:
  hole_z(q,x,y,r)
+# Dedicated representative hood release cable and bracket passages.
+for x,y,r in [(600,470,8.6),(580,440,2.9),(614,440,2.9)]:hole_z(q,x,y,r)
 # Actual two insulating-panel fastener passages; later trim will use same holes.
 for x,y in [(-650,445),(85,440)]:hole_z(q,x,y,3.2)
 # Angled steering shaft tunnel. Three.js XYZ Euler converted to a common
@@ -158,7 +160,7 @@ q=sheet('dash.moulded_sound_absorber',insulationpt,102,48,(0,0,-6.0),felt)
 # Relief windows are not linked to structural openings outside this educational model.
 for x,y,w,h in [(430,405,150,232),(560,376,90,134),(326,295,114,120),(380,345,100,102),(270,408,92,123)]:
  cut(q,box('_mount_relief',(x,y,-642),(w,h,420),dark,8))
-for x,y,r in [(-445,390,22.0),(-220,415,16.5),(-610,310,10),(-72,415,14),(-650,445,4),(85,440,4)]:
+for x,y,r in [(-445,390,22.0),(-220,415,16.5),(-610,310,10),(-72,415,14),(-650,445,4),(85,440,4),(600,470,8.8),(580,440,3.3),(614,440,3.3)]:
  hole_z(q,x,y,r)
 save('insulator',[q])
 # Separate moulded plugs, lip and stem with observable insertion seat.
