@@ -59,7 +59,9 @@ def hollow_seal(n,points,r,ri,mat):
  return mesh(n,vs,fs,mat,True)
 def glass_edge(y,key):
  if key==0:
-  return interp(y,[(566,-598),(590,-559),(619,front(619)-32)]) if y<619 else front(y)-32
+  old=interp(y,[(566,-598),(590,-559),(619,front(619)-32)]) if y<619 else front(y)-32
+  # Front lower corner now has a real separate mirror sail and vertical run.
+  return min(old,interp(y,[(566,-663),(590,-674),(1090,-674)]))
  return interp(y,[(566,-1400),(590,-1420),(619,rear(619)+32)]) if y<619 else rear(y)+32
 pinstances=[]
 def add_shared(name,id,side,p,ex):
@@ -75,24 +77,25 @@ lug=box('glass_shoe.regulator_mounting_lug',(0,-15,0),(3.4,14,28),zinc,1.8);cut(
 glazing_save('shoe',[q,lug],(0,0,0))
 q=shoe_profile('glass_shoe.rubber_setting_pad',[(-3.25,-5.7),(3.25,-5.7),(3.25,3.7),(2.2,3.7),(2.2,-1.1),(-2.2,-1.1),(-2.2,3.7),(-3.25,3.7)],38,padmat)
 glazing_save('shoe-pad',[q],(0,0,0))
+GLAZING_ORIGINS={'pane-rh': [652.7000069999999, 817.499995, -1001.100838], 'run-rh': [649.775803, 849.2770790000001, -1009.724051], 'pane-lh': [-859.600008, 817.499995, -1001.100838], 'run-lh': [-856.675804, 849.2770790000001, -1009.724051]}
 for side,s in [('rh',1),('lh',-1)]:
  # A continuous side pane, with a true 4 mm thickness, reaching into the door.
  def pane(u,v):
   y=566+503*v;zf=glass_edge(y,0);zr=glass_edge(y,1);z=zf+(zr-zf)*u
   return windowpt(s,y,z,-7.5)
  q=sheet('door.glazing.'+side+'.tempered_side_pane',pane,65,48,(-s*4,0,0),glass)
- glazing_save('pane-'+side,[q])
+ glazing_save('pane-'+side,[q],GLAZING_ORIGINS['pane-'+side])
  # Continuous rubber channel along the two posts and roof, open inward to glass.
  pts=[]
  for j in range(41):
-  y=632+441*j/40;pts.append((y,front(y)-26))
+  y=632+441*j/40;pts.append((y,min(front(y)-26,-666)))
  for j in range(1,21):
   t=j/20;pts.append((1073,(front(1073)-26)*(1-t)+(rear(1073)+26)*t))
  for j in range(1,41):
   y=1073-441*j/40;pts.append((y,rear(y)+26))
  prof=[(-14,.65),(-5,.65),(-5,7.4),(-6.5,7.4),(-6.5,2.1),(-12.5,2.1),(-12.5,7.4),(-14,7.4)]
  q=sweep('door.glazing.'+side+'.open_U_glass_run',pts,prof,s,fleece)
- glazing_save('run-'+side,[q])
+ glazing_save('run-'+side,[q],GLAZING_ORIGINS['run-'+side])
  # Outer and inner belt profiles flank the real slot; the lip ends near glass.
  q=extrude_x_y('door.glazing.'+side+'.outer_belt_moulding',[(824,591.1),(824,594.5),(814.5,594.5),(812.1,592.8),(809.4,592.1),(809.4,590.7),(812.2,590.7),(815.2,591.8),(820.2,590.7)],-500,-1430,s,mould)
  glazing_save('outer-belt-'+side,[q])

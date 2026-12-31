@@ -3,11 +3,11 @@ import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
 const counts={front_hub_lh:53,front_hub_rh:53,front_wheel_ends:106};
 for(const [id,n] of Object.entries(counts))assert.equal(validateAssembly(vid,getAssembly(vid,id)),n);
-assert.equal(filterParts(getVehicle(vid)).length,2218);
+assert.equal(filterParts(getVehicle(vid)).length,2248);
 const lh=getAssembly(vid,'front_hub_lh'),rh=getAssembly(vid,'front_hub_rh'),pair=getAssembly(vid,'front_wheel_ends'),car=getAssembly(vid,'vehicle_systems');
 assert.equal(lh.initialVisible.length,17);assert.equal(rh.initialVisible.length,17);assert.equal(pair.initialVisible.length,34);
 const all=assemblyInstances(pair),whole=assemblyInstances(car);
-assert.equal(new Set(all.map(x=>x.partId)).size,19);assert.equal(whole.length,5037);
+assert.equal(new Set(all.map(x=>x.partId)).size,19);assert.equal(whole.length,5089);
 const near=(a,b)=>a.every((x,k)=>Math.abs(x-b[k])<1e-7);
 for(const i of all){const id='wheelends/'+i.id,target=car.physicalAliases[id];const j=whole.find(x=>x.id===(target||id));assert(j);assert.equal(j.partId,i.partId);assert(near(j.position,i.position));assert(near(j.rotation,i.rotation))}
 for(const a of [lh,rh]){
