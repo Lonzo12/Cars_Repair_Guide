@@ -91231,7 +91231,7 @@
       "title": "Длинные топливные и вентиляционные магистрали EXZ10",
       "subtitle": "Подача · возврат · пары топлива · держатели · защитные кожухи",
       "group": "fuel",
-      "description": "Оригинальная учебная компоновка трёх трубок 77251-46010, 77255-46010 и 77261-46010, шлангов, хомутов, втулок и двух защитных кожухов по EPC 770461E. Прокладка и число монтажных позиций оценочные, а не измеренные. В общей сборке подача согласована с визуальным насосом и нижним входом фильтра, возврат с выходом бака; передний конец обратной магистрали оставлен свободным до проверки подключения у двигателя. Вентиляция соединяет условный бак и адсорбер. Не заводской CAD, не регламент ремонта/монтажа или спецификация давления.",
+      "description": "Оригинальная учебная компоновка трёх трубок 77251-46010, 77255-46010 и 77261-46010, шлангов, хомутов, втулок и двух защитных кожухов по EPC 770461E. Прокладка и число монтажных позиций оценочные, а не измеренные. В общей сборке подача согласована с визуальным насосом и нижним входом фильтра, возврат с выходом бака; передний конец обратной магистрали оставлен свободным до проверки подключения у двигателя. Вентиляция соединяет условный бак и адсорбер. Не заводской CAD, не регламент ремонта/монтажа или спецификация давления. Учебные передние трассы двух тормозных трубок и шланга вентиляции пересогласованы с визуальными передними лонжеронами; реальные трассы не измерены.",
       "sources": [
         "https://toyotaepc.com/toyota/raum/JP/fuel-tank-tube?model_dir=146110",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/fuel-tank-tube-05-1997-9705-exz10",
@@ -91252,9 +91252,9 @@
               "id": "main-tube",
               "partId": "engine.fuel.lines_main_tube",
               "position": [
-                0,
-                0,
-                0
+                0.0,
+                0.0,
+                0.0
               ],
               "rotation": [
                 0,
@@ -91264,16 +91264,16 @@
               "explode": [
                 0.12,
                 0.08,
-                0
+                0.0
               ]
             },
             {
               "id": "main-front-hose",
               "partId": "engine.fuel.lines_main_front_hose",
               "position": [
-                0,
-                0,
-                0
+                0.0,
+                0.0,
+                0.0
               ],
               "rotation": [
                 0,
@@ -91297,7 +91297,7 @@
               "rotation": [
                 0.21109333322274654,
                 0,
-                0
+                -0.0
               ],
               "explode": [
                 0.1,
@@ -91316,7 +91316,7 @@
               "rotation": [
                 3.141592653589793,
                 0,
-                0
+                -0.0
               ],
               "explode": [
                 0.1,
@@ -91328,9 +91328,9 @@
               "id": "main-rear-hose",
               "partId": "engine.fuel.lines_main_rear_hose",
               "position": [
-                0,
-                0,
-                0
+                0.0,
+                0.0,
+                0.0
               ],
               "rotation": [
                 0,
@@ -91354,7 +91354,7 @@
               "rotation": [
                 1.5707963267948966,
                 0,
-                0
+                -0.0
               ],
               "explode": [
                 0.1,
@@ -91373,7 +91373,7 @@
               "rotation": [
                 -1.5707963267948966,
                 0,
-                0
+                -0.0
               ],
               "explode": [
                 0.1,
@@ -91395,9 +91395,9 @@
                 0
               ],
               "explode": [
-                0,
+                0.0,
                 0.125,
-                0
+                0.0
               ]
             }
           ]
@@ -91410,9 +91410,9 @@
               "id": "return-tube",
               "partId": "engine.fuel.lines_return_tube",
               "position": [
-                0,
-                0,
-                0
+                0.0,
+                0.0,
+                0.0
               ],
               "rotation": [
                 0,
@@ -91420,18 +91420,18 @@
                 0
               ],
               "explode": [
-                0,
+                0.0,
                 0.08,
-                0
+                0.0
               ]
             },
             {
               "id": "return-front-hose",
               "partId": "engine.fuel.lines_return_front_hose",
               "position": [
-                0,
-                0,
-                0
+                0.0,
+                0.0,
+                0.0
               ],
               "rotation": [
                 0,
@@ -91439,7 +91439,7 @@
                 0
               ],
               "explode": [
-                0,
+                0.0,
                 0.115,
                 0.065
               ]
@@ -91453,9 +91453,9 @@
                 -0.385
               ],
               "rotation": [
+                0.0,
                 0,
-                0,
-                0
+                -0.0
               ],
               "explode": [
                 -0.1,
@@ -91486,9 +91486,9 @@
               "id": "return-rear-hose",
               "partId": "engine.fuel.lines_return_rear_hose",
               "position": [
-                0,
-                0,
-                0
+                0.0,
+                0.0,
+                0.0
               ],
               "rotation": [
                 0,
@@ -91496,7 +91496,7 @@
                 0
               ],
               "explode": [
-                0,
+                0.0,
                 0.115,
                 0.065
               ]
@@ -91512,7 +91512,7 @@
               "rotation": [
                 -1.5707963267948966,
                 0,
-                0
+                -0.0
               ],
               "explode": [
                 -0.1,
@@ -91531,7 +91531,7 @@
               "rotation": [
                 -1.5707963267948966,
                 0,
-                0
+                -0.0
               ],
               "explode": [
                 -0.1,
@@ -91549,9 +91549,9 @@
               "id": "vapour-tube",
               "partId": "engine.fuel.lines_vapour_tube",
               "position": [
-                0,
-                0,
-                0
+                0.0,
+                0.0,
+                0.0
               ],
               "rotation": [
                 0,
@@ -91561,16 +91561,16 @@
               "explode": [
                 -0.12,
                 0.08,
-                0
+                0.0
               ]
             },
             {
               "id": "vapour-front-hose",
               "partId": "engine.fuel.lines_vapour_front_hose",
               "position": [
-                0,
-                0,
-                0
+                0.0,
+                0.0,
+                0.0
               ],
               "rotation": [
                 0,
@@ -91594,7 +91594,7 @@
               "rotation": [
                 0.02499479361892016,
                 0,
-                0
+                -0.0
               ],
               "explode": [
                 -0.1,
@@ -91611,9 +91611,9 @@
                 -0.45
               ],
               "rotation": [
+                0.0,
                 0,
-                0,
-                0
+                -0.0
               ],
               "explode": [
                 -0.1,
@@ -91625,9 +91625,9 @@
               "id": "vapour-rear-hose",
               "partId": "engine.fuel.lines_vapour_rear_hose",
               "position": [
-                0,
-                0,
-                0
+                0.0,
+                0.0,
+                0.0
               ],
               "rotation": [
                 0,
@@ -91668,7 +91668,7 @@
                 -2.345
               ],
               "rotation": [
-                0,
+                0.0,
                 0,
                 1.5707963267948966
               ],
@@ -91698,9 +91698,9 @@
                 0
               ],
               "explode": [
-                0,
+                0.0,
                 -0.18,
-                0
+                0.0
               ]
             },
             {
@@ -91719,7 +91719,7 @@
               "explode": [
                 -0.1,
                 -0.13,
-                0
+                0.0
               ]
             },
             {
@@ -91738,7 +91738,7 @@
               "explode": [
                 0.1,
                 -0.13,
-                0
+                0.0
               ]
             },
             {
@@ -91757,7 +91757,7 @@
               "explode": [
                 -0.1,
                 -0.13,
-                0
+                0.0
               ]
             },
             {
@@ -91776,7 +91776,7 @@
               "explode": [
                 0.1,
                 -0.13,
-                0
+                0.0
               ]
             },
             {
@@ -91795,7 +91795,7 @@
               "explode": [
                 -0.1,
                 -0.13,
-                0
+                0.0
               ]
             },
             {
@@ -91814,7 +91814,7 @@
               "explode": [
                 0.1,
                 -0.13,
-                0
+                0.0
               ]
             },
             {
@@ -91831,9 +91831,9 @@
                 0
               ],
               "explode": [
-                0,
+                0.0,
                 -0.18,
-                0
+                0.0
               ]
             },
             {
@@ -91852,7 +91852,7 @@
               "explode": [
                 -0.1,
                 -0.13,
-                0
+                0.0
               ]
             },
             {
@@ -91871,7 +91871,7 @@
               "explode": [
                 0.1,
                 -0.13,
-                0
+                0.0
               ]
             },
             {
@@ -91890,7 +91890,7 @@
               "explode": [
                 -0.1,
                 -0.13,
-                0
+                0.0
               ]
             },
             {
@@ -91909,7 +91909,7 @@
               "explode": [
                 0.1,
                 -0.13,
-                0
+                0.0
               ]
             },
             {
@@ -91928,7 +91928,7 @@
               "explode": [
                 -0.1,
                 -0.13,
-                0
+                0.0
               ]
             },
             {
@@ -91947,7 +91947,7 @@
               "explode": [
                 0.1,
                 -0.13,
-                0
+                0.0
               ]
             }
           ]
@@ -91970,9 +91970,9 @@
                 0
               ],
               "explode": [
-                0,
+                0.0,
                 0.115,
-                0
+                0.0
               ]
             },
             {
@@ -91989,9 +91989,9 @@
                 0
               ],
               "explode": [
-                0,
+                0.0,
                 0.115,
-                0
+                0.0
               ]
             },
             {
@@ -92008,9 +92008,9 @@
                 0
               ],
               "explode": [
-                0,
+                0.0,
                 0.155,
-                0
+                0.0
               ]
             },
             {
@@ -92029,7 +92029,7 @@
               "explode": [
                 -0.064,
                 0.18,
-                0
+                0.0
               ]
             },
             {
@@ -92048,7 +92048,7 @@
               "explode": [
                 -0.064,
                 0.22,
-                0
+                0.0
               ]
             },
             {
@@ -92067,7 +92067,7 @@
               "explode": [
                 0.064,
                 0.18,
-                0
+                0.0
               ]
             },
             {
@@ -92086,7 +92086,7 @@
               "explode": [
                 0.064,
                 0.22,
-                0
+                0.0
               ]
             },
             {
@@ -92103,9 +92103,9 @@
                 0
               ],
               "explode": [
-                0,
+                0.0,
                 0.115,
-                0
+                0.0
               ]
             },
             {
@@ -92122,9 +92122,9 @@
                 0
               ],
               "explode": [
-                0,
+                0.0,
                 0.155,
-                0
+                0.0
               ]
             },
             {
@@ -92143,7 +92143,7 @@
               "explode": [
                 -0.064,
                 0.18,
-                0
+                0.0
               ]
             },
             {
@@ -92162,7 +92162,7 @@
               "explode": [
                 -0.064,
                 0.22,
-                0
+                0.0
               ]
             },
             {
@@ -92181,7 +92181,7 @@
               "explode": [
                 0.064,
                 0.18,
-                0
+                0.0
               ]
             },
             {
@@ -92200,7 +92200,7 @@
               "explode": [
                 0.064,
                 0.22,
-                0
+                0.0
               ]
             },
             {
@@ -92217,9 +92217,9 @@
                 0
               ],
               "explode": [
-                0,
+                0.0,
                 0.115,
-                0
+                0.0
               ]
             },
             {
@@ -92236,9 +92236,9 @@
                 0
               ],
               "explode": [
-                0,
+                0.0,
                 0.115,
-                0
+                0.0
               ]
             },
             {
@@ -92255,9 +92255,9 @@
                 0
               ],
               "explode": [
-                0,
+                0.0,
                 0.155,
-                0
+                0.0
               ]
             },
             {
@@ -92276,7 +92276,7 @@
               "explode": [
                 -0.064,
                 0.18,
-                0
+                0.0
               ]
             },
             {
@@ -92295,7 +92295,7 @@
               "explode": [
                 -0.064,
                 0.22,
-                0
+                0.0
               ]
             },
             {
@@ -92314,7 +92314,7 @@
               "explode": [
                 0.064,
                 0.18,
-                0
+                0.0
               ]
             },
             {
@@ -92333,7 +92333,7 @@
               "explode": [
                 0.064,
                 0.22,
-                0
+                0.0
               ]
             }
           ]
@@ -96463,7 +96463,7 @@
       "title": "Тормозные магистрали Toyota Raum EXZ10",
       "subtitle": "Трубки · гибкие шланги · регулятор давления · штуцеры и крепления",
       "group": "brakes",
-      "description": "Оригинальная учебная визуальная реконструкция тормозных трубок и креплений Toyota Raum EXZ10 2000 2WD по EPC и руководству. Реальные размеры, назначение отдельных портов, заводская трасса и гидравлическая схема не измерены/не подтверждены. Только визуальная модель, не заводская CAD, не инструкция по тормозному ремонту и не схема подключения. Трубки №3 и №8 представлены отдельно: точные соединения не подтверждены. Назначение остальных соединений и трассы также условные, без проверки гидравлической функции. Кузовные опоры будут уточнены после создания кузова. Учебная геометрия и положения пересогласованы с номинальным размером колёс; точные точки крепления, зазоры и маршруты неизвестны.",
+      "description": "Оригинальная учебная визуальная реконструкция тормозных трубок и креплений Toyota Raum EXZ10 2000 2WD по EPC и руководству. Реальные размеры, назначение отдельных портов, заводская трасса и гидравлическая схема не измерены/не подтверждены. Только визуальная модель, не заводская CAD, не инструкция по тормозному ремонту и не схема подключения. Трубки №3 и №8 представлены отдельно: точные соединения не подтверждены. Назначение остальных соединений и трассы также условные, без проверки гидравлической функции. Кузовные опоры будут уточнены после создания кузова. Учебные передние трассы двух тормозных трубок и шланга вентиляции пересогласованы с визуальными передними лонжеронами; реальные трассы не измерены.",
       "sources": [
         "https://xparts.kbsr.co.jp/chassis/EXZ10/brake-tube-clamp-05-1997-9705-exz10",
         "https://xparts.kbsr.co.jp/catalog/M/bb8/bb85d70c3f03a437da779563a6746804.png",
@@ -110298,6 +110298,1276 @@
         "spare-wheel/rim",
         "spare-wheel/valve",
         "spare-wheel/cap"
+      ]
+    },
+    {
+      "id": "body_front_structure",
+      "title": "Передний каркас моторного отсека Toyota Raum EXZ10",
+      "subtitle": "Лонжероны · радиаторная рамка · брызговики · стаканы · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция передней несущей части кузова GF-EXZ10 2000 2WD по EPC и существующей визуальной компоновке. Сечения и изгибы штамповок, посадки, толщины, сварные соединения и зазоры оценочные; точный кузовной обмер и VIN неизвестны. Стаканы согласованы с текущими визуальными верхними опорами стоек, радиаторная рамка с текущим радиатором. Щит моторного отсека и жабо будут отдельно. Не заводская CAD, не данные о прочности или инструкции ремонта.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-fender-apron-dash-panel-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/e86/e86db66e5553998b854ed763d9197a38.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/floor-side-member-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/b1c/b1c0612bb98c83eb5cdfb545fb0c4ab1.png",
+        "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012598/index.html"
+      ],
+      "direction": [
+        1.2,
+        0.95,
+        1.65
+      ],
+      "groups": [
+        {
+          "id": "rails",
+          "title": "Передние лонжероны и их усилители",
+          "instances": [
+            {
+              "id": "rail-lh",
+              "partId": "body.structure.front_rail_lh",
+              "position": [
+                -0.5575,
+                0.082,
+                -0.09
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                -0.15,
+                0
+              ]
+            },
+            {
+              "id": "rail-outer-lh",
+              "partId": "body.structure.front_rail_outer_lh",
+              "position": [
+                -0.5939,
+                0.082,
+                -0.09
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                -0.15,
+                -0.04
+              ]
+            },
+            {
+              "id": "rail-extension-lh",
+              "partId": "body.structure.front_rail_extension_lh",
+              "position": [
+                -0.4972,
+                -0.014,
+                0.493
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                -0.15,
+                0.12
+              ]
+            },
+            {
+              "id": "bumper-mount-lh",
+              "partId": "body.structure.front_bumper_mount_lh",
+              "position": [
+                -0.49,
+                -0.0135,
+                0.552954
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                -0.15,
+                0.12
+              ]
+            },
+            {
+              "id": "front-member-gusset-lh",
+              "partId": "body.structure.front_front_member_gusset_lh",
+              "position": [
+                -0.49,
+                -0.0505,
+                0.46
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                -0.15,
+                0
+              ]
+            },
+            {
+              "id": "rail-support-bracket-lh",
+              "partId": "body.structure.front_rail_support_bracket_lh",
+              "position": [
+                -0.538,
+                0.145,
+                -0.594
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                -0.15,
+                0
+              ]
+            },
+            {
+              "id": "rail-rh",
+              "partId": "body.structure.front_rail_rh",
+              "position": [
+                0.45,
+                0.0635,
+                -0.09
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                -0.15,
+                0
+              ]
+            },
+            {
+              "id": "rail-outer-rh",
+              "partId": "body.structure.front_rail_outer_rh",
+              "position": [
+                0.4864,
+                0.0635,
+                -0.09
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                -0.15,
+                -0.04
+              ]
+            },
+            {
+              "id": "rail-extension-rh",
+              "partId": "body.structure.front_rail_extension_rh",
+              "position": [
+                0.4502,
+                -0.014,
+                0.493
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                -0.15,
+                0.12
+              ]
+            },
+            {
+              "id": "bumper-mount-rh",
+              "partId": "body.structure.front_bumper_mount_rh",
+              "position": [
+                0.443,
+                -0.0135,
+                0.552954
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                -0.15,
+                0.12
+              ]
+            },
+            {
+              "id": "front-member-gusset-rh",
+              "partId": "body.structure.front_front_member_gusset_rh",
+              "position": [
+                0.443,
+                -0.0505,
+                0.46
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                -0.15,
+                0
+              ]
+            },
+            {
+              "id": "rail-support-bracket-rh",
+              "partId": "body.structure.front_rail_support_bracket_rh",
+              "position": [
+                0.46,
+                0.132,
+                -0.594
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                -0.15,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "radiator",
+          "title": "Радиаторная рамка и передняя поперечина",
+          "instances": [
+            {
+              "id": "radiator-lower-bracket-lh",
+              "partId": "body.structure.front_radiator_lower_bracket_lh",
+              "position": [
+                -0.295,
+                -0.12275,
+                0.40375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.19,
+                0.2
+              ]
+            },
+            {
+              "id": "front-cross-reinf-lh",
+              "partId": "body.structure.front_front_cross_reinf_lh",
+              "position": [
+                -0.47,
+                -0.145527,
+                0.493
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.19,
+                0.2
+              ]
+            },
+            {
+              "id": "radiator-side-lh",
+              "partId": "body.structure.front_radiator_side_lh",
+              "position": [
+                -0.378,
+                0.1445,
+                0.468052
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.19,
+                0.25
+              ]
+            },
+            {
+              "id": "radiator-side-extension-lh",
+              "partId": "body.structure.front_radiator_side_extension_lh",
+              "position": [
+                -0.451,
+                0.2725,
+                0.45885
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.19,
+                0.25
+              ]
+            },
+            {
+              "id": "radiator-lower-bracket-rh",
+              "partId": "body.structure.front_radiator_lower_bracket_rh",
+              "position": [
+                0.295,
+                -0.12275,
+                0.40375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ]
+            },
+            {
+              "id": "front-cross-reinf-rh",
+              "partId": "body.structure.front_front_cross_reinf_rh",
+              "position": [
+                0.43,
+                -0.146,
+                0.493
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ]
+            },
+            {
+              "id": "radiator-side-rh",
+              "partId": "body.structure.front_radiator_side_rh",
+              "position": [
+                0.373,
+                0.1445,
+                0.468327
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.25
+              ]
+            },
+            {
+              "id": "radiator-side-extension-rh",
+              "partId": "body.structure.front_radiator_side_extension_rh",
+              "position": [
+                0.437,
+                0.2725,
+                0.45885
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.25
+              ]
+            },
+            {
+              "id": "front-cross-member",
+              "partId": "body.structure.front_front_cross_member",
+              "position": [
+                -0.0225,
+                -0.1065,
+                0.493
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ]
+            },
+            {
+              "id": "radiator-upper-support",
+              "partId": "body.structure.front_radiator_upper_support",
+              "position": [
+                0.0,
+                0.3875,
+                0.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ]
+            },
+            {
+              "id": "hood-lock-support",
+              "partId": "body.structure.front_hood_lock_support",
+              "position": [
+                0.0,
+                0.1435,
+                0.485701
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ]
+            },
+            {
+              "id": "hood-lock-mount",
+              "partId": "body.structure.front_hood_lock_mount",
+              "position": [
+                0.0,
+                0.405,
+                0.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "aprons",
+          "title": "Внутренние брызговики и стаканы стоек",
+          "instances": [
+            {
+              "id": "apron-main-lh",
+              "partId": "body.structure.front_apron_main_lh",
+              "position": [
+                -0.700412,
+                0.29527,
+                -0.215
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.34,
+                0.23,
+                -0.08
+              ]
+            },
+            {
+              "id": "apron-front-lh",
+              "partId": "body.structure.front_apron_front_lh",
+              "position": [
+                -0.5788,
+                0.235,
+                0.314
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.34,
+                0.23,
+                0.18
+              ]
+            },
+            {
+              "id": "apron-main-rh",
+              "partId": "body.structure.front_apron_main_rh",
+              "position": [
+                0.537847,
+                0.29415,
+                -0.215
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.34,
+                0.23,
+                -0.08
+              ]
+            },
+            {
+              "id": "apron-front-rh",
+              "partId": "body.structure.front_apron_front_rh",
+              "position": [
+                0.5608,
+                0.235,
+                0.314
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.34,
+                0.23,
+                0.18
+              ]
+            }
+          ]
+        },
+        {
+          "id": "brackets",
+          "title": "Кузовные опоры аккумулятора и двигателя",
+          "instances": [
+            {
+              "id": "battery-body-support",
+              "partId": "body.structure.front_battery_body_support",
+              "position": [
+                -0.5,
+                0.206,
+                0.234
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.32,
+                0
+              ]
+            },
+            {
+              "id": "engine-body-mount-rh",
+              "partId": "body.structure.front_engine_body_mount_rh",
+              "position": [
+                0.36,
+                0.164,
+                0.036
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.32,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hardware",
+          "title": "Крепёж и заглушки панелей",
+          "instances": [
+            {
+              "id": "extension-bolt-lh-1",
+              "partId": "body.structure.front_small_bolt_washer",
+              "position": [
+                -0.451,
+                0.23,
+                0.46093939
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.18
+              ]
+            },
+            {
+              "id": "extension-bolt-lh-2",
+              "partId": "body.structure.front_small_bolt_washer",
+              "position": [
+                -0.451,
+                0.32,
+                0.46530303
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.18
+              ]
+            },
+            {
+              "id": "apron-plug-lh",
+              "partId": "body.structure.front_small_plug_26",
+              "position": [
+                -0.70969172,
+                0.31629513,
+                -0.52
+              ],
+              "rotation": [
+                0,
+                -0.04229464576718509,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "extension-bolt-rh-1",
+              "partId": "body.structure.front_small_bolt_washer",
+              "position": [
+                0.437,
+                0.23,
+                0.46093939
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.18
+              ]
+            },
+            {
+              "id": "extension-bolt-rh-2",
+              "partId": "body.structure.front_small_bolt_washer",
+              "position": [
+                0.437,
+                0.32,
+                0.46530303
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.18
+              ]
+            },
+            {
+              "id": "apron-plug-rh",
+              "partId": "body.structure.front_small_plug_26",
+              "position": [
+                0.67159867,
+                0.31629513,
+                -0.52
+              ],
+              "rotation": [
+                0,
+                0.3833672353823779,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "radiator-support-plug",
+              "partId": "body.structure.front_hood_lock_plug_20",
+              "position": [
+                0,
+                0.09,
+                0.4887
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.18
+              ]
+            }
+          ]
+        },
+        {
+          "id": "existing-support",
+          "title": "Существующая нижняя опора рулевой рейки и распорки",
+          "instances": [
+            {
+              "partId": "engine.suspension.front_support_steering_member",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.085,
+                -0.12
+              ],
+              "id": "existing-member"
+            },
+            {
+              "partId": "engine.suspension.front_support_member_bolt",
+              "position": [
+                -0.539207165,
+                -0.11,
+                -0.357
+              ],
+              "rotation": [
+                3.141592654,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.065,
+                -0.095
+              ],
+              "id": "existing-member-bolt-1"
+            },
+            {
+              "partId": "engine.suspension.front_support_member_bolt",
+              "position": [
+                0.343078246,
+                -0.11,
+                -0.357
+              ],
+              "rotation": [
+                3.141592654,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.065,
+                -0.095
+              ],
+              "id": "existing-member-bolt-2"
+            },
+            {
+              "partId": "engine.suspension.front_support_brace",
+              "position": [
+                -0.499641155,
+                -0.1025,
+                -0.2015
+              ],
+              "rotation": [
+                0,
+                -0.275525905,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.0,
+                0.035
+              ],
+              "id": "existing-lh-brace"
+            },
+            {
+              "partId": "engine.suspension.front_support_brace",
+              "position": [
+                0.278401456,
+                -0.1025,
+                -0.2015
+              ],
+              "rotation": [
+                0,
+                0.193517728,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.0,
+                0.035
+              ],
+              "id": "existing-rh-brace"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rail-lh",
+        "rail-outer-lh",
+        "rail-extension-lh",
+        "bumper-mount-lh",
+        "front-member-gusset-lh",
+        "rail-support-bracket-lh",
+        "radiator-lower-bracket-lh",
+        "front-cross-reinf-lh",
+        "radiator-side-lh",
+        "radiator-side-extension-lh",
+        "apron-main-lh",
+        "apron-front-lh",
+        "rail-rh",
+        "rail-outer-rh",
+        "rail-extension-rh",
+        "bumper-mount-rh",
+        "front-member-gusset-rh",
+        "rail-support-bracket-rh",
+        "radiator-lower-bracket-rh",
+        "front-cross-reinf-rh",
+        "radiator-side-rh",
+        "radiator-side-extension-rh",
+        "apron-main-rh",
+        "apron-front-rh",
+        "front-cross-member",
+        "radiator-upper-support",
+        "hood-lock-support",
+        "hood-lock-mount",
+        "battery-body-support",
+        "engine-body-mount-rh",
+        "extension-bolt-lh-1",
+        "extension-bolt-lh-2",
+        "extension-bolt-rh-1",
+        "extension-bolt-rh-2",
+        "existing-member",
+        "existing-member-bolt-1",
+        "existing-member-bolt-2",
+        "existing-lh-brace",
+        "existing-rh-brace"
+      ]
+    },
+    {
+      "id": "body_front_radiator_frame",
+      "title": "Рамка радиатора и опора замка капота Toyota Raum",
+      "subtitle": "Передняя поперечина · боковые стойки · нижние и верхняя опоры",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция передней несущей части кузова GF-EXZ10 2000 2WD по EPC и существующей визуальной компоновке. Сечения и изгибы штамповок, посадки, толщины, сварные соединения и зазоры оценочные; точный кузовной обмер и VIN неизвестны. Стаканы согласованы с текущими визуальными верхними опорами стоек, радиаторная рамка с текущим радиатором. Щит моторного отсека и жабо будут отдельно. Не заводская CAD, не данные о прочности или инструкции ремонта.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-fender-apron-dash-panel-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/e86/e86db66e5553998b854ed763d9197a38.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/floor-side-member-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/b1c/b1c0612bb98c83eb5cdfb545fb0c4ab1.png",
+        "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012598/index.html"
+      ],
+      "direction": [
+        1.2,
+        0.8,
+        1.6
+      ],
+      "groups": [
+        {
+          "id": "radiator",
+          "title": "Радиаторная рамка и передняя поперечина",
+          "instances": [
+            {
+              "id": "radiator-lower-bracket-lh",
+              "partId": "body.structure.front_radiator_lower_bracket_lh",
+              "position": [
+                -0.295,
+                -0.12275,
+                0.40375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.19,
+                0.2
+              ]
+            },
+            {
+              "id": "front-cross-reinf-lh",
+              "partId": "body.structure.front_front_cross_reinf_lh",
+              "position": [
+                -0.47,
+                -0.145527,
+                0.493
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.19,
+                0.2
+              ]
+            },
+            {
+              "id": "radiator-side-lh",
+              "partId": "body.structure.front_radiator_side_lh",
+              "position": [
+                -0.378,
+                0.1445,
+                0.468052
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.19,
+                0.25
+              ]
+            },
+            {
+              "id": "radiator-side-extension-lh",
+              "partId": "body.structure.front_radiator_side_extension_lh",
+              "position": [
+                -0.451,
+                0.2725,
+                0.45885
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.19,
+                0.25
+              ]
+            },
+            {
+              "id": "radiator-lower-bracket-rh",
+              "partId": "body.structure.front_radiator_lower_bracket_rh",
+              "position": [
+                0.295,
+                -0.12275,
+                0.40375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ]
+            },
+            {
+              "id": "front-cross-reinf-rh",
+              "partId": "body.structure.front_front_cross_reinf_rh",
+              "position": [
+                0.43,
+                -0.146,
+                0.493
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ]
+            },
+            {
+              "id": "radiator-side-rh",
+              "partId": "body.structure.front_radiator_side_rh",
+              "position": [
+                0.373,
+                0.1445,
+                0.468327
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.25
+              ]
+            },
+            {
+              "id": "radiator-side-extension-rh",
+              "partId": "body.structure.front_radiator_side_extension_rh",
+              "position": [
+                0.437,
+                0.2725,
+                0.45885
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.25
+              ]
+            },
+            {
+              "id": "front-cross-member",
+              "partId": "body.structure.front_front_cross_member",
+              "position": [
+                -0.0225,
+                -0.1065,
+                0.493
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ]
+            },
+            {
+              "id": "radiator-upper-support",
+              "partId": "body.structure.front_radiator_upper_support",
+              "position": [
+                0.0,
+                0.3875,
+                0.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ]
+            },
+            {
+              "id": "hood-lock-support",
+              "partId": "body.structure.front_hood_lock_support",
+              "position": [
+                0.0,
+                0.1435,
+                0.485701
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ]
+            },
+            {
+              "id": "hood-lock-mount",
+              "partId": "body.structure.front_hood_lock_mount",
+              "position": [
+                0.0,
+                0.405,
+                0.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fasteners",
+          "title": "Крепёж и заглушка рамки",
+          "instances": [
+            {
+              "id": "extension-bolt-lh-1",
+              "partId": "body.structure.front_small_bolt_washer",
+              "position": [
+                -0.451,
+                0.23,
+                0.46093939
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.18
+              ]
+            },
+            {
+              "id": "extension-bolt-lh-2",
+              "partId": "body.structure.front_small_bolt_washer",
+              "position": [
+                -0.451,
+                0.32,
+                0.46530303
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.18
+              ]
+            },
+            {
+              "id": "extension-bolt-rh-1",
+              "partId": "body.structure.front_small_bolt_washer",
+              "position": [
+                0.437,
+                0.23,
+                0.46093939
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.18
+              ]
+            },
+            {
+              "id": "extension-bolt-rh-2",
+              "partId": "body.structure.front_small_bolt_washer",
+              "position": [
+                0.437,
+                0.32,
+                0.46530303
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.18
+              ]
+            },
+            {
+              "id": "radiator-support-plug",
+              "partId": "body.structure.front_hood_lock_plug_20",
+              "position": [
+                0,
+                0.09,
+                0.4887
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.18
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "radiator-lower-bracket-lh",
+        "front-cross-reinf-lh",
+        "radiator-side-lh",
+        "radiator-side-extension-lh",
+        "radiator-lower-bracket-rh",
+        "front-cross-reinf-rh",
+        "radiator-side-rh",
+        "radiator-side-extension-rh",
+        "front-cross-member",
+        "radiator-upper-support",
+        "hood-lock-support",
+        "hood-lock-mount",
+        "extension-bolt-lh-1",
+        "extension-bolt-lh-2",
+        "extension-bolt-rh-1",
+        "extension-bolt-rh-2"
       ]
     }
   ]
