@@ -68,6 +68,8 @@ for side,s in [('rh',1),('lh',-1)]:
  # The separate speaker assembly can pass through the canonical inner stamping.
  round_cut_x(q,s,310,-815,33)
  for a in (30,150,210):round_cut_x(q,s,310+60*cos(a*pi/180),-815+60*sin(a*pi/180),2.35)
+ # Separate external control-link guide mounts (illustrative).
+ for y,z in [(523,-1080),(523,-1180),(560,-1375)]:round_cut_x(q,s,y,z,2.75)
  door_save('inner-'+side,[q])
  # Belt reinforcement, real open hat section, separate from thin skins.
  st=[(pt(s,561,z,-6),22,4) for z in (-602,-660,-850,-1050,-1250,-1425)]

@@ -161383,6 +161383,2449 @@
         "connector-blade1-lh",
         "connector-blade2-lh"
       ]
+    },
+    {
+      "id": "body_front_door_links",
+      "title": "Тяги и направляющие передних дверей Toyota Raum EXZ10",
+      "subtitle": "Тяги · ручка · проходные направляющие · фиксаторы · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция наружных тяг управления передних дверей Toyota Raum EXZ10. Каталог подтверждает отдельные тяги, направляющую, фиксаторы, глушитель дребезга и ручку. Форма, маршрут, размеры, крепления и комплектация оценочные, не заводская CAD. Закрытые механизмы замка и привода намеренно не реконструированы; связи не предназначены для реальной работы или регулировки замка.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-lock-handle-05-1997-9705",
+        "https://parts.longotoyota.com/oem-parts/toyota-lock-knob-6974190k00c0",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705"
+      ],
+      "direction": [
+        1.5,
+        0.55,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "rh-links",
+          "title": "Внешние тяги правой двери",
+          "instances": [
+            {
+              "id": "remote-link-rh",
+              "partId": "body.structure.door_link_remote_link_rh",
+              "position": [
+                0.667299986,
+                0.527500004,
+                -1.158000022
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.06,
+                0.03
+              ]
+            },
+            {
+              "id": "outer-link-rh",
+              "partId": "body.structure.door_link_outer_link_rh",
+              "position": [
+                0.704838932,
+                0.493621737,
+                -1.282300532
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.045,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-knob",
+          "title": "Ручка, вертикальная тяга и верхняя направляющая правой двери",
+          "instances": [
+            {
+              "id": "knob-stem-rh",
+              "partId": "body.structure.door_link_knob_stem_rh",
+              "position": [
+                0.660549998,
+                0.571749985,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.12,
+                0.015
+              ]
+            },
+            {
+              "id": "control-knob-rh",
+              "partId": "body.structure.door_link_control_knob",
+              "position": [
+                0.66055,
+                0.5924,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.17,
+                0
+              ]
+            },
+            {
+              "id": "belt-guide-rh",
+              "partId": "body.structure.door_link_knob_belt_guide",
+              "position": [
+                0.66055,
+                0.5866,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.085,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-mount",
+          "title": "Проходные направляющие и крепёж правой двери",
+          "instances": [
+            {
+              "id": "support0-rh",
+              "partId": "body.structure.door_link_support0_rh",
+              "position": [
+                0.673919976,
+                0.519549996,
+                -1.080000043
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.04,
+                -0.04
+              ]
+            },
+            {
+              "id": "washer0-rh",
+              "partId": "body.structure.door_link_guide_washer",
+              "position": [
+                0.68299,
+                0.523,
+                -1.08
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                0.03
+              ]
+            },
+            {
+              "id": "screw0-rh",
+              "partId": "body.structure.door_link_guide_screw",
+              "position": [
+                0.68264,
+                0.523,
+                -1.08
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "nut0-rh",
+              "partId": "body.structure.door_link_guide_nut",
+              "position": [
+                0.69024,
+                0.523,
+                -1.08
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.025,
+                -0.035
+              ]
+            },
+            {
+              "id": "support1-rh",
+              "partId": "body.structure.door_link_support1_rh",
+              "position": [
+                0.673455,
+                0.519549996,
+                -1.179999948
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.04,
+                0.0
+              ]
+            },
+            {
+              "id": "washer1-rh",
+              "partId": "body.structure.door_link_guide_washer",
+              "position": [
+                0.68206,
+                0.523,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                0.03
+              ]
+            },
+            {
+              "id": "screw1-rh",
+              "partId": "body.structure.door_link_guide_screw",
+              "position": [
+                0.68171,
+                0.523,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "nut1-rh",
+              "partId": "body.structure.door_link_guide_nut",
+              "position": [
+                0.68931,
+                0.523,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.025,
+                -0.035
+              ]
+            },
+            {
+              "id": "support2-rh",
+              "partId": "body.structure.door_link_support2_rh",
+              "position": [
+                0.666399986,
+                0.555650026,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.04,
+                0.04
+              ]
+            },
+            {
+              "id": "washer2-rh",
+              "partId": "body.structure.door_link_guide_washer",
+              "position": [
+                0.67325,
+                0.56,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                0.03
+              ]
+            },
+            {
+              "id": "screw2-rh",
+              "partId": "body.structure.door_link_guide_screw",
+              "position": [
+                0.6729,
+                0.56,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "nut2-rh",
+              "partId": "body.structure.door_link_guide_nut",
+              "position": [
+                0.6815,
+                0.56,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.025,
+                -0.035
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-retain",
+          "title": "Антидребезговые втулки и фиксаторы правой двери",
+          "instances": [
+            {
+              "id": "silencer0-rh",
+              "partId": "body.structure.door_link_silencer",
+              "position": [
+                0.66655,
+                0.515,
+                -1.048
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.06,
+                -0.035
+              ]
+            },
+            {
+              "id": "silencer1-rh",
+              "partId": "body.structure.door_link_silencer",
+              "position": [
+                0.66655,
+                0.515,
+                -1.15
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.06,
+                0.0
+              ]
+            },
+            {
+              "id": "snap0-rh",
+              "partId": "body.structure.door_link_rod_snap",
+              "position": [
+                0.66655,
+                0.515,
+                -0.98
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.08,
+                -0.025
+              ]
+            },
+            {
+              "id": "snap1-rh",
+              "partId": "body.structure.door_link_rod_snap",
+              "position": [
+                0.66655,
+                0.515,
+                -1.215
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.08,
+                -0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-links",
+          "title": "Внешние тяги левой двери",
+          "instances": [
+            {
+              "id": "remote-link-lh",
+              "partId": "body.structure.door_link_remote_link_lh",
+              "position": [
+                -0.874200016,
+                0.527500004,
+                -1.158000022
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.06,
+                0.03
+              ]
+            },
+            {
+              "id": "outer-link-lh",
+              "partId": "body.structure.door_link_outer_link_lh",
+              "position": [
+                -0.911738932,
+                0.493621737,
+                -1.282300532
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.045,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-knob",
+          "title": "Ручка, вертикальная тяга и верхняя направляющая левой двери",
+          "instances": [
+            {
+              "id": "knob-stem-lh",
+              "partId": "body.structure.door_link_knob_stem_lh",
+              "position": [
+                -0.867449999,
+                0.571749985,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.12,
+                0.015
+              ]
+            },
+            {
+              "id": "control-knob-lh",
+              "partId": "body.structure.door_link_control_knob",
+              "position": [
+                -0.86745,
+                0.5924,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.17,
+                0
+              ]
+            },
+            {
+              "id": "belt-guide-lh",
+              "partId": "body.structure.door_link_knob_belt_guide",
+              "position": [
+                -0.86745,
+                0.5866,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.085,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-mount",
+          "title": "Проходные направляющие и крепёж левой двери",
+          "instances": [
+            {
+              "id": "support0-lh",
+              "partId": "body.structure.door_link_support0_lh",
+              "position": [
+                -0.880819976,
+                0.519549996,
+                -1.080000043
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.04,
+                -0.04
+              ]
+            },
+            {
+              "id": "washer0-lh",
+              "partId": "body.structure.door_link_guide_washer",
+              "position": [
+                -0.88989,
+                0.523,
+                -1.08
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                0.03
+              ]
+            },
+            {
+              "id": "screw0-lh",
+              "partId": "body.structure.door_link_guide_screw",
+              "position": [
+                -0.88954,
+                0.523,
+                -1.08
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "nut0-lh",
+              "partId": "body.structure.door_link_guide_nut",
+              "position": [
+                -0.89714,
+                0.523,
+                -1.08
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.025,
+                -0.035
+              ]
+            },
+            {
+              "id": "support1-lh",
+              "partId": "body.structure.door_link_support1_lh",
+              "position": [
+                -0.880355,
+                0.519549996,
+                -1.179999948
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.04,
+                0.0
+              ]
+            },
+            {
+              "id": "washer1-lh",
+              "partId": "body.structure.door_link_guide_washer",
+              "position": [
+                -0.88896,
+                0.523,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                0.03
+              ]
+            },
+            {
+              "id": "screw1-lh",
+              "partId": "body.structure.door_link_guide_screw",
+              "position": [
+                -0.88861,
+                0.523,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "nut1-lh",
+              "partId": "body.structure.door_link_guide_nut",
+              "position": [
+                -0.89621,
+                0.523,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.025,
+                -0.035
+              ]
+            },
+            {
+              "id": "support2-lh",
+              "partId": "body.structure.door_link_support2_lh",
+              "position": [
+                -0.873299986,
+                0.555650026,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.04,
+                0.04
+              ]
+            },
+            {
+              "id": "washer2-lh",
+              "partId": "body.structure.door_link_guide_washer",
+              "position": [
+                -0.88015,
+                0.56,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                0.03
+              ]
+            },
+            {
+              "id": "screw2-lh",
+              "partId": "body.structure.door_link_guide_screw",
+              "position": [
+                -0.8798,
+                0.56,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "nut2-lh",
+              "partId": "body.structure.door_link_guide_nut",
+              "position": [
+                -0.8884,
+                0.56,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.025,
+                -0.035
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-retain",
+          "title": "Антидребезговые втулки и фиксаторы левой двери",
+          "instances": [
+            {
+              "id": "silencer0-lh",
+              "partId": "body.structure.door_link_silencer",
+              "position": [
+                -0.87345,
+                0.515,
+                -1.048
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                -0.06,
+                -0.035
+              ]
+            },
+            {
+              "id": "silencer1-lh",
+              "partId": "body.structure.door_link_silencer",
+              "position": [
+                -0.87345,
+                0.515,
+                -1.15
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                -0.06,
+                0.0
+              ]
+            },
+            {
+              "id": "snap0-lh",
+              "partId": "body.structure.door_link_rod_snap",
+              "position": [
+                -0.87345,
+                0.515,
+                -0.98
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.08,
+                -0.025
+              ]
+            },
+            {
+              "id": "snap1-lh",
+              "partId": "body.structure.door_link_rod_snap",
+              "position": [
+                -0.87345,
+                0.515,
+                -1.215
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.08,
+                -0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-panel-context",
+          "title": "Существующая внутренняя панель и верхняя облицовка правой двери",
+          "instances": [
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.front_door_inner_rh",
+              "position": [
+                0.682861775,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-upper-rh",
+              "partId": "body.structure.door_trim_upper_rh",
+              "position": [
+                0.654601574,
+                0.530449986,
+                -0.973302573
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-handle-context",
+          "title": "Существующие ручки и наружный фиксатор правой двери",
+          "instances": [
+            {
+              "id": "existing-outer-arm-rh",
+              "partId": "body.structure.door_handle_link_arm_rh",
+              "position": [
+                0.72185421,
+                0.519674987,
+                -1.261600018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.055,
+                0
+              ]
+            },
+            {
+              "id": "existing-clip-rh",
+              "partId": "body.structure.door_handle_rod_clip",
+              "position": [
+                0.710154192,
+                0.509,
+                -1.2616
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "existing-bowl-rh",
+              "partId": "body.structure.door_inside_bowl_rh",
+              "position": [
+                0.67110002,
+                0.50999999,
+                -0.890000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lock-context",
+          "title": "Существующие закрытые замок и привод правой двери",
+          "instances": [
+            {
+              "id": "existing-latch-rh",
+              "partId": "body.structure.door_latch_housing_rh",
+              "position": [
+                0.706550002,
+                0.460000008,
+                -1.43791008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.09,
+                0.08
+              ]
+            },
+            {
+              "id": "existing-actuator-rh",
+              "partId": "body.structure.door_actuator_cover_rh",
+              "position": [
+                0.662499994,
+                0.455233335,
+                -1.364499986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.07,
+                -0.035
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-panel-context",
+          "title": "Существующая внутренняя панель и верхняя облицовка левой двери",
+          "instances": [
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.front_door_inner_lh",
+              "position": [
+                -0.889761746,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-upper-lh",
+              "partId": "body.structure.door_trim_upper_lh",
+              "position": [
+                -0.861501575,
+                0.530449986,
+                -0.973302573
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-handle-context",
+          "title": "Существующие ручки и наружный фиксатор левой двери",
+          "instances": [
+            {
+              "id": "existing-outer-arm-lh",
+              "partId": "body.structure.door_handle_link_arm_lh",
+              "position": [
+                -0.92875421,
+                0.519674987,
+                -1.261600018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.055,
+                0
+              ]
+            },
+            {
+              "id": "existing-clip-lh",
+              "partId": "body.structure.door_handle_rod_clip",
+              "position": [
+                -0.917054192,
+                0.509,
+                -1.2616
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.14,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "existing-bowl-lh",
+              "partId": "body.structure.door_inside_bowl_lh",
+              "position": [
+                -0.878000021,
+                0.50999999,
+                -0.890000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lock-context",
+          "title": "Существующие закрытые замок и привод левой двери",
+          "instances": [
+            {
+              "id": "existing-latch-lh",
+              "partId": "body.structure.door_latch_housing_lh",
+              "position": [
+                -0.913450003,
+                0.460000008,
+                -1.43791008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.09,
+                0.08
+              ]
+            },
+            {
+              "id": "existing-actuator-lh",
+              "partId": "body.structure.door_actuator_cover_lh",
+              "position": [
+                -0.869399995,
+                0.455233335,
+                -1.364499986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.07,
+                -0.035
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "remote-link-rh",
+        "outer-link-rh",
+        "knob-stem-rh",
+        "control-knob-rh",
+        "belt-guide-rh",
+        "support0-rh",
+        "washer0-rh",
+        "screw0-rh",
+        "nut0-rh",
+        "support1-rh",
+        "washer1-rh",
+        "screw1-rh",
+        "nut1-rh",
+        "support2-rh",
+        "washer2-rh",
+        "screw2-rh",
+        "nut2-rh",
+        "silencer0-rh",
+        "silencer1-rh",
+        "snap0-rh",
+        "snap1-rh",
+        "remote-link-lh",
+        "outer-link-lh",
+        "knob-stem-lh",
+        "control-knob-lh",
+        "belt-guide-lh",
+        "support0-lh",
+        "washer0-lh",
+        "screw0-lh",
+        "nut0-lh",
+        "support1-lh",
+        "washer1-lh",
+        "screw1-lh",
+        "nut1-lh",
+        "support2-lh",
+        "washer2-lh",
+        "screw2-lh",
+        "nut2-lh",
+        "silencer0-lh",
+        "silencer1-lh",
+        "snap0-lh",
+        "snap1-lh"
+      ]
+    },
+    {
+      "id": "body_front_door_link_rh",
+      "title": "Тяги правой передней двери",
+      "subtitle": "Тяги · ручка · проходные направляющие · фиксаторы · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция наружных тяг управления передних дверей Toyota Raum EXZ10. Каталог подтверждает отдельные тяги, направляющую, фиксаторы, глушитель дребезга и ручку. Форма, маршрут, размеры, крепления и комплектация оценочные, не заводская CAD. Закрытые механизмы замка и привода намеренно не реконструированы; связи не предназначены для реальной работы или регулировки замка.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-lock-handle-05-1997-9705",
+        "https://parts.longotoyota.com/oem-parts/toyota-lock-knob-6974190k00c0",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705"
+      ],
+      "direction": [
+        -1.25,
+        0.45,
+        1.8
+      ],
+      "groups": [
+        {
+          "id": "rh-links",
+          "title": "Внешние тяги правой двери",
+          "instances": [
+            {
+              "id": "remote-link-rh",
+              "partId": "body.structure.door_link_remote_link_rh",
+              "position": [
+                0.667299986,
+                0.527500004,
+                -1.158000022
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.06,
+                0.03
+              ]
+            },
+            {
+              "id": "outer-link-rh",
+              "partId": "body.structure.door_link_outer_link_rh",
+              "position": [
+                0.704838932,
+                0.493621737,
+                -1.282300532
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.045,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-knob",
+          "title": "Ручка, вертикальная тяга и верхняя направляющая правой двери",
+          "instances": [
+            {
+              "id": "knob-stem-rh",
+              "partId": "body.structure.door_link_knob_stem_rh",
+              "position": [
+                0.660549998,
+                0.571749985,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.12,
+                0.015
+              ]
+            },
+            {
+              "id": "control-knob-rh",
+              "partId": "body.structure.door_link_control_knob",
+              "position": [
+                0.66055,
+                0.5924,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.17,
+                0
+              ]
+            },
+            {
+              "id": "belt-guide-rh",
+              "partId": "body.structure.door_link_knob_belt_guide",
+              "position": [
+                0.66055,
+                0.5866,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.085,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-mount",
+          "title": "Проходные направляющие и крепёж правой двери",
+          "instances": [
+            {
+              "id": "support0-rh",
+              "partId": "body.structure.door_link_support0_rh",
+              "position": [
+                0.673919976,
+                0.519549996,
+                -1.080000043
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.04,
+                -0.04
+              ]
+            },
+            {
+              "id": "washer0-rh",
+              "partId": "body.structure.door_link_guide_washer",
+              "position": [
+                0.68299,
+                0.523,
+                -1.08
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                0.03
+              ]
+            },
+            {
+              "id": "screw0-rh",
+              "partId": "body.structure.door_link_guide_screw",
+              "position": [
+                0.68264,
+                0.523,
+                -1.08
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "nut0-rh",
+              "partId": "body.structure.door_link_guide_nut",
+              "position": [
+                0.69024,
+                0.523,
+                -1.08
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.025,
+                -0.035
+              ]
+            },
+            {
+              "id": "support1-rh",
+              "partId": "body.structure.door_link_support1_rh",
+              "position": [
+                0.673455,
+                0.519549996,
+                -1.179999948
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.04,
+                0.0
+              ]
+            },
+            {
+              "id": "washer1-rh",
+              "partId": "body.structure.door_link_guide_washer",
+              "position": [
+                0.68206,
+                0.523,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                0.03
+              ]
+            },
+            {
+              "id": "screw1-rh",
+              "partId": "body.structure.door_link_guide_screw",
+              "position": [
+                0.68171,
+                0.523,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "nut1-rh",
+              "partId": "body.structure.door_link_guide_nut",
+              "position": [
+                0.68931,
+                0.523,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.025,
+                -0.035
+              ]
+            },
+            {
+              "id": "support2-rh",
+              "partId": "body.structure.door_link_support2_rh",
+              "position": [
+                0.666399986,
+                0.555650026,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.04,
+                0.04
+              ]
+            },
+            {
+              "id": "washer2-rh",
+              "partId": "body.structure.door_link_guide_washer",
+              "position": [
+                0.67325,
+                0.56,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                0.03
+              ]
+            },
+            {
+              "id": "screw2-rh",
+              "partId": "body.structure.door_link_guide_screw",
+              "position": [
+                0.6729,
+                0.56,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "nut2-rh",
+              "partId": "body.structure.door_link_guide_nut",
+              "position": [
+                0.6815,
+                0.56,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.025,
+                -0.035
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-retain",
+          "title": "Антидребезговые втулки и фиксаторы правой двери",
+          "instances": [
+            {
+              "id": "silencer0-rh",
+              "partId": "body.structure.door_link_silencer",
+              "position": [
+                0.66655,
+                0.515,
+                -1.048
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.06,
+                -0.035
+              ]
+            },
+            {
+              "id": "silencer1-rh",
+              "partId": "body.structure.door_link_silencer",
+              "position": [
+                0.66655,
+                0.515,
+                -1.15
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.06,
+                0.0
+              ]
+            },
+            {
+              "id": "snap0-rh",
+              "partId": "body.structure.door_link_rod_snap",
+              "position": [
+                0.66655,
+                0.515,
+                -0.98
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.08,
+                -0.025
+              ]
+            },
+            {
+              "id": "snap1-rh",
+              "partId": "body.structure.door_link_rod_snap",
+              "position": [
+                0.66655,
+                0.515,
+                -1.215
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.08,
+                -0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-panel-context",
+          "title": "Существующая внутренняя панель и верхняя облицовка правой двери",
+          "instances": [
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.front_door_inner_rh",
+              "position": [
+                0.682861775,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-upper-rh",
+              "partId": "body.structure.door_trim_upper_rh",
+              "position": [
+                0.654601574,
+                0.530449986,
+                -0.973302573
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-handle-context",
+          "title": "Существующие ручки и наружный фиксатор правой двери",
+          "instances": [
+            {
+              "id": "existing-outer-arm-rh",
+              "partId": "body.structure.door_handle_link_arm_rh",
+              "position": [
+                0.72185421,
+                0.519674987,
+                -1.261600018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.055,
+                0
+              ]
+            },
+            {
+              "id": "existing-clip-rh",
+              "partId": "body.structure.door_handle_rod_clip",
+              "position": [
+                0.710154192,
+                0.509,
+                -1.2616
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "existing-bowl-rh",
+              "partId": "body.structure.door_inside_bowl_rh",
+              "position": [
+                0.67110002,
+                0.50999999,
+                -0.890000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lock-context",
+          "title": "Существующие закрытые замок и привод правой двери",
+          "instances": [
+            {
+              "id": "existing-latch-rh",
+              "partId": "body.structure.door_latch_housing_rh",
+              "position": [
+                0.706550002,
+                0.460000008,
+                -1.43791008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.09,
+                0.08
+              ]
+            },
+            {
+              "id": "existing-actuator-rh",
+              "partId": "body.structure.door_actuator_cover_rh",
+              "position": [
+                0.662499994,
+                0.455233335,
+                -1.364499986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.07,
+                -0.035
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "remote-link-rh",
+        "outer-link-rh",
+        "knob-stem-rh",
+        "control-knob-rh",
+        "belt-guide-rh",
+        "support0-rh",
+        "washer0-rh",
+        "screw0-rh",
+        "nut0-rh",
+        "support1-rh",
+        "washer1-rh",
+        "screw1-rh",
+        "nut1-rh",
+        "support2-rh",
+        "washer2-rh",
+        "screw2-rh",
+        "nut2-rh",
+        "silencer0-rh",
+        "silencer1-rh",
+        "snap0-rh",
+        "snap1-rh"
+      ]
+    },
+    {
+      "id": "body_front_door_link_lh",
+      "title": "Тяги левой передней двери",
+      "subtitle": "Тяги · ручка · проходные направляющие · фиксаторы · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция наружных тяг управления передних дверей Toyota Raum EXZ10. Каталог подтверждает отдельные тяги, направляющую, фиксаторы, глушитель дребезга и ручку. Форма, маршрут, размеры, крепления и комплектация оценочные, не заводская CAD. Закрытые механизмы замка и привода намеренно не реконструированы; связи не предназначены для реальной работы или регулировки замка.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-lock-handle-05-1997-9705",
+        "https://parts.longotoyota.com/oem-parts/toyota-lock-knob-6974190k00c0",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705"
+      ],
+      "direction": [
+        1.25,
+        0.45,
+        1.8
+      ],
+      "groups": [
+        {
+          "id": "lh-links",
+          "title": "Внешние тяги левой двери",
+          "instances": [
+            {
+              "id": "remote-link-lh",
+              "partId": "body.structure.door_link_remote_link_lh",
+              "position": [
+                -0.874200016,
+                0.527500004,
+                -1.158000022
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.06,
+                0.03
+              ]
+            },
+            {
+              "id": "outer-link-lh",
+              "partId": "body.structure.door_link_outer_link_lh",
+              "position": [
+                -0.911738932,
+                0.493621737,
+                -1.282300532
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.045,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-knob",
+          "title": "Ручка, вертикальная тяга и верхняя направляющая левой двери",
+          "instances": [
+            {
+              "id": "knob-stem-lh",
+              "partId": "body.structure.door_link_knob_stem_lh",
+              "position": [
+                -0.867449999,
+                0.571749985,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.12,
+                0.015
+              ]
+            },
+            {
+              "id": "control-knob-lh",
+              "partId": "body.structure.door_link_control_knob",
+              "position": [
+                -0.86745,
+                0.5924,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.17,
+                0
+              ]
+            },
+            {
+              "id": "belt-guide-lh",
+              "partId": "body.structure.door_link_knob_belt_guide",
+              "position": [
+                -0.86745,
+                0.5866,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.085,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-mount",
+          "title": "Проходные направляющие и крепёж левой двери",
+          "instances": [
+            {
+              "id": "support0-lh",
+              "partId": "body.structure.door_link_support0_lh",
+              "position": [
+                -0.880819976,
+                0.519549996,
+                -1.080000043
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.04,
+                -0.04
+              ]
+            },
+            {
+              "id": "washer0-lh",
+              "partId": "body.structure.door_link_guide_washer",
+              "position": [
+                -0.88989,
+                0.523,
+                -1.08
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                0.03
+              ]
+            },
+            {
+              "id": "screw0-lh",
+              "partId": "body.structure.door_link_guide_screw",
+              "position": [
+                -0.88954,
+                0.523,
+                -1.08
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "nut0-lh",
+              "partId": "body.structure.door_link_guide_nut",
+              "position": [
+                -0.89714,
+                0.523,
+                -1.08
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.025,
+                -0.035
+              ]
+            },
+            {
+              "id": "support1-lh",
+              "partId": "body.structure.door_link_support1_lh",
+              "position": [
+                -0.880355,
+                0.519549996,
+                -1.179999948
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.04,
+                0.0
+              ]
+            },
+            {
+              "id": "washer1-lh",
+              "partId": "body.structure.door_link_guide_washer",
+              "position": [
+                -0.88896,
+                0.523,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                0.03
+              ]
+            },
+            {
+              "id": "screw1-lh",
+              "partId": "body.structure.door_link_guide_screw",
+              "position": [
+                -0.88861,
+                0.523,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "nut1-lh",
+              "partId": "body.structure.door_link_guide_nut",
+              "position": [
+                -0.89621,
+                0.523,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.025,
+                -0.035
+              ]
+            },
+            {
+              "id": "support2-lh",
+              "partId": "body.structure.door_link_support2_lh",
+              "position": [
+                -0.873299986,
+                0.555650026,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.04,
+                0.04
+              ]
+            },
+            {
+              "id": "washer2-lh",
+              "partId": "body.structure.door_link_guide_washer",
+              "position": [
+                -0.88015,
+                0.56,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                0.03
+              ]
+            },
+            {
+              "id": "screw2-lh",
+              "partId": "body.structure.door_link_guide_screw",
+              "position": [
+                -0.8798,
+                0.56,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "nut2-lh",
+              "partId": "body.structure.door_link_guide_nut",
+              "position": [
+                -0.8884,
+                0.56,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.025,
+                -0.035
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-retain",
+          "title": "Антидребезговые втулки и фиксаторы левой двери",
+          "instances": [
+            {
+              "id": "silencer0-lh",
+              "partId": "body.structure.door_link_silencer",
+              "position": [
+                -0.87345,
+                0.515,
+                -1.048
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                -0.06,
+                -0.035
+              ]
+            },
+            {
+              "id": "silencer1-lh",
+              "partId": "body.structure.door_link_silencer",
+              "position": [
+                -0.87345,
+                0.515,
+                -1.15
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                -0.06,
+                0.0
+              ]
+            },
+            {
+              "id": "snap0-lh",
+              "partId": "body.structure.door_link_rod_snap",
+              "position": [
+                -0.87345,
+                0.515,
+                -0.98
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.08,
+                -0.025
+              ]
+            },
+            {
+              "id": "snap1-lh",
+              "partId": "body.structure.door_link_rod_snap",
+              "position": [
+                -0.87345,
+                0.515,
+                -1.215
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.08,
+                -0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-panel-context",
+          "title": "Существующая внутренняя панель и верхняя облицовка левой двери",
+          "instances": [
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.front_door_inner_lh",
+              "position": [
+                -0.889761746,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-upper-lh",
+              "partId": "body.structure.door_trim_upper_lh",
+              "position": [
+                -0.861501575,
+                0.530449986,
+                -0.973302573
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-handle-context",
+          "title": "Существующие ручки и наружный фиксатор левой двери",
+          "instances": [
+            {
+              "id": "existing-outer-arm-lh",
+              "partId": "body.structure.door_handle_link_arm_lh",
+              "position": [
+                -0.92875421,
+                0.519674987,
+                -1.261600018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.055,
+                0
+              ]
+            },
+            {
+              "id": "existing-clip-lh",
+              "partId": "body.structure.door_handle_rod_clip",
+              "position": [
+                -0.917054192,
+                0.509,
+                -1.2616
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.14,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "existing-bowl-lh",
+              "partId": "body.structure.door_inside_bowl_lh",
+              "position": [
+                -0.878000021,
+                0.50999999,
+                -0.890000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lock-context",
+          "title": "Существующие закрытые замок и привод левой двери",
+          "instances": [
+            {
+              "id": "existing-latch-lh",
+              "partId": "body.structure.door_latch_housing_lh",
+              "position": [
+                -0.913450003,
+                0.460000008,
+                -1.43791008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.09,
+                0.08
+              ]
+            },
+            {
+              "id": "existing-actuator-lh",
+              "partId": "body.structure.door_actuator_cover_lh",
+              "position": [
+                -0.869399995,
+                0.455233335,
+                -1.364499986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.07,
+                -0.035
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "remote-link-lh",
+        "outer-link-lh",
+        "knob-stem-lh",
+        "control-knob-lh",
+        "belt-guide-lh",
+        "support0-lh",
+        "washer0-lh",
+        "screw0-lh",
+        "nut0-lh",
+        "support1-lh",
+        "washer1-lh",
+        "screw1-lh",
+        "nut1-lh",
+        "support2-lh",
+        "washer2-lh",
+        "screw2-lh",
+        "nut2-lh",
+        "silencer0-lh",
+        "silencer1-lh",
+        "snap0-lh",
+        "snap1-lh"
+      ]
     }
   ]
 }

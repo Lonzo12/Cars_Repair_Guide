@@ -134,6 +134,8 @@ for side,s in [('rh',1),('lh',-1)]:
   f,r=lim(Y1);z=f+(r-f)*u
   return at(s,(face(Y1,z)-2.7)+(770.0-(face(Y1,z)-2.7))*v,Y1+1.5+2.4*sin(pi*v/2),z)
  lip=sheet('door_trim.'+side+'.belt_return_lip',top,72,8,(0,-1.2,0),upper)
+ # Vertical lock-control knob guide opening in the return lip.
+ cut(lip,cyl('_lock_knob_vertical_guide_passage',4.35,22,at(s,764,586.5,-1375),upper,64))
  own('upper-'+side,[q,lip],side,'panel',ex(-.18,.08))
  # Upholstery insert and its resilient backing; same original curve in both.
  def fabricp(u,v,dx):
