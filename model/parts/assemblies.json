@@ -163826,6 +163826,1216 @@
         "snap0-lh",
         "snap1-lh"
       ]
+    },
+    {
+      "id": "body_rear_slide_doors",
+      "title": "Задние сдвижные двери Toyota Raum EXZ10",
+      "subtitle": "Наружные панели · внутренние штамповки · оконные рамки · усилители",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция задних сдвижных дверей Toyota Raum EXZ10 по каталогу и фотографиям первого поколения. Форма, размеры, профиль, проёмы и взаимное положение оценочные, не заводская CAD; не расчёт прочности или бокового удара. Сварные детали показаны раздельно для изучения. Положение роликов, кинематика, стекло, замки и отделка уточняются отдельно.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-panel-glass-05-1997-9705",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705"
+      ],
+      "direction": [
+        1.65,
+        0.52,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "rh-shell",
+          "title": "Наружная и внутренняя штамповки правой двери",
+          "instances": [
+            {
+              "id": "outer-rh",
+              "partId": "body.structure.rear_slide_door_outer_rh",
+              "position": [
+                0.715002865,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "inner-rh",
+              "partId": "body.structure.rear_slide_door_inner_rh",
+              "position": [
+                0.674680203,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-reinforcement",
+          "title": "Боковой и подоконный усилители и кронштейн правой двери",
+          "instances": [
+            {
+              "id": "belt-reinf-rh",
+              "partId": "body.structure.rear_slide_door_belt_reinf_rh",
+              "position": [
+                0.703349978,
+                0.582000285,
+                -2.024027824
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.085,
+                0
+              ]
+            },
+            {
+              "id": "intrusion-beam-rh",
+              "partId": "body.structure.rear_slide_door_intrusion_beam_rh",
+              "position": [
+                0.715301752,
+                0.385980532,
+                -2.019427538
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                -0.07,
+                0
+              ]
+            },
+            {
+              "id": "bracket-rh",
+              "partId": "body.structure.rear_slide_door_bracket_rh",
+              "position": [
+                0.678879321,
+                0.497000009,
+                -2.404999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.045,
+                -0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-frame",
+          "title": "Оконная рамка и разделительная планка правой двери",
+          "instances": [
+            {
+              "id": "window-frame-rh",
+              "partId": "body.structure.rear_slide_door_window_frame_rh",
+              "position": [
+                0.646763235,
+                0.846999973,
+                -2.062607169
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.18,
+                0
+              ]
+            },
+            {
+              "id": "division-rh",
+              "partId": "body.structure.rear_slide_door_division_rh",
+              "position": [
+                0.645143002,
+                0.86618793,
+                -2.319574952
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.12,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guides",
+          "title": "Нижние направляющие стекла правой двери",
+          "instances": [
+            {
+              "id": "front-guide-rh",
+              "partId": "body.structure.rear_slide_door_front_guide_rh",
+              "position": [
+                0.69184947,
+                0.4233841,
+                -1.639499247
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.05,
+                0.085
+              ]
+            },
+            {
+              "id": "rear-guide-rh",
+              "partId": "body.structure.rear_slide_door_rear_guide_rh",
+              "position": [
+                0.691621393,
+                0.423229679,
+                -2.293504238
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.05,
+                -0.085
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-shell",
+          "title": "Наружная и внутренняя штамповки левой двери",
+          "instances": [
+            {
+              "id": "outer-lh",
+              "partId": "body.structure.rear_slide_door_outer_lh",
+              "position": [
+                -0.922879726,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "inner-lh",
+              "partId": "body.structure.rear_slide_door_inner_lh",
+              "position": [
+                -0.882022679,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-reinforcement",
+          "title": "Боковой и подоконный усилители и кронштейн левой двери",
+          "instances": [
+            {
+              "id": "belt-reinf-lh",
+              "partId": "body.structure.rear_slide_door_belt_reinf_lh",
+              "position": [
+                -0.910883933,
+                0.582000285,
+                -2.024027824
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.085,
+                0
+              ]
+            },
+            {
+              "id": "intrusion-beam-lh",
+              "partId": "body.structure.rear_slide_door_intrusion_beam_lh",
+              "position": [
+                -0.922201782,
+                0.385980532,
+                -2.019425988
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                -0.07,
+                0
+              ]
+            },
+            {
+              "id": "bracket-lh",
+              "partId": "body.structure.rear_slide_door_bracket_lh",
+              "position": [
+                -0.886188239,
+                0.497000009,
+                -2.404999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.045,
+                -0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-frame",
+          "title": "Оконная рамка и разделительная планка левой двери",
+          "instances": [
+            {
+              "id": "window-frame-lh",
+              "partId": "body.structure.rear_slide_door_window_frame_lh",
+              "position": [
+                -0.853663236,
+                0.846999973,
+                -2.062607169
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.18,
+                0
+              ]
+            },
+            {
+              "id": "division-lh",
+              "partId": "body.structure.rear_slide_door_division_lh",
+              "position": [
+                -0.852043003,
+                0.86618793,
+                -2.319574952
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0.12,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guides",
+          "title": "Нижние направляющие стекла левой двери",
+          "instances": [
+            {
+              "id": "front-guide-lh",
+              "partId": "body.structure.rear_slide_door_front_guide_lh",
+              "position": [
+                -0.89874953,
+                0.4233841,
+                -1.639499247
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.05,
+                0.085
+              ]
+            },
+            {
+              "id": "rear-guide-lh",
+              "partId": "body.structure.rear_slide_door_rear_guide_lh",
+              "position": [
+                -0.898521394,
+                0.423229679,
+                -2.293504238
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.05,
+                -0.085
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующий проём кузова (правая сторона)",
+          "instances": [
+            {
+              "partId": "body.structure.side_b_pillar_rh",
+              "position": [
+                0.639149994,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.05,
+                0
+              ],
+              "id": "existing-b-pillar-rh"
+            },
+            {
+              "partId": "body.structure.side_rocker_rh",
+              "position": [
+                0.697650015,
+                0.170036912,
+                -1.550888002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.22,
+                -0.09,
+                0
+              ],
+              "id": "existing-rocker-rh"
+            },
+            {
+              "partId": "body.structure.side_roof_rail_rh",
+              "position": [
+                0.581649989,
+                1.142500818,
+                -2.107479095
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.18,
+                0
+              ],
+              "id": "existing-roof-rail-rh"
+            },
+            {
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.26,
+                0.02,
+                0
+              ],
+              "id": "existing-quarter-rh"
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующий проём кузова (левая сторона)",
+          "instances": [
+            {
+              "partId": "body.structure.side_b_pillar_lh",
+              "position": [
+                -0.846050024,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.05,
+                0
+              ],
+              "id": "existing-b-pillar-lh"
+            },
+            {
+              "partId": "body.structure.side_rocker_lh",
+              "position": [
+                -0.904550016,
+                0.170036912,
+                -1.550888002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.22,
+                -0.09,
+                0
+              ],
+              "id": "existing-rocker-lh"
+            },
+            {
+              "partId": "body.structure.side_roof_rail_lh",
+              "position": [
+                -0.788550019,
+                1.142500818,
+                -2.107479095
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.18,
+                0
+              ],
+              "id": "existing-roof-rail-lh"
+            },
+            {
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.26,
+                0.02,
+                0
+              ],
+              "id": "existing-quarter-lh"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "outer-rh",
+        "inner-rh",
+        "belt-reinf-rh",
+        "intrusion-beam-rh",
+        "bracket-rh",
+        "window-frame-rh",
+        "division-rh",
+        "front-guide-rh",
+        "rear-guide-rh",
+        "outer-lh",
+        "inner-lh",
+        "belt-reinf-lh",
+        "intrusion-beam-lh",
+        "bracket-lh",
+        "window-frame-lh",
+        "division-lh",
+        "front-guide-lh",
+        "rear-guide-lh"
+      ]
+    },
+    {
+      "id": "body_rear_slide_door_rh",
+      "title": "Правая задняя сдвижная дверь Toyota Raum EXZ10",
+      "subtitle": "Наружные панели · внутренние штамповки · оконные рамки · усилители",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция задних сдвижных дверей Toyota Raum EXZ10 по каталогу и фотографиям первого поколения. Форма, размеры, профиль, проёмы и взаимное положение оценочные, не заводская CAD; не расчёт прочности или бокового удара. Сварные детали показаны раздельно для изучения. Положение роликов, кинематика, стекло, замки и отделка уточняются отдельно.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-panel-glass-05-1997-9705",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705"
+      ],
+      "direction": [
+        1.65,
+        0.28,
+        0.5
+      ],
+      "groups": [
+        {
+          "id": "rh-shell",
+          "title": "Наружная и внутренняя штамповки правой двери",
+          "instances": [
+            {
+              "id": "outer-rh",
+              "partId": "body.structure.rear_slide_door_outer_rh",
+              "position": [
+                0.715002865,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "inner-rh",
+              "partId": "body.structure.rear_slide_door_inner_rh",
+              "position": [
+                0.674680203,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-reinforcement",
+          "title": "Боковой и подоконный усилители и кронштейн правой двери",
+          "instances": [
+            {
+              "id": "belt-reinf-rh",
+              "partId": "body.structure.rear_slide_door_belt_reinf_rh",
+              "position": [
+                0.703349978,
+                0.582000285,
+                -2.024027824
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.085,
+                0
+              ]
+            },
+            {
+              "id": "intrusion-beam-rh",
+              "partId": "body.structure.rear_slide_door_intrusion_beam_rh",
+              "position": [
+                0.715301752,
+                0.385980532,
+                -2.019427538
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                -0.07,
+                0
+              ]
+            },
+            {
+              "id": "bracket-rh",
+              "partId": "body.structure.rear_slide_door_bracket_rh",
+              "position": [
+                0.678879321,
+                0.497000009,
+                -2.404999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.045,
+                -0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-frame",
+          "title": "Оконная рамка и разделительная планка правой двери",
+          "instances": [
+            {
+              "id": "window-frame-rh",
+              "partId": "body.structure.rear_slide_door_window_frame_rh",
+              "position": [
+                0.646763235,
+                0.846999973,
+                -2.062607169
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.18,
+                0
+              ]
+            },
+            {
+              "id": "division-rh",
+              "partId": "body.structure.rear_slide_door_division_rh",
+              "position": [
+                0.645143002,
+                0.86618793,
+                -2.319574952
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.12,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guides",
+          "title": "Нижние направляющие стекла правой двери",
+          "instances": [
+            {
+              "id": "front-guide-rh",
+              "partId": "body.structure.rear_slide_door_front_guide_rh",
+              "position": [
+                0.69184947,
+                0.4233841,
+                -1.639499247
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.05,
+                0.085
+              ]
+            },
+            {
+              "id": "rear-guide-rh",
+              "partId": "body.structure.rear_slide_door_rear_guide_rh",
+              "position": [
+                0.691621393,
+                0.423229679,
+                -2.293504238
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.05,
+                -0.085
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующий проём кузова (правая сторона)",
+          "instances": [
+            {
+              "partId": "body.structure.side_b_pillar_rh",
+              "position": [
+                0.639149994,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.05,
+                0
+              ],
+              "id": "existing-b-pillar-rh"
+            },
+            {
+              "partId": "body.structure.side_rocker_rh",
+              "position": [
+                0.697650015,
+                0.170036912,
+                -1.550888002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.22,
+                -0.09,
+                0
+              ],
+              "id": "existing-rocker-rh"
+            },
+            {
+              "partId": "body.structure.side_roof_rail_rh",
+              "position": [
+                0.581649989,
+                1.142500818,
+                -2.107479095
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.18,
+                0
+              ],
+              "id": "existing-roof-rail-rh"
+            },
+            {
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.26,
+                0.02,
+                0
+              ],
+              "id": "existing-quarter-rh"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "outer-rh",
+        "inner-rh",
+        "belt-reinf-rh",
+        "intrusion-beam-rh",
+        "bracket-rh",
+        "window-frame-rh",
+        "division-rh",
+        "front-guide-rh",
+        "rear-guide-rh"
+      ]
+    },
+    {
+      "id": "body_rear_slide_door_lh",
+      "title": "Левая задняя сдвижная дверь Toyota Raum EXZ10",
+      "subtitle": "Наружные панели · внутренние штамповки · оконные рамки · усилители",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция задних сдвижных дверей Toyota Raum EXZ10 по каталогу и фотографиям первого поколения. Форма, размеры, профиль, проёмы и взаимное положение оценочные, не заводская CAD; не расчёт прочности или бокового удара. Сварные детали показаны раздельно для изучения. Положение роликов, кинематика, стекло, замки и отделка уточняются отдельно.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-panel-glass-05-1997-9705",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705"
+      ],
+      "direction": [
+        -1.65,
+        0.28,
+        0.5
+      ],
+      "groups": [
+        {
+          "id": "lh-shell",
+          "title": "Наружная и внутренняя штамповки левой двери",
+          "instances": [
+            {
+              "id": "outer-lh",
+              "partId": "body.structure.rear_slide_door_outer_lh",
+              "position": [
+                -0.922879726,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "inner-lh",
+              "partId": "body.structure.rear_slide_door_inner_lh",
+              "position": [
+                -0.882022679,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-reinforcement",
+          "title": "Боковой и подоконный усилители и кронштейн левой двери",
+          "instances": [
+            {
+              "id": "belt-reinf-lh",
+              "partId": "body.structure.rear_slide_door_belt_reinf_lh",
+              "position": [
+                -0.910883933,
+                0.582000285,
+                -2.024027824
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.085,
+                0
+              ]
+            },
+            {
+              "id": "intrusion-beam-lh",
+              "partId": "body.structure.rear_slide_door_intrusion_beam_lh",
+              "position": [
+                -0.922201782,
+                0.385980532,
+                -2.019425988
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                -0.07,
+                0
+              ]
+            },
+            {
+              "id": "bracket-lh",
+              "partId": "body.structure.rear_slide_door_bracket_lh",
+              "position": [
+                -0.886188239,
+                0.497000009,
+                -2.404999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.045,
+                -0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-frame",
+          "title": "Оконная рамка и разделительная планка левой двери",
+          "instances": [
+            {
+              "id": "window-frame-lh",
+              "partId": "body.structure.rear_slide_door_window_frame_lh",
+              "position": [
+                -0.853663236,
+                0.846999973,
+                -2.062607169
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.18,
+                0
+              ]
+            },
+            {
+              "id": "division-lh",
+              "partId": "body.structure.rear_slide_door_division_lh",
+              "position": [
+                -0.852043003,
+                0.86618793,
+                -2.319574952
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0.12,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guides",
+          "title": "Нижние направляющие стекла левой двери",
+          "instances": [
+            {
+              "id": "front-guide-lh",
+              "partId": "body.structure.rear_slide_door_front_guide_lh",
+              "position": [
+                -0.89874953,
+                0.4233841,
+                -1.639499247
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.05,
+                0.085
+              ]
+            },
+            {
+              "id": "rear-guide-lh",
+              "partId": "body.structure.rear_slide_door_rear_guide_lh",
+              "position": [
+                -0.898521394,
+                0.423229679,
+                -2.293504238
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.05,
+                -0.085
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующий проём кузова (левая сторона)",
+          "instances": [
+            {
+              "partId": "body.structure.side_b_pillar_lh",
+              "position": [
+                -0.846050024,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.05,
+                0
+              ],
+              "id": "existing-b-pillar-lh"
+            },
+            {
+              "partId": "body.structure.side_rocker_lh",
+              "position": [
+                -0.904550016,
+                0.170036912,
+                -1.550888002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.22,
+                -0.09,
+                0
+              ],
+              "id": "existing-rocker-lh"
+            },
+            {
+              "partId": "body.structure.side_roof_rail_lh",
+              "position": [
+                -0.788550019,
+                1.142500818,
+                -2.107479095
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.18,
+                0
+              ],
+              "id": "existing-roof-rail-lh"
+            },
+            {
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.26,
+                0.02,
+                0
+              ],
+              "id": "existing-quarter-lh"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "outer-lh",
+        "inner-lh",
+        "belt-reinf-lh",
+        "intrusion-beam-lh",
+        "bracket-lh",
+        "window-frame-lh",
+        "division-lh",
+        "front-guide-lh",
+        "rear-guide-lh"
+      ]
     }
   ]
 }

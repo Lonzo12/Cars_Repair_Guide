@@ -3,10 +3,10 @@ import fs from 'node:fs';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_front_door_handles'),r=getAssembly(vid,'body_front_door_handle_rh'),l=getAssembly(vid,'body_front_door_handle_lh');
-for(const [x,n,v,u] of [[a,40,38,23],[r,20,19,16],[l,20,19,16],[car,5241,2599,2185]]){
+for(const [x,n,v,u] of [[a,40,38,23],[r,20,19,16],[l,20,19,16],[car,5259,2617,2203]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2297);
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2315);
 const np=parts.filter(p=>p.id.startsWith('body.structure.door_handle_'));assert.equal(np.length,21);
 for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(a);
@@ -29,5 +29,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(19);await p.context().setOffline(false);
  await p.goto(root+'/'+partHref(vid,'body.structure.door_handle_paddle_rh'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert.deepEqual(errors,[]);
- console.log('BODY_DOOR_HANDLE_BROWSER_PASS: 2297 catalog models, 21 new models; 38 instances, 2 canonical outer panels; handles, brackets, cylinders and separate hardware, local assemblies, explode, mobile and offline');
+ console.log('BODY_DOOR_HANDLE_BROWSER_PASS: 2315 catalog models, 21 new models; 38 instances, 2 canonical outer panels; handles, brackets, cylinders and separate hardware, local assemblies, explode, mobile and offline');
 }finally{await browser.close()}
