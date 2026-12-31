@@ -142,13 +142,25 @@ def pane_mesh(n,outline,sg,offset,thickness,mat):
 def inset(outline,factor):
  cy=sum(y for y,z in outline)/len(outline);cz=sum(z for y,z in outline)/len(outline)
  return [(mix(cy,y,factor),mix(cz,z,factor)) for y,z in outline]
+# Centre rail recess: a genuine open aperture in the reconstructed quarter.
+# The fuel filler aperture is below it, and the fixed window remains above.
+def slide_rail_opening(low,sg):
+ cut(low,box('_sliding_rail_recess',(X0+sg*790,580,-2860),(420,36,784),dark,0))
+ for z in (-2530,-2730,-2930,-3130,-3230):
+  c=cyl('_rail_protector_mount_bore',2.5,210,(X0+sg*790,603,z),zinc,32)
+  c.rotation_euler.y=pi/2;cut(low,c)
+import os
+rail_only=os.environ.get('RAIL_ONLY')=='1'
+old_positions=json.loads((P/'body_quarter_positions.json').read_text()) if rail_only else {}
 for side,sg in [('rh',1),('lh',-1)]:
  low=sheet('quarter.'+side+'.curved_lower_arch_skin',lambda u,v:quarter_lower(u,v,sg),84,40,(-sg*1.4,0,0),steel)
  up=sheet('quarter.'+side+'.upper_window_frame',lambda u,v:quarter_upper(u,v,sg),80,42,(-sg*1.4,0,0),steel)
  cut(up,prism('_quarter_window_opening',outerwin,X0-1200,X0+1200,metal))
  if sg<0:
   cut(low,box('_fuel_door_aperture',(-930,485,-2580),(160,124,132),dark,12))
- save('panel-'+side,[low,up])
+ slide_rail_opening(low,sg)
+ save('panel-'+side,[low,up],[v*1000 for v in old_positions['panel-'+side]] if rail_only else None)
+ if rail_only:continue
  # Separate outer wheelhouse arch shell, just inside outer quarter skin.
  def wheelhouse(u,v):
   a=pi*(.24+.76*u);x=X0+sg*mix(813,690,v);r=mix(348,342,v)
@@ -164,6 +176,8 @@ for side,sg in [('rh',1),('lh',-1)]:
  save('glass-'+side,[pane_mesh('quarter.'+side+'.green_glazing',outline,sg,-.5,2.8,glass)])
  dline=inset(outerwin,.975)
  save('glass-dam-'+side,[tube('quarter.'+side+'.closed_adhesive_dam',[(sx(y,z,sg,True)-sg*5.5,y,z) for y,z in dline],2.5,rubber,True)])
+if rail_only:
+ print('RAIL_RECESS_PANELS',len(pos));raise SystemExit
 # Fuel filler door is a separate body-colour stamped closure, not the cap.
 sg=-1
 # Rounded rectangular panel, conforms to the local crown and real opening.

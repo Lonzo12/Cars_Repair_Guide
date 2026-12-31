@@ -165036,6 +165036,2559 @@
         "front-guide-lh",
         "rear-guide-lh"
       ]
+    },
+    {
+      "id": "body_slide_rails",
+      "title": "Центральные рельсы сдвижных дверей Toyota Raum EXZ10",
+      "subtitle": "Открытые рельсы · каретки · ролики · защитные накладки · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция центральной направляющей сдвижной двери EXZ10 по каталогу и фотографиям. Контур, профиль, зазоры, размеры, крепёж и положение осей оценочные, не заводская CAD. Агрегатные номера каталога не являются номерами внутренних деталей. Статическая компоновка без проверенной кинематики, расчёта нагрузок и ремонтных размеров; применимость уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html"
+      ],
+      "direction": [
+        1.65,
+        0.52,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "rh-rail",
+          "title": "Центральная направляющая и защитная накладка правой двери",
+          "instances": [
+            {
+              "id": "channel-rh",
+              "partId": "body.structure.slide_rail_channel_rh",
+              "position": [
+                0.675663888,
+                0.580000013,
+                -2.859499931
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                -0.04
+              ]
+            },
+            {
+              "id": "protector-rh",
+              "partId": "body.structure.slide_rail_protector_rh",
+              "position": [
+                0.686680168,
+                0.603499979,
+                -2.858999968
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "buffer-rh",
+              "partId": "body.structure.slide_rail_buffer_rh",
+              "position": [
+                0.656042099,
+                0.579999983,
+                -3.236999989
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0,
+                -0.13
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-hinge",
+          "title": "Кронштейн, рычаг и каретка правой двери",
+          "instances": [
+            {
+              "id": "mount-rh",
+              "partId": "body.structure.slide_rail_mount_rh",
+              "position": [
+                0.671695977,
+                0.5,
+                -2.404999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.04,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-rh",
+              "partId": "body.structure.slide_rail_arm_rh",
+              "position": [
+                0.68448627,
+                0.544999987,
+                -2.45693171
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.08,
+                0.04
+              ]
+            },
+            {
+              "id": "carrier-rh",
+              "partId": "body.structure.slide_rail_carrier_rh",
+              "position": [
+                0.717185497,
+                0.579999983,
+                -2.522000074
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-rollers",
+          "title": "Несущий и направляющий ролики правой двери",
+          "instances": [
+            {
+              "id": "load-wheel-rh",
+              "partId": "body.structure.slide_rail_load_wheel_rh",
+              "position": [
+                0.696626842,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "load-hub-rh",
+              "partId": "body.structure.slide_rail_load_hub_rh",
+              "position": [
+                0.696626842,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "load-pin-rh",
+              "partId": "body.structure.slide_rail_load_pin_rh",
+              "position": [
+                0.704826832,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "load-washer-rh",
+              "partId": "body.structure.slide_rail_load_washer_rh",
+              "position": [
+                0.70182687,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "guide-wheel-rh",
+              "partId": "body.structure.slide_rail_guide_wheel_rh",
+              "position": [
+                0.696744561,
+                0.579999983,
+                -2.505000114
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "guide-pin-rh",
+              "partId": "body.structure.slide_rail_guide_pin_rh",
+              "position": [
+                0.696744561,
+                0.579999983,
+                -2.505000114
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.14,
+                0.06
+              ]
+            },
+            {
+              "id": "guide-support-rh",
+              "partId": "body.structure.slide_rail_guide_support_rh",
+              "position": [
+                0.704444528,
+                0.573899984,
+                -2.505000114
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02,
+                -0.09,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Крепёж рельса и шарнира правой двери",
+          "instances": [
+            {
+              "id": "protector-screw-rh-0",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                0.7077210944893316,
+                0.603,
+                -2.5300000000000002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "protector-screw-rh-1",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                0.7060396344385473,
+                0.603,
+                -2.73
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "protector-screw-rh-2",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                0.7003393122106044,
+                0.603,
+                -2.93
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "protector-screw-rh-3",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                0.6838762705149146,
+                0.603,
+                -3.13
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "protector-screw-rh-4",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                0.6674601611697273,
+                0.603,
+                -3.23
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "hinge-bolt-rh-0",
+              "partId": "body.structure.slide_rail_hinge_bolt",
+              "position": [
+                0.6770178958402018,
+                0.47600000000000003,
+                -2.4050000000000002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "hinge-bolt-rh-1",
+              "partId": "body.structure.slide_rail_hinge_bolt",
+              "position": [
+                0.6689563730204595,
+                0.524,
+                -2.4050000000000002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-rail",
+          "title": "Центральная направляющая и защитная накладка левой двери",
+          "instances": [
+            {
+              "id": "channel-lh",
+              "partId": "body.structure.slide_rail_channel_lh",
+              "position": [
+                -0.889490634,
+                0.580000013,
+                -2.859499931
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                -0.04
+              ]
+            },
+            {
+              "id": "protector-lh",
+              "partId": "body.structure.slide_rail_protector_lh",
+              "position": [
+                -0.898085147,
+                0.603499979,
+                -2.858999968
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "buffer-lh",
+              "partId": "body.structure.slide_rail_buffer_lh",
+              "position": [
+                -0.8629421,
+                0.579999983,
+                -3.236999989
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0,
+                -0.13
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-hinge",
+          "title": "Кронштейн, рычаг и каретка левой двери",
+          "instances": [
+            {
+              "id": "mount-lh",
+              "partId": "body.structure.slide_rail_mount_lh",
+              "position": [
+                -0.878959656,
+                0.5,
+                -2.404999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.04,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-lh",
+              "partId": "body.structure.slide_rail_arm_lh",
+              "position": [
+                -0.900160015,
+                0.544999987,
+                -2.457083821
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.08,
+                0.04
+              ]
+            },
+            {
+              "id": "carrier-lh",
+              "partId": "body.structure.slide_rail_carrier_lh",
+              "position": [
+                -0.937510908,
+                0.579999983,
+                -2.522000074
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-rollers",
+          "title": "Несущий и направляющий ролики левой двери",
+          "instances": [
+            {
+              "id": "load-wheel-lh",
+              "partId": "body.structure.slide_rail_load_wheel_lh",
+              "position": [
+                -0.917473495,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "load-hub-lh",
+              "partId": "body.structure.slide_rail_load_hub_lh",
+              "position": [
+                -0.917473495,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "load-pin-lh",
+              "partId": "body.structure.slide_rail_load_pin_lh",
+              "position": [
+                -0.925673485,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "load-washer-lh",
+              "partId": "body.structure.slide_rail_load_washer_lh",
+              "position": [
+                -0.922673464,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "guide-wheel-lh",
+              "partId": "body.structure.slide_rail_guide_wheel_lh",
+              "position": [
+                -0.915816545,
+                0.579999983,
+                -2.505000114
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "guide-pin-lh",
+              "partId": "body.structure.slide_rail_guide_pin_lh",
+              "position": [
+                -0.915816545,
+                0.579999983,
+                -2.505000114
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.14,
+                0.06
+              ]
+            },
+            {
+              "id": "guide-support-lh",
+              "partId": "body.structure.slide_rail_guide_support_lh",
+              "position": [
+                -0.923516512,
+                0.573899984,
+                -2.505000114
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02,
+                -0.09,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Крепёж рельса и шарнира левой двери",
+          "instances": [
+            {
+              "id": "protector-screw-lh-0",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                -0.9239207626522171,
+                0.603,
+                -2.5300000000000002
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "protector-screw-lh-1",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                -0.9136572183625635,
+                0.603,
+                -2.73
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "protector-screw-lh-2",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                -0.9072393122106045,
+                0.603,
+                -2.93
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "protector-screw-lh-3",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                -0.8907762705149147,
+                0.603,
+                -3.13
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "protector-screw-lh-4",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                -0.8743601611697274,
+                0.603,
+                -3.23
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "hinge-bolt-lh-0",
+              "partId": "body.structure.slide_rail_hinge_bolt",
+              "position": [
+                -0.884130852960309,
+                0.47600000000000003,
+                -2.4050000000000002
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "hinge-bolt-lh-1",
+              "partId": "body.structure.slide_rail_hinge_bolt",
+              "position": [
+                -0.8760669529679213,
+                0.524,
+                -2.4050000000000002
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующий кузов, дверь и кронштейн (правая сторона)",
+          "instances": [
+            {
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.26,
+                0.02,
+                0
+              ],
+              "id": "existing-quarter-rh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_outer_rh",
+              "position": [
+                0.715002865,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ],
+              "id": "existing-door-outer-rh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_inner_rh",
+              "position": [
+                0.674680203,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0,
+                0
+              ],
+              "id": "existing-door-inner-rh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_bracket_rh",
+              "position": [
+                0.678879321,
+                0.497000009,
+                -2.404999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.045,
+                -0.07
+              ],
+              "id": "existing-door-bracket-rh"
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующий кузов, дверь и кронштейн (левая сторона)",
+          "instances": [
+            {
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.26,
+                0.02,
+                0
+              ],
+              "id": "existing-quarter-lh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_outer_lh",
+              "position": [
+                -0.922879726,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0,
+                0
+              ],
+              "id": "existing-door-outer-lh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_inner_lh",
+              "position": [
+                -0.882022679,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0,
+                0
+              ],
+              "id": "existing-door-inner-lh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_bracket_lh",
+              "position": [
+                -0.886188239,
+                0.497000009,
+                -2.404999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.045,
+                -0.07
+              ],
+              "id": "existing-door-bracket-lh"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "channel-rh",
+        "protector-rh",
+        "buffer-rh",
+        "mount-rh",
+        "arm-rh",
+        "carrier-rh",
+        "load-wheel-rh",
+        "load-hub-rh",
+        "load-pin-rh",
+        "load-washer-rh",
+        "guide-wheel-rh",
+        "guide-pin-rh",
+        "guide-support-rh",
+        "protector-screw-rh-0",
+        "protector-screw-rh-1",
+        "protector-screw-rh-2",
+        "protector-screw-rh-3",
+        "protector-screw-rh-4",
+        "hinge-bolt-rh-0",
+        "hinge-bolt-rh-1",
+        "channel-lh",
+        "protector-lh",
+        "buffer-lh",
+        "mount-lh",
+        "arm-lh",
+        "carrier-lh",
+        "load-wheel-lh",
+        "load-hub-lh",
+        "load-pin-lh",
+        "load-washer-lh",
+        "guide-wheel-lh",
+        "guide-pin-lh",
+        "guide-support-lh",
+        "protector-screw-lh-0",
+        "protector-screw-lh-1",
+        "protector-screw-lh-2",
+        "protector-screw-lh-3",
+        "protector-screw-lh-4",
+        "hinge-bolt-lh-0",
+        "hinge-bolt-lh-1"
+      ]
+    },
+    {
+      "id": "body_slide_rail_rh",
+      "title": "Центральный рельс правой сдвижной двери Toyota Raum EXZ10",
+      "subtitle": "Открытые рельсы · каретки · ролики · защитные накладки · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция центральной направляющей сдвижной двери EXZ10 по каталогу и фотографиям. Контур, профиль, зазоры, размеры, крепёж и положение осей оценочные, не заводская CAD. Агрегатные номера каталога не являются номерами внутренних деталей. Статическая компоновка без проверенной кинематики, расчёта нагрузок и ремонтных размеров; применимость уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html"
+      ],
+      "direction": [
+        1.65,
+        0.28,
+        0.5
+      ],
+      "groups": [
+        {
+          "id": "rh-rail",
+          "title": "Центральная направляющая и защитная накладка правой двери",
+          "instances": [
+            {
+              "id": "channel-rh",
+              "partId": "body.structure.slide_rail_channel_rh",
+              "position": [
+                0.675663888,
+                0.580000013,
+                -2.859499931
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                -0.04
+              ]
+            },
+            {
+              "id": "protector-rh",
+              "partId": "body.structure.slide_rail_protector_rh",
+              "position": [
+                0.686680168,
+                0.603499979,
+                -2.858999968
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "buffer-rh",
+              "partId": "body.structure.slide_rail_buffer_rh",
+              "position": [
+                0.656042099,
+                0.579999983,
+                -3.236999989
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0,
+                -0.13
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-hinge",
+          "title": "Кронштейн, рычаг и каретка правой двери",
+          "instances": [
+            {
+              "id": "mount-rh",
+              "partId": "body.structure.slide_rail_mount_rh",
+              "position": [
+                0.671695977,
+                0.5,
+                -2.404999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.04,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-rh",
+              "partId": "body.structure.slide_rail_arm_rh",
+              "position": [
+                0.68448627,
+                0.544999987,
+                -2.45693171
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.08,
+                0.04
+              ]
+            },
+            {
+              "id": "carrier-rh",
+              "partId": "body.structure.slide_rail_carrier_rh",
+              "position": [
+                0.717185497,
+                0.579999983,
+                -2.522000074
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-rollers",
+          "title": "Несущий и направляющий ролики правой двери",
+          "instances": [
+            {
+              "id": "load-wheel-rh",
+              "partId": "body.structure.slide_rail_load_wheel_rh",
+              "position": [
+                0.696626842,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "load-hub-rh",
+              "partId": "body.structure.slide_rail_load_hub_rh",
+              "position": [
+                0.696626842,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "load-pin-rh",
+              "partId": "body.structure.slide_rail_load_pin_rh",
+              "position": [
+                0.704826832,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "load-washer-rh",
+              "partId": "body.structure.slide_rail_load_washer_rh",
+              "position": [
+                0.70182687,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "guide-wheel-rh",
+              "partId": "body.structure.slide_rail_guide_wheel_rh",
+              "position": [
+                0.696744561,
+                0.579999983,
+                -2.505000114
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "guide-pin-rh",
+              "partId": "body.structure.slide_rail_guide_pin_rh",
+              "position": [
+                0.696744561,
+                0.579999983,
+                -2.505000114
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.14,
+                0.06
+              ]
+            },
+            {
+              "id": "guide-support-rh",
+              "partId": "body.structure.slide_rail_guide_support_rh",
+              "position": [
+                0.704444528,
+                0.573899984,
+                -2.505000114
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02,
+                -0.09,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Крепёж рельса и шарнира правой двери",
+          "instances": [
+            {
+              "id": "protector-screw-rh-0",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                0.7077210944893316,
+                0.603,
+                -2.5300000000000002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "protector-screw-rh-1",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                0.7060396344385473,
+                0.603,
+                -2.73
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "protector-screw-rh-2",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                0.7003393122106044,
+                0.603,
+                -2.93
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "protector-screw-rh-3",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                0.6838762705149146,
+                0.603,
+                -3.13
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "protector-screw-rh-4",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                0.6674601611697273,
+                0.603,
+                -3.23
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "hinge-bolt-rh-0",
+              "partId": "body.structure.slide_rail_hinge_bolt",
+              "position": [
+                0.6770178958402018,
+                0.47600000000000003,
+                -2.4050000000000002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "hinge-bolt-rh-1",
+              "partId": "body.structure.slide_rail_hinge_bolt",
+              "position": [
+                0.6689563730204595,
+                0.524,
+                -2.4050000000000002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующий кузов, дверь и кронштейн (правая сторона)",
+          "instances": [
+            {
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.26,
+                0.02,
+                0
+              ],
+              "id": "existing-quarter-rh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_outer_rh",
+              "position": [
+                0.715002865,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ],
+              "id": "existing-door-outer-rh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_inner_rh",
+              "position": [
+                0.674680203,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0,
+                0
+              ],
+              "id": "existing-door-inner-rh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_bracket_rh",
+              "position": [
+                0.678879321,
+                0.497000009,
+                -2.404999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.045,
+                -0.07
+              ],
+              "id": "existing-door-bracket-rh"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "channel-rh",
+        "protector-rh",
+        "buffer-rh",
+        "mount-rh",
+        "arm-rh",
+        "carrier-rh",
+        "load-wheel-rh",
+        "load-hub-rh",
+        "load-pin-rh",
+        "load-washer-rh",
+        "guide-wheel-rh",
+        "guide-pin-rh",
+        "guide-support-rh",
+        "protector-screw-rh-0",
+        "protector-screw-rh-1",
+        "protector-screw-rh-2",
+        "protector-screw-rh-3",
+        "protector-screw-rh-4",
+        "hinge-bolt-rh-0",
+        "hinge-bolt-rh-1"
+      ]
+    },
+    {
+      "id": "body_slide_rail_lh",
+      "title": "Центральный рельс левой сдвижной двери Toyota Raum EXZ10",
+      "subtitle": "Открытые рельсы · каретки · ролики · защитные накладки · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция центральной направляющей сдвижной двери EXZ10 по каталогу и фотографиям. Контур, профиль, зазоры, размеры, крепёж и положение осей оценочные, не заводская CAD. Агрегатные номера каталога не являются номерами внутренних деталей. Статическая компоновка без проверенной кинематики, расчёта нагрузок и ремонтных размеров; применимость уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html"
+      ],
+      "direction": [
+        -1.65,
+        0.28,
+        0.5
+      ],
+      "groups": [
+        {
+          "id": "lh-rail",
+          "title": "Центральная направляющая и защитная накладка левой двери",
+          "instances": [
+            {
+              "id": "channel-lh",
+              "partId": "body.structure.slide_rail_channel_lh",
+              "position": [
+                -0.889490634,
+                0.580000013,
+                -2.859499931
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                -0.04
+              ]
+            },
+            {
+              "id": "protector-lh",
+              "partId": "body.structure.slide_rail_protector_lh",
+              "position": [
+                -0.898085147,
+                0.603499979,
+                -2.858999968
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "buffer-lh",
+              "partId": "body.structure.slide_rail_buffer_lh",
+              "position": [
+                -0.8629421,
+                0.579999983,
+                -3.236999989
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0,
+                -0.13
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-hinge",
+          "title": "Кронштейн, рычаг и каретка левой двери",
+          "instances": [
+            {
+              "id": "mount-lh",
+              "partId": "body.structure.slide_rail_mount_lh",
+              "position": [
+                -0.878959656,
+                0.5,
+                -2.404999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.04,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-lh",
+              "partId": "body.structure.slide_rail_arm_lh",
+              "position": [
+                -0.900160015,
+                0.544999987,
+                -2.457083821
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.08,
+                0.04
+              ]
+            },
+            {
+              "id": "carrier-lh",
+              "partId": "body.structure.slide_rail_carrier_lh",
+              "position": [
+                -0.937510908,
+                0.579999983,
+                -2.522000074
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-rollers",
+          "title": "Несущий и направляющий ролики левой двери",
+          "instances": [
+            {
+              "id": "load-wheel-lh",
+              "partId": "body.structure.slide_rail_load_wheel_lh",
+              "position": [
+                -0.917473495,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "load-hub-lh",
+              "partId": "body.structure.slide_rail_load_hub_lh",
+              "position": [
+                -0.917473495,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "load-pin-lh",
+              "partId": "body.structure.slide_rail_load_pin_lh",
+              "position": [
+                -0.925673485,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "load-washer-lh",
+              "partId": "body.structure.slide_rail_load_washer_lh",
+              "position": [
+                -0.922673464,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "guide-wheel-lh",
+              "partId": "body.structure.slide_rail_guide_wheel_lh",
+              "position": [
+                -0.915816545,
+                0.579999983,
+                -2.505000114
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "guide-pin-lh",
+              "partId": "body.structure.slide_rail_guide_pin_lh",
+              "position": [
+                -0.915816545,
+                0.579999983,
+                -2.505000114
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.14,
+                0.06
+              ]
+            },
+            {
+              "id": "guide-support-lh",
+              "partId": "body.structure.slide_rail_guide_support_lh",
+              "position": [
+                -0.923516512,
+                0.573899984,
+                -2.505000114
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02,
+                -0.09,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Крепёж рельса и шарнира левой двери",
+          "instances": [
+            {
+              "id": "protector-screw-lh-0",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                -0.9239207626522171,
+                0.603,
+                -2.5300000000000002
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "protector-screw-lh-1",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                -0.9136572183625635,
+                0.603,
+                -2.73
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "protector-screw-lh-2",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                -0.9072393122106045,
+                0.603,
+                -2.93
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "protector-screw-lh-3",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                -0.8907762705149147,
+                0.603,
+                -3.13
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "protector-screw-lh-4",
+              "partId": "body.structure.slide_rail_protector_screw",
+              "position": [
+                -0.8743601611697274,
+                0.603,
+                -3.23
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "hinge-bolt-lh-0",
+              "partId": "body.structure.slide_rail_hinge_bolt",
+              "position": [
+                -0.884130852960309,
+                0.47600000000000003,
+                -2.4050000000000002
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "hinge-bolt-lh-1",
+              "partId": "body.structure.slide_rail_hinge_bolt",
+              "position": [
+                -0.8760669529679213,
+                0.524,
+                -2.4050000000000002
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующий кузов, дверь и кронштейн (левая сторона)",
+          "instances": [
+            {
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.26,
+                0.02,
+                0
+              ],
+              "id": "existing-quarter-lh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_outer_lh",
+              "position": [
+                -0.922879726,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0,
+                0
+              ],
+              "id": "existing-door-outer-lh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_inner_lh",
+              "position": [
+                -0.882022679,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0,
+                0
+              ],
+              "id": "existing-door-inner-lh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_bracket_lh",
+              "position": [
+                -0.886188239,
+                0.497000009,
+                -2.404999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.045,
+                -0.07
+              ],
+              "id": "existing-door-bracket-lh"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "channel-lh",
+        "protector-lh",
+        "buffer-lh",
+        "mount-lh",
+        "arm-lh",
+        "carrier-lh",
+        "load-wheel-lh",
+        "load-hub-lh",
+        "load-pin-lh",
+        "load-washer-lh",
+        "guide-wheel-lh",
+        "guide-pin-lh",
+        "guide-support-lh",
+        "protector-screw-lh-0",
+        "protector-screw-lh-1",
+        "protector-screw-lh-2",
+        "protector-screw-lh-3",
+        "protector-screw-lh-4",
+        "hinge-bolt-lh-0",
+        "hinge-bolt-lh-1"
+      ]
+    },
+    {
+      "id": "body_slide_carrier_rh",
+      "title": "Каретка правой сдвижной двери Toyota Raum EXZ10",
+      "subtitle": "Монтажная пластина · рычаг · каретка · отдельные ролики, втулки и оси",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция центральной направляющей сдвижной двери EXZ10 по каталогу и фотографиям. Контур, профиль, зазоры, размеры, крепёж и положение осей оценочные, не заводская CAD. Агрегатные номера каталога не являются номерами внутренних деталей. Статическая компоновка без проверенной кинематики, расчёта нагрузок и ремонтных размеров; применимость уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html"
+      ],
+      "direction": [
+        1.25,
+        0.8,
+        0.85
+      ],
+      "groups": [
+        {
+          "id": "rh-hinge",
+          "title": "Кронштейн, рычаг и каретка правой двери",
+          "instances": [
+            {
+              "id": "mount-rh",
+              "partId": "body.structure.slide_rail_mount_rh",
+              "position": [
+                0.671695977,
+                0.5,
+                -2.404999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.04,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-rh",
+              "partId": "body.structure.slide_rail_arm_rh",
+              "position": [
+                0.68448627,
+                0.544999987,
+                -2.45693171
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.08,
+                0.04
+              ]
+            },
+            {
+              "id": "carrier-rh",
+              "partId": "body.structure.slide_rail_carrier_rh",
+              "position": [
+                0.717185497,
+                0.579999983,
+                -2.522000074
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-rollers",
+          "title": "Несущий и направляющий ролики правой двери",
+          "instances": [
+            {
+              "id": "load-wheel-rh",
+              "partId": "body.structure.slide_rail_load_wheel_rh",
+              "position": [
+                0.696626842,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "load-hub-rh",
+              "partId": "body.structure.slide_rail_load_hub_rh",
+              "position": [
+                0.696626842,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "load-pin-rh",
+              "partId": "body.structure.slide_rail_load_pin_rh",
+              "position": [
+                0.704826832,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "load-washer-rh",
+              "partId": "body.structure.slide_rail_load_washer_rh",
+              "position": [
+                0.70182687,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "guide-wheel-rh",
+              "partId": "body.structure.slide_rail_guide_wheel_rh",
+              "position": [
+                0.696744561,
+                0.579999983,
+                -2.505000114
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "guide-pin-rh",
+              "partId": "body.structure.slide_rail_guide_pin_rh",
+              "position": [
+                0.696744561,
+                0.579999983,
+                -2.505000114
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.14,
+                0.06
+              ]
+            },
+            {
+              "id": "guide-support-rh",
+              "partId": "body.structure.slide_rail_guide_support_rh",
+              "position": [
+                0.704444528,
+                0.573899984,
+                -2.505000114
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02,
+                -0.09,
+                0.06
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "mount-rh",
+        "arm-rh",
+        "carrier-rh",
+        "load-wheel-rh",
+        "load-hub-rh",
+        "load-pin-rh",
+        "load-washer-rh",
+        "guide-wheel-rh",
+        "guide-pin-rh",
+        "guide-support-rh"
+      ]
+    },
+    {
+      "id": "body_slide_carrier_lh",
+      "title": "Каретка левой сдвижной двери Toyota Raum EXZ10",
+      "subtitle": "Монтажная пластина · рычаг · каретка · отдельные ролики, втулки и оси",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция центральной направляющей сдвижной двери EXZ10 по каталогу и фотографиям. Контур, профиль, зазоры, размеры, крепёж и положение осей оценочные, не заводская CAD. Агрегатные номера каталога не являются номерами внутренних деталей. Статическая компоновка без проверенной кинематики, расчёта нагрузок и ремонтных размеров; применимость уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html"
+      ],
+      "direction": [
+        -1.25,
+        0.8,
+        0.85
+      ],
+      "groups": [
+        {
+          "id": "lh-hinge",
+          "title": "Кронштейн, рычаг и каретка левой двери",
+          "instances": [
+            {
+              "id": "mount-lh",
+              "partId": "body.structure.slide_rail_mount_lh",
+              "position": [
+                -0.878959656,
+                0.5,
+                -2.404999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.04,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-lh",
+              "partId": "body.structure.slide_rail_arm_lh",
+              "position": [
+                -0.900160015,
+                0.544999987,
+                -2.457083821
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.08,
+                0.04
+              ]
+            },
+            {
+              "id": "carrier-lh",
+              "partId": "body.structure.slide_rail_carrier_lh",
+              "position": [
+                -0.937510908,
+                0.579999983,
+                -2.522000074
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-rollers",
+          "title": "Несущий и направляющий ролики левой двери",
+          "instances": [
+            {
+              "id": "load-wheel-lh",
+              "partId": "body.structure.slide_rail_load_wheel_lh",
+              "position": [
+                -0.917473495,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "load-hub-lh",
+              "partId": "body.structure.slide_rail_load_hub_lh",
+              "position": [
+                -0.917473495,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "load-pin-lh",
+              "partId": "body.structure.slide_rail_load_pin_lh",
+              "position": [
+                -0.925673485,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "load-washer-lh",
+              "partId": "body.structure.slide_rail_load_washer_lh",
+              "position": [
+                -0.922673464,
+                0.579999983,
+                -2.536999941
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "guide-wheel-lh",
+              "partId": "body.structure.slide_rail_guide_wheel_lh",
+              "position": [
+                -0.915816545,
+                0.579999983,
+                -2.505000114
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "guide-pin-lh",
+              "partId": "body.structure.slide_rail_guide_pin_lh",
+              "position": [
+                -0.915816545,
+                0.579999983,
+                -2.505000114
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.14,
+                0.06
+              ]
+            },
+            {
+              "id": "guide-support-lh",
+              "partId": "body.structure.slide_rail_guide_support_lh",
+              "position": [
+                -0.923516512,
+                0.573899984,
+                -2.505000114
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02,
+                -0.09,
+                0.06
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "mount-lh",
+        "arm-lh",
+        "carrier-lh",
+        "load-wheel-lh",
+        "load-hub-lh",
+        "load-pin-lh",
+        "load-washer-lh",
+        "guide-wheel-lh",
+        "guide-pin-lh",
+        "guide-support-lh"
+      ]
     }
   ]
 }
