@@ -111575,7 +111575,7 @@
       "title": "Жабо и лобовое стекло Toyota Raum EXZ10",
       "subtitle": "Водоотвод · решётки · уплотнения · стекло · крепёж",
       "group": "structure",
-      "description": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова. Лобовое стекло в общей сборке скрыто до добавления стоек и крыши; для просмотра выберите узел или покажите все детали.",
+      "description": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова. Лобовое стекло теперь видно в общей сборке с крышей; отдельно его можно открыть в этом узле.",
       "sources": [
         "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
         "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
@@ -113262,6 +113262,577 @@
         "existing-fuel_tank-cap-gasket",
         "existing-fuel_tank-ring-one",
         "existing-fuel_tank-ring-two"
+      ]
+    },
+    {
+      "id": "body_roof_frame",
+      "title": "Крыша и поперечные усилители Toyota Raum EXZ10",
+      "subtitle": "Цельная крыша · рамка стекла · четыре усилителя · задняя поперечина · изоляция",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция стандартной крыши без люка по каталожному рисунку и имеющейся геометрии кузова. Размеры оценочные, не заводская CAD. Проверять точную комплектацию по номеру кузова. Ранее созданные лобовое стекло, опоры и боковые балки переиспользованы. Внутренние стойки, двери и наружные панели ещё добавляются.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/roof-panel-back-window-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/9fd/9fd31708e3dc72e2818db3a7d485c75f.png",
+        "https://toyotaepc.com/toyota/raum/JP/roof-panel-back-window-glass?model_dir=146110"
+      ],
+      "direction": [
+        1.2,
+        1.25,
+        1.6
+      ],
+      "groups": [
+        {
+          "id": "skin",
+          "title": "Цельная панель крыши",
+          "instances": [
+            {
+              "id": "panel",
+              "partId": "body.structure.roof_panel",
+              "position": [
+                -0.10345,
+                1.161374986,
+                -2.069999993
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.28,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "frame",
+          "title": "Передняя и задняя рамки, четыре поперечных усилителя",
+          "instances": [
+            {
+              "id": "windshield-header",
+              "partId": "body.structure.roof_windshield_header",
+              "position": [
+                -0.10345,
+                1.141098976,
+                -1.091677547
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "brace-one",
+              "partId": "body.structure.roof_brace_one",
+              "position": [
+                -0.10345,
+                1.147884309,
+                -1.50999999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "brace-two",
+              "partId": "body.structure.roof_brace_two",
+              "position": [
+                -0.10345,
+                1.147369564,
+                -1.939999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "brace-three",
+              "partId": "body.structure.roof_brace_three",
+              "position": [
+                -0.10345,
+                1.147746682,
+                -2.370000005
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "brace-four",
+              "partId": "body.structure.roof_brace_four",
+              "position": [
+                -0.10345,
+                1.146104932,
+                -2.779999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "back-opening-header",
+              "partId": "body.structure.roof_back_opening_header",
+              "position": [
+                -0.10345,
+                1.140501022,
+                -3.066077948
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "padding",
+          "title": "Шумопоглощающие прокладки и пластины",
+          "instances": [
+            {
+              "id": "center-silencer",
+              "partId": "body.structure.roof_center_silencer",
+              "position": [
+                -0.103450015,
+                1.166742086,
+                -1.339999974
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.2,
+                0
+              ]
+            },
+            {
+              "id": "small-pad-1",
+              "partId": "body.structure.roof_small_silencer",
+              "position": [
+                -0.54345,
+                1.156198335,
+                -1.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.18,
+                0
+              ]
+            },
+            {
+              "id": "small-pad-2",
+              "partId": "body.structure.roof_small_silencer",
+              "position": [
+                0.33655,
+                1.156198335,
+                -1.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.18,
+                0
+              ]
+            },
+            {
+              "id": "small-pad-3",
+              "partId": "body.structure.roof_small_silencer",
+              "position": [
+                -0.54345,
+                1.156342174,
+                -2.91
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.18,
+                0
+              ]
+            },
+            {
+              "id": "small-pad-4",
+              "partId": "body.structure.roof_small_silencer",
+              "position": [
+                0.33655,
+                1.156342174,
+                -2.91
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.18,
+                0
+              ]
+            },
+            {
+              "id": "noise-plate-lh",
+              "partId": "body.structure.roof_noise_control_plate",
+              "position": [
+                -0.72345,
+                1.13994378,
+                -2.96
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.18,
+                0
+              ]
+            },
+            {
+              "id": "noise-plate-rh",
+              "partId": "body.structure.roof_noise_control_plate",
+              "position": [
+                0.51655,
+                1.13994378,
+                -2.96
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hardware",
+          "title": "Крепления поперечин",
+          "instances": [
+            {
+              "id": "brace-one-bolt-1",
+              "partId": "body.structure.roof_bolt",
+              "position": [
+                -0.71345,
+                1.12412867,
+                -1.51
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.2,
+                0
+              ]
+            },
+            {
+              "id": "brace-one-bolt-2",
+              "partId": "body.structure.roof_bolt",
+              "position": [
+                0.50655,
+                1.12412867,
+                -1.51
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.2,
+                0
+              ]
+            },
+            {
+              "id": "brace-two-bolt-1",
+              "partId": "body.structure.roof_bolt",
+              "position": [
+                -0.71345,
+                1.122299582,
+                -1.94
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.2,
+                0
+              ]
+            },
+            {
+              "id": "brace-two-bolt-2",
+              "partId": "body.structure.roof_bolt",
+              "position": [
+                0.50655,
+                1.122299582,
+                -1.94
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.2,
+                0
+              ]
+            },
+            {
+              "id": "back-bolt-1",
+              "partId": "body.structure.roof_bolt",
+              "position": [
+                -0.70545,
+                1.112619436,
+                -3.058320386
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.2,
+                0
+              ]
+            },
+            {
+              "id": "back-bolt-2",
+              "partId": "body.structure.roof_bolt",
+              "position": [
+                0.49855,
+                1.112619436,
+                -3.058320386
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.2,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "existing",
+          "title": "Существующие боковые балки и лобовое стекло",
+          "instances": [
+            {
+              "partId": "body.structure.side_roof_rail_rh",
+              "position": [
+                0.581649989,
+                1.142500818,
+                -2.107479095
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.18,
+                0
+              ],
+              "id": "existing-body-side-roof-rail-rh"
+            },
+            {
+              "partId": "body.structure.side_roof_rail_lh",
+              "position": [
+                -0.788550019,
+                1.142500818,
+                -2.107479095
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.18,
+                0
+              ],
+              "id": "existing-body-side-roof-rail-lh"
+            },
+            {
+              "partId": "body.structure.cowl_windshield",
+              "position": [
+                -0.10345,
+                0.880650014,
+                -0.686650008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.16,
+                0
+              ],
+              "id": "existing-body-cowl-windshield"
+            },
+            {
+              "partId": "body.structure.cowl_glass_dam",
+              "position": [
+                -0.10345,
+                0.874249697,
+                -0.692942485
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                -0.12
+              ],
+              "id": "existing-body-cowl-glass-dam"
+            },
+            {
+              "partId": "body.structure.cowl_glass_stopper_one",
+              "position": [
+                0.341388375,
+                0.600114793,
+                -0.334984004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.08,
+                -0.1
+              ],
+              "id": "existing-body-cowl-glass-stopper-one"
+            },
+            {
+              "partId": "body.structure.cowl_glass_stopper_two",
+              "position": [
+                -0.548288345,
+                0.600114793,
+                -0.334984004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.08,
+                -0.1
+              ],
+              "id": "existing-body-cowl-glass-stopper-two"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "panel",
+        "windshield-header",
+        "brace-one",
+        "brace-two",
+        "brace-three",
+        "brace-four",
+        "back-opening-header",
+        "center-silencer",
+        "small-pad-1",
+        "small-pad-2",
+        "small-pad-3",
+        "small-pad-4",
+        "noise-plate-lh",
+        "noise-plate-rh",
+        "brace-one-bolt-1",
+        "brace-one-bolt-2",
+        "brace-two-bolt-1",
+        "brace-two-bolt-2",
+        "back-bolt-1",
+        "back-bolt-2",
+        "existing-body-side-roof-rail-rh",
+        "existing-body-side-roof-rail-lh",
+        "existing-body-cowl-windshield",
+        "existing-body-cowl-glass-dam",
+        "existing-body-cowl-glass-stopper-one",
+        "existing-body-cowl-glass-stopper-two"
       ]
     }
   ]

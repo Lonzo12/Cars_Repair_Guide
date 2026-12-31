@@ -3,7 +3,7 @@ import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
 const counts={a244l_forward_clutch:51,a244l_direct_clutch:46,a244l_second_brake:77,a244l_clutch_train:174};
 for(const [id,n] of Object.entries(counts))assert.equal(validateAssembly(vid,getAssembly(vid,id)),n);
-assert.equal(filterParts(getVehicle(vid)).length,1846);
+assert.equal(filterParts(getVehicle(vid)).length,1857);
 const all=assemblyInstances(getAssembly(vid,'a244l_clutch_train'));assert.equal(new Set(all.map(x=>x.partId)).size,64);
 for(const [id,prefix] of [['a244l_forward_clutch','forward/'],['a244l_direct_clutch','direct/'],['a244l_second_brake','second/']]){
  for(const i of assemblyInstances(getAssembly(vid,id))){const j=all.find(x=>x.id===prefix+i.id);assert(j);assert.equal(i.partId,j.partId);assert.deepEqual(i.position,j.position);assert.deepEqual(i.rotation,j.rotation)}

@@ -2,12 +2,12 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),cowl=getAssembly(vid,'body_windshield_cowl');
-for(const [a,n,v,u] of [[cowl,24,19,18],[car,4227,1671,1726]]){assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u)}
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,1846);const newParts=parts.filter(p=>p.id.startsWith('body.structure.cowl_'));assert.equal(newParts.length,18);
+for(const [a,n,v,u] of [[cowl,24,19,18],[car,4247,1695,1737]]){assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u)}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,1857);const newParts=parts.filter(p=>p.id.startsWith('body.structure.cowl_'));assert.equal(newParts.length,18);
 for(const p of newParts){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(cowl);
 for(const i of all){let id='body-cowl/'+i.id;let v=whole.find(x=>x.id===id);assert(v,i.id);assert.equal(v.partId,i.partId);assert.deepEqual(v.position,i.position);assert.deepEqual(v.rotation,i.rotation)}
-assert(assemblyPresentation(cowl).mirrorX);assert(!car.initialVisible.includes('body-cowl/windshield'));
+assert(assemblyPresentation(cowl).mirrorX);assert(car.initialVisible.includes('body-cowl/windshield'));
 const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:['--no-sandbox','--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});
 const root=process.env.TEST_URL||'http://127.0.0.1:4173';
 try{

@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
 const rear=getAssembly(vid,'rear_axle_beam'),car=getAssembly(vid,'vehicle_systems');
-assert.equal(validateAssembly(vid,rear),15);assert.equal(validateAssembly(vid,car),4227);
-assert.equal(filterParts(getVehicle(vid)).length,1846);
+assert.equal(validateAssembly(vid,rear),15);assert.equal(validateAssembly(vid,car),4247);
+assert.equal(filterParts(getVehicle(vid)).length,1857);
 const all=assemblyInstances(rear);assert.equal(new Set(all.map(x=>x.partId)).size,11);
 for(const [n,c] of [['axle',1],['pivot_bushing',2],['pivot_seat',2],['pivot_bolt',2],['panhard_rod',1],['panhard_bush_body',1],['panhard_bush_beam',1],['panhard_bolt',1],['panhard_washer',1],['panhard_spring_washer',1],['panhard_nut',2]])assert.equal(all.filter(i=>i.partId==='engine.suspension.rear_beam_'+n).length,c);
 // Rear module uses one physical instance per item in the common view.
