@@ -3,8 +3,8 @@ import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
 const lh=getAssembly(vid,'rear_drum_brake_lh'),rh=getAssembly(vid,'rear_drum_brake_rh'),pair=getAssembly(vid,'rear_drum_brakes'),car=getAssembly(vid,'vehicle_systems');
 for(const a of [lh,rh]){assert.equal(validateAssembly(vid,a),44);assert.equal(a.initialVisible.length,37);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,31)}
-assert.equal(validateAssembly(vid,pair),89);assert.equal(pair.initialVisible.length,75);assert.equal(validateAssembly(vid,car),4499);
-assert.equal(filterParts(getVehicle(vid)).length,1988);
+assert.equal(validateAssembly(vid,pair),89);assert.equal(pair.initialVisible.length,75);assert.equal(validateAssembly(vid,car),4517);
+assert.equal(filterParts(getVehicle(vid)).length,2000);
 const all=assemblyInstances(pair),whole=assemblyInstances(car);assert.equal(new Set(all.map(i=>i.partId)).size,38);
 assert.equal(car.physicalAliases['rearbrakes/axle'],'rear_axle_beam/axle');
 const origin=[-.10345,-.0683,-2.7196];

@@ -56,7 +56,7 @@ for side,s in [('rh',1),('lh',-1)]:
  for y,z in [(308,-738),(332,-726),(418,-683),(442,-671),(362,-713),(388,-700)]:round_cut_x(q,s,y,z,4.5)
  door_save('inner-'+side,[q])
  # Belt reinforcement, real open hat section, separate from thin skins.
- st=[(pt(s,561,z,-12),32,8) for z in (-602,-660,-850,-1050,-1250,-1425)]
+ st=[(pt(s,561,z,-6),22,4) for z in (-602,-660,-850,-1050,-1250,-1425)]
  q=channel('front_door.'+side+'.belt_open_hat',st,s,beam);door_save('belt-reinf-'+side,[q])
  # Curved hollow impact beam with end mounting feet, placed between skins.
  pts=[pt(s,y,z,-15) for y,z in [(340,-740),(356,-840),(374,-1000),(391,-1180),(409,-1355)]]
@@ -79,7 +79,15 @@ for side,s in [('rh',1),('lh',-1)]:
  for j in range(N):
   k=(j+1)%N
   fs += [(j,k,N+k,N+j),(2*N+j,3*N+j,3*N+k,2*N+k),(j,2*N+j,2*N+k,k),(N+j,N+k,3*N+k,3*N+j)]
- q=mesh('front_door.'+side+'.continuous_window_aperture',vs,fs,black);door_save('window-frame-'+side,[q])
+ q=mesh('front_door.'+side+'.continuous_window_aperture',vs,fs,black)
+ # The belt cross-rail is now split into inner and outer lips: an actual slot
+ # lets the separate 4 mm pane pass below the window opening.
+ def slit(u,v):
+  y=592+29*v;z=-1510+1090*u
+  return windowpt(s,y,z,-12.4)
+ cutter=sheet('_window_glass_through_slot',slit,64,12,(s*5.8,0,0),black)
+ cut(q,cutter)
+ door_save('window-frame-'+side,[q])
  # OEM lower glass guide rails (separate channels anchored below the belt).
  for key,z1,z2 in [('front-guide',-800,-654),('rear-guide',-1370,-1415)]:
   st=[(pt(s,y,z,-27),18,6) for y,z in [(252,z1),(350,(z1+z2)/2),(480,z2),(550,z2)]]
