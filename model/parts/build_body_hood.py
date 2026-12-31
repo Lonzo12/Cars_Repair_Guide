@@ -184,12 +184,20 @@ save('liner-clip',[cyl('liner.clip_head',7,2,(0,1,0),liner),cyl('liner.clip_stem
 # Screw-in height bumpers, and independent hood-hole plug.
 save('hood-bumper',[cyl('hood.bump_elastomer_head',12,10,(0,5,0),rubber),cyl('hood.bump_threaded_stem',6,7,(0,-3.5,0),rubber)],(0,0,0))
 save('hood-plug',[cyl('hood.plug_elastomer_flange',10,3,(0,1.5,0),rubber),cyl('hood.plug_stem',7.5,7,(0,-3.5,0),rubber)],(0,0,0))
-# Distinct normal headlamp cover seals, with curved paths, rather than
-# duplicating the already modelled cowl hood seal.
-for side,sg in [('rh',1),('lh',-1)]:
+# Refitted existing headlamp cover seals use the same approximate upper
+# perimeter as the installed paired front lamp models. Keep the original
+# instance origins exactly; the existing asset IDs remain canonical.
+outline=[(-125,-73),(-137,-59),(-121,-20),(-97,23),(-52,57),(25,81),(102,92),(172,94),(190,78),(186,15),(175,-28),(150,-63),(100,-77),(10,-77),(-70,-77)]
+def lamp_outline(t):
+ j=int(t);u=t-j
+ p0,p1,p2,p3=(Vector(outline[(j+k)%len(outline)]) for k in (-1,0,1,2))
+ return .5*((2*p1)+(-p0+p2)*u+(2*p0-5*p1+4*p2-p3)*u*u+(-p0+3*p1-3*p2+p3)*u*u*u)
+for side,sg,origin in [('rh',1,(200.325815,419.196531,533.910751)),('lh',-1,(-407.225817,419.196531,533.910751))]:
  pts=[]
- for j in range(24):
-  t=.30+.60*j/23;x,y,z=hoodpt(sg*t,.02);pts.append((x,y-11,z-3))
- save('headlamp-seal-'+side,[tube('hood.'+side+'.front_headlamp_weatherstrip',pts,3.5,rubber)])
+ for j in range(55):
+  t=2.9+4.15*j/54;q=lamp_outline(t);d=(lamp_outline(t+.01)-lamp_outline(t-.01)).normalized()
+  x,y=q+3.9*Vector((-d.y,d.x));z=500+81.9-.085*max(q.x,0)+1.8*sin(2*pi*t/len(outline))
+  pts.append((-103.45+sg*(600+x),335+y,z))
+ save('headlamp-seal-'+side,[tube('hood.'+side+'.front_headlamp_weatherstrip',pts,2.6,rubber)],origin)
 (P/'body_hood_positions.json').write_text(json.dumps(pos,indent=2)+'\n')
 print('BODY_HOOD_ASSETS',len(pos))

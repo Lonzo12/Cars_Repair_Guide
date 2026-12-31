@@ -310,4 +310,7 @@ active([caseroot,reflectorroot,lensroot,seatroot,bulbroot]);render('23-headlamp-
 springroot.location=mm((-29,0,-3));bootroot.location=mm((0,0,0));socketroot.location=mm((0,0,-18))
 active([caseroot,seatroot,springroot,bulbroot,bootroot,socketroot]);render('24-headlamp-rear.jpg',(90,-75,-550),(26,4,20),405,(0,1,0))
 active([seatroot,bulbroot,springroot,bootroot,socketroot]);bootroot.location.z=-.07;socketroot.location.z=-.12;render('25-headlamp-rear-exploded.jpg',(180,-220,-160),(0,0,-42),345)
-print('HEADLAMP_ASSETS_COMPLETE',flush=True)
+print('HEADLAMP_SERVICE_ASSETS_COMPLETE',flush=True)
+# Current installed LH/RH geometry supersedes the earlier visual shell.
+import runpy
+runpy.run_path(str(P/'build_body_headlamps.py'),run_name='__main__')

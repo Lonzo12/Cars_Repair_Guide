@@ -188,6 +188,7 @@ for side,sg in [('lh',-1),('rh',1)]:
  def field(x,y):return 460+8*sin(pi*(y+102)/482)+4*cos((x-(x0+x1)/2)/32)
  q=front_panel('radiator_support.'+side+'.pressed_vertical_side',x0,x1,-75,364,field,nx=22,ny=56)
  for yy in (-55,35,180,300):cut(q,cyl('_support_service_bore',8.5,65,((x0+x1)/2,yy,465),steel,'Z',48))
+ if sg>0:cut(q,cyl('_headlamp_bracket_mount_bore',3.2,60,(364.55,231,470),steel,'Z',48))
  # Rounded rectangular aperture in side support.
  cut(q,box('_side_support_window',((x0+x1)/2,110,464),(34,88,70),steel,7))
  save('radiator-side-'+side,[q])
@@ -195,6 +196,7 @@ for side,sg in [('lh',-1),('rh',1)]:
  x=437 if sg>0 else -451
  q=front_panel('radiator_side_extension.'+side+'.flanged_mount',x-31,x+31,190,355,lambda xx,yy:454+8*(yy-190)/165,nx=12,ny=24)
  for yy in (230,320):cut(q,cyl('_apron_mount_bore',6,55,(x,yy,461),steel,'Z',48))
+ if sg<0:cut(q,cyl('_headlamp_bracket_mount_bore',3.2,55,(-451.45,254,456),steel,'Z',48))
  save('radiator-side-extension-'+side,[q])
 # Upper tie beam shaped to go over the tank, not a plate through radiator.
 q=cross_member('radiator_upper_support.open_pressed_tie',-415,415,470,367,66,33,(-330,-250,250,330));save('radiator-upper-support',[q])

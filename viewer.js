@@ -245,6 +245,7 @@ export function viewer(host, id) {
         : spec.partRotations?.[chosen] || [0, 0, 0]),
       "XYZ",
     ]);
+    stage.scale.x = spec.displayMirrorX === true && (chosen === "all" || spec.mirroredParts?.includes(chosen)) ? -1 : 1;
     delete host.dataset.stageFocus;
     host.dataset.stageState = "loading";
     footer.textContent = "Загрузка 3D-деталей…";

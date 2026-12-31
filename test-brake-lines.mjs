@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
 const a=getAssembly(vid,'brake_pipe_network'),bay=getAssembly(vid,'engine_bay'),car=getAssembly(vid,'vehicle_systems');
-for(const [x,n,v,u] of [[a,67,59,27],[bay,1422,655,566],[car,4325,1773,1789]]){assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u)}
-assert.equal(filterParts(getVehicle(vid)).length,1909);
+for(const [x,n,v,u] of [[a,67,59,27],[bay,1422,655,566],[car,4365,1813,1810]]){assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u)}
+assert.equal(filterParts(getVehicle(vid)).length,1922);
 const whole=assemblyInstances(car),b=assemblyInstances(bay),all=assemblyInstances(a);
 for(const i of all){
  const c=whole.find(x=>x.id==='brakelines/'+i.id),f=b.find(x=>x.id==='brakelines-bay/'+i.id);

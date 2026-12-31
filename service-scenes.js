@@ -182,6 +182,12 @@ export const serviceParts = {
     file: "headlamp-reflectors-lh.glb",
   },
 
+  "electric.headlamp.lens_gasket_lh": { title: "Уплотнитель рассеивателя", file: "body-lamp-lens-gasket-lh.glb" },
+  "electric.headlamp.turn_bulb": { title: "Лампа поворота", file: "body-lamp-turn-bulb.glb" },
+  "electric.headlamp.turn_socket": { title: "Патрон поворота", file: "body-lamp-turn-socket.glb" },
+  "electric.headlamp.position_bulb": { title: "Лампа габарита", file: "body-lamp-position-bulb.glb" },
+  "electric.headlamp.position_socket": { title: "Патрон габарита", file: "body-lamp-position-socket.glb" },
+
   "engine.oil.filter": {
     title: "Масляный фильтр",
     file: "oil-filter-w68-3.glb",
@@ -1121,6 +1127,11 @@ const hSpring = "electric.headlamp.spring";
 const hCase = "electric.headlamp.case_lh";
 const hLens = "electric.headlamp.lens_lh";
 const hReflect = "electric.headlamp.reflectors_lh";
+const hGasket = "electric.headlamp.lens_gasket_lh";
+const hTurn = "electric.headlamp.turn_bulb";
+const hTurnSocket = "electric.headlamp.turn_socket";
+const hPosition = "electric.headlamp.position_bulb";
+const hPositionSocket = "electric.headlamp.position_socket";
 const headlampIds = [
   hBulb,
   hBoot,
@@ -1129,18 +1140,25 @@ const headlampIds = [
   hSpring,
   hCase,
   hLens,
-  hReflect,
+  hReflect, hGasket, hTurn, hTurnSocket, hPosition, hPositionSocket,
 ];
 const lampBase = {
   mode: 5,
   ids: headlampIds,
   transforms: {
     [hSpring]: pose(-0.029, -0.003, 0),
-    [hSocket]: pose(0, -0.018, 0),
+    [hSocket]: pose(0, -0.0245, 0),
+    [hBoot]: pose(0, -0.0012, 0),
+    [hTurn]: pose(-0.138, 0.04, -0.021),
+    [hTurnSocket]: pose(-0.138, 0.04, -0.021),
+    [hPosition]: pose(-0.064, 0.0245, 0.045),
+    [hPositionSocket]: pose(-0.064, 0.0245, 0.045),
   },
   displayRotation: [Math.PI / 2, 0, 0],
+  displayMirrorX: true,
+  mirroredParts: [hCase, hLens, hReflect, hGasket],
   partRotations: Object.fromEntries(
-    [hCase, hLens, hReflect].map((id) => [id, [Math.PI / 2, 0, 0]]),
+    [hCase, hLens, hReflect, hGasket].map((id) => [id, [Math.PI / 2, 0, 0]]),
   ),
   partDirections: {
     [hBulb]: [1, 0.45, 1.55],
@@ -1226,8 +1244,8 @@ export const lampScenes = [
     title: "Закрытие фары после замены",
     transforms: {
       ...lampBase.transforms,
-      [hSocket]: pose(0.105, -0.061, 0),
-      [hBoot]: pose(-0.11, -0.06, 0),
+      [hSocket]: pose(0.105, -0.0675, 0),
+      [hBoot]: pose(-0.11, -0.0612, 0),
     },
     info: "Установите чехол меткой вверх, расправьте кромки, затем подключите колодку до упора. После сборки уберите инструмент и проверьте ближний и дальний свет на автомобиле перед стеной. Проверка пучка выполняется в реальности, не в модели; при изменении границы обратитесь на регулировку.",
     motion: {

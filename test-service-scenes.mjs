@@ -164,7 +164,7 @@ try {
   }
 
   await page.goto(
-    `http://127.0.0.1:4173/#${washerOnly ? "washer" : lampOnly ? "lamp" : wiperOnly ? "wiper" : batteryOnly ? "battery" : "oil"}`,
+    `${process.env.TEST_URL || "http://127.0.0.1:4173"}/#${washerOnly ? "washer" : lampOnly ? "lamp" : wiperOnly ? "wiper" : batteryOnly ? "battery" : "oil"}`,
   );
   if (!batteryOnly && !wiperOnly && !lampOnly && !washerOnly) {
     const readyOil = async (ids) =>

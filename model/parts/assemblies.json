@@ -117158,6 +117158,1869 @@
         "handle-screw-1",
         "handle-screw-2"
       ]
+    },
+    {
+      "id": "body_front_headlamps",
+      "title": "Передние фары Toyota Raum EXZ10",
+      "subtitle": "Правая и левая · H4 · поворот · габарит · крепёж",
+      "group": "electrical",
+      "description": "Оригинальная учебная реконструкция фары EXZ10 2000 по форме и каталогу. Размеры, оптическая геометрия и крепления оценочные, без расчёта света/заводской CAD; применяемость по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "direction": [
+        0,
+        0.75,
+        1.65
+      ],
+      "groups": [
+        {
+          "id": "rh-case",
+          "title": "Правая фара: корпус, рассеиватель, уплотнитель и отражатели",
+          "instances": [
+            {
+              "id": "rh-case",
+              "partId": "electric.headlamp.case_rh",
+              "position": [
+                0.49655,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.1
+              ]
+            },
+            {
+              "id": "rh-reflectors",
+              "partId": "electric.headlamp.reflectors_rh",
+              "position": [
+                0.49655,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "rh-lens",
+              "partId": "electric.headlamp.lens_rh",
+              "position": [
+                0.49655,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.21
+              ]
+            },
+            {
+              "id": "rh-lens-gasket",
+              "partId": "electric.headlamp.lens_gasket_rh",
+              "position": [
+                0.49655,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.17
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-h4",
+          "title": "Правая фара: H4, чехол, колодка, держатель и фиксатор",
+          "instances": [
+            {
+              "id": "rh-h4",
+              "partId": "electric.headlamp.h4",
+              "position": [
+                0.49655,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                -0.1
+              ]
+            },
+            {
+              "id": "rh-boot",
+              "partId": "electric.headlamp.boot",
+              "position": [
+                0.49655,
+                0.335,
+                0.4988
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.04,
+                -0.15
+              ]
+            },
+            {
+              "id": "rh-connector",
+              "partId": "electric.headlamp.connector",
+              "position": [
+                0.49655,
+                0.335,
+                0.4755
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.06,
+                -0.22
+              ]
+            },
+            {
+              "id": "rh-holder",
+              "partId": "electric.headlamp.holder",
+              "position": [
+                0.49655,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                -0.07
+              ]
+            },
+            {
+              "id": "rh-spring",
+              "partId": "electric.headlamp.spring",
+              "position": [
+                0.46755,
+                0.335,
+                0.497
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                0,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-aux",
+          "title": "Правая фара: лампы габарита и поворота, патроны",
+          "instances": [
+            {
+              "id": "rh-turn-socket",
+              "partId": "electric.headlamp.turn_socket",
+              "position": [
+                0.63455,
+                0.356,
+                0.54
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.06,
+                -0.12
+              ]
+            },
+            {
+              "id": "rh-turn-bulb",
+              "partId": "electric.headlamp.turn_bulb",
+              "position": [
+                0.63455,
+                0.356,
+                0.54
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.1,
+                -0.055
+              ]
+            },
+            {
+              "id": "rh-position-socket",
+              "partId": "electric.headlamp.position_socket",
+              "position": [
+                0.56055,
+                0.29,
+                0.5245
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                -0.08,
+                -0.13
+              ]
+            },
+            {
+              "id": "rh-position-bulb",
+              "partId": "electric.headlamp.position_bulb",
+              "position": [
+                0.56055,
+                0.29,
+                0.5245
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                -0.095,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-hardware",
+          "title": "Правая фара: кронштейн, втулки и винты",
+          "instances": [
+            {
+              "id": "rh-mount",
+              "partId": "electric.headlamp.mount_rh",
+              "position": [
+                0.49655,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                -0.08
+              ]
+            },
+            {
+              "id": "rh-screw-1",
+              "partId": "electric.headlamp.mount_screw",
+              "position": [
+                0.36455,
+                0.253,
+                0.5664
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.065,
+                0.09
+              ]
+            },
+            {
+              "id": "rh-grommet-2",
+              "partId": "electric.headlamp.mount_grommet",
+              "position": [
+                0.66655,
+                0.257,
+                0.5553
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.05,
+                -0.08
+              ]
+            },
+            {
+              "id": "rh-screw-2",
+              "partId": "electric.headlamp.mount_screw",
+              "position": [
+                0.66655,
+                0.257,
+                0.5594
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.065,
+                0.09
+              ]
+            },
+            {
+              "id": "rh-grommet-3",
+              "partId": "electric.headlamp.mount_grommet",
+              "position": [
+                0.66155,
+                0.443,
+                0.5533
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.05,
+                -0.08
+              ]
+            },
+            {
+              "id": "rh-screw-3",
+              "partId": "electric.headlamp.mount_screw",
+              "position": [
+                0.66155,
+                0.443,
+                0.5574
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.065,
+                0.09
+              ]
+            },
+            {
+              "id": "rh-rear-mount-screw",
+              "partId": "electric.headlamp.mount_screw",
+              "position": [
+                0.36455,
+                0.231,
+                0.4763
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.07,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-case",
+          "title": "Левая фара: корпус, рассеиватель, уплотнитель и отражатели",
+          "instances": [
+            {
+              "id": "lh-case",
+              "partId": "electric.headlamp.case_lh",
+              "position": [
+                -0.70345,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.1
+              ]
+            },
+            {
+              "id": "lh-reflectors",
+              "partId": "electric.headlamp.reflectors_lh",
+              "position": [
+                -0.70345,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "lh-lens",
+              "partId": "electric.headlamp.lens_lh",
+              "position": [
+                -0.70345,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.21
+              ]
+            },
+            {
+              "id": "lh-lens-gasket",
+              "partId": "electric.headlamp.lens_gasket_lh",
+              "position": [
+                -0.70345,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.17
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-h4",
+          "title": "Левая фара: H4, чехол, колодка, держатель и фиксатор",
+          "instances": [
+            {
+              "id": "lh-h4",
+              "partId": "electric.headlamp.h4",
+              "position": [
+                -0.70345,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                -0.1
+              ]
+            },
+            {
+              "id": "lh-boot",
+              "partId": "electric.headlamp.boot",
+              "position": [
+                -0.70345,
+                0.335,
+                0.4988
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.04,
+                -0.15
+              ]
+            },
+            {
+              "id": "lh-connector",
+              "partId": "electric.headlamp.connector",
+              "position": [
+                -0.70345,
+                0.335,
+                0.4755
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.06,
+                -0.22
+              ]
+            },
+            {
+              "id": "lh-holder",
+              "partId": "electric.headlamp.holder",
+              "position": [
+                -0.70345,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                -0.07
+              ]
+            },
+            {
+              "id": "lh-spring",
+              "partId": "electric.headlamp.spring",
+              "position": [
+                -0.73245,
+                0.335,
+                0.497
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                0,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-aux",
+          "title": "Левая фара: лампы габарита и поворота, патроны",
+          "instances": [
+            {
+              "id": "lh-turn-socket",
+              "partId": "electric.headlamp.turn_socket",
+              "position": [
+                -0.84145,
+                0.356,
+                0.54
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.06,
+                -0.12
+              ]
+            },
+            {
+              "id": "lh-turn-bulb",
+              "partId": "electric.headlamp.turn_bulb",
+              "position": [
+                -0.84145,
+                0.356,
+                0.54
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.1,
+                -0.055
+              ]
+            },
+            {
+              "id": "lh-position-socket",
+              "partId": "electric.headlamp.position_socket",
+              "position": [
+                -0.76745,
+                0.29,
+                0.5245
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                -0.08,
+                -0.13
+              ]
+            },
+            {
+              "id": "lh-position-bulb",
+              "partId": "electric.headlamp.position_bulb",
+              "position": [
+                -0.76745,
+                0.29,
+                0.5245
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                -0.095,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-hardware",
+          "title": "Левая фара: кронштейн, втулки и винты",
+          "instances": [
+            {
+              "id": "lh-mount",
+              "partId": "electric.headlamp.mount_lh",
+              "position": [
+                -0.70345,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                -0.08
+              ]
+            },
+            {
+              "id": "lh-screw-1",
+              "partId": "electric.headlamp.mount_screw",
+              "position": [
+                -0.57145,
+                0.253,
+                0.5664
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.065,
+                0.09
+              ]
+            },
+            {
+              "id": "lh-grommet-2",
+              "partId": "electric.headlamp.mount_grommet",
+              "position": [
+                -0.87345,
+                0.257,
+                0.5553
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.05,
+                -0.08
+              ]
+            },
+            {
+              "id": "lh-screw-2",
+              "partId": "electric.headlamp.mount_screw",
+              "position": [
+                -0.87345,
+                0.257,
+                0.5594
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0,
+                0.065,
+                0.09
+              ]
+            },
+            {
+              "id": "lh-grommet-3",
+              "partId": "electric.headlamp.mount_grommet",
+              "position": [
+                -0.86845,
+                0.443,
+                0.5533
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.05,
+                -0.08
+              ]
+            },
+            {
+              "id": "lh-screw-3",
+              "partId": "electric.headlamp.mount_screw",
+              "position": [
+                -0.86845,
+                0.443,
+                0.5574
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.065,
+                0.09
+              ]
+            },
+            {
+              "id": "lh-rear-mount-screw",
+              "partId": "electric.headlamp.mount_screw",
+              "position": [
+                -0.45145,
+                0.254,
+                0.4635
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.07,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "existing",
+          "title": "Существующие уплотнители капота над фарами",
+          "instances": [
+            {
+              "partId": "body.structure.hood_headlamp_seal_rh",
+              "position": [
+                0.200325815,
+                0.419196531,
+                0.533910751
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                0.08
+              ],
+              "id": "existing-body-hood-headlamp-seal-rh"
+            },
+            {
+              "partId": "body.structure.hood_headlamp_seal_lh",
+              "position": [
+                -0.407225817,
+                0.419196531,
+                0.533910751
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                0.08
+              ],
+              "id": "existing-body-hood-headlamp-seal-lh"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rh-case",
+        "rh-reflectors",
+        "rh-lens",
+        "rh-lens-gasket",
+        "rh-h4",
+        "rh-boot",
+        "rh-connector",
+        "rh-holder",
+        "rh-spring",
+        "rh-turn-socket",
+        "rh-turn-bulb",
+        "rh-position-socket",
+        "rh-position-bulb",
+        "rh-mount",
+        "rh-screw-1",
+        "rh-grommet-2",
+        "rh-screw-2",
+        "rh-grommet-3",
+        "rh-screw-3",
+        "rh-rear-mount-screw",
+        "lh-case",
+        "lh-reflectors",
+        "lh-lens",
+        "lh-lens-gasket",
+        "lh-h4",
+        "lh-boot",
+        "lh-connector",
+        "lh-holder",
+        "lh-spring",
+        "lh-turn-socket",
+        "lh-turn-bulb",
+        "lh-position-socket",
+        "lh-position-bulb",
+        "lh-mount",
+        "lh-screw-1",
+        "lh-grommet-2",
+        "lh-screw-2",
+        "lh-grommet-3",
+        "lh-screw-3",
+        "lh-rear-mount-screw",
+        "existing-body-hood-headlamp-seal-rh",
+        "existing-body-hood-headlamp-seal-lh"
+      ]
+    },
+    {
+      "id": "body_headlamp_rh",
+      "title": "Правая передняя фара Toyota Raum EXZ10",
+      "subtitle": "Корпус · три лампы · снятие чехла · винты",
+      "group": "electrical",
+      "description": "Оригинальная учебная реконструкция фары EXZ10 2000 по форме и каталогу. Размеры, оптическая геометрия и крепления оценочные, без расчёта света/заводской CAD; применяемость по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "direction": [
+        1.2,
+        0.85,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "rh-case",
+          "title": "Правая фара: корпус, рассеиватель, уплотнитель и отражатели",
+          "instances": [
+            {
+              "id": "rh-case",
+              "partId": "electric.headlamp.case_rh",
+              "position": [
+                0.49655,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.1
+              ]
+            },
+            {
+              "id": "rh-reflectors",
+              "partId": "electric.headlamp.reflectors_rh",
+              "position": [
+                0.49655,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "rh-lens",
+              "partId": "electric.headlamp.lens_rh",
+              "position": [
+                0.49655,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.21
+              ]
+            },
+            {
+              "id": "rh-lens-gasket",
+              "partId": "electric.headlamp.lens_gasket_rh",
+              "position": [
+                0.49655,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.17
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-h4",
+          "title": "Правая фара: H4, чехол, колодка, держатель и фиксатор",
+          "instances": [
+            {
+              "id": "rh-h4",
+              "partId": "electric.headlamp.h4",
+              "position": [
+                0.49655,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                -0.1
+              ]
+            },
+            {
+              "id": "rh-boot",
+              "partId": "electric.headlamp.boot",
+              "position": [
+                0.49655,
+                0.335,
+                0.4988
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.04,
+                -0.15
+              ]
+            },
+            {
+              "id": "rh-connector",
+              "partId": "electric.headlamp.connector",
+              "position": [
+                0.49655,
+                0.335,
+                0.4755
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.06,
+                -0.22
+              ]
+            },
+            {
+              "id": "rh-holder",
+              "partId": "electric.headlamp.holder",
+              "position": [
+                0.49655,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                -0.07
+              ]
+            },
+            {
+              "id": "rh-spring",
+              "partId": "electric.headlamp.spring",
+              "position": [
+                0.46755,
+                0.335,
+                0.497
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                0,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-aux",
+          "title": "Правая фара: лампы габарита и поворота, патроны",
+          "instances": [
+            {
+              "id": "rh-turn-socket",
+              "partId": "electric.headlamp.turn_socket",
+              "position": [
+                0.63455,
+                0.356,
+                0.54
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.06,
+                -0.12
+              ]
+            },
+            {
+              "id": "rh-turn-bulb",
+              "partId": "electric.headlamp.turn_bulb",
+              "position": [
+                0.63455,
+                0.356,
+                0.54
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.1,
+                -0.055
+              ]
+            },
+            {
+              "id": "rh-position-socket",
+              "partId": "electric.headlamp.position_socket",
+              "position": [
+                0.56055,
+                0.29,
+                0.5245
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                -0.08,
+                -0.13
+              ]
+            },
+            {
+              "id": "rh-position-bulb",
+              "partId": "electric.headlamp.position_bulb",
+              "position": [
+                0.56055,
+                0.29,
+                0.5245
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                -0.095,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-hardware",
+          "title": "Правая фара: кронштейн, втулки и винты",
+          "instances": [
+            {
+              "id": "rh-mount",
+              "partId": "electric.headlamp.mount_rh",
+              "position": [
+                0.49655,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                -0.08
+              ]
+            },
+            {
+              "id": "rh-screw-1",
+              "partId": "electric.headlamp.mount_screw",
+              "position": [
+                0.36455,
+                0.253,
+                0.5664
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.065,
+                0.09
+              ]
+            },
+            {
+              "id": "rh-grommet-2",
+              "partId": "electric.headlamp.mount_grommet",
+              "position": [
+                0.66655,
+                0.257,
+                0.5553
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.05,
+                -0.08
+              ]
+            },
+            {
+              "id": "rh-screw-2",
+              "partId": "electric.headlamp.mount_screw",
+              "position": [
+                0.66655,
+                0.257,
+                0.5594
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.065,
+                0.09
+              ]
+            },
+            {
+              "id": "rh-grommet-3",
+              "partId": "electric.headlamp.mount_grommet",
+              "position": [
+                0.66155,
+                0.443,
+                0.5533
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.05,
+                -0.08
+              ]
+            },
+            {
+              "id": "rh-screw-3",
+              "partId": "electric.headlamp.mount_screw",
+              "position": [
+                0.66155,
+                0.443,
+                0.5574
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.065,
+                0.09
+              ]
+            },
+            {
+              "id": "rh-rear-mount-screw",
+              "partId": "electric.headlamp.mount_screw",
+              "position": [
+                0.36455,
+                0.231,
+                0.4763
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.07,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "existing",
+          "title": "Существующие уплотнители капота над фарами",
+          "instances": [
+            {
+              "partId": "body.structure.hood_headlamp_seal_rh",
+              "position": [
+                0.200325815,
+                0.419196531,
+                0.533910751
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                0.08
+              ],
+              "id": "existing-body-hood-headlamp-seal-rh"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rh-case",
+        "rh-reflectors",
+        "rh-lens",
+        "rh-lens-gasket",
+        "rh-h4",
+        "rh-boot",
+        "rh-connector",
+        "rh-holder",
+        "rh-spring",
+        "rh-turn-socket",
+        "rh-turn-bulb",
+        "rh-position-socket",
+        "rh-position-bulb",
+        "rh-mount",
+        "rh-screw-1",
+        "rh-grommet-2",
+        "rh-screw-2",
+        "rh-grommet-3",
+        "rh-screw-3",
+        "rh-rear-mount-screw",
+        "existing-body-hood-headlamp-seal-rh"
+      ]
+    },
+    {
+      "id": "body_headlamp_lh",
+      "title": "Левая передняя фара Toyota Raum EXZ10",
+      "subtitle": "Корпус · три лампы · снятие чехла · винты",
+      "group": "electrical",
+      "description": "Оригинальная учебная реконструкция фары EXZ10 2000 по форме и каталогу. Размеры, оптическая геометрия и крепления оценочные, без расчёта света/заводской CAD; применяемость по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "direction": [
+        1.2,
+        0.85,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "lh-case",
+          "title": "Левая фара: корпус, рассеиватель, уплотнитель и отражатели",
+          "instances": [
+            {
+              "id": "lh-case",
+              "partId": "electric.headlamp.case_lh",
+              "position": [
+                -0.70345,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.1
+              ]
+            },
+            {
+              "id": "lh-reflectors",
+              "partId": "electric.headlamp.reflectors_lh",
+              "position": [
+                -0.70345,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "lh-lens",
+              "partId": "electric.headlamp.lens_lh",
+              "position": [
+                -0.70345,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.21
+              ]
+            },
+            {
+              "id": "lh-lens-gasket",
+              "partId": "electric.headlamp.lens_gasket_lh",
+              "position": [
+                -0.70345,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.17
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-h4",
+          "title": "Левая фара: H4, чехол, колодка, держатель и фиксатор",
+          "instances": [
+            {
+              "id": "lh-h4",
+              "partId": "electric.headlamp.h4",
+              "position": [
+                -0.70345,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                -0.1
+              ]
+            },
+            {
+              "id": "lh-boot",
+              "partId": "electric.headlamp.boot",
+              "position": [
+                -0.70345,
+                0.335,
+                0.4988
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.04,
+                -0.15
+              ]
+            },
+            {
+              "id": "lh-connector",
+              "partId": "electric.headlamp.connector",
+              "position": [
+                -0.70345,
+                0.335,
+                0.4755
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.06,
+                -0.22
+              ]
+            },
+            {
+              "id": "lh-holder",
+              "partId": "electric.headlamp.holder",
+              "position": [
+                -0.70345,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                -0.07
+              ]
+            },
+            {
+              "id": "lh-spring",
+              "partId": "electric.headlamp.spring",
+              "position": [
+                -0.73245,
+                0.335,
+                0.497
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                0,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-aux",
+          "title": "Левая фара: лампы габарита и поворота, патроны",
+          "instances": [
+            {
+              "id": "lh-turn-socket",
+              "partId": "electric.headlamp.turn_socket",
+              "position": [
+                -0.84145,
+                0.356,
+                0.54
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.06,
+                -0.12
+              ]
+            },
+            {
+              "id": "lh-turn-bulb",
+              "partId": "electric.headlamp.turn_bulb",
+              "position": [
+                -0.84145,
+                0.356,
+                0.54
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.1,
+                -0.055
+              ]
+            },
+            {
+              "id": "lh-position-socket",
+              "partId": "electric.headlamp.position_socket",
+              "position": [
+                -0.76745,
+                0.29,
+                0.5245
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                -0.08,
+                -0.13
+              ]
+            },
+            {
+              "id": "lh-position-bulb",
+              "partId": "electric.headlamp.position_bulb",
+              "position": [
+                -0.76745,
+                0.29,
+                0.5245
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                -0.095,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-hardware",
+          "title": "Левая фара: кронштейн, втулки и винты",
+          "instances": [
+            {
+              "id": "lh-mount",
+              "partId": "electric.headlamp.mount_lh",
+              "position": [
+                -0.70345,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                -0.08
+              ]
+            },
+            {
+              "id": "lh-screw-1",
+              "partId": "electric.headlamp.mount_screw",
+              "position": [
+                -0.57145,
+                0.253,
+                0.5664
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.065,
+                0.09
+              ]
+            },
+            {
+              "id": "lh-grommet-2",
+              "partId": "electric.headlamp.mount_grommet",
+              "position": [
+                -0.87345,
+                0.257,
+                0.5553
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.05,
+                -0.08
+              ]
+            },
+            {
+              "id": "lh-screw-2",
+              "partId": "electric.headlamp.mount_screw",
+              "position": [
+                -0.87345,
+                0.257,
+                0.5594
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0,
+                0.065,
+                0.09
+              ]
+            },
+            {
+              "id": "lh-grommet-3",
+              "partId": "electric.headlamp.mount_grommet",
+              "position": [
+                -0.86845,
+                0.443,
+                0.5533
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.05,
+                -0.08
+              ]
+            },
+            {
+              "id": "lh-screw-3",
+              "partId": "electric.headlamp.mount_screw",
+              "position": [
+                -0.86845,
+                0.443,
+                0.5574
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.065,
+                0.09
+              ]
+            },
+            {
+              "id": "lh-rear-mount-screw",
+              "partId": "electric.headlamp.mount_screw",
+              "position": [
+                -0.45145,
+                0.254,
+                0.4635
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.07,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "existing",
+          "title": "Существующие уплотнители капота над фарами",
+          "instances": [
+            {
+              "partId": "body.structure.hood_headlamp_seal_lh",
+              "position": [
+                -0.407225817,
+                0.419196531,
+                0.533910751
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                0.08
+              ],
+              "id": "existing-body-hood-headlamp-seal-lh"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "lh-case",
+        "lh-reflectors",
+        "lh-lens",
+        "lh-lens-gasket",
+        "lh-h4",
+        "lh-boot",
+        "lh-connector",
+        "lh-holder",
+        "lh-spring",
+        "lh-turn-socket",
+        "lh-turn-bulb",
+        "lh-position-socket",
+        "lh-position-bulb",
+        "lh-mount",
+        "lh-screw-1",
+        "lh-grommet-2",
+        "lh-screw-2",
+        "lh-grommet-3",
+        "lh-screw-3",
+        "lh-rear-mount-screw",
+        "existing-body-hood-headlamp-seal-lh"
+      ]
     }
   ]
 }

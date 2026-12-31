@@ -643,7 +643,8 @@
         "https://www.osram.com/ecat/ORIGINAL%20LINE-Halogen%20headlight%20lamps-Car%20lighting-Automotive/gb/en/GPS01_1057023/ZMP_61180/",
         "https://www.osram.com/appsj/pdc/pdf.do?cid=GPS01_1057023&lid=EN&mpid=ZMP_61180&vid=MP_EUROPE_EAST_eCat#page=2"
       ],
-      "geometryCertainty": "Nominal overall length and lamp type; modeled glass, tungsten filaments, shield and three index lugs/contact arrangement are visual interpretations; not optical or electric simulation"
+      "geometryCertainty": "Nominal overall length and lamp type; modeled glass, tungsten filaments, shield and three index lugs/contact arrangement are visual interpretations; not optical or electric simulation",
+      "category": "electrical"
     },
     {
       "id": "electric.headlamp.boot",
@@ -659,7 +660,8 @@
         "https://autoparts.toyota.com/products/product/cover-socket-9007565002",
         "https://epc-images.toyota.com/90075-65002.jpg"
       ],
-      "geometryCertainty": "Genuine cover photo; local profile and dimensions estimated"
+      "geometryCertainty": "Genuine cover photo; local profile and dimensions estimated",
+      "category": "electrical"
     },
     {
       "id": "electric.headlamp.connector",
@@ -675,7 +677,8 @@
         "https://www.osram.com/ecat/ORIGINAL%20LINE-Halogen%20headlight%20lamps-Car%20lighting-Automotive/gb/en/GPS01_1057023/ZMP_61180/",
         "https://baza.drom.ru/g18409447323.html"
       ],
-      "geometryCertainty": "Generic mating socket; exact connector, wire colours and pin assignment not asserted"
+      "geometryCertainty": "Generic mating socket; exact connector, wire colours and pin assignment not asserted",
+      "category": "electrical"
     },
     {
       "id": "electric.headlamp.holder",
@@ -691,7 +694,8 @@
         "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
         "https://www.osram.com/appsj/pdc/pdf.do?cid=GPS01_1057023&lid=EN&mpid=ZMP_61180&vid=MP_EUROPE_EAST_eCat#page=2"
       ],
-      "geometryCertainty": "Actual holder geometry and separate part number unknown; local open bore and index slots demonstrate mechanical fit only"
+      "geometryCertainty": "Actual holder geometry and separate part number unknown; local open bore and index slots demonstrate mechanical fit only",
+      "category": "electrical"
     },
     {
       "id": "electric.headlamp.spring",
@@ -706,53 +710,8 @@
         "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
         "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png"
       ],
-      "geometryCertainty": "Visual estimate of hinged retainer principle, not confirmed exact Toyota spring"
-    },
-    {
-      "id": "electric.headlamp.case_lh",
-      "nameRu": "Левый корпус фары",
-      "nameEn": "Left headlamp case",
-      "asset": "public/parts/raum-5efe/headlamp-housing-lh.glb",
-      "variant": "EXZ10 photo-based approximate outline",
-      "oemReference": "81150-46010 / 81170-46010 (assembly references)",
-      "dimensionsMm": null,
-      "origin": "Primary bulb flange Y=0",
-      "sources": [
-        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
-        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
-        "https://baza.drom.ru/g18409447323.html"
-      ],
-      "geometryCertainty": "Visible asymmetrical shape and rear throat based on photos; mounts and unseen geometry estimated, not a factory housing drawing"
-    },
-    {
-      "id": "electric.headlamp.lens_lh",
-      "nameRu": "Рассеиватель фары",
-      "nameEn": "Left headlamp molded front lens",
-      "asset": "public/parts/raum-5efe/headlamp-lens-lh.glb",
-      "variant": "Approximate translucent contoured front lens",
-      "oemReference": null,
-      "dimensionsMm": null,
-      "origin": "Shared headlamp origin",
-      "sources": [
-        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
-        "https://baza.drom.ru/g18409447323.html"
-      ],
-      "geometryCertainty": "Original visual shape; material transparency and contours illustrative, no optical properties"
-    },
-    {
-      "id": "electric.headlamp.reflectors_lh",
-      "nameRu": "Отражатели фары",
-      "nameEn": "Left headlamp reflector assembly",
-      "asset": "public/parts/raum-5efe/headlamp-reflectors-lh.glb",
-      "variant": "Primary and secondary open reflector bowls",
-      "oemReference": null,
-      "dimensionsMm": null,
-      "origin": "Shared headlamp origin",
-      "sources": [
-        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
-        "https://baza.drom.ru/g18409447323.html"
-      ],
-      "geometryCertainty": "Visual approximation of two chamber architecture; reflector shape is not optically calculated"
+      "geometryCertainty": "Visual estimate of hinged retainer principle, not confirmed exact Toyota spring",
+      "category": "electrical"
     },
     {
       "id": "body.washer.reservoir",
@@ -34383,6 +34342,326 @@
         "https://xparts.kbsr.co.jp/catalog/M/1fd/1fd75a7ad71f7ae7415164d72356f200.png"
       ],
       "geometryCertainty": "Оригинальная учебная реконструкция по каталогу EXZ10; геометрия, маршрут троса, положения и размеры оценочные. Не заводская CAD, не проверка хода замка или безопасного удержания капота. Применяемость проверять по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "electric.headlamp.case_lh",
+      "nameRu": "Левый корпус фары",
+      "nameEn": "Left headlamp casing",
+      "asset": "public/parts/raum-5efe/headlamp-housing-lh.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD; учебная реконструкция",
+      "oemReference": "81150-46010 / 81170-46010 (состав)",
+      "dimensionsMm": null,
+      "origin": "Primary bulb flange glTF +Y towards front; side-specific common datum rotation",
+      "category": "electrical",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция фары EXZ10 2000 по форме и каталогу. Размеры, оптическая геометрия и крепления оценочные, без расчёта света/заводской CAD; применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "electric.headlamp.reflectors_lh",
+      "nameRu": "Левый блок отражателей фары",
+      "nameEn": "Left reflector carrier",
+      "asset": "public/parts/raum-5efe/headlamp-reflectors-lh.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD; учебная реконструкция",
+      "oemReference": "81150-46010 / 81170-46010 (состав)",
+      "dimensionsMm": null,
+      "origin": "Primary bulb flange glTF +Y towards front; side-specific common datum rotation",
+      "category": "electrical",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция фары EXZ10 2000 по форме и каталогу. Размеры, оптическая геометрия и крепления оценочные, без расчёта света/заводской CAD; применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "electric.headlamp.lens_lh",
+      "nameRu": "Левый рассеиватель фары",
+      "nameEn": "Left contoured lens",
+      "asset": "public/parts/raum-5efe/headlamp-lens-lh.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD; учебная реконструкция",
+      "oemReference": "81150-46010 / 81170-46010 (состав)",
+      "dimensionsMm": null,
+      "origin": "Primary bulb flange glTF +Y towards front; side-specific common datum rotation",
+      "category": "electrical",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция фары EXZ10 2000 по форме и каталогу. Размеры, оптическая геометрия и крепления оценочные, без расчёта света/заводской CAD; применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "electric.headlamp.lens_gasket_lh",
+      "nameRu": "Левый уплотнитель рассеивателя фары",
+      "nameEn": "Left lens perimeter gasket",
+      "asset": "public/parts/raum-5efe/body-lamp-lens-gasket-lh.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD; учебная реконструкция",
+      "oemReference": "81150-46010 / 81170-46010 (состав)",
+      "dimensionsMm": null,
+      "origin": "Primary bulb flange glTF +Y towards front; side-specific common datum rotation",
+      "category": "electrical",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция фары EXZ10 2000 по форме и каталогу. Размеры, оптическая геометрия и крепления оценочные, без расчёта света/заводской CAD; применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "electric.headlamp.mount_lh",
+      "nameRu": "Левый кронштейн крепления фары",
+      "nameEn": "Left headlamp mounting bracket",
+      "asset": "public/parts/raum-5efe/body-lamp-mount-lh.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD; учебная реконструкция",
+      "oemReference": "53271-44010",
+      "dimensionsMm": null,
+      "origin": "Primary bulb flange glTF +Y towards front; side-specific common datum rotation",
+      "category": "electrical",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция фары EXZ10 2000 по форме и каталогу. Размеры, оптическая геометрия и крепления оценочные, без расчёта света/заводской CAD; применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "electric.headlamp.case_rh",
+      "nameRu": "Правый корпус фары",
+      "nameEn": "Right headlamp casing",
+      "asset": "public/parts/raum-5efe/headlamp-housing-rh.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD; учебная реконструкция",
+      "oemReference": "81110-46010 / 81130-46010 (состав)",
+      "dimensionsMm": null,
+      "origin": "Primary bulb flange glTF +Y towards front; side-specific common datum rotation",
+      "category": "electrical",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция фары EXZ10 2000 по форме и каталогу. Размеры, оптическая геометрия и крепления оценочные, без расчёта света/заводской CAD; применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "electric.headlamp.reflectors_rh",
+      "nameRu": "Правый блок отражателей фары",
+      "nameEn": "Right reflector carrier",
+      "asset": "public/parts/raum-5efe/headlamp-reflectors-rh.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD; учебная реконструкция",
+      "oemReference": "81110-46010 / 81130-46010 (состав)",
+      "dimensionsMm": null,
+      "origin": "Primary bulb flange glTF +Y towards front; side-specific common datum rotation",
+      "category": "electrical",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция фары EXZ10 2000 по форме и каталогу. Размеры, оптическая геометрия и крепления оценочные, без расчёта света/заводской CAD; применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "electric.headlamp.lens_rh",
+      "nameRu": "Правый рассеиватель фары",
+      "nameEn": "Right contoured lens",
+      "asset": "public/parts/raum-5efe/headlamp-lens-rh.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD; учебная реконструкция",
+      "oemReference": "81110-46010 / 81130-46010 (состав)",
+      "dimensionsMm": null,
+      "origin": "Primary bulb flange glTF +Y towards front; side-specific common datum rotation",
+      "category": "electrical",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция фары EXZ10 2000 по форме и каталогу. Размеры, оптическая геометрия и крепления оценочные, без расчёта света/заводской CAD; применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "electric.headlamp.lens_gasket_rh",
+      "nameRu": "Правый уплотнитель рассеивателя фары",
+      "nameEn": "Right lens perimeter gasket",
+      "asset": "public/parts/raum-5efe/body-lamp-lens-gasket-rh.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD; учебная реконструкция",
+      "oemReference": "81110-46010 / 81130-46010 (состав)",
+      "dimensionsMm": null,
+      "origin": "Primary bulb flange glTF +Y towards front; side-specific common datum rotation",
+      "category": "electrical",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция фары EXZ10 2000 по форме и каталогу. Размеры, оптическая геометрия и крепления оценочные, без расчёта света/заводской CAD; применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "electric.headlamp.mount_rh",
+      "nameRu": "Правый кронштейн крепления фары",
+      "nameEn": "Right headlamp mounting bracket",
+      "asset": "public/parts/raum-5efe/body-lamp-mount-rh.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD; учебная реконструкция",
+      "oemReference": "53271-44010",
+      "dimensionsMm": null,
+      "origin": "Primary bulb flange glTF +Y towards front; side-specific common datum rotation",
+      "category": "electrical",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция фары EXZ10 2000 по форме и каталогу. Размеры, оптическая геометрия и крепления оценочные, без расчёта света/заводской CAD; применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "electric.headlamp.turn_bulb",
+      "nameRu": "Лампа указателя поворота передней фары 21 Вт",
+      "nameEn": "Front amber signal bulb",
+      "asset": "public/parts/raum-5efe/body-lamp-turn-bulb.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD; учебная реконструкция",
+      "oemReference": "90981-15009",
+      "dimensionsMm": null,
+      "origin": "Primary bulb flange glTF +Y towards front; side-specific common datum rotation",
+      "category": "electrical",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция фары EXZ10 2000 по форме и каталогу. Размеры, оптическая геометрия и крепления оценочные, без расчёта света/заводской CAD; применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "electric.headlamp.turn_socket",
+      "nameRu": "Патрон указателя поворота передней фары",
+      "nameEn": "Front signal socket",
+      "asset": "public/parts/raum-5efe/body-lamp-turn-socket.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD; учебная реконструкция",
+      "oemReference": "90075-60006",
+      "dimensionsMm": null,
+      "origin": "Primary bulb flange glTF +Y towards front; side-specific common datum rotation",
+      "category": "electrical",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция фары EXZ10 2000 по форме и каталогу. Размеры, оптическая геометрия и крепления оценочные, без расчёта света/заводской CAD; применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "electric.headlamp.position_bulb",
+      "nameRu": "Лампа переднего габарита 5 Вт",
+      "nameEn": "Front position bulb",
+      "asset": "public/parts/raum-5efe/body-lamp-position-bulb.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD; учебная реконструкция",
+      "oemReference": "90080-81053 / 99132-12050",
+      "dimensionsMm": null,
+      "origin": "Primary bulb flange glTF +Y towards front; side-specific common datum rotation",
+      "category": "electrical",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция фары EXZ10 2000 по форме и каталогу. Размеры, оптическая геометрия и крепления оценочные, без расчёта света/заводской CAD; применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "electric.headlamp.position_socket",
+      "nameRu": "Патрон переднего габарита",
+      "nameEn": "Front position bulb socket",
+      "asset": "public/parts/raum-5efe/body-lamp-position-socket.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD; учебная реконструкция",
+      "oemReference": "90075-60004",
+      "dimensionsMm": null,
+      "origin": "Primary bulb flange glTF +Y towards front; side-specific common datum rotation",
+      "category": "electrical",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция фары EXZ10 2000 по форме и каталогу. Размеры, оптическая геометрия и крепления оценочные, без расчёта света/заводской CAD; применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "electric.headlamp.mount_grommet",
+      "nameRu": "Втулка винта крепления фары",
+      "nameEn": "Headlamp screw grommet",
+      "asset": "public/parts/raum-5efe/body-lamp-mount-grommet.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD; учебная реконструкция",
+      "oemReference": "90189-05142",
+      "dimensionsMm": null,
+      "origin": "Primary bulb flange glTF +Y towards front; side-specific common datum rotation",
+      "category": "electrical",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция фары EXZ10 2000 по форме и каталогу. Размеры, оптическая геометрия и крепления оценочные, без расчёта света/заводской CAD; применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "electric.headlamp.mount_screw",
+      "nameRu": "Винт крепления фары",
+      "nameEn": "Headlamp mounting screw",
+      "asset": "public/parts/raum-5efe/body-lamp-mount-screw.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD; учебная реконструкция",
+      "oemReference": "90159-50311 / 90159-A0034",
+      "dimensionsMm": null,
+      "origin": "Primary bulb flange glTF +Y towards front; side-specific common datum rotation",
+      "category": "electrical",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/headlamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1ac/1ace6a4df5e8fe186dad1e00f1574414.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция фары EXZ10 2000 по форме и каталогу. Размеры, оптическая геометрия и крепления оценочные, без расчёта света/заводской CAD; применяемость по номеру кузова.",
       "minimumTriangles": 48
     }
   ],
