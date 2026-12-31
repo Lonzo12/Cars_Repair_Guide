@@ -112506,6 +112506,290 @@
         "existing-bay-hydraulics-booster-firewall-nut-3",
         "existing-bay-hydraulics-booster-firewall-nut-4"
       ]
+    },
+    {
+      "id": "body_side_outer",
+      "title": "Наружные стойки, пороги и балки крыши Toyota Raum EXZ10",
+      "subtitle": "Передние и средние стойки · открытые профили · пороги · боковые балки крыши",
+      "group": "structure",
+      "description": "Оригинальная визуальная реконструкция по каталожному рисунку EXZ10, где показаны раздельные наружные штамповки и приблизительные размеры проёма. Размеры и форма оценочные, не заводская CAD. Внутренние стойки, задняя четверть, крыша и двери добавляются отдельно. В локальной сборке показаны уже существующие внутренние пороги и лобовое стекло — те же экземпляры переиспользуются в общей компоновке.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/side-member-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f9b/f9b3bfc7a7d254b03f01baa9e854e482.png"
+      ],
+      "direction": [
+        1.35,
+        0.8,
+        1.55
+      ],
+      "groups": [
+        {
+          "id": "posts",
+          "title": "Передние и средние стойки",
+          "instances": [
+            {
+              "id": "a-pillar-rh",
+              "partId": "body.structure.side_a_pillar_rh",
+              "position": [
+                0.653890938,
+                0.690386489,
+                -0.729668066
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "b-pillar-rh",
+              "partId": "body.structure.side_b_pillar_rh",
+              "position": [
+                0.639149994,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "a-pillar-lh",
+              "partId": "body.structure.side_a_pillar_lh",
+              "position": [
+                -0.860790968,
+                0.690386489,
+                -0.729668066
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "b-pillar-lh",
+              "partId": "body.structure.side_b_pillar_lh",
+              "position": [
+                -0.846050024,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rockers",
+          "title": "Наружные панели порогов",
+          "instances": [
+            {
+              "id": "rocker-rh",
+              "partId": "body.structure.side_rocker_rh",
+              "position": [
+                0.697650015,
+                0.170036912,
+                -1.550888002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.22,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "rocker-lh",
+              "partId": "body.structure.side_rocker_lh",
+              "position": [
+                -0.904550016,
+                0.170036912,
+                -1.550888002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.22,
+                -0.09,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roof",
+          "title": "Наружные балки крыши",
+          "instances": [
+            {
+              "id": "roof-rail-rh",
+              "partId": "body.structure.side_roof_rail_rh",
+              "position": [
+                0.581649989,
+                1.142500818,
+                -2.107479095
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.18,
+                0
+              ]
+            },
+            {
+              "id": "roof-rail-lh",
+              "partId": "body.structure.side_roof_rail_lh",
+              "position": [
+                -0.788550019,
+                1.142500818,
+                -2.107479095
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "existing",
+          "title": "Существующее стекло и внутренние пороги",
+          "instances": [
+            {
+              "partId": "body.structure.floor_inner_side_member_rh",
+              "position": [
+                0.63155,
+                0.15724,
+                -1.355
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.35,
+                -0.22,
+                0
+              ],
+              "id": "existing-body-floor-inner-side-member-rh"
+            },
+            {
+              "partId": "body.structure.floor_inner_side_member_lh",
+              "position": [
+                -0.83845,
+                0.183647,
+                -1.355
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.35,
+                -0.22,
+                0
+              ],
+              "id": "existing-body-floor-inner-side-member-lh"
+            },
+            {
+              "partId": "body.structure.cowl_windshield",
+              "position": [
+                -0.10345,
+                0.880650014,
+                -0.686650008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.16,
+                0
+              ],
+              "id": "existing-body-cowl-windshield"
+            },
+            {
+              "partId": "body.structure.cowl_glass_dam",
+              "position": [
+                -0.10345,
+                0.874249697,
+                -0.692942485
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                -0.12
+              ],
+              "id": "existing-body-cowl-glass-dam"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "a-pillar-rh",
+        "b-pillar-rh",
+        "rocker-rh",
+        "roof-rail-rh",
+        "a-pillar-lh",
+        "b-pillar-lh",
+        "rocker-lh",
+        "roof-rail-lh",
+        "existing-body-floor-inner-side-member-rh",
+        "existing-body-floor-inner-side-member-lh",
+        "existing-body-cowl-windshield",
+        "existing-body-cowl-glass-dam"
+      ]
     }
   ]
 }

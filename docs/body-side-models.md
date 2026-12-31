@@ -1,0 +1,9 @@
+# Toyota Raum EXZ10 outer side frame
+
+Eight new original models: separate left and right outer front (A) pillars, outer center (B) pillars, outer rocker panels, outer roof side rails. Each is a curved, formed, open sheet-metal section with genuine pierced features rather than a solid slab. The approximately 1,816 mm rocker replacement span and overall door-opening proportions refer to the catalog illustration. The local assembly contains 12 separately inspectable instances, including the two existing inner rocker members and existing windshield/dam; these four are canonical aliases rather than additional copies in the complete vehicle.
+
+The complete vehicle now contains 4,213 physical instances, 1,715 distinct part types represented, 1,657 initial visible instances, 81 sections and 96 physical aliases; the catalog contains 1,835 physical models (excluding contexts). The vehicle coordinate convention and right-hand-drive presentation remain unchanged. The roof header, roof assembly, inside pillars, rear quarters, door structures and remaining trim are still to be reconstructed; glass remains hidden by default in the overall mechanical view until the roof frame is ready.
+
+Sources: [EXZ10 side member outer panel catalog](https://xparts.kbsr.co.jp/chassis/EXZ10/side-member-05-1997-9705), [catalog drawing](https://xparts.kbsr.co.jp/catalog/M/f9b/f9b3bfc7a7d254b03f01baa9e854e482.png). Shapes, dimensions and openings are original illustrative reconstruction, not factory CAD or repair/cut/welding instructions. Part references are not a fitment guarantee.
+
+Checks: nonempty imported meshes, true rocker drainage, A/B post and roof-rail apertures, no triangle intersection between the new side parts and existing visible reconstructed parts or existing windshield/dam. These are visual and software checks only.
