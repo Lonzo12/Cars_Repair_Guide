@@ -101591,6 +101591,2327 @@
         "locknut",
         "small-retainer"
       ]
+    },
+    {
+      "id": "steering_rack",
+      "title": "Рулевой механизм с гидроусилителем Toyota Raum EXZ10",
+      "subtitle": "Корпус · рейка · распределитель · направляющая · тяги и уплотнения",
+      "group": "steering",
+      "description": "Оригинальная учебная реконструкция реечного механизма гидроусилителя праворульной Toyota Raum EXZ10 2000 2WD по EPC и схеме руководства. Размеры, внутренние профили, зубчатые пары, формы опор, трассы трубок и посадки оценочные. Не заводская CAD, не инструкция по ремонту или регулировке, не верификация гидравлики, прочности и кинематики.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-steering-gear-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/d78/d78ef4d90308133b1e13a1b5106af35a.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=113",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=114",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=115",
+        "https://www.daitomoparts.com/Panama/img/catalogos/gmb/Steering%20%26%20Suspension%20Parts%202018.pdf#page=103"
+      ],
+      "direction": [
+        1.2,
+        0.7,
+        1.6
+      ],
+      "groups": [
+        {
+          "id": "housing",
+          "title": "Корпус и гидравлическая рейка",
+          "instances": [
+            {
+              "id": "housing",
+              "partId": "engine.steering.rack_housing",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.13,
+                0.0
+              ]
+            },
+            {
+              "id": "rack",
+              "partId": "engine.steering.rack_rack_rod",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.125,
+                0.04
+              ]
+            },
+            {
+              "id": "seal",
+              "partId": "engine.steering.rack_piston_seal",
+              "position": [
+                -0.12,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.16,
+                0.08
+              ]
+            },
+            {
+              "id": "piston-o-ring",
+              "partId": "engine.steering.rack_piston_o_ring",
+              "position": [
+                -0.12,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.21,
+                0.1
+              ]
+            },
+            {
+              "id": "cylinder-oil-seal",
+              "partId": "engine.steering.rack_cylinder_oil_seal",
+              "position": [
+                -0.43,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "rack-bush",
+              "partId": "engine.steering.rack_rack_bush",
+              "position": [
+                0.23,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.12,
+                0.04
+              ]
+            },
+            {
+              "id": "bush-o-ring",
+              "partId": "engine.steering.rack_bush_o_ring",
+              "position": [
+                0.23,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.12,
+                0.04
+              ]
+            },
+            {
+              "id": "bush-oil-seal",
+              "partId": "engine.steering.rack_bush_oil_seal",
+              "position": [
+                0.211,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.024,
+                0.12,
+                0.04
+              ]
+            },
+            {
+              "id": "cylinder-stopper",
+              "partId": "engine.steering.rack_cylinder_stopper",
+              "position": [
+                0.251,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.184,
+                0.12,
+                0.04
+              ]
+            },
+            {
+              "id": "stopper-wire",
+              "partId": "engine.steering.rack_stopper_wire",
+              "position": [
+                0.253,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.192,
+                0.12,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "guide",
+          "title": "Направляющая рейки, пружина и регулировочная крышка",
+          "instances": [
+            {
+              "id": "guide-shoe",
+              "partId": "engine.steering.rack_guide_shoe",
+              "position": [
+                0.14,
+                0.0,
+                0.018
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.025,
+                0.09
+              ]
+            },
+            {
+              "id": "guide-seat",
+              "partId": "engine.steering.rack_guide_seat",
+              "position": [
+                0.14,
+                0.0,
+                0.0285
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.025,
+                0.125
+              ]
+            },
+            {
+              "id": "guide-spacer",
+              "partId": "engine.steering.rack_guide_spacer",
+              "position": [
+                0.14,
+                0.0,
+                0.032
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.025,
+                0.16
+              ]
+            },
+            {
+              "id": "guide-spring",
+              "partId": "engine.steering.rack_guide_spring",
+              "position": [
+                0.14,
+                0.0,
+                0.0435
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.025,
+                0.195
+              ]
+            },
+            {
+              "id": "guide-cap",
+              "partId": "engine.steering.rack_guide_cap",
+              "position": [
+                0.14,
+                0.0,
+                0.058
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.025,
+                0.23
+              ]
+            },
+            {
+              "id": "guide-locknut",
+              "partId": "engine.steering.rack_guide_locknut",
+              "position": [
+                0.14,
+                0.0,
+                0.0595
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.025,
+                0.265
+              ]
+            }
+          ]
+        },
+        {
+          "id": "valve",
+          "title": "Вал-шестерня, гидравлический распределитель и подшипники",
+          "instances": [
+            {
+              "id": "valve-housing",
+              "partId": "engine.steering.rack_valve_housing",
+              "position": [
+                0.14,
+                0.054,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.14,
+                0.0
+              ]
+            },
+            {
+              "id": "gasket",
+              "partId": "engine.steering.rack_valve_gasket",
+              "position": [
+                0.14,
+                0.031,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.09,
+                0.015
+              ]
+            },
+            {
+              "id": "pinion",
+              "partId": "engine.steering.rack_pinion_shaft",
+              "position": [
+                0.14,
+                0.01,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.15,
+                0.025
+              ]
+            },
+            {
+              "id": "rotor",
+              "partId": "engine.steering.rack_valve_spool",
+              "position": [
+                0.14,
+                0.053,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.18,
+                0.04
+              ]
+            },
+            {
+              "id": "ptfe-0",
+              "partId": "engine.steering.rack_valve_ptfe_ring",
+              "position": [
+                0.14,
+                0.043,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.17,
+                0.04
+              ]
+            },
+            {
+              "id": "ptfe-1",
+              "partId": "engine.steering.rack_valve_ptfe_ring",
+              "position": [
+                0.14,
+                0.053,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.205,
+                0.04
+              ]
+            },
+            {
+              "id": "ptfe-2",
+              "partId": "engine.steering.rack_valve_ptfe_ring",
+              "position": [
+                0.14,
+                0.063,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.24,
+                0.04
+              ]
+            },
+            {
+              "id": "valve-o-ring-0",
+              "partId": "engine.steering.rack_valve_o_ring",
+              "position": [
+                0.14,
+                0.048,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.19,
+                0.065
+              ]
+            },
+            {
+              "id": "valve-o-ring-1",
+              "partId": "engine.steering.rack_valve_o_ring",
+              "position": [
+                0.14,
+                0.058,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.225,
+                0.065
+              ]
+            },
+            {
+              "id": "valve-upper-seal",
+              "partId": "engine.steering.rack_valve_upper_seal",
+              "position": [
+                0.14,
+                0.0845,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.279,
+                -0.04
+              ]
+            },
+            {
+              "id": "valve-lower-seal",
+              "partId": "engine.steering.rack_valve_lower_seal",
+              "position": [
+                0.14,
+                0.0265,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.163,
+                -0.04
+              ]
+            },
+            {
+              "id": "valve-spacer",
+              "partId": "engine.steering.rack_valve_spacer",
+              "position": [
+                0.14,
+                0.0705,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.251,
+                -0.04
+              ]
+            },
+            {
+              "id": "valve-upper-bearing",
+              "partId": "engine.steering.rack_valve_upper_bearing",
+              "position": [
+                0.14,
+                0.0765,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.263,
+                -0.04
+              ]
+            },
+            {
+              "id": "valve-center-bearing",
+              "partId": "engine.steering.rack_valve_center_bearing",
+              "position": [
+                0.14,
+                0.0345,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.179,
+                -0.04
+              ]
+            },
+            {
+              "id": "valve-lower-bearing",
+              "partId": "engine.steering.rack_valve_lower_bearing",
+              "position": [
+                0.14,
+                -0.0205,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.151,
+                -0.04
+              ]
+            },
+            {
+              "id": "valve-locknut",
+              "partId": "engine.steering.rack_valve_locknut",
+              "position": [
+                0.14,
+                -0.0285,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.167,
+                -0.04
+              ]
+            },
+            {
+              "id": "pinion-bottom-cap",
+              "partId": "engine.steering.rack_pinion_bottom_cap",
+              "position": [
+                0.14,
+                -0.036,
+                -0.018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.182,
+                -0.04
+              ]
+            },
+            {
+              "id": "valve-bolt-0",
+              "partId": "engine.steering.rack_valve_bolt",
+              "position": [
+                0.114,
+                0.038,
+                0.001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.026,
+                0.16,
+                -0.017
+              ]
+            },
+            {
+              "id": "valve-bolt-1",
+              "partId": "engine.steering.rack_valve_bolt",
+              "position": [
+                0.114,
+                0.038,
+                -0.037
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.026,
+                0.16,
+                -0.055
+              ]
+            },
+            {
+              "id": "valve-bolt-2",
+              "partId": "engine.steering.rack_valve_bolt",
+              "position": [
+                0.166,
+                0.038,
+                0.001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.026,
+                0.16,
+                -0.017
+              ]
+            },
+            {
+              "id": "valve-bolt-3",
+              "partId": "engine.steering.rack_valve_bolt",
+              "position": [
+                0.166,
+                0.038,
+                -0.037
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.026,
+                0.16,
+                -0.055
+              ]
+            },
+            {
+              "id": "union-seat-0",
+              "partId": "engine.steering.rack_valve_union_seat",
+              "position": [
+                0.14,
+                0.051,
+                -0.046
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.12,
+                -0.05
+              ]
+            },
+            {
+              "id": "union-seat-1",
+              "partId": "engine.steering.rack_valve_union_seat",
+              "position": [
+                0.14,
+                0.063,
+                0.01
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.12,
+                0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pipes",
+          "title": "Трубки давления на корпусе рейки",
+          "instances": [
+            {
+              "id": "tube-1",
+              "partId": "engine.steering.rack_pressure_tube_one",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.075,
+                0.06
+              ]
+            },
+            {
+              "id": "tube-2",
+              "partId": "engine.steering.rack_pressure_tube_two",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.075,
+                0.12
+              ]
+            },
+            {
+              "id": "tube-nut-1",
+              "partId": "engine.steering.rack_tube_union_nut",
+              "position": [
+                0.14,
+                0.051,
+                -0.0505
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "tube-seal-1",
+              "partId": "engine.steering.rack_tube_o_ring",
+              "position": [
+                0.14,
+                0.051,
+                -0.047
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.045,
+                0.07
+              ]
+            },
+            {
+              "id": "tube-nut-2",
+              "partId": "engine.steering.rack_tube_union_nut",
+              "position": [
+                -0.368,
+                0.005,
+                -0.032
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "tube-seal-2",
+              "partId": "engine.steering.rack_tube_o_ring",
+              "position": [
+                -0.368,
+                0.005,
+                -0.0285
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.045,
+                0.07
+              ]
+            },
+            {
+              "id": "tube-nut-3",
+              "partId": "engine.steering.rack_tube_union_nut",
+              "position": [
+                0.14,
+                0.063,
+                0.0145
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "tube-seal-3",
+              "partId": "engine.steering.rack_tube_o_ring",
+              "position": [
+                0.14,
+                0.063,
+                0.011
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.045,
+                0.07
+              ]
+            },
+            {
+              "id": "tube-nut-4",
+              "partId": "engine.steering.rack_tube_union_nut",
+              "position": [
+                0.09,
+                0.005,
+                0.032
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "tube-seal-4",
+              "partId": "engine.steering.rack_tube_o_ring",
+              "position": [
+                0.09,
+                0.005,
+                0.0285
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.045,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mounts",
+          "title": "Две опоры, хомуты и крепление корпуса",
+          "instances": [
+            {
+              "id": "grommet-1",
+              "partId": "engine.steering.rack_rack_grommet_one",
+              "position": [
+                -0.326207165,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.07,
+                0.0
+              ]
+            },
+            {
+              "id": "bracket-1",
+              "partId": "engine.steering.rack_rack_mount_bracket",
+              "position": [
+                -0.326207165,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.095,
+                0.0
+              ]
+            },
+            {
+              "id": "mount-bolt-1-1",
+              "partId": "engine.steering.rack_rack_mount_bolt",
+              "position": [
+                -0.326207165,
+                -0.0192,
+                -0.036
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.125,
+                -0.036
+              ]
+            },
+            {
+              "id": "mount-nut-1-1",
+              "partId": "engine.mounting.nut_10088",
+              "position": [
+                -0.326207165,
+                -0.037,
+                -0.036
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.115,
+                -0.036
+              ]
+            },
+            {
+              "id": "mount-bolt-1-2",
+              "partId": "engine.steering.rack_rack_mount_bolt",
+              "position": [
+                -0.326207165,
+                -0.0192,
+                0.036
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.125,
+                0.036
+              ]
+            },
+            {
+              "id": "mount-nut-1-2",
+              "partId": "engine.mounting.nut_10088",
+              "position": [
+                -0.326207165,
+                -0.037,
+                0.036
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.115,
+                0.036
+              ]
+            },
+            {
+              "id": "grommet-2",
+              "partId": "engine.steering.rack_rack_grommet_two",
+              "position": [
+                0.200078246,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.07,
+                0.0
+              ]
+            },
+            {
+              "id": "bracket-2",
+              "partId": "engine.steering.rack_rack_mount_bracket",
+              "position": [
+                0.200078246,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.095,
+                0.0
+              ]
+            },
+            {
+              "id": "mount-bolt-2-1",
+              "partId": "engine.steering.rack_rack_mount_bolt",
+              "position": [
+                0.200078246,
+                -0.0192,
+                -0.036
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.125,
+                -0.036
+              ]
+            },
+            {
+              "id": "mount-nut-2-1",
+              "partId": "engine.mounting.nut_10088",
+              "position": [
+                0.200078246,
+                -0.037,
+                -0.036
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.115,
+                -0.036
+              ]
+            },
+            {
+              "id": "mount-bolt-2-2",
+              "partId": "engine.steering.rack_rack_mount_bolt",
+              "position": [
+                0.200078246,
+                -0.0192,
+                0.036
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.125,
+                0.036
+              ]
+            },
+            {
+              "id": "mount-nut-2-2",
+              "partId": "engine.mounting.nut_10088",
+              "position": [
+                0.200078246,
+                -0.037,
+                0.036
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.115,
+                0.036
+              ]
+            }
+          ]
+        },
+        {
+          "id": "end-lh",
+          "title": "Левая рулевая тяга и наконечник",
+          "instances": [
+            {
+              "id": "lh-inner-joint-socket",
+              "partId": "engine.steering.rack_inner_joint_socket",
+              "position": [
+                -0.485453015,
+                -0.001592447,
+                0.003158915
+              ],
+              "rotation": [
+                0,
+                -2.616535126,
+                -0.247511236
+              ],
+              "explode": [
+                -0.1,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "lh-inner-joint-rod",
+              "partId": "engine.steering.rack_inner_joint_rod",
+              "position": [
+                -0.485453015,
+                -0.001592447,
+                0.003158915
+              ],
+              "rotation": [
+                0,
+                -2.616535126,
+                -0.247511236
+              ],
+              "explode": [
+                -0.1,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "lh-claw-washer",
+              "partId": "engine.steering.rack_claw_washer",
+              "position": [
+                -0.484194627,
+                -0.001224959,
+                0.002429934
+              ],
+              "rotation": [
+                0,
+                -2.616535126,
+                -0.247511236
+              ],
+              "explode": [
+                -0.1,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "lh-bellows",
+              "partId": "engine.steering.rack_bellows",
+              "position": [
+                -0.48,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0.466931772,
+                3.141592654,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "lh-boot-large-clamp",
+              "partId": "engine.steering.rack_boot_large_clamp",
+              "position": [
+                -0.461,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0.466931772,
+                3.141592654,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.1,
+                0.035
+              ]
+            },
+            {
+              "id": "lh-boot-small-clamp",
+              "partId": "engine.steering.rack_boot_small_clamp",
+              "position": [
+                -0.584347337,
+                -0.030155366,
+                0.059818786
+              ],
+              "rotation": [
+                0,
+                -2.621062457,
+                -0.245651622
+              ],
+              "explode": [
+                -0.12,
+                0.1,
+                0.035
+              ]
+            },
+            {
+              "id": "lh-rack-end-locknut",
+              "partId": "engine.steering.rack_rack_end_locknut",
+              "position": [
+                -0.648623999,
+                -0.049243352,
+                0.097683362
+              ],
+              "rotation": [
+                0,
+                -2.616535126,
+                -1.818307563
+              ],
+              "explode": [
+                -0.12,
+                0.1,
+                0.035
+              ]
+            },
+            {
+              "id": "lh-boot-clamp-screw",
+              "partId": "engine.steering.rack_boot_clamp_screw",
+              "position": [
+                -0.461,
+                0.027235086,
+                0.013729533
+              ],
+              "rotation": [
+                0.466931772,
+                3.141592654,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.12,
+                0.055
+              ]
+            },
+            {
+              "id": "lh-outer-joint-housing",
+              "partId": "engine.steering.rack_outer_joint_housing",
+              "position": [
+                -0.728390127,
+                -0.072537495,
+                0.143891633
+              ],
+              "rotation": [
+                0,
+                -2.616535126,
+                -0.247511236
+              ],
+              "explode": [
+                -0.13,
+                0.15,
+                0.03
+              ]
+            },
+            {
+              "id": "lh-outer-joint-liner",
+              "partId": "engine.steering.rack_outer_joint_liner",
+              "position": [
+                -0.728390127,
+                -0.072537495,
+                0.143891633
+              ],
+              "rotation": [
+                3.141592653,
+                0.15381415,
+                3.065137792
+              ],
+              "explode": [
+                -0.13,
+                0.15,
+                0.03
+              ]
+            },
+            {
+              "id": "lh-outer-joint-stud",
+              "partId": "engine.steering.rack_outer_joint_stud",
+              "position": [
+                -0.728390127,
+                -0.072537495,
+                0.143891633
+              ],
+              "rotation": [
+                3.141592653,
+                0.15381415,
+                3.065137792
+              ],
+              "explode": [
+                -0.14,
+                0.13,
+                0.045
+              ]
+            },
+            {
+              "id": "lh-outer-joint-boot",
+              "partId": "engine.steering.rack_outer_joint_boot",
+              "position": [
+                -0.728390127,
+                -0.072537495,
+                0.143891633
+              ],
+              "rotation": [
+                3.141592653,
+                0.15381415,
+                3.065137792
+              ],
+              "explode": [
+                -0.14,
+                0.13,
+                0.045
+              ]
+            },
+            {
+              "id": "lh-outer-joint-retainer",
+              "partId": "engine.steering.rack_outer_joint_retainer",
+              "position": [
+                -0.728390127,
+                -0.072537495,
+                0.143891633
+              ],
+              "rotation": [
+                3.141592653,
+                0.15381415,
+                3.065137792
+              ],
+              "explode": [
+                -0.14,
+                0.13,
+                0.045
+              ]
+            },
+            {
+              "id": "lh-outer-joint-castle-nut",
+              "partId": "engine.steering.rack_outer_joint_castle_nut",
+              "position": [
+                -0.73208858,
+                -0.023680636,
+                0.14331823
+              ],
+              "rotation": [
+                3.141592653,
+                0.15381415,
+                3.065137792
+              ],
+              "explode": [
+                -0.14,
+                0.277,
+                0.045
+              ]
+            },
+            {
+              "id": "lh-outer-joint-cotter-pin",
+              "partId": "engine.steering.rack_outer_joint_cotter_pin",
+              "position": [
+                -0.732239538,
+                -0.021686479,
+                0.143294825
+              ],
+              "rotation": [
+                3.141592653,
+                0.15381415,
+                3.065137792
+              ],
+              "explode": [
+                -0.14,
+                0.283,
+                0.045
+              ]
+            }
+          ]
+        },
+        {
+          "id": "end-rh",
+          "title": "Правая рулевая тяга и наконечник",
+          "instances": [
+            {
+              "id": "rh-inner-joint-socket",
+              "partId": "engine.steering.rack_inner_joint_socket",
+              "position": [
+                0.285477679,
+                -0.001619492,
+                0.00310198
+              ],
+              "rotation": [
+                0,
+                -0.515267414,
+                -0.251805176
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "rh-inner-joint-rod",
+              "partId": "engine.steering.rack_inner_joint_rod",
+              "position": [
+                0.285477679,
+                -0.001619492,
+                0.00310198
+              ],
+              "rotation": [
+                0,
+                -0.515267414,
+                -0.251805176
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "rh-claw-washer",
+              "partId": "engine.steering.rack_claw_washer",
+              "position": [
+                0.284213599,
+                -0.001245763,
+                0.002386139
+              ],
+              "rotation": [
+                0,
+                -0.515267414,
+                -0.251805176
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "rh-bellows",
+              "partId": "engine.steering.rack_bellows",
+              "position": [
+                0.28,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -2.660434933,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "rh-boot-large-clamp",
+              "partId": "engine.steering.rack_boot_large_clamp",
+              "position": [
+                0.261,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -2.660434933,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.1,
+                0.035
+              ]
+            },
+            {
+              "id": "rh-boot-small-clamp",
+              "partId": "engine.steering.rack_boot_small_clamp",
+              "position": [
+                0.384347337,
+                -0.031003265,
+                0.059383759
+              ],
+              "rotation": [
+                0,
+                -0.517386721,
+                -0.25270745
+              ],
+              "explode": [
+                0.12,
+                0.1,
+                0.035
+              ]
+            },
+            {
+              "id": "rh-rack-end-locknut",
+              "partId": "engine.steering.rack_rack_end_locknut",
+              "position": [
+                0.449386678,
+                -0.050079675,
+                0.095922779
+              ],
+              "rotation": [
+                0,
+                -0.515267414,
+                -1.822601503
+              ],
+              "explode": [
+                0.12,
+                0.1,
+                0.035
+              ]
+            },
+            {
+              "id": "rh-boot-clamp-screw",
+              "partId": "engine.steering.rack_boot_clamp_screw",
+              "position": [
+                0.261,
+                -0.027037021,
+                -0.014115576
+              ],
+              "rotation": [
+                -2.660434933,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.12,
+                0.055
+              ]
+            },
+            {
+              "id": "rh-outer-joint-housing",
+              "partId": "engine.steering.rack_outer_joint_housing",
+              "position": [
+                0.528888867,
+                -0.073584734,
+                0.140944449
+              ],
+              "rotation": [
+                0,
+                -0.515267414,
+                -0.251805176
+              ],
+              "explode": [
+                0.13,
+                0.15,
+                0.03
+              ]
+            },
+            {
+              "id": "rh-outer-joint-liner",
+              "partId": "engine.steering.rack_outer_joint_liner",
+              "position": [
+                0.528888867,
+                -0.073584734,
+                0.140944449
+              ],
+              "rotation": [
+                -0.0,
+                0.052721547,
+                -0.026342468
+              ],
+              "explode": [
+                0.13,
+                0.15,
+                0.03
+              ]
+            },
+            {
+              "id": "rh-outer-joint-stud",
+              "partId": "engine.steering.rack_outer_joint_stud",
+              "position": [
+                0.528888867,
+                -0.073584734,
+                0.140944449
+              ],
+              "rotation": [
+                -0.0,
+                0.052721547,
+                -0.026342468
+              ],
+              "explode": [
+                0.14,
+                0.13,
+                0.045
+              ]
+            },
+            {
+              "id": "rh-outer-joint-boot",
+              "partId": "engine.steering.rack_outer_joint_boot",
+              "position": [
+                0.528888867,
+                -0.073584734,
+                0.140944449
+              ],
+              "rotation": [
+                -0.0,
+                0.052721547,
+                -0.026342468
+              ],
+              "explode": [
+                0.14,
+                0.13,
+                0.045
+              ]
+            },
+            {
+              "id": "rh-outer-joint-retainer",
+              "partId": "engine.steering.rack_outer_joint_retainer",
+              "position": [
+                0.528888867,
+                -0.073584734,
+                0.140944449
+              ],
+              "rotation": [
+                -0.0,
+                0.052721547,
+                -0.026342468
+              ],
+              "explode": [
+                0.14,
+                0.13,
+                0.045
+              ]
+            },
+            {
+              "id": "rh-outer-joint-castle-nut",
+              "partId": "engine.steering.rack_outer_joint_castle_nut",
+              "position": [
+                0.530177705,
+                -0.024601734,
+                0.140876436
+              ],
+              "rotation": [
+                -0.0,
+                0.052721547,
+                -0.026342468
+              ],
+              "explode": [
+                0.14,
+                0.277,
+                0.045
+              ]
+            },
+            {
+              "id": "rh-outer-joint-cotter-pin",
+              "partId": "engine.steering.rack_outer_joint_cotter_pin",
+              "position": [
+                0.530230311,
+                -0.022602428,
+                0.14087366
+              ],
+              "rotation": [
+                -0.0,
+                0.052721547,
+                -0.026342468
+              ],
+              "explode": [
+                0.14,
+                0.283,
+                0.045
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "housing",
+        "guide-cap",
+        "guide-locknut",
+        "valve-housing",
+        "pinion-bottom-cap",
+        "valve-bolt-0",
+        "valve-bolt-1",
+        "valve-bolt-2",
+        "valve-bolt-3",
+        "union-seat-0",
+        "union-seat-1",
+        "tube-1",
+        "tube-2",
+        "tube-nut-1",
+        "tube-nut-2",
+        "tube-nut-3",
+        "tube-nut-4",
+        "grommet-1",
+        "bracket-1",
+        "mount-bolt-1-1",
+        "mount-nut-1-1",
+        "mount-bolt-1-2",
+        "mount-nut-1-2",
+        "grommet-2",
+        "bracket-2",
+        "mount-bolt-2-1",
+        "mount-nut-2-1",
+        "mount-bolt-2-2",
+        "mount-nut-2-2",
+        "lh-inner-joint-rod",
+        "lh-bellows",
+        "lh-boot-large-clamp",
+        "lh-boot-small-clamp",
+        "lh-rack-end-locknut",
+        "lh-outer-joint-housing",
+        "lh-outer-joint-stud",
+        "lh-outer-joint-boot",
+        "lh-outer-joint-retainer",
+        "lh-outer-joint-castle-nut",
+        "lh-outer-joint-cotter-pin",
+        "rh-inner-joint-rod",
+        "rh-bellows",
+        "rh-boot-large-clamp",
+        "rh-boot-small-clamp",
+        "rh-rack-end-locknut",
+        "rh-outer-joint-housing",
+        "rh-outer-joint-stud",
+        "rh-outer-joint-boot",
+        "rh-outer-joint-retainer",
+        "rh-outer-joint-castle-nut",
+        "rh-outer-joint-cotter-pin"
+      ]
+    },
+    {
+      "id": "steering_rack_valve",
+      "title": "Управляющий клапан рулевой рейки Toyota Raum",
+      "subtitle": "Шестерня · распределительный ротор · подшипники · уплотнения",
+      "group": "steering",
+      "description": "Оригинальная учебная реконструкция реечного механизма гидроусилителя праворульной Toyota Raum EXZ10 2000 2WD по EPC и схеме руководства. Размеры, внутренние профили, зубчатые пары, формы опор, трассы трубок и посадки оценочные. Не заводская CAD, не инструкция по ремонту или регулировке, не верификация гидравлики, прочности и кинематики.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-steering-gear-link-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/d78/d78ef4d90308133b1e13a1b5106af35a.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=113",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=114",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=115",
+        "https://www.daitomoparts.com/Panama/img/catalogos/gmb/Steering%20%26%20Suspension%20Parts%202018.pdf#page=103"
+      ],
+      "direction": [
+        1.2,
+        0.7,
+        1.6
+      ],
+      "groups": [
+        {
+          "id": "valve",
+          "title": "Вал-шестерня, гидравлический распределитель и подшипники",
+          "instances": [
+            {
+              "id": "valve-housing",
+              "partId": "engine.steering.rack_valve_housing",
+              "position": [
+                0.0,
+                0.014,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.14,
+                0.0
+              ]
+            },
+            {
+              "id": "gasket",
+              "partId": "engine.steering.rack_valve_gasket",
+              "position": [
+                0.0,
+                -0.009,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.09,
+                0.015
+              ]
+            },
+            {
+              "id": "pinion",
+              "partId": "engine.steering.rack_pinion_shaft",
+              "position": [
+                0.0,
+                -0.03,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.15,
+                0.025
+              ]
+            },
+            {
+              "id": "rotor",
+              "partId": "engine.steering.rack_valve_spool",
+              "position": [
+                0.0,
+                0.013,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.18,
+                0.04
+              ]
+            },
+            {
+              "id": "ptfe-0",
+              "partId": "engine.steering.rack_valve_ptfe_ring",
+              "position": [
+                0.0,
+                0.003,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.17,
+                0.04
+              ]
+            },
+            {
+              "id": "ptfe-1",
+              "partId": "engine.steering.rack_valve_ptfe_ring",
+              "position": [
+                0.0,
+                0.013,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.205,
+                0.04
+              ]
+            },
+            {
+              "id": "ptfe-2",
+              "partId": "engine.steering.rack_valve_ptfe_ring",
+              "position": [
+                0.0,
+                0.023,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.24,
+                0.04
+              ]
+            },
+            {
+              "id": "valve-o-ring-0",
+              "partId": "engine.steering.rack_valve_o_ring",
+              "position": [
+                0.0,
+                0.008,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.19,
+                0.065
+              ]
+            },
+            {
+              "id": "valve-o-ring-1",
+              "partId": "engine.steering.rack_valve_o_ring",
+              "position": [
+                0.0,
+                0.018,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.225,
+                0.065
+              ]
+            },
+            {
+              "id": "valve-upper-seal",
+              "partId": "engine.steering.rack_valve_upper_seal",
+              "position": [
+                0.0,
+                0.0445,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.279,
+                -0.04
+              ]
+            },
+            {
+              "id": "valve-lower-seal",
+              "partId": "engine.steering.rack_valve_lower_seal",
+              "position": [
+                0.0,
+                -0.0135,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.163,
+                -0.04
+              ]
+            },
+            {
+              "id": "valve-spacer",
+              "partId": "engine.steering.rack_valve_spacer",
+              "position": [
+                0.0,
+                0.0305,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.251,
+                -0.04
+              ]
+            },
+            {
+              "id": "valve-upper-bearing",
+              "partId": "engine.steering.rack_valve_upper_bearing",
+              "position": [
+                0.0,
+                0.0365,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.263,
+                -0.04
+              ]
+            },
+            {
+              "id": "valve-center-bearing",
+              "partId": "engine.steering.rack_valve_center_bearing",
+              "position": [
+                0.0,
+                -0.0055,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.179,
+                -0.04
+              ]
+            },
+            {
+              "id": "valve-lower-bearing",
+              "partId": "engine.steering.rack_valve_lower_bearing",
+              "position": [
+                0.0,
+                -0.0605,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.151,
+                -0.04
+              ]
+            },
+            {
+              "id": "valve-locknut",
+              "partId": "engine.steering.rack_valve_locknut",
+              "position": [
+                0.0,
+                -0.0685,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.167,
+                -0.04
+              ]
+            },
+            {
+              "id": "pinion-bottom-cap",
+              "partId": "engine.steering.rack_pinion_bottom_cap",
+              "position": [
+                0.0,
+                -0.076,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.182,
+                -0.04
+              ]
+            },
+            {
+              "id": "valve-bolt-0",
+              "partId": "engine.steering.rack_valve_bolt",
+              "position": [
+                -0.026,
+                -0.002,
+                0.019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.026,
+                0.16,
+                -0.017
+              ]
+            },
+            {
+              "id": "valve-bolt-1",
+              "partId": "engine.steering.rack_valve_bolt",
+              "position": [
+                -0.026,
+                -0.002,
+                -0.019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.026,
+                0.16,
+                -0.055
+              ]
+            },
+            {
+              "id": "valve-bolt-2",
+              "partId": "engine.steering.rack_valve_bolt",
+              "position": [
+                0.026,
+                -0.002,
+                0.019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.026,
+                0.16,
+                -0.017
+              ]
+            },
+            {
+              "id": "valve-bolt-3",
+              "partId": "engine.steering.rack_valve_bolt",
+              "position": [
+                0.026,
+                -0.002,
+                -0.019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.026,
+                0.16,
+                -0.055
+              ]
+            },
+            {
+              "id": "union-seat-0",
+              "partId": "engine.steering.rack_valve_union_seat",
+              "position": [
+                0.0,
+                0.011,
+                -0.028
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.12,
+                -0.05
+              ]
+            },
+            {
+              "id": "union-seat-1",
+              "partId": "engine.steering.rack_valve_union_seat",
+              "position": [
+                0.0,
+                0.023,
+                0.028
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.12,
+                0.05
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "valve-housing",
+        "pinion-bottom-cap",
+        "valve-bolt-0",
+        "valve-bolt-1",
+        "valve-bolt-2",
+        "valve-bolt-3",
+        "union-seat-0",
+        "union-seat-1"
+      ]
     }
   ]
 }

@@ -2224,3 +2224,9 @@ button:disabled {
   height: 18px;
   flex: none;
 }
+
+.vehicle-orientation{margin:12px 0 5px;padding:10px 12px;border:1px solid #e6c8ac;border-radius:12px;background:#fff9eb;display:grid;gap:5px;font-size:12px;color:#634a3a}
+.vehicle-orientation>b{font-size:13px;color:var(--ink)}
+.vehicle-orientation>div{display:flex;gap:6px;flex-wrap:wrap;margin-top:3px}
+.vehicle-orientation button{font-size:11px;min-height:34px;padding:6px 8px;background:#fff8ed;border:1px solid #e5c3a8;border-radius:9px}
+.vehicle-orientation button[aria-pressed=true]{background:#f9ac76;border-color:#ba6b35;color:#2c1c13}

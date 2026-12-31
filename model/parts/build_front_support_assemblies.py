@@ -19,7 +19,7 @@ def pid(n):return 'engine.suspension.front_support_'+n.replace('-','_')
 p=P/'parts.json';m=json.loads(p.read_text());new=[]
 for n,ru,en,ref,ex in rows:
  asset='public/parts/raum-5efe/front-support-'+n+'.glb';assert (P.parent.parent/asset).is_file()
- new.append(dict(id=pid(n),nameRu=ru,nameEn=en,asset=asset,variant='Toyota Raum EXZ10 2000; '+ex,oemReference=ref,dimensionsMm=None,origin='glTF metres Y up; common vehicle datum for support and shield panels; local for fasteners and brace',sources=src,geometryCertainty=note))
+ new.append(dict(id=pid(n),nameRu=ru,nameEn=en,asset=asset,variant='Toyota Raum EXZ10 2000; '+ex,oemReference=ref,dimensionsMm=None,origin='glTF metres Y up; common vehicle datum for support and shield panels; local for fasteners and brace',sources=src,geometryCertainty=note+(' Условная задняя консоль и две площадки по две отверстия согласованы с учебной рулевой рейкой; размеры и прочность не проверены.' if n=='steering-member' else '')))
 ids={q['id'] for q in new};m['parts']=[q for q in m['parts'] if q['id'] not in ids]+new;p.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
 def mm(v):return [round(x/1000,9) for x in v]
 def group(id,title):return dict(id=id,title=title,instances=[])

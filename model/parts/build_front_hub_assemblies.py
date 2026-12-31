@@ -37,6 +37,7 @@ p=P/'parts.json';m=json.loads(p.read_text());new=[]
 for n,ru,en,ref,variant,dims in rows:
  asset='public/parts/raum-5efe/front-hub-'+n+'.glb';assert (P.parent.parent/asset).exists(),asset
  q=dict(id=pid(n),nameRu=ru,nameEn=en,asset=asset,variant='Toyota Raum EXZ10 2WD 2000; '+variant.rstrip('; '),oemReference=ref,dimensionsMm=dims,origin='glTF metres Y up; local X toward wheel, cotter pin local Z transverse',sources=src,geometryCertainty=note)
+ if n in ('knuckle-lh','knuckle-rh'):q['geometryCertainty']+=' Внутренний отлив рулевого рычага и отверстие наконечника вынесены от условной геометрии тормозного диска; положение не измерено.'
  if n in ('axle-nut','axle-cotter-pin','knuckle-strut-nut'):q['minimumTriangles']=48
  new.append(q)
 ids={q['id'] for q in new};m['parts']=[q for q in m['parts'] if q['id'] not in ids]+new;p.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')

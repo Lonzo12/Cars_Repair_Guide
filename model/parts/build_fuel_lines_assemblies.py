@@ -35,6 +35,7 @@ def pid(n):return 'engine.fuel.lines_'+n.replace('-','_')
 p=P/'parts.json';m=json.loads(p.read_text());new=[]
 for n,ru,en,oem in rows:
  v=dict(id=pid(n),nameRu=ru,nameEn=en,asset='public/parts/raum-5efe/fuel-lines-'+n+'.glb',variant='Toyota Raum 2000 EXZ10 2WD, визуальная реконструкция; трассы не измерены',oemReference=oem,dimensionsMm=None,origin='Common engine datum, glTF metres Y up',sources=[EPC,X,PIC,MAN],geometryCertainty='Оригинальная 3D-геометрия по номенклатуре и схеме EXZ10. Изгибы, диаметры, длины, крепления и трасса условны; соединения согласованы с уже созданными визуальными моделями, не заводской CAD, не спецификация топлива, давления, материала или инструкция установки. Варианты длины гибких шлангов зависят от фактического маршрута.')
+ if n=='return-tube':v['geometryCertainty']+=' Передний изгиб визуально обходит вновь добавленную рейку; прежняя конечная точка сохранена, точная трассировка неизвестна.'
  assert (P.parent.parent/v['asset']).is_file(),n
  new.append(v)
 ids={v['id'] for v in new};m['parts']=[v for v in m['parts'] if v['id'] not in ids]+new

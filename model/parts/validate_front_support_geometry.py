@@ -26,6 +26,7 @@ for j,p in enumerate(MEMBER_BOLTS,1):
 for j,p in enumerate(RACK_PADS,1):
  o=[o for o in q if 'rack_mount' in o.name and o.name.endswith('_'+str(j))];assert len(o)==2
  x,y,z=bl(p);assert not hits(o,(x,y,z-30))
+ for off in (-36,36):assert not hits(o,(x,y+off,z-30))
 for side in ('lh','rh'):
  for j,p in enumerate(BACK_BOLTS[side],1):
   o=[o for o in q if 'integral_lower_arm_seat_'+side+'_'+str(j) in o.name];assert len(o)==1

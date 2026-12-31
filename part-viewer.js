@@ -21,6 +21,10 @@ export function partViewer(host, url, options = {}) {
     selectAssembly;
   const isAssembly = Array.isArray(options.instances);
   const progressive = isAssembly && Array.isArray(options.initialVisible);
+  const mirrorX = isAssembly && options.mirrorX === true;
+  let homeDirection = options.direction || [1, .72, 1.45];
+  const orientAssembly = (root) => { if (mirrorX) root.scale.x = -1; };
+  if (mirrorX) { host.dataset.vehicleFrame = 'rh-negative-x'; host.dataset.vehicleForward = '+Z'; }
   // Asset roots are decoded once per viewer, even when many physical
   // instances of the same fastener are selected or hidden repeatedly.
   const assemblyRoots = new Map();
@@ -190,7 +194,7 @@ export function partViewer(host, url, options = {}) {
     const direction =
       preserve && homeDistance
         ? camera.position.clone().sub(controls.target).normalize()
-        : new T.Vector3(...(options.direction || [1, 0.72, 1.45])).normalize();
+        : new T.Vector3(...homeDirection).normalize();
     homeDistance = (r / Math.sin(Math.min(v, h) / 2)) * 1.17;
     // For elongated exploded assemblies, a sphere wastes much of the canvas.
     // Fit the visible bounding-box corners in the current perspective instead.
@@ -353,6 +357,7 @@ export function partViewer(host, url, options = {}) {
       const instanceIndex = new Map(options.instances.map((i) => [i.id, i]));
       let first = true;
       model = new T.Group();
+      orientAssembly(model);
       scene.add(model);
       host.dataset.assemblyInstances = String(instanceIndex.size);
       host.dataset.visibleInstances = "0";
@@ -478,6 +483,7 @@ export function partViewer(host, url, options = {}) {
             }
             if (dead) return;
             model = new T.Group();
+            orientAssembly(model);
             for (const inst of options.instances) {
               const node = roots.get(inst.url).clone(true);
               node.name = inst.id;
@@ -551,6 +557,12 @@ export function partViewer(host, url, options = {}) {
   function reframe() {
     if (!model || dead) return;
     model.updateMatrixWorld(true);
+    if (mirrorX) {
+      for (const [key, id] of [['driverPedalX','pedals/brake/arm'],['driverAcceleratorX','pedals/accelerator/rod'],['driverRackX','steering-rack/pinion'],['leftHubX','wheelends/lh/knuckle'],['rightHubX','wheelends/rh/knuckle']]) {
+        const node = assemblyNodes.get(id)?.node;
+        if (node) host.dataset[key] = String(node.getWorldPosition(new T.Vector3()).x);
+      }
+    }
     box = new T.Box3();
     for (const [id, { node }] of assemblyNodes)
       if (node.visible) {
@@ -564,6 +576,14 @@ export function partViewer(host, url, options = {}) {
     if (!box.isEmpty()) fit(true);
     else render();
   }
+  dispose.setVehicleView = (name) => {
+    const vector = options.vehicleViews?.[name];
+    if (!model || dead || !vector) return;
+    homeDirection = vector;
+    host.dataset.vehicleView = name;
+    fit(false);
+  };
+  if (mirrorX) host.dataset.vehicleView = 'default';
   dispose.setExplode = (value, mode = explodeMode) => {
     if (!isAssembly || !model || dead) return;
     const nextExplode = T.MathUtils.clamp(Number(value) || 0, 0, 1);

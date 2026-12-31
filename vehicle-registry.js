@@ -136,6 +136,27 @@ export function getAssembly(vehicleId, assemblyId) {
     getVehicle(vehicleId)?.assemblies?.find((a) => a.id === assemblyId) || null
   );
 }
+// The modelling datum inherited from the original layout used +X for
+// vehicle RH and +Z for the nose. In Three.js Y-up with +Z forward, the
+// driver's right is -X. Reflect the whole common-datum scene once at
+// the presentation boundary (including exploded positions and handed meshes),
+// rather than moving individual pedals away from compatible parts.
+const vehicleDatumAssemblies = new Set([
+  "vehicle_systems", "engine_bay", "underbody_fuel_exhaust", "front_steering_support",
+  "fuel_long_lines", "exhaust_system", "brake_pipe_network", "pedal_controls",
+  "parking_brake_cables", "accelerator_cable", "steering_rack",
+  "rear_axle_beam", "front_stabilizer", "front_engine_undercovers",
+]);
+export function assemblyPresentation(assembly) {
+  if (!vehicleDatumAssemblies.has(assembly?.id))
+    return { mirrorX: false, direction: assembly?.direction };
+  const views = { rear: [0, 1.0, -1.65], front: [0, .85, 1.65], top: [0, 2, -.12] };
+  return {
+    mirrorX: true,
+    direction: assembly.id === "vehicle_systems" ? views.rear : (assembly.direction || [1, .72, 1.45]).map((v, i) => i === 0 ? -v : v),
+    views,
+  };
+}
 export function assemblyInstances(assembly) {
   return assembly.groups.flatMap((group) =>
     group.instances.map((instance) => ({ ...instance, groupId: group.id })),

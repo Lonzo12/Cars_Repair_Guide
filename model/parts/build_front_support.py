@@ -120,11 +120,15 @@ objs=[main]
 for j,p in enumerate(MEMBER_BOLTS,1):
  objs.append(flange('steering_support.integral_end_mount_foot_'+str(j),p,43,52,6.5))
 for j,p in enumerate(RACK_PADS,1):
- objs.append(flange('steering_support.integral_rack_mounting_pad_'+str(j),p,60,42,5.5))
- # welded stand-off joins member upper skin to each rack pad; bolt bore kept clear
+ pad=flange('steering_support.integral_rack_mounting_pad_'+str(j),p,52,96,5.5)
  x,y,z=bl(p)
- stand=block('steering_support.integral_rack_mount_riser_'+str(j),(x,y,z-12),(46,25,20),paint,2)
+ for off in (-36,36):cut(pad,cyl('_rack_bracket_foot_bore',5.6,16,(x,y+off,z),steel))
+ objs.append(pad)
+ # Illustrative rearward welded bracket extension to support the rack mount.
+ stand=block('steering_support.integral_rack_mount_riser_'+str(j),(x,y,z-12),(40,25,20),paint,2)
  cut(stand,cyl('_rack_mount_bore',5.5,30,(x,y,z-12),steel));objs.append(stand)
+ ext=block('steering_support.integral_rack_extension_'+str(j),(x,356,-79),(42,94,14),paint,2)
+ cut(ext,cyl('_rack_extension_service_bore',5.6,40,(x,364,-79),steel));objs.append(ext)
 for side in ('lh','rh'):
  for j,p in enumerate(BACK_BOLTS[side],1):
   x,y,z=p

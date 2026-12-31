@@ -18,7 +18,7 @@ SUPPORT_CENTRE_Y=-102
 SUPPORT_CENTRE_Z=-314
 L,R=REAR['lh'][0],REAR['rh'][0]
 # Steering-rack mounting pads, provisional for subsequent rack modelling.
-RACK_PADS=[(L+195,-56,-317),(R-125,-56,-317)]
+RACK_PADS=[(L+195,-56,-400),(R-125,-56,-400)]
 # Two member attachment bolts listed in EXZ10 EPC (rather than EXZ15 four).
 MEMBER_BOLTS=[(L-18,-110,-357),(R+18,-110,-357)]
 # Shared OEM brace shape is placed on either side using its 3D transforms.
