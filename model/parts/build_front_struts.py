@@ -143,10 +143,10 @@ cast_m=mat('Pressed mount and spring seat steel',(.25,.27,.29),.68,.42)
 def zring(n,r0,r1,a,b,m):return lathe(n,[(r0,a),(r1,a),(r1,b),(r0,b)],m,n=96)
 def zcyl(n,r,d,z,m,N=64):return cylinder(n,r,d,(0,0,z),m,'Z',N)
 def apply_strut_transform(o):
- # Local damper axis tilted inward about 0.10 rad from vertical, lower
- # datum at x=-50 and wheel-local y=100 mm. The clevis holes stay on the
+ # Local damper axis tilted inward about 0.06 rad from vertical, lower
+ # datum at x=-125 and wheel-local y=100 mm. The clevis holes stay on the
  # previous knuckle datum and are NOT tilted.
- T=Matrix.Translation(Vector(mm((-50,0,100)))) @ Matrix.Rotation(-.10,4,'Y')
+ T=Matrix.Translation(Vector(mm((-125,0,100)))) @ Matrix.Rotation(-.06,4,'Y')
  o.matrix_world=T@o.matrix_world
  return o
 def xprism(n,outline,x0,x1,m,bevel=0):
@@ -160,7 +160,7 @@ def xprism(n,outline,x0,x1,m,bevel=0):
 for side,sg in [('lh',-1),('rh',1)]:
  body=lathe('strut.'+side+'.open_outer_reservoir_tube',[(.05,0),(23,0),(25,7),(25,265),(26,272),(24,278),(21.5,278),(21.5,10),(.05,10)],shell_m,n=100)
  cap=zcyl('strut.'+side+'.integral_bottom_floor',1,10,5,shell_m,24)
- seat=lathe('strut.'+side+'.integral_lower_spring_seat',[(24,130),(32,126),(59,127),(75,135),(79,139),(78,143),(74,143),(58,132),(33,131),(24,136)],cast_m,n=100)
+ seat=lathe('strut.'+side+'.integral_lower_spring_seat',[(24,200),(32,196),(59,197),(75,205),(79,209),(78,213),(74,213),(58,202),(33,201),(24,206)],cast_m,n=100)
  # Two clevis ears straddle the already modeled knuckle plate x=-25..-12.
  # Real X-axis bores at local wheel Y=63,84.
  ears=[]
@@ -168,9 +168,9 @@ for side,sg in [('lh',-1),('rh',1)]:
   o=xprism('strut.'+side+'.integral_clevis_ear_'+str(j),[(-16,50),(15,50),(20,66),(18,92),(11,107),(-14,107),(-20,88)],x0,x1,cast_m,2)
   for z in (63,84):cut(o,cylinder('_strut_mount_bore',7.75,20,((x0+x1)/2,0,z),steel,'X',56))
   ears.append(o)
- web=block('strut.'+side+'.welded_fork_web',(-41,0,106),(32,38,23),cast_m,4)
- hose_tab=block('strut.'+side+'.integral_hose_tab',(-47,sg*30,165),(22,6,25),cast_m,2)
- cut(hose_tab,cylinder('_hose_tab_hole',4.1,20,(-47,sg*30,165),steel,'Y',40))
+ web=block('strut.'+side+'.welded_fork_web',(-88,0,116),(120,38,20),cast_m,4)
+ hose_tab=block('strut.'+side+'.integral_hose_tab',(-129,sg*30,165),(22,6,25),cast_m,2)
+ cut(hose_tab,cylinder('_hose_tab_hole',4.1,20,(-129,sg*30,165),steel,'Y',40))
  save('shell-'+side,[apply_strut_transform(body),apply_strut_transform(cap),apply_strut_transform(seat),*ears,web,hose_tab])
 # Typical twin tube educational architecture. Internal parts represent a
 # generic damper cutaway, not confirmation of exact OEM valve construction.
@@ -198,7 +198,7 @@ save('rod-seal',[lathe('damper.rod_seal_radial_lip',[(10.1,-3),(16,-3),(19,-1),(
 save('rod-guide-ring',[zring('damper.rod_guide_retaining_ring',15,21.8,-1,1,zinc)])
 # Original helical wire spring. End pitch closes progressively.
 points=[]
-turns=6.25;length=225
+turns=6.25;length=155
 for j in range(601):
  t=j/600;a=math.tau*turns*t
  # Smooth terminal pitch; compressed display height is not free length.

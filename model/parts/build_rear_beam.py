@@ -114,15 +114,15 @@ def arm_box(n,rows,m):
  for i in (0,len(rows)-1):
   for k in range(4):a=8*i+k;b=8*i+(k+1)%4;fs.append((a,b,b+4,a+4))
  return mesh(n,vs,fs,m,False)
-beam=hollow_box_x('rear_axle.integral_hollow_rectangular_cross_beam',-598,598,-7,0,70,61,paint)
+beam=hollow_box_x('rear_axle.integral_hollow_rectangular_cross_beam',-646,646,-7,0,70,61,paint)
 objs=[beam]
 for side,sg in [('lh',-1),('rh',1)]:
  # Spindle centres and integral backing plate flanges. The seal/inner/outer
  # bearing journals use representative 38/29/17mm interface diameters;
  # lengths, taper, shoulder details and threads are approximate.
- arm=arm_box('rear_axle.'+side+'.welded_formed_trailing_arm',[(sg*604.5,-7,0,55,63),(sg*598,-4,50,68,55),(sg*591,3,130,58,42),(sg*576,14,260,48,34),(sg*566,28,393,47,35)],paint)
+ arm=arm_box('rear_axle.'+side+'.welded_formed_trailing_arm',[(sg*659,-7,0,53,63),(sg*598,-4,55,64,55),(sg*568,3,130,55,42),(sg*565,14,260,48,34),(sg*566,28,393,47,35)],paint)
  for z,y,sz in [(110,1,58),(215,10,75),(322,20,42)]:
-  cut(arm,block('_pressed_arm_lightening_aperture',(sg*(596 if z<180 else 577),-z,y),(110,sz,15),steel,5))
+  cut(arm,block('_pressed_arm_lightening_aperture',(sg*(570 if z<180 else 565),-z,y),(110,sz,15),steel,5))
  # Through-eye pivot sleeve, welded to the trailing arm. Drill the arm's
  # fore end clear as well, allowing bonded bushing to be shown separately.
  p=PIVOTS[side]
@@ -155,10 +155,10 @@ for side,sg in [('lh',-1),('rh',1)]:
  for k in (-1,1):
   ear=block('rear_axle.'+side+'.integral_shock_clevis_ear',(px+k*21,-pz,py),(7,45,45),paint,3)
   cut(ear,cyl('_shock_clevis_bolt_bore',5.4,20,(px+k*21,-pz,py),steel,'X'));objs.append(ear)
- objs.append(block('rear_axle.'+side+'.integral_shock_bracket_bridge',(px,-pz-28,py-11),(51,12,28),paint,2))
+ objs.append(block('rear_axle.'+side+'.integral_shock_bracket_bridge',(px,80,py-18),(51,110,25),paint,2))
  # Small integral brake-hose mounting tab (hose itself to be modelled).
- tab=block('rear_axle.'+side+'.welded_brake_line_tab',(sg*575,-70,29),(29,24,4),paint,2)
- cut(tab,cyl('_brake_line_tab_opening',5.5,12,(sg*575,-70,29),steel));objs.append(tab)
+ tab=block('rear_axle.'+side+'.welded_brake_line_tab',(sg*525,-70,29),(29,24,4),paint,2)
+ cut(tab,cyl('_brake_line_tab_opening',5.5,12,(sg*525,-70,29),steel));objs.append(tab)
 # Integral beam-side fixed lateral-control rod mount, eye bushing axis
 # runs fore/aft (Blender Y); only one end is fixed to the beam.
 x,y,z=PAN_BEAM

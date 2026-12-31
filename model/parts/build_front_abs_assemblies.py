@@ -51,7 +51,7 @@ def one(side):
  at(system,'sensor','front-sensor-'+side,0,0,0,(0,75,-sg*58))
  angle=-sg*pi*55/180
  at(system,'sensor-bolt','front-sensor-bolt',13,-70*sin(angle),70*cos(angle),(20,125,-sg*75),(angle,0,0))
- for j,(x,y,z) in enumerate([(-37,sg*75,156),(-80,sg*111,318)],1):
+ for j,(x,y,z) in enumerate([(-107,sg*75,156),(-150,sg*111,318)],1):
   at(system,'cable-bolt-'+str(j),'front-cable-bolt',x+3,y,z,(40,40,-sg*75),(0,0,-pi/2))
  gs=[context,system];vis=[i['id'] for g in gs for i in g['instances']]
  return dict(id='front_abs_'+side,title=('Правый' if side=='rh' else 'Левый')+' передний датчик ABS Toyota Raum',subtitle='Датчик · кабель · зубчатый ротор · крепление · существующий кулак и ШРУС',group='brakes',description=cert,sources=src,direction=[1.4,.8,1.4],groups=gs,initialVisible=vis)

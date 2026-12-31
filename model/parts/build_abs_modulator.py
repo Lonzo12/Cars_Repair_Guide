@@ -250,10 +250,10 @@ for side,sg in [('rh',1),('lh',-1)]:
  tab=rounded('front_abs.'+side+'.integral_mounting_tab',(8,0,68.3),(20,13,3),black,.7);cut(tab,cyl('_mounting_through_hole',3.3,9,(13,0,68.3),mach))
  angle=-sg*pi*55/180
  for obj in (stem,nose,case,tab):obj.matrix_world=Matrix.Rotation(angle,4,'X')@obj.matrix_world
- pts=[(0,sg*75*sin(pi*55/180),75*cos(pi*55/180)),(-6,sg*73,62),(-13,sg*75,87),(-27,sg*70,110),(-42,sg*62,156),(-51,sg*75,201),(-70,sg*88,254),(-85,sg*98,318),(-100,sg*105,365),(-105,sg*105,389)]
+ pts=[(0,sg*75*sin(pi*55/180),75*cos(pi*55/180)),(-6,sg*73,62),(-42,sg*75,87),(-70,sg*70,110),(-112,sg*62,156),(-125,sg*75,201),(-139,sg*88,254),(-155,sg*98,318),(-100,sg*105,365),(-105,sg*105,389)]
  cable=path('front_abs.'+side+'.integral_cable',pts,2.7,black)
  clips=[]
- for x,y,z in [(-42,sg*62,156),(-85,sg*98,318)]:
+ for x,y,z in [(-112,sg*62,156),(-155,sg*98,318)]:
   t=rounded('front_abs.'+side+'.integral_cable_mounting_tab',(x+5,y+sg*7,z),(4,25,12),steel,.9)
   cut(t,cyl('_cable_mounting_hole',3.3,10,(x+5,y+sg*13,z),mach,'X'))
   clips.append(t)

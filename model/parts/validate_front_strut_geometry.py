@@ -19,8 +19,8 @@ for side in ('lh','rh'):
  assert len(ear)==2
  for z in (63,84):assert not hits(ear,(25,0,z),(-1,0,0)),(side,z)
  assert hits(ear,(25,10,74),(-1,0,0))
- def p(z):return (-50-z*math.sin(.1),0,100+z*math.cos(.1))
- d=(math.sin(.1),0,-math.cos(.1))
+ def p(z):return (-125-z*math.sin(.06),0,100+z*math.cos(.06))
+ d=(math.sin(.06),0,-math.cos(.06))
  h=hits(q,p(292),d);assert h and h[0][2]<120,(side,h)
 for n in ('working-cylinder','piston','piston-shim','base-shim','base-valve','rod-guide','rod-seal','spring-lower-insulator','spring-upper-insulator','spring-upper-seat','bump-stop','dust-bellows','coil-spring','top-bearing-outer','top-bearing-inner'):
  assert not hits(load(n),(0,0,-80)),n

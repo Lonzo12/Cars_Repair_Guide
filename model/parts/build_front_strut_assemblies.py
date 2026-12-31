@@ -65,7 +65,7 @@ def euler(R):
  if abs(R[0][2])<.9999999:x,z=atan2(-R[1][2],R[2][2]),atan2(-R[0][1],R[0][0])
  else:x,z=atan2(R[2][1],R[1][1]),0
  return rnd([x,y,z])
-T=mat((0,0,.10))
+T=mat((0,0,.06))
 def assembly(id,title,subtitle,groups,visible,extra='',**kwargs):
  return dict(id=id,title=title,subtitle=subtitle,group='suspension',description=note+' '+extra,direction=[1.2,.7,1.4],sources=src,groups=groups,initialVisible=visible,**kwargs)
 tp=P/'transmission_layouts.json';td=json.loads(tp.read_text());by={a['id']:a for a in td['assemblies']}
@@ -75,7 +75,7 @@ def one(side):
   q=dict(id=id,title=title,instances=[]);gs.append(q);return q['instances']
  def put(g,id,n,pos=(0,0,0),ex=(0,0,0),rot=(0,0,0),visible=False,damper=True):
   part=n if n.startswith('engine.') else pid(n)
-  p=add((-50,100,0),vec(T,pos)) if damper else pos
+  p=add((-125,100,0),vec(T,pos)) if damper else pos
   r=euler(matmul(T,mat(rot))) if damper else rot
   q=dict(id=id,partId=part,position=mm(p),rotation=rnd(r),explode=mm(ex));g.append(q)
   if visible:vis.append(id)
@@ -95,8 +95,8 @@ def one(side):
  for j,y in enumerate((125.8,127.3,139.5),1):put(g,f'piston-shim-{j}','piston-shim',(0,y,0),(125,40+j*12,18))
  for j,y in enumerate((22,24),1):put(g,f'base-shim-{j}','base-shim',(0,y,0),(125,-90+j*14,20))
  g=group('spring','Винтовая пружина, резиновые прокладки и верхняя тарелка')
- put(g,'spring','coil-spring',(0,140,0),(80,40,70),visible=True)
- put(g,'lower-insulator','spring-lower-insulator',(0,140,0),(90,-30,70),visible=True)
+ put(g,'spring','coil-spring',(0,210,0),(80,40,70),visible=True)
+ put(g,'lower-insulator','spring-lower-insulator',(0,210,0),(90,-30,70),visible=True)
  put(g,'upper-insulator','spring-upper-insulator',(0,365,0),(75,115,70),visible=True)
  put(g,'upper-seat','spring-upper-seat',(0,365,0),(80,145,60),visible=True)
  g=group('protection','Эластичный отбойник и защитный чехол штока')
