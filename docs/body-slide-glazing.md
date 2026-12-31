@@ -19,17 +19,17 @@ and factory trim are not verified. Confirm vehicle VIN for real fit.
 - Distinct open U-section front/top flocked glass run, division insert and
   closed fixed-glass gasket; separate exterior/interior belt profiles;
   continuously hollow perimeter door weatherstrip.
-- Two separate support shoes and two resilient inserts per door, with real
-  mounting bores for a future regulator. The supports are positioned at
-  the glass edge, neither fixed-size real service dimensions nor an
-  operational window regulator.
-- 18 distinct new GLBs / 24 physical instances. 14 canonical aliases reuse
+- One central support shoe and one resilient insert per door, with a real
+  mounting bore for the separate regulator. Refined from the earlier two
+  assumed supports by consulting the [repair manual, p. 141](https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=141).
+  Position and dimensions remain approximate; see [regulator](body-slide-regulator.md).
+- 18 distinct new GLBs / 20 physical instances. 14 canonical aliases reuse
   existing outer and inner stampings, window frame, belt reinforcement,
-  division and lower glass guides. Combined local view 38 instances /
-  32 unique / 28 overview; handed views 19 / 17 / 14.
-- Whole registry: 2,405 catalogue models, 5,373 physical instances,
-  2,293 unique represented models, 2,731 overview instances, 128 sections,
-  279 canonical aliases. The 1,534 mechanical-preset count is unchanged.
+  division and lower glass guides. Combined local view 34 instances /
+  32 unique / 24 overview; handed views 17 / 17 / 12.
+- Whole registry after the regulator package: 2,439 catalogue models, 5,433 physical instances,
+  2,327 unique represented models, 2,791 overview instances, 130 sections,
+  295 canonical aliases. The 1,534 mechanical-preset count is unchanged.
 
 `blender -b --python model/parts/build_body_slide_glazing.py` exports
 original GLBs and positions; `python model/parts/build_body_slide_glazing_assemblies.py`
@@ -43,5 +43,5 @@ vehicle, catalogue, mobile, offline and the old guides.
 ![Glazing installed](body-slide-glazing-rh-installed.png)
 ![Separate glass and seals](body-slide-glazing-rh-exploded.png)
 
-Next: rear sliding door window regulators and motors, exterior handles,
+Next: rear sliding door motor internals, exterior handles,
 interior trim, tailgate and remaining cabin/body systems.

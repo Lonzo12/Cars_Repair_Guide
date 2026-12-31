@@ -2,8 +2,8 @@
 import json,copy
 from pathlib import Path
 P=Path(__file__).resolve().parent
-src=['https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-panel-glass-05-1997-9705','https://www.drom.ru/reviews/toyota/raum/37879/','https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html']
-cert='Оригинальная учебная реконструкция остекления сдвижных дверей EXZ10: подвижное основное и неподвижное узкое стекло отдельно, условная толщина 3,5 мм, форма, профиль, уплотнения, башмаки и размеры оценочные. Статическое визуальное размещение в реконструированной дверной рамке, не заводская CAD. Ход стеклоподъёмника, герметичность, прочность стекла и заводскую комплектность не подтверждали. Применимость уточнять по VIN.'
+src=['https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=141','https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-panel-glass-05-1997-9705','https://www.drom.ru/reviews/toyota/raum/37879/','https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html']
+cert='Оригинальная учебная реконструкция остекления сдвижных дверей EXZ10: подвижное основное и неподвижное узкое стекло отдельно, условная толщина 3,5 мм, форма, профиль, уплотнения, центральный башмак по схеме руководства (по одному на дверь) и размеры оценочные. Статическое визуальное размещение в реконструированной дверной рамке, не заводская CAD. Ход стеклоподъёмника, герметичность, прочность стекла и заводскую комплектность не подтверждали. Применимость уточнять по VIN.'
 data=json.loads((P/'body_slide_glazing_positions.json').read_text());pos=data['assets']
 def pid(n):return 'body.structure.slide_glazing_'+n.replace('-','_')
 rows=[('moving','Подвижное основное стекло','Movable side pane','glass',(.12,.19,0)),

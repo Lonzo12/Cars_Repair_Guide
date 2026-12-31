@@ -128,9 +128,8 @@ for side,s in [('rh',1),('lh',-1)]:
   t=j/50;y=mix(265,239,t);z=mix(edge(265,1)+10,edge(239,0)-10,t);points.append(pt(s,y,z,-25))
  q=hollow('rear_slide_glass.'+side+'.continuous_hollow_door_perimeter_seal',points,3.8,2.2,rub)
  save_g('door-seal-'+side,[q])
- # Support shoes at two actual locations on the lower edge; their
- # regulator fastening lugs remain unconnected until the next package.
- for j,u in enumerate((.25,.56)):
+ # One central mounting shoe per door, as depicted on manual p.141.
+ for j,u in [(1,.56)]:
   x,y,z=main_pt(s,u,0, -9.55)
   for n,ex in [('shoe',[s*.07,-.09,.02]),('shoe-pad',[-s*.06,-.04,.025])]:
    shared.append(dict(name=n,id=f'{n}-{side}-{j+1}',side=side,p=[x*.001,y*.001,z*.001],ex=ex,rot=[0,0,0]))
