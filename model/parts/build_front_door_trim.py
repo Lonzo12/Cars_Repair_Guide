@@ -145,8 +145,10 @@ for side,s in [('rh',1),('lh',-1)]:
   y=yy0+(yy1-yy0)*v
   return at(s,face(y,z)+dx,y,z)
  q=sheet('door_trim.'+side+'.fabric_foam_pad',lambda u,v:fabricp(u,v,-3.5),40,20,(s*1.2,0,0),foam)
+ round_mount(q,s,407,-1230,4.5)
  own('fabric-foam-'+side,[q],side,'upholstery',ex(-.13,.045,.03))
  q=sheet('door_trim.'+side+'.woven_fabric_insert',lambda u,v:fabricp(u,v,-5.1),40,20,(s*1.35,0,0),cloth)
+ round_mount(q,s,407,-1230,4.5)
  uvcloth(q);own('fabric-'+side,[q],side,'upholstery',ex(-.22,.06,.04))
  # Lower map pocket cavity. The visible rim overlaps the opening without
  # penetrating the substrate; the closed recess is within the door cavity.

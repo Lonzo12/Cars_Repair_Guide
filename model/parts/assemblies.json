@@ -148676,6 +148676,1484 @@
         "gasket-lh",
         "adapter-lh"
       ]
+    },
+    {
+      "id": "body_front_door_armrests",
+      "title": "Подлокотники передних дверей Toyota Raum EXZ10",
+      "subtitle": "Корпус · крышка · гнёзда переключателей · ниша · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция подлокотников передних дверей Toyota Raum EXZ10 по каталогу и фотографии салона 2000 года. Каталог подтверждает подлокотник и верхнюю панель; форма, внутренний каркас, ниша, отверстия и крепёж оценочные, не заводская CAD. Электрические переключатели добавляются отдельно. Вариант, функции и точные размеры уточнять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/armrest-visor-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://auto.drom.ru/novosibirsk/toyota/raum/345248957.html"
+      ],
+      "direction": [
+        1.5,
+        0.55,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "rh-mount",
+          "title": "Винты, проставки и закладные детали правой двери",
+          "instances": [
+            {
+              "id": "spacer0-rh",
+              "partId": "body.structure.door_armrest_spacer0",
+              "position": [
+                0.641275,
+                0.42,
+                -0.97
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "screw0-rh",
+              "partId": "body.structure.door_armrest_mount_screw0",
+              "position": [
+                0.63345,
+                0.42,
+                -0.97
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "backplate0-rh",
+              "partId": "body.structure.door_armrest_backing_plate",
+              "position": [
+                0.64943,
+                0.42,
+                -0.97
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                -0.06,
+                0.02
+              ]
+            },
+            {
+              "id": "nut0-rh",
+              "partId": "body.structure.door_armrest_captive_nut",
+              "position": [
+                0.65253,
+                0.42,
+                -0.97
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.22,
+                -0.06,
+                0.02
+              ]
+            },
+            {
+              "id": "spacer1-rh",
+              "partId": "body.structure.door_armrest_spacer1",
+              "position": [
+                0.639475,
+                0.407,
+                -1.23
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "screw1-rh",
+              "partId": "body.structure.door_armrest_mount_screw1",
+              "position": [
+                0.63345,
+                0.407,
+                -1.23
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "backplate1-rh",
+              "partId": "body.structure.door_armrest_backing_plate",
+              "position": [
+                0.65077,
+                0.407,
+                -1.23
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                -0.06,
+                0.02
+              ]
+            },
+            {
+              "id": "nut1-rh",
+              "partId": "body.structure.door_armrest_captive_nut",
+              "position": [
+                0.65387,
+                0.407,
+                -1.23
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.22,
+                -0.06,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-body",
+          "title": "Корпус и верхняя крышка правой двери",
+          "instances": [
+            {
+              "id": "base-rh",
+              "partId": "body.structure.door_armrest_base_rh",
+              "position": [
+                0.608049989,
+                0.414299995,
+                -1.15200001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                -0.045,
+                0.01
+              ]
+            },
+            {
+              "id": "upper-rh",
+              "partId": "body.structure.door_armrest_upper_rh",
+              "position": [
+                0.608049989,
+                0.441499993,
+                -1.15200001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.095,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-switch",
+          "title": "Гнёзда переключателей правой двери",
+          "instances": [
+            {
+              "id": "switch-bezel-rh",
+              "partId": "body.structure.door_armrest_switch_bezel_rh",
+              "position": [
+                0.607749999,
+                0.442249998,
+                -1.030000031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0.15,
+                -0.015
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-grip",
+          "title": "Ниша поручня и вставка правой двери",
+          "instances": [
+            {
+              "id": "pull-cup-rh",
+              "partId": "body.structure.door_armrest_pull_cup_rh",
+              "position": [
+                0.607550025,
+                0.429250002,
+                -1.24000001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.18,
+                0.05
+              ]
+            },
+            {
+              "id": "cup-liner-rh",
+              "partId": "body.structure.door_armrest_cup_liner",
+              "position": [
+                0.60755,
+                0.4158,
+                -1.24
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.22,
+                0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-mount",
+          "title": "Винты, проставки и закладные детали левой двери",
+          "instances": [
+            {
+              "id": "spacer0-lh",
+              "partId": "body.structure.door_armrest_spacer0",
+              "position": [
+                -0.848175,
+                0.42,
+                -0.97
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "screw0-lh",
+              "partId": "body.structure.door_armrest_mount_screw0",
+              "position": [
+                -0.84035,
+                0.42,
+                -0.97
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "backplate0-lh",
+              "partId": "body.structure.door_armrest_backing_plate",
+              "position": [
+                -0.85633,
+                0.42,
+                -0.97
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.18,
+                -0.06,
+                0.02
+              ]
+            },
+            {
+              "id": "nut0-lh",
+              "partId": "body.structure.door_armrest_captive_nut",
+              "position": [
+                -0.85943,
+                0.42,
+                -0.97
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.22,
+                -0.06,
+                0.02
+              ]
+            },
+            {
+              "id": "spacer1-lh",
+              "partId": "body.structure.door_armrest_spacer1",
+              "position": [
+                -0.846375,
+                0.407,
+                -1.23
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "screw1-lh",
+              "partId": "body.structure.door_armrest_mount_screw1",
+              "position": [
+                -0.84035,
+                0.407,
+                -1.23
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "backplate1-lh",
+              "partId": "body.structure.door_armrest_backing_plate",
+              "position": [
+                -0.85767,
+                0.407,
+                -1.23
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.18,
+                -0.06,
+                0.02
+              ]
+            },
+            {
+              "id": "nut1-lh",
+              "partId": "body.structure.door_armrest_captive_nut",
+              "position": [
+                -0.86077,
+                0.407,
+                -1.23
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.22,
+                -0.06,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-body",
+          "title": "Корпус и верхняя крышка левой двери",
+          "instances": [
+            {
+              "id": "base-lh",
+              "partId": "body.structure.door_armrest_base_lh",
+              "position": [
+                -0.814949989,
+                0.414299995,
+                -1.15200001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.17,
+                -0.045,
+                0.01
+              ]
+            },
+            {
+              "id": "upper-lh",
+              "partId": "body.structure.door_armrest_upper_lh",
+              "position": [
+                -0.814949989,
+                0.441499993,
+                -1.15200001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.095,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-switch",
+          "title": "Гнёзда переключателей левой двери",
+          "instances": [
+            {
+              "id": "switch-bezel-lh",
+              "partId": "body.structure.door_armrest_switch_bezel_lh",
+              "position": [
+                -0.814649999,
+                0.442249998,
+                -1.011999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0.15,
+                -0.015
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-grip",
+          "title": "Ниша поручня и вставка левой двери",
+          "instances": [
+            {
+              "id": "pull-cup-lh",
+              "partId": "body.structure.door_armrest_pull_cup_lh",
+              "position": [
+                -0.814450026,
+                0.429250002,
+                -1.24000001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.18,
+                0.05
+              ]
+            },
+            {
+              "id": "cup-liner-lh",
+              "partId": "body.structure.door_armrest_cup_liner",
+              "position": [
+                -0.81445,
+                0.4158,
+                -1.24
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.22,
+                0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующая основа дверной карты правой двери",
+          "instances": [
+            {
+              "id": "existing-card-rh",
+              "partId": "body.structure.door_trim_card_rh",
+              "position": [
+                0.651450008,
+                0.412999995,
+                -0.973288357
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.25,
+                -0.015,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fabric-context",
+          "title": "Существующая обивка и подложка правой двери",
+          "instances": [
+            {
+              "id": "existing-fabric-rh",
+              "partId": "body.structure.door_trim_fabric_rh",
+              "position": [
+                0.645325124,
+                0.432034001,
+                -1.187999964
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.22,
+                0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "existing-fabric-foam-rh",
+              "partId": "body.structure.door_trim_fabric_foam_rh",
+              "position": [
+                0.646850139,
+                0.432034001,
+                -1.187999964
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.045,
+                0.03
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующая основа дверной карты левой двери",
+          "instances": [
+            {
+              "id": "existing-card-lh",
+              "partId": "body.structure.door_trim_card_lh",
+              "position": [
+                -0.858350009,
+                0.412999995,
+                -0.973288357
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.25,
+                -0.015,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fabric-context",
+          "title": "Существующая обивка и подложка левой двери",
+          "instances": [
+            {
+              "id": "existing-fabric-lh",
+              "partId": "body.structure.door_trim_fabric_lh",
+              "position": [
+                -0.852225125,
+                0.432034001,
+                -1.187999964
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.22,
+                0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "existing-fabric-foam-lh",
+              "partId": "body.structure.door_trim_fabric_foam_lh",
+              "position": [
+                -0.853750139,
+                0.432034001,
+                -1.187999964
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.045,
+                0.03
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "spacer0-rh",
+        "screw0-rh",
+        "backplate0-rh",
+        "nut0-rh",
+        "spacer1-rh",
+        "screw1-rh",
+        "backplate1-rh",
+        "nut1-rh",
+        "base-rh",
+        "upper-rh",
+        "switch-bezel-rh",
+        "pull-cup-rh",
+        "cup-liner-rh",
+        "spacer0-lh",
+        "screw0-lh",
+        "backplate0-lh",
+        "nut0-lh",
+        "spacer1-lh",
+        "screw1-lh",
+        "backplate1-lh",
+        "nut1-lh",
+        "base-lh",
+        "upper-lh",
+        "switch-bezel-lh",
+        "pull-cup-lh",
+        "cup-liner-lh"
+      ]
+    },
+    {
+      "id": "body_front_door_armrest_rh",
+      "title": "Подлокотник правой передней двери",
+      "subtitle": "Корпус · крышка · гнёзда переключателей · ниша · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция подлокотников передних дверей Toyota Raum EXZ10 по каталогу и фотографии салона 2000 года. Каталог подтверждает подлокотник и верхнюю панель; форма, внутренний каркас, ниша, отверстия и крепёж оценочные, не заводская CAD. Электрические переключатели добавляются отдельно. Вариант, функции и точные размеры уточнять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/armrest-visor-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://auto.drom.ru/novosibirsk/toyota/raum/345248957.html"
+      ],
+      "direction": [
+        -1.25,
+        0.45,
+        1.8
+      ],
+      "groups": [
+        {
+          "id": "rh-mount",
+          "title": "Винты, проставки и закладные детали правой двери",
+          "instances": [
+            {
+              "id": "spacer0-rh",
+              "partId": "body.structure.door_armrest_spacer0",
+              "position": [
+                0.641275,
+                0.42,
+                -0.97
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "screw0-rh",
+              "partId": "body.structure.door_armrest_mount_screw0",
+              "position": [
+                0.63345,
+                0.42,
+                -0.97
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "backplate0-rh",
+              "partId": "body.structure.door_armrest_backing_plate",
+              "position": [
+                0.64943,
+                0.42,
+                -0.97
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                -0.06,
+                0.02
+              ]
+            },
+            {
+              "id": "nut0-rh",
+              "partId": "body.structure.door_armrest_captive_nut",
+              "position": [
+                0.65253,
+                0.42,
+                -0.97
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.22,
+                -0.06,
+                0.02
+              ]
+            },
+            {
+              "id": "spacer1-rh",
+              "partId": "body.structure.door_armrest_spacer1",
+              "position": [
+                0.639475,
+                0.407,
+                -1.23
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "screw1-rh",
+              "partId": "body.structure.door_armrest_mount_screw1",
+              "position": [
+                0.63345,
+                0.407,
+                -1.23
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "backplate1-rh",
+              "partId": "body.structure.door_armrest_backing_plate",
+              "position": [
+                0.65077,
+                0.407,
+                -1.23
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                -0.06,
+                0.02
+              ]
+            },
+            {
+              "id": "nut1-rh",
+              "partId": "body.structure.door_armrest_captive_nut",
+              "position": [
+                0.65387,
+                0.407,
+                -1.23
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.22,
+                -0.06,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-body",
+          "title": "Корпус и верхняя крышка правой двери",
+          "instances": [
+            {
+              "id": "base-rh",
+              "partId": "body.structure.door_armrest_base_rh",
+              "position": [
+                0.608049989,
+                0.414299995,
+                -1.15200001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                -0.045,
+                0.01
+              ]
+            },
+            {
+              "id": "upper-rh",
+              "partId": "body.structure.door_armrest_upper_rh",
+              "position": [
+                0.608049989,
+                0.441499993,
+                -1.15200001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.095,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-switch",
+          "title": "Гнёзда переключателей правой двери",
+          "instances": [
+            {
+              "id": "switch-bezel-rh",
+              "partId": "body.structure.door_armrest_switch_bezel_rh",
+              "position": [
+                0.607749999,
+                0.442249998,
+                -1.030000031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0.15,
+                -0.015
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-grip",
+          "title": "Ниша поручня и вставка правой двери",
+          "instances": [
+            {
+              "id": "pull-cup-rh",
+              "partId": "body.structure.door_armrest_pull_cup_rh",
+              "position": [
+                0.607550025,
+                0.429250002,
+                -1.24000001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.18,
+                0.05
+              ]
+            },
+            {
+              "id": "cup-liner-rh",
+              "partId": "body.structure.door_armrest_cup_liner",
+              "position": [
+                0.60755,
+                0.4158,
+                -1.24
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.22,
+                0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующая основа дверной карты правой двери",
+          "instances": [
+            {
+              "id": "existing-card-rh",
+              "partId": "body.structure.door_trim_card_rh",
+              "position": [
+                0.651450008,
+                0.412999995,
+                -0.973288357
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.25,
+                -0.015,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fabric-context",
+          "title": "Существующая обивка и подложка правой двери",
+          "instances": [
+            {
+              "id": "existing-fabric-rh",
+              "partId": "body.structure.door_trim_fabric_rh",
+              "position": [
+                0.645325124,
+                0.432034001,
+                -1.187999964
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.22,
+                0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "existing-fabric-foam-rh",
+              "partId": "body.structure.door_trim_fabric_foam_rh",
+              "position": [
+                0.646850139,
+                0.432034001,
+                -1.187999964
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.045,
+                0.03
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "spacer0-rh",
+        "screw0-rh",
+        "backplate0-rh",
+        "nut0-rh",
+        "spacer1-rh",
+        "screw1-rh",
+        "backplate1-rh",
+        "nut1-rh",
+        "base-rh",
+        "upper-rh",
+        "switch-bezel-rh",
+        "pull-cup-rh",
+        "cup-liner-rh"
+      ]
+    },
+    {
+      "id": "body_front_door_armrest_lh",
+      "title": "Подлокотник левой передней двери",
+      "subtitle": "Корпус · крышка · гнёзда переключателей · ниша · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция подлокотников передних дверей Toyota Raum EXZ10 по каталогу и фотографии салона 2000 года. Каталог подтверждает подлокотник и верхнюю панель; форма, внутренний каркас, ниша, отверстия и крепёж оценочные, не заводская CAD. Электрические переключатели добавляются отдельно. Вариант, функции и точные размеры уточнять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/armrest-visor-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://auto.drom.ru/novosibirsk/toyota/raum/345248957.html"
+      ],
+      "direction": [
+        1.25,
+        0.45,
+        1.8
+      ],
+      "groups": [
+        {
+          "id": "lh-mount",
+          "title": "Винты, проставки и закладные детали левой двери",
+          "instances": [
+            {
+              "id": "spacer0-lh",
+              "partId": "body.structure.door_armrest_spacer0",
+              "position": [
+                -0.848175,
+                0.42,
+                -0.97
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "screw0-lh",
+              "partId": "body.structure.door_armrest_mount_screw0",
+              "position": [
+                -0.84035,
+                0.42,
+                -0.97
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "backplate0-lh",
+              "partId": "body.structure.door_armrest_backing_plate",
+              "position": [
+                -0.85633,
+                0.42,
+                -0.97
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.18,
+                -0.06,
+                0.02
+              ]
+            },
+            {
+              "id": "nut0-lh",
+              "partId": "body.structure.door_armrest_captive_nut",
+              "position": [
+                -0.85943,
+                0.42,
+                -0.97
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.22,
+                -0.06,
+                0.02
+              ]
+            },
+            {
+              "id": "spacer1-lh",
+              "partId": "body.structure.door_armrest_spacer1",
+              "position": [
+                -0.846375,
+                0.407,
+                -1.23
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "screw1-lh",
+              "partId": "body.structure.door_armrest_mount_screw1",
+              "position": [
+                -0.84035,
+                0.407,
+                -1.23
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "backplate1-lh",
+              "partId": "body.structure.door_armrest_backing_plate",
+              "position": [
+                -0.85767,
+                0.407,
+                -1.23
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.18,
+                -0.06,
+                0.02
+              ]
+            },
+            {
+              "id": "nut1-lh",
+              "partId": "body.structure.door_armrest_captive_nut",
+              "position": [
+                -0.86077,
+                0.407,
+                -1.23
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.22,
+                -0.06,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-body",
+          "title": "Корпус и верхняя крышка левой двери",
+          "instances": [
+            {
+              "id": "base-lh",
+              "partId": "body.structure.door_armrest_base_lh",
+              "position": [
+                -0.814949989,
+                0.414299995,
+                -1.15200001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.17,
+                -0.045,
+                0.01
+              ]
+            },
+            {
+              "id": "upper-lh",
+              "partId": "body.structure.door_armrest_upper_lh",
+              "position": [
+                -0.814949989,
+                0.441499993,
+                -1.15200001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.095,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-switch",
+          "title": "Гнёзда переключателей левой двери",
+          "instances": [
+            {
+              "id": "switch-bezel-lh",
+              "partId": "body.structure.door_armrest_switch_bezel_lh",
+              "position": [
+                -0.814649999,
+                0.442249998,
+                -1.011999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0.15,
+                -0.015
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-grip",
+          "title": "Ниша поручня и вставка левой двери",
+          "instances": [
+            {
+              "id": "pull-cup-lh",
+              "partId": "body.structure.door_armrest_pull_cup_lh",
+              "position": [
+                -0.814450026,
+                0.429250002,
+                -1.24000001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.18,
+                0.05
+              ]
+            },
+            {
+              "id": "cup-liner-lh",
+              "partId": "body.structure.door_armrest_cup_liner",
+              "position": [
+                -0.81445,
+                0.4158,
+                -1.24
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.22,
+                0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующая основа дверной карты левой двери",
+          "instances": [
+            {
+              "id": "existing-card-lh",
+              "partId": "body.structure.door_trim_card_lh",
+              "position": [
+                -0.858350009,
+                0.412999995,
+                -0.973288357
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.25,
+                -0.015,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fabric-context",
+          "title": "Существующая обивка и подложка левой двери",
+          "instances": [
+            {
+              "id": "existing-fabric-lh",
+              "partId": "body.structure.door_trim_fabric_lh",
+              "position": [
+                -0.852225125,
+                0.432034001,
+                -1.187999964
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.22,
+                0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "existing-fabric-foam-lh",
+              "partId": "body.structure.door_trim_fabric_foam_lh",
+              "position": [
+                -0.853750139,
+                0.432034001,
+                -1.187999964
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.045,
+                0.03
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "spacer0-lh",
+        "screw0-lh",
+        "backplate0-lh",
+        "nut0-lh",
+        "spacer1-lh",
+        "screw1-lh",
+        "backplate1-lh",
+        "nut1-lh",
+        "base-lh",
+        "upper-lh",
+        "switch-bezel-lh",
+        "pull-cup-lh",
+        "cup-liner-lh"
+      ]
     }
   ]
 }
