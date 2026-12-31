@@ -1,0 +1,33 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {chromium} from 'playwright';
+import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
+const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_front_door_switches'),r=getAssembly(vid,'body_front_door_switch_rh'),l=getAssembly(vid,'body_front_door_switch_lh');
+for(const [x,n,v,u] of [[a,88,84,31],[r,63,61,21],[l,25,23,18],[car,5037,2395,2106]]){
+ assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
+}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2218);
+const np=parts.filter(p=>p.id.startsWith('body.structure.door_switch_'));assert.equal(np.length,25);
+for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
+const whole=assemblyInstances(car),all=assemblyInstances(a);
+for(const i of all){const key='body-door-switch/'+i.id,v=whole.find(x=>x.id===(car.physicalAliases[key]||key));assert(v,i.id);assert.equal(v.partId,i.partId);assert.deepEqual(v.position,i.position);assert.deepEqual(v.rotation,i.rotation)}
+assert.equal(all.filter(i=>i.id.startsWith('existing-')).length,6);
+assert.equal(whole.filter(i=>i.partId==='body.structure.door_switch_return_spring').length,7);
+assert.equal(whole.filter(i=>i.partId==='body.structure.door_switch_connector_terminal').length,19);
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:['--no-sandbox','--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});
+const root=process.env.TEST_URL||'http://127.0.0.1:4173';
+try{
+ const p=await browser.newPage({viewport:{width:1440,height:1024}});p.setDefaultTimeout(180000);const errors=[];p.on('pageerror',e=>errors.push(e.message));
+ const ready=async n=>p.waitForFunction(n=>{const e=document.querySelector('.part-model-canvas');return e?.dataset.selectionState==='ready'&&+e.dataset.visibleInstances===n},n);
+ const shot=async n=>{if(process.env.DOCS==='1'){await p.evaluate(()=>scrollTo(0,0));await p.screenshot({path:'docs/body-door-switch-'+n+'.png'})}};
+ for(const [x,n,total,name] of [[a,84,88,'pair'],[r,61,63,'rh'],[l,23,25,'lh']]){
+  await p.goto(root+'/'+assemblyHref(vid,x.id));await ready(n);assert.equal(await p.locator('.part-model-canvas').getAttribute('data-vehicle-frame'),'rh-negative-x');await shot(name+'-overview');
+  await p.locator('#assembly-show-all').click();await ready(total);await shot(name+'-installed');
+  const contexts=x.groups.filter(g=>g.id.endsWith('-context'));for(const g of contexts)await p.locator('[data-group-check="'+g.id+'"]').uncheck();await ready(total-contexts.reduce((n,g)=>n+g.instances.length,0));await p.locator('#assembly-disassemble').click();await p.waitForSelector('.part-model-canvas[data-explode="1"]');await shot(name+'-exploded');
+  await p.locator('#assembly-overview').click();await ready(n);
+ }
+ await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(23);await p.context().setOffline(false);
+ await p.goto(root+'/'+partHref(vid,'body.structure.door_switch_auto_rocker'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert.deepEqual(errors,[]);
+ console.log('BODY_DOOR_SWITCH_BROWSER_PASS: 2218 catalog models, 25 new models; 82 physical instances, 6 canonical armrest contexts; 7 keys, 5 pivots, 19 illustrative connector terminals, actual openings, local assemblies, explode, mobile and offline');
+}finally{await browser.close()}

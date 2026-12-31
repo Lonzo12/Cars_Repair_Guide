@@ -150154,6 +150154,3758 @@
         "pull-cup-lh",
         "cup-liner-lh"
       ]
+    },
+    {
+      "id": "body_front_door_switches",
+      "title": "Блоки переключателей передних дверей Toyota Raum EXZ10",
+      "subtitle": "Клавиши · оси · плунжеры · пружины · плата · разъём",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция передних переключателей Toyota Raum EXZ10 по EPC и фотографиям органов управления. Правый модуль 84820-46011 и левый 84810-46010 (варианты); форма, детали механизма и размеры оценочные. Плата, контакты, пружины, разъёмы и схемы расположения иллюстративны, без заводской распиновки, номиналов, схемы или подтверждения функций. Уточнять комплектацию по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/switch-relay-computer-05-1997-instrument-panel-switch-9705",
+        "https://aland.ru/avtozapchasti/knopka-steklopodemnika/kontraktniy-00127288/",
+        "https://autoparts.beforward.jp/detail/Electrical-Parts/Power-Window-Switches/PA86517922/",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://auto.drom.ru/novosibirsk/toyota/raum/345248957.html"
+      ],
+      "direction": [
+        1.5,
+        0.55,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "rh-case",
+          "title": "Корпус, крышка и крепёж правой двери",
+          "instances": [
+            {
+              "id": "screw0-rh",
+              "partId": "body.structure.door_switch_cover_screw",
+              "position": [
+                0.59165,
+                0.4141,
+                -1.0952
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0.02
+              ]
+            },
+            {
+              "id": "screw1-rh",
+              "partId": "body.structure.door_switch_cover_screw",
+              "position": [
+                0.59165,
+                0.4141,
+                -0.9648
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0.02
+              ]
+            },
+            {
+              "id": "screw2-rh",
+              "partId": "body.structure.door_switch_cover_screw",
+              "position": [
+                0.62385,
+                0.4141,
+                -1.0952
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0.02
+              ]
+            },
+            {
+              "id": "screw3-rh",
+              "partId": "body.structure.door_switch_cover_screw",
+              "position": [
+                0.62385,
+                0.4141,
+                -0.9648
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0.02
+              ]
+            },
+            {
+              "id": "case-rh",
+              "partId": "body.structure.door_switch_case_rh",
+              "position": [
+                0.607749999,
+                0.426599994,
+                -1.030000031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                -0.052,
+                0.025
+              ]
+            },
+            {
+              "id": "bottom-cover-rh",
+              "partId": "body.structure.door_switch_bottom_cover_rh",
+              "position": [
+                0.607749999,
+                0.415199995,
+                -1.029999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.135,
+                -0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-connector",
+          "title": "Разъём и контакты правой двери",
+          "instances": [
+            {
+              "id": "connector-rh",
+              "partId": "body.structure.door_switch_connector_rh",
+              "position": [
+                0.607749999,
+                0.40990001,
+                -1.089999974
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.18,
+                0.045
+              ]
+            },
+            {
+              "id": "terminal0-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.60275,
+                0.4114,
+                -1.0981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.021
+              ]
+            },
+            {
+              "id": "terminal1-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.60275,
+                0.4114,
+                -1.0954
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.018000000000000002
+              ]
+            },
+            {
+              "id": "terminal2-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.60275,
+                0.4114,
+                -1.0927
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.015
+              ]
+            },
+            {
+              "id": "terminal3-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.60275,
+                0.4114,
+                -1.09
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.012
+              ]
+            },
+            {
+              "id": "terminal4-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.60275,
+                0.4114,
+                -1.0873
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.009000000000000001
+              ]
+            },
+            {
+              "id": "terminal5-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.60275,
+                0.4114,
+                -1.0846
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.006
+              ]
+            },
+            {
+              "id": "terminal6-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.60275,
+                0.4114,
+                -1.0819
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.003
+              ]
+            },
+            {
+              "id": "terminal7-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.61275,
+                0.4114,
+                -1.0981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                0.0
+              ]
+            },
+            {
+              "id": "terminal8-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.61275,
+                0.4114,
+                -1.0954
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                0.003
+              ]
+            },
+            {
+              "id": "terminal9-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.61275,
+                0.4114,
+                -1.0927
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                0.006
+              ]
+            },
+            {
+              "id": "terminal10-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.61275,
+                0.4114,
+                -1.09
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                0.009000000000000001
+              ]
+            },
+            {
+              "id": "terminal11-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.61275,
+                0.4114,
+                -1.0873
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                0.012
+              ]
+            },
+            {
+              "id": "terminal12-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.61275,
+                0.4114,
+                -1.0846
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                0.015
+              ]
+            },
+            {
+              "id": "terminal13-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.61275,
+                0.4114,
+                -1.0819
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                0.018000000000000002
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-electronics",
+          "title": "Условная плата и компоненты правой двери",
+          "instances": [
+            {
+              "id": "pcb-rh",
+              "partId": "body.structure.door_switch_pcb_rh",
+              "position": [
+                0.607750028,
+                0.417740002,
+                -1.029999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.095,
+                0.01
+              ]
+            },
+            {
+              "id": "ic-rh",
+              "partId": "body.structure.door_switch_ic_package",
+              "position": [
+                0.60775,
+                0.41935,
+                -1.047
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                -0.12,
+                0.06
+              ]
+            },
+            {
+              "id": "passive0-rh",
+              "partId": "body.structure.door_switch_passive_package",
+              "position": [
+                0.60775,
+                0.41925,
+                -1.003
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.1,
+                -0.045
+              ]
+            },
+            {
+              "id": "passive1-rh",
+              "partId": "body.structure.door_switch_passive_package",
+              "position": [
+                0.60775,
+                0.41925,
+                -1.083
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.1,
+                -0.045
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-keys",
+          "title": "Клавиши и оси правой двери",
+          "instances": [
+            {
+              "id": "pivot0-rh",
+              "partId": "body.structure.door_switch_rocker_pivot",
+              "position": [
+                0.59655,
+                0.44,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.11,
+                0.015
+              ]
+            },
+            {
+              "id": "key0-rh",
+              "partId": "body.structure.door_switch_rocker",
+              "position": [
+                0.59655,
+                0.445,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0.0
+              ]
+            },
+            {
+              "id": "pivot1-rh",
+              "partId": "body.structure.door_switch_rocker_pivot",
+              "position": [
+                0.59655,
+                0.44,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.11,
+                0.015
+              ]
+            },
+            {
+              "id": "key1-rh",
+              "partId": "body.structure.door_switch_rocker",
+              "position": [
+                0.59655,
+                0.445,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.158,
+                0.025
+              ]
+            },
+            {
+              "id": "pivot2-rh",
+              "partId": "body.structure.door_switch_rocker_pivot",
+              "position": [
+                0.61855,
+                0.44,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.11,
+                0.015
+              ]
+            },
+            {
+              "id": "key2-rh",
+              "partId": "body.structure.door_switch_auto_rocker",
+              "position": [
+                0.61855,
+                0.445,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.17600000000000002,
+                0.0
+              ]
+            },
+            {
+              "id": "pivot3-rh",
+              "partId": "body.structure.door_switch_rocker_pivot",
+              "position": [
+                0.61855,
+                0.44,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.11,
+                0.015
+              ]
+            },
+            {
+              "id": "key3-rh",
+              "partId": "body.structure.door_switch_rocker",
+              "position": [
+                0.61855,
+                0.445,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.194,
+                0.025
+              ]
+            },
+            {
+              "id": "key4-rh",
+              "partId": "body.structure.door_switch_window_lock_button",
+              "position": [
+                0.59655,
+                0.445,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.21200000000000002,
+                0.0
+              ]
+            },
+            {
+              "id": "key5-rh",
+              "partId": "body.structure.door_switch_door_lock_button",
+              "position": [
+                0.61855,
+                0.445,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.23,
+                0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-mechanism",
+          "title": "Толкатели, пружины, контакты и опоры правой двери",
+          "instances": [
+            {
+              "id": "contact-block0-rh",
+              "partId": "body.structure.door_switch_contact_block",
+              "position": [
+                0.59655,
+                0.421,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.045,
+                -0.03
+              ]
+            },
+            {
+              "id": "contact-ring0-rh",
+              "partId": "body.structure.door_switch_contact_ring",
+              "position": [
+                0.59655,
+                0.42365,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "spring0-rh",
+              "partId": "body.structure.door_switch_return_spring",
+              "position": [
+                0.59655,
+                0.4277,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "plunger0-rh",
+              "partId": "body.structure.door_switch_plunger",
+              "position": [
+                0.59655,
+                0.43465,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.105,
+                0.035
+              ]
+            },
+            {
+              "id": "contact-block1-rh",
+              "partId": "body.structure.door_switch_contact_block",
+              "position": [
+                0.59655,
+                0.421,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.045,
+                -0.03
+              ]
+            },
+            {
+              "id": "contact-ring1-rh",
+              "partId": "body.structure.door_switch_contact_ring",
+              "position": [
+                0.59655,
+                0.42365,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "spring1-rh",
+              "partId": "body.structure.door_switch_return_spring",
+              "position": [
+                0.59655,
+                0.4277,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "plunger1-rh",
+              "partId": "body.structure.door_switch_plunger",
+              "position": [
+                0.59655,
+                0.43465,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.105,
+                0.035
+              ]
+            },
+            {
+              "id": "contact-block2-rh",
+              "partId": "body.structure.door_switch_contact_block",
+              "position": [
+                0.61855,
+                0.421,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.045,
+                -0.03
+              ]
+            },
+            {
+              "id": "contact-ring2-rh",
+              "partId": "body.structure.door_switch_contact_ring",
+              "position": [
+                0.61855,
+                0.42365,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "spring2-rh",
+              "partId": "body.structure.door_switch_return_spring",
+              "position": [
+                0.61855,
+                0.4277,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "plunger2-rh",
+              "partId": "body.structure.door_switch_plunger",
+              "position": [
+                0.61855,
+                0.43465,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.105,
+                0.035
+              ]
+            },
+            {
+              "id": "contact-block3-rh",
+              "partId": "body.structure.door_switch_contact_block",
+              "position": [
+                0.61855,
+                0.421,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.045,
+                -0.03
+              ]
+            },
+            {
+              "id": "contact-ring3-rh",
+              "partId": "body.structure.door_switch_contact_ring",
+              "position": [
+                0.61855,
+                0.42365,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "spring3-rh",
+              "partId": "body.structure.door_switch_return_spring",
+              "position": [
+                0.61855,
+                0.4277,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "plunger3-rh",
+              "partId": "body.structure.door_switch_plunger",
+              "position": [
+                0.61855,
+                0.43465,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.105,
+                0.035
+              ]
+            },
+            {
+              "id": "contact-block4-rh",
+              "partId": "body.structure.door_switch_contact_block",
+              "position": [
+                0.59655,
+                0.421,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.045,
+                -0.03
+              ]
+            },
+            {
+              "id": "contact-ring4-rh",
+              "partId": "body.structure.door_switch_contact_ring",
+              "position": [
+                0.59655,
+                0.42365,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "spring4-rh",
+              "partId": "body.structure.door_switch_return_spring",
+              "position": [
+                0.59655,
+                0.4277,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "plunger4-rh",
+              "partId": "body.structure.door_switch_plunger",
+              "position": [
+                0.59655,
+                0.43465,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.105,
+                0.035
+              ]
+            },
+            {
+              "id": "contact-block5-rh",
+              "partId": "body.structure.door_switch_contact_block",
+              "position": [
+                0.61855,
+                0.421,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.045,
+                -0.03
+              ]
+            },
+            {
+              "id": "contact-ring5-rh",
+              "partId": "body.structure.door_switch_contact_ring",
+              "position": [
+                0.61855,
+                0.42365,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "spring5-rh",
+              "partId": "body.structure.door_switch_return_spring",
+              "position": [
+                0.61855,
+                0.4277,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "plunger5-rh",
+              "partId": "body.structure.door_switch_plunger",
+              "position": [
+                0.61855,
+                0.43465,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.105,
+                0.035
+              ]
+            },
+            {
+              "id": "carrier-rh",
+              "partId": "body.structure.door_switch_carrier_rh",
+              "position": [
+                0.607749999,
+                0.439615011,
+                -1.030000001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-case",
+          "title": "Корпус, крышка и крепёж левой двери",
+          "instances": [
+            {
+              "id": "screw0-lh",
+              "partId": "body.structure.door_switch_cover_screw",
+              "position": [
+                -0.80305,
+                0.4141,
+                -1.0387
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0.02
+              ]
+            },
+            {
+              "id": "screw1-lh",
+              "partId": "body.structure.door_switch_cover_screw",
+              "position": [
+                -0.80305,
+                0.4141,
+                -0.9853
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0.02
+              ]
+            },
+            {
+              "id": "screw2-lh",
+              "partId": "body.structure.door_switch_cover_screw",
+              "position": [
+                -0.82625,
+                0.4141,
+                -1.0387
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0.02
+              ]
+            },
+            {
+              "id": "screw3-lh",
+              "partId": "body.structure.door_switch_cover_screw",
+              "position": [
+                -0.82625,
+                0.4141,
+                -0.9853
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0.02
+              ]
+            },
+            {
+              "id": "case-lh",
+              "partId": "body.structure.door_switch_case_lh",
+              "position": [
+                -0.814649999,
+                0.426599994,
+                -1.011999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                -0.052,
+                0.025
+              ]
+            },
+            {
+              "id": "bottom-cover-lh",
+              "partId": "body.structure.door_switch_bottom_cover_lh",
+              "position": [
+                -0.814649999,
+                0.415199995,
+                -1.011999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.135,
+                -0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-connector",
+          "title": "Разъём и контакты левой двери",
+          "instances": [
+            {
+              "id": "connector-lh",
+              "partId": "body.structure.door_switch_connector_lh",
+              "position": [
+                -0.814649999,
+                0.40990001,
+                -1.029999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.18,
+                0.045
+              ]
+            },
+            {
+              "id": "terminal0-lh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                -0.80745,
+                0.4114,
+                -1.03
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.0075
+              ]
+            },
+            {
+              "id": "terminal1-lh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                -0.81105,
+                0.4114,
+                -1.03
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.0045000000000000005
+              ]
+            },
+            {
+              "id": "terminal2-lh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                -0.81465,
+                0.4114,
+                -1.03
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.0015
+              ]
+            },
+            {
+              "id": "terminal3-lh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                -0.81825,
+                0.4114,
+                -1.03
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                0.0015
+              ]
+            },
+            {
+              "id": "terminal4-lh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                -0.82185,
+                0.4114,
+                -1.03
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                0.0045000000000000005
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-electronics",
+          "title": "Условная плата и компоненты левой двери",
+          "instances": [
+            {
+              "id": "pcb-lh",
+              "partId": "body.structure.door_switch_pcb_lh",
+              "position": [
+                -0.814649999,
+                0.417740002,
+                -1.011999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.095,
+                0.01
+              ]
+            },
+            {
+              "id": "ic-lh",
+              "partId": "body.structure.door_switch_ic_package",
+              "position": [
+                -0.81465,
+                0.41935,
+                -1.025
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.035,
+                -0.12,
+                0.06
+              ]
+            },
+            {
+              "id": "passive0-lh",
+              "partId": "body.structure.door_switch_passive_package",
+              "position": [
+                -0.81465,
+                0.41925,
+                -0.99
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.1,
+                -0.045
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-keys",
+          "title": "Клавиши и оси левой двери",
+          "instances": [
+            {
+              "id": "pivot0-lh",
+              "partId": "body.structure.door_switch_passenger_pivot",
+              "position": [
+                -0.81465,
+                0.44,
+                -1.008
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.11,
+                0.015
+              ]
+            },
+            {
+              "id": "key0-lh",
+              "partId": "body.structure.door_switch_passenger_rocker",
+              "position": [
+                -0.81465,
+                0.445,
+                -1.008
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-mechanism",
+          "title": "Толкатели, пружины, контакты и опоры левой двери",
+          "instances": [
+            {
+              "id": "contact-block0-lh",
+              "partId": "body.structure.door_switch_contact_block",
+              "position": [
+                -0.81465,
+                0.421,
+                -1.008
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.025,
+                -0.045,
+                -0.03
+              ]
+            },
+            {
+              "id": "contact-ring0-lh",
+              "partId": "body.structure.door_switch_contact_ring",
+              "position": [
+                -0.81465,
+                0.42365,
+                -1.008
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "spring0-lh",
+              "partId": "body.structure.door_switch_return_spring",
+              "position": [
+                -0.81465,
+                0.4277,
+                -1.008
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "plunger0-lh",
+              "partId": "body.structure.door_switch_plunger",
+              "position": [
+                -0.81465,
+                0.43465,
+                -1.008
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.105,
+                0.035
+              ]
+            },
+            {
+              "id": "carrier-lh",
+              "partId": "body.structure.door_switch_carrier_lh",
+              "position": [
+                -0.814649999,
+                0.439615011,
+                -1.011999965
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-bezel-context",
+          "title": "Существующая панель переключателей правой двери",
+          "instances": [
+            {
+              "id": "existing-bezel-rh",
+              "partId": "body.structure.door_armrest_switch_bezel_rh",
+              "position": [
+                0.607749999,
+                0.442249998,
+                -1.030000031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0.15,
+                -0.015
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-body-context",
+          "title": "Существующие корпус и крышка подлокотника правой двери",
+          "instances": [
+            {
+              "id": "existing-armrest-base-rh",
+              "partId": "body.structure.door_armrest_base_rh",
+              "position": [
+                0.608049989,
+                0.414299995,
+                -1.15200001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                -0.045,
+                0.01
+              ]
+            },
+            {
+              "id": "existing-armrest-upper-rh",
+              "partId": "body.structure.door_armrest_upper_rh",
+              "position": [
+                0.608049989,
+                0.441499993,
+                -1.15200001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.095,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-bezel-context",
+          "title": "Существующая панель переключателей левой двери",
+          "instances": [
+            {
+              "id": "existing-bezel-lh",
+              "partId": "body.structure.door_armrest_switch_bezel_lh",
+              "position": [
+                -0.814649999,
+                0.442249998,
+                -1.011999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0.15,
+                -0.015
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-body-context",
+          "title": "Существующие корпус и крышка подлокотника левой двери",
+          "instances": [
+            {
+              "id": "existing-armrest-base-lh",
+              "partId": "body.structure.door_armrest_base_lh",
+              "position": [
+                -0.814949989,
+                0.414299995,
+                -1.15200001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.17,
+                -0.045,
+                0.01
+              ]
+            },
+            {
+              "id": "existing-armrest-upper-lh",
+              "partId": "body.structure.door_armrest_upper_lh",
+              "position": [
+                -0.814949989,
+                0.441499993,
+                -1.15200001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.095,
+                0.02
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "screw0-rh",
+        "screw1-rh",
+        "screw2-rh",
+        "screw3-rh",
+        "case-rh",
+        "bottom-cover-rh",
+        "connector-rh",
+        "terminal0-rh",
+        "terminal1-rh",
+        "terminal2-rh",
+        "terminal3-rh",
+        "terminal4-rh",
+        "terminal5-rh",
+        "terminal6-rh",
+        "terminal7-rh",
+        "terminal8-rh",
+        "terminal9-rh",
+        "terminal10-rh",
+        "terminal11-rh",
+        "terminal12-rh",
+        "terminal13-rh",
+        "pcb-rh",
+        "ic-rh",
+        "passive0-rh",
+        "passive1-rh",
+        "pivot0-rh",
+        "key0-rh",
+        "pivot1-rh",
+        "key1-rh",
+        "pivot2-rh",
+        "key2-rh",
+        "pivot3-rh",
+        "key3-rh",
+        "key4-rh",
+        "key5-rh",
+        "contact-block0-rh",
+        "contact-ring0-rh",
+        "spring0-rh",
+        "plunger0-rh",
+        "contact-block1-rh",
+        "contact-ring1-rh",
+        "spring1-rh",
+        "plunger1-rh",
+        "contact-block2-rh",
+        "contact-ring2-rh",
+        "spring2-rh",
+        "plunger2-rh",
+        "contact-block3-rh",
+        "contact-ring3-rh",
+        "spring3-rh",
+        "plunger3-rh",
+        "contact-block4-rh",
+        "contact-ring4-rh",
+        "spring4-rh",
+        "plunger4-rh",
+        "contact-block5-rh",
+        "contact-ring5-rh",
+        "spring5-rh",
+        "plunger5-rh",
+        "carrier-rh",
+        "screw0-lh",
+        "screw1-lh",
+        "screw2-lh",
+        "screw3-lh",
+        "case-lh",
+        "bottom-cover-lh",
+        "connector-lh",
+        "terminal0-lh",
+        "terminal1-lh",
+        "terminal2-lh",
+        "terminal3-lh",
+        "terminal4-lh",
+        "pcb-lh",
+        "ic-lh",
+        "passive0-lh",
+        "pivot0-lh",
+        "key0-lh",
+        "contact-block0-lh",
+        "contact-ring0-lh",
+        "spring0-lh",
+        "plunger0-lh",
+        "carrier-lh",
+        "existing-bezel-rh",
+        "existing-bezel-lh"
+      ]
+    },
+    {
+      "id": "body_front_door_switch_rh",
+      "title": "Блок переключателей правой передней двери",
+      "subtitle": "Клавиши · оси · плунжеры · пружины · плата · разъём",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция передних переключателей Toyota Raum EXZ10 по EPC и фотографиям органов управления. Правый модуль 84820-46011 и левый 84810-46010 (варианты); форма, детали механизма и размеры оценочные. Плата, контакты, пружины, разъёмы и схемы расположения иллюстративны, без заводской распиновки, номиналов, схемы или подтверждения функций. Уточнять комплектацию по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/switch-relay-computer-05-1997-instrument-panel-switch-9705",
+        "https://aland.ru/avtozapchasti/knopka-steklopodemnika/kontraktniy-00127288/",
+        "https://autoparts.beforward.jp/detail/Electrical-Parts/Power-Window-Switches/PA86517922/",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://auto.drom.ru/novosibirsk/toyota/raum/345248957.html"
+      ],
+      "direction": [
+        -1.25,
+        0.45,
+        1.8
+      ],
+      "groups": [
+        {
+          "id": "rh-case",
+          "title": "Корпус, крышка и крепёж правой двери",
+          "instances": [
+            {
+              "id": "screw0-rh",
+              "partId": "body.structure.door_switch_cover_screw",
+              "position": [
+                0.59165,
+                0.4141,
+                -1.0952
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0.02
+              ]
+            },
+            {
+              "id": "screw1-rh",
+              "partId": "body.structure.door_switch_cover_screw",
+              "position": [
+                0.59165,
+                0.4141,
+                -0.9648
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0.02
+              ]
+            },
+            {
+              "id": "screw2-rh",
+              "partId": "body.structure.door_switch_cover_screw",
+              "position": [
+                0.62385,
+                0.4141,
+                -1.0952
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0.02
+              ]
+            },
+            {
+              "id": "screw3-rh",
+              "partId": "body.structure.door_switch_cover_screw",
+              "position": [
+                0.62385,
+                0.4141,
+                -0.9648
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0.02
+              ]
+            },
+            {
+              "id": "case-rh",
+              "partId": "body.structure.door_switch_case_rh",
+              "position": [
+                0.607749999,
+                0.426599994,
+                -1.030000031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                -0.052,
+                0.025
+              ]
+            },
+            {
+              "id": "bottom-cover-rh",
+              "partId": "body.structure.door_switch_bottom_cover_rh",
+              "position": [
+                0.607749999,
+                0.415199995,
+                -1.029999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.135,
+                -0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-connector",
+          "title": "Разъём и контакты правой двери",
+          "instances": [
+            {
+              "id": "connector-rh",
+              "partId": "body.structure.door_switch_connector_rh",
+              "position": [
+                0.607749999,
+                0.40990001,
+                -1.089999974
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.18,
+                0.045
+              ]
+            },
+            {
+              "id": "terminal0-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.60275,
+                0.4114,
+                -1.0981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.021
+              ]
+            },
+            {
+              "id": "terminal1-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.60275,
+                0.4114,
+                -1.0954
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.018000000000000002
+              ]
+            },
+            {
+              "id": "terminal2-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.60275,
+                0.4114,
+                -1.0927
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.015
+              ]
+            },
+            {
+              "id": "terminal3-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.60275,
+                0.4114,
+                -1.09
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.012
+              ]
+            },
+            {
+              "id": "terminal4-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.60275,
+                0.4114,
+                -1.0873
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.009000000000000001
+              ]
+            },
+            {
+              "id": "terminal5-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.60275,
+                0.4114,
+                -1.0846
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.006
+              ]
+            },
+            {
+              "id": "terminal6-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.60275,
+                0.4114,
+                -1.0819
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.003
+              ]
+            },
+            {
+              "id": "terminal7-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.61275,
+                0.4114,
+                -1.0981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                0.0
+              ]
+            },
+            {
+              "id": "terminal8-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.61275,
+                0.4114,
+                -1.0954
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                0.003
+              ]
+            },
+            {
+              "id": "terminal9-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.61275,
+                0.4114,
+                -1.0927
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                0.006
+              ]
+            },
+            {
+              "id": "terminal10-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.61275,
+                0.4114,
+                -1.09
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                0.009000000000000001
+              ]
+            },
+            {
+              "id": "terminal11-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.61275,
+                0.4114,
+                -1.0873
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                0.012
+              ]
+            },
+            {
+              "id": "terminal12-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.61275,
+                0.4114,
+                -1.0846
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                0.015
+              ]
+            },
+            {
+              "id": "terminal13-rh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                0.61275,
+                0.4114,
+                -1.0819
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                0.018000000000000002
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-electronics",
+          "title": "Условная плата и компоненты правой двери",
+          "instances": [
+            {
+              "id": "pcb-rh",
+              "partId": "body.structure.door_switch_pcb_rh",
+              "position": [
+                0.607750028,
+                0.417740002,
+                -1.029999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.095,
+                0.01
+              ]
+            },
+            {
+              "id": "ic-rh",
+              "partId": "body.structure.door_switch_ic_package",
+              "position": [
+                0.60775,
+                0.41935,
+                -1.047
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                -0.12,
+                0.06
+              ]
+            },
+            {
+              "id": "passive0-rh",
+              "partId": "body.structure.door_switch_passive_package",
+              "position": [
+                0.60775,
+                0.41925,
+                -1.003
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.1,
+                -0.045
+              ]
+            },
+            {
+              "id": "passive1-rh",
+              "partId": "body.structure.door_switch_passive_package",
+              "position": [
+                0.60775,
+                0.41925,
+                -1.083
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.1,
+                -0.045
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-keys",
+          "title": "Клавиши и оси правой двери",
+          "instances": [
+            {
+              "id": "pivot0-rh",
+              "partId": "body.structure.door_switch_rocker_pivot",
+              "position": [
+                0.59655,
+                0.44,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.11,
+                0.015
+              ]
+            },
+            {
+              "id": "key0-rh",
+              "partId": "body.structure.door_switch_rocker",
+              "position": [
+                0.59655,
+                0.445,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0.0
+              ]
+            },
+            {
+              "id": "pivot1-rh",
+              "partId": "body.structure.door_switch_rocker_pivot",
+              "position": [
+                0.59655,
+                0.44,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.11,
+                0.015
+              ]
+            },
+            {
+              "id": "key1-rh",
+              "partId": "body.structure.door_switch_rocker",
+              "position": [
+                0.59655,
+                0.445,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.158,
+                0.025
+              ]
+            },
+            {
+              "id": "pivot2-rh",
+              "partId": "body.structure.door_switch_rocker_pivot",
+              "position": [
+                0.61855,
+                0.44,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.11,
+                0.015
+              ]
+            },
+            {
+              "id": "key2-rh",
+              "partId": "body.structure.door_switch_auto_rocker",
+              "position": [
+                0.61855,
+                0.445,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.17600000000000002,
+                0.0
+              ]
+            },
+            {
+              "id": "pivot3-rh",
+              "partId": "body.structure.door_switch_rocker_pivot",
+              "position": [
+                0.61855,
+                0.44,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.11,
+                0.015
+              ]
+            },
+            {
+              "id": "key3-rh",
+              "partId": "body.structure.door_switch_rocker",
+              "position": [
+                0.61855,
+                0.445,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.194,
+                0.025
+              ]
+            },
+            {
+              "id": "key4-rh",
+              "partId": "body.structure.door_switch_window_lock_button",
+              "position": [
+                0.59655,
+                0.445,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.21200000000000002,
+                0.0
+              ]
+            },
+            {
+              "id": "key5-rh",
+              "partId": "body.structure.door_switch_door_lock_button",
+              "position": [
+                0.61855,
+                0.445,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.23,
+                0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-mechanism",
+          "title": "Толкатели, пружины, контакты и опоры правой двери",
+          "instances": [
+            {
+              "id": "contact-block0-rh",
+              "partId": "body.structure.door_switch_contact_block",
+              "position": [
+                0.59655,
+                0.421,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.045,
+                -0.03
+              ]
+            },
+            {
+              "id": "contact-ring0-rh",
+              "partId": "body.structure.door_switch_contact_ring",
+              "position": [
+                0.59655,
+                0.42365,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "spring0-rh",
+              "partId": "body.structure.door_switch_return_spring",
+              "position": [
+                0.59655,
+                0.4277,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "plunger0-rh",
+              "partId": "body.structure.door_switch_plunger",
+              "position": [
+                0.59655,
+                0.43465,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.105,
+                0.035
+              ]
+            },
+            {
+              "id": "contact-block1-rh",
+              "partId": "body.structure.door_switch_contact_block",
+              "position": [
+                0.59655,
+                0.421,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.045,
+                -0.03
+              ]
+            },
+            {
+              "id": "contact-ring1-rh",
+              "partId": "body.structure.door_switch_contact_ring",
+              "position": [
+                0.59655,
+                0.42365,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "spring1-rh",
+              "partId": "body.structure.door_switch_return_spring",
+              "position": [
+                0.59655,
+                0.4277,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "plunger1-rh",
+              "partId": "body.structure.door_switch_plunger",
+              "position": [
+                0.59655,
+                0.43465,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.105,
+                0.035
+              ]
+            },
+            {
+              "id": "contact-block2-rh",
+              "partId": "body.structure.door_switch_contact_block",
+              "position": [
+                0.61855,
+                0.421,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.045,
+                -0.03
+              ]
+            },
+            {
+              "id": "contact-ring2-rh",
+              "partId": "body.structure.door_switch_contact_ring",
+              "position": [
+                0.61855,
+                0.42365,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "spring2-rh",
+              "partId": "body.structure.door_switch_return_spring",
+              "position": [
+                0.61855,
+                0.4277,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "plunger2-rh",
+              "partId": "body.structure.door_switch_plunger",
+              "position": [
+                0.61855,
+                0.43465,
+                -1.027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.105,
+                0.035
+              ]
+            },
+            {
+              "id": "contact-block3-rh",
+              "partId": "body.structure.door_switch_contact_block",
+              "position": [
+                0.61855,
+                0.421,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.045,
+                -0.03
+              ]
+            },
+            {
+              "id": "contact-ring3-rh",
+              "partId": "body.structure.door_switch_contact_ring",
+              "position": [
+                0.61855,
+                0.42365,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "spring3-rh",
+              "partId": "body.structure.door_switch_return_spring",
+              "position": [
+                0.61855,
+                0.4277,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "plunger3-rh",
+              "partId": "body.structure.door_switch_plunger",
+              "position": [
+                0.61855,
+                0.43465,
+                -1.064
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.105,
+                0.035
+              ]
+            },
+            {
+              "id": "contact-block4-rh",
+              "partId": "body.structure.door_switch_contact_block",
+              "position": [
+                0.59655,
+                0.421,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.045,
+                -0.03
+              ]
+            },
+            {
+              "id": "contact-ring4-rh",
+              "partId": "body.structure.door_switch_contact_ring",
+              "position": [
+                0.59655,
+                0.42365,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "spring4-rh",
+              "partId": "body.structure.door_switch_return_spring",
+              "position": [
+                0.59655,
+                0.4277,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "plunger4-rh",
+              "partId": "body.structure.door_switch_plunger",
+              "position": [
+                0.59655,
+                0.43465,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.105,
+                0.035
+              ]
+            },
+            {
+              "id": "contact-block5-rh",
+              "partId": "body.structure.door_switch_contact_block",
+              "position": [
+                0.61855,
+                0.421,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.045,
+                -0.03
+              ]
+            },
+            {
+              "id": "contact-ring5-rh",
+              "partId": "body.structure.door_switch_contact_ring",
+              "position": [
+                0.61855,
+                0.42365,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "spring5-rh",
+              "partId": "body.structure.door_switch_return_spring",
+              "position": [
+                0.61855,
+                0.4277,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "plunger5-rh",
+              "partId": "body.structure.door_switch_plunger",
+              "position": [
+                0.61855,
+                0.43465,
+                -0.975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.105,
+                0.035
+              ]
+            },
+            {
+              "id": "carrier-rh",
+              "partId": "body.structure.door_switch_carrier_rh",
+              "position": [
+                0.607749999,
+                0.439615011,
+                -1.030000001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-bezel-context",
+          "title": "Существующая панель переключателей правой двери",
+          "instances": [
+            {
+              "id": "existing-bezel-rh",
+              "partId": "body.structure.door_armrest_switch_bezel_rh",
+              "position": [
+                0.607749999,
+                0.442249998,
+                -1.030000031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0.15,
+                -0.015
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-body-context",
+          "title": "Существующие корпус и крышка подлокотника правой двери",
+          "instances": [
+            {
+              "id": "existing-armrest-base-rh",
+              "partId": "body.structure.door_armrest_base_rh",
+              "position": [
+                0.608049989,
+                0.414299995,
+                -1.15200001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                -0.045,
+                0.01
+              ]
+            },
+            {
+              "id": "existing-armrest-upper-rh",
+              "partId": "body.structure.door_armrest_upper_rh",
+              "position": [
+                0.608049989,
+                0.441499993,
+                -1.15200001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.095,
+                0.02
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "screw0-rh",
+        "screw1-rh",
+        "screw2-rh",
+        "screw3-rh",
+        "case-rh",
+        "bottom-cover-rh",
+        "connector-rh",
+        "terminal0-rh",
+        "terminal1-rh",
+        "terminal2-rh",
+        "terminal3-rh",
+        "terminal4-rh",
+        "terminal5-rh",
+        "terminal6-rh",
+        "terminal7-rh",
+        "terminal8-rh",
+        "terminal9-rh",
+        "terminal10-rh",
+        "terminal11-rh",
+        "terminal12-rh",
+        "terminal13-rh",
+        "pcb-rh",
+        "ic-rh",
+        "passive0-rh",
+        "passive1-rh",
+        "pivot0-rh",
+        "key0-rh",
+        "pivot1-rh",
+        "key1-rh",
+        "pivot2-rh",
+        "key2-rh",
+        "pivot3-rh",
+        "key3-rh",
+        "key4-rh",
+        "key5-rh",
+        "contact-block0-rh",
+        "contact-ring0-rh",
+        "spring0-rh",
+        "plunger0-rh",
+        "contact-block1-rh",
+        "contact-ring1-rh",
+        "spring1-rh",
+        "plunger1-rh",
+        "contact-block2-rh",
+        "contact-ring2-rh",
+        "spring2-rh",
+        "plunger2-rh",
+        "contact-block3-rh",
+        "contact-ring3-rh",
+        "spring3-rh",
+        "plunger3-rh",
+        "contact-block4-rh",
+        "contact-ring4-rh",
+        "spring4-rh",
+        "plunger4-rh",
+        "contact-block5-rh",
+        "contact-ring5-rh",
+        "spring5-rh",
+        "plunger5-rh",
+        "carrier-rh",
+        "existing-bezel-rh"
+      ]
+    },
+    {
+      "id": "body_front_door_switch_lh",
+      "title": "Блок переключателей левой передней двери",
+      "subtitle": "Клавиши · оси · плунжеры · пружины · плата · разъём",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция передних переключателей Toyota Raum EXZ10 по EPC и фотографиям органов управления. Правый модуль 84820-46011 и левый 84810-46010 (варианты); форма, детали механизма и размеры оценочные. Плата, контакты, пружины, разъёмы и схемы расположения иллюстративны, без заводской распиновки, номиналов, схемы или подтверждения функций. Уточнять комплектацию по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/switch-relay-computer-05-1997-instrument-panel-switch-9705",
+        "https://aland.ru/avtozapchasti/knopka-steklopodemnika/kontraktniy-00127288/",
+        "https://autoparts.beforward.jp/detail/Electrical-Parts/Power-Window-Switches/PA86517922/",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://auto.drom.ru/novosibirsk/toyota/raum/345248957.html"
+      ],
+      "direction": [
+        1.25,
+        0.45,
+        1.8
+      ],
+      "groups": [
+        {
+          "id": "lh-case",
+          "title": "Корпус, крышка и крепёж левой двери",
+          "instances": [
+            {
+              "id": "screw0-lh",
+              "partId": "body.structure.door_switch_cover_screw",
+              "position": [
+                -0.80305,
+                0.4141,
+                -1.0387
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0.02
+              ]
+            },
+            {
+              "id": "screw1-lh",
+              "partId": "body.structure.door_switch_cover_screw",
+              "position": [
+                -0.80305,
+                0.4141,
+                -0.9853
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0.02
+              ]
+            },
+            {
+              "id": "screw2-lh",
+              "partId": "body.structure.door_switch_cover_screw",
+              "position": [
+                -0.82625,
+                0.4141,
+                -1.0387
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0.02
+              ]
+            },
+            {
+              "id": "screw3-lh",
+              "partId": "body.structure.door_switch_cover_screw",
+              "position": [
+                -0.82625,
+                0.4141,
+                -0.9853
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0.02
+              ]
+            },
+            {
+              "id": "case-lh",
+              "partId": "body.structure.door_switch_case_lh",
+              "position": [
+                -0.814649999,
+                0.426599994,
+                -1.011999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                -0.052,
+                0.025
+              ]
+            },
+            {
+              "id": "bottom-cover-lh",
+              "partId": "body.structure.door_switch_bottom_cover_lh",
+              "position": [
+                -0.814649999,
+                0.415199995,
+                -1.011999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.135,
+                -0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-connector",
+          "title": "Разъём и контакты левой двери",
+          "instances": [
+            {
+              "id": "connector-lh",
+              "partId": "body.structure.door_switch_connector_lh",
+              "position": [
+                -0.814649999,
+                0.40990001,
+                -1.029999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.18,
+                0.045
+              ]
+            },
+            {
+              "id": "terminal0-lh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                -0.80745,
+                0.4114,
+                -1.03
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.0075
+              ]
+            },
+            {
+              "id": "terminal1-lh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                -0.81105,
+                0.4114,
+                -1.03
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.0045000000000000005
+              ]
+            },
+            {
+              "id": "terminal2-lh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                -0.81465,
+                0.4114,
+                -1.03
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                -0.0015
+              ]
+            },
+            {
+              "id": "terminal3-lh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                -0.81825,
+                0.4114,
+                -1.03
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                0.0015
+              ]
+            },
+            {
+              "id": "terminal4-lh",
+              "partId": "body.structure.door_switch_connector_terminal",
+              "position": [
+                -0.82185,
+                0.4114,
+                -1.03
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                -0.22,
+                0.0045000000000000005
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-electronics",
+          "title": "Условная плата и компоненты левой двери",
+          "instances": [
+            {
+              "id": "pcb-lh",
+              "partId": "body.structure.door_switch_pcb_lh",
+              "position": [
+                -0.814649999,
+                0.417740002,
+                -1.011999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.095,
+                0.01
+              ]
+            },
+            {
+              "id": "ic-lh",
+              "partId": "body.structure.door_switch_ic_package",
+              "position": [
+                -0.81465,
+                0.41935,
+                -1.025
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.035,
+                -0.12,
+                0.06
+              ]
+            },
+            {
+              "id": "passive0-lh",
+              "partId": "body.structure.door_switch_passive_package",
+              "position": [
+                -0.81465,
+                0.41925,
+                -0.99
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.1,
+                -0.045
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-keys",
+          "title": "Клавиши и оси левой двери",
+          "instances": [
+            {
+              "id": "pivot0-lh",
+              "partId": "body.structure.door_switch_passenger_pivot",
+              "position": [
+                -0.81465,
+                0.44,
+                -1.008
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.11,
+                0.015
+              ]
+            },
+            {
+              "id": "key0-lh",
+              "partId": "body.structure.door_switch_passenger_rocker",
+              "position": [
+                -0.81465,
+                0.445,
+                -1.008
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-mechanism",
+          "title": "Толкатели, пружины, контакты и опоры левой двери",
+          "instances": [
+            {
+              "id": "contact-block0-lh",
+              "partId": "body.structure.door_switch_contact_block",
+              "position": [
+                -0.81465,
+                0.421,
+                -1.008
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.025,
+                -0.045,
+                -0.03
+              ]
+            },
+            {
+              "id": "contact-ring0-lh",
+              "partId": "body.structure.door_switch_contact_ring",
+              "position": [
+                -0.81465,
+                0.42365,
+                -1.008
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "spring0-lh",
+              "partId": "body.structure.door_switch_return_spring",
+              "position": [
+                -0.81465,
+                0.4277,
+                -1.008
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "plunger0-lh",
+              "partId": "body.structure.door_switch_plunger",
+              "position": [
+                -0.81465,
+                0.43465,
+                -1.008
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.105,
+                0.035
+              ]
+            },
+            {
+              "id": "carrier-lh",
+              "partId": "body.structure.door_switch_carrier_lh",
+              "position": [
+                -0.814649999,
+                0.439615011,
+                -1.011999965
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-bezel-context",
+          "title": "Существующая панель переключателей левой двери",
+          "instances": [
+            {
+              "id": "existing-bezel-lh",
+              "partId": "body.structure.door_armrest_switch_bezel_lh",
+              "position": [
+                -0.814649999,
+                0.442249998,
+                -1.011999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0.15,
+                -0.015
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-body-context",
+          "title": "Существующие корпус и крышка подлокотника левой двери",
+          "instances": [
+            {
+              "id": "existing-armrest-base-lh",
+              "partId": "body.structure.door_armrest_base_lh",
+              "position": [
+                -0.814949989,
+                0.414299995,
+                -1.15200001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.17,
+                -0.045,
+                0.01
+              ]
+            },
+            {
+              "id": "existing-armrest-upper-lh",
+              "partId": "body.structure.door_armrest_upper_lh",
+              "position": [
+                -0.814949989,
+                0.441499993,
+                -1.15200001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.095,
+                0.02
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "screw0-lh",
+        "screw1-lh",
+        "screw2-lh",
+        "screw3-lh",
+        "case-lh",
+        "bottom-cover-lh",
+        "connector-lh",
+        "terminal0-lh",
+        "terminal1-lh",
+        "terminal2-lh",
+        "terminal3-lh",
+        "terminal4-lh",
+        "pcb-lh",
+        "ic-lh",
+        "passive0-lh",
+        "pivot0-lh",
+        "key0-lh",
+        "contact-block0-lh",
+        "contact-ring0-lh",
+        "spring0-lh",
+        "plunger0-lh",
+        "carrier-lh",
+        "existing-bezel-lh"
+      ]
     }
   ]
 }
