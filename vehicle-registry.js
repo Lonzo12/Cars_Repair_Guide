@@ -76,6 +76,7 @@ const groupDefinitions = [
   ["suspension", "Подвеска", "other"],
   ["steering", "Рулевое управление", "other"],
   ["transmission", "Трансмиссия", "other"],
+  ["structure", "Несущий кузов", "other"],
   ["interior", "Салон", "other"],
   ["electrical", "Электроника и датчики", "other"],
 ];
@@ -144,7 +145,7 @@ export function getAssembly(vehicleId, assemblyId) {
 const vehicleDatumAssemblies = new Set([
   "vehicle_systems", "engine_bay", "underbody_fuel_exhaust", "front_steering_support",
   "fuel_long_lines", "exhaust_system", "brake_pipe_network", "pedal_controls",
-  "parking_brake_cables", "accelerator_cable", "steering_rack", "steering_column", "road_wheels",
+  "parking_brake_cables", "accelerator_cable", "steering_rack", "steering_column", "road_wheels", "body_floor_structure", "body_floor_spare_well",
   "rear_axle_beam", "front_stabilizer", "front_engine_undercovers",
 ]);
 export function assemblyPresentation(assembly) {

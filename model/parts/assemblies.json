@@ -108664,6 +108664,1641 @@
         "rear/rh/cap",
         "rear/rh/trim"
       ]
+    },
+    {
+      "id": "body_floor_structure",
+      "title": "Несущий пол кузова Toyota Raum EXZ10",
+      "subtitle": "Панели · продольные балки · поперечины · крепления · ниша запасного колеса",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция штампованных панелей пола GF-EXZ10 2000 2WD по EPC и общей колёсной базе 2520 мм. Геометрия профилей, швов, рёбер, отверстий, толщины листа, крепления и координаты оценочные; точный вариант комплектации неизвестен. Сварные панели условно разделены для изучения; это не руководство по кузовному ремонту или данные о прочности. Ниша запасного колеса и сервисный доступ бака согласованы с визуальным датумом, не заводские CAD.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/floor-pan-lower-back-panel-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/207/207d3c9f3751e530461f008fa4bd2b3d.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/floor-side-member-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/b1c/b1c0612bb98c83eb5cdfb545fb0c4ab1.png",
+        "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012598/index.html",
+        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2"
+      ],
+      "direction": [
+        1.1,
+        1.15,
+        -1.25
+      ],
+      "groups": [
+        {
+          "id": "pan",
+          "title": "Панели пола, боковины и нижняя задняя панель",
+          "instances": [
+            {
+              "id": "front-pan",
+              "partId": "body.structure.floor_front_pan",
+              "position": [
+                -0.10345,
+                0.15925,
+                -1.055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.19,
+                0.24
+              ]
+            },
+            {
+              "id": "front-rear-panel",
+              "partId": "body.structure.floor_front_rear_panel",
+              "position": [
+                -0.10345,
+                0.142401,
+                -1.5329
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0.06
+              ]
+            },
+            {
+              "id": "center-pan",
+              "partId": "body.structure.floor_center_pan",
+              "position": [
+                -0.10345,
+                0.11675,
+                -2.0779
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.21,
+                -0.02
+              ]
+            },
+            {
+              "id": "rear-pan",
+              "partId": "body.structure.floor_rear_pan",
+              "position": [
+                -0.10345,
+                0.15525,
+                -2.9854
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.19,
+                -0.25
+              ]
+            },
+            {
+              "id": "lower-back-panel",
+              "partId": "body.structure.floor_lower_back_panel",
+              "position": [
+                -0.10345,
+                0.335,
+                -3.400314
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.16,
+                -0.45
+              ]
+            },
+            {
+              "id": "front-side-rh",
+              "partId": "body.structure.floor_front_side_rh",
+              "position": [
+                0.52945,
+                0.129671,
+                -1.055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.28,
+                0.24,
+                0.19
+              ]
+            },
+            {
+              "id": "front-rear-side-rh",
+              "partId": "body.structure.floor_front_rear_side_rh",
+              "position": [
+                0.52945,
+                0.144868,
+                -1.5329
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.28,
+                0.24,
+                0.19
+              ]
+            },
+            {
+              "id": "center-side-rh",
+              "partId": "body.structure.floor_center_side_rh",
+              "position": [
+                0.50195,
+                0.16675,
+                -2.0774
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.28,
+                0.24,
+                0
+              ]
+            },
+            {
+              "id": "rear-side-rh",
+              "partId": "body.structure.floor_rear_side_rh",
+              "position": [
+                0.45795,
+                0.24925,
+                -2.9854
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.28,
+                0.24,
+                -0.16
+              ]
+            },
+            {
+              "id": "rear-extension-rh",
+              "partId": "body.structure.floor_rear_extension_rh",
+              "position": [
+                0.60205,
+                0.27125,
+                -3.27
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.28,
+                0.24,
+                -0.16
+              ]
+            },
+            {
+              "id": "front-side-lh",
+              "partId": "body.structure.floor_front_side_lh",
+              "position": [
+                -0.73635,
+                0.151279,
+                -1.055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.28,
+                0.24,
+                0.19
+              ]
+            },
+            {
+              "id": "front-rear-side-lh",
+              "partId": "body.structure.floor_front_rear_side_lh",
+              "position": [
+                -0.73635,
+                0.144868,
+                -1.5329
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.28,
+                0.24,
+                0.19
+              ]
+            },
+            {
+              "id": "center-side-lh",
+              "partId": "body.structure.floor_center_side_lh",
+              "position": [
+                -0.70885,
+                0.16675,
+                -2.0774
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.28,
+                0.24,
+                0
+              ]
+            },
+            {
+              "id": "rear-side-lh",
+              "partId": "body.structure.floor_rear_side_lh",
+              "position": [
+                -0.66485,
+                0.24925,
+                -2.9854
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.28,
+                0.24,
+                -0.16
+              ]
+            },
+            {
+              "id": "rear-extension-lh",
+              "partId": "body.structure.floor_rear_extension_lh",
+              "position": [
+                -0.80895,
+                0.27125,
+                -3.27
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.28,
+                0.24,
+                -0.16
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rails",
+          "title": "Продольные балки и нижние усилители",
+          "instances": [
+            {
+              "id": "inner-side-member-rh",
+              "partId": "body.structure.floor_inner_side_member_rh",
+              "position": [
+                0.63155,
+                0.15724,
+                -1.355
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.35,
+                -0.22,
+                0
+              ]
+            },
+            {
+              "id": "front-under-reinforcement-rh",
+              "partId": "body.structure.floor_front_under_reinforcement_rh",
+              "position": [
+                0.42655,
+                0.107741,
+                -1.155
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.35,
+                -0.22,
+                0.12
+              ]
+            },
+            {
+              "id": "center-under-reinforcement-rh",
+              "partId": "body.structure.floor_center_under_reinforcement_rh",
+              "position": [
+                0.35655,
+                0.1245,
+                -1.8375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.35,
+                -0.22,
+                0
+              ]
+            },
+            {
+              "id": "rear-side-member-rh",
+              "partId": "body.structure.floor_rear_side_member_rh",
+              "position": [
+                0.31455,
+                0.174,
+                -2.8125
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.35,
+                -0.22,
+                -0.15
+              ]
+            },
+            {
+              "id": "rear-member-rear-rh",
+              "partId": "body.structure.floor_rear_member_rear_rh",
+              "position": [
+                0.29455,
+                0.184,
+                -3.04
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.35,
+                -0.22,
+                -0.15
+              ]
+            },
+            {
+              "id": "inner-side-member-lh",
+              "partId": "body.structure.floor_inner_side_member_lh",
+              "position": [
+                -0.83845,
+                0.183647,
+                -1.355
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.35,
+                -0.22,
+                0
+              ]
+            },
+            {
+              "id": "front-under-reinforcement-lh",
+              "partId": "body.structure.floor_front_under_reinforcement_lh",
+              "position": [
+                -0.63345,
+                0.107741,
+                -1.155
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.35,
+                -0.22,
+                0.12
+              ]
+            },
+            {
+              "id": "center-under-reinforcement-lh",
+              "partId": "body.structure.floor_center_under_reinforcement_lh",
+              "position": [
+                -0.56345,
+                0.1245,
+                -1.8375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.35,
+                -0.22,
+                0
+              ]
+            },
+            {
+              "id": "rear-side-member-lh",
+              "partId": "body.structure.floor_rear_side_member_lh",
+              "position": [
+                -0.52145,
+                0.174,
+                -2.8125
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.35,
+                -0.22,
+                -0.15
+              ]
+            },
+            {
+              "id": "rear-member-rear-lh",
+              "partId": "body.structure.floor_rear_member_rear_lh",
+              "position": [
+                -0.50145,
+                0.184,
+                -3.04
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.35,
+                -0.22,
+                -0.15
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cross",
+          "title": "Поперечины пола",
+          "instances": [
+            {
+              "id": "front-cross-one",
+              "partId": "body.structure.floor_front_cross_one",
+              "position": [
+                -0.10345,
+                0.1457,
+                -1.13
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.38,
+                0.20010000000000003
+              ]
+            },
+            {
+              "id": "front-cross-two",
+              "partId": "body.structure.floor_front_cross_two",
+              "position": [
+                -0.10345,
+                0.1492,
+                -1.435
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.38,
+                0.12994999999999998
+              ]
+            },
+            {
+              "id": "front-cross-three",
+              "partId": "body.structure.floor_front_cross_three",
+              "position": [
+                -0.10345,
+                0.171259,
+                -1.57
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.38,
+                0.09889999999999999
+              ]
+            },
+            {
+              "id": "rear-cross-front",
+              "partId": "body.structure.floor_rear_cross_front",
+              "position": [
+                -0.10345,
+                0.177774,
+                -2.15
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.38,
+                -0.03449999999999998
+              ]
+            },
+            {
+              "id": "rear-cross-one",
+              "partId": "body.structure.floor_rear_cross_one",
+              "position": [
+                -0.10345,
+                0.2577,
+                -2.63
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.38,
+                -0.14489999999999997
+              ]
+            },
+            {
+              "id": "rear-cross-two",
+              "partId": "body.structure.floor_rear_cross_two",
+              "position": [
+                -0.10345,
+                0.257773,
+                -3.347
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.38,
+                -0.30981000000000003
+              ]
+            }
+          ]
+        },
+        {
+          "id": "brackets",
+          "title": "Опоры и усилители сидений, ремней, пола",
+          "instances": [
+            {
+              "id": "front-seat-outside-bracket-rh",
+              "partId": "body.structure.floor_front_seat_outside_bracket_rh",
+              "position": [
+                0.48655,
+                0.1533,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.52,
+                0.0726
+              ]
+            },
+            {
+              "id": "center-floor-reinforcement-rh",
+              "partId": "body.structure.floor_center_floor_reinforcement_rh",
+              "position": [
+                0.41655,
+                0.1618,
+                -1.7
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.52,
+                0.036000000000000004
+              ]
+            },
+            {
+              "id": "seat-belt-anchor-floor-rh",
+              "partId": "body.structure.floor_seat_belt_anchor_floor_rh",
+              "position": [
+                0.47555,
+                0.1833,
+                -2.01
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.52,
+                -0.0011999999999999743
+              ]
+            },
+            {
+              "id": "belt-anchor-no3-rh",
+              "partId": "body.structure.floor_belt_anchor_no3_rh",
+              "position": [
+                0.34255,
+                0.1873,
+                -2.53
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.52,
+                -0.06359999999999998
+              ]
+            },
+            {
+              "id": "rear-floor-upper-gusset-rh",
+              "partId": "body.structure.floor_rear_floor_upper_gusset_rh",
+              "position": [
+                0.51655,
+                0.2808,
+                -3.31
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.52,
+                -0.1572
+              ]
+            },
+            {
+              "id": "front-seat-outside-bracket-lh",
+              "partId": "body.structure.floor_front_seat_outside_bracket_lh",
+              "position": [
+                -0.69345,
+                0.1533,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.52,
+                0.0726
+              ]
+            },
+            {
+              "id": "center-floor-reinforcement-lh",
+              "partId": "body.structure.floor_center_floor_reinforcement_lh",
+              "position": [
+                -0.62345,
+                0.1618,
+                -1.7
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.52,
+                0.036000000000000004
+              ]
+            },
+            {
+              "id": "seat-belt-anchor-floor-lh",
+              "partId": "body.structure.floor_seat_belt_anchor_floor_lh",
+              "position": [
+                -0.68245,
+                0.1833,
+                -2.01
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.52,
+                -0.0011999999999999743
+              ]
+            },
+            {
+              "id": "belt-anchor-no3-lh",
+              "partId": "body.structure.floor_belt_anchor_no3_lh",
+              "position": [
+                -0.54945,
+                0.1873,
+                -2.53
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.52,
+                -0.06359999999999998
+              ]
+            },
+            {
+              "id": "rear-floor-upper-gusset-lh",
+              "partId": "body.structure.floor_rear_floor_upper_gusset_lh",
+              "position": [
+                -0.72345,
+                0.2808,
+                -3.31
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.52,
+                -0.1572
+              ]
+            },
+            {
+              "id": "rear-seat-mount-reinforcement",
+              "partId": "body.structure.floor_rear_seat_mount_reinforcement",
+              "position": [
+                -0.10345,
+                0.163195,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.52,
+                0.007799999999999994
+              ]
+            },
+            {
+              "id": "seat-belt-reinforcement",
+              "partId": "body.structure.floor_seat_belt_reinforcement",
+              "position": [
+                -0.10345,
+                0.1578,
+                -1.32
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.52,
+                0.08159999999999999
+              ]
+            },
+            {
+              "id": "parking-brake-mount-plate",
+              "partId": "body.structure.floor_parking_brake_mount_plate",
+              "position": [
+                0.25655,
+                0.1563,
+                -1.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.52,
+                0.1176
+              ]
+            },
+            {
+              "id": "parking-brake-base-reinforcement",
+              "partId": "body.structure.floor_parking_brake_base_reinforcement",
+              "position": [
+                0.25655,
+                0.1728,
+                -1.14
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.52,
+                0.10320000000000001
+              ]
+            },
+            {
+              "id": "instrument-brace-bracket",
+              "partId": "body.structure.floor_instrument_brace_bracket",
+              "position": [
+                -0.06845,
+                0.2253,
+                -0.7
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.52,
+                0.156
+              ]
+            },
+            {
+              "id": "rear-seat-hinge-bracket-one",
+              "partId": "body.structure.floor_rear_seat_hinge_bracket_one",
+              "position": [
+                -0.23345,
+                0.1653,
+                -1.855
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.52,
+                0.017400000000000002
+              ]
+            },
+            {
+              "id": "rear-seat-hinge-bracket-two",
+              "partId": "body.structure.floor_rear_seat_hinge_bracket_two",
+              "position": [
+                0.02655,
+                0.1653,
+                -1.855
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.52,
+                0.017400000000000002
+              ]
+            }
+          ]
+        },
+        {
+          "id": "plugs",
+          "title": "Сервисные и дренажные заглушки",
+          "instances": [
+            {
+              "id": "drain-plug-30-1",
+              "partId": "body.structure.floor_drain_plug_30",
+              "position": [
+                -0.50345,
+                0.1096,
+                -1.21
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.4,
+                0
+              ]
+            },
+            {
+              "id": "hole-plug-18-1",
+              "partId": "body.structure.floor_hole_plug_18",
+              "position": [
+                -0.50345,
+                0.1096,
+                -1.37
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.4,
+                0
+              ]
+            },
+            {
+              "id": "drain-plug-30-2",
+              "partId": "body.structure.floor_drain_plug_30",
+              "position": [
+                0.29655,
+                0.1096,
+                -1.21
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.4,
+                0
+              ]
+            },
+            {
+              "id": "hole-plug-18-2",
+              "partId": "body.structure.floor_hole_plug_18",
+              "position": [
+                0.29655,
+                0.1096,
+                -1.37
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.4,
+                0
+              ]
+            },
+            {
+              "id": "hole-plug-16-1",
+              "partId": "body.structure.floor_hole_plug_16",
+              "position": [
+                -0.71545,
+                0.1096,
+                -1.25
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.4,
+                0
+              ]
+            },
+            {
+              "id": "hole-plug-16-2",
+              "partId": "body.structure.floor_hole_plug_16",
+              "position": [
+                0.50855,
+                0.1096,
+                -1.25
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.4,
+                0
+              ]
+            },
+            {
+              "id": "drain-plug-24-1",
+              "partId": "body.structure.floor_drain_plug_24",
+              "position": [
+                -0.46845,
+                0.1416,
+                -1.77
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.4,
+                0
+              ]
+            },
+            {
+              "id": "drain-plug-24-2",
+              "partId": "body.structure.floor_drain_plug_24",
+              "position": [
+                0.26155,
+                0.1416,
+                -1.77
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.4,
+                0
+              ]
+            },
+            {
+              "id": "drain-plug-24-3",
+              "partId": "body.structure.floor_drain_plug_24",
+              "position": [
+                -0.46845,
+                0.1483,
+                -2.045
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.4,
+                0
+              ]
+            },
+            {
+              "id": "drain-plug-24-4",
+              "partId": "body.structure.floor_drain_plug_24",
+              "position": [
+                0.26155,
+                0.1483,
+                -2.045
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.4,
+                0
+              ]
+            },
+            {
+              "id": "drain-plug-24-5",
+              "partId": "body.structure.floor_drain_plug_24",
+              "position": [
+                -0.45345,
+                0.1666,
+                -2.5
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.4,
+                0
+              ]
+            },
+            {
+              "id": "drain-plug-24-6",
+              "partId": "body.structure.floor_drain_plug_24",
+              "position": [
+                0.24655,
+                0.1666,
+                -2.5
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.4,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "spare",
+          "title": "Крепление и запасное колесо",
+          "instances": [
+            {
+              "id": "spare-clamp-anchor",
+              "partId": "body.structure.floor_spare_clamp_anchor",
+              "position": [
+                -0.10345,
+                0.085,
+                -3.075
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.36,
+                0
+              ]
+            },
+            {
+              "id": "spare-clamp-screw",
+              "partId": "body.structure.floor_spare_clamp_screw",
+              "position": [
+                -0.10345,
+                0.16125,
+                -3.075
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.62,
+                0
+              ]
+            },
+            {
+              "id": "spare-wheel/tyre",
+              "partId": "engine.suspension.road_wheel_spare_tyre_t115_70d14",
+              "position": [
+                -0.10345,
+                0.165,
+                -3.075
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0,
+                0.48,
+                0
+              ]
+            },
+            {
+              "id": "spare-wheel/rim",
+              "partId": "engine.suspension.road_wheel_spare_steel_wheel_14x4",
+              "position": [
+                -0.10345,
+                0.204,
+                -3.075
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0,
+                0.6,
+                0
+              ]
+            },
+            {
+              "id": "spare-wheel/valve",
+              "partId": "engine.suspension.road_wheel_valve_stem",
+              "position": [
+                -0.10345,
+                0.19473782,
+                -3.246
+              ],
+              "rotation": [
+                0.523598776,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0,
+                0.73,
+                0
+              ]
+            },
+            {
+              "id": "spare-wheel/core",
+              "partId": "engine.suspension.road_wheel_valve_core",
+              "position": [
+                -0.10345,
+                0.20513013,
+                -3.24
+              ],
+              "rotation": [
+                0.523598776,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0,
+                0.73,
+                0
+              ]
+            },
+            {
+              "id": "spare-wheel/cap",
+              "partId": "engine.suspension.road_wheel_valve_cap",
+              "position": [
+                -0.10345,
+                0.21292436,
+                -3.2355
+              ],
+              "rotation": [
+                0.523598776,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0,
+                0.73,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hatch-context",
+          "title": "Существующая крышка сервисного доступа топливного бака",
+          "instances": [
+            {
+              "partId": "engine.fuel.tank_hatch_cover",
+              "position": [
+                -0.1,
+                0.079,
+                -2.32
+              ],
+              "rotation": [
+                3.141592654,
+                -0.0,
+                -3.141592654
+              ],
+              "explode": [
+                -0.16,
+                0.41,
+                -0.05
+              ],
+              "id": "existing-hatch"
+            },
+            {
+              "partId": "engine.fuel.tank_hatch_seal",
+              "position": [
+                -0.1,
+                0.074,
+                -2.32
+              ],
+              "rotation": [
+                3.141592654,
+                -0.0,
+                -3.141592654
+              ],
+              "explode": [
+                -0.16,
+                0.38,
+                0.08
+              ],
+              "id": "existing-hatch-seal"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-pan",
+        "front-rear-panel",
+        "center-pan",
+        "rear-pan",
+        "lower-back-panel",
+        "front-side-rh",
+        "front-rear-side-rh",
+        "center-side-rh",
+        "rear-side-rh",
+        "rear-extension-rh",
+        "inner-side-member-rh",
+        "front-under-reinforcement-rh",
+        "center-under-reinforcement-rh",
+        "rear-side-member-rh",
+        "rear-member-rear-rh",
+        "front-seat-outside-bracket-rh",
+        "center-floor-reinforcement-rh",
+        "seat-belt-anchor-floor-rh",
+        "belt-anchor-no3-rh",
+        "rear-floor-upper-gusset-rh",
+        "front-side-lh",
+        "front-rear-side-lh",
+        "center-side-lh",
+        "rear-side-lh",
+        "rear-extension-lh",
+        "inner-side-member-lh",
+        "front-under-reinforcement-lh",
+        "center-under-reinforcement-lh",
+        "rear-side-member-lh",
+        "rear-member-rear-lh",
+        "front-seat-outside-bracket-lh",
+        "center-floor-reinforcement-lh",
+        "seat-belt-anchor-floor-lh",
+        "belt-anchor-no3-lh",
+        "rear-floor-upper-gusset-lh",
+        "front-cross-one",
+        "front-cross-two",
+        "front-cross-three",
+        "rear-cross-front",
+        "rear-cross-one",
+        "rear-cross-two",
+        "rear-seat-mount-reinforcement",
+        "seat-belt-reinforcement",
+        "parking-brake-mount-plate",
+        "parking-brake-base-reinforcement",
+        "instrument-brace-bracket",
+        "rear-seat-hinge-bracket-one",
+        "rear-seat-hinge-bracket-two",
+        "spare-clamp-anchor",
+        "drain-plug-30-1",
+        "hole-plug-18-1",
+        "drain-plug-30-2",
+        "hole-plug-18-2",
+        "hole-plug-16-1",
+        "hole-plug-16-2",
+        "drain-plug-24-1",
+        "drain-plug-24-2",
+        "drain-plug-24-3",
+        "drain-plug-24-4",
+        "drain-plug-24-5",
+        "drain-plug-24-6",
+        "existing-hatch",
+        "existing-hatch-seal"
+      ]
+    },
+    {
+      "id": "body_floor_spare_well",
+      "title": "Ниша и крепление запасного колеса Toyota Raum",
+      "subtitle": "Штампованный задний пол · фиксатор · запасное колесо",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция штампованных панелей пола GF-EXZ10 2000 2WD по EPC и общей колёсной базе 2520 мм. Геометрия профилей, швов, рёбер, отверстий, толщины листа, крепления и координаты оценочные; точный вариант комплектации неизвестен. Сварные панели условно разделены для изучения; это не руководство по кузовному ремонту или данные о прочности. Ниша запасного колеса и сервисный доступ бака согласованы с визуальным датумом, не заводские CAD.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/floor-pan-lower-back-panel-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/207/207d3c9f3751e530461f008fa4bd2b3d.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/floor-side-member-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/b1c/b1c0612bb98c83eb5cdfb545fb0c4ab1.png",
+        "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012598/index.html",
+        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2"
+      ],
+      "direction": [
+        1.0,
+        1.4,
+        -1.0
+      ],
+      "groups": [
+        {
+          "id": "well",
+          "title": "Штампованная ниша запасного колеса",
+          "instances": [
+            {
+              "id": "rear-pan",
+              "partId": "body.structure.floor_rear_pan",
+              "position": [
+                -0.10345,
+                0.15525,
+                -2.9854
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.19,
+                -0.25
+              ]
+            }
+          ]
+        },
+        {
+          "id": "spare",
+          "title": "Крепление и запасное колесо",
+          "instances": [
+            {
+              "id": "spare-clamp-anchor",
+              "partId": "body.structure.floor_spare_clamp_anchor",
+              "position": [
+                -0.10345,
+                0.085,
+                -3.075
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.36,
+                0
+              ]
+            },
+            {
+              "id": "spare-clamp-screw",
+              "partId": "body.structure.floor_spare_clamp_screw",
+              "position": [
+                -0.10345,
+                0.16125,
+                -3.075
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.62,
+                0
+              ]
+            },
+            {
+              "id": "spare-wheel/tyre",
+              "partId": "engine.suspension.road_wheel_spare_tyre_t115_70d14",
+              "position": [
+                -0.10345,
+                0.165,
+                -3.075
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0,
+                0.48,
+                0
+              ]
+            },
+            {
+              "id": "spare-wheel/rim",
+              "partId": "engine.suspension.road_wheel_spare_steel_wheel_14x4",
+              "position": [
+                -0.10345,
+                0.204,
+                -3.075
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0,
+                0.6,
+                0
+              ]
+            },
+            {
+              "id": "spare-wheel/valve",
+              "partId": "engine.suspension.road_wheel_valve_stem",
+              "position": [
+                -0.10345,
+                0.19473782,
+                -3.246
+              ],
+              "rotation": [
+                0.523598776,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0,
+                0.73,
+                0
+              ]
+            },
+            {
+              "id": "spare-wheel/core",
+              "partId": "engine.suspension.road_wheel_valve_core",
+              "position": [
+                -0.10345,
+                0.20513013,
+                -3.24
+              ],
+              "rotation": [
+                0.523598776,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0,
+                0.73,
+                0
+              ]
+            },
+            {
+              "id": "spare-wheel/cap",
+              "partId": "engine.suspension.road_wheel_valve_cap",
+              "position": [
+                -0.10345,
+                0.21292436,
+                -3.2355
+              ],
+              "rotation": [
+                0.523598776,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0,
+                0.73,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-pan",
+        "spare-clamp-anchor",
+        "spare-clamp-screw",
+        "spare-wheel/tyre",
+        "spare-wheel/rim",
+        "spare-wheel/valve",
+        "spare-wheel/cap"
+      ]
     }
   ]
 }
