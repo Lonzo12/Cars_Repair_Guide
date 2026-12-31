@@ -146690,6 +146690,1992 @@
         "existing-mount-screw0-lh",
         "existing-mount-screw1-lh"
       ]
+    },
+    {
+      "id": "body_front_door_speakers",
+      "title": "Динамики передних дверей Toyota Raum EXZ10",
+      "subtitle": "Диффузор · подвес · корзина · катушка · магнит · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция динамика передней двери Toyota Raum EXZ10 (каталожный узел 86160-46010). Конструкция подвижной катушки, диффузора и крепления иллюстративная: форма, размеры и посадочные места оценочные, не заводская CAD. Каталог подтверждает динамик в сборе, но не его внутреннюю геометрию, сопротивление, мощность или монтажные размеры. Уточнять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/speaker-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://auto.drom.ru/novosibirsk/toyota/raum/345248957.html"
+      ],
+      "direction": [
+        1.5,
+        0.55,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "rh-diaphragm",
+          "title": "Диффузор и подвесы правой двери",
+          "instances": [
+            {
+              "id": "surround-rh",
+              "partId": "body.structure.door_speaker_surround",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "cone-rh",
+              "partId": "body.structure.door_speaker_cone",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "dust-cap-rh",
+              "partId": "body.structure.door_speaker_dust_cap",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "spider-rh",
+              "partId": "body.structure.door_speaker_spider",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-frame",
+          "title": "Корзина и фланец правой двери",
+          "instances": [
+            {
+              "id": "basket-rh",
+              "partId": "body.structure.door_speaker_basket",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "flange-rh",
+              "partId": "body.structure.door_speaker_flange_rh",
+              "position": [
+                0.65565002,
+                0.309999995,
+                -0.814999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-motor",
+          "title": "Магнитная система и катушка правой двери",
+          "instances": [
+            {
+              "id": "bobbin-rh",
+              "partId": "body.structure.door_speaker_bobbin",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "voice-coil-rh",
+              "partId": "body.structure.door_speaker_voice_coil",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "top-plate-rh",
+              "partId": "body.structure.door_speaker_top_plate",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "magnet-rh",
+              "partId": "body.structure.door_speaker_magnet",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.25,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "back-plate-rh",
+              "partId": "body.structure.door_speaker_back_plate",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.31,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "pole-piece-rh",
+              "partId": "body.structure.door_speaker_pole_piece",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.36,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-terminal",
+          "title": "Контакты правой двери",
+          "instances": [
+            {
+              "id": "terminal-block-rh",
+              "partId": "body.structure.door_speaker_terminal_block",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "contact0-rh",
+              "partId": "body.structure.door_speaker_terminal_contact",
+              "position": [
+                0.67155,
+                0.3579,
+                -0.82
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "contact1-rh",
+              "partId": "body.structure.door_speaker_terminal_contact",
+              "position": [
+                0.67155,
+                0.3579,
+                -0.81
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-mount",
+          "title": "Адаптер, прокладка, крепёж правой двери",
+          "instances": [
+            {
+              "id": "screw0-rh",
+              "partId": "body.structure.door_speaker_screw0_rh",
+              "position": [
+                0.6709975,
+                0.361961514,
+                -0.785000026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "screw1-rh",
+              "partId": "body.structure.door_speaker_screw1_rh",
+              "position": [
+                0.664227486,
+                0.258038461,
+                -0.785000026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "screw2-rh",
+              "partId": "body.structure.door_speaker_screw2_rh",
+              "position": [
+                0.664752483,
+                0.258038461,
+                -0.845000029
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "gasket-rh",
+              "partId": "body.structure.door_speaker_gasket_rh",
+              "position": [
+                0.656974971,
+                0.310000002,
+                -0.814999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "adapter-rh",
+              "partId": "body.structure.door_speaker_adapter_rh",
+              "position": [
+                0.671609998,
+                0.310000002,
+                -0.814999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-diaphragm",
+          "title": "Диффузор и подвесы левой двери",
+          "instances": [
+            {
+              "id": "surround-lh",
+              "partId": "body.structure.door_speaker_surround",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "cone-lh",
+              "partId": "body.structure.door_speaker_cone",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "dust-cap-lh",
+              "partId": "body.structure.door_speaker_dust_cap",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "spider-lh",
+              "partId": "body.structure.door_speaker_spider",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-frame",
+          "title": "Корзина и фланец левой двери",
+          "instances": [
+            {
+              "id": "basket-lh",
+              "partId": "body.structure.door_speaker_basket",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "flange-lh",
+              "partId": "body.structure.door_speaker_flange_lh",
+              "position": [
+                -0.86255002,
+                0.309999995,
+                -0.814999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-motor",
+          "title": "Магнитная система и катушка левой двери",
+          "instances": [
+            {
+              "id": "bobbin-lh",
+              "partId": "body.structure.door_speaker_bobbin",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "voice-coil-lh",
+              "partId": "body.structure.door_speaker_voice_coil",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "top-plate-lh",
+              "partId": "body.structure.door_speaker_top_plate",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "magnet-lh",
+              "partId": "body.structure.door_speaker_magnet",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.25,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "back-plate-lh",
+              "partId": "body.structure.door_speaker_back_plate",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.31,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "pole-piece-lh",
+              "partId": "body.structure.door_speaker_pole_piece",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.36,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-terminal",
+          "title": "Контакты левой двери",
+          "instances": [
+            {
+              "id": "terminal-block-lh",
+              "partId": "body.structure.door_speaker_terminal_block",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "contact0-lh",
+              "partId": "body.structure.door_speaker_terminal_contact",
+              "position": [
+                -0.87845,
+                0.3579,
+                -0.82
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.18,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "contact1-lh",
+              "partId": "body.structure.door_speaker_terminal_contact",
+              "position": [
+                -0.87845,
+                0.3579,
+                -0.81
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.18,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-mount",
+          "title": "Адаптер, прокладка, крепёж левой двери",
+          "instances": [
+            {
+              "id": "screw0-lh",
+              "partId": "body.structure.door_speaker_screw0_lh",
+              "position": [
+                -0.877897501,
+                0.361961514,
+                -0.785000026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "screw1-lh",
+              "partId": "body.structure.door_speaker_screw1_lh",
+              "position": [
+                -0.871127486,
+                0.258038461,
+                -0.785000026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "screw2-lh",
+              "partId": "body.structure.door_speaker_screw2_lh",
+              "position": [
+                -0.871652484,
+                0.258038461,
+                -0.845000029
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "gasket-lh",
+              "partId": "body.structure.door_speaker_gasket_lh",
+              "position": [
+                -0.863874972,
+                0.310000002,
+                -0.814999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "adapter-lh",
+              "partId": "body.structure.door_speaker_adapter_lh",
+              "position": [
+                -0.878509998,
+                0.310000002,
+                -0.814999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующая внутренняя панель правой двери",
+          "instances": [
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.front_door_inner_rh",
+              "position": [
+                0.682861775,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-grille-context",
+          "title": "Существующая решётка динамика правой двери",
+          "instances": [
+            {
+              "id": "existing-grille-rh",
+              "partId": "body.structure.door_trim_grille_rh",
+              "position": [
+                0.643762499,
+                0.31000001,
+                -0.814999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.23,
+                -0.08,
+                0.03
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующая внутренняя панель левой двери",
+          "instances": [
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.front_door_inner_lh",
+              "position": [
+                -0.889761746,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-grille-context",
+          "title": "Существующая решётка динамика левой двери",
+          "instances": [
+            {
+              "id": "existing-grille-lh",
+              "partId": "body.structure.door_trim_grille_lh",
+              "position": [
+                -0.8506625,
+                0.31000001,
+                -0.814999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.23,
+                -0.08,
+                0.03
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "surround-rh",
+        "cone-rh",
+        "dust-cap-rh",
+        "spider-rh",
+        "basket-rh",
+        "flange-rh",
+        "bobbin-rh",
+        "voice-coil-rh",
+        "top-plate-rh",
+        "magnet-rh",
+        "back-plate-rh",
+        "pole-piece-rh",
+        "terminal-block-rh",
+        "contact0-rh",
+        "contact1-rh",
+        "screw0-rh",
+        "screw1-rh",
+        "screw2-rh",
+        "gasket-rh",
+        "adapter-rh",
+        "surround-lh",
+        "cone-lh",
+        "dust-cap-lh",
+        "spider-lh",
+        "basket-lh",
+        "flange-lh",
+        "bobbin-lh",
+        "voice-coil-lh",
+        "top-plate-lh",
+        "magnet-lh",
+        "back-plate-lh",
+        "pole-piece-lh",
+        "terminal-block-lh",
+        "contact0-lh",
+        "contact1-lh",
+        "screw0-lh",
+        "screw1-lh",
+        "screw2-lh",
+        "gasket-lh",
+        "adapter-lh"
+      ]
+    },
+    {
+      "id": "body_front_door_speaker_rh",
+      "title": "Динамик правой передней двери",
+      "subtitle": "Диффузор · подвес · корзина · катушка · магнит · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция динамика передней двери Toyota Raum EXZ10 (каталожный узел 86160-46010). Конструкция подвижной катушки, диффузора и крепления иллюстративная: форма, размеры и посадочные места оценочные, не заводская CAD. Каталог подтверждает динамик в сборе, но не его внутреннюю геометрию, сопротивление, мощность или монтажные размеры. Уточнять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/speaker-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://auto.drom.ru/novosibirsk/toyota/raum/345248957.html"
+      ],
+      "direction": [
+        -1.25,
+        0.45,
+        1.8
+      ],
+      "groups": [
+        {
+          "id": "rh-diaphragm",
+          "title": "Диффузор и подвесы правой двери",
+          "instances": [
+            {
+              "id": "surround-rh",
+              "partId": "body.structure.door_speaker_surround",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "cone-rh",
+              "partId": "body.structure.door_speaker_cone",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "dust-cap-rh",
+              "partId": "body.structure.door_speaker_dust_cap",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "spider-rh",
+              "partId": "body.structure.door_speaker_spider",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-frame",
+          "title": "Корзина и фланец правой двери",
+          "instances": [
+            {
+              "id": "basket-rh",
+              "partId": "body.structure.door_speaker_basket",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "flange-rh",
+              "partId": "body.structure.door_speaker_flange_rh",
+              "position": [
+                0.65565002,
+                0.309999995,
+                -0.814999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-motor",
+          "title": "Магнитная система и катушка правой двери",
+          "instances": [
+            {
+              "id": "bobbin-rh",
+              "partId": "body.structure.door_speaker_bobbin",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "voice-coil-rh",
+              "partId": "body.structure.door_speaker_voice_coil",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "top-plate-rh",
+              "partId": "body.structure.door_speaker_top_plate",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "magnet-rh",
+              "partId": "body.structure.door_speaker_magnet",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.25,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "back-plate-rh",
+              "partId": "body.structure.door_speaker_back_plate",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.31,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "pole-piece-rh",
+              "partId": "body.structure.door_speaker_pole_piece",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.36,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-terminal",
+          "title": "Контакты правой двери",
+          "instances": [
+            {
+              "id": "terminal-block-rh",
+              "partId": "body.structure.door_speaker_terminal_block",
+              "position": [
+                0.65055,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "contact0-rh",
+              "partId": "body.structure.door_speaker_terminal_contact",
+              "position": [
+                0.67155,
+                0.3579,
+                -0.82
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "contact1-rh",
+              "partId": "body.structure.door_speaker_terminal_contact",
+              "position": [
+                0.67155,
+                0.3579,
+                -0.81
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-mount",
+          "title": "Адаптер, прокладка, крепёж правой двери",
+          "instances": [
+            {
+              "id": "screw0-rh",
+              "partId": "body.structure.door_speaker_screw0_rh",
+              "position": [
+                0.6709975,
+                0.361961514,
+                -0.785000026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "screw1-rh",
+              "partId": "body.structure.door_speaker_screw1_rh",
+              "position": [
+                0.664227486,
+                0.258038461,
+                -0.785000026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "screw2-rh",
+              "partId": "body.structure.door_speaker_screw2_rh",
+              "position": [
+                0.664752483,
+                0.258038461,
+                -0.845000029
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "gasket-rh",
+              "partId": "body.structure.door_speaker_gasket_rh",
+              "position": [
+                0.656974971,
+                0.310000002,
+                -0.814999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "adapter-rh",
+              "partId": "body.structure.door_speaker_adapter_rh",
+              "position": [
+                0.671609998,
+                0.310000002,
+                -0.814999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующая внутренняя панель правой двери",
+          "instances": [
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.front_door_inner_rh",
+              "position": [
+                0.682861775,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-grille-context",
+          "title": "Существующая решётка динамика правой двери",
+          "instances": [
+            {
+              "id": "existing-grille-rh",
+              "partId": "body.structure.door_trim_grille_rh",
+              "position": [
+                0.643762499,
+                0.31000001,
+                -0.814999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.23,
+                -0.08,
+                0.03
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "surround-rh",
+        "cone-rh",
+        "dust-cap-rh",
+        "spider-rh",
+        "basket-rh",
+        "flange-rh",
+        "bobbin-rh",
+        "voice-coil-rh",
+        "top-plate-rh",
+        "magnet-rh",
+        "back-plate-rh",
+        "pole-piece-rh",
+        "terminal-block-rh",
+        "contact0-rh",
+        "contact1-rh",
+        "screw0-rh",
+        "screw1-rh",
+        "screw2-rh",
+        "gasket-rh",
+        "adapter-rh"
+      ]
+    },
+    {
+      "id": "body_front_door_speaker_lh",
+      "title": "Динамик левой передней двери",
+      "subtitle": "Диффузор · подвес · корзина · катушка · магнит · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция динамика передней двери Toyota Raum EXZ10 (каталожный узел 86160-46010). Конструкция подвижной катушки, диффузора и крепления иллюстративная: форма, размеры и посадочные места оценочные, не заводская CAD. Каталог подтверждает динамик в сборе, но не его внутреннюю геометрию, сопротивление, мощность или монтажные размеры. Уточнять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/speaker-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://auto.drom.ru/novosibirsk/toyota/raum/345248957.html"
+      ],
+      "direction": [
+        1.25,
+        0.45,
+        1.8
+      ],
+      "groups": [
+        {
+          "id": "lh-diaphragm",
+          "title": "Диффузор и подвесы левой двери",
+          "instances": [
+            {
+              "id": "surround-lh",
+              "partId": "body.structure.door_speaker_surround",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "cone-lh",
+              "partId": "body.structure.door_speaker_cone",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "dust-cap-lh",
+              "partId": "body.structure.door_speaker_dust_cap",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "spider-lh",
+              "partId": "body.structure.door_speaker_spider",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-frame",
+          "title": "Корзина и фланец левой двери",
+          "instances": [
+            {
+              "id": "basket-lh",
+              "partId": "body.structure.door_speaker_basket",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "flange-lh",
+              "partId": "body.structure.door_speaker_flange_lh",
+              "position": [
+                -0.86255002,
+                0.309999995,
+                -0.814999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-motor",
+          "title": "Магнитная система и катушка левой двери",
+          "instances": [
+            {
+              "id": "bobbin-lh",
+              "partId": "body.structure.door_speaker_bobbin",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "voice-coil-lh",
+              "partId": "body.structure.door_speaker_voice_coil",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "top-plate-lh",
+              "partId": "body.structure.door_speaker_top_plate",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "magnet-lh",
+              "partId": "body.structure.door_speaker_magnet",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.25,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "back-plate-lh",
+              "partId": "body.structure.door_speaker_back_plate",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.31,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "pole-piece-lh",
+              "partId": "body.structure.door_speaker_pole_piece",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.36,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-terminal",
+          "title": "Контакты левой двери",
+          "instances": [
+            {
+              "id": "terminal-block-lh",
+              "partId": "body.structure.door_speaker_terminal_block",
+              "position": [
+                -0.85745,
+                0.31,
+                -0.815
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "contact0-lh",
+              "partId": "body.structure.door_speaker_terminal_contact",
+              "position": [
+                -0.87845,
+                0.3579,
+                -0.82
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.18,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "contact1-lh",
+              "partId": "body.structure.door_speaker_terminal_contact",
+              "position": [
+                -0.87845,
+                0.3579,
+                -0.81
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.18,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-mount",
+          "title": "Адаптер, прокладка, крепёж левой двери",
+          "instances": [
+            {
+              "id": "screw0-lh",
+              "partId": "body.structure.door_speaker_screw0_lh",
+              "position": [
+                -0.877897501,
+                0.361961514,
+                -0.785000026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "screw1-lh",
+              "partId": "body.structure.door_speaker_screw1_lh",
+              "position": [
+                -0.871127486,
+                0.258038461,
+                -0.785000026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "screw2-lh",
+              "partId": "body.structure.door_speaker_screw2_lh",
+              "position": [
+                -0.871652484,
+                0.258038461,
+                -0.845000029
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.06,
+                0.025
+              ]
+            },
+            {
+              "id": "gasket-lh",
+              "partId": "body.structure.door_speaker_gasket_lh",
+              "position": [
+                -0.863874972,
+                0.310000002,
+                -0.814999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "adapter-lh",
+              "partId": "body.structure.door_speaker_adapter_lh",
+              "position": [
+                -0.878509998,
+                0.310000002,
+                -0.814999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующая внутренняя панель левой двери",
+          "instances": [
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.front_door_inner_lh",
+              "position": [
+                -0.889761746,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-grille-context",
+          "title": "Существующая решётка динамика левой двери",
+          "instances": [
+            {
+              "id": "existing-grille-lh",
+              "partId": "body.structure.door_trim_grille_lh",
+              "position": [
+                -0.8506625,
+                0.31000001,
+                -0.814999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.23,
+                -0.08,
+                0.03
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "surround-lh",
+        "cone-lh",
+        "dust-cap-lh",
+        "spider-lh",
+        "basket-lh",
+        "flange-lh",
+        "bobbin-lh",
+        "voice-coil-lh",
+        "top-plate-lh",
+        "magnet-lh",
+        "back-plate-lh",
+        "pole-piece-lh",
+        "terminal-block-lh",
+        "contact0-lh",
+        "contact1-lh",
+        "screw0-lh",
+        "screw1-lh",
+        "screw2-lh",
+        "gasket-lh",
+        "adapter-lh"
+      ]
     }
   ]
 }
