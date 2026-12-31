@@ -103912,6 +103912,2853 @@
         "union-seat-0",
         "union-seat-1"
       ]
+    },
+    {
+      "id": "steering_column",
+      "title": "Рулевая колонка и рулевое колесо Toyota Raum EXZ10",
+      "subtitle": "Карданные шарниры · промежуточный вал · колонка · опоры наклона · руль",
+      "group": "steering",
+      "description": "Оригинальная учебная реконструкция колонки и трёхспицевого рулевого колеса праворульной Toyota Raum EXZ10 (вариант после 07.1999 / 08.1998). Размеры, шлицы, углы карданов, опоры, профили и отделка оценочные. Точный вариант руля и комплектация SRS неизвестны; центральная накладка показана только как инертная наружная форма. Не заводская CAD и не инструкция ремонта или проверки работоспособности.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/steering-column-shaft-07-1999-9907",
+        "https://xparts.kbsr.co.jp/catalog/M/76e/76e1a3cae13447ad931234daa41b1464.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/steering-wheel-08-1998-3-spoke-9808",
+        "https://xparts.kbsr.co.jp/catalog/M/79b/79b0ecacf18931ba315fc9cbd35ee72d.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=111",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=112",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=113"
+      ],
+      "direction": [
+        1.2,
+        0.85,
+        -1.45
+      ],
+      "groups": [
+        {
+          "id": "intermediate",
+          "title": "Телескопический промежуточный вал и два кардана",
+          "instances": [
+            {
+              "id": "lower-fork-1",
+              "partId": "engine.steering.column_pinion_yoke",
+              "position": [
+                0.14,
+                0.116,
+                -0.418
+              ],
+              "rotation": [
+                -0.0,
+                -0.7033046,
+                -0.0
+              ],
+              "explode": [
+                0.04,
+                0.055,
+                0.03
+              ]
+            },
+            {
+              "id": "lower-pinch-bolt-1",
+              "partId": "engine.steering.column_yoke_bolt",
+              "position": [
+                0.162804557,
+                0.083,
+                -0.41505175
+              ],
+              "rotation": [
+                -1.570796327,
+                -0.0,
+                -0.7033046
+              ],
+              "explode": [
+                0.06,
+                0.08,
+                0.03
+              ]
+            },
+            {
+              "id": "lower-pinch-nut-1",
+              "partId": "engine.steering.column_yoke_nut",
+              "position": [
+                0.145342532,
+                0.083,
+                -0.394458603
+              ],
+              "rotation": [
+                -1.570796327,
+                -0.0,
+                -0.7033046
+              ],
+              "explode": [
+                0.06,
+                0.1,
+                -0.045
+              ]
+            },
+            {
+              "id": "lower-fork-2",
+              "partId": "engine.steering.column_intermediate_yoke",
+              "position": [
+                0.14,
+                0.116,
+                -0.418
+              ],
+              "rotation": [
+                0.0,
+                0.867491727,
+                2.119308052
+              ],
+              "explode": [
+                0.08,
+                0.055,
+                0.06
+              ]
+            },
+            {
+              "id": "lower-pinch-bolt-2",
+              "partId": "engine.steering.column_yoke_bolt",
+              "position": [
+                0.142371638,
+                0.149163527,
+                -0.440124552
+              ],
+              "rotation": [
+                0.6754537,
+                -0.584599718,
+                1.987092968
+              ],
+              "explode": [
+                0.12,
+                0.08,
+                0.03
+              ]
+            },
+            {
+              "id": "lower-pinch-nut-2",
+              "partId": "engine.steering.column_yoke_nut",
+              "position": [
+                0.162964784,
+                0.149163527,
+                -0.422662527
+              ],
+              "rotation": [
+                0.6754537,
+                -0.584599718,
+                1.987092968
+              ],
+              "explode": [
+                0.12,
+                0.1,
+                -0.045
+              ]
+            },
+            {
+              "id": "lower-cross",
+              "partId": "engine.steering.column_u_joint_cross",
+              "position": [
+                0.14,
+                0.116,
+                -0.418
+              ],
+              "rotation": [
+                2.006925654,
+                0.343965181,
+                0.626363496
+              ],
+              "explode": [
+                0.0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "lower-cup-1",
+              "partId": "engine.steering.column_u_joint_bearing_cap",
+              "position": [
+                0.152966055,
+                0.116,
+                -0.407005392
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.867491727
+              ],
+              "explode": [
+                0.068643822,
+                0.07,
+                0.05820675
+              ]
+            },
+            {
+              "id": "lower-ring-1",
+              "partId": "engine.steering.column_u_joint_cap_ring",
+              "position": [
+                0.157389768,
+                0.116,
+                -0.40325429
+              ],
+              "rotation": [
+                1.570796327,
+                0.0,
+                -0.867491727
+              ],
+              "explode": [
+                0.091525096,
+                0.09,
+                0.077609
+              ]
+            },
+            {
+              "id": "lower-cup-2",
+              "partId": "engine.steering.column_u_joint_bearing_cap",
+              "position": [
+                0.127033945,
+                0.116,
+                -0.428994608
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                0.867491727
+              ],
+              "explode": [
+                -0.068643822,
+                0.07,
+                -0.05820675
+              ]
+            },
+            {
+              "id": "lower-ring-2",
+              "partId": "engine.steering.column_u_joint_cap_ring",
+              "position": [
+                0.122610232,
+                0.116,
+                -0.43274571
+              ],
+              "rotation": [
+                -1.570796327,
+                0.0,
+                0.867491727
+              ],
+              "explode": [
+                -0.091525096,
+                0.09,
+                -0.077609
+              ]
+            },
+            {
+              "id": "lower-cup-3",
+              "partId": "engine.steering.column_u_joint_bearing_cap",
+              "position": [
+                0.134267215,
+                0.130506125,
+                -0.411239267
+              ],
+              "rotation": [
+                0.436129327,
+                0.0,
+                0.343965181
+              ],
+              "explode": [
+                -0.030350039,
+                0.07,
+                0.035792115
+              ]
+            },
+            {
+              "id": "lower-ring-3",
+              "partId": "engine.steering.column_u_joint_cap_ring",
+              "position": [
+                0.132311324,
+                0.135455274,
+                -0.408932664
+              ],
+              "rotation": [
+                0.436129327,
+                0.0,
+                0.343965181
+              ],
+              "explode": [
+                -0.040466718,
+                0.09,
+                0.04772282
+              ]
+            },
+            {
+              "id": "lower-cup-4",
+              "partId": "engine.steering.column_u_joint_bearing_cap",
+              "position": [
+                0.145732785,
+                0.101493875,
+                -0.424760733
+              ],
+              "rotation": [
+                -2.705463326,
+                0.0,
+                -0.343965181
+              ],
+              "explode": [
+                0.030350039,
+                0.07,
+                -0.035792115
+              ]
+            },
+            {
+              "id": "lower-ring-4",
+              "partId": "engine.steering.column_u_joint_cap_ring",
+              "position": [
+                0.147688676,
+                0.096544726,
+                -0.427067336
+              ],
+              "rotation": [
+                -2.705463326,
+                0.0,
+                -0.343965181
+              ],
+              "explode": [
+                0.040466718,
+                0.09,
+                -0.04772282
+              ]
+            },
+            {
+              "id": "upper-fork-1",
+              "partId": "engine.steering.column_intermediate_yoke",
+              "position": [
+                0.43,
+                0.39,
+                -0.76
+              ],
+              "rotation": [
+                1.194745637,
+                0.919501706,
+                -1.99747797
+              ],
+              "explode": [
+                0.04,
+                0.055,
+                0.03
+              ]
+            },
+            {
+              "id": "upper-pinch-bolt-1",
+              "partId": "engine.steering.column_yoke_bolt",
+              "position": [
+                0.397155657,
+                0.367864782,
+                -0.754879331
+              ],
+              "rotation": [
+                -2.466138953,
+                0.584599718,
+                1.876374247
+              ],
+              "explode": [
+                0.06,
+                0.08,
+                0.03
+              ]
+            },
+            {
+              "id": "upper-pinch-nut-1",
+              "partId": "engine.steering.column_yoke_nut",
+              "position": [
+                0.418628747,
+                0.352640684,
+                -0.748868239
+              ],
+              "rotation": [
+                -2.466138953,
+                0.584599718,
+                1.876374247
+              ],
+              "explode": [
+                0.06,
+                0.1,
+                -0.045
+              ]
+            },
+            {
+              "id": "upper-fork-2",
+              "partId": "engine.steering.column_sliding_yoke",
+              "position": [
+                0.43,
+                0.39,
+                -0.76
+              ],
+              "rotation": [
+                2.4186133,
+                -0.253593423,
+                0.0
+              ],
+              "explode": [
+                0.08,
+                0.055,
+                0.06
+              ]
+            },
+            {
+              "id": "upper-pinch-bolt-2",
+              "partId": "engine.steering.column_yoke_bolt",
+              "position": [
+                0.452012385,
+                0.419513601,
+                -0.776428702
+              ],
+              "rotation": [
+                0.847816973,
+                -0.0,
+                -0.253593423
+              ],
+              "explode": [
+                0.12,
+                0.08,
+                0.03
+              ]
+            },
+            {
+              "id": "upper-pinch-nut-2",
+              "partId": "engine.steering.column_yoke_nut",
+              "position": [
+                0.445238515,
+                0.402221152,
+                -0.796026811
+              ],
+              "rotation": [
+                0.847816973,
+                -0.0,
+                -0.253593423
+              ],
+              "explode": [
+                0.12,
+                0.1,
+                -0.045
+              ]
+            },
+            {
+              "id": "upper-cross",
+              "partId": "engine.steering.column_u_joint_cross",
+              "position": [
+                0.43,
+                0.39,
+                -0.76
+              ],
+              "rotation": [
+                -0.722979353,
+                -1.317202904,
+                -3.141592654
+              ],
+              "explode": [
+                0.0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "upper-cup-1",
+              "partId": "engine.steering.column_u_joint_bearing_cap",
+              "position": [
+                0.425734971,
+                0.379112162,
+                -0.77233955
+              ],
+              "rotation": [
+                -2.29377568,
+                0.0,
+                0.253593423
+              ],
+              "explode": [
+                -0.022579566,
+                0.07,
+                -0.065327031
+              ]
+            },
+            {
+              "id": "upper-ring-1",
+              "partId": "engine.steering.column_u_joint_cap_ring",
+              "position": [
+                0.424279843,
+                0.375397487,
+                -0.776549514
+              ],
+              "rotation": [
+                -2.29377568,
+                0.0,
+                0.253593423
+              ],
+              "explode": [
+                -0.030106088,
+                0.09,
+                -0.087102708
+              ]
+            },
+            {
+              "id": "upper-cup-2",
+              "partId": "engine.steering.column_u_joint_bearing_cap",
+              "position": [
+                0.434265029,
+                0.400887838,
+                -0.74766045
+              ],
+              "rotation": [
+                0.847816973,
+                0.0,
+                -0.253593423
+              ],
+              "explode": [
+                0.022579566,
+                0.07,
+                0.065327031
+              ]
+            },
+            {
+              "id": "upper-ring-2",
+              "partId": "engine.steering.column_u_joint_cap_ring",
+              "position": [
+                0.435720157,
+                0.404602513,
+                -0.743450486
+              ],
+              "rotation": [
+                0.847816973,
+                0.0,
+                -0.253593423
+              ],
+              "explode": [
+                0.030106088,
+                0.09,
+                0.087102708
+              ]
+            },
+            {
+              "id": "upper-cup-3",
+              "partId": "engine.steering.column_u_joint_bearing_cap",
+              "position": [
+                0.446456291,
+                0.387178164,
+                -0.76319808
+              ],
+              "rotation": [
+                -2.29377568,
+                0.0,
+                -1.317202904
+              ],
+              "explode": [
+                0.087121543,
+                0.07,
+                -0.016931013
+              ]
+            },
+            {
+              "id": "upper-ring-3",
+              "partId": "engine.steering.column_u_joint_cap_ring",
+              "position": [
+                0.452070791,
+                0.386215421,
+                -0.76428919
+              ],
+              "rotation": [
+                -2.29377568,
+                0.0,
+                -1.317202904
+              ],
+              "explode": [
+                0.116162057,
+                0.09,
+                -0.022574684
+              ]
+            },
+            {
+              "id": "upper-cup-4",
+              "partId": "engine.steering.column_u_joint_bearing_cap",
+              "position": [
+                0.413543709,
+                0.392821836,
+                -0.75680192
+              ],
+              "rotation": [
+                0.847816973,
+                0.0,
+                1.317202904
+              ],
+              "explode": [
+                -0.087121543,
+                0.07,
+                0.016931013
+              ]
+            },
+            {
+              "id": "upper-ring-4",
+              "partId": "engine.steering.column_u_joint_cap_ring",
+              "position": [
+                0.407929209,
+                0.393784579,
+                -0.75571081
+              ],
+              "rotation": [
+                0.847816973,
+                0.0,
+                1.317202904
+              ],
+              "explode": [
+                -0.116162057,
+                0.09,
+                0.022574684
+              ]
+            },
+            {
+              "id": "intermediate-inner",
+              "partId": "engine.steering.column_intermediate_shaft",
+              "position": [
+                0.152141044,
+                0.127471193,
+                -0.432318058
+              ],
+              "rotation": [
+                -0.895342626,
+                0.0,
+                -0.584599718
+              ],
+              "explode": [
+                0.0,
+                0.08,
+                0.065
+              ]
+            },
+            {
+              "id": "intermediate-outer",
+              "partId": "engine.steering.column_intermediate_sleeve",
+              "position": [
+                0.269407105,
+                0.238267403,
+                -0.570611138
+              ],
+              "rotation": [
+                -0.895342626,
+                0.0,
+                -0.584599718
+              ],
+              "explode": [
+                0.0,
+                0.115,
+                -0.07
+              ]
+            },
+            {
+              "id": "intermediate-dust-seal",
+              "partId": "engine.steering.column_sleeve_dust_seal",
+              "position": [
+                0.267475576,
+                0.23644244,
+                -0.568333265
+              ],
+              "rotation": [
+                -0.895342626,
+                0.0,
+                -0.584599718
+              ],
+              "explode": [
+                0.08,
+                0.08,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "floor",
+          "title": "Две накладки прохода вала через щит кузова",
+          "instances": [
+            {
+              "id": "floor-cover-one",
+              "partId": "engine.steering.column_floor_cover_one",
+              "position": [
+                0.3807,
+                0.34342,
+                -0.70186
+              ],
+              "rotation": [
+                -0.895342626,
+                0.0,
+                -0.584599718
+              ],
+              "explode": [
+                0.0,
+                -0.085,
+                0.0
+              ]
+            },
+            {
+              "id": "floor-cover-two",
+              "partId": "engine.steering.column_floor_cover_two",
+              "position": [
+                0.390633581,
+                0.352805521,
+                -0.713574775
+              ],
+              "rotation": [
+                -0.895342626,
+                0.0,
+                -0.584599718
+              ],
+              "explode": [
+                0.0,
+                0.085,
+                0.0
+              ]
+            },
+            {
+              "id": "floor-bolt-1",
+              "partId": "engine.brakes.lines_tube_support_bolt",
+              "position": [
+                0.405141588,
+                0.337055665,
+                -0.693916195
+              ],
+              "rotation": [
+                -0.895342626,
+                0.0,
+                -0.584599718
+              ],
+              "explode": [
+                0.052,
+                0.09,
+                0.0
+              ]
+            },
+            {
+              "id": "floor-bolt-2",
+              "partId": "engine.brakes.lines_tube_support_bolt",
+              "position": [
+                0.361777069,
+                0.354998514,
+                -0.716312013
+              ],
+              "rotation": [
+                -0.895342626,
+                0.0,
+                -0.584599718
+              ],
+              "explode": [
+                -0.052,
+                0.09,
+                0.0
+              ]
+            },
+            {
+              "id": "floor-bolt-3",
+              "partId": "engine.brakes.lines_tube_support_bolt",
+              "position": [
+                0.383459328,
+                0.366318097,
+                -0.688857566
+              ],
+              "rotation": [
+                -0.895342626,
+                0.0,
+                -0.584599718
+              ],
+              "explode": [
+                0.0,
+                0.09,
+                0.052
+              ]
+            },
+            {
+              "id": "floor-bolt-4",
+              "partId": "engine.brakes.lines_tube_support_bolt",
+              "position": [
+                0.383459328,
+                0.325736082,
+                -0.721370642
+              ],
+              "rotation": [
+                -0.895342626,
+                0.0,
+                -0.584599718
+              ],
+              "explode": [
+                0.0,
+                0.09,
+                -0.052
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shaft",
+          "title": "Главный вал, полая труба, втулки и кольца",
+          "instances": [
+            {
+              "id": "main-shaft",
+              "partId": "engine.steering.column_main_shaft",
+              "position": [
+                0.43,
+                0.427491893,
+                -0.793081082
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                0.114681084,
+                -0.021171892
+              ]
+            },
+            {
+              "id": "column-tube",
+              "partId": "engine.steering.column_column_tube",
+              "position": [
+                0.43,
+                0.427491893,
+                -0.793081082
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                -0.067485407,
+                0.059545947
+              ]
+            },
+            {
+              "id": "lower-bush",
+              "partId": "engine.steering.column_lower_bush",
+              "position": [
+                0.43,
+                0.434240433,
+                -0.799035677
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.07,
+                -0.041241082,
+                0.03638919
+              ]
+            },
+            {
+              "id": "upper-bush",
+              "partId": "engine.steering.column_upper_bush",
+              "position": [
+                0.43,
+                0.689185304,
+                -1.023987033
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.075,
+                0.059987028,
+                -0.052929731
+              ]
+            },
+            {
+              "id": "tube-spring",
+              "partId": "engine.steering.column_tube_spring",
+              "position": [
+                0.43,
+                0.450361947,
+                -0.813260542
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.075,
+                -0.074983786,
+                0.066162164
+              ]
+            },
+            {
+              "id": "shaft-ring-lower",
+              "partId": "engine.steering.column_shaft_ring_lower",
+              "position": [
+                0.43,
+                0.425242379,
+                -0.791096217
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.085,
+                -0.05248865,
+                0.046313515
+              ]
+            },
+            {
+              "id": "shaft-ring-upper",
+              "partId": "engine.steering.column_shaft_ring_upper",
+              "position": [
+                0.43,
+                0.703057305,
+                -1.036227033
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.085,
+                0.078732975,
+                -0.069470272
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tilt",
+          "title": "Опоры рулевой колонки и механизм наклона",
+          "instances": [
+            {
+              "id": "tilt-support",
+              "partId": "engine.steering.column_tilt_support",
+              "position": [
+                0.43,
+                0.572960437,
+                -0.921435679
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                0.116886489,
+                0.056899461
+              ]
+            },
+            {
+              "id": "upper-bracket",
+              "partId": "engine.steering.column_column_upper_bracket",
+              "position": [
+                0.43,
+                0.622824654,
+                -0.965433518
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                0.155922166,
+                0.055796758
+              ]
+            },
+            {
+              "id": "dash-support",
+              "partId": "engine.steering.column_dash_upper_support",
+              "position": [
+                0.43,
+                0.598366708,
+                -1.01053406
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                0.031316757,
+                -0.160994598
+              ]
+            },
+            {
+              "id": "energy-plate",
+              "partId": "engine.steering.column_energy_plate",
+              "position": [
+                0.43,
+                0.576577302,
+                -0.979305519
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                0.046975136,
+                -0.128134057
+              ]
+            },
+            {
+              "id": "energy-guide",
+              "partId": "engine.steering.column_energy_guide",
+              "position": [
+                0.43,
+                0.580326491,
+                -0.982613627
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.065,
+                -0.010806487,
+                -0.110490813
+              ]
+            },
+            {
+              "id": "tilt-reinforce",
+              "partId": "engine.steering.column_tilt_reinforcement",
+              "position": [
+                0.43,
+                0.550465301,
+                -0.946930167
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                -0.000441081,
+                -0.106300543
+              ]
+            },
+            {
+              "id": "capsule-1",
+              "partId": "engine.steering.column_breakaway_capsule",
+              "position": [
+                0.37,
+                0.578738599,
+                -1.002550492
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.078,
+                -0.00419027,
+                -0.102992435
+              ]
+            },
+            {
+              "id": "support-bolt-1",
+              "partId": "engine.steering.column_support_bolt",
+              "position": [
+                0.37,
+                0.575430491,
+                -1.006299681
+              ],
+              "rotation": [
+                -2.29377568,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.096,
+                -0.011909189,
+                -0.14952649
+              ]
+            },
+            {
+              "id": "support-nut-1",
+              "partId": "engine.charging.mount_nut",
+              "position": [
+                0.37,
+                0.588662924,
+                -0.991302924
+              ],
+              "rotation": [
+                -2.29377568,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.096,
+                -0.017643244,
+                -0.171139463
+              ]
+            },
+            {
+              "id": "capsule-2",
+              "partId": "engine.steering.column_breakaway_capsule",
+              "position": [
+                0.49,
+                0.578738599,
+                -1.002550492
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.078,
+                -0.00419027,
+                -0.102992435
+              ]
+            },
+            {
+              "id": "support-bolt-2",
+              "partId": "engine.steering.column_support_bolt",
+              "position": [
+                0.49,
+                0.575430491,
+                -1.006299681
+              ],
+              "rotation": [
+                -2.29377568,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.096,
+                -0.011909189,
+                -0.14952649
+              ]
+            },
+            {
+              "id": "support-nut-2",
+              "partId": "engine.charging.mount_nut",
+              "position": [
+                0.49,
+                0.588662924,
+                -0.991302924
+              ],
+              "rotation": [
+                -2.29377568,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.096,
+                -0.017643244,
+                -0.171139463
+              ]
+            },
+            {
+              "id": "upper-bolt-1",
+              "partId": "engine.steering.column_support_bolt",
+              "position": [
+                0.398,
+                0.594330816,
+                -0.985635032
+              ],
+              "rotation": [
+                -2.29377568,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.064,
+                -0.008821622,
+                -0.085569732
+              ]
+            },
+            {
+              "id": "upper-nut-1",
+              "partId": "engine.charging.mount_nut",
+              "position": [
+                0.398,
+                0.601939464,
+                -0.977011897
+              ],
+              "rotation": [
+                -2.29377568,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.064,
+                -0.007057297,
+                -0.113798922
+              ]
+            },
+            {
+              "id": "upper-bolt-2",
+              "partId": "engine.steering.column_support_bolt",
+              "position": [
+                0.462,
+                0.594330816,
+                -0.985635032
+              ],
+              "rotation": [
+                -2.29377568,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.064,
+                -0.008821622,
+                -0.085569732
+              ]
+            },
+            {
+              "id": "upper-nut-2",
+              "partId": "engine.charging.mount_nut",
+              "position": [
+                0.462,
+                0.601939464,
+                -0.977011897
+              ],
+              "rotation": [
+                -2.29377568,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.064,
+                -0.007057297,
+                -0.113798922
+              ]
+            },
+            {
+              "id": "collar-1",
+              "partId": "engine.steering.column_tilt_collar",
+              "position": [
+                0.3975,
+                0.592809086,
+                -0.898940544
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                -0.065,
+                0.026244325,
+                -0.023156757
+              ]
+            },
+            {
+              "id": "washer-1",
+              "partId": "engine.steering.column_tilt_washer",
+              "position": [
+                0.3865,
+                0.592809086,
+                -0.898940544
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                -0.08125,
+                0.026244325,
+                -0.023156757
+              ]
+            },
+            {
+              "id": "collar-2",
+              "partId": "engine.steering.column_tilt_collar",
+              "position": [
+                0.4625,
+                0.592809086,
+                -0.898940544
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                0.065,
+                0.026244325,
+                -0.023156757
+              ]
+            },
+            {
+              "id": "washer-2",
+              "partId": "engine.steering.column_tilt_washer",
+              "position": [
+                0.4865,
+                0.592809086,
+                -0.898940544
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                0.08125,
+                0.026244325,
+                -0.023156757
+              ]
+            },
+            {
+              "id": "pivot-bolt",
+              "partId": "engine.steering.column_tilt_pivot_bolt",
+              "position": [
+                0.4891,
+                0.592809086,
+                -0.898940544
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                0.13,
+                0.018745946,
+                -0.016540541
+              ]
+            },
+            {
+              "id": "pivot-nut",
+              "partId": "engine.steering.column_tilt_pivot_nut",
+              "position": [
+                0.3815,
+                0.592809086,
+                -0.898940544
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                -0.13,
+                0.018745946,
+                -0.016540541
+              ]
+            },
+            {
+              "id": "tilt-sublever",
+              "partId": "engine.steering.column_tilt_sublever",
+              "position": [
+                0.483,
+                0.58081168,
+                -0.888354598
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.09,
+                -0.010144865,
+                0.048960001
+              ]
+            },
+            {
+              "id": "tilt-lever",
+              "partId": "engine.steering.column_tilt_lever",
+              "position": [
+                0.503,
+                0.592809086,
+                -0.898940544
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.14,
+                -0.026244325,
+                0.023156757
+              ]
+            },
+            {
+              "id": "tilt-lever-bolt",
+              "partId": "engine.steering.column_tilt_lever_bolt",
+              "position": [
+                0.513,
+                0.592809086,
+                -0.898940544
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                0.16,
+                -0.001764324,
+                0.02822919
+              ]
+            },
+            {
+              "id": "upper-clamp",
+              "partId": "engine.steering.column_column_upper_clamp",
+              "position": [
+                0.43,
+                0.644195033,
+                -0.984289735
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                0.025362163,
+                -0.122400003
+              ]
+            },
+            {
+              "id": "upper-clamp-bolt",
+              "partId": "engine.steering.column_yoke_bolt",
+              "position": [
+                0.445,
+                0.620376654,
+                -1.011283898
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -1.570796327
+              ],
+              "explode": [
+                0.1,
+                0.018745946,
+                -0.129898381
+              ]
+            },
+            {
+              "id": "lock-mount",
+              "partId": "engine.steering.column_lock_mount",
+              "position": [
+                0.43,
+                0.677187899,
+                -1.013401087
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.09,
+                0.104756759,
+                -0.03241946
+              ]
+            },
+            {
+              "id": "lock-bolt-1",
+              "partId": "engine.steering.column_lock_bolt",
+              "position": [
+                0.464,
+                0.656545304,
+                -1.023193087
+              ],
+              "rotation": [
+                -2.29377568,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.115,
+                0.038594595,
+                -0.107403246
+              ]
+            },
+            {
+              "id": "lock-bolt-2",
+              "partId": "engine.steering.column_lock_bolt",
+              "position": [
+                0.464,
+                0.670042385,
+                -1.035102277
+              ],
+              "rotation": [
+                -2.29377568,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.115,
+                0.038594595,
+                -0.107403246
+              ]
+            }
+          ]
+        },
+        {
+          "id": "covers",
+          "title": "Раздельные половины кожуха рулевой колонки",
+          "instances": [
+            {
+              "id": "upper-cover",
+              "partId": "engine.steering.column_upper_cover",
+              "position": [
+                0.43,
+                0.652443249,
+                -0.991567573
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                -0.008601081,
+                -0.145777301
+              ]
+            },
+            {
+              "id": "lower-cover",
+              "partId": "engine.steering.column_lower_cover",
+              "position": [
+                0.43,
+                0.652443249,
+                -0.991567573
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                0.01609946,
+                0.139161084
+              ]
+            },
+            {
+              "id": "cover-screw-1",
+              "partId": "engine.steering.column_cover_screw",
+              "position": [
+                0.394,
+                0.693574061,
+                -0.97518141
+              ],
+              "rotation": [
+                0.847816974,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.072,
+                0.078732975,
+                0.043887569
+              ]
+            },
+            {
+              "id": "cover-screw-2",
+              "partId": "engine.steering.column_cover_screw",
+              "position": [
+                0.466,
+                0.693574061,
+                -0.97518141
+              ],
+              "rotation": [
+                0.847816974,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.072,
+                0.078732975,
+                0.043887569
+              ]
+            },
+            {
+              "id": "cover-screw-3",
+              "partId": "engine.steering.column_cover_screw",
+              "position": [
+                0.394,
+                0.737902711,
+                -1.015628547
+              ],
+              "rotation": [
+                0.847816974,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.072,
+                0.078732975,
+                0.043887569
+              ]
+            },
+            {
+              "id": "cover-screw-4",
+              "partId": "engine.steering.column_cover_screw",
+              "position": [
+                0.466,
+                0.737902711,
+                -1.015628547
+              ],
+              "rotation": [
+                0.847816974,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.072,
+                0.078732975,
+                0.043887569
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wheel",
+          "title": "Рулевое колесо, центральная накладка и крепление",
+          "instances": [
+            {
+              "id": "wheel-frame",
+              "partId": "engine.steering.column_wheel_frame",
+              "position": [
+                0.43,
+                0.739424441,
+                -1.068315683
+              ],
+              "rotation": [
+                2.4186133,
+                -0.0,
+                -3.141592654
+              ],
+              "explode": [
+                0.0,
+                0.067485407,
+                -0.059545947
+              ]
+            },
+            {
+              "id": "wheel-contact",
+              "partId": "engine.steering.column_wheel_contact_ring",
+              "position": [
+                0.43,
+                0.725177521,
+                -1.055744872
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                -0.041241082,
+                0.03638919
+              ]
+            },
+            {
+              "id": "wheel-nut",
+              "partId": "engine.steering.column_wheel_nut",
+              "position": [
+                0.43,
+                0.755171036,
+                -1.082209737
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0,
+                0.10122811,
+                -0.089318921
+              ]
+            },
+            {
+              "id": "wheel-pad",
+              "partId": "engine.steering.column_wheel_pad",
+              "position": [
+                0.43,
+                0.749922171,
+                -1.077578386
+              ],
+              "rotation": [
+                2.4186133,
+                -0.0,
+                -3.141592654
+              ],
+              "explode": [
+                0.0,
+                0.142469193,
+                -0.125708111
+              ]
+            },
+            {
+              "id": "pad-screw-1",
+              "partId": "engine.steering.column_wheel_pad_screw",
+              "position": [
+                0.383,
+                0.751421846,
+                -1.078901629
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.0658,
+                0.1131373,
+                -0.053150272
+              ]
+            },
+            {
+              "id": "pad-screw-2",
+              "partId": "engine.steering.column_wheel_pad_screw",
+              "position": [
+                0.477,
+                0.751421846,
+                -1.078901629
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0.0658,
+                0.1131373,
+                -0.053150272
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "lower-fork-1",
+        "lower-pinch-bolt-1",
+        "lower-pinch-nut-1",
+        "lower-fork-2",
+        "lower-pinch-bolt-2",
+        "lower-pinch-nut-2",
+        "lower-cup-1",
+        "lower-ring-1",
+        "lower-cup-2",
+        "lower-ring-2",
+        "lower-cup-3",
+        "lower-ring-3",
+        "lower-cup-4",
+        "lower-ring-4",
+        "upper-fork-1",
+        "upper-pinch-bolt-1",
+        "upper-pinch-nut-1",
+        "upper-fork-2",
+        "upper-pinch-bolt-2",
+        "upper-pinch-nut-2",
+        "upper-cup-1",
+        "upper-ring-1",
+        "upper-cup-2",
+        "upper-ring-2",
+        "upper-cup-3",
+        "upper-ring-3",
+        "upper-cup-4",
+        "upper-ring-4",
+        "intermediate-inner",
+        "intermediate-outer",
+        "intermediate-dust-seal",
+        "floor-cover-one",
+        "floor-cover-two",
+        "floor-bolt-1",
+        "floor-bolt-2",
+        "floor-bolt-3",
+        "floor-bolt-4",
+        "column-tube",
+        "tilt-support",
+        "upper-bracket",
+        "dash-support",
+        "energy-plate",
+        "energy-guide",
+        "tilt-reinforce",
+        "capsule-1",
+        "support-bolt-1",
+        "support-nut-1",
+        "capsule-2",
+        "support-bolt-2",
+        "support-nut-2",
+        "upper-bolt-1",
+        "upper-nut-1",
+        "upper-bolt-2",
+        "upper-nut-2",
+        "collar-1",
+        "washer-1",
+        "collar-2",
+        "washer-2",
+        "pivot-bolt",
+        "pivot-nut",
+        "tilt-sublever",
+        "tilt-lever",
+        "tilt-lever-bolt",
+        "upper-clamp",
+        "upper-clamp-bolt",
+        "upper-cover",
+        "lower-cover",
+        "cover-screw-1",
+        "cover-screw-2",
+        "cover-screw-3",
+        "cover-screw-4",
+        "wheel-frame",
+        "wheel-pad"
+      ]
+    },
+    {
+      "id": "steering_column_upper",
+      "title": "Рулевая колонка Toyota Raum — верхний узел",
+      "subtitle": "Главный вал · втулки · опоры наклона · кожухи",
+      "group": "steering",
+      "description": "Оригинальная учебная реконструкция колонки и трёхспицевого рулевого колеса праворульной Toyota Raum EXZ10 (вариант после 07.1999 / 08.1998). Размеры, шлицы, углы карданов, опоры, профили и отделка оценочные. Точный вариант руля и комплектация SRS неизвестны; центральная накладка показана только как инертная наружная форма. Не заводская CAD и не инструкция ремонта или проверки работоспособности.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/steering-column-shaft-07-1999-9907",
+        "https://xparts.kbsr.co.jp/catalog/M/76e/76e1a3cae13447ad931234daa41b1464.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/steering-wheel-08-1998-3-spoke-9808",
+        "https://xparts.kbsr.co.jp/catalog/M/79b/79b0ecacf18931ba315fc9cbd35ee72d.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=111",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=112",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=113"
+      ],
+      "direction": [
+        1.2,
+        0.7,
+        1.6
+      ],
+      "groups": [
+        {
+          "id": "shaft",
+          "title": "Главный вал, полая труба, втулки и кольца",
+          "instances": [
+            {
+              "id": "main-shaft",
+              "partId": "engine.steering.column_main_shaft",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.1,
+                0.06
+              ]
+            },
+            {
+              "id": "column-tube",
+              "partId": "engine.steering.column_column_tube",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.09,
+                0.0
+              ]
+            },
+            {
+              "id": "lower-bush",
+              "partId": "engine.steering.column_lower_bush",
+              "position": [
+                0.0,
+                0.009,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.055,
+                0.0
+              ]
+            },
+            {
+              "id": "upper-bush",
+              "partId": "engine.steering.column_upper_bush",
+              "position": [
+                0.0,
+                0.349,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.08,
+                0.0
+              ]
+            },
+            {
+              "id": "tube-spring",
+              "partId": "engine.steering.column_tube_spring",
+              "position": [
+                0.0,
+                0.0305,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.1,
+                0.0
+              ]
+            },
+            {
+              "id": "shaft-ring-lower",
+              "partId": "engine.steering.column_shaft_ring_lower",
+              "position": [
+                0.0,
+                -0.003,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                -0.07,
+                0.0
+              ]
+            },
+            {
+              "id": "shaft-ring-upper",
+              "partId": "engine.steering.column_shaft_ring_upper",
+              "position": [
+                0.0,
+                0.3675,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.105,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tilt",
+          "title": "Опоры рулевой колонки и механизм наклона",
+          "instances": [
+            {
+              "id": "tilt-support",
+              "partId": "engine.steering.column_tilt_support",
+              "position": [
+                0.0,
+                0.194,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.05,
+                0.12
+              ]
+            },
+            {
+              "id": "upper-bracket",
+              "partId": "engine.steering.column_column_upper_bracket",
+              "position": [
+                0.0,
+                0.2605,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.08,
+                0.145
+              ]
+            },
+            {
+              "id": "dash-support",
+              "partId": "engine.steering.column_dash_upper_support",
+              "position": [
+                0.0,
+                0.272,
+                -0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.13,
+                -0.1
+              ]
+            },
+            {
+              "id": "energy-plate",
+              "partId": "engine.steering.column_energy_plate",
+              "position": [
+                0.0,
+                0.235,
+                -0.041
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.12,
+                -0.065
+              ]
+            },
+            {
+              "id": "energy-guide",
+              "partId": "engine.steering.column_energy_guide",
+              "position": [
+                0.0,
+                0.24,
+                -0.041
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.065,
+                -0.09
+              ]
+            },
+            {
+              "id": "tilt-reinforce",
+              "partId": "engine.steering.column_tilt_reinforcement",
+              "position": [
+                0.0,
+                0.194,
+                -0.034
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.07,
+                -0.08
+              ]
+            },
+            {
+              "id": "capsule-1",
+              "partId": "engine.steering.column_breakaway_capsule",
+              "position": [
+                -0.06,
+                0.252,
+                -0.057
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.078,
+                0.065,
+                -0.08
+              ]
+            },
+            {
+              "id": "support-bolt-1",
+              "partId": "engine.steering.column_support_bolt",
+              "position": [
+                -0.06,
+                0.252,
+                -0.062
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.096,
+                0.09,
+                -0.12
+              ]
+            },
+            {
+              "id": "support-nut-1",
+              "partId": "engine.charging.mount_nut",
+              "position": [
+                -0.06,
+                0.252,
+                -0.042
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.096,
+                0.1,
+                -0.14
+              ]
+            },
+            {
+              "id": "capsule-2",
+              "partId": "engine.steering.column_breakaway_capsule",
+              "position": [
+                0.06,
+                0.252,
+                -0.057
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.078,
+                0.065,
+                -0.08
+              ]
+            },
+            {
+              "id": "support-bolt-2",
+              "partId": "engine.steering.column_support_bolt",
+              "position": [
+                0.06,
+                0.252,
+                -0.062
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.096,
+                0.09,
+                -0.12
+              ]
+            },
+            {
+              "id": "support-nut-2",
+              "partId": "engine.charging.mount_nut",
+              "position": [
+                0.06,
+                0.252,
+                -0.042
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.096,
+                0.1,
+                -0.14
+              ]
+            },
+            {
+              "id": "upper-bolt-1",
+              "partId": "engine.steering.column_support_bolt",
+              "position": [
+                -0.032,
+                0.2525,
+                -0.034
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                0.05,
+                -0.07
+              ]
+            },
+            {
+              "id": "upper-nut-1",
+              "partId": "engine.charging.mount_nut",
+              "position": [
+                -0.032,
+                0.2525,
+                -0.0225
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                0.07,
+                -0.09
+              ]
+            },
+            {
+              "id": "upper-bolt-2",
+              "partId": "engine.steering.column_support_bolt",
+              "position": [
+                0.032,
+                0.2525,
+                -0.034
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.064,
+                0.05,
+                -0.07
+              ]
+            },
+            {
+              "id": "upper-nut-2",
+              "partId": "engine.charging.mount_nut",
+              "position": [
+                0.032,
+                0.2525,
+                -0.0225
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.064,
+                0.07,
+                -0.09
+              ]
+            },
+            {
+              "id": "collar-1",
+              "partId": "engine.steering.column_tilt_collar",
+              "position": [
+                -0.0325,
+                0.194,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                -0.065,
+                0.035,
+                0.0
+              ]
+            },
+            {
+              "id": "washer-1",
+              "partId": "engine.steering.column_tilt_washer",
+              "position": [
+                -0.0435,
+                0.194,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                -0.08125,
+                0.035,
+                0.0
+              ]
+            },
+            {
+              "id": "collar-2",
+              "partId": "engine.steering.column_tilt_collar",
+              "position": [
+                0.0325,
+                0.194,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                0.065,
+                0.035,
+                0.0
+              ]
+            },
+            {
+              "id": "washer-2",
+              "partId": "engine.steering.column_tilt_washer",
+              "position": [
+                0.0565,
+                0.194,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                0.08125,
+                0.035,
+                0.0
+              ]
+            },
+            {
+              "id": "pivot-bolt",
+              "partId": "engine.steering.column_tilt_pivot_bolt",
+              "position": [
+                0.0591,
+                0.194,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                0.13,
+                0.025,
+                0.0
+              ]
+            },
+            {
+              "id": "pivot-nut",
+              "partId": "engine.steering.column_tilt_pivot_nut",
+              "position": [
+                -0.0485,
+                0.194,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                -0.13,
+                0.025,
+                0.0
+              ]
+            },
+            {
+              "id": "tilt-sublever",
+              "partId": "engine.steering.column_tilt_sublever",
+              "position": [
+                0.053,
+                0.178,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                -0.04,
+                0.03
+              ]
+            },
+            {
+              "id": "tilt-lever",
+              "partId": "engine.steering.column_tilt_lever",
+              "position": [
+                0.073,
+                0.194,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                -0.035,
+                0.0
+              ]
+            },
+            {
+              "id": "tilt-lever-bolt",
+              "partId": "engine.steering.column_tilt_lever_bolt",
+              "position": [
+                0.083,
+                0.194,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                0.16,
+                -0.02,
+                0.02
+              ]
+            },
+            {
+              "id": "upper-clamp",
+              "partId": "engine.steering.column_column_upper_clamp",
+              "position": [
+                0.0,
+                0.289,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.1,
+                -0.075
+              ]
+            },
+            {
+              "id": "upper-clamp-bolt",
+              "partId": "engine.steering.column_yoke_bolt",
+              "position": [
+                0.015,
+                0.289,
+                -0.036
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.570796327
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                -0.085
+              ]
+            },
+            {
+              "id": "lock-mount",
+              "partId": "engine.steering.column_lock_mount",
+              "position": [
+                0.0,
+                0.333,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.1,
+                0.045
+              ]
+            },
+            {
+              "id": "lock-bolt-1",
+              "partId": "engine.steering.column_lock_bolt",
+              "position": [
+                0.034,
+                0.324,
+                -0.021
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.115,
+                0.1,
+                -0.055
+              ]
+            },
+            {
+              "id": "lock-bolt-2",
+              "partId": "engine.steering.column_lock_bolt",
+              "position": [
+                0.034,
+                0.342,
+                -0.021
+              ],
+              "rotation": [
+                -1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.115,
+                0.1,
+                -0.055
+              ]
+            }
+          ]
+        },
+        {
+          "id": "covers",
+          "title": "Раздельные половины кожуха рулевой колонки",
+          "instances": [
+            {
+              "id": "upper-cover",
+              "partId": "engine.steering.column_upper_cover",
+              "position": [
+                0.0,
+                0.3,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.09,
+                -0.115
+              ]
+            },
+            {
+              "id": "lower-cover",
+              "partId": "engine.steering.column_lower_cover",
+              "position": [
+                0.0,
+                0.3,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.08,
+                0.115
+              ]
+            },
+            {
+              "id": "cover-screw-1",
+              "partId": "engine.steering.column_cover_screw",
+              "position": [
+                -0.036,
+                0.32,
+                0.0395
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.072,
+                0.03,
+                0.085
+              ]
+            },
+            {
+              "id": "cover-screw-2",
+              "partId": "engine.steering.column_cover_screw",
+              "position": [
+                0.036,
+                0.32,
+                0.0395
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.072,
+                0.03,
+                0.085
+              ]
+            },
+            {
+              "id": "cover-screw-3",
+              "partId": "engine.steering.column_cover_screw",
+              "position": [
+                -0.036,
+                0.38,
+                0.0385
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                -0.072,
+                0.03,
+                0.085
+              ]
+            },
+            {
+              "id": "cover-screw-4",
+              "partId": "engine.steering.column_cover_screw",
+              "position": [
+                0.036,
+                0.38,
+                0.0385
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0.072,
+                0.03,
+                0.085
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "column-tube",
+        "tilt-support",
+        "upper-bracket",
+        "dash-support",
+        "energy-plate",
+        "energy-guide",
+        "tilt-reinforce",
+        "capsule-1",
+        "support-bolt-1",
+        "support-nut-1",
+        "capsule-2",
+        "support-bolt-2",
+        "support-nut-2",
+        "upper-bolt-1",
+        "upper-nut-1",
+        "upper-bolt-2",
+        "upper-nut-2",
+        "collar-1",
+        "washer-1",
+        "collar-2",
+        "washer-2",
+        "pivot-bolt",
+        "pivot-nut",
+        "tilt-sublever",
+        "tilt-lever",
+        "tilt-lever-bolt",
+        "upper-clamp",
+        "upper-clamp-bolt",
+        "upper-cover",
+        "lower-cover",
+        "cover-screw-1",
+        "cover-screw-2",
+        "cover-screw-3",
+        "cover-screw-4"
+      ]
+    },
+    {
+      "id": "steering_wheel",
+      "title": "Рулевое колесо Toyota Raum — трёхспицевый вариант",
+      "subtitle": "Обод · центральная накладка · ступица · крепёж",
+      "group": "steering",
+      "description": "Оригинальная учебная реконструкция колонки и трёхспицевого рулевого колеса праворульной Toyota Raum EXZ10 (вариант после 07.1999 / 08.1998). Размеры, шлицы, углы карданов, опоры, профили и отделка оценочные. Точный вариант руля и комплектация SRS неизвестны; центральная накладка показана только как инертная наружная форма. Не заводская CAD и не инструкция ремонта или проверки работоспособности.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/steering-column-shaft-07-1999-9907",
+        "https://xparts.kbsr.co.jp/catalog/M/76e/76e1a3cae13447ad931234daa41b1464.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/steering-wheel-08-1998-3-spoke-9808",
+        "https://xparts.kbsr.co.jp/catalog/M/79b/79b0ecacf18931ba315fc9cbd35ee72d.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=111",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=112",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=113"
+      ],
+      "direction": [
+        0,
+        0.9,
+        1.55
+      ],
+      "groups": [
+        {
+          "id": "wheel",
+          "title": "Рулевое колесо, центральная накладка и крепление",
+          "instances": [
+            {
+              "id": "wheel-frame",
+              "partId": "engine.steering.column_wheel_frame",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                3.141592654,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.09,
+                0.0
+              ]
+            },
+            {
+              "id": "wheel-contact",
+              "partId": "engine.steering.column_wheel_contact_ring",
+              "position": [
+                0.0,
+                -0.019,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                -0.055,
+                0.0
+              ]
+            },
+            {
+              "id": "wheel-nut",
+              "partId": "engine.steering.column_wheel_nut",
+              "position": [
+                0.0,
+                0.021,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.135,
+                0.0
+              ]
+            },
+            {
+              "id": "wheel-pad",
+              "partId": "engine.steering.column_wheel_pad",
+              "position": [
+                0.0,
+                0.014,
+                0.0
+              ],
+              "rotation": [
+                0,
+                3.141592654,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.19,
+                0.0
+              ]
+            },
+            {
+              "id": "pad-screw-1",
+              "partId": "engine.steering.column_wheel_pad_screw",
+              "position": [
+                -0.047,
+                0.016,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0658,
+                0.12,
+                0.035
+              ]
+            },
+            {
+              "id": "pad-screw-2",
+              "partId": "engine.steering.column_wheel_pad_screw",
+              "position": [
+                0.047,
+                0.016,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0658,
+                0.12,
+                0.035
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "wheel-frame",
+        "wheel-pad"
+      ]
     }
   ]
 }

@@ -6,7 +6,7 @@ const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:['-
 try{
  const p=await b.newPage({viewport:{width:1100,height:780}});p.setDefaultTimeout(120000);
  await p.goto(process.env.TEST_URL||'http://127.0.0.1:5188');
- const required=['wheelends/lh/knuckle','wheelends/rh/knuckle','pedals/brake/arm','pedals/accelerator/rod','steering-rack/pinion'];
+ const required=['wheelends/lh/knuckle','wheelends/rh/knuckle','pedals/brake/arm','pedals/accelerator/rod','steering-rack/pinion','steering-column/wheel-frame'];
  const n=await p.evaluate(async(ids)=>{
   const {getAssembly,assemblyInstances,assemblyPresentation,DEFAULT_VEHICLE_ID:v}=await import('/vehicle-registry.js');
   const {modelUrl}=await import('/model-assets.js');
@@ -21,8 +21,8 @@ try{
  },required);
  const e=p.locator('.part-model-canvas');
  await p.waitForFunction(n=>{let d=document.querySelector('.part-model-canvas')?.dataset;return d?.selectionState==='ready'&&+d.visibleInstances===n},n);
- const d=await e.evaluate(e=>({l:+e.dataset.leftHubX,r:+e.dataset.rightHubX,b:+e.dataset.driverPedalX,g:+e.dataset.driverAcceleratorX,s:+e.dataset.driverRackX,f:e.dataset.vehicleFrame}));
- assert.equal(d.f,'rh-negative-x');assert(d.l>0&&d.r<0&&d.b<0&&d.g<d.b&&d.s<0,JSON.stringify(d));
+ const d=await e.evaluate(e=>({l:+e.dataset.leftHubX,r:+e.dataset.rightHubX,b:+e.dataset.driverPedalX,g:+e.dataset.driverAcceleratorX,s:+e.dataset.driverRackX,w:+e.dataset.driverWheelX,f:e.dataset.vehicleFrame}));
+ assert.equal(d.f,'rh-negative-x');assert(d.l>0&&d.r<0&&d.b<0&&d.g<d.b&&d.s<0&&d.w<0,JSON.stringify(d));
  await p.evaluate(()=>window.diagnose.setVehicleView('front'));assert.equal(await e.getAttribute('data-vehicle-view'),'front');
  await p.evaluate(()=>window.diagnose.setVehicleView('rear'));assert.equal(await e.getAttribute('data-vehicle-view'),'rear');
  if(process.env.DOCS==='1')await p.screenshot({path:'docs/vehicle-rhd-orientation-check.png'});

@@ -558,7 +558,7 @@ export function partViewer(host, url, options = {}) {
     if (!model || dead) return;
     model.updateMatrixWorld(true);
     if (mirrorX) {
-      for (const [key, id] of [['driverPedalX','pedals/brake/arm'],['driverAcceleratorX','pedals/accelerator/rod'],['driverRackX','steering-rack/pinion'],['leftHubX','wheelends/lh/knuckle'],['rightHubX','wheelends/rh/knuckle']]) {
+      for (const [key, id] of [['driverPedalX','pedals/brake/arm'],['driverAcceleratorX','pedals/accelerator/rod'],['driverRackX','steering-rack/pinion'],['driverWheelX','steering-column/wheel-frame'],['leftHubX','wheelends/lh/knuckle'],['rightHubX','wheelends/rh/knuckle']]) {
         const node = assemblyNodes.get(id)?.node;
         if (node) host.dataset[key] = String(node.getWorldPosition(new T.Vector3()).x);
       }

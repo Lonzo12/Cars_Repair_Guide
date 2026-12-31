@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup} from './vehicle-registry.js';
 const parking=getAssembly(vid,'parking_brake_cables'),acc=getAssembly(vid,'accelerator_cable'),linkage=getAssembly(vid,'parking_brake_cable_linkage'),car=getAssembly(vid,'vehicle_systems');
-for(const [a,n,v,u] of [[parking,33,30,20],[acc,4,3,4],[linkage,12,12,10],[car,3937,1441,1540]]){assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u)}
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,1657);const newParts=parts.filter(p=>p.id.startsWith('engine.controls.cable_'));assert.equal(newParts.length,22);
+for(const [a,n,v,u] of [[parking,33,30,20],[acc,4,3,4],[linkage,12,12,10],[car,4025,1514,1586]]){assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u)}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,1703);const newParts=parts.filter(p=>p.id.startsWith('engine.controls.cable_'));assert.equal(newParts.length,22);
 for(const p of newParts)assert.equal(partGroup(p).id,'controls');
 for(const n of ['parking_one','parking_two','parking_three','accelerator']){
  for(const suffix of ['sheath','core']){const p=newParts.find(x=>x.id==='engine.controls.cable_'+n+'_'+suffix);assert(p);assert(p.geometryCertainty.includes('оценочные'));assert(p.oemReference.includes('состав'))}
