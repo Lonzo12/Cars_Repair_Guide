@@ -10,24 +10,46 @@ The rear mechanism is not a reused front scissor regulator. None of the
 reference artwork is embedded here: geometry was independently created
 in the project's established vehicle datum.
 
+## Photo-informed refinement
+The [actual removed 2002 EXZ15 left rear regulator, 69840-46010](https://ap25.ru/zapchasti/product-steklopodyemnik-toyota-raum-exz15-5e-fe-art-a16-139297/)
+has the same rear regulator reference listed for EXZ10 in the EPC. Its
+photographs show a bowed metal guide, grooved rollers and cable/drum
+assembly, polymer trolley, rounded rectangular angled motor can and dark
+cable sheath with pale/yellow ends. A [February 2000 GF-EXZ10 used-part
+listing](https://store.shopping.yahoo.co.jp/hrk-j-parts/000004801213420.html)
+identifies the LH Denso motor 85720-46010 / 062100-8620 and a two-position
+connector. A used RH 1998 EXZ10 motor listing identifies 85710-46010;
+neither listing is a factory service specification. These first-generation
+photos are references for original modeled parts; actual internal winding,
+tooth count, cable construction, electrical ratings and installed
+dimensions remain unverified.
+
 ## Model contents
 
-- Separate handed rolled C-section guides with real slit and return lips,
+- Separate handed slightly bowed rolled C-section guides with real slit and return lips,
   offset static glass carriers, separate bored rollers and axes, end
   stops, pierced panel mounting feet and discrete washers/bolts/nuts.
 - Distinct motor can, end cap, molded connector shell and short lead,
   reduction housing with recess, bored sleeve, output stub, cover with
-  through holes and mounting foot. The motor internal drive is not
-  confirmed by the source; no cable/spool/rack mechanism is asserted.
+  through holes and mounting foot. The motor can is a rounded rectangular
+  hollow shell angled toward the rear, with separate end cap.
+- Both upper and lower sheaves, axles/thrust washers, pierced fork cheeks,
+  distinct nylon carriage insert and cable end blocks, two independent
+  steel cable paths, hollow flexible jackets with separate yellow end
+  ferrules. An annular drum housing has real cable exit slots, a separate
+  double-grooved illustrative spool, round cover and central bush.
+  All cable routes are a static estimated visualization, not a validated
+  or simulated mechanism.
 - The single central shoe and its insert replace the previous two estimated
   shoe locations. Exactly one shoe and one insert per door (the existing
   model files are reused); no duplicate pane or door panels in the full
   assembly. 16 canonical aliases for adjacent context across both sides.
-- 34 new individual GLBs / 64 new physical instances. Combined local
-  assembly: 80 instances / 48 distinct models / 70 overview instances.
-  Each handed assembly: 40 instances / 28 models / 35 overview instances.
-- Whole registry: 2,439 catalogue models, 5,433 physical instances,
-  2,327 unique represented, 2,791 overview, 130 sections and 295 canonical
+- 67 regulator GLBs / 110 physical instances (33 new GLBs and 46 new
+  physical instances in the cable package). Combined local assembly: 126
+  instances / 81 distinct models / 116 overview instances. Each handed
+  assembly: 63 instances / 46 models / 58 overview instances.
+- Whole registry: 2,472 catalogue models, 5,479 physical instances,
+  2,360 unique represented, 2,837 overview, 130 sections and 295 canonical
   aliases. The 1,534 mechanical preset is unchanged.
 
 All shapes, dimensions, static placement and hardware are visual estimates,
@@ -43,10 +65,13 @@ and `python model/parts/build_body_slide_regulator_assemblies.py`.
 Actual triangle-mesh intersections are screened against other visible
 reconstructed vehicle parts and the new regulator parts; ray probes check
 the guide mouth, return lips, roller, attachment eye, existing stamp holes
-and motor output recess/bore. Browser tests check separate inspection,
+motor output recess/bore, actual pulley bores and grooves, separate drum
+grooves and exit slots, real hollow cable jacket lumen and motor can cavity. Browser tests check separate inspection,
 handedness, canonical aliases, assembled/exploded views, full vehicle
 sections, mobile layout, offline reload and existing catalog/guides.
 These are visual geometry checks, not mechanical or electrical tests.
 
 ![Regulator and existing glass](body-slide-regulator-rh-overview.png)
 ![Individual regulator components](body-slide-regulator-rh-exploded.png)
+
+![Isolated cable drive](body-slide-regulator-rh-cable.png)

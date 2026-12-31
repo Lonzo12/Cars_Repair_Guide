@@ -66,6 +66,39 @@ for side,sg in [('rh',1),('lh',-1)]:
  q=load('motor-case-'+side)
  assert not hits(q,pt(d,sg*15),(-sg,0,0),.012),('case recess absent',side)
  assert hits(q,pt(d,sg*15),(-sg,0,0),.030),('case cavity has no base',side)
+ # Photo-backed new details: verify real sheave bore, groove vs flange
+ # radius, independent drum cavity and both cable exit openings.
+ for key,d in zip(('upper','lower'),D['pulleys']):
+  q=load('cable-pulley-'+side+'-'+key)
+  assert not hits(q,pt(d,sg*14),(-sg,0,0),.028),('cable pulley bore blocked',side,key)
+  g=hits(q,pt(d,0,0,14),(0,0,-1),.010)
+  f=hits(q,pt(d,sg*2.2,0,14),(0,0,-1),.010)
+  assert g and f,('groove or flange missing',side,key)
+  gd=(g[0][1]-C@Vector(pt(d,0,0,14))).length
+  fd=(f[0][1]-C@Vector(pt(d,sg*2.2,0,14))).length
+  assert .0053<gd<.0062 and .0031<fd<.004,('incorrect separate groove radii',side,key,gd,fd)
+  q=load('pulley-fork-'+key+'-'+side)
+  assert not hits(q,pt(d,sg*18),(-sg,0,0),.036),('fork axle hole blocked',side,key)
+ d=D['drum'];q=load('drum-spool-'+side)
+ assert not hits(q,pt(d,sg*15),(-sg,0,0),.030),('drum centre bore obstructed',side)
+ for x in (-1.6,2.0):
+  g=hits(q,pt(d,sg*x,0,19),(0,0,-1),.010)
+  assert g and .0050<(g[0][1]-C@Vector(pt(d,sg*x,0,19))).length<.0062,('drum groove absent',side,x)
+ q=load('drum-shell-'+side)
+ assert not hits(q,pt(d,sg*12),(-sg,0,0),.024),('annular drum cavity absent',side)
+ for x,y in [(-1.5,14.8),(2.0,-14.8)]:
+  assert not hits(q,pt(d,sg*x,y,0),(0,0,1),.030),('cable port blocked',side,x)
+ assert hits(q,pt(d,0,0,0),(0,0,1),.025),('drum casing sidewall absent',side)
+ for key,path in zip(('upper','lower'),D['sheaths']):
+  a,b=map(Vector,path[:2]);p=(a+b)*.0005;d=(b-a).normalized();n=Vector((0,d.z,-d.y)).normalized()
+  q=load('sheath-'+key+'-'+side)
+  g=hits(q,p,n,.004)
+  assert g and .0010<(g[0][1]-C@p).length<.0015,('hollow cable jacket lumen absent',side,key,g)
+ d=Vector(D['motorCan'])*.001;ang=D['motorAngle'];a=Vector((0,math.cos(ang),math.sin(ang)))
+ q=load('motor-can-'+side)
+ assert not hits(q,d+a*.018,-a,.025),('motor can cavity blocked',side)
+ assert hits(q,d+a*.018,-a,.04),('motor can bottom missing',side)
+ assert hits(q,d,(sg,0,0),.018),('motor can side wall missing',side)
 for name in inst:
  q=load(name);assert all(len(o.data.polygons)>0 and all(math.isfinite(k) for v in o.data.vertices for k in v.co) for o,M in q),name
-print('BODY_SLIDE_REGULATOR_GEOMETRY_PASS: actual C-guide opening, roller and carrier bores, existing panel holes, motor bearing and case cavity, both sides')
+print('BODY_SLIDE_REGULATOR_GEOMETRY_PASS: actual C-guide opening, roller and carrier bores, existing panel holes, motor bearing and case cavity, both sides; pulley bores and groove flanges, drum grooves and exit slots, jacket lumen and motor can cavity')

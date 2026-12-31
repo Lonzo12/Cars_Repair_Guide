@@ -1,6 +1,6 @@
 """Original static, single-guide sliding door window regulator for EXZ10.
 Manual p141 depicts a single upright guide and distinct lower motor. Internal
-drive architecture and dimensions are unverified; not an operational CAD."""
+cable layout is informed by photos; internal ratio and dimensions are unverified; not an operational CAD."""
 from pathlib import Path
 P=Path(__file__).resolve().parent
 exec((P/'build_body_rear_sliding_doors.py').read_text().split('metadata={}')[0])
@@ -9,6 +9,10 @@ cast=material('Cast motor reduction housing',(.40,.44,.49,1),.62,.45)
 black=material('Moulded black carriage polymer',(.085,.093,.105,1),.06,.6)
 mtr=material('Pressed dark gray motor shell',(.19,.22,.24,1),.62,.42)
 seal=material('Elastomer end seal',(.035,.039,.044,1),.01,.85)
+cream=material('Ivory glass carriage polymer',(.78,.73,.52,1),.01,.60)
+yellow=material('Yellow nylon cable end ferrules',(.72,.59,.19,1),.02,.58)
+cablemat=material('Bright steel flexible cable',(.60,.63,.66,1),.77,.36)
+motorsteel=material('Rounded pressed zinc motor can',(.48,.51,.53,1),.67,.44)
 wire=material('Black insulated motor pigtail',(.04,.045,.05,1),.02,.65)
 def save_r(n,objs,origin=None):
  save(n,objs,origin);(OUT/('body-side-'+n+'.glb')).rename(OUT/('body-slide-reg-'+n+'.glb'))
@@ -23,7 +27,7 @@ def inner_w(s,y,z):
   u=cl((edge(y,0)-15-z)/(edge(y,0)-edge(y,1)-30))
   v=cl((y-bottom(u)-12)/(belt(u)-21-bottom(u)-12))
  return depth(y,z,s)-47+6*sin(pi*u)*sin(pi*v)-3*exp(-((y-510)/23)**2)-1.8
-def railz(y):return interp(y,[(300,-2018),(355,-2015),(470,-2003),(590,-1996)])
+def railz(y):return interp(y,[(300,-2018),(355,-2015),(470,-2003),(590,-1996)])-4*sin(pi*cl((y-300)/290))**2
 def section(n,s,prof,ys,mat):
  N=len(prof);v=[xy(s,750+x,y,railz(y)+z) for y in ys for x,z in prof]
  f=[tuple(reversed(range(N))),tuple(range((len(ys)-1)*N,len(ys)*N))]
@@ -41,6 +45,38 @@ bpy.data.objects.remove(h,do_unlink=True);h=cyl('regulator.mount_screw.hex',6.2,
 save_r('bolt',[q,h],(0,0,0))
 q=ring('regulator.mount_washer',7.3,3.85,1.5,(0,0,0),zinc);save_r('washer',[q],(0,0,0))
 q=ring('regulator.mount_nut',6.5,3.85,4.0,(0,0,0),zinc);save_r('nut',[q],(0,0,0))
+def turned(n,profile,p,mat,N=64):
+ # Profile in axial X and radius; closed surface has true central bore.
+ K=len(profile);vs=[];fs=[]
+ for a,r in profile:
+  for k in range(N):
+   t=2*pi*k/N;vs.append((p[0]+a,p[1]+r*cos(t),p[2]+r*sin(t)))
+ for i in range(K):
+  j=(i+1)%K
+  for k in range(N):l=(k+1)%N;fs.append((i*N+k,i*N+l,j*N+l,j*N+k))
+ return mesh(n,vs,fs,mat,True)
+def hollow_open(n,points,r,ri,mat,N=20):
+ pts=[Vector(p) for p in points];v=[];f=[]
+ for j,p in enumerate(pts):
+  d=(pts[min(j+1,len(pts)-1)]-pts[max(j-1,0)]).normalized();a=d.cross(Vector((1,0,0))).normalized();b=d.cross(a).normalized()
+  for rad in (r,ri):v.extend([tuple(p+rad*(cos(2*pi*k/N)*a+sin(2*pi*k/N)*b)) for k in range(N)])
+ for j in range(len(pts)-1):
+  for m in (0,1):
+   for k in range(N):
+    l=(k+1)%N;a=j*2*N+m*N;b=a+2*N
+    f.append((a+k,a+l,b+l,b+k) if m==0 else (a+k,b+k,b+l,a+l))
+ for j in (0,len(pts)-1):
+  for k in range(N):
+   l=(k+1)%N;a=j*2*N;f.append((a+k,a+N+k,a+N+l,a+l))
+ return mesh(n,v,f,mat,True)
+def along_path(pts,s):return [xy(s,*p) for p in pts]
+def rotbox(n,s,w,y,z,d,mat,b,ang):
+ o=box(n,xy(s,w,y,z),d,mat,b);o.rotation_euler.x=ang;return o
+# One physical model per shared sheave, axle and hardware. Pulley's
+# flanges are stepped and the groove is open, not painted on.
+q=turned('regulator.cable_guide.grooved_sheave',[(-2.7,3.2),(-2.7,10.5),(-1.5,10.5),(-1.25,8.25),(1.25,8.25),(1.5,10.5),(2.7,10.5),(2.7,3.2)],(0,0,0),cream);save_r('cable-pulley',[q],(0,0,0))
+q=rod('regulator.cable_pulley.axle',2.95,11,(0,0,0));save_r('cable-pulley-pin',[q],(0,0,0))
+q=ring('regulator.cable_pulley.thrust_washer',4.9,3.15,1,(0,0,0),zinc);save_r('cable-pulley-washer',[q],(0,0,0))
 datum={};shared=[];gg=json.loads((P/'body_slide_glazing_positions.json').read_text())
 for side,s in [('rh',1),('lh',-1)]:
  def save_side(n,obs):save_r(n+'-'+side,obs)
@@ -93,18 +129,77 @@ for side,s in [('rh',1),('lh',-1)]:
  q=box('regulator.motor.separate_reducer_cover',xy(s,W-10.4,my,mz),(2.4,49,50),mtr,7)
  for dy,dz in [(-17,-17),(17,17)]:cut(q,cyl_x('_cover_fastener_bore',2.1,12,xy(s,W-10.4,my+dy,mz+dz)))
  save_side('motor-cover',[q])
- q=cyl('regulator.motor.steel_can',17,32,xy(s,W,my-42,mz),mtr,N=48);save_side('motor-can',[q])
- q=cyl('regulator.motor.endcap',16.5,3,xy(s,W,my-59.65,mz),black,N=48);save_side('motor-endcap',[q])
- q=box('regulator.motor.connector_shell',xy(s,W,my-67.5,mz-10),(12,12,12),black,2)
- cut(q,box('_actual_socket_cavity',xy(s,W,my-68.5,mz-16),(7.6,7.7,8),black,.8));save_side('motor-connector',[q])
- # short distinct flexible pigtail, no pinout or electrical claim
- q=tube('regulator.motor.short_pigtail',[xy(s,W,my-67.5,mz-2),xy(s,W-4,my-72,mz+8),xy(s,W-6,my-76,mz+25),xy(s,W-4,my-73,mz+44)],2.2,wire,N=14);save_side('motor-lead',[q])
+ ang=.30
+ q=rotbox('regulator.motor.rounded_rectangular_steel_can',s,W,my-43.5,mz-9,(26,30,27),motorsteel,5,ang)
+ cut(q,rotbox('_open_can_inner_cavity',s,W,my-42.3,mz-8.6,(22.8,30,23.8),motorsteel,4,ang))
+ save_side('motor-can',[q])
+ q=rotbox('regulator.motor.separate_rounded_endcap',s,W,my-59.4,mz-14.0,(25.2,2.6,26.3),black,.9,ang);save_side('motor-endcap',[q])
+ q=box('regulator.motor.two_position_connector_shell',xy(s,W-20,my-46,mz-9),(12,13,14),black,2)
+ cut(q,box('_actual_two_position_socket_cavity',xy(s,W-25,my-46,mz-9),(8,9,10),black,.8));save_side('motor-connector',[q])
+ q=tube('regulator.motor.short_pigtail',[xy(s,W-26,my-46,mz-9),xy(s,W-31,my-49,mz+1),xy(s,W-32,my-55,mz+15),xy(s,W-32,my-58,mz+28)],2.2,wire,N=14);save_side('motor-lead',[q])
  # Lower motor support links the case to existing fourth real panel mount.
  q=pierced_plate('regulator.motor.side_mount_flange',s,mw-3.5,my,-2052,22,4.5,steel,2,30)
- def mt(u,v):return xy(s,mix(W+9.8,mw-4.65,u),my+mix(-6,6,v),mix(mz+20,-2052-12.5,cl((u-.35)/.65)))
+ def mt(u,v):return xy(s,mix(W+9.8,mw-4.65,u),my+mix(-6,6,v),mix(mz+24,-2052-12.5,cl((u-.35)/.65)))
  b=sheet('regulator.motor.mounting_offset_web',mt,12,4,(0,0,-1.7),steel,False)
  save_side('motor-mount',[q,b])
  I('bolt',mw-.5,my,-2052,'motor',rev=True);I('washer',mw-5.8,my,-2052,'motor',rev=True);I('nut',mw+5.7,my,-2052,'motor')
- datum[side]=dict(roller=xy(s,750,y,z),shoe=xy(s,sw,sy,sz),mounts=dd,rail=[xy(s,750,y,railz(y)) for y in (320,450,540)],motor=xy(s,W,my,mz),motorMount=xy(s,mw,my,-2052))
+ # Photo-informed cable hardware is mounted to the cabin face of the
+ # physical C guide. Independent parts remain selectable; estimated
+ # cable routing in a single closed reference pose (not a working rig).
+ pw=736.4;top=580;low=310;tz=railz(top);lz=railz(low);R=9.35
+ for suffix,yy,zz in [('upper',top,tz),('lower',low,lz)]:
+  I('cable-pulley',pw,yy,zz,suffix)
+  I('cable-pulley-pin',pw,yy,zz,suffix)
+  for j,ww in enumerate((pw-3.25,pw+3.25),1):I('cable-pulley-washer',ww,yy,zz,suffix+'-'+str(j))
+  # Separate open-ended steel fork pierces two cheeks for the same axle.
+  # Web is beyond the tangency envelope; no solid disc under pulley.
+  q=pierced_plate('regulator.cable_'+suffix+'.inboard_fork_cheek',s,pw-5.4,yy,zz,23,3.25,steel,1.4,23)
+  b=pierced_plate('regulator.cable_'+suffix+'.outboard_fork_cheek',s,pw+4.5,yy,zz,23,3.25,steel,1.4,23)
+  save_side('pulley-fork-'+suffix,[q,b])
+ # Nylon carrier insert on back of guide, open-sided rather than a solid
+ # block around the rail; two independent cable-end pockets.
+ q=box('regulator.carrier.cream_polymer_back',xy(s,733.0,556,railz(556)),(3.5,15,21),cream,2)
+ for zz in (-9.35,9.35):
+  cut(q,cyl_x('_carrier_end_pocket',3,18,xy(s,733,556,railz(556)+zz)))
+ save_side('cable-carrier-insert',[q])
+ # Drum housing coaxial with existing output stub; real annular shell
+ # with two cable exit slots; drum is separate, with two distinct grooves.
+ dw=744.5;cy=my;cz=mz
+ q=ring('regulator.cable_drum.annular_outer_shell',20.4,18.4,10.2,xy(s,dw,cy,cz),cast)
+ for ww,dy in [(743.0,14.8),(746.5,-14.8)]:
+  cut(q,box('_cable_exit_port',xy(s,ww,cy+dy,cz+15.5),(5.2,7.0,20),cast,.5))
+ save_side('drum-shell',[q])
+ q=turned('regulator.cable_drum.two_separate_grooves',[(s*a,r) for a,r in [(-4.0,5.45),(-4.0,16.2),(-3.0,16.2),(-2.8,13.45),(-.4,13.45),(-.15,16.2),(.65,16.2),(.90,13.45),(3.1,13.45),(3.35,16.2),(4.0,16.2),(4.0,5.45)]],xy(s,dw,cy,cz),black)
+ save_side('drum-spool',[q])
+ q=ring('regulator.cable_drum.removable_round_cover',19.8,5.7,1.6,xy(s,dw+6.3,cy,cz),steel);save_side('drum-cover',[q])
+ q=ring('regulator.cable_drum.central_cover_plug',8,5.5,2.5,xy(s,dw+8.6,cy,cz),black);save_side('drum-cover-bush',[q])
+ # Separate cable paths on both sides of rail. Upper return wraps the
+ # exposed upper sheave while lower return passes around lower sheave.
+ # Drum tangent entry at the two respective grooves.
+ top_arc=[(pw,top+R*cos(t),tz+R*sin(t)) for t in [pi/2-pi*k/28 for k in range(29)]]
+ low_arc=[(pw,low+R*cos(t),lz+R*sin(t)) for t in [pi/2+pi*k/28 for k in range(29)]]
+ up=[(pw,568,railz(568)+R)]+top_arc+[(pw,y,railz(y)-R) for y in (560,530,490,450,415)]
+ up_tail=[(pw,415,railz(415)-R),(735.8,393,-2021),(736,376,-2029),(739,360,-2037),(743,353.8,-2045),(743,353.8,-2060)]
+ up+=up_tail[1:]
+ up +=[(743,cy+14.8*cos(t),cz-14.8*sin(t)) for t in [pi/2*k/20 for k in range(1,21)]]
+ down=[(pw,545,railz(545)+R)]+[(pw,y,railz(y)+R) for y in (515,470,430,380,350,330)]+low_arc
+ down_tail=[(pw,low,lz-R),(738,316,-2035),(742,320,-2042),(746.5,324.2,-2048),(746.5,324.2,-2060)]
+ down+=down_tail[1:]
+ down +=[(746.5,cy-14.8*cos(t),cz-14.8*sin(t)) for t in [pi/2*k/20 for k in range(1,21)]]
+ for key,path,sheath,nextp in [('upper',up,up_tail[:4],up_tail[4]),('lower',down,down_tail[1:3],down_tail[3])]:
+  q=tube('regulator.cable.'+key+'_continuous_steel_core',along_path(path,s),.90,cablemat,N=14);save_side('cable-'+key,[q])
+  q=hollow_open('regulator.cable.'+key+'_hollow_Bowden_sheath',along_path(sheath,s),2.35,1.22,wire);save_side('sheath-'+key,[q])
+  # Small hollow yellow ferrule at the end, with actual cable passage.
+  last=Vector(sheath[-1]);d=(Vector(nextp)-last).normalized()
+  pts=[tuple(last+d*t) for t in ((2.0,5.3) if key=='upper' else (1.0,3.6))]
+  q=hollow_open('regulator.cable.'+key+'_nylon_ferrule',along_path(pts,s),3,1.25,yellow);save_side('ferrule-'+key,[q])
+ # Two separately selected pale end blocks on carrier; their cable
+ # bores are open. These are placement estimates, not tension specs.
+ for key,y0 in [('upper',568),('lower',545)]:
+  z0=railz(y0)+R
+  q=box('regulator.cable.'+key+'_end_block',xy(s,pw,y0,z0),(3.5,6.0,6.8),cream,1)
+  cut(q,cyl('_open_cable_anchor_hole',1.65,12,xy(s,pw,y0,z0),cream,N=36))
+  save_side('end-block-'+key,[q])
+ datum[side]=dict(pulleys=[xy(s,pw,y,z) for y,z in ((top,tz),(low,lz))],drum=xy(s,dw,cy,cz),sheaths=[along_path(up_tail[:4],s),along_path(down_tail[1:3],s)],motorCan=xy(s,W,my-43.5,mz-9),motorAngle=ang,roller=xy(s,750,y,z),shoe=xy(s,sw,sy,sz),mounts=dd,rail=[xy(s,750,y,railz(y)) for y in (320,450,540)],motor=xy(s,W,my,mz),motorMount=xy(s,mw,my,-2052))
 (P/'body_slide_regulator_positions.json').write_text(json.dumps(dict(assets=pos,shared=shared,datum=datum),indent=2)+'\n')
 print('SLIDE_REGULATOR',len(pos),len(shared))

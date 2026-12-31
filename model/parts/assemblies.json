@@ -172418,10 +172418,12 @@
     {
       "id": "body_slide_regulator",
       "title": "Стеклоподъёмники сдвижных дверей Toyota Raum EXZ10",
-      "subtitle": "Одинарная направляющая · каретка · электродвигатель · крепления",
+      "subtitle": "Одинарная направляющая · каретка · тросовый барабан · электродвигатель · крепления",
       "group": "structure",
-      "description": "Оригинальная учебная реконструкция заднего стеклоподъёмника EXZ10. Руководство (стр. 141) показывает одну вертикальную направляющую, центральную опору стекла и отдельный электродвигатель. Профиль, крепёж, габариты, каретка, корпус привода и расположение деталей оценочные. Тип внутренней передачи, реальный ход, электрическая схема и монтажные размеры не подтверждены; это статическая визуальная сборка, не заводская CAD. Применимость уточнять по VIN.",
+      "description": "Оригинальная учебная реконструкция заднего стеклоподъёмника EXZ10. Руководство (стр. 141) показывает одну вертикальную направляющую, центральную опору стекла и отдельный электродвигатель. Профиль, крепёж, габариты, каретка, корпус привода и расположение деталей оценочные. Фотографии снятого узла 69840-46010 (EXZ15, 2002) дополнительно подтверждают тросы, шкивы, круглый корпус барабана и форму двигателя; точная намотка, зубчатая передача, реальный ход, электрическая схема и монтажные размеры не подтверждены; это статическая визуальная сборка, не заводская CAD. Применимость уточнять по VIN.",
       "sources": [
+        "https://ap25.ru/zapchasti/product-steklopodyemnik-toyota-raum-exz15-5e-fe-art-a16-139297/",
+        "https://store.shopping.yahoo.co.jp/hrk-j-parts/000004801213420.html",
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=141",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705"
       ],
@@ -172460,7 +172462,7 @@
               "position": [
                 0.677081645,
                 0.579727888,
-                -1.99182111
+                -1.991922855
               ],
               "rotation": [
                 0,
@@ -172479,7 +172481,7 @@
               "position": [
                 0.66663149,
                 0.50500001,
-                -2.000029206
+                -2.001296759
               ],
               "rotation": [
                 0,
@@ -172536,7 +172538,7 @@
               "position": [
                 0.660549074,
                 0.338999987,
-                -2.052000046
+                -2.051500082
               ],
               "rotation": [
                 0,
@@ -172636,8 +172638,8 @@
               "partId": "body.structure.slide_regulator_motor_can_rh",
               "position": [
                 0.623549998,
-                0.296999991,
-                -2.059999943
+                0.295081347,
+                -2.069129586
               ],
               "rotation": [
                 0,
@@ -172655,8 +172657,8 @@
               "partId": "body.structure.slide_regulator_motor_endcap_rh",
               "position": [
                 0.623549998,
-                0.279350013,
-                -2.059999943
+                0.279599994,
+                -2.073999882
               ],
               "rotation": [
                 0,
@@ -172673,9 +172675,9 @@
               "id": "motor-connector-rh",
               "partId": "body.structure.slide_regulator_motor_connector_rh",
               "position": [
-                0.623549998,
-                0.271499991,
-                -2.069999933
+                0.603550017,
+                0.293000013,
+                -2.069000006
               ],
               "rotation": [
                 0,
@@ -172692,9 +172694,9 @@
               "id": "motor-lead-rh",
               "partId": "body.structure.slide_regulator_motor_lead_rh",
               "position": [
-                0.620471299,
-                0.267167509,
-                -2.03935802
+                0.594433844,
+                0.286990836,
+                -2.050812721
               ],
               "rotation": [
                 0,
@@ -172705,6 +172707,297 @@
                 -0.12,
                 -0.18,
                 0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-cable",
+          "title": "Тросы, барабан, оболочки и вилки правой двери",
+          "instances": [
+            {
+              "id": "pulley-fork-upper-rh",
+              "partId": "body.structure.slide_regulator_pulley_fork_upper_rh",
+              "position": [
+                0.632499993,
+                0.579999983,
+                -1.996630073
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.11,
+                -0.02
+              ]
+            },
+            {
+              "id": "pulley-fork-lower-rh",
+              "partId": "body.structure.slide_regulator_pulley_fork_lower_rh",
+              "position": [
+                0.632499993,
+                0.310000002,
+                -2.017501354
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.11,
+                -0.02
+              ]
+            },
+            {
+              "id": "cable-carrier-insert-rh",
+              "partId": "body.structure.slide_regulator_cable_carrier_insert_rh",
+              "position": [
+                0.62954998,
+                0.555999994,
+                -1.998501956
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.08,
+                0.035
+              ]
+            },
+            {
+              "id": "drum-shell-rh",
+              "partId": "body.structure.slide_regulator_drum_shell_rh",
+              "position": [
+                0.641049981,
+                0.338999987,
+                -2.059999943
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.055,
+                -0.03
+              ]
+            },
+            {
+              "id": "drum-spool-rh",
+              "partId": "body.structure.slide_regulator_drum_spool_rh",
+              "position": [
+                0.641049981,
+                0.339000002,
+                -2.060000062
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.065,
+                -0.05
+              ]
+            },
+            {
+              "id": "drum-cover-rh",
+              "partId": "body.structure.slide_regulator_drum_cover_rh",
+              "position": [
+                0.647350013,
+                0.338999987,
+                -2.059999943
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                -0.04,
+                -0.035
+              ]
+            },
+            {
+              "id": "drum-cover-bush-rh",
+              "partId": "body.structure.slide_regulator_drum_cover_bush_rh",
+              "position": [
+                0.649649978,
+                0.338999987,
+                -2.059999943
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.23,
+                -0.035,
+                -0.035
+              ]
+            },
+            {
+              "id": "cable-upper-rh",
+              "partId": "body.structure.slide_regulator_cable_upper_rh",
+              "position": [
+                0.635950655,
+                0.464596465,
+                -2.031040549
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.02,
+                -0.055
+              ]
+            },
+            {
+              "id": "cable-lower-rh",
+              "partId": "body.structure.slide_regulator_cable_lower_rh",
+              "position": [
+                0.637999982,
+                0.422429651,
+                -2.032478034
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                -0.02,
+                0.055
+              ]
+            },
+            {
+              "id": "sheath-upper-rh",
+              "partId": "body.structure.slide_regulator_sheath_upper_rh",
+              "position": [
+                0.633933872,
+                0.386994764,
+                -2.028896093
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.045,
+                -0.09
+              ]
+            },
+            {
+              "id": "sheath-lower-rh",
+              "partId": "body.structure.slide_regulator_sheath_lower_rh",
+              "position": [
+                0.636549979,
+                0.317999989,
+                -2.038500071
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0.09
+              ]
+            },
+            {
+              "id": "ferrule-upper-rh",
+              "partId": "body.structure.slide_regulator_ferrule_upper_rh",
+              "position": [
+                0.636891514,
+                0.357920602,
+                -2.039683104
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.08,
+                -0.1
+              ]
+            },
+            {
+              "id": "ferrule-lower-rh",
+              "partId": "body.structure.slide_regulator_ferrule_lower_rh",
+              "position": [
+                0.639754027,
+                0.321123794,
+                -2.043605447
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.08,
+                0.1
+              ]
+            },
+            {
+              "id": "end-block-upper-rh",
+              "partId": "body.structure.slide_regulator_end_block_upper_rh",
+              "position": [
+                0.632950008,
+                0.568000019,
+                -1.988156319
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.1,
+                0.07
+              ]
+            },
+            {
+              "id": "end-block-lower-rh",
+              "partId": "body.structure.slide_regulator_end_block_lower_rh",
+              "position": [
+                0.632950008,
+                0.545000017,
+                -1.990152597
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                -0.05,
+                0.06
               ]
             }
           ]
@@ -172738,7 +173031,7 @@
               "position": [
                 -0.883981645,
                 0.579727888,
-                -1.99182111
+                -1.991922855
               ],
               "rotation": [
                 0,
@@ -172757,7 +173050,7 @@
               "position": [
                 -0.873531491,
                 0.50500001,
-                -2.000029206
+                -2.001296759
               ],
               "rotation": [
                 0,
@@ -172814,7 +173107,7 @@
               "position": [
                 -0.867449075,
                 0.338999987,
-                -2.052000046
+                -2.051500082
               ],
               "rotation": [
                 0,
@@ -172913,9 +173206,9 @@
               "id": "motor-can-lh",
               "partId": "body.structure.slide_regulator_motor_can_lh",
               "position": [
-                -0.830449998,
-                0.296999991,
-                -2.059999943
+                -0.830450058,
+                0.295081347,
+                -2.069129586
               ],
               "rotation": [
                 0,
@@ -172933,8 +173226,8 @@
               "partId": "body.structure.slide_regulator_motor_endcap_lh",
               "position": [
                 -0.830449998,
-                0.279350013,
-                -2.059999943
+                0.279599994,
+                -2.073999882
               ],
               "rotation": [
                 0,
@@ -172951,9 +173244,9 @@
               "id": "motor-connector-lh",
               "partId": "body.structure.slide_regulator_motor_connector_lh",
               "position": [
-                -0.830449998,
-                0.271499991,
-                -2.069999933
+                -0.810450017,
+                0.293000013,
+                -2.069000006
               ],
               "rotation": [
                 0,
@@ -172970,9 +173263,9 @@
               "id": "motor-lead-lh",
               "partId": "body.structure.slide_regulator_motor_lead_lh",
               "position": [
-                -0.827371329,
-                0.267167509,
-                -2.03935802
+                -0.801333845,
+                0.286990836,
+                -2.050812721
               ],
               "rotation": [
                 0,
@@ -172988,8 +173281,299 @@
           ]
         },
         {
+          "id": "lh-cable",
+          "title": "Тросы, барабан, оболочки и вилки левой двери",
+          "instances": [
+            {
+              "id": "pulley-fork-upper-lh",
+              "partId": "body.structure.slide_regulator_pulley_fork_upper_lh",
+              "position": [
+                -0.839399993,
+                0.579999983,
+                -1.996630073
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.11,
+                -0.02
+              ]
+            },
+            {
+              "id": "pulley-fork-lower-lh",
+              "partId": "body.structure.slide_regulator_pulley_fork_lower_lh",
+              "position": [
+                -0.839399993,
+                0.310000002,
+                -2.017501354
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.11,
+                -0.02
+              ]
+            },
+            {
+              "id": "cable-carrier-insert-lh",
+              "partId": "body.structure.slide_regulator_cable_carrier_insert_lh",
+              "position": [
+                -0.836449981,
+                0.555999994,
+                -1.998501956
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.08,
+                0.035
+              ]
+            },
+            {
+              "id": "drum-shell-lh",
+              "partId": "body.structure.slide_regulator_drum_shell_lh",
+              "position": [
+                -0.847949982,
+                0.338999987,
+                -2.059999943
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.055,
+                -0.03
+              ]
+            },
+            {
+              "id": "drum-spool-lh",
+              "partId": "body.structure.slide_regulator_drum_spool_lh",
+              "position": [
+                -0.847949982,
+                0.339000002,
+                -2.060000062
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                -0.065,
+                -0.05
+              ]
+            },
+            {
+              "id": "drum-cover-lh",
+              "partId": "body.structure.slide_regulator_drum_cover_lh",
+              "position": [
+                -0.854250014,
+                0.338999987,
+                -2.059999943
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                -0.04,
+                -0.035
+              ]
+            },
+            {
+              "id": "drum-cover-bush-lh",
+              "partId": "body.structure.slide_regulator_drum_cover_bush_lh",
+              "position": [
+                -0.856549978,
+                0.338999987,
+                -2.059999943
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.23,
+                -0.035,
+                -0.035
+              ]
+            },
+            {
+              "id": "cable-upper-lh",
+              "partId": "body.structure.slide_regulator_cable_upper_lh",
+              "position": [
+                -0.842850685,
+                0.464596465,
+                -2.031040549
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.02,
+                -0.055
+              ]
+            },
+            {
+              "id": "cable-lower-lh",
+              "partId": "body.structure.slide_regulator_cable_lower_lh",
+              "position": [
+                -0.844900012,
+                0.422429651,
+                -2.032478034
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.02,
+                0.055
+              ]
+            },
+            {
+              "id": "sheath-upper-lh",
+              "partId": "body.structure.slide_regulator_sheath_upper_lh",
+              "position": [
+                -0.840833902,
+                0.386994764,
+                -2.028896093
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.045,
+                -0.09
+              ]
+            },
+            {
+              "id": "sheath-lower-lh",
+              "partId": "body.structure.slide_regulator_sheath_lower_lh",
+              "position": [
+                -0.84345001,
+                0.317999989,
+                -2.038500071
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0.09
+              ]
+            },
+            {
+              "id": "ferrule-upper-lh",
+              "partId": "body.structure.slide_regulator_ferrule_upper_lh",
+              "position": [
+                -0.843791574,
+                0.357920602,
+                -2.039683104
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.08,
+                -0.1
+              ]
+            },
+            {
+              "id": "ferrule-lower-lh",
+              "partId": "body.structure.slide_regulator_ferrule_lower_lh",
+              "position": [
+                -0.846654058,
+                0.321123794,
+                -2.043605447
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.08,
+                0.1
+              ]
+            },
+            {
+              "id": "end-block-upper-lh",
+              "partId": "body.structure.slide_regulator_end_block_upper_lh",
+              "position": [
+                -0.839850008,
+                0.568000019,
+                -1.988156319
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.1,
+                0.07
+              ]
+            },
+            {
+              "id": "end-block-lower-lh",
+              "partId": "body.structure.slide_regulator_end_block_lower_lh",
+              "position": [
+                -0.839850008,
+                0.545000017,
+                -1.990152597
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                -0.05,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
           "id": "rh-hardware",
-          "title": "Ролик, ось, ограничители, крепёж правой двери",
+          "title": "Ролики, оси, ограничители, крепёж правой двери",
           "instances": [
             {
               "id": "roller-rh",
@@ -172997,7 +173581,7 @@
               "position": [
                 0.64655,
                 0.5690000000000001,
-                -1.997225
+                -1.9974284685224342
               ],
               "rotation": [
                 0,
@@ -173016,7 +173600,7 @@
               "position": [
                 0.6533499999999999,
                 0.5690000000000001,
-                -1.997225
+                -1.9974284685224342
               ],
               "rotation": [
                 0,
@@ -173035,7 +173619,7 @@
               "position": [
                 0.64655,
                 0.309,
-                -2.017509090909091
+                -2.0175469937897184
               ],
               "rotation": [
                 0,
@@ -173054,7 +173638,7 @@
               "position": [
                 0.64655,
                 0.585,
-                -1.9962916666666668
+                -1.996303390752358
               ],
               "rotation": [
                 0,
@@ -173332,12 +173916,164 @@
                 0.03,
                 0.035
               ]
+            },
+            {
+              "id": "cable-pulley-rh-upper",
+              "partId": "body.structure.slide_regulator_cable_pulley",
+              "position": [
+                0.6329499999999999,
+                0.58,
+                -1.9966300922219131
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-pin-rh-upper",
+              "partId": "body.structure.slide_regulator_cable_pulley_pin",
+              "position": [
+                0.6329499999999999,
+                0.58,
+                -1.9966300922219131
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-washer-rh-upper-1",
+              "partId": "body.structure.slide_regulator_cable_pulley_washer",
+              "position": [
+                0.6296999999999999,
+                0.58,
+                -1.9966300922219131
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-washer-rh-upper-2",
+              "partId": "body.structure.slide_regulator_cable_pulley_washer",
+              "position": [
+                0.6362,
+                0.58,
+                -1.9966300922219131
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-rh-lower",
+              "partId": "body.structure.slide_regulator_cable_pulley",
+              "position": [
+                0.6329499999999999,
+                0.31,
+                -2.0175013043431256
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-pin-rh-lower",
+              "partId": "body.structure.slide_regulator_cable_pulley_pin",
+              "position": [
+                0.6329499999999999,
+                0.31,
+                -2.0175013043431256
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-washer-rh-lower-1",
+              "partId": "body.structure.slide_regulator_cable_pulley_washer",
+              "position": [
+                0.6296999999999999,
+                0.31,
+                -2.0175013043431256
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-washer-rh-lower-2",
+              "partId": "body.structure.slide_regulator_cable_pulley_washer",
+              "position": [
+                0.6362,
+                0.31,
+                -2.0175013043431256
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.03,
+                0.035
+              ]
             }
           ]
         },
         {
           "id": "lh-hardware",
-          "title": "Ролик, ось, ограничители, крепёж левой двери",
+          "title": "Ролики, оси, ограничители, крепёж левой двери",
           "instances": [
             {
               "id": "roller-lh",
@@ -173345,7 +174081,7 @@
               "position": [
                 -0.85345,
                 0.5690000000000001,
-                -1.997225
+                -1.9974284685224342
               ],
               "rotation": [
                 0,
@@ -173364,7 +174100,7 @@
               "position": [
                 -0.8602500000000001,
                 0.5690000000000001,
-                -1.997225
+                -1.9974284685224342
               ],
               "rotation": [
                 0,
@@ -173383,7 +174119,7 @@
               "position": [
                 -0.85345,
                 0.309,
-                -2.017509090909091
+                -2.0175469937897184
               ],
               "rotation": [
                 0,
@@ -173402,7 +174138,7 @@
               "position": [
                 -0.85345,
                 0.585,
-                -1.9962916666666668
+                -1.996303390752358
               ],
               "rotation": [
                 0,
@@ -173669,6 +174405,158 @@
                 -0.9028481475770553,
                 0.339,
                 -2.052
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-lh-upper",
+              "partId": "body.structure.slide_regulator_cable_pulley",
+              "position": [
+                -0.83985,
+                0.58,
+                -1.9966300922219131
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-pin-lh-upper",
+              "partId": "body.structure.slide_regulator_cable_pulley_pin",
+              "position": [
+                -0.83985,
+                0.58,
+                -1.9966300922219131
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-washer-lh-upper-1",
+              "partId": "body.structure.slide_regulator_cable_pulley_washer",
+              "position": [
+                -0.8366,
+                0.58,
+                -1.9966300922219131
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-washer-lh-upper-2",
+              "partId": "body.structure.slide_regulator_cable_pulley_washer",
+              "position": [
+                -0.8431000000000001,
+                0.58,
+                -1.9966300922219131
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-lh-lower",
+              "partId": "body.structure.slide_regulator_cable_pulley",
+              "position": [
+                -0.83985,
+                0.31,
+                -2.0175013043431256
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-pin-lh-lower",
+              "partId": "body.structure.slide_regulator_cable_pulley_pin",
+              "position": [
+                -0.83985,
+                0.31,
+                -2.0175013043431256
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-washer-lh-lower-1",
+              "partId": "body.structure.slide_regulator_cable_pulley_washer",
+              "position": [
+                -0.8366,
+                0.31,
+                -2.0175013043431256
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-washer-lh-lower-2",
+              "partId": "body.structure.slide_regulator_cable_pulley_washer",
+              "position": [
+                -0.8431000000000001,
+                0.31,
+                -2.0175013043431256
               ],
               "rotation": [
                 0,
@@ -174015,6 +174903,21 @@
         "motor-endcap-rh",
         "motor-connector-rh",
         "motor-lead-rh",
+        "pulley-fork-upper-rh",
+        "pulley-fork-lower-rh",
+        "cable-carrier-insert-rh",
+        "drum-shell-rh",
+        "drum-spool-rh",
+        "drum-cover-rh",
+        "drum-cover-bush-rh",
+        "cable-upper-rh",
+        "cable-lower-rh",
+        "sheath-upper-rh",
+        "sheath-lower-rh",
+        "ferrule-upper-rh",
+        "ferrule-lower-rh",
+        "end-block-upper-rh",
+        "end-block-lower-rh",
         "guide-lh",
         "carrier-lh",
         "mount-1-lh",
@@ -174029,6 +174932,21 @@
         "motor-endcap-lh",
         "motor-connector-lh",
         "motor-lead-lh",
+        "pulley-fork-upper-lh",
+        "pulley-fork-lower-lh",
+        "cable-carrier-insert-lh",
+        "drum-shell-lh",
+        "drum-spool-lh",
+        "drum-cover-lh",
+        "drum-cover-bush-lh",
+        "cable-upper-lh",
+        "cable-lower-lh",
+        "sheath-upper-lh",
+        "sheath-lower-lh",
+        "ferrule-upper-lh",
+        "ferrule-lower-lh",
+        "end-block-upper-lh",
+        "end-block-lower-lh",
         "roller-rh",
         "pin-rh",
         "stop-rh-1",
@@ -174047,6 +174965,14 @@
         "bolt-rh-motor",
         "washer-rh-motor",
         "nut-rh-motor",
+        "cable-pulley-rh-upper",
+        "cable-pulley-pin-rh-upper",
+        "cable-pulley-washer-rh-upper-1",
+        "cable-pulley-washer-rh-upper-2",
+        "cable-pulley-rh-lower",
+        "cable-pulley-pin-rh-lower",
+        "cable-pulley-washer-rh-lower-1",
+        "cable-pulley-washer-rh-lower-2",
         "roller-lh",
         "pin-lh",
         "stop-lh-1",
@@ -174065,6 +174991,14 @@
         "bolt-lh-motor",
         "washer-lh-motor",
         "nut-lh-motor",
+        "cable-pulley-lh-upper",
+        "cable-pulley-pin-lh-upper",
+        "cable-pulley-washer-lh-upper-1",
+        "cable-pulley-washer-lh-upper-2",
+        "cable-pulley-lh-lower",
+        "cable-pulley-pin-lh-lower",
+        "cable-pulley-washer-lh-lower-1",
+        "cable-pulley-washer-lh-lower-2",
         "existing-moving-rh",
         "existing-shoe-rh",
         "existing-shoe-pad-rh",
@@ -174076,10 +175010,12 @@
     {
       "id": "body_slide_regulator_rh",
       "title": "Стеклоподъёмник правой сдвижной двери Toyota Raum EXZ10",
-      "subtitle": "Одинарная направляющая · каретка · электродвигатель · крепления",
+      "subtitle": "Одинарная направляющая · каретка · тросовый барабан · электродвигатель · крепления",
       "group": "structure",
-      "description": "Оригинальная учебная реконструкция заднего стеклоподъёмника EXZ10. Руководство (стр. 141) показывает одну вертикальную направляющую, центральную опору стекла и отдельный электродвигатель. Профиль, крепёж, габариты, каретка, корпус привода и расположение деталей оценочные. Тип внутренней передачи, реальный ход, электрическая схема и монтажные размеры не подтверждены; это статическая визуальная сборка, не заводская CAD. Применимость уточнять по VIN.",
+      "description": "Оригинальная учебная реконструкция заднего стеклоподъёмника EXZ10. Руководство (стр. 141) показывает одну вертикальную направляющую, центральную опору стекла и отдельный электродвигатель. Профиль, крепёж, габариты, каретка, корпус привода и расположение деталей оценочные. Фотографии снятого узла 69840-46010 (EXZ15, 2002) дополнительно подтверждают тросы, шкивы, круглый корпус барабана и форму двигателя; точная намотка, зубчатая передача, реальный ход, электрическая схема и монтажные размеры не подтверждены; это статическая визуальная сборка, не заводская CAD. Применимость уточнять по VIN.",
       "sources": [
+        "https://ap25.ru/zapchasti/product-steklopodyemnik-toyota-raum-exz15-5e-fe-art-a16-139297/",
+        "https://store.shopping.yahoo.co.jp/hrk-j-parts/000004801213420.html",
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=141",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705"
       ],
@@ -174118,7 +175054,7 @@
               "position": [
                 0.677081645,
                 0.579727888,
-                -1.99182111
+                -1.991922855
               ],
               "rotation": [
                 0,
@@ -174137,7 +175073,7 @@
               "position": [
                 0.66663149,
                 0.50500001,
-                -2.000029206
+                -2.001296759
               ],
               "rotation": [
                 0,
@@ -174194,7 +175130,7 @@
               "position": [
                 0.660549074,
                 0.338999987,
-                -2.052000046
+                -2.051500082
               ],
               "rotation": [
                 0,
@@ -174294,8 +175230,8 @@
               "partId": "body.structure.slide_regulator_motor_can_rh",
               "position": [
                 0.623549998,
-                0.296999991,
-                -2.059999943
+                0.295081347,
+                -2.069129586
               ],
               "rotation": [
                 0,
@@ -174313,8 +175249,8 @@
               "partId": "body.structure.slide_regulator_motor_endcap_rh",
               "position": [
                 0.623549998,
-                0.279350013,
-                -2.059999943
+                0.279599994,
+                -2.073999882
               ],
               "rotation": [
                 0,
@@ -174331,9 +175267,9 @@
               "id": "motor-connector-rh",
               "partId": "body.structure.slide_regulator_motor_connector_rh",
               "position": [
-                0.623549998,
-                0.271499991,
-                -2.069999933
+                0.603550017,
+                0.293000013,
+                -2.069000006
               ],
               "rotation": [
                 0,
@@ -174350,9 +175286,9 @@
               "id": "motor-lead-rh",
               "partId": "body.structure.slide_regulator_motor_lead_rh",
               "position": [
-                0.620471299,
-                0.267167509,
-                -2.03935802
+                0.594433844,
+                0.286990836,
+                -2.050812721
               ],
               "rotation": [
                 0,
@@ -174368,8 +175304,299 @@
           ]
         },
         {
+          "id": "rh-cable",
+          "title": "Тросы, барабан, оболочки и вилки правой двери",
+          "instances": [
+            {
+              "id": "pulley-fork-upper-rh",
+              "partId": "body.structure.slide_regulator_pulley_fork_upper_rh",
+              "position": [
+                0.632499993,
+                0.579999983,
+                -1.996630073
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.11,
+                -0.02
+              ]
+            },
+            {
+              "id": "pulley-fork-lower-rh",
+              "partId": "body.structure.slide_regulator_pulley_fork_lower_rh",
+              "position": [
+                0.632499993,
+                0.310000002,
+                -2.017501354
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.11,
+                -0.02
+              ]
+            },
+            {
+              "id": "cable-carrier-insert-rh",
+              "partId": "body.structure.slide_regulator_cable_carrier_insert_rh",
+              "position": [
+                0.62954998,
+                0.555999994,
+                -1.998501956
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.08,
+                0.035
+              ]
+            },
+            {
+              "id": "drum-shell-rh",
+              "partId": "body.structure.slide_regulator_drum_shell_rh",
+              "position": [
+                0.641049981,
+                0.338999987,
+                -2.059999943
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.055,
+                -0.03
+              ]
+            },
+            {
+              "id": "drum-spool-rh",
+              "partId": "body.structure.slide_regulator_drum_spool_rh",
+              "position": [
+                0.641049981,
+                0.339000002,
+                -2.060000062
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.065,
+                -0.05
+              ]
+            },
+            {
+              "id": "drum-cover-rh",
+              "partId": "body.structure.slide_regulator_drum_cover_rh",
+              "position": [
+                0.647350013,
+                0.338999987,
+                -2.059999943
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                -0.04,
+                -0.035
+              ]
+            },
+            {
+              "id": "drum-cover-bush-rh",
+              "partId": "body.structure.slide_regulator_drum_cover_bush_rh",
+              "position": [
+                0.649649978,
+                0.338999987,
+                -2.059999943
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.23,
+                -0.035,
+                -0.035
+              ]
+            },
+            {
+              "id": "cable-upper-rh",
+              "partId": "body.structure.slide_regulator_cable_upper_rh",
+              "position": [
+                0.635950655,
+                0.464596465,
+                -2.031040549
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.02,
+                -0.055
+              ]
+            },
+            {
+              "id": "cable-lower-rh",
+              "partId": "body.structure.slide_regulator_cable_lower_rh",
+              "position": [
+                0.637999982,
+                0.422429651,
+                -2.032478034
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                -0.02,
+                0.055
+              ]
+            },
+            {
+              "id": "sheath-upper-rh",
+              "partId": "body.structure.slide_regulator_sheath_upper_rh",
+              "position": [
+                0.633933872,
+                0.386994764,
+                -2.028896093
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.045,
+                -0.09
+              ]
+            },
+            {
+              "id": "sheath-lower-rh",
+              "partId": "body.structure.slide_regulator_sheath_lower_rh",
+              "position": [
+                0.636549979,
+                0.317999989,
+                -2.038500071
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0.09
+              ]
+            },
+            {
+              "id": "ferrule-upper-rh",
+              "partId": "body.structure.slide_regulator_ferrule_upper_rh",
+              "position": [
+                0.636891514,
+                0.357920602,
+                -2.039683104
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.08,
+                -0.1
+              ]
+            },
+            {
+              "id": "ferrule-lower-rh",
+              "partId": "body.structure.slide_regulator_ferrule_lower_rh",
+              "position": [
+                0.639754027,
+                0.321123794,
+                -2.043605447
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.08,
+                0.1
+              ]
+            },
+            {
+              "id": "end-block-upper-rh",
+              "partId": "body.structure.slide_regulator_end_block_upper_rh",
+              "position": [
+                0.632950008,
+                0.568000019,
+                -1.988156319
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.1,
+                0.07
+              ]
+            },
+            {
+              "id": "end-block-lower-rh",
+              "partId": "body.structure.slide_regulator_end_block_lower_rh",
+              "position": [
+                0.632950008,
+                0.545000017,
+                -1.990152597
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                -0.05,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
           "id": "rh-hardware",
-          "title": "Ролик, ось, ограничители, крепёж правой двери",
+          "title": "Ролики, оси, ограничители, крепёж правой двери",
           "instances": [
             {
               "id": "roller-rh",
@@ -174377,7 +175604,7 @@
               "position": [
                 0.64655,
                 0.5690000000000001,
-                -1.997225
+                -1.9974284685224342
               ],
               "rotation": [
                 0,
@@ -174396,7 +175623,7 @@
               "position": [
                 0.6533499999999999,
                 0.5690000000000001,
-                -1.997225
+                -1.9974284685224342
               ],
               "rotation": [
                 0,
@@ -174415,7 +175642,7 @@
               "position": [
                 0.64655,
                 0.309,
-                -2.017509090909091
+                -2.0175469937897184
               ],
               "rotation": [
                 0,
@@ -174434,7 +175661,7 @@
               "position": [
                 0.64655,
                 0.585,
-                -1.9962916666666668
+                -1.996303390752358
               ],
               "rotation": [
                 0,
@@ -174712,6 +175939,158 @@
                 0.03,
                 0.035
               ]
+            },
+            {
+              "id": "cable-pulley-rh-upper",
+              "partId": "body.structure.slide_regulator_cable_pulley",
+              "position": [
+                0.6329499999999999,
+                0.58,
+                -1.9966300922219131
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-pin-rh-upper",
+              "partId": "body.structure.slide_regulator_cable_pulley_pin",
+              "position": [
+                0.6329499999999999,
+                0.58,
+                -1.9966300922219131
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-washer-rh-upper-1",
+              "partId": "body.structure.slide_regulator_cable_pulley_washer",
+              "position": [
+                0.6296999999999999,
+                0.58,
+                -1.9966300922219131
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-washer-rh-upper-2",
+              "partId": "body.structure.slide_regulator_cable_pulley_washer",
+              "position": [
+                0.6362,
+                0.58,
+                -1.9966300922219131
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-rh-lower",
+              "partId": "body.structure.slide_regulator_cable_pulley",
+              "position": [
+                0.6329499999999999,
+                0.31,
+                -2.0175013043431256
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-pin-rh-lower",
+              "partId": "body.structure.slide_regulator_cable_pulley_pin",
+              "position": [
+                0.6329499999999999,
+                0.31,
+                -2.0175013043431256
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-washer-rh-lower-1",
+              "partId": "body.structure.slide_regulator_cable_pulley_washer",
+              "position": [
+                0.6296999999999999,
+                0.31,
+                -2.0175013043431256
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-washer-rh-lower-2",
+              "partId": "body.structure.slide_regulator_cable_pulley_washer",
+              "position": [
+                0.6362,
+                0.31,
+                -2.0175013043431256
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.03,
+                0.035
+              ]
             }
           ]
         },
@@ -174889,6 +176268,21 @@
         "motor-endcap-rh",
         "motor-connector-rh",
         "motor-lead-rh",
+        "pulley-fork-upper-rh",
+        "pulley-fork-lower-rh",
+        "cable-carrier-insert-rh",
+        "drum-shell-rh",
+        "drum-spool-rh",
+        "drum-cover-rh",
+        "drum-cover-bush-rh",
+        "cable-upper-rh",
+        "cable-lower-rh",
+        "sheath-upper-rh",
+        "sheath-lower-rh",
+        "ferrule-upper-rh",
+        "ferrule-lower-rh",
+        "end-block-upper-rh",
+        "end-block-lower-rh",
         "roller-rh",
         "pin-rh",
         "stop-rh-1",
@@ -174907,6 +176301,14 @@
         "bolt-rh-motor",
         "washer-rh-motor",
         "nut-rh-motor",
+        "cable-pulley-rh-upper",
+        "cable-pulley-pin-rh-upper",
+        "cable-pulley-washer-rh-upper-1",
+        "cable-pulley-washer-rh-upper-2",
+        "cable-pulley-rh-lower",
+        "cable-pulley-pin-rh-lower",
+        "cable-pulley-washer-rh-lower-1",
+        "cable-pulley-washer-rh-lower-2",
         "existing-moving-rh",
         "existing-shoe-rh",
         "existing-shoe-pad-rh"
@@ -174915,10 +176317,12 @@
     {
       "id": "body_slide_regulator_lh",
       "title": "Стеклоподъёмник левой сдвижной двери Toyota Raum EXZ10",
-      "subtitle": "Одинарная направляющая · каретка · электродвигатель · крепления",
+      "subtitle": "Одинарная направляющая · каретка · тросовый барабан · электродвигатель · крепления",
       "group": "structure",
-      "description": "Оригинальная учебная реконструкция заднего стеклоподъёмника EXZ10. Руководство (стр. 141) показывает одну вертикальную направляющую, центральную опору стекла и отдельный электродвигатель. Профиль, крепёж, габариты, каретка, корпус привода и расположение деталей оценочные. Тип внутренней передачи, реальный ход, электрическая схема и монтажные размеры не подтверждены; это статическая визуальная сборка, не заводская CAD. Применимость уточнять по VIN.",
+      "description": "Оригинальная учебная реконструкция заднего стеклоподъёмника EXZ10. Руководство (стр. 141) показывает одну вертикальную направляющую, центральную опору стекла и отдельный электродвигатель. Профиль, крепёж, габариты, каретка, корпус привода и расположение деталей оценочные. Фотографии снятого узла 69840-46010 (EXZ15, 2002) дополнительно подтверждают тросы, шкивы, круглый корпус барабана и форму двигателя; точная намотка, зубчатая передача, реальный ход, электрическая схема и монтажные размеры не подтверждены; это статическая визуальная сборка, не заводская CAD. Применимость уточнять по VIN.",
       "sources": [
+        "https://ap25.ru/zapchasti/product-steklopodyemnik-toyota-raum-exz15-5e-fe-art-a16-139297/",
+        "https://store.shopping.yahoo.co.jp/hrk-j-parts/000004801213420.html",
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=141",
         "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705"
       ],
@@ -174957,7 +176361,7 @@
               "position": [
                 -0.883981645,
                 0.579727888,
-                -1.99182111
+                -1.991922855
               ],
               "rotation": [
                 0,
@@ -174976,7 +176380,7 @@
               "position": [
                 -0.873531491,
                 0.50500001,
-                -2.000029206
+                -2.001296759
               ],
               "rotation": [
                 0,
@@ -175033,7 +176437,7 @@
               "position": [
                 -0.867449075,
                 0.338999987,
-                -2.052000046
+                -2.051500082
               ],
               "rotation": [
                 0,
@@ -175132,9 +176536,9 @@
               "id": "motor-can-lh",
               "partId": "body.structure.slide_regulator_motor_can_lh",
               "position": [
-                -0.830449998,
-                0.296999991,
-                -2.059999943
+                -0.830450058,
+                0.295081347,
+                -2.069129586
               ],
               "rotation": [
                 0,
@@ -175152,8 +176556,8 @@
               "partId": "body.structure.slide_regulator_motor_endcap_lh",
               "position": [
                 -0.830449998,
-                0.279350013,
-                -2.059999943
+                0.279599994,
+                -2.073999882
               ],
               "rotation": [
                 0,
@@ -175170,9 +176574,9 @@
               "id": "motor-connector-lh",
               "partId": "body.structure.slide_regulator_motor_connector_lh",
               "position": [
-                -0.830449998,
-                0.271499991,
-                -2.069999933
+                -0.810450017,
+                0.293000013,
+                -2.069000006
               ],
               "rotation": [
                 0,
@@ -175189,9 +176593,9 @@
               "id": "motor-lead-lh",
               "partId": "body.structure.slide_regulator_motor_lead_lh",
               "position": [
-                -0.827371329,
-                0.267167509,
-                -2.03935802
+                -0.801333845,
+                0.286990836,
+                -2.050812721
               ],
               "rotation": [
                 0,
@@ -175207,8 +176611,299 @@
           ]
         },
         {
+          "id": "lh-cable",
+          "title": "Тросы, барабан, оболочки и вилки левой двери",
+          "instances": [
+            {
+              "id": "pulley-fork-upper-lh",
+              "partId": "body.structure.slide_regulator_pulley_fork_upper_lh",
+              "position": [
+                -0.839399993,
+                0.579999983,
+                -1.996630073
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.11,
+                -0.02
+              ]
+            },
+            {
+              "id": "pulley-fork-lower-lh",
+              "partId": "body.structure.slide_regulator_pulley_fork_lower_lh",
+              "position": [
+                -0.839399993,
+                0.310000002,
+                -2.017501354
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.11,
+                -0.02
+              ]
+            },
+            {
+              "id": "cable-carrier-insert-lh",
+              "partId": "body.structure.slide_regulator_cable_carrier_insert_lh",
+              "position": [
+                -0.836449981,
+                0.555999994,
+                -1.998501956
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.08,
+                0.035
+              ]
+            },
+            {
+              "id": "drum-shell-lh",
+              "partId": "body.structure.slide_regulator_drum_shell_lh",
+              "position": [
+                -0.847949982,
+                0.338999987,
+                -2.059999943
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.055,
+                -0.03
+              ]
+            },
+            {
+              "id": "drum-spool-lh",
+              "partId": "body.structure.slide_regulator_drum_spool_lh",
+              "position": [
+                -0.847949982,
+                0.339000002,
+                -2.060000062
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                -0.065,
+                -0.05
+              ]
+            },
+            {
+              "id": "drum-cover-lh",
+              "partId": "body.structure.slide_regulator_drum_cover_lh",
+              "position": [
+                -0.854250014,
+                0.338999987,
+                -2.059999943
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                -0.04,
+                -0.035
+              ]
+            },
+            {
+              "id": "drum-cover-bush-lh",
+              "partId": "body.structure.slide_regulator_drum_cover_bush_lh",
+              "position": [
+                -0.856549978,
+                0.338999987,
+                -2.059999943
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.23,
+                -0.035,
+                -0.035
+              ]
+            },
+            {
+              "id": "cable-upper-lh",
+              "partId": "body.structure.slide_regulator_cable_upper_lh",
+              "position": [
+                -0.842850685,
+                0.464596465,
+                -2.031040549
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.02,
+                -0.055
+              ]
+            },
+            {
+              "id": "cable-lower-lh",
+              "partId": "body.structure.slide_regulator_cable_lower_lh",
+              "position": [
+                -0.844900012,
+                0.422429651,
+                -2.032478034
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.02,
+                0.055
+              ]
+            },
+            {
+              "id": "sheath-upper-lh",
+              "partId": "body.structure.slide_regulator_sheath_upper_lh",
+              "position": [
+                -0.840833902,
+                0.386994764,
+                -2.028896093
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.045,
+                -0.09
+              ]
+            },
+            {
+              "id": "sheath-lower-lh",
+              "partId": "body.structure.slide_regulator_sheath_lower_lh",
+              "position": [
+                -0.84345001,
+                0.317999989,
+                -2.038500071
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0.09
+              ]
+            },
+            {
+              "id": "ferrule-upper-lh",
+              "partId": "body.structure.slide_regulator_ferrule_upper_lh",
+              "position": [
+                -0.843791574,
+                0.357920602,
+                -2.039683104
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.08,
+                -0.1
+              ]
+            },
+            {
+              "id": "ferrule-lower-lh",
+              "partId": "body.structure.slide_regulator_ferrule_lower_lh",
+              "position": [
+                -0.846654058,
+                0.321123794,
+                -2.043605447
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.08,
+                0.1
+              ]
+            },
+            {
+              "id": "end-block-upper-lh",
+              "partId": "body.structure.slide_regulator_end_block_upper_lh",
+              "position": [
+                -0.839850008,
+                0.568000019,
+                -1.988156319
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.1,
+                0.07
+              ]
+            },
+            {
+              "id": "end-block-lower-lh",
+              "partId": "body.structure.slide_regulator_end_block_lower_lh",
+              "position": [
+                -0.839850008,
+                0.545000017,
+                -1.990152597
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                -0.05,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
           "id": "lh-hardware",
-          "title": "Ролик, ось, ограничители, крепёж левой двери",
+          "title": "Ролики, оси, ограничители, крепёж левой двери",
           "instances": [
             {
               "id": "roller-lh",
@@ -175216,7 +176911,7 @@
               "position": [
                 -0.85345,
                 0.5690000000000001,
-                -1.997225
+                -1.9974284685224342
               ],
               "rotation": [
                 0,
@@ -175235,7 +176930,7 @@
               "position": [
                 -0.8602500000000001,
                 0.5690000000000001,
-                -1.997225
+                -1.9974284685224342
               ],
               "rotation": [
                 0,
@@ -175254,7 +176949,7 @@
               "position": [
                 -0.85345,
                 0.309,
-                -2.017509090909091
+                -2.0175469937897184
               ],
               "rotation": [
                 0,
@@ -175273,7 +176968,7 @@
               "position": [
                 -0.85345,
                 0.585,
-                -1.9962916666666668
+                -1.996303390752358
               ],
               "rotation": [
                 0,
@@ -175551,6 +177246,158 @@
                 0.03,
                 0.035
               ]
+            },
+            {
+              "id": "cable-pulley-lh-upper",
+              "partId": "body.structure.slide_regulator_cable_pulley",
+              "position": [
+                -0.83985,
+                0.58,
+                -1.9966300922219131
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-pin-lh-upper",
+              "partId": "body.structure.slide_regulator_cable_pulley_pin",
+              "position": [
+                -0.83985,
+                0.58,
+                -1.9966300922219131
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-washer-lh-upper-1",
+              "partId": "body.structure.slide_regulator_cable_pulley_washer",
+              "position": [
+                -0.8366,
+                0.58,
+                -1.9966300922219131
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-washer-lh-upper-2",
+              "partId": "body.structure.slide_regulator_cable_pulley_washer",
+              "position": [
+                -0.8431000000000001,
+                0.58,
+                -1.9966300922219131
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-lh-lower",
+              "partId": "body.structure.slide_regulator_cable_pulley",
+              "position": [
+                -0.83985,
+                0.31,
+                -2.0175013043431256
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-pin-lh-lower",
+              "partId": "body.structure.slide_regulator_cable_pulley_pin",
+              "position": [
+                -0.83985,
+                0.31,
+                -2.0175013043431256
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-washer-lh-lower-1",
+              "partId": "body.structure.slide_regulator_cable_pulley_washer",
+              "position": [
+                -0.8366,
+                0.31,
+                -2.0175013043431256
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "cable-pulley-washer-lh-lower-2",
+              "partId": "body.structure.slide_regulator_cable_pulley_washer",
+              "position": [
+                -0.8431000000000001,
+                0.31,
+                -2.0175013043431256
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.03,
+                0.035
+              ]
             }
           ]
         },
@@ -175728,6 +177575,21 @@
         "motor-endcap-lh",
         "motor-connector-lh",
         "motor-lead-lh",
+        "pulley-fork-upper-lh",
+        "pulley-fork-lower-lh",
+        "cable-carrier-insert-lh",
+        "drum-shell-lh",
+        "drum-spool-lh",
+        "drum-cover-lh",
+        "drum-cover-bush-lh",
+        "cable-upper-lh",
+        "cable-lower-lh",
+        "sheath-upper-lh",
+        "sheath-lower-lh",
+        "ferrule-upper-lh",
+        "ferrule-lower-lh",
+        "end-block-upper-lh",
+        "end-block-lower-lh",
         "roller-lh",
         "pin-lh",
         "stop-lh-1",
@@ -175746,6 +177608,14 @@
         "bolt-lh-motor",
         "washer-lh-motor",
         "nut-lh-motor",
+        "cable-pulley-lh-upper",
+        "cable-pulley-pin-lh-upper",
+        "cable-pulley-washer-lh-upper-1",
+        "cable-pulley-washer-lh-upper-2",
+        "cable-pulley-lh-lower",
+        "cable-pulley-pin-lh-lower",
+        "cable-pulley-washer-lh-lower-1",
+        "cable-pulley-washer-lh-lower-2",
         "existing-moving-lh",
         "existing-shoe-lh",
         "existing-shoe-pad-lh"

@@ -2,8 +2,8 @@
 import json,copy
 from pathlib import Path
 P=Path(__file__).resolve().parent
-src=['https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=141','https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705']
-cert='Оригинальная учебная реконструкция заднего стеклоподъёмника EXZ10. Руководство (стр. 141) показывает одну вертикальную направляющую, центральную опору стекла и отдельный электродвигатель. Профиль, крепёж, габариты, каретка, корпус привода и расположение деталей оценочные. Тип внутренней передачи, реальный ход, электрическая схема и монтажные размеры не подтверждены; это статическая визуальная сборка, не заводская CAD. Применимость уточнять по VIN.'
+src=['https://ap25.ru/zapchasti/product-steklopodyemnik-toyota-raum-exz15-5e-fe-art-a16-139297/','https://store.shopping.yahoo.co.jp/hrk-j-parts/000004801213420.html','https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=141','https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705']
+cert='Оригинальная учебная реконструкция заднего стеклоподъёмника EXZ10. Руководство (стр. 141) показывает одну вертикальную направляющую, центральную опору стекла и отдельный электродвигатель. Профиль, крепёж, габариты, каретка, корпус привода и расположение деталей оценочные. Фотографии снятого узла 69840-46010 (EXZ15, 2002) дополнительно подтверждают тросы, шкивы, круглый корпус барабана и форму двигателя; точная намотка, зубчатая передача, реальный ход, электрическая схема и монтажные размеры не подтверждены; это статическая визуальная сборка, не заводская CAD. Применимость уточнять по VIN.'
 data=json.loads((P/'body_slide_regulator_positions.json').read_text());pos=data['assets']
 def pid(n):return 'body.structure.slide_regulator_'+n.replace('-','_')
 rows=[
@@ -20,19 +20,35 @@ rows=[
 ('motor-endcap','Торцевая крышка электродвигателя','Motor end cap','motor',(-.04,-.19,-.08)),
 ('motor-connector','Корпус разъёма двигателя','Motor connector shell','motor',(-.08,-.18,.025)),
 ('motor-lead','Гибкий провод электродвигателя','Motor pigtail','motor',(-.12,-.18,.08)),
-('motor-mount','Опора электродвигателя','Motor support','guide',(-.07,-.035,-.07))]
+('motor-mount','Опора электродвигателя','Motor support','guide',(-.07,-.035,-.07)),
+('pulley-fork-upper','Верхняя вилка тросового ролика','Upper cable pulley fork','cable',(-.05,.11,-.02)),
+('pulley-fork-lower','Нижняя вилка тросового ролика','Lower cable pulley fork','cable',(-.05,-.11,-.02)),
+('cable-carrier-insert','Светлая полимерная вставка каретки','Polymer cable carriage insert','cable',(-.09,.08,.035)),
+('drum-shell','Кольцевой корпус тросового барабана с окнами','Cable drum annular housing','cable',(.10,-.055,-.03)),
+('drum-spool','Барабан с двумя раздельными канавками','Two groove cable drum','cable',(.15,-.065,-.05)),
+('drum-cover','Круглая крышка барабана','Round cable drum cover','cable',(.20,-.04,-.035)),
+('drum-cover-bush','Втулка крышки барабана','Drum cover bush','cable',(.23,-.035,-.035)),
+('cable-upper','Стальной трос верхнего плеча','Upper steel cable','cable',(-.07,.02,-.055)),
+('cable-lower','Стальной трос нижнего плеча','Lower steel cable','cable',(.08,-.02,.055)),
+('sheath-upper','Полая оболочка верхнего троса','Upper hollow Bowden sheath','cable',(-.10,.045,-.09)),
+('sheath-lower','Полая оболочка нижнего троса','Lower hollow Bowden sheath','cable',(.10,-.045,.09)),
+('ferrule-upper','Наконечник оболочки верхнего троса','Upper sheath ferrule','cable',(-.10,.08,-.10)),
+('ferrule-lower','Наконечник оболочки нижнего троса','Lower sheath ferrule','cable',(.10,-.08,.10)),
+('end-block-upper','Полимерный упор верхнего конца троса','Upper cable end block','cable',(-.12,.10,.07)),
+('end-block-lower','Полимерный упор нижнего конца троса','Lower cable end block','cable',(-.13,-.05,.06))]
 rp=P/'parts.json';reg=json.loads(rp.read_text());new=[];groups={}
 def group(side,g):
- return groups.setdefault(side+'-'+g,dict(id=side+'-'+g,title=({'guide':'Вертикальная направляющая, каретка и опоры','motor':'Электродвигатель и корпус редуктора','hardware':'Ролик, ось, ограничители, крепёж','context':'Существующее стекло, башмак и дверные панели'}[g]+' '+('правой' if side=='rh' else 'левой')+' двери'),instances=[]))
+ return groups.setdefault(side+'-'+g,dict(id=side+'-'+g,title=({'guide':'Вертикальная направляющая, каретка и опоры','motor':'Электродвигатель и корпус редуктора','hardware':'Ролики, оси, ограничители, крепёж','cable':'Тросы, барабан, оболочки и вилки','context':'Существующее стекло, башмак и дверные панели'}[g]+' '+('правой' if side=='rh' else 'левой')+' двери'),instances=[]))
 def part(n,ru,en,ref):
  asset='public/parts/raum-5efe/body-slide-reg-'+n+'.glb';assert (P.parent.parent/asset).exists(),n
  new.append(dict(id=pid(n),nameRu=ru,nameEn=en,asset=asset,variant='Toyota Raum EXZ10 1999–2002 2WD; учебная реконструкция',oemReference=ref,dimensionsMm=None,origin='glTF metres, local centre; common body datum',sources=src,geometryCertainty=cert,minimumTriangles=24))
 for side,s,ru in [('rh',1,'правой'),('lh',-1,'левой')]:
  for key,title,en,g,ex in rows:
   n=key+'-'+side;ref=('69803-46010 / 69830-46010' if s>0 else '69804-46010 / 69840-46010')+' (состав узла, реконструкция)'
+  if g=='motor':ref=('85710-46010' if s>0 else '85720-46010')+' (маркировка мотора на фото; внутренние детали оценочные)'
   part(n,title+' '+ru+' сдвижной двери',en+' '+side.upper(),ref)
   group(side,g)['instances'].append(dict(id=n,partId=pid(n),position=pos[n],rotation=[0,0,0],explode=[s*ex[0],ex[1],ex[2]]))
-for n,ru,en,ref in [('roller','Направляющий ролик каретки','Guide carriage roller','Состав регулятора (реконструкция)'),('pin','Ось ролика каретки','Guide roller pin','69868-46010 (каталог; форма оценочная)'),('stop','Эластичный ограничитель направляющей','Elastomer guide stop','Состав регулятора (реконструкция)'),('bolt','Болт крепления стеклоподъёмника','Regulator mounting bolt','Крепёж (оценочная форма)'),('washer','Шайба крепления стеклоподъёмника','Regulator mounting washer','Крепёж (оценочная форма)'),('nut','Гайка крепления стеклоподъёмника','Regulator mounting nut','Крепёж (оценочная форма)')]:part(n,ru,en,ref)
+for n,ru,en,ref in [('roller','Направляющий ролик каретки','Guide carriage roller','Состав регулятора (реконструкция)'),('pin','Ось ролика каретки','Guide roller pin','69868-46010 (каталог; форма оценочная)'),('stop','Эластичный ограничитель направляющей','Elastomer guide stop','Состав регулятора (реконструкция)'),('bolt','Болт крепления стеклоподъёмника','Regulator mounting bolt','Крепёж (оценочная форма)'),('washer','Шайба крепления стеклоподъёмника','Regulator mounting washer','Крепёж (оценочная форма)'),('nut','Гайка крепления стеклоподъёмника','Regulator mounting nut','Крепёж (оценочная форма)'),('cable-pulley','Канавочный ролик троса','Grooved cable pulley','Состав регулятора (реконструкция)'),('cable-pulley-pin','Ось тросового ролика','Cable pulley axle','Состав регулятора (реконструкция)'),('cable-pulley-washer','Упорная шайба тросового ролика','Cable pulley thrust washer','Крепёж (оценочная форма)')]:part(n,ru,en,ref)
 for x in data['shared']:group(x['side'],'hardware')['instances'].append(dict(id=x['id'],partId=pid(x['name']),position=x['p'],rotation=x['rot'],explode=x['ex']))
 reg['parts']=[p for p in reg['parts'] if not p['id'].startswith('body.structure.slide_regulator_')]+new;rp.write_text(json.dumps(reg,ensure_ascii=False,indent=2)+'\n')
 vp=P/'vehicle_layouts.json';vd=json.loads(vp.read_text());car=next(a for a in vd['assemblies'] if a['id']=='vehicle_systems');existing={i['id']:i for g in car['groups'] for i in g['instances']};canonical={}
@@ -42,7 +58,7 @@ for side in ('rh','lh'):
   group(side,'context')['instances'].append(dict(id=name,partId=i['partId'],position=i['position'],rotation=i['rotation'],explode=i['explode']))
 def local(id,title,pick,direction):
  gg=copy.deepcopy([g for g in groups.values() if pick(g['id'])])
- return dict(id=id,title=title,subtitle='Одинарная направляющая · каретка · электродвигатель · крепления',group='structure',description=cert,sources=src,direction=direction,groups=gg,initialVisible=[i['id'] for g in gg for i in g['instances'] if not i['id'].startswith('existing-') or any(k in i['id'] for k in ('moving','shoe'))])
+ return dict(id=id,title=title,subtitle='Одинарная направляющая · каретка · тросовый барабан · электродвигатель · крепления',group='structure',description=cert,sources=src,direction=direction,groups=gg,initialVisible=[i['id'] for g in gg for i in g['instances'] if not i['id'].startswith('existing-') or any(k in i['id'] for k in ('moving','shoe'))])
 a=local('body_slide_regulator','Стеклоподъёмники сдвижных дверей Toyota Raum EXZ10',lambda g:True,[1.5,.5,.8])
 r=local('body_slide_regulator_rh','Стеклоподъёмник правой сдвижной двери Toyota Raum EXZ10',lambda g:g.startswith('rh-'),[-1.5,.35,.55]);l=local('body_slide_regulator_lh','Стеклоподъёмник левой сдвижной двери Toyota Raum EXZ10',lambda g:g.startswith('lh-'),[1.5,.35,.55])
 ap=P/'assemblies.json';ad=json.loads(ap.read_text());ids={x['id'] for x in [a,r,l]};ad['assemblies']=[x for x in ad['assemblies'] if x['id'] not in ids]+[a,r,l];ap.write_text(json.dumps(ad,ensure_ascii=False,indent=2)+'\n')
