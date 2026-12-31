@@ -17,7 +17,7 @@ black=material('Sector gear guard polymer',(.05,.06,.065,1),.05,.58)
 instances=[]
 def at(s,x,y,z):return (CX+s*x,y,z)
 def own(n,obs,side,g,ex):
- save(n,obs)
+ save(n,obs,tuple(a*1000 for a in {'drive-plate-rh': [0.688690633, 0.300999999, -1.155000031], 'drive-plate-lh': [-0.895590633, 0.300999999, -1.155000031]}[n]) if n.startswith('drive-plate-') else None)
  instances.append(dict(name=n,id=n,p=pos[n],side=side,g=g,ex=ex,rot=[0,0,0]))
 def add(n,id,s,side,x,y,z,g,ex):
  instances.append(dict(name=n,id=id+'-'+side,p=[round(a*.001,9) for a in at(s,x,y,z)],side=side,g=g,ex=ex,rot=[0,0,0] if s==1 else [0,pi,0]))
@@ -94,8 +94,10 @@ for side,s in [('rh',1),('lh',-1)]:
  # Drive mounting plate, with central pivot and two genuine mounting ears.
  # Plate attaches to the existing lower door stamp; two lands are below the
  # service aperture rather than clashing with its edges.
- q=plate('regulator.'+side+'.drive_plate',s,800.5,3.2,[(292,-1202),(331,-1202),(343,-1178),(333,-1145),(277,-1094),(260,-1094),(260,-1220),(278,-1220)],grey)
+ q=plate('regulator.'+side+'.drive_plate',s,800.5,3.2,[(292,-1202),(331,-1202),(343,-1178),(355,-1145),(358,-1125),(355,-1093),(335,-1077),(298,-1083),(277,-1094),(260,-1094),(260,-1220),(278,-1220)],grey)
  cut(q,axis('_pivot_passage',5.15,25,at(s,800.5,Y0,Z0),bright))
+ cut(q,axis('_motor_output_passage',5.15,25,at(s,800.5,327.3336851353904,-1112.4897536693345),bright))
+ for yy,zz in [(306.3336851353904, -1098.4897536693345), (345.3336851353904, -1099.4897536693345), (313.3336851353904, -1134.4897536693345)]:cut(q,axis('_motor_mount_bore',3.65,25,at(s,800.5,yy,zz),bright))
  # Position the support tabs on the inner panel lands, with holes reserved
  # for bolts crossing panel and plate.
  objs=[q]

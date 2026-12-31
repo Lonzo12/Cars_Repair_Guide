@@ -131323,6 +131323,4828 @@
         "existing-shoe-a-lh",
         "existing-shoe-b-lh"
       ]
+    },
+    {
+      "id": "body_front_regulator_motors",
+      "title": "Мотор-редукторы передних стеклоподъёмников Toyota Raum EXZ10",
+      "subtitle": "Двигатель · якорь · щётки · червячный редуктор · шестерня",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция электрического стеклоподъёмника EXZ10. Компоновка мотор-редуктора по каталогу и внешнему виду узла; внутренние детали, размеры, число зубьев, магнитов, секций обмотки и контактов оценочные. Не подтверждены заводские размеры, распиновка и работа под нагрузкой. Точную комплектацию проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-window-regulator-hinge-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://autoparts.toyotadirect.com/products/product/cover-door-window-r-6985520010",
+        "https://hokkaido24.ru/toyota/raum/steklopodemnik/"
+      ],
+      "direction": [
+        1.5,
+        0.5,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "rh-mounts",
+          "title": "Защитный кожух и монтажные болты правой двери",
+          "instances": [
+            {
+              "id": "motor-bolt-21-rh",
+              "partId": "body.structure.door_motor_motor_bolt",
+              "position": [
+                0.68695,
+                0.306333685,
+                -1.098489754
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "motor-bolt18-rh",
+              "partId": "body.structure.door_motor_motor_bolt",
+              "position": [
+                0.68695,
+                0.345333685,
+                -1.099489754
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "motor-bolt-14-rh",
+              "partId": "body.structure.door_motor_motor_bolt",
+              "position": [
+                0.68695,
+                0.313333685,
+                -1.134489754
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "gear-guard-rh",
+              "partId": "body.structure.door_motor_gear_guard",
+              "position": [
+                0.710099995,
+                0.327333689,
+                -1.1124897
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-reducer",
+          "title": "Червячный редуктор и выходной вал правой двери",
+          "instances": [
+            {
+              "id": "reducer-case-rh",
+              "partId": "body.structure.door_motor_reducer_case_rh",
+              "position": [
+                0.674475014,
+                0.332108691,
+                -1.115239739
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "cover-screw0-rh",
+              "partId": "body.structure.door_motor_cover_bolt",
+              "position": [
+                0.65705,
+                0.347683685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.015,
+                0
+              ]
+            },
+            {
+              "id": "cover-screw2.09-rh",
+              "partId": "body.structure.door_motor_cover_bolt",
+              "position": [
+                0.65705,
+                0.317158685,
+                -1.094866137
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.015,
+                0
+              ]
+            },
+            {
+              "id": "cover-screw4.19-rh",
+              "partId": "body.structure.door_motor_cover_bolt",
+              "position": [
+                0.65705,
+                0.317158685,
+                -1.130113371
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.015,
+                0
+              ]
+            },
+            {
+              "id": "reducer-cover-rh",
+              "partId": "body.structure.door_motor_reducer_cover",
+              "position": [
+                0.655399978,
+                0.327297911,
+                -1.1124897
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "case-gasket-rh",
+              "partId": "body.structure.door_motor_case_seal",
+              "position": [
+                0.65632,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "wheel-rh",
+              "partId": "body.structure.door_motor_reduction_wheel",
+              "position": [
+                0.66755,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "output-axis-rh",
+              "partId": "body.structure.door_motor_output_shaft",
+              "position": [
+                0.68285,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "output-bush-rh",
+              "partId": "body.structure.door_motor_output_bushing",
+              "position": [
+                0.6918,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "output-thrust-rh",
+              "partId": "body.structure.door_motor_output_washer",
+              "position": [
+                0.67255,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "pinion-rh",
+              "partId": "body.structure.door_motor_pinion",
+              "position": [
+                0.706949979,
+                0.327321559,
+                -1.112528026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "worm-rh",
+              "partId": "body.structure.door_motor_worm",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.06,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-stator",
+          "title": "Корпус электромотора и магниты правой двери",
+          "instances": [
+            {
+              "id": "motor-cup-rh",
+              "partId": "body.structure.door_motor_motor_cup",
+              "position": [
+                0.667550027,
+                0.349783689,
+                -1.06273973
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                0,
+                0.12
+              ]
+            },
+            {
+              "id": "stator-magnet0-rh",
+              "partId": "body.structure.door_motor_magnet",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.061489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.0
+              ],
+              "explode": [
+                -0.07,
+                0.05,
+                0.09
+              ]
+            },
+            {
+              "id": "stator-magnet1-rh",
+              "partId": "body.structure.door_motor_magnet",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.061489754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0.07,
+                0.05,
+                0.09
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-electrical",
+          "title": "Щётки, коллектор и разъём правой двери",
+          "instances": [
+            {
+              "id": "brush-plate-rh",
+              "partId": "body.structure.door_motor_brush_plate",
+              "position": [
+                0.667550027,
+                0.349783689,
+                -1.088089705
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.045,
+                0.12
+              ]
+            },
+            {
+              "id": "connector-rh",
+              "partId": "body.structure.door_motor_connector",
+              "position": [
+                0.645150006,
+                0.349783689,
+                -1.082189798
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.04,
+                0.04
+              ]
+            },
+            {
+              "id": "terminal-1-rh",
+              "partId": "body.structure.door_motor_terminal",
+              "position": [
+                0.641749978,
+                0.347283691,
+                -1.082189798
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.04,
+                -0.0125
+              ]
+            },
+            {
+              "id": "terminal-2-rh",
+              "partId": "body.structure.door_motor_terminal",
+              "position": [
+                0.641749978,
+                0.352283686,
+                -1.082189798
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.04,
+                0.0125
+              ]
+            },
+            {
+              "id": "brush-guide-a-rh",
+              "partId": "body.structure.door_motor_brush_guide",
+              "position": [
+                0.659449995,
+                0.349783689,
+                -1.082489729
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.055,
+                0.08
+              ]
+            },
+            {
+              "id": "brush--1-rh",
+              "partId": "body.structure.door_motor_brush",
+              "position": [
+                0.6604,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.04,
+                0.08
+              ]
+            },
+            {
+              "id": "spring--1-rh",
+              "partId": "body.structure.door_motor_brush_spring",
+              "position": [
+                0.6571,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.045,
+                0.08
+              ]
+            },
+            {
+              "id": "brush-guide-b-rh",
+              "partId": "body.structure.door_motor_brush_guide",
+              "position": [
+                0.675650001,
+                0.349783689,
+                -1.082489729
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.055,
+                0.08
+              ]
+            },
+            {
+              "id": "brush-1-rh",
+              "partId": "body.structure.door_motor_brush",
+              "position": [
+                0.6747,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.04,
+                0.08
+              ]
+            },
+            {
+              "id": "spring-1-rh",
+              "partId": "body.structure.door_motor_brush_spring",
+              "position": [
+                0.678,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.045,
+                0.08
+              ]
+            },
+            {
+              "id": "segment1-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.0
+              ],
+              "explode": [
+                0.065,
+                0.0,
+                0.1
+              ]
+            },
+            {
+              "id": "segment2-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.6283185307179586
+              ],
+              "explode": [
+                0.052586104634371585,
+                0.03820604139901076,
+                0.1
+              ]
+            },
+            {
+              "id": "segment3-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                1.2566370614359172
+              ],
+              "explode": [
+                0.020086104634371583,
+                0.06181867355918498,
+                0.1
+              ]
+            },
+            {
+              "id": "segment4-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                1.8849555921538759
+              ],
+              "explode": [
+                -0.020086104634371577,
+                0.06181867355918499,
+                0.1
+              ]
+            },
+            {
+              "id": "segment5-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                2.5132741228718345
+              ],
+              "explode": [
+                -0.05258610463437158,
+                0.038206041399010765,
+                0.1
+              ]
+            },
+            {
+              "id": "segment6-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.065,
+                7.960204194457797e-18,
+                0.1
+              ]
+            },
+            {
+              "id": "segment7-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.7699111843077517
+              ],
+              "explode": [
+                -0.05258610463437159,
+                -0.03820604139901075,
+                0.1
+              ]
+            },
+            {
+              "id": "segment8-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                4.39822971502571
+              ],
+              "explode": [
+                -0.020086104634371594,
+                -0.06181867355918498,
+                0.1
+              ]
+            },
+            {
+              "id": "segment9-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                5.026548245743669
+              ],
+              "explode": [
+                0.02008610463437157,
+                -0.06181867355918499,
+                0.1
+              ]
+            },
+            {
+              "id": "segment10-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                5.654866776461628
+              ],
+              "explode": [
+                0.05258610463437158,
+                -0.03820604139901077,
+                0.1
+              ]
+            },
+            {
+              "id": "commutator-hub-rh",
+              "partId": "body.structure.door_motor_commutator_hub",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.045,
+                0.09
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-rotor",
+          "title": "Якорь с обмотками и подшипниками правой двери",
+          "instances": [
+            {
+              "id": "armature-core-rh",
+              "partId": "body.structure.door_motor_rotor_core",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0,
+                0.13
+              ]
+            },
+            {
+              "id": "coil1-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.0
+              ],
+              "explode": [
+                0.07,
+                0.0,
+                0.13
+              ]
+            },
+            {
+              "id": "coil2-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.6283185307179586
+              ],
+              "explode": [
+                0.05663118960624633,
+                0.041144967660473125,
+                0.13
+              ]
+            },
+            {
+              "id": "coil3-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                1.2566370614359172
+              ],
+              "explode": [
+                0.021631189606246323,
+                0.06657395614066075,
+                0.13
+              ]
+            },
+            {
+              "id": "coil4-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                1.8849555921538759
+              ],
+              "explode": [
+                -0.021631189606246316,
+                0.06657395614066076,
+                0.13
+              ]
+            },
+            {
+              "id": "coil5-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                2.5132741228718345
+              ],
+              "explode": [
+                -0.05663118960624632,
+                0.04114496766047313,
+                0.13
+              ]
+            },
+            {
+              "id": "coil6-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.07,
+                8.572527594031473e-18,
+                0.13
+              ]
+            },
+            {
+              "id": "coil7-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.7699111843077517
+              ],
+              "explode": [
+                -0.056631189606246336,
+                -0.04114496766047312,
+                0.13
+              ]
+            },
+            {
+              "id": "coil8-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                4.39822971502571
+              ],
+              "explode": [
+                -0.021631189606246333,
+                -0.06657395614066075,
+                0.13
+              ]
+            },
+            {
+              "id": "coil9-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                5.026548245743669
+              ],
+              "explode": [
+                0.02163118960624631,
+                -0.06657395614066076,
+                0.13
+              ]
+            },
+            {
+              "id": "coil10-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                5.654866776461628
+              ],
+              "explode": [
+                0.05663118960624632,
+                -0.04114496766047314,
+                0.13
+              ]
+            },
+            {
+              "id": "armature-shaft-rh",
+              "partId": "body.structure.door_motor_armature_shaft",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082309754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.03,
+                0.16
+              ]
+            },
+            {
+              "id": "armature-bearing0-rh",
+              "partId": "body.structure.door_motor_shaft_bearing",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.093889754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.03,
+                -0.06
+              ]
+            },
+            {
+              "id": "armature-bearing1-rh",
+              "partId": "body.structure.door_motor_shaft_bearing",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.038489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.03,
+                0.15
+              ]
+            },
+            {
+              "id": "armature-washer0-rh",
+              "partId": "body.structure.door_motor_armature_washer",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.089689754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.035,
+                -0.045
+              ]
+            },
+            {
+              "id": "armature-washer1-rh",
+              "partId": "body.structure.door_motor_armature_washer",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.041289754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.035,
+                0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-mounts",
+          "title": "Защитный кожух и монтажные болты левой двери",
+          "instances": [
+            {
+              "id": "motor-bolt-21-lh",
+              "partId": "body.structure.door_motor_motor_bolt",
+              "position": [
+                -0.89385,
+                0.306333685,
+                -1.098489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "motor-bolt18-lh",
+              "partId": "body.structure.door_motor_motor_bolt",
+              "position": [
+                -0.89385,
+                0.345333685,
+                -1.099489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "motor-bolt-14-lh",
+              "partId": "body.structure.door_motor_motor_bolt",
+              "position": [
+                -0.89385,
+                0.313333685,
+                -1.134489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "gear-guard-lh",
+              "partId": "body.structure.door_motor_gear_guard",
+              "position": [
+                -0.916999996,
+                0.327333689,
+                -1.1124897
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.12,
+                0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-reducer",
+          "title": "Червячный редуктор и выходной вал левой двери",
+          "instances": [
+            {
+              "id": "reducer-case-lh",
+              "partId": "body.structure.door_motor_reducer_case_lh",
+              "position": [
+                -0.881375015,
+                0.332108691,
+                -1.115239739
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "cover-screw0-lh",
+              "partId": "body.structure.door_motor_cover_bolt",
+              "position": [
+                -0.86395,
+                0.347683685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.015,
+                0
+              ]
+            },
+            {
+              "id": "cover-screw2.09-lh",
+              "partId": "body.structure.door_motor_cover_bolt",
+              "position": [
+                -0.86395,
+                0.317158685,
+                -1.094866137
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.015,
+                0
+              ]
+            },
+            {
+              "id": "cover-screw4.19-lh",
+              "partId": "body.structure.door_motor_cover_bolt",
+              "position": [
+                -0.86395,
+                0.317158685,
+                -1.130113371
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.015,
+                0
+              ]
+            },
+            {
+              "id": "reducer-cover-lh",
+              "partId": "body.structure.door_motor_reducer_cover",
+              "position": [
+                -0.862299979,
+                0.327297911,
+                -1.1124897
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "case-gasket-lh",
+              "partId": "body.structure.door_motor_case_seal",
+              "position": [
+                -0.86322,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "wheel-lh",
+              "partId": "body.structure.door_motor_reduction_wheel",
+              "position": [
+                -0.87445,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "output-axis-lh",
+              "partId": "body.structure.door_motor_output_shaft",
+              "position": [
+                -0.88975,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "output-bush-lh",
+              "partId": "body.structure.door_motor_output_bushing",
+              "position": [
+                -0.8987,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "output-thrust-lh",
+              "partId": "body.structure.door_motor_output_washer",
+              "position": [
+                -0.87945,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "pinion-lh",
+              "partId": "body.structure.door_motor_pinion",
+              "position": [
+                -0.91384998,
+                0.327321559,
+                -1.112528026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "worm-lh",
+              "partId": "body.structure.door_motor_worm",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.06,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-stator",
+          "title": "Корпус электромотора и магниты левой двери",
+          "instances": [
+            {
+              "id": "motor-cup-lh",
+              "partId": "body.structure.door_motor_motor_cup",
+              "position": [
+                -0.874450028,
+                0.349783689,
+                -1.06273973
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                0,
+                0.12
+              ]
+            },
+            {
+              "id": "stator-magnet0-lh",
+              "partId": "body.structure.door_motor_magnet",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.061489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.0
+              ],
+              "explode": [
+                0.07,
+                0.05,
+                0.09
+              ]
+            },
+            {
+              "id": "stator-magnet1-lh",
+              "partId": "body.structure.door_motor_magnet",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.061489754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.07,
+                0.05,
+                0.09
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-electrical",
+          "title": "Щётки, коллектор и разъём левой двери",
+          "instances": [
+            {
+              "id": "brush-plate-lh",
+              "partId": "body.structure.door_motor_brush_plate",
+              "position": [
+                -0.874450028,
+                0.349783689,
+                -1.088089705
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.045,
+                0.12
+              ]
+            },
+            {
+              "id": "connector-lh",
+              "partId": "body.structure.door_motor_connector",
+              "position": [
+                -0.852050006,
+                0.349783689,
+                -1.082189798
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.04,
+                0.04
+              ]
+            },
+            {
+              "id": "terminal-1-lh",
+              "partId": "body.structure.door_motor_terminal",
+              "position": [
+                -0.848649979,
+                0.347283691,
+                -1.082189798
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.04,
+                -0.0125
+              ]
+            },
+            {
+              "id": "terminal-2-lh",
+              "partId": "body.structure.door_motor_terminal",
+              "position": [
+                -0.848649979,
+                0.352283686,
+                -1.082189798
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.04,
+                0.0125
+              ]
+            },
+            {
+              "id": "brush-guide-a-lh",
+              "partId": "body.structure.door_motor_brush_guide",
+              "position": [
+                -0.866349995,
+                0.349783689,
+                -1.082489729
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.055,
+                0.08
+              ]
+            },
+            {
+              "id": "brush--1-lh",
+              "partId": "body.structure.door_motor_brush",
+              "position": [
+                -0.8673,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.04,
+                0.08
+              ]
+            },
+            {
+              "id": "spring--1-lh",
+              "partId": "body.structure.door_motor_brush_spring",
+              "position": [
+                -0.864,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.045,
+                0.08
+              ]
+            },
+            {
+              "id": "brush-guide-b-lh",
+              "partId": "body.structure.door_motor_brush_guide",
+              "position": [
+                -0.882550001,
+                0.349783689,
+                -1.082489729
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.055,
+                0.08
+              ]
+            },
+            {
+              "id": "brush-1-lh",
+              "partId": "body.structure.door_motor_brush",
+              "position": [
+                -0.8816,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.04,
+                0.08
+              ]
+            },
+            {
+              "id": "spring-1-lh",
+              "partId": "body.structure.door_motor_brush_spring",
+              "position": [
+                -0.8849,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.045,
+                0.08
+              ]
+            },
+            {
+              "id": "segment1-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.0
+              ],
+              "explode": [
+                -0.065,
+                0.0,
+                0.1
+              ]
+            },
+            {
+              "id": "segment2-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.6283185307179586
+              ],
+              "explode": [
+                -0.052586104634371585,
+                0.03820604139901076,
+                0.1
+              ]
+            },
+            {
+              "id": "segment3-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                1.2566370614359172
+              ],
+              "explode": [
+                -0.020086104634371583,
+                0.06181867355918498,
+                0.1
+              ]
+            },
+            {
+              "id": "segment4-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                1.8849555921538759
+              ],
+              "explode": [
+                0.020086104634371577,
+                0.06181867355918499,
+                0.1
+              ]
+            },
+            {
+              "id": "segment5-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                2.5132741228718345
+              ],
+              "explode": [
+                0.05258610463437158,
+                0.038206041399010765,
+                0.1
+              ]
+            },
+            {
+              "id": "segment6-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0.065,
+                7.960204194457797e-18,
+                0.1
+              ]
+            },
+            {
+              "id": "segment7-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.7699111843077517
+              ],
+              "explode": [
+                0.05258610463437159,
+                -0.03820604139901075,
+                0.1
+              ]
+            },
+            {
+              "id": "segment8-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                4.39822971502571
+              ],
+              "explode": [
+                0.020086104634371594,
+                -0.06181867355918498,
+                0.1
+              ]
+            },
+            {
+              "id": "segment9-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                5.026548245743669
+              ],
+              "explode": [
+                -0.02008610463437157,
+                -0.06181867355918499,
+                0.1
+              ]
+            },
+            {
+              "id": "segment10-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                5.654866776461628
+              ],
+              "explode": [
+                -0.05258610463437158,
+                -0.03820604139901077,
+                0.1
+              ]
+            },
+            {
+              "id": "commutator-hub-lh",
+              "partId": "body.structure.door_motor_commutator_hub",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.045,
+                0.09
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-rotor",
+          "title": "Якорь с обмотками и подшипниками левой двери",
+          "instances": [
+            {
+              "id": "armature-core-lh",
+              "partId": "body.structure.door_motor_rotor_core",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0,
+                0.13
+              ]
+            },
+            {
+              "id": "coil1-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.0
+              ],
+              "explode": [
+                -0.07,
+                0.0,
+                0.13
+              ]
+            },
+            {
+              "id": "coil2-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.6283185307179586
+              ],
+              "explode": [
+                -0.05663118960624633,
+                0.041144967660473125,
+                0.13
+              ]
+            },
+            {
+              "id": "coil3-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                1.2566370614359172
+              ],
+              "explode": [
+                -0.021631189606246323,
+                0.06657395614066075,
+                0.13
+              ]
+            },
+            {
+              "id": "coil4-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                1.8849555921538759
+              ],
+              "explode": [
+                0.021631189606246316,
+                0.06657395614066076,
+                0.13
+              ]
+            },
+            {
+              "id": "coil5-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                2.5132741228718345
+              ],
+              "explode": [
+                0.05663118960624632,
+                0.04114496766047313,
+                0.13
+              ]
+            },
+            {
+              "id": "coil6-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0.07,
+                8.572527594031473e-18,
+                0.13
+              ]
+            },
+            {
+              "id": "coil7-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.7699111843077517
+              ],
+              "explode": [
+                0.056631189606246336,
+                -0.04114496766047312,
+                0.13
+              ]
+            },
+            {
+              "id": "coil8-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                4.39822971502571
+              ],
+              "explode": [
+                0.021631189606246333,
+                -0.06657395614066075,
+                0.13
+              ]
+            },
+            {
+              "id": "coil9-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                5.026548245743669
+              ],
+              "explode": [
+                -0.02163118960624631,
+                -0.06657395614066076,
+                0.13
+              ]
+            },
+            {
+              "id": "coil10-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                5.654866776461628
+              ],
+              "explode": [
+                -0.05663118960624632,
+                -0.04114496766047314,
+                0.13
+              ]
+            },
+            {
+              "id": "armature-shaft-lh",
+              "partId": "body.structure.door_motor_armature_shaft",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082309754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.03,
+                0.16
+              ]
+            },
+            {
+              "id": "armature-bearing0-lh",
+              "partId": "body.structure.door_motor_shaft_bearing",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.093889754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.03,
+                -0.06
+              ]
+            },
+            {
+              "id": "armature-bearing1-lh",
+              "partId": "body.structure.door_motor_shaft_bearing",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.038489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.03,
+                0.15
+              ]
+            },
+            {
+              "id": "armature-washer0-lh",
+              "partId": "body.structure.door_motor_armature_washer",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.089689754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.035,
+                -0.045
+              ]
+            },
+            {
+              "id": "armature-washer1-lh",
+              "partId": "body.structure.door_motor_armature_washer",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.041289754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.035,
+                0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующий регулятор и внутренняя панель правой двери",
+          "instances": [
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.front_door_inner_rh",
+              "position": [
+                0.682861775,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-sector-rh",
+              "partId": "body.structure.door_regulator_sector_rh",
+              "position": [
+                0.706949979,
+                0.335073054,
+                -1.154506683
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "existing-plate-rh",
+              "partId": "body.structure.door_regulator_drive_plate_rh",
+              "position": [
+                0.688690633,
+                0.300999999,
+                -1.155000031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "existing-arm-rh",
+              "partId": "body.structure.door_regulator_drive_arm_rh",
+              "position": [
+                0.701550007,
+                0.420999989,
+                -1.020000011
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.03,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующий регулятор и внутренняя панель левой двери",
+          "instances": [
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.front_door_inner_lh",
+              "position": [
+                -0.889761746,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-sector-lh",
+              "partId": "body.structure.door_regulator_sector_lh",
+              "position": [
+                -0.91384998,
+                0.335073054,
+                -1.154506683
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "existing-plate-lh",
+              "partId": "body.structure.door_regulator_drive_plate_lh",
+              "position": [
+                -0.895590633,
+                0.300999999,
+                -1.155000031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "existing-arm-lh",
+              "partId": "body.structure.door_regulator_drive_arm_lh",
+              "position": [
+                -0.908449978,
+                0.420999989,
+                -1.020000011
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.03,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "motor-bolt-21-rh",
+        "motor-bolt18-rh",
+        "motor-bolt-14-rh",
+        "gear-guard-rh",
+        "reducer-case-rh",
+        "cover-screw0-rh",
+        "cover-screw2.09-rh",
+        "cover-screw4.19-rh",
+        "reducer-cover-rh",
+        "motor-cup-rh",
+        "connector-rh",
+        "motor-bolt-21-lh",
+        "motor-bolt18-lh",
+        "motor-bolt-14-lh",
+        "gear-guard-lh",
+        "reducer-case-lh",
+        "cover-screw0-lh",
+        "cover-screw2.09-lh",
+        "cover-screw4.19-lh",
+        "reducer-cover-lh",
+        "motor-cup-lh",
+        "connector-lh",
+        "existing-sector-rh",
+        "existing-plate-rh",
+        "existing-sector-lh",
+        "existing-plate-lh"
+      ]
+    },
+    {
+      "id": "body_front_regulator_motor_rh",
+      "title": "Правый мотор стеклоподъёмника",
+      "subtitle": "Двигатель · якорь · щётки · червячный редуктор · шестерня",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция электрического стеклоподъёмника EXZ10. Компоновка мотор-редуктора по каталогу и внешнему виду узла; внутренние детали, размеры, число зубьев, магнитов, секций обмотки и контактов оценочные. Не подтверждены заводские размеры, распиновка и работа под нагрузкой. Точную комплектацию проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-window-regulator-hinge-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://autoparts.toyotadirect.com/products/product/cover-door-window-r-6985520010",
+        "https://hokkaido24.ru/toyota/raum/steklopodemnik/"
+      ],
+      "direction": [
+        -1.5,
+        0.35,
+        0.55
+      ],
+      "groups": [
+        {
+          "id": "rh-mounts",
+          "title": "Защитный кожух и монтажные болты правой двери",
+          "instances": [
+            {
+              "id": "motor-bolt-21-rh",
+              "partId": "body.structure.door_motor_motor_bolt",
+              "position": [
+                0.68695,
+                0.306333685,
+                -1.098489754
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "motor-bolt18-rh",
+              "partId": "body.structure.door_motor_motor_bolt",
+              "position": [
+                0.68695,
+                0.345333685,
+                -1.099489754
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "motor-bolt-14-rh",
+              "partId": "body.structure.door_motor_motor_bolt",
+              "position": [
+                0.68695,
+                0.313333685,
+                -1.134489754
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "gear-guard-rh",
+              "partId": "body.structure.door_motor_gear_guard",
+              "position": [
+                0.710099995,
+                0.327333689,
+                -1.1124897
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-reducer",
+          "title": "Червячный редуктор и выходной вал правой двери",
+          "instances": [
+            {
+              "id": "reducer-case-rh",
+              "partId": "body.structure.door_motor_reducer_case_rh",
+              "position": [
+                0.674475014,
+                0.332108691,
+                -1.115239739
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "cover-screw0-rh",
+              "partId": "body.structure.door_motor_cover_bolt",
+              "position": [
+                0.65705,
+                0.347683685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.015,
+                0
+              ]
+            },
+            {
+              "id": "cover-screw2.09-rh",
+              "partId": "body.structure.door_motor_cover_bolt",
+              "position": [
+                0.65705,
+                0.317158685,
+                -1.094866137
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.015,
+                0
+              ]
+            },
+            {
+              "id": "cover-screw4.19-rh",
+              "partId": "body.structure.door_motor_cover_bolt",
+              "position": [
+                0.65705,
+                0.317158685,
+                -1.130113371
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.015,
+                0
+              ]
+            },
+            {
+              "id": "reducer-cover-rh",
+              "partId": "body.structure.door_motor_reducer_cover",
+              "position": [
+                0.655399978,
+                0.327297911,
+                -1.1124897
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "case-gasket-rh",
+              "partId": "body.structure.door_motor_case_seal",
+              "position": [
+                0.65632,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "wheel-rh",
+              "partId": "body.structure.door_motor_reduction_wheel",
+              "position": [
+                0.66755,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "output-axis-rh",
+              "partId": "body.structure.door_motor_output_shaft",
+              "position": [
+                0.68285,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "output-bush-rh",
+              "partId": "body.structure.door_motor_output_bushing",
+              "position": [
+                0.6918,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "output-thrust-rh",
+              "partId": "body.structure.door_motor_output_washer",
+              "position": [
+                0.67255,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "pinion-rh",
+              "partId": "body.structure.door_motor_pinion",
+              "position": [
+                0.706949979,
+                0.327321559,
+                -1.112528026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "worm-rh",
+              "partId": "body.structure.door_motor_worm",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.06,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-stator",
+          "title": "Корпус электромотора и магниты правой двери",
+          "instances": [
+            {
+              "id": "motor-cup-rh",
+              "partId": "body.structure.door_motor_motor_cup",
+              "position": [
+                0.667550027,
+                0.349783689,
+                -1.06273973
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                0,
+                0.12
+              ]
+            },
+            {
+              "id": "stator-magnet0-rh",
+              "partId": "body.structure.door_motor_magnet",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.061489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.0
+              ],
+              "explode": [
+                -0.07,
+                0.05,
+                0.09
+              ]
+            },
+            {
+              "id": "stator-magnet1-rh",
+              "partId": "body.structure.door_motor_magnet",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.061489754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0.07,
+                0.05,
+                0.09
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-electrical",
+          "title": "Щётки, коллектор и разъём правой двери",
+          "instances": [
+            {
+              "id": "brush-plate-rh",
+              "partId": "body.structure.door_motor_brush_plate",
+              "position": [
+                0.667550027,
+                0.349783689,
+                -1.088089705
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.045,
+                0.12
+              ]
+            },
+            {
+              "id": "connector-rh",
+              "partId": "body.structure.door_motor_connector",
+              "position": [
+                0.645150006,
+                0.349783689,
+                -1.082189798
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.04,
+                0.04
+              ]
+            },
+            {
+              "id": "terminal-1-rh",
+              "partId": "body.structure.door_motor_terminal",
+              "position": [
+                0.641749978,
+                0.347283691,
+                -1.082189798
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.04,
+                -0.0125
+              ]
+            },
+            {
+              "id": "terminal-2-rh",
+              "partId": "body.structure.door_motor_terminal",
+              "position": [
+                0.641749978,
+                0.352283686,
+                -1.082189798
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.04,
+                0.0125
+              ]
+            },
+            {
+              "id": "brush-guide-a-rh",
+              "partId": "body.structure.door_motor_brush_guide",
+              "position": [
+                0.659449995,
+                0.349783689,
+                -1.082489729
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.055,
+                0.08
+              ]
+            },
+            {
+              "id": "brush--1-rh",
+              "partId": "body.structure.door_motor_brush",
+              "position": [
+                0.6604,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.04,
+                0.08
+              ]
+            },
+            {
+              "id": "spring--1-rh",
+              "partId": "body.structure.door_motor_brush_spring",
+              "position": [
+                0.6571,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.045,
+                0.08
+              ]
+            },
+            {
+              "id": "brush-guide-b-rh",
+              "partId": "body.structure.door_motor_brush_guide",
+              "position": [
+                0.675650001,
+                0.349783689,
+                -1.082489729
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.055,
+                0.08
+              ]
+            },
+            {
+              "id": "brush-1-rh",
+              "partId": "body.structure.door_motor_brush",
+              "position": [
+                0.6747,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.04,
+                0.08
+              ]
+            },
+            {
+              "id": "spring-1-rh",
+              "partId": "body.structure.door_motor_brush_spring",
+              "position": [
+                0.678,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.045,
+                0.08
+              ]
+            },
+            {
+              "id": "segment1-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.0
+              ],
+              "explode": [
+                0.065,
+                0.0,
+                0.1
+              ]
+            },
+            {
+              "id": "segment2-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.6283185307179586
+              ],
+              "explode": [
+                0.052586104634371585,
+                0.03820604139901076,
+                0.1
+              ]
+            },
+            {
+              "id": "segment3-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                1.2566370614359172
+              ],
+              "explode": [
+                0.020086104634371583,
+                0.06181867355918498,
+                0.1
+              ]
+            },
+            {
+              "id": "segment4-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                1.8849555921538759
+              ],
+              "explode": [
+                -0.020086104634371577,
+                0.06181867355918499,
+                0.1
+              ]
+            },
+            {
+              "id": "segment5-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                2.5132741228718345
+              ],
+              "explode": [
+                -0.05258610463437158,
+                0.038206041399010765,
+                0.1
+              ]
+            },
+            {
+              "id": "segment6-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.065,
+                7.960204194457797e-18,
+                0.1
+              ]
+            },
+            {
+              "id": "segment7-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.7699111843077517
+              ],
+              "explode": [
+                -0.05258610463437159,
+                -0.03820604139901075,
+                0.1
+              ]
+            },
+            {
+              "id": "segment8-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                4.39822971502571
+              ],
+              "explode": [
+                -0.020086104634371594,
+                -0.06181867355918498,
+                0.1
+              ]
+            },
+            {
+              "id": "segment9-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                5.026548245743669
+              ],
+              "explode": [
+                0.02008610463437157,
+                -0.06181867355918499,
+                0.1
+              ]
+            },
+            {
+              "id": "segment10-rh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                5.654866776461628
+              ],
+              "explode": [
+                0.05258610463437158,
+                -0.03820604139901077,
+                0.1
+              ]
+            },
+            {
+              "id": "commutator-hub-rh",
+              "partId": "body.structure.door_motor_commutator_hub",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.045,
+                0.09
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-rotor",
+          "title": "Якорь с обмотками и подшипниками правой двери",
+          "instances": [
+            {
+              "id": "armature-core-rh",
+              "partId": "body.structure.door_motor_rotor_core",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0,
+                0.13
+              ]
+            },
+            {
+              "id": "coil1-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.0
+              ],
+              "explode": [
+                0.07,
+                0.0,
+                0.13
+              ]
+            },
+            {
+              "id": "coil2-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.6283185307179586
+              ],
+              "explode": [
+                0.05663118960624633,
+                0.041144967660473125,
+                0.13
+              ]
+            },
+            {
+              "id": "coil3-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                1.2566370614359172
+              ],
+              "explode": [
+                0.021631189606246323,
+                0.06657395614066075,
+                0.13
+              ]
+            },
+            {
+              "id": "coil4-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                1.8849555921538759
+              ],
+              "explode": [
+                -0.021631189606246316,
+                0.06657395614066076,
+                0.13
+              ]
+            },
+            {
+              "id": "coil5-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                2.5132741228718345
+              ],
+              "explode": [
+                -0.05663118960624632,
+                0.04114496766047313,
+                0.13
+              ]
+            },
+            {
+              "id": "coil6-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.07,
+                8.572527594031473e-18,
+                0.13
+              ]
+            },
+            {
+              "id": "coil7-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.7699111843077517
+              ],
+              "explode": [
+                -0.056631189606246336,
+                -0.04114496766047312,
+                0.13
+              ]
+            },
+            {
+              "id": "coil8-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                4.39822971502571
+              ],
+              "explode": [
+                -0.021631189606246333,
+                -0.06657395614066075,
+                0.13
+              ]
+            },
+            {
+              "id": "coil9-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                5.026548245743669
+              ],
+              "explode": [
+                0.02163118960624631,
+                -0.06657395614066076,
+                0.13
+              ]
+            },
+            {
+              "id": "coil10-rh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                5.654866776461628
+              ],
+              "explode": [
+                0.05663118960624632,
+                -0.04114496766047314,
+                0.13
+              ]
+            },
+            {
+              "id": "armature-shaft-rh",
+              "partId": "body.structure.door_motor_armature_shaft",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.082309754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.03,
+                0.16
+              ]
+            },
+            {
+              "id": "armature-bearing0-rh",
+              "partId": "body.structure.door_motor_shaft_bearing",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.093889754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.03,
+                -0.06
+              ]
+            },
+            {
+              "id": "armature-bearing1-rh",
+              "partId": "body.structure.door_motor_shaft_bearing",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.038489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.03,
+                0.15
+              ]
+            },
+            {
+              "id": "armature-washer0-rh",
+              "partId": "body.structure.door_motor_armature_washer",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.089689754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.035,
+                -0.045
+              ]
+            },
+            {
+              "id": "armature-washer1-rh",
+              "partId": "body.structure.door_motor_armature_washer",
+              "position": [
+                0.66755,
+                0.349783685,
+                -1.041289754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.035,
+                0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующий регулятор и внутренняя панель правой двери",
+          "instances": [
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.front_door_inner_rh",
+              "position": [
+                0.682861775,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-sector-rh",
+              "partId": "body.structure.door_regulator_sector_rh",
+              "position": [
+                0.706949979,
+                0.335073054,
+                -1.154506683
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "existing-plate-rh",
+              "partId": "body.structure.door_regulator_drive_plate_rh",
+              "position": [
+                0.688690633,
+                0.300999999,
+                -1.155000031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "existing-arm-rh",
+              "partId": "body.structure.door_regulator_drive_arm_rh",
+              "position": [
+                0.701550007,
+                0.420999989,
+                -1.020000011
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.03,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "motor-bolt-21-rh",
+        "motor-bolt18-rh",
+        "motor-bolt-14-rh",
+        "gear-guard-rh",
+        "reducer-case-rh",
+        "cover-screw0-rh",
+        "cover-screw2.09-rh",
+        "cover-screw4.19-rh",
+        "reducer-cover-rh",
+        "motor-cup-rh",
+        "connector-rh",
+        "existing-sector-rh",
+        "existing-plate-rh"
+      ]
+    },
+    {
+      "id": "body_front_regulator_motor_lh",
+      "title": "Левый мотор стеклоподъёмника",
+      "subtitle": "Двигатель · якорь · щётки · червячный редуктор · шестерня",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция электрического стеклоподъёмника EXZ10. Компоновка мотор-редуктора по каталогу и внешнему виду узла; внутренние детали, размеры, число зубьев, магнитов, секций обмотки и контактов оценочные. Не подтверждены заводские размеры, распиновка и работа под нагрузкой. Точную комплектацию проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-window-regulator-hinge-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://autoparts.toyotadirect.com/products/product/cover-door-window-r-6985520010",
+        "https://hokkaido24.ru/toyota/raum/steklopodemnik/"
+      ],
+      "direction": [
+        1.5,
+        0.35,
+        0.55
+      ],
+      "groups": [
+        {
+          "id": "lh-mounts",
+          "title": "Защитный кожух и монтажные болты левой двери",
+          "instances": [
+            {
+              "id": "motor-bolt-21-lh",
+              "partId": "body.structure.door_motor_motor_bolt",
+              "position": [
+                -0.89385,
+                0.306333685,
+                -1.098489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "motor-bolt18-lh",
+              "partId": "body.structure.door_motor_motor_bolt",
+              "position": [
+                -0.89385,
+                0.345333685,
+                -1.099489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "motor-bolt-14-lh",
+              "partId": "body.structure.door_motor_motor_bolt",
+              "position": [
+                -0.89385,
+                0.313333685,
+                -1.134489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "gear-guard-lh",
+              "partId": "body.structure.door_motor_gear_guard",
+              "position": [
+                -0.916999996,
+                0.327333689,
+                -1.1124897
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.12,
+                0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-reducer",
+          "title": "Червячный редуктор и выходной вал левой двери",
+          "instances": [
+            {
+              "id": "reducer-case-lh",
+              "partId": "body.structure.door_motor_reducer_case_lh",
+              "position": [
+                -0.881375015,
+                0.332108691,
+                -1.115239739
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "cover-screw0-lh",
+              "partId": "body.structure.door_motor_cover_bolt",
+              "position": [
+                -0.86395,
+                0.347683685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.015,
+                0
+              ]
+            },
+            {
+              "id": "cover-screw2.09-lh",
+              "partId": "body.structure.door_motor_cover_bolt",
+              "position": [
+                -0.86395,
+                0.317158685,
+                -1.094866137
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.015,
+                0
+              ]
+            },
+            {
+              "id": "cover-screw4.19-lh",
+              "partId": "body.structure.door_motor_cover_bolt",
+              "position": [
+                -0.86395,
+                0.317158685,
+                -1.130113371
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.015,
+                0
+              ]
+            },
+            {
+              "id": "reducer-cover-lh",
+              "partId": "body.structure.door_motor_reducer_cover",
+              "position": [
+                -0.862299979,
+                0.327297911,
+                -1.1124897
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "case-gasket-lh",
+              "partId": "body.structure.door_motor_case_seal",
+              "position": [
+                -0.86322,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "wheel-lh",
+              "partId": "body.structure.door_motor_reduction_wheel",
+              "position": [
+                -0.87445,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "output-axis-lh",
+              "partId": "body.structure.door_motor_output_shaft",
+              "position": [
+                -0.88975,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "output-bush-lh",
+              "partId": "body.structure.door_motor_output_bushing",
+              "position": [
+                -0.8987,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "output-thrust-lh",
+              "partId": "body.structure.door_motor_output_washer",
+              "position": [
+                -0.87945,
+                0.327333685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "pinion-lh",
+              "partId": "body.structure.door_motor_pinion",
+              "position": [
+                -0.91384998,
+                0.327321559,
+                -1.112528026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "worm-lh",
+              "partId": "body.structure.door_motor_worm",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.112489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.06,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-stator",
+          "title": "Корпус электромотора и магниты левой двери",
+          "instances": [
+            {
+              "id": "motor-cup-lh",
+              "partId": "body.structure.door_motor_motor_cup",
+              "position": [
+                -0.874450028,
+                0.349783689,
+                -1.06273973
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                0,
+                0.12
+              ]
+            },
+            {
+              "id": "stator-magnet0-lh",
+              "partId": "body.structure.door_motor_magnet",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.061489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.0
+              ],
+              "explode": [
+                0.07,
+                0.05,
+                0.09
+              ]
+            },
+            {
+              "id": "stator-magnet1-lh",
+              "partId": "body.structure.door_motor_magnet",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.061489754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.07,
+                0.05,
+                0.09
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-electrical",
+          "title": "Щётки, коллектор и разъём левой двери",
+          "instances": [
+            {
+              "id": "brush-plate-lh",
+              "partId": "body.structure.door_motor_brush_plate",
+              "position": [
+                -0.874450028,
+                0.349783689,
+                -1.088089705
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.045,
+                0.12
+              ]
+            },
+            {
+              "id": "connector-lh",
+              "partId": "body.structure.door_motor_connector",
+              "position": [
+                -0.852050006,
+                0.349783689,
+                -1.082189798
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.04,
+                0.04
+              ]
+            },
+            {
+              "id": "terminal-1-lh",
+              "partId": "body.structure.door_motor_terminal",
+              "position": [
+                -0.848649979,
+                0.347283691,
+                -1.082189798
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.04,
+                -0.0125
+              ]
+            },
+            {
+              "id": "terminal-2-lh",
+              "partId": "body.structure.door_motor_terminal",
+              "position": [
+                -0.848649979,
+                0.352283686,
+                -1.082189798
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.04,
+                0.0125
+              ]
+            },
+            {
+              "id": "brush-guide-a-lh",
+              "partId": "body.structure.door_motor_brush_guide",
+              "position": [
+                -0.866349995,
+                0.349783689,
+                -1.082489729
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.055,
+                0.08
+              ]
+            },
+            {
+              "id": "brush--1-lh",
+              "partId": "body.structure.door_motor_brush",
+              "position": [
+                -0.8673,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.04,
+                0.08
+              ]
+            },
+            {
+              "id": "spring--1-lh",
+              "partId": "body.structure.door_motor_brush_spring",
+              "position": [
+                -0.864,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.045,
+                0.08
+              ]
+            },
+            {
+              "id": "brush-guide-b-lh",
+              "partId": "body.structure.door_motor_brush_guide",
+              "position": [
+                -0.882550001,
+                0.349783689,
+                -1.082489729
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.055,
+                0.08
+              ]
+            },
+            {
+              "id": "brush-1-lh",
+              "partId": "body.structure.door_motor_brush",
+              "position": [
+                -0.8816,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.04,
+                0.08
+              ]
+            },
+            {
+              "id": "spring-1-lh",
+              "partId": "body.structure.door_motor_brush_spring",
+              "position": [
+                -0.8849,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.045,
+                0.08
+              ]
+            },
+            {
+              "id": "segment1-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.0
+              ],
+              "explode": [
+                -0.065,
+                0.0,
+                0.1
+              ]
+            },
+            {
+              "id": "segment2-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.6283185307179586
+              ],
+              "explode": [
+                -0.052586104634371585,
+                0.03820604139901076,
+                0.1
+              ]
+            },
+            {
+              "id": "segment3-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                1.2566370614359172
+              ],
+              "explode": [
+                -0.020086104634371583,
+                0.06181867355918498,
+                0.1
+              ]
+            },
+            {
+              "id": "segment4-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                1.8849555921538759
+              ],
+              "explode": [
+                0.020086104634371577,
+                0.06181867355918499,
+                0.1
+              ]
+            },
+            {
+              "id": "segment5-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                2.5132741228718345
+              ],
+              "explode": [
+                0.05258610463437158,
+                0.038206041399010765,
+                0.1
+              ]
+            },
+            {
+              "id": "segment6-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0.065,
+                7.960204194457797e-18,
+                0.1
+              ]
+            },
+            {
+              "id": "segment7-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.7699111843077517
+              ],
+              "explode": [
+                0.05258610463437159,
+                -0.03820604139901075,
+                0.1
+              ]
+            },
+            {
+              "id": "segment8-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                4.39822971502571
+              ],
+              "explode": [
+                0.020086104634371594,
+                -0.06181867355918498,
+                0.1
+              ]
+            },
+            {
+              "id": "segment9-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                5.026548245743669
+              ],
+              "explode": [
+                -0.02008610463437157,
+                -0.06181867355918499,
+                0.1
+              ]
+            },
+            {
+              "id": "segment10-lh",
+              "partId": "body.structure.door_motor_commutator_segment",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                5.654866776461628
+              ],
+              "explode": [
+                -0.05258610463437158,
+                -0.03820604139901077,
+                0.1
+              ]
+            },
+            {
+              "id": "commutator-hub-lh",
+              "partId": "body.structure.door_motor_commutator_hub",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.045,
+                0.09
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-rotor",
+          "title": "Якорь с обмотками и подшипниками левой двери",
+          "instances": [
+            {
+              "id": "armature-core-lh",
+              "partId": "body.structure.door_motor_rotor_core",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0,
+                0.13
+              ]
+            },
+            {
+              "id": "coil1-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.0
+              ],
+              "explode": [
+                -0.07,
+                0.0,
+                0.13
+              ]
+            },
+            {
+              "id": "coil2-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                0.6283185307179586
+              ],
+              "explode": [
+                -0.05663118960624633,
+                0.041144967660473125,
+                0.13
+              ]
+            },
+            {
+              "id": "coil3-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                1.2566370614359172
+              ],
+              "explode": [
+                -0.021631189606246323,
+                0.06657395614066075,
+                0.13
+              ]
+            },
+            {
+              "id": "coil4-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                1.8849555921538759
+              ],
+              "explode": [
+                0.021631189606246316,
+                0.06657395614066076,
+                0.13
+              ]
+            },
+            {
+              "id": "coil5-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                2.5132741228718345
+              ],
+              "explode": [
+                0.05663118960624632,
+                0.04114496766047313,
+                0.13
+              ]
+            },
+            {
+              "id": "coil6-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                0.07,
+                8.572527594031473e-18,
+                0.13
+              ]
+            },
+            {
+              "id": "coil7-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                3.7699111843077517
+              ],
+              "explode": [
+                0.056631189606246336,
+                -0.04114496766047312,
+                0.13
+              ]
+            },
+            {
+              "id": "coil8-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                4.39822971502571
+              ],
+              "explode": [
+                0.021631189606246333,
+                -0.06657395614066075,
+                0.13
+              ]
+            },
+            {
+              "id": "coil9-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                5.026548245743669
+              ],
+              "explode": [
+                -0.02163118960624631,
+                -0.06657395614066076,
+                0.13
+              ]
+            },
+            {
+              "id": "coil10-lh",
+              "partId": "body.structure.door_motor_winding",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.060289754
+              ],
+              "rotation": [
+                0,
+                0,
+                5.654866776461628
+              ],
+              "explode": [
+                -0.05663118960624632,
+                -0.04114496766047314,
+                0.13
+              ]
+            },
+            {
+              "id": "armature-shaft-lh",
+              "partId": "body.structure.door_motor_armature_shaft",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.082309754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.03,
+                0.16
+              ]
+            },
+            {
+              "id": "armature-bearing0-lh",
+              "partId": "body.structure.door_motor_shaft_bearing",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.093889754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.03,
+                -0.06
+              ]
+            },
+            {
+              "id": "armature-bearing1-lh",
+              "partId": "body.structure.door_motor_shaft_bearing",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.038489754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.03,
+                0.15
+              ]
+            },
+            {
+              "id": "armature-washer0-lh",
+              "partId": "body.structure.door_motor_armature_washer",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.089689754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.035,
+                -0.045
+              ]
+            },
+            {
+              "id": "armature-washer1-lh",
+              "partId": "body.structure.door_motor_armature_washer",
+              "position": [
+                -0.87445,
+                0.349783685,
+                -1.041289754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.035,
+                0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующий регулятор и внутренняя панель левой двери",
+          "instances": [
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.front_door_inner_lh",
+              "position": [
+                -0.889761746,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-sector-lh",
+              "partId": "body.structure.door_regulator_sector_lh",
+              "position": [
+                -0.91384998,
+                0.335073054,
+                -1.154506683
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "existing-plate-lh",
+              "partId": "body.structure.door_regulator_drive_plate_lh",
+              "position": [
+                -0.895590633,
+                0.300999999,
+                -1.155000031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "existing-arm-lh",
+              "partId": "body.structure.door_regulator_drive_arm_lh",
+              "position": [
+                -0.908449978,
+                0.420999989,
+                -1.020000011
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.03,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "motor-bolt-21-lh",
+        "motor-bolt18-lh",
+        "motor-bolt-14-lh",
+        "gear-guard-lh",
+        "reducer-case-lh",
+        "cover-screw0-lh",
+        "cover-screw2.09-lh",
+        "cover-screw4.19-lh",
+        "reducer-cover-lh",
+        "motor-cup-lh",
+        "connector-lh",
+        "existing-sector-lh",
+        "existing-plate-lh"
+      ]
     }
   ]
 }
