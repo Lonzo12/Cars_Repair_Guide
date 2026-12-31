@@ -38,6 +38,8 @@ for side,s in [('rh',1),('lh',-1)]:
  def outer(u,v):
   y=222+368*v;z=(1-u)*edge(y,0)+u*edge(y,1);return pt(s,y,z)
  o=sheet('front_door.'+side+'.painted_outer_stamp',outer,60,32,(-s*1.4,0,0),paint)
+ rectangular_cut(o,s,522,-1316,35,144,10)
+ for z in (-1400,-1232):round_cut_x(o,s,516,z,4.4)
  # Folded hem stays within its own component, behind the painted skin.
  for e in (0,1):
   def hem(u,v,e=e):

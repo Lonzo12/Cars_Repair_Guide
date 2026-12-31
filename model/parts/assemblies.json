@@ -136145,6 +136145,1764 @@
         "existing-sector-lh",
         "existing-plate-lh"
       ]
+    },
+    {
+      "id": "body_front_door_handles",
+      "title": "Наружные ручки и цилиндры передних дверей Toyota Raum EXZ10",
+      "subtitle": "Наружная ручка · опорная пластина · шарниры · цилиндр замка",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция наружных ручек EXZ10 по каталогу, руководству и фотографиям автомобиля первого поколения. Форма, размеры, исполнение креплений и внутреннего рычага оценочные. Цилиндр показан как непрозрачная сервисная деталь без реальной секретной геометрии. Чёрное исполнение, существуют цветовые варианты. Ход и прочность не подтверждены; точную комплектацию проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-lock-handle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/lock-cylinder-set-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://sp.beforward.jp/toyota/raum/bf30976/id/24556/"
+      ],
+      "direction": [
+        1.5,
+        0.55,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "rh-outer",
+          "title": "Наружная рамка, ручка и прокладка правой двери",
+          "instances": [
+            {
+              "id": "gasket-rh",
+              "partId": "body.structure.door_handle_gasket_rh",
+              "position": [
+                0.729278862,
+                0.521999985,
+                -1.315999985
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "bezel-rh",
+              "partId": "body.structure.door_handle_bezel_rh",
+              "position": [
+                0.734555215,
+                0.521999985,
+                -1.315999985
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "paddle-rh",
+              "partId": "body.structure.door_handle_paddle_rh",
+              "position": [
+                0.731062412,
+                0.522000015,
+                -1.296999991
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-inner",
+          "title": "Опорная пластина, шарниры и крепёж правой двери",
+          "instances": [
+            {
+              "id": "base-rh",
+              "partId": "body.structure.door_handle_base_rh",
+              "position": [
+                0.725059152,
+                0.521999985,
+                -1.315999985
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "hinge-pin-a-rh",
+              "partId": "body.structure.door_handle_long_pin",
+              "position": [
+                0.724664104,
+                0.53,
+                -1.333
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.05,
+                0.04
+              ]
+            },
+            {
+              "id": "hinge-spacer-a0-rh",
+              "partId": "body.structure.door_handle_hinge_washer",
+              "position": [
+                0.724664104,
+                0.53,
+                -1.34355
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.035,
+                -0.0125
+              ]
+            },
+            {
+              "id": "hinge-spacer-a1-rh",
+              "partId": "body.structure.door_handle_hinge_washer",
+              "position": [
+                0.724664104,
+                0.53,
+                -1.33845
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.035,
+                0.0125
+              ]
+            },
+            {
+              "id": "return-spring-rh",
+              "partId": "body.structure.door_handle_return_spring",
+              "position": [
+                0.724664104,
+                0.53,
+                -1.329
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.075,
+                0.05
+              ]
+            },
+            {
+              "id": "hinge-pin-b-rh",
+              "partId": "body.structure.door_handle_hinge_pin",
+              "position": [
+                0.725454192,
+                0.53,
+                -1.2568
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.05,
+                0.04
+              ]
+            },
+            {
+              "id": "hinge-spacer-b0-rh",
+              "partId": "body.structure.door_handle_hinge_washer",
+              "position": [
+                0.725454192,
+                0.53,
+                -1.25555
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.035,
+                -0.0125
+              ]
+            },
+            {
+              "id": "hinge-spacer-b1-rh",
+              "partId": "body.structure.door_handle_hinge_washer",
+              "position": [
+                0.725454192,
+                0.53,
+                -1.25045
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.035,
+                0.0125
+              ]
+            },
+            {
+              "id": "base-bolt-1400-rh",
+              "partId": "body.structure.door_handle_handle_bolt",
+              "position": [
+                0.725675888,
+                0.516,
+                -1.4
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "base-bolt-1232-rh",
+              "partId": "body.structure.door_handle_handle_bolt",
+              "position": [
+                0.727243802,
+                0.516,
+                -1.232
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "link-arm-rh",
+              "partId": "body.structure.door_handle_link_arm_rh",
+              "position": [
+                0.72185421,
+                0.519674987,
+                -1.261600018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.055,
+                0
+              ]
+            },
+            {
+              "id": "rod-clip-rh",
+              "partId": "body.structure.door_handle_rod_clip",
+              "position": [
+                0.710154192,
+                0.509,
+                -1.2616
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                -0.065,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lock",
+          "title": "Корпус цилиндра, кронштейн и фиксатор правой двери",
+          "instances": [
+            {
+              "id": "cylinder-bracket-rh",
+              "partId": "body.structure.door_handle_cylinder_bracket_rh",
+              "position": [
+                0.72271508,
+                0.522000015,
+                -1.371000051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "cylinder-rh",
+              "partId": "body.structure.door_handle_lock_cylinder",
+              "position": [
+                0.721615068,
+                0.522,
+                -1.371
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "retainer-rh",
+              "partId": "body.structure.door_handle_cylinder_clip",
+              "position": [
+                0.717415068,
+                0.522,
+                -1.371
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "face-seal-rh",
+              "partId": "body.structure.door_handle_cylinder_seal",
+              "position": [
+                0.732165068,
+                0.522,
+                -1.371
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                -0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-outer",
+          "title": "Наружная рамка, ручка и прокладка левой двери",
+          "instances": [
+            {
+              "id": "gasket-lh",
+              "partId": "body.structure.door_handle_gasket_lh",
+              "position": [
+                -0.936178863,
+                0.521999985,
+                -1.315999985
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "bezel-lh",
+              "partId": "body.structure.door_handle_bezel_lh",
+              "position": [
+                -0.941455215,
+                0.521999985,
+                -1.315999985
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "paddle-lh",
+              "partId": "body.structure.door_handle_paddle_lh",
+              "position": [
+                -0.937962413,
+                0.522000015,
+                -1.296999991
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-inner",
+          "title": "Опорная пластина, шарниры и крепёж левой двери",
+          "instances": [
+            {
+              "id": "base-lh",
+              "partId": "body.structure.door_handle_base_lh",
+              "position": [
+                -0.931959152,
+                0.521999985,
+                -1.315999985
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "hinge-pin-a-lh",
+              "partId": "body.structure.door_handle_long_pin",
+              "position": [
+                -0.931564104,
+                0.53,
+                -1.333
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.05,
+                0.04
+              ]
+            },
+            {
+              "id": "hinge-spacer-a0-lh",
+              "partId": "body.structure.door_handle_hinge_washer",
+              "position": [
+                -0.931564104,
+                0.53,
+                -1.34355
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.035,
+                -0.0125
+              ]
+            },
+            {
+              "id": "hinge-spacer-a1-lh",
+              "partId": "body.structure.door_handle_hinge_washer",
+              "position": [
+                -0.931564104,
+                0.53,
+                -1.33845
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.035,
+                0.0125
+              ]
+            },
+            {
+              "id": "return-spring-lh",
+              "partId": "body.structure.door_handle_return_spring",
+              "position": [
+                -0.931564104,
+                0.53,
+                -1.329
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.075,
+                0.05
+              ]
+            },
+            {
+              "id": "hinge-pin-b-lh",
+              "partId": "body.structure.door_handle_hinge_pin",
+              "position": [
+                -0.932354192,
+                0.53,
+                -1.2568
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.05,
+                0.04
+              ]
+            },
+            {
+              "id": "hinge-spacer-b0-lh",
+              "partId": "body.structure.door_handle_hinge_washer",
+              "position": [
+                -0.932354192,
+                0.53,
+                -1.25555
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.035,
+                -0.0125
+              ]
+            },
+            {
+              "id": "hinge-spacer-b1-lh",
+              "partId": "body.structure.door_handle_hinge_washer",
+              "position": [
+                -0.932354192,
+                0.53,
+                -1.25045
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.035,
+                0.0125
+              ]
+            },
+            {
+              "id": "base-bolt-1400-lh",
+              "partId": "body.structure.door_handle_handle_bolt",
+              "position": [
+                -0.932575888,
+                0.516,
+                -1.4
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "base-bolt-1232-lh",
+              "partId": "body.structure.door_handle_handle_bolt",
+              "position": [
+                -0.934143802,
+                0.516,
+                -1.232
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "link-arm-lh",
+              "partId": "body.structure.door_handle_link_arm_lh",
+              "position": [
+                -0.92875421,
+                0.519674987,
+                -1.261600018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.055,
+                0
+              ]
+            },
+            {
+              "id": "rod-clip-lh",
+              "partId": "body.structure.door_handle_rod_clip",
+              "position": [
+                -0.917054192,
+                0.509,
+                -1.2616
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.14,
+                -0.065,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lock",
+          "title": "Корпус цилиндра, кронштейн и фиксатор левой двери",
+          "instances": [
+            {
+              "id": "cylinder-bracket-lh",
+              "partId": "body.structure.door_handle_cylinder_bracket_lh",
+              "position": [
+                -0.92961508,
+                0.522000015,
+                -1.371000051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "cylinder-lh",
+              "partId": "body.structure.door_handle_lock_cylinder",
+              "position": [
+                -0.928515068,
+                0.522,
+                -1.371
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "retainer-lh",
+              "partId": "body.structure.door_handle_cylinder_clip",
+              "position": [
+                -0.924315068,
+                0.522,
+                -1.371
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "face-seal-lh",
+              "partId": "body.structure.door_handle_cylinder_seal",
+              "position": [
+                -0.939065068,
+                0.522,
+                -1.371
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующая наружная панель двери правой двери",
+          "instances": [
+            {
+              "id": "existing-outer-rh",
+              "partId": "body.structure.front_door_outer_rh",
+              "position": [
+                0.718461096,
+                0.405999988,
+                -0.960999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.19,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующая наружная панель двери левой двери",
+          "instances": [
+            {
+              "id": "existing-outer-lh",
+              "partId": "body.structure.front_door_outer_lh",
+              "position": [
+                -0.925361097,
+                0.405999988,
+                -0.960999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.19,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "gasket-rh",
+        "bezel-rh",
+        "paddle-rh",
+        "base-rh",
+        "hinge-pin-a-rh",
+        "hinge-spacer-a0-rh",
+        "hinge-spacer-a1-rh",
+        "return-spring-rh",
+        "hinge-pin-b-rh",
+        "hinge-spacer-b0-rh",
+        "hinge-spacer-b1-rh",
+        "base-bolt-1400-rh",
+        "base-bolt-1232-rh",
+        "link-arm-rh",
+        "rod-clip-rh",
+        "cylinder-bracket-rh",
+        "cylinder-rh",
+        "retainer-rh",
+        "face-seal-rh",
+        "gasket-lh",
+        "bezel-lh",
+        "paddle-lh",
+        "base-lh",
+        "hinge-pin-a-lh",
+        "hinge-spacer-a0-lh",
+        "hinge-spacer-a1-lh",
+        "return-spring-lh",
+        "hinge-pin-b-lh",
+        "hinge-spacer-b0-lh",
+        "hinge-spacer-b1-lh",
+        "base-bolt-1400-lh",
+        "base-bolt-1232-lh",
+        "link-arm-lh",
+        "rod-clip-lh",
+        "cylinder-bracket-lh",
+        "cylinder-lh",
+        "retainer-lh",
+        "face-seal-lh"
+      ]
+    },
+    {
+      "id": "body_front_door_handle_rh",
+      "title": "Наружная ручка правой передней двери",
+      "subtitle": "Наружная ручка · опорная пластина · шарниры · цилиндр замка",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция наружных ручек EXZ10 по каталогу, руководству и фотографиям автомобиля первого поколения. Форма, размеры, исполнение креплений и внутреннего рычага оценочные. Цилиндр показан как непрозрачная сервисная деталь без реальной секретной геометрии. Чёрное исполнение, существуют цветовые варианты. Ход и прочность не подтверждены; точную комплектацию проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-lock-handle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/lock-cylinder-set-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://sp.beforward.jp/toyota/raum/bf30976/id/24556/"
+      ],
+      "direction": [
+        1.5,
+        0.45,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "rh-outer",
+          "title": "Наружная рамка, ручка и прокладка правой двери",
+          "instances": [
+            {
+              "id": "gasket-rh",
+              "partId": "body.structure.door_handle_gasket_rh",
+              "position": [
+                0.729278862,
+                0.521999985,
+                -1.315999985
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "bezel-rh",
+              "partId": "body.structure.door_handle_bezel_rh",
+              "position": [
+                0.734555215,
+                0.521999985,
+                -1.315999985
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "paddle-rh",
+              "partId": "body.structure.door_handle_paddle_rh",
+              "position": [
+                0.731062412,
+                0.522000015,
+                -1.296999991
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-inner",
+          "title": "Опорная пластина, шарниры и крепёж правой двери",
+          "instances": [
+            {
+              "id": "base-rh",
+              "partId": "body.structure.door_handle_base_rh",
+              "position": [
+                0.725059152,
+                0.521999985,
+                -1.315999985
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "hinge-pin-a-rh",
+              "partId": "body.structure.door_handle_long_pin",
+              "position": [
+                0.724664104,
+                0.53,
+                -1.333
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.05,
+                0.04
+              ]
+            },
+            {
+              "id": "hinge-spacer-a0-rh",
+              "partId": "body.structure.door_handle_hinge_washer",
+              "position": [
+                0.724664104,
+                0.53,
+                -1.34355
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.035,
+                -0.0125
+              ]
+            },
+            {
+              "id": "hinge-spacer-a1-rh",
+              "partId": "body.structure.door_handle_hinge_washer",
+              "position": [
+                0.724664104,
+                0.53,
+                -1.33845
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.035,
+                0.0125
+              ]
+            },
+            {
+              "id": "return-spring-rh",
+              "partId": "body.structure.door_handle_return_spring",
+              "position": [
+                0.724664104,
+                0.53,
+                -1.329
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.075,
+                0.05
+              ]
+            },
+            {
+              "id": "hinge-pin-b-rh",
+              "partId": "body.structure.door_handle_hinge_pin",
+              "position": [
+                0.725454192,
+                0.53,
+                -1.2568
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.05,
+                0.04
+              ]
+            },
+            {
+              "id": "hinge-spacer-b0-rh",
+              "partId": "body.structure.door_handle_hinge_washer",
+              "position": [
+                0.725454192,
+                0.53,
+                -1.25555
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.035,
+                -0.0125
+              ]
+            },
+            {
+              "id": "hinge-spacer-b1-rh",
+              "partId": "body.structure.door_handle_hinge_washer",
+              "position": [
+                0.725454192,
+                0.53,
+                -1.25045
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.035,
+                0.0125
+              ]
+            },
+            {
+              "id": "base-bolt-1400-rh",
+              "partId": "body.structure.door_handle_handle_bolt",
+              "position": [
+                0.725675888,
+                0.516,
+                -1.4
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "base-bolt-1232-rh",
+              "partId": "body.structure.door_handle_handle_bolt",
+              "position": [
+                0.727243802,
+                0.516,
+                -1.232
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "link-arm-rh",
+              "partId": "body.structure.door_handle_link_arm_rh",
+              "position": [
+                0.72185421,
+                0.519674987,
+                -1.261600018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.055,
+                0
+              ]
+            },
+            {
+              "id": "rod-clip-rh",
+              "partId": "body.structure.door_handle_rod_clip",
+              "position": [
+                0.710154192,
+                0.509,
+                -1.2616
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                -0.065,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lock",
+          "title": "Корпус цилиндра, кронштейн и фиксатор правой двери",
+          "instances": [
+            {
+              "id": "cylinder-bracket-rh",
+              "partId": "body.structure.door_handle_cylinder_bracket_rh",
+              "position": [
+                0.72271508,
+                0.522000015,
+                -1.371000051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "cylinder-rh",
+              "partId": "body.structure.door_handle_lock_cylinder",
+              "position": [
+                0.721615068,
+                0.522,
+                -1.371
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "retainer-rh",
+              "partId": "body.structure.door_handle_cylinder_clip",
+              "position": [
+                0.717415068,
+                0.522,
+                -1.371
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "face-seal-rh",
+              "partId": "body.structure.door_handle_cylinder_seal",
+              "position": [
+                0.732165068,
+                0.522,
+                -1.371
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                -0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующая наружная панель двери правой двери",
+          "instances": [
+            {
+              "id": "existing-outer-rh",
+              "partId": "body.structure.front_door_outer_rh",
+              "position": [
+                0.718461096,
+                0.405999988,
+                -0.960999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.19,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "gasket-rh",
+        "bezel-rh",
+        "paddle-rh",
+        "base-rh",
+        "hinge-pin-a-rh",
+        "hinge-spacer-a0-rh",
+        "hinge-spacer-a1-rh",
+        "return-spring-rh",
+        "hinge-pin-b-rh",
+        "hinge-spacer-b0-rh",
+        "hinge-spacer-b1-rh",
+        "base-bolt-1400-rh",
+        "base-bolt-1232-rh",
+        "link-arm-rh",
+        "rod-clip-rh",
+        "cylinder-bracket-rh",
+        "cylinder-rh",
+        "retainer-rh",
+        "face-seal-rh"
+      ]
+    },
+    {
+      "id": "body_front_door_handle_lh",
+      "title": "Наружная ручка левой передней двери",
+      "subtitle": "Наружная ручка · опорная пластина · шарниры · цилиндр замка",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция наружных ручек EXZ10 по каталогу, руководству и фотографиям автомобиля первого поколения. Форма, размеры, исполнение креплений и внутреннего рычага оценочные. Цилиндр показан как непрозрачная сервисная деталь без реальной секретной геометрии. Чёрное исполнение, существуют цветовые варианты. Ход и прочность не подтверждены; точную комплектацию проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-lock-handle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/lock-cylinder-set-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://sp.beforward.jp/toyota/raum/bf30976/id/24556/"
+      ],
+      "direction": [
+        -1.5,
+        0.45,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "lh-outer",
+          "title": "Наружная рамка, ручка и прокладка левой двери",
+          "instances": [
+            {
+              "id": "gasket-lh",
+              "partId": "body.structure.door_handle_gasket_lh",
+              "position": [
+                -0.936178863,
+                0.521999985,
+                -1.315999985
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "bezel-lh",
+              "partId": "body.structure.door_handle_bezel_lh",
+              "position": [
+                -0.941455215,
+                0.521999985,
+                -1.315999985
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "paddle-lh",
+              "partId": "body.structure.door_handle_paddle_lh",
+              "position": [
+                -0.937962413,
+                0.522000015,
+                -1.296999991
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-inner",
+          "title": "Опорная пластина, шарниры и крепёж левой двери",
+          "instances": [
+            {
+              "id": "base-lh",
+              "partId": "body.structure.door_handle_base_lh",
+              "position": [
+                -0.931959152,
+                0.521999985,
+                -1.315999985
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "hinge-pin-a-lh",
+              "partId": "body.structure.door_handle_long_pin",
+              "position": [
+                -0.931564104,
+                0.53,
+                -1.333
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.05,
+                0.04
+              ]
+            },
+            {
+              "id": "hinge-spacer-a0-lh",
+              "partId": "body.structure.door_handle_hinge_washer",
+              "position": [
+                -0.931564104,
+                0.53,
+                -1.34355
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.035,
+                -0.0125
+              ]
+            },
+            {
+              "id": "hinge-spacer-a1-lh",
+              "partId": "body.structure.door_handle_hinge_washer",
+              "position": [
+                -0.931564104,
+                0.53,
+                -1.33845
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.035,
+                0.0125
+              ]
+            },
+            {
+              "id": "return-spring-lh",
+              "partId": "body.structure.door_handle_return_spring",
+              "position": [
+                -0.931564104,
+                0.53,
+                -1.329
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.075,
+                0.05
+              ]
+            },
+            {
+              "id": "hinge-pin-b-lh",
+              "partId": "body.structure.door_handle_hinge_pin",
+              "position": [
+                -0.932354192,
+                0.53,
+                -1.2568
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.05,
+                0.04
+              ]
+            },
+            {
+              "id": "hinge-spacer-b0-lh",
+              "partId": "body.structure.door_handle_hinge_washer",
+              "position": [
+                -0.932354192,
+                0.53,
+                -1.25555
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.035,
+                -0.0125
+              ]
+            },
+            {
+              "id": "hinge-spacer-b1-lh",
+              "partId": "body.structure.door_handle_hinge_washer",
+              "position": [
+                -0.932354192,
+                0.53,
+                -1.25045
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.035,
+                0.0125
+              ]
+            },
+            {
+              "id": "base-bolt-1400-lh",
+              "partId": "body.structure.door_handle_handle_bolt",
+              "position": [
+                -0.932575888,
+                0.516,
+                -1.4
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "base-bolt-1232-lh",
+              "partId": "body.structure.door_handle_handle_bolt",
+              "position": [
+                -0.934143802,
+                0.516,
+                -1.232
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "link-arm-lh",
+              "partId": "body.structure.door_handle_link_arm_lh",
+              "position": [
+                -0.92875421,
+                0.519674987,
+                -1.261600018
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.055,
+                0
+              ]
+            },
+            {
+              "id": "rod-clip-lh",
+              "partId": "body.structure.door_handle_rod_clip",
+              "position": [
+                -0.917054192,
+                0.509,
+                -1.2616
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.14,
+                -0.065,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lock",
+          "title": "Корпус цилиндра, кронштейн и фиксатор левой двери",
+          "instances": [
+            {
+              "id": "cylinder-bracket-lh",
+              "partId": "body.structure.door_handle_cylinder_bracket_lh",
+              "position": [
+                -0.92961508,
+                0.522000015,
+                -1.371000051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "cylinder-lh",
+              "partId": "body.structure.door_handle_lock_cylinder",
+              "position": [
+                -0.928515068,
+                0.522,
+                -1.371
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "retainer-lh",
+              "partId": "body.structure.door_handle_cylinder_clip",
+              "position": [
+                -0.924315068,
+                0.522,
+                -1.371
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "face-seal-lh",
+              "partId": "body.structure.door_handle_cylinder_seal",
+              "position": [
+                -0.939065068,
+                0.522,
+                -1.371
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующая наружная панель двери левой двери",
+          "instances": [
+            {
+              "id": "existing-outer-lh",
+              "partId": "body.structure.front_door_outer_lh",
+              "position": [
+                -0.925361097,
+                0.405999988,
+                -0.960999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.19,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "gasket-lh",
+        "bezel-lh",
+        "paddle-lh",
+        "base-lh",
+        "hinge-pin-a-lh",
+        "hinge-spacer-a0-lh",
+        "hinge-spacer-a1-lh",
+        "return-spring-lh",
+        "hinge-pin-b-lh",
+        "hinge-spacer-b0-lh",
+        "hinge-spacer-b1-lh",
+        "base-bolt-1400-lh",
+        "base-bolt-1232-lh",
+        "link-arm-lh",
+        "rod-clip-lh",
+        "cylinder-bracket-lh",
+        "cylinder-lh",
+        "retainer-lh",
+        "face-seal-lh"
+      ]
     }
   ]
 }
