@@ -168,7 +168,8 @@ for side,sg in [('lh',-1),('rh',1)]:
 # Radiator support frame ring, a solid open aperture independent of radiator.
 # The existing radiator upper and lower support tabs are at x≈±295.
 def cross_member(n,x0,x1,z,y,W,H,holes=()):
- q=cross_sweep(n,[(x0,y+8,z),(x0+55,y,z),(x1-55,y,z),(x1,y+8,z)],hat(W,H,2.4,12,True),e_coat)
+ d=min(55,(x1-x0)*.25)
+ q=cross_sweep(n,[(x0,y+8,z),(x0+d,y,z),(x1-d,y,z),(x1,y+8,z)],hat(W,H,2.4,12,True),e_coat)
  for x in holes:cut(q,cyl('_crossmember_mount_hole',6.8,110,(x,y+H/2,z),steel,'Y',48))
  return q
 save('front-cross-member',[cross_member('front_crossmember.open_pressed_section',-530,485,493,-142,65,63,(-470,-300,300,430))])
@@ -181,7 +182,7 @@ for side,sg in [('lh',-1),('rh',1)]:
  save('radiator-lower-bracket-'+side,[pad,arm])
  x= -470 if sg<0 else 430
  q=cross_member('front_crossmember.'+side+'.lower_reinforcement',x-43,x+43,493,-156,50,12,(x,))
- save('front-cross-reinf-'+side,[q])
+ save('front-cross-reinf-'+side,[q],(-470,-145.527,493) if sg<0 else (430,-146,493))
 # Side supports with actual larger headlamp/access opening and mounting bores.
 for side,sg in [('lh',-1),('rh',1)]:
  x0,x1=(-415,-341) if sg<0 else (341,405)

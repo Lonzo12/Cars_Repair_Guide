@@ -119021,6 +119021,2702 @@
         "lh-rear-mount-screw",
         "existing-body-hood-headlamp-seal-lh"
       ]
+    },
+    {
+      "id": "body_front_fascia",
+      "title": "Передний бампер и решётка Toyota Raum EXZ10",
+      "subtitle": "Облицовки · решётка · усилитель · кронштейны и крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция передней части EXZ10 после рестайлинга. Геометрия, крепления и размеры оценочные; не заводская CAD, не расчёт удара, не инструкция по установке. Точную модификацию, окраску и опции проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-bumper-bumper-stay-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/899/8990a4158754d8e4f406097499c9d75f.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-grille-07-1999-9907",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/emblem-name-plate-exterior-interior-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b4c/b4c0f0fd4e2406e33d46d2974b0c4810.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "direction": [
+        0,
+        0.55,
+        1.65
+      ],
+      "groups": [
+        {
+          "id": "covers",
+          "title": "Верхняя и нижняя облицовки бампера",
+          "instances": [
+            {
+              "id": "upper-cover",
+              "partId": "body.structure.fascia_upper_cover",
+              "position": [
+                -0.10345,
+                0.183499999,
+                0.421976477
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                0.18
+              ]
+            },
+            {
+              "id": "lower-cover",
+              "partId": "body.structure.fascia_lower_cover",
+              "position": [
+                -0.10345,
+                -0.013899997,
+                0.417885378
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                0.17
+              ]
+            },
+            {
+              "id": "licence-bracket",
+              "partId": "body.structure.fascia_licence_bracket",
+              "position": [
+                -0.10345,
+                0.054000003,
+                0.626750022
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.02,
+                0.28
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grille",
+          "title": "Решётка, окрашенная панель, защитные профили и эмблема",
+          "instances": [
+            {
+              "id": "valance",
+              "partId": "body.structure.fascia_valance",
+              "position": [
+                -0.10345,
+                0.322350003,
+                0.418407768
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0.13
+              ]
+            },
+            {
+              "id": "grille",
+              "partId": "body.structure.fascia_grille",
+              "position": [
+                -0.103449985,
+                0.356330007,
+                0.577620715
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.17
+              ]
+            },
+            {
+              "id": "grille-emblem",
+              "partId": "body.structure.fascia_grille_emblem",
+              "position": [
+                -0.10345,
+                0.357500002,
+                0.590040982
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.24
+              ]
+            },
+            {
+              "id": "grille-protector-upper",
+              "partId": "body.structure.fascia_grille_protector_upper",
+              "position": [
+                -0.103450015,
+                0.428000003,
+                0.572401375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "grille-protector-lower",
+              "partId": "body.structure.fascia_grille_protector_lower",
+              "position": [
+                -0.103450008,
+                0.289000005,
+                0.608564019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.07,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reinforcement",
+          "title": "Усилитель, боковые крепления и кронштейны",
+          "instances": [
+            {
+              "id": "reinforcement",
+              "partId": "body.structure.fascia_reinforcement",
+              "position": [
+                -0.10345,
+                -0.007999999,
+                0.574499995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.03,
+                0.055
+              ]
+            },
+            {
+              "id": "arm-lh",
+              "partId": "body.structure.fascia_arm_lh",
+              "position": [
+                -0.489999995,
+                -0.013500001,
+                0.569086224
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0,
+                -0.08
+              ]
+            },
+            {
+              "id": "arm-rh",
+              "partId": "body.structure.fascia_arm_rh",
+              "position": [
+                0.442999989,
+                -0.013500001,
+                0.56614092
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0,
+                -0.08
+              ]
+            },
+            {
+              "id": "side-support-lh",
+              "partId": "body.structure.fascia_side_support_lh",
+              "position": [
+                -0.915122241,
+                0.197999999,
+                0.401000008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.05,
+                -0.075
+              ]
+            },
+            {
+              "id": "side-support-rh",
+              "partId": "body.structure.fascia_side_support_rh",
+              "position": [
+                0.708222181,
+                0.197999999,
+                0.401000008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.05,
+                -0.075
+              ]
+            },
+            {
+              "id": "stay-lh",
+              "partId": "body.structure.fascia_stay_lh",
+              "position": [
+                -0.542224988,
+                -0.155999996,
+                0.530914679
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "stay-rh",
+              "partId": "body.structure.fascia_stay_rh",
+              "position": [
+                0.41777499,
+                -0.155999996,
+                0.530914679
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.08,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bumper-hardware",
+          "title": "Крепёж бампера и рамки номера",
+          "instances": [
+            {
+              "id": "arm-bolt-lh-1",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                -0.517,
+                -0.04,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-bolt-lh-2",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                -0.517,
+                0.013,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-bolt-lh-3",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                -0.463,
+                -0.04,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-bolt-lh-4",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                -0.463,
+                0.013,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "beam-bolt-lh-1",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                -0.49,
+                -0.025,
+                0.589972457
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.03,
+                0.12
+              ]
+            },
+            {
+              "id": "beam-bolt-lh-2",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                -0.49,
+                0.009,
+                0.589972457
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.03,
+                0.12
+              ]
+            },
+            {
+              "id": "stay-bolt-lh",
+              "partId": "body.structure.fascia_stay_bolt",
+              "position": [
+                -0.61345,
+                -0.1532,
+                0.56732934
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.09,
+                0.07
+              ]
+            },
+            {
+              "id": "rear-stay-bolt-lh",
+              "partId": "body.structure.fascia_stay_bolt",
+              "position": [
+                -0.47,
+                -0.1508,
+                0.493
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.09,
+                -0.04
+              ]
+            },
+            {
+              "id": "arm-bolt-rh-1",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                0.416,
+                -0.04,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-bolt-rh-2",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                0.416,
+                0.013,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-bolt-rh-3",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                0.47,
+                -0.04,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-bolt-rh-4",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                0.47,
+                0.013,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "beam-bolt-rh-1",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                0.443,
+                -0.025,
+                0.58408186
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.03,
+                0.12
+              ]
+            },
+            {
+              "id": "beam-bolt-rh-2",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                0.443,
+                0.009,
+                0.58408186
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.03,
+                0.12
+              ]
+            },
+            {
+              "id": "stay-bolt-rh",
+              "partId": "body.structure.fascia_stay_bolt",
+              "position": [
+                0.40655,
+                -0.1532,
+                0.56732934
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.09,
+                0.07
+              ]
+            },
+            {
+              "id": "rear-stay-bolt-rh",
+              "partId": "body.structure.fascia_stay_bolt",
+              "position": [
+                0.43,
+                -0.1508,
+                0.493
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.09,
+                -0.04
+              ]
+            },
+            {
+              "id": "licence-screw-1",
+              "partId": "body.structure.fascia_licence_screw",
+              "position": [
+                -0.21645,
+                0.028,
+                0.628
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.06,
+                0.18
+              ]
+            },
+            {
+              "id": "licence-screw-2",
+              "partId": "body.structure.fascia_licence_screw",
+              "position": [
+                0.00955,
+                0.028,
+                0.628
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.06,
+                0.18
+              ]
+            },
+            {
+              "id": "push-clip-1",
+              "partId": "body.structure.fascia_push_clip",
+              "position": [
+                -0.56345,
+                0.2182,
+                0.599923278
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.12,
+                0.09
+              ]
+            },
+            {
+              "id": "push-clip-2",
+              "partId": "body.structure.fascia_push_clip",
+              "position": [
+                -0.10345,
+                0.2182,
+                0.605
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.12,
+                0.09
+              ]
+            },
+            {
+              "id": "push-clip-3",
+              "partId": "body.structure.fascia_push_clip",
+              "position": [
+                0.35655,
+                0.2182,
+                0.599923278
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.12,
+                0.09
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grille-hardware",
+          "title": "Клипсы, опоры и крепёж решётки",
+          "instances": [
+            {
+              "id": "grille-screw-1",
+              "partId": "body.structure.fascia_grille_screw",
+              "position": [
+                -0.47345,
+                0.4175,
+                0.559726
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.07,
+                0.1
+              ]
+            },
+            {
+              "id": "grille-screw-2",
+              "partId": "body.structure.fascia_grille_screw",
+              "position": [
+                0.26655,
+                0.4175,
+                0.559726
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.07,
+                0.1
+              ]
+            },
+            {
+              "id": "grille-cushion-1",
+              "partId": "body.structure.fascia_grille_cushion",
+              "position": [
+                -0.35345,
+                0.2861,
+                0.594653093
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.055,
+                0.09
+              ]
+            },
+            {
+              "id": "grille-cushion-2",
+              "partId": "body.structure.fascia_grille_cushion",
+              "position": [
+                0.14655,
+                0.2861,
+                0.594653093
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.055,
+                0.09
+              ]
+            },
+            {
+              "id": "grille-clip-1",
+              "partId": "body.structure.fascia_grille_clip",
+              "position": [
+                -0.66345,
+                0.237,
+                0.600370248
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.045,
+                -0.09
+              ]
+            },
+            {
+              "id": "grille-clip-2",
+              "partId": "body.structure.fascia_grille_clip",
+              "position": [
+                0.45655,
+                0.237,
+                0.600370248
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.045,
+                -0.09
+              ]
+            },
+            {
+              "id": "grille-cap-nut-1",
+              "partId": "body.structure.fascia_grille_cap_nut",
+              "position": [
+                -0.42345,
+                0.277,
+                0.600632082
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.025,
+                -0.07
+              ]
+            },
+            {
+              "id": "grille-cap-nut-2",
+              "partId": "body.structure.fascia_grille_cap_nut",
+              "position": [
+                0.21655,
+                0.277,
+                0.600632082
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.025,
+                -0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "existing",
+          "title": "Существующие монтажные зоны переднего кузова",
+          "instances": [
+            {
+              "partId": "body.structure.front_bumper_mount_lh",
+              "position": [
+                -0.49,
+                -0.0135,
+                0.552954
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                -0.15,
+                0.12
+              ],
+              "id": "existing-body-front-bumper-mount-lh"
+            },
+            {
+              "partId": "body.structure.front_bumper_mount_rh",
+              "position": [
+                0.443,
+                -0.0135,
+                0.552954
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                -0.15,
+                0.12
+              ],
+              "id": "existing-body-front-bumper-mount-rh"
+            },
+            {
+              "partId": "body.structure.front_front_cross_member",
+              "position": [
+                -0.0225,
+                -0.1065,
+                0.493
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ],
+              "id": "existing-body-front-front-cross-member"
+            },
+            {
+              "partId": "body.structure.front_front_cross_reinf_lh",
+              "position": [
+                -0.47,
+                -0.145527,
+                0.493
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.19,
+                0.2
+              ],
+              "id": "existing-body-front-front-cross-reinf-lh"
+            },
+            {
+              "partId": "body.structure.front_front_cross_reinf_rh",
+              "position": [
+                0.43,
+                -0.146,
+                0.493
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ],
+              "id": "existing-body-front-front-cross-reinf-rh"
+            },
+            {
+              "partId": "body.structure.hood_fender_lh",
+              "position": [
+                -0.796207309,
+                0.352781907,
+                -0.055000007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.06,
+                0.0
+              ],
+              "id": "existing-body-hood-fender-lh"
+            },
+            {
+              "partId": "body.structure.hood_fender_rh",
+              "position": [
+                0.589307308,
+                0.352781907,
+                -0.055000007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.06,
+                0.0
+              ],
+              "id": "existing-body-hood-fender-rh"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "upper-cover",
+        "lower-cover",
+        "licence-bracket",
+        "valance",
+        "grille",
+        "grille-emblem",
+        "grille-protector-upper",
+        "grille-protector-lower",
+        "reinforcement",
+        "arm-lh",
+        "arm-rh",
+        "side-support-lh",
+        "side-support-rh",
+        "stay-lh",
+        "stay-rh",
+        "arm-bolt-lh-1",
+        "arm-bolt-lh-2",
+        "arm-bolt-lh-3",
+        "arm-bolt-lh-4",
+        "beam-bolt-lh-1",
+        "beam-bolt-lh-2",
+        "stay-bolt-lh",
+        "rear-stay-bolt-lh",
+        "arm-bolt-rh-1",
+        "arm-bolt-rh-2",
+        "arm-bolt-rh-3",
+        "arm-bolt-rh-4",
+        "beam-bolt-rh-1",
+        "beam-bolt-rh-2",
+        "stay-bolt-rh",
+        "rear-stay-bolt-rh",
+        "licence-screw-1",
+        "licence-screw-2",
+        "push-clip-1",
+        "push-clip-2",
+        "push-clip-3",
+        "grille-screw-1",
+        "grille-screw-2",
+        "grille-cushion-1",
+        "grille-cushion-2",
+        "grille-clip-1",
+        "grille-clip-2",
+        "grille-cap-nut-1",
+        "grille-cap-nut-2"
+      ]
+    },
+    {
+      "id": "body_front_grille",
+      "title": "Решётка радиатора Toyota Raum EXZ10",
+      "subtitle": "Открытые жалюзи · рамка · эмблема · уплотнители",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция передней части EXZ10 после рестайлинга. Геометрия, крепления и размеры оценочные; не заводская CAD, не расчёт удара, не инструкция по установке. Точную модификацию, окраску и опции проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-bumper-bumper-stay-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/899/8990a4158754d8e4f406097499c9d75f.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-grille-07-1999-9907",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/emblem-name-plate-exterior-interior-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b4c/b4c0f0fd4e2406e33d46d2974b0c4810.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "direction": [
+        0,
+        0.5,
+        1.6
+      ],
+      "groups": [
+        {
+          "id": "grille",
+          "title": "Решётка, окрашенная панель, защитные профили и эмблема",
+          "instances": [
+            {
+              "id": "valance",
+              "partId": "body.structure.fascia_valance",
+              "position": [
+                -0.10345,
+                0.322350003,
+                0.418407768
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0.13
+              ]
+            },
+            {
+              "id": "grille",
+              "partId": "body.structure.fascia_grille",
+              "position": [
+                -0.103449985,
+                0.356330007,
+                0.577620715
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.17
+              ]
+            },
+            {
+              "id": "grille-emblem",
+              "partId": "body.structure.fascia_grille_emblem",
+              "position": [
+                -0.10345,
+                0.357500002,
+                0.590040982
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.24
+              ]
+            },
+            {
+              "id": "grille-protector-upper",
+              "partId": "body.structure.fascia_grille_protector_upper",
+              "position": [
+                -0.103450015,
+                0.428000003,
+                0.572401375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "grille-protector-lower",
+              "partId": "body.structure.fascia_grille_protector_lower",
+              "position": [
+                -0.103450008,
+                0.289000005,
+                0.608564019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.07,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grille-hardware",
+          "title": "Клипсы, опоры и крепёж решётки",
+          "instances": [
+            {
+              "id": "grille-screw-1",
+              "partId": "body.structure.fascia_grille_screw",
+              "position": [
+                -0.47345,
+                0.4175,
+                0.559726
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.07,
+                0.1
+              ]
+            },
+            {
+              "id": "grille-screw-2",
+              "partId": "body.structure.fascia_grille_screw",
+              "position": [
+                0.26655,
+                0.4175,
+                0.559726
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.07,
+                0.1
+              ]
+            },
+            {
+              "id": "grille-cushion-1",
+              "partId": "body.structure.fascia_grille_cushion",
+              "position": [
+                -0.35345,
+                0.2861,
+                0.594653093
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.055,
+                0.09
+              ]
+            },
+            {
+              "id": "grille-cushion-2",
+              "partId": "body.structure.fascia_grille_cushion",
+              "position": [
+                0.14655,
+                0.2861,
+                0.594653093
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.055,
+                0.09
+              ]
+            },
+            {
+              "id": "grille-clip-1",
+              "partId": "body.structure.fascia_grille_clip",
+              "position": [
+                -0.66345,
+                0.237,
+                0.600370248
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.045,
+                -0.09
+              ]
+            },
+            {
+              "id": "grille-clip-2",
+              "partId": "body.structure.fascia_grille_clip",
+              "position": [
+                0.45655,
+                0.237,
+                0.600370248
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.045,
+                -0.09
+              ]
+            },
+            {
+              "id": "grille-cap-nut-1",
+              "partId": "body.structure.fascia_grille_cap_nut",
+              "position": [
+                -0.42345,
+                0.277,
+                0.600632082
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.025,
+                -0.07
+              ]
+            },
+            {
+              "id": "grille-cap-nut-2",
+              "partId": "body.structure.fascia_grille_cap_nut",
+              "position": [
+                0.21655,
+                0.277,
+                0.600632082
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.025,
+                -0.07
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "valance",
+        "grille",
+        "grille-emblem",
+        "grille-protector-upper",
+        "grille-protector-lower",
+        "grille-screw-1",
+        "grille-screw-2",
+        "grille-cushion-1",
+        "grille-cushion-2",
+        "grille-clip-1",
+        "grille-clip-2",
+        "grille-cap-nut-1",
+        "grille-cap-nut-2"
+      ]
+    },
+    {
+      "id": "body_front_bumper",
+      "title": "Передний бампер Toyota Raum EXZ10",
+      "subtitle": "Верхняя и нижняя облицовки · усилитель · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция передней части EXZ10 после рестайлинга. Геометрия, крепления и размеры оценочные; не заводская CAD, не расчёт удара, не инструкция по установке. Точную модификацию, окраску и опции проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-bumper-bumper-stay-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/899/8990a4158754d8e4f406097499c9d75f.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-grille-07-1999-9907",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/emblem-name-plate-exterior-interior-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b4c/b4c0f0fd4e2406e33d46d2974b0c4810.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "direction": [
+        1.25,
+        0.65,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "covers",
+          "title": "Верхняя и нижняя облицовки бампера",
+          "instances": [
+            {
+              "id": "upper-cover",
+              "partId": "body.structure.fascia_upper_cover",
+              "position": [
+                -0.10345,
+                0.183499999,
+                0.421976477
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                0.18
+              ]
+            },
+            {
+              "id": "lower-cover",
+              "partId": "body.structure.fascia_lower_cover",
+              "position": [
+                -0.10345,
+                -0.013899997,
+                0.417885378
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                0.17
+              ]
+            },
+            {
+              "id": "licence-bracket",
+              "partId": "body.structure.fascia_licence_bracket",
+              "position": [
+                -0.10345,
+                0.054000003,
+                0.626750022
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.02,
+                0.28
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reinforcement",
+          "title": "Усилитель, боковые крепления и кронштейны",
+          "instances": [
+            {
+              "id": "reinforcement",
+              "partId": "body.structure.fascia_reinforcement",
+              "position": [
+                -0.10345,
+                -0.007999999,
+                0.574499995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.03,
+                0.055
+              ]
+            },
+            {
+              "id": "arm-lh",
+              "partId": "body.structure.fascia_arm_lh",
+              "position": [
+                -0.489999995,
+                -0.013500001,
+                0.569086224
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0,
+                -0.08
+              ]
+            },
+            {
+              "id": "arm-rh",
+              "partId": "body.structure.fascia_arm_rh",
+              "position": [
+                0.442999989,
+                -0.013500001,
+                0.56614092
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0,
+                -0.08
+              ]
+            },
+            {
+              "id": "side-support-lh",
+              "partId": "body.structure.fascia_side_support_lh",
+              "position": [
+                -0.915122241,
+                0.197999999,
+                0.401000008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.05,
+                -0.075
+              ]
+            },
+            {
+              "id": "side-support-rh",
+              "partId": "body.structure.fascia_side_support_rh",
+              "position": [
+                0.708222181,
+                0.197999999,
+                0.401000008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.05,
+                -0.075
+              ]
+            },
+            {
+              "id": "stay-lh",
+              "partId": "body.structure.fascia_stay_lh",
+              "position": [
+                -0.542224988,
+                -0.155999996,
+                0.530914679
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "stay-rh",
+              "partId": "body.structure.fascia_stay_rh",
+              "position": [
+                0.41777499,
+                -0.155999996,
+                0.530914679
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.08,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bumper-hardware",
+          "title": "Крепёж бампера и рамки номера",
+          "instances": [
+            {
+              "id": "arm-bolt-lh-1",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                -0.517,
+                -0.04,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-bolt-lh-2",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                -0.517,
+                0.013,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-bolt-lh-3",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                -0.463,
+                -0.04,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-bolt-lh-4",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                -0.463,
+                0.013,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "beam-bolt-lh-1",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                -0.49,
+                -0.025,
+                0.589972457
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.03,
+                0.12
+              ]
+            },
+            {
+              "id": "beam-bolt-lh-2",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                -0.49,
+                0.009,
+                0.589972457
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.03,
+                0.12
+              ]
+            },
+            {
+              "id": "stay-bolt-lh",
+              "partId": "body.structure.fascia_stay_bolt",
+              "position": [
+                -0.61345,
+                -0.1532,
+                0.56732934
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.09,
+                0.07
+              ]
+            },
+            {
+              "id": "rear-stay-bolt-lh",
+              "partId": "body.structure.fascia_stay_bolt",
+              "position": [
+                -0.47,
+                -0.1508,
+                0.493
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.09,
+                -0.04
+              ]
+            },
+            {
+              "id": "arm-bolt-rh-1",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                0.416,
+                -0.04,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-bolt-rh-2",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                0.416,
+                0.013,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-bolt-rh-3",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                0.47,
+                -0.04,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-bolt-rh-4",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                0.47,
+                0.013,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "beam-bolt-rh-1",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                0.443,
+                -0.025,
+                0.58408186
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.03,
+                0.12
+              ]
+            },
+            {
+              "id": "beam-bolt-rh-2",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                0.443,
+                0.009,
+                0.58408186
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.03,
+                0.12
+              ]
+            },
+            {
+              "id": "stay-bolt-rh",
+              "partId": "body.structure.fascia_stay_bolt",
+              "position": [
+                0.40655,
+                -0.1532,
+                0.56732934
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.09,
+                0.07
+              ]
+            },
+            {
+              "id": "rear-stay-bolt-rh",
+              "partId": "body.structure.fascia_stay_bolt",
+              "position": [
+                0.43,
+                -0.1508,
+                0.493
+              ],
+              "rotation": [
+                3.141592653589793,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.09,
+                -0.04
+              ]
+            },
+            {
+              "id": "licence-screw-1",
+              "partId": "body.structure.fascia_licence_screw",
+              "position": [
+                -0.21645,
+                0.028,
+                0.628
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.06,
+                0.18
+              ]
+            },
+            {
+              "id": "licence-screw-2",
+              "partId": "body.structure.fascia_licence_screw",
+              "position": [
+                0.00955,
+                0.028,
+                0.628
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.06,
+                0.18
+              ]
+            },
+            {
+              "id": "push-clip-1",
+              "partId": "body.structure.fascia_push_clip",
+              "position": [
+                -0.56345,
+                0.2182,
+                0.599923278
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.12,
+                0.09
+              ]
+            },
+            {
+              "id": "push-clip-2",
+              "partId": "body.structure.fascia_push_clip",
+              "position": [
+                -0.10345,
+                0.2182,
+                0.605
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.12,
+                0.09
+              ]
+            },
+            {
+              "id": "push-clip-3",
+              "partId": "body.structure.fascia_push_clip",
+              "position": [
+                0.35655,
+                0.2182,
+                0.599923278
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.12,
+                0.09
+              ]
+            }
+          ]
+        },
+        {
+          "id": "existing",
+          "title": "Существующие монтажные зоны переднего кузова",
+          "instances": [
+            {
+              "partId": "body.structure.front_bumper_mount_lh",
+              "position": [
+                -0.49,
+                -0.0135,
+                0.552954
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                -0.15,
+                0.12
+              ],
+              "id": "existing-body-front-bumper-mount-lh"
+            },
+            {
+              "partId": "body.structure.front_bumper_mount_rh",
+              "position": [
+                0.443,
+                -0.0135,
+                0.552954
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                -0.15,
+                0.12
+              ],
+              "id": "existing-body-front-bumper-mount-rh"
+            },
+            {
+              "partId": "body.structure.front_front_cross_member",
+              "position": [
+                -0.0225,
+                -0.1065,
+                0.493
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ],
+              "id": "existing-body-front-front-cross-member"
+            },
+            {
+              "partId": "body.structure.front_front_cross_reinf_lh",
+              "position": [
+                -0.47,
+                -0.145527,
+                0.493
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.19,
+                0.2
+              ],
+              "id": "existing-body-front-front-cross-reinf-lh"
+            },
+            {
+              "partId": "body.structure.front_front_cross_reinf_rh",
+              "position": [
+                0.43,
+                -0.146,
+                0.493
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ],
+              "id": "existing-body-front-front-cross-reinf-rh"
+            },
+            {
+              "partId": "body.structure.hood_fender_lh",
+              "position": [
+                -0.796207309,
+                0.352781907,
+                -0.055000007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.06,
+                0.0
+              ],
+              "id": "existing-body-hood-fender-lh"
+            },
+            {
+              "partId": "body.structure.hood_fender_rh",
+              "position": [
+                0.589307308,
+                0.352781907,
+                -0.055000007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.06,
+                0.0
+              ],
+              "id": "existing-body-hood-fender-rh"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "upper-cover",
+        "lower-cover",
+        "licence-bracket",
+        "reinforcement",
+        "arm-lh",
+        "arm-rh",
+        "side-support-lh",
+        "side-support-rh",
+        "stay-lh",
+        "stay-rh",
+        "arm-bolt-lh-1",
+        "arm-bolt-lh-2",
+        "arm-bolt-lh-3",
+        "arm-bolt-lh-4",
+        "beam-bolt-lh-1",
+        "beam-bolt-lh-2",
+        "stay-bolt-lh",
+        "rear-stay-bolt-lh",
+        "arm-bolt-rh-1",
+        "arm-bolt-rh-2",
+        "arm-bolt-rh-3",
+        "arm-bolt-rh-4",
+        "beam-bolt-rh-1",
+        "beam-bolt-rh-2",
+        "stay-bolt-rh",
+        "rear-stay-bolt-rh",
+        "licence-screw-1",
+        "licence-screw-2",
+        "push-clip-1",
+        "push-clip-2",
+        "push-clip-3"
+      ]
+    },
+    {
+      "id": "body_front_bumper_reinforcement",
+      "title": "Усилитель переднего бампера Toyota Raum EXZ10",
+      "subtitle": "Открытый профиль · рычаги · монтажные болты",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция передней части EXZ10 после рестайлинга. Геометрия, крепления и размеры оценочные; не заводская CAD, не расчёт удара, не инструкция по установке. Точную модификацию, окраску и опции проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-bumper-bumper-stay-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/899/8990a4158754d8e4f406097499c9d75f.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/radiator-grille-07-1999-9907",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/emblem-name-plate-exterior-interior-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/b4c/b4c0f0fd4e2406e33d46d2974b0c4810.png",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "direction": [
+        1.15,
+        0.85,
+        1.4
+      ],
+      "groups": [
+        {
+          "id": "reinforcement",
+          "title": "Усилитель, боковые крепления и кронштейны",
+          "instances": [
+            {
+              "id": "reinforcement",
+              "partId": "body.structure.fascia_reinforcement",
+              "position": [
+                -0.10345,
+                -0.007999999,
+                0.574499995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.03,
+                0.055
+              ]
+            },
+            {
+              "id": "arm-lh",
+              "partId": "body.structure.fascia_arm_lh",
+              "position": [
+                -0.489999995,
+                -0.013500001,
+                0.569086224
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0,
+                -0.08
+              ]
+            },
+            {
+              "id": "arm-rh",
+              "partId": "body.structure.fascia_arm_rh",
+              "position": [
+                0.442999989,
+                -0.013500001,
+                0.56614092
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0,
+                -0.08
+              ]
+            },
+            {
+              "id": "side-support-lh",
+              "partId": "body.structure.fascia_side_support_lh",
+              "position": [
+                -0.915122241,
+                0.197999999,
+                0.401000008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.05,
+                -0.075
+              ]
+            },
+            {
+              "id": "side-support-rh",
+              "partId": "body.structure.fascia_side_support_rh",
+              "position": [
+                0.708222181,
+                0.197999999,
+                0.401000008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.05,
+                -0.075
+              ]
+            },
+            {
+              "id": "stay-lh",
+              "partId": "body.structure.fascia_stay_lh",
+              "position": [
+                -0.542224988,
+                -0.155999996,
+                0.530914679
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "stay-rh",
+              "partId": "body.structure.fascia_stay_rh",
+              "position": [
+                0.41777499,
+                -0.155999996,
+                0.530914679
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.08,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bumper-hardware",
+          "title": "Крепёж бампера и рамки номера",
+          "instances": [
+            {
+              "id": "arm-bolt-lh-1",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                -0.517,
+                -0.04,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-bolt-lh-2",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                -0.517,
+                0.013,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-bolt-lh-3",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                -0.463,
+                -0.04,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-bolt-lh-4",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                -0.463,
+                0.013,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "beam-bolt-lh-1",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                -0.49,
+                -0.025,
+                0.589972457
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.03,
+                0.12
+              ]
+            },
+            {
+              "id": "beam-bolt-lh-2",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                -0.49,
+                0.009,
+                0.589972457
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.03,
+                0.12
+              ]
+            },
+            {
+              "id": "arm-bolt-rh-1",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                0.416,
+                -0.04,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-bolt-rh-2",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                0.416,
+                0.013,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-bolt-rh-3",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                0.47,
+                -0.04,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "arm-bolt-rh-4",
+              "partId": "body.structure.fascia_arm_bolt",
+              "position": [
+                0.47,
+                0.013,
+                0.559
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.05,
+                0.1
+              ]
+            },
+            {
+              "id": "beam-bolt-rh-1",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                0.443,
+                -0.025,
+                0.58408186
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.03,
+                0.12
+              ]
+            },
+            {
+              "id": "beam-bolt-rh-2",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                0.443,
+                0.009,
+                0.58408186
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.03,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "existing",
+          "title": "Существующие монтажные зоны переднего кузова",
+          "instances": [
+            {
+              "partId": "body.structure.front_bumper_mount_lh",
+              "position": [
+                -0.49,
+                -0.0135,
+                0.552954
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                -0.15,
+                0.12
+              ],
+              "id": "existing-body-front-bumper-mount-lh"
+            },
+            {
+              "partId": "body.structure.front_bumper_mount_rh",
+              "position": [
+                0.443,
+                -0.0135,
+                0.552954
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                -0.15,
+                0.12
+              ],
+              "id": "existing-body-front-bumper-mount-rh"
+            },
+            {
+              "partId": "body.structure.front_front_cross_member",
+              "position": [
+                -0.0225,
+                -0.1065,
+                0.493
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ],
+              "id": "existing-body-front-front-cross-member"
+            },
+            {
+              "partId": "body.structure.front_front_cross_reinf_lh",
+              "position": [
+                -0.47,
+                -0.145527,
+                0.493
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.19,
+                0.2
+              ],
+              "id": "existing-body-front-front-cross-reinf-lh"
+            },
+            {
+              "partId": "body.structure.front_front_cross_reinf_rh",
+              "position": [
+                0.43,
+                -0.146,
+                0.493
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ],
+              "id": "existing-body-front-front-cross-reinf-rh"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "reinforcement",
+        "arm-lh",
+        "arm-rh",
+        "side-support-lh",
+        "side-support-rh",
+        "stay-lh",
+        "stay-rh",
+        "arm-bolt-lh-1",
+        "arm-bolt-lh-2",
+        "arm-bolt-lh-3",
+        "arm-bolt-lh-4",
+        "beam-bolt-lh-1",
+        "beam-bolt-lh-2",
+        "arm-bolt-rh-1",
+        "arm-bolt-rh-2",
+        "arm-bolt-rh-3",
+        "arm-bolt-rh-4",
+        "beam-bolt-rh-1",
+        "beam-bolt-rh-2",
+        "existing-body-front-bumper-mount-lh",
+        "existing-body-front-bumper-mount-rh",
+        "existing-body-front-front-cross-member",
+        "existing-body-front-front-cross-reinf-lh",
+        "existing-body-front-front-cross-reinf-rh"
+      ]
     }
   ]
 }
