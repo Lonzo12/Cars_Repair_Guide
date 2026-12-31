@@ -4,10 +4,10 @@ import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),lamp=getAssembly(vid,'body_front_headlamps');
 const rh=getAssembly(vid,'body_headlamp_rh'),lh=getAssembly(vid,'body_headlamp_lh');
-for(const [a,n,u] of [[lamp,42,23],[rh,21,17],[lh,21,17],[car,4745,1975]]){
- assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,a===car?2103:n);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u);assert(assemblyPresentation(a).mirrorX);
+for(const [a,n,u] of [[lamp,42,23],[rh,21,17],[lh,21,17],[car,4781,1995]]){
+ assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,a===car?2139:n);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u);assert(assemblyPresentation(a).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2087);
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2107);
 const lp=parts.filter(p=>p.id.startsWith('electric.headlamp.'));assert.equal(lp.length,21);
 for(const p of lp){assert.equal(partGroup(p).id,'electrical')}
 const whole=assemblyInstances(car),all=assemblyInstances(lamp);

@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup} from './vehicle-registry.js';
 const brake=getAssembly(vid,'brake_pedal'),park=getAssembly(vid,'parking_brake_pedal'),acc=getAssembly(vid,'accelerator_pedal'),unit=getAssembly(vid,'pedal_controls'),car=getAssembly(vid,'vehicle_systems');
-for(const [a,n,v,u] of [[brake,24,21,21],[park,20,18,16],[acc,7,7,6],[unit,51,46,42],[car,4745,2103,1975]]){assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u)}
-assert.equal(filterParts(getVehicle(vid)).length,2087);
+for(const [a,n,v,u] of [[brake,24,21,21],[park,20,18,16],[acc,7,7,6],[unit,51,46,42],[car,4781,2139,1995]]){assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u)}
+assert.equal(filterParts(getVehicle(vid)).length,2107);
 const all=assemblyInstances(unit),whole=assemblyInstances(car);
 for(const i of all){
  const c=whole.find(x=>x.id==='pedals/'+i.id);

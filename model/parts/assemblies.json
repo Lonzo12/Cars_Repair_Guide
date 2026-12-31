@@ -139653,6 +139653,1681 @@
         "latch-face-lh",
         "housing-lh"
       ]
+    },
+    {
+      "id": "body_front_inside_handles",
+      "title": "Внутренние ручки передних дверей Toyota Raum EXZ10",
+      "subtitle": "Углубление · ручка · ось · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция внутренней ручки EXZ10 по каталогу, руководству и фотографии салона Toyota Raum 2000. Форма, размеры и расположение оценочные, не заводская геометрия. Показаны внешняя рамка, углубление, рычаг, шарнир и отдельный крепёж; работа замка, перемещение и прочность не подтверждены. Цвет и комплектацию проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-lock-handle-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://auto.drom.ru/novosibirsk/toyota/raum/345248957.html"
+      ],
+      "direction": [
+        1.5,
+        0.55,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "rh-trim",
+          "title": "Декоративная рамка, корпус и прокладка правой двери",
+          "instances": [
+            {
+              "id": "bezel-rh",
+              "partId": "body.structure.door_inside_bezel_rh",
+              "position": [
+                0.658349991,
+                0.51000002,
+                -0.890000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "gasket-rh",
+              "partId": "body.structure.door_inside_gasket_rh",
+              "position": [
+                0.662600011,
+                0.510000005,
+                -0.889999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "bowl-rh",
+              "partId": "body.structure.door_inside_bowl_rh",
+              "position": [
+                0.67110002,
+                0.50999999,
+                -0.890000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-mount",
+          "title": "Опорная пластина и крепёж правой двери",
+          "instances": [
+            {
+              "id": "support-rh",
+              "partId": "body.structure.door_inside_support_rh",
+              "position": [
+                0.680950016,
+                0.510000005,
+                -0.890000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "standoff0-rh",
+              "partId": "body.structure.door_inside_standoff_long",
+              "position": [
+                0.684,
+                0.524,
+                -0.91
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.06,
+                -0.025
+              ]
+            },
+            {
+              "id": "mount-washer0-rh",
+              "partId": "body.structure.door_inside_mount_washer",
+              "position": [
+                0.67155,
+                0.524,
+                -0.91
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.05,
+                0.025
+              ]
+            },
+            {
+              "id": "mount-screw0-rh",
+              "partId": "body.structure.door_inside_mount_screw",
+              "position": [
+                0.68275,
+                0.524,
+                -0.91
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.085,
+                -0.05
+              ]
+            },
+            {
+              "id": "speed-nut0-rh",
+              "partId": "body.structure.door_inside_speed_nut",
+              "position": [
+                0.69135,
+                0.524,
+                -0.91
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                -0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "standoff1-rh",
+              "partId": "body.structure.door_inside_standoff_short",
+              "position": [
+                0.68355,
+                0.52,
+                -0.849
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.06,
+                -0.025
+              ]
+            },
+            {
+              "id": "mount-washer1-rh",
+              "partId": "body.structure.door_inside_mount_washer",
+              "position": [
+                0.67155,
+                0.52,
+                -0.849
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.05,
+                0.025
+              ]
+            },
+            {
+              "id": "mount-screw1-rh",
+              "partId": "body.structure.door_inside_mount_screw",
+              "position": [
+                0.68275,
+                0.52,
+                -0.849
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.085,
+                -0.05
+              ]
+            },
+            {
+              "id": "speed-nut1-rh",
+              "partId": "body.structure.door_inside_speed_nut",
+              "position": [
+                0.69085,
+                0.52,
+                -0.849
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                -0.06,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-pivot",
+          "title": "Рычаг, ось, вилка и пружина правой двери",
+          "instances": [
+            {
+              "id": "pivot-bracket-rh",
+              "partId": "body.structure.door_inside_pivot_bracket_rh",
+              "position": [
+                0.669749975,
+                0.510000005,
+                -0.925499976
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.095,
+                -0.035
+              ]
+            },
+            {
+              "id": "lever-rh",
+              "partId": "body.structure.door_inside_lever_rh",
+              "position": [
+                0.66534999,
+                0.50774999,
+                -0.891375005
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.045,
+                0.045
+              ]
+            },
+            {
+              "id": "pivot-pin-rh",
+              "partId": "body.structure.door_inside_pivot_pin",
+              "position": [
+                0.66835,
+                0.51,
+                -0.9255
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.12,
+                0
+              ]
+            },
+            {
+              "id": "pivot-washer0-rh",
+              "partId": "body.structure.door_inside_pivot_washer",
+              "position": [
+                0.66835,
+                0.50525,
+                -0.9255
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.065,
+                0.03
+              ]
+            },
+            {
+              "id": "pivot-washer1-rh",
+              "partId": "body.structure.door_inside_pivot_washer",
+              "position": [
+                0.66835,
+                0.51475,
+                -0.9255
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.065,
+                0.03
+              ]
+            },
+            {
+              "id": "pivot-spring-rh",
+              "partId": "body.structure.door_inside_pivot_spring",
+              "position": [
+                0.66835,
+                0.5,
+                -0.9255
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.07,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-trim",
+          "title": "Декоративная рамка, корпус и прокладка левой двери",
+          "instances": [
+            {
+              "id": "bezel-lh",
+              "partId": "body.structure.door_inside_bezel_lh",
+              "position": [
+                -0.865249991,
+                0.51000002,
+                -0.890000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "gasket-lh",
+              "partId": "body.structure.door_inside_gasket_lh",
+              "position": [
+                -0.869500011,
+                0.510000005,
+                -0.889999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "bowl-lh",
+              "partId": "body.structure.door_inside_bowl_lh",
+              "position": [
+                -0.878000021,
+                0.50999999,
+                -0.890000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-mount",
+          "title": "Опорная пластина и крепёж левой двери",
+          "instances": [
+            {
+              "id": "support-lh",
+              "partId": "body.structure.door_inside_support_lh",
+              "position": [
+                -0.887850016,
+                0.510000005,
+                -0.890000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "standoff0-lh",
+              "partId": "body.structure.door_inside_standoff_long",
+              "position": [
+                -0.8909,
+                0.524,
+                -0.91
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.06,
+                -0.025
+              ]
+            },
+            {
+              "id": "mount-washer0-lh",
+              "partId": "body.structure.door_inside_mount_washer",
+              "position": [
+                -0.87845,
+                0.524,
+                -0.91
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.05,
+                0.025
+              ]
+            },
+            {
+              "id": "mount-screw0-lh",
+              "partId": "body.structure.door_inside_mount_screw",
+              "position": [
+                -0.88965,
+                0.524,
+                -0.91
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.085,
+                -0.05
+              ]
+            },
+            {
+              "id": "speed-nut0-lh",
+              "partId": "body.structure.door_inside_speed_nut",
+              "position": [
+                -0.89825,
+                0.524,
+                -0.91
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.095,
+                -0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "standoff1-lh",
+              "partId": "body.structure.door_inside_standoff_short",
+              "position": [
+                -0.89045,
+                0.52,
+                -0.849
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.06,
+                -0.025
+              ]
+            },
+            {
+              "id": "mount-washer1-lh",
+              "partId": "body.structure.door_inside_mount_washer",
+              "position": [
+                -0.87845,
+                0.52,
+                -0.849
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.05,
+                0.025
+              ]
+            },
+            {
+              "id": "mount-screw1-lh",
+              "partId": "body.structure.door_inside_mount_screw",
+              "position": [
+                -0.88965,
+                0.52,
+                -0.849
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.085,
+                -0.05
+              ]
+            },
+            {
+              "id": "speed-nut1-lh",
+              "partId": "body.structure.door_inside_speed_nut",
+              "position": [
+                -0.89775,
+                0.52,
+                -0.849
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.095,
+                -0.06,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-pivot",
+          "title": "Рычаг, ось, вилка и пружина левой двери",
+          "instances": [
+            {
+              "id": "pivot-bracket-lh",
+              "partId": "body.structure.door_inside_pivot_bracket_lh",
+              "position": [
+                -0.876649976,
+                0.510000005,
+                -0.925499976
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.095,
+                -0.035
+              ]
+            },
+            {
+              "id": "lever-lh",
+              "partId": "body.structure.door_inside_lever_lh",
+              "position": [
+                -0.872249991,
+                0.50774999,
+                -0.891375005
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.045,
+                0.045
+              ]
+            },
+            {
+              "id": "pivot-pin-lh",
+              "partId": "body.structure.door_inside_pivot_pin",
+              "position": [
+                -0.87525,
+                0.51,
+                -0.9255
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.12,
+                0
+              ]
+            },
+            {
+              "id": "pivot-washer0-lh",
+              "partId": "body.structure.door_inside_pivot_washer",
+              "position": [
+                -0.87525,
+                0.50525,
+                -0.9255
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                -0.065,
+                0.03
+              ]
+            },
+            {
+              "id": "pivot-washer1-lh",
+              "partId": "body.structure.door_inside_pivot_washer",
+              "position": [
+                -0.87525,
+                0.51475,
+                -0.9255
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.065,
+                0.03
+              ]
+            },
+            {
+              "id": "pivot-spring-lh",
+              "partId": "body.structure.door_inside_pivot_spring",
+              "position": [
+                -0.87525,
+                0.5,
+                -0.9255
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.07,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующая внутренняя панель правой двери",
+          "instances": [
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.front_door_inner_rh",
+              "position": [
+                0.682861775,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующая внутренняя панель левой двери",
+          "instances": [
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.front_door_inner_lh",
+              "position": [
+                -0.889761746,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "bezel-rh",
+        "gasket-rh",
+        "bowl-rh",
+        "support-rh",
+        "standoff0-rh",
+        "mount-washer0-rh",
+        "mount-screw0-rh",
+        "speed-nut0-rh",
+        "standoff1-rh",
+        "mount-washer1-rh",
+        "mount-screw1-rh",
+        "speed-nut1-rh",
+        "pivot-bracket-rh",
+        "lever-rh",
+        "pivot-pin-rh",
+        "pivot-washer0-rh",
+        "pivot-washer1-rh",
+        "pivot-spring-rh",
+        "bezel-lh",
+        "gasket-lh",
+        "bowl-lh",
+        "support-lh",
+        "standoff0-lh",
+        "mount-washer0-lh",
+        "mount-screw0-lh",
+        "speed-nut0-lh",
+        "standoff1-lh",
+        "mount-washer1-lh",
+        "mount-screw1-lh",
+        "speed-nut1-lh",
+        "pivot-bracket-lh",
+        "lever-lh",
+        "pivot-pin-lh",
+        "pivot-washer0-lh",
+        "pivot-washer1-lh",
+        "pivot-spring-lh"
+      ]
+    },
+    {
+      "id": "body_front_inside_handle_rh",
+      "title": "Внутренняя ручка правой передней двери",
+      "subtitle": "Углубление · ручка · ось · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция внутренней ручки EXZ10 по каталогу, руководству и фотографии салона Toyota Raum 2000. Форма, размеры и расположение оценочные, не заводская геометрия. Показаны внешняя рамка, углубление, рычаг, шарнир и отдельный крепёж; работа замка, перемещение и прочность не подтверждены. Цвет и комплектацию проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-lock-handle-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://auto.drom.ru/novosibirsk/toyota/raum/345248957.html"
+      ],
+      "direction": [
+        -2,
+        0.32,
+        0.6
+      ],
+      "groups": [
+        {
+          "id": "rh-trim",
+          "title": "Декоративная рамка, корпус и прокладка правой двери",
+          "instances": [
+            {
+              "id": "bezel-rh",
+              "partId": "body.structure.door_inside_bezel_rh",
+              "position": [
+                0.658349991,
+                0.51000002,
+                -0.890000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "gasket-rh",
+              "partId": "body.structure.door_inside_gasket_rh",
+              "position": [
+                0.662600011,
+                0.510000005,
+                -0.889999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "bowl-rh",
+              "partId": "body.structure.door_inside_bowl_rh",
+              "position": [
+                0.67110002,
+                0.50999999,
+                -0.890000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-mount",
+          "title": "Опорная пластина и крепёж правой двери",
+          "instances": [
+            {
+              "id": "support-rh",
+              "partId": "body.structure.door_inside_support_rh",
+              "position": [
+                0.680950016,
+                0.510000005,
+                -0.890000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "standoff0-rh",
+              "partId": "body.structure.door_inside_standoff_long",
+              "position": [
+                0.684,
+                0.524,
+                -0.91
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.06,
+                -0.025
+              ]
+            },
+            {
+              "id": "mount-washer0-rh",
+              "partId": "body.structure.door_inside_mount_washer",
+              "position": [
+                0.67155,
+                0.524,
+                -0.91
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.05,
+                0.025
+              ]
+            },
+            {
+              "id": "mount-screw0-rh",
+              "partId": "body.structure.door_inside_mount_screw",
+              "position": [
+                0.68275,
+                0.524,
+                -0.91
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.085,
+                -0.05
+              ]
+            },
+            {
+              "id": "speed-nut0-rh",
+              "partId": "body.structure.door_inside_speed_nut",
+              "position": [
+                0.69135,
+                0.524,
+                -0.91
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                -0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "standoff1-rh",
+              "partId": "body.structure.door_inside_standoff_short",
+              "position": [
+                0.68355,
+                0.52,
+                -0.849
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.06,
+                -0.025
+              ]
+            },
+            {
+              "id": "mount-washer1-rh",
+              "partId": "body.structure.door_inside_mount_washer",
+              "position": [
+                0.67155,
+                0.52,
+                -0.849
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.05,
+                0.025
+              ]
+            },
+            {
+              "id": "mount-screw1-rh",
+              "partId": "body.structure.door_inside_mount_screw",
+              "position": [
+                0.68275,
+                0.52,
+                -0.849
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.085,
+                -0.05
+              ]
+            },
+            {
+              "id": "speed-nut1-rh",
+              "partId": "body.structure.door_inside_speed_nut",
+              "position": [
+                0.69085,
+                0.52,
+                -0.849
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                -0.06,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-pivot",
+          "title": "Рычаг, ось, вилка и пружина правой двери",
+          "instances": [
+            {
+              "id": "pivot-bracket-rh",
+              "partId": "body.structure.door_inside_pivot_bracket_rh",
+              "position": [
+                0.669749975,
+                0.510000005,
+                -0.925499976
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.095,
+                -0.035
+              ]
+            },
+            {
+              "id": "lever-rh",
+              "partId": "body.structure.door_inside_lever_rh",
+              "position": [
+                0.66534999,
+                0.50774999,
+                -0.891375005
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.045,
+                0.045
+              ]
+            },
+            {
+              "id": "pivot-pin-rh",
+              "partId": "body.structure.door_inside_pivot_pin",
+              "position": [
+                0.66835,
+                0.51,
+                -0.9255
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.12,
+                0
+              ]
+            },
+            {
+              "id": "pivot-washer0-rh",
+              "partId": "body.structure.door_inside_pivot_washer",
+              "position": [
+                0.66835,
+                0.50525,
+                -0.9255
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.065,
+                0.03
+              ]
+            },
+            {
+              "id": "pivot-washer1-rh",
+              "partId": "body.structure.door_inside_pivot_washer",
+              "position": [
+                0.66835,
+                0.51475,
+                -0.9255
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.065,
+                0.03
+              ]
+            },
+            {
+              "id": "pivot-spring-rh",
+              "partId": "body.structure.door_inside_pivot_spring",
+              "position": [
+                0.66835,
+                0.5,
+                -0.9255
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.07,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующая внутренняя панель правой двери",
+          "instances": [
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.front_door_inner_rh",
+              "position": [
+                0.682861775,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "bezel-rh",
+        "gasket-rh",
+        "bowl-rh",
+        "support-rh",
+        "standoff0-rh",
+        "mount-washer0-rh",
+        "mount-screw0-rh",
+        "speed-nut0-rh",
+        "standoff1-rh",
+        "mount-washer1-rh",
+        "mount-screw1-rh",
+        "speed-nut1-rh",
+        "pivot-bracket-rh",
+        "lever-rh",
+        "pivot-pin-rh",
+        "pivot-washer0-rh",
+        "pivot-washer1-rh",
+        "pivot-spring-rh"
+      ]
+    },
+    {
+      "id": "body_front_inside_handle_lh",
+      "title": "Внутренняя ручка левой передней двери",
+      "subtitle": "Углубление · ручка · ось · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция внутренней ручки EXZ10 по каталогу, руководству и фотографии салона Toyota Raum 2000. Форма, размеры и расположение оценочные, не заводская геометрия. Показаны внешняя рамка, углубление, рычаг, шарнир и отдельный крепёж; работа замка, перемещение и прочность не подтверждены. Цвет и комплектацию проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-lock-handle-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://auto.drom.ru/novosibirsk/toyota/raum/345248957.html"
+      ],
+      "direction": [
+        2,
+        0.32,
+        0.6
+      ],
+      "groups": [
+        {
+          "id": "lh-trim",
+          "title": "Декоративная рамка, корпус и прокладка левой двери",
+          "instances": [
+            {
+              "id": "bezel-lh",
+              "partId": "body.structure.door_inside_bezel_lh",
+              "position": [
+                -0.865249991,
+                0.51000002,
+                -0.890000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "gasket-lh",
+              "partId": "body.structure.door_inside_gasket_lh",
+              "position": [
+                -0.869500011,
+                0.510000005,
+                -0.889999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "bowl-lh",
+              "partId": "body.structure.door_inside_bowl_lh",
+              "position": [
+                -0.878000021,
+                0.50999999,
+                -0.890000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-mount",
+          "title": "Опорная пластина и крепёж левой двери",
+          "instances": [
+            {
+              "id": "support-lh",
+              "partId": "body.structure.door_inside_support_lh",
+              "position": [
+                -0.887850016,
+                0.510000005,
+                -0.890000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "standoff0-lh",
+              "partId": "body.structure.door_inside_standoff_long",
+              "position": [
+                -0.8909,
+                0.524,
+                -0.91
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.06,
+                -0.025
+              ]
+            },
+            {
+              "id": "mount-washer0-lh",
+              "partId": "body.structure.door_inside_mount_washer",
+              "position": [
+                -0.87845,
+                0.524,
+                -0.91
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.05,
+                0.025
+              ]
+            },
+            {
+              "id": "mount-screw0-lh",
+              "partId": "body.structure.door_inside_mount_screw",
+              "position": [
+                -0.88965,
+                0.524,
+                -0.91
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.085,
+                -0.05
+              ]
+            },
+            {
+              "id": "speed-nut0-lh",
+              "partId": "body.structure.door_inside_speed_nut",
+              "position": [
+                -0.89825,
+                0.524,
+                -0.91
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.095,
+                -0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "standoff1-lh",
+              "partId": "body.structure.door_inside_standoff_short",
+              "position": [
+                -0.89045,
+                0.52,
+                -0.849
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.06,
+                -0.025
+              ]
+            },
+            {
+              "id": "mount-washer1-lh",
+              "partId": "body.structure.door_inside_mount_washer",
+              "position": [
+                -0.87845,
+                0.52,
+                -0.849
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.05,
+                0.025
+              ]
+            },
+            {
+              "id": "mount-screw1-lh",
+              "partId": "body.structure.door_inside_mount_screw",
+              "position": [
+                -0.88965,
+                0.52,
+                -0.849
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.085,
+                -0.05
+              ]
+            },
+            {
+              "id": "speed-nut1-lh",
+              "partId": "body.structure.door_inside_speed_nut",
+              "position": [
+                -0.89775,
+                0.52,
+                -0.849
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.095,
+                -0.06,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-pivot",
+          "title": "Рычаг, ось, вилка и пружина левой двери",
+          "instances": [
+            {
+              "id": "pivot-bracket-lh",
+              "partId": "body.structure.door_inside_pivot_bracket_lh",
+              "position": [
+                -0.876649976,
+                0.510000005,
+                -0.925499976
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.095,
+                -0.035
+              ]
+            },
+            {
+              "id": "lever-lh",
+              "partId": "body.structure.door_inside_lever_lh",
+              "position": [
+                -0.872249991,
+                0.50774999,
+                -0.891375005
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.045,
+                0.045
+              ]
+            },
+            {
+              "id": "pivot-pin-lh",
+              "partId": "body.structure.door_inside_pivot_pin",
+              "position": [
+                -0.87525,
+                0.51,
+                -0.9255
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.12,
+                0
+              ]
+            },
+            {
+              "id": "pivot-washer0-lh",
+              "partId": "body.structure.door_inside_pivot_washer",
+              "position": [
+                -0.87525,
+                0.50525,
+                -0.9255
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                -0.065,
+                0.03
+              ]
+            },
+            {
+              "id": "pivot-washer1-lh",
+              "partId": "body.structure.door_inside_pivot_washer",
+              "position": [
+                -0.87525,
+                0.51475,
+                -0.9255
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.065,
+                0.03
+              ]
+            },
+            {
+              "id": "pivot-spring-lh",
+              "partId": "body.structure.door_inside_pivot_spring",
+              "position": [
+                -0.87525,
+                0.5,
+                -0.9255
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.07,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующая внутренняя панель левой двери",
+          "instances": [
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.front_door_inner_lh",
+              "position": [
+                -0.889761746,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "bezel-lh",
+        "gasket-lh",
+        "bowl-lh",
+        "support-lh",
+        "standoff0-lh",
+        "mount-washer0-lh",
+        "mount-screw0-lh",
+        "speed-nut0-lh",
+        "standoff1-lh",
+        "mount-washer1-lh",
+        "mount-screw1-lh",
+        "speed-nut1-lh",
+        "pivot-bracket-lh",
+        "lever-lh",
+        "pivot-pin-lh",
+        "pivot-washer0-lh",
+        "pivot-washer1-lh",
+        "pivot-spring-lh"
+      ]
     }
   ]
 }

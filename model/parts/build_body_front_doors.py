@@ -59,6 +59,8 @@ for side,s in [('rh',1),('lh',-1)]:
  round_cut_x(q,s,327.3336851353904,-1112.4897536693345,8.1)
  for y,z in [(306.3336851353904, -1098.4897536693345), (345.3336851353904, -1099.4897536693345), (313.3336851353904, -1134.4897536693345)]:round_cut_x(q,s,y,z,6.4)
  for y,z in [(308,-738),(332,-726),(418,-683),(442,-671),(362,-713),(388,-700)]:round_cut_x(q,s,y,z,4.5)
+ # Dedicated interior handle mounting holes in the pressed inner panel.
+ for y,z in [(524,-910),(520,-849)]:round_cut_x(q,s,y,z,3.8)
  door_save('inner-'+side,[q])
  # Belt reinforcement, real open hat section, separate from thin skins.
  st=[(pt(s,561,z,-6),22,4) for z in (-602,-660,-850,-1050,-1250,-1425)]
