@@ -112790,6 +112790,479 @@
         "existing-body-cowl-windshield",
         "existing-body-cowl-glass-dam"
       ]
+    },
+    {
+      "id": "body_rear_quarter",
+      "title": "Задние боковины и боковые стёкла Toyota Raum EXZ10",
+      "subtitle": "Задние крылья · наружные арки · боковые форточки · лючок топлива",
+      "group": "structure",
+      "description": "Оригинальная визуальная реконструкция по каталожному рисунку, геометрии существующего кузова и колёс. Размеры оценочные; не заводская CAD, точную применяемость проверять по номеру кузова. Вариант зелёного стекла 2,8 мм указан в каталоге. Шины и элементы горловины переиспользуются из существующих сборок. Внутренние арки и крепления задней части крыши добавляются отдельно.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/side-member-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f9b/f9b3bfc7a7d254b03f01baa9e854e482.png",
+        "https://toyotaepc.com/toyota/raum/JP/side-member?model_dir=146110",
+        "https://toyotaepc.com/toyota/raum/JP/quarter-window?model_dir=146110",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/fuel-tank-tube-05-1997-9705-exz10"
+      ],
+      "direction": [
+        1.2,
+        0.85,
+        -1.5
+      ],
+      "groups": [
+        {
+          "id": "panel",
+          "title": "Наружные задние боковины кузова",
+          "instances": [
+            {
+              "id": "panel-rh",
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.26,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "panel-lh",
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.26,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "arch",
+          "title": "Наружные штампованные арки",
+          "instances": [
+            {
+              "id": "wheelhouse-outer-rh",
+              "partId": "body.structure.quarter_wheelhouse_outer_rh",
+              "position": [
+                0.64805001,
+                0.104798663,
+                -2.766759515
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                -0.1,
+                0.04
+              ]
+            },
+            {
+              "id": "wheelhouse-outer-lh",
+              "partId": "body.structure.quarter_wheelhouse_outer_lh",
+              "position": [
+                -0.854950011,
+                0.104798663,
+                -2.766759515
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                -0.1,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glass",
+          "title": "Боковые форточки, уплотнители и проставки",
+          "instances": [
+            {
+              "id": "glass-rh",
+              "partId": "body.structure.quarter_glass_rh",
+              "position": [
+                0.648714304,
+                0.872499973,
+                -2.991688371
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "glass-dam-rh",
+              "partId": "body.structure.quarter_glass_dam_rh",
+              "position": [
+                0.644874334,
+                0.872500002,
+                -2.992020011
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "glass-lh",
+              "partId": "body.structure.quarter_glass_lh",
+              "position": [
+                -0.855955631,
+                0.872499973,
+                -2.991688371
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "glass-dam-lh",
+              "partId": "body.structure.quarter_glass_dam_lh",
+              "position": [
+                -0.852157444,
+                0.872500002,
+                -2.992015481
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "spacer-rh-1",
+              "partId": "body.structure.quarter_glass_spacer",
+              "position": [
+                0.68822228,
+                0.655,
+                -2.788
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.1,
+                0
+              ]
+            },
+            {
+              "id": "spacer-rh-2",
+              "partId": "body.structure.quarter_glass_spacer",
+              "position": [
+                0.657114365,
+                0.655,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.1,
+                0
+              ]
+            },
+            {
+              "id": "spacer-lh-1",
+              "partId": "body.structure.quarter_glass_spacer",
+              "position": [
+                -0.895122444,
+                0.655,
+                -2.788
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.1,
+                0
+              ]
+            },
+            {
+              "id": "spacer-lh-2",
+              "partId": "body.structure.quarter_glass_spacer",
+              "position": [
+                -0.864014365,
+                0.655,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fuel",
+          "title": "Лючок и упор горловины",
+          "instances": [
+            {
+              "id": "fuel-lid",
+              "partId": "body.structure.quarter_fuel_lid",
+              "position": [
+                -0.945481718,
+                0.485000014,
+                -2.579999924
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "fuel-lid-stopper",
+              "partId": "body.structure.quarter_fuel_lid_stopper",
+              "position": [
+                -0.93,
+                0.484,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.09,
+                0,
+                -0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "existing",
+          "title": "Существующие шины, горловина и крышка бака",
+          "instances": [
+            {
+              "partId": "engine.suspension.road_wheel_tyre_175_65r14",
+              "position": [
+                -0.80145,
+                -0.0683,
+                -2.7196
+              ],
+              "rotation": [
+                2.35619449,
+                0.0,
+                3.141592653
+              ],
+              "explode": [
+                0.16,
+                0.0,
+                -0.0
+              ],
+              "id": "existing-road-wheels-rear-lh-tyre"
+            },
+            {
+              "partId": "engine.suspension.road_wheel_tyre_175_65r14",
+              "position": [
+                0.59455,
+                -0.0683,
+                -2.7196
+              ],
+              "rotation": [
+                0.785398163,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                -0.16,
+                0.0,
+                0.0
+              ],
+              "id": "existing-road-wheels-rear-rh-tyre"
+            },
+            {
+              "partId": "engine.fuel.tank_filler_cap",
+              "position": [
+                -0.923,
+                0.485,
+                -2.58
+              ],
+              "rotation": [
+                3.141592654,
+                -0.0,
+                1.570796327
+              ],
+              "explode": [
+                -0.285,
+                0.16,
+                0
+              ],
+              "id": "existing-fuel_tank-cap"
+            },
+            {
+              "partId": "engine.fuel.tank_cap_thread",
+              "position": [
+                -0.923,
+                0.485,
+                -2.58
+              ],
+              "rotation": [
+                3.141592654,
+                -0.0,
+                1.570796327
+              ],
+              "explode": [
+                -0.24,
+                0.09,
+                0
+              ],
+              "id": "existing-fuel_tank-cap-thread"
+            },
+            {
+              "partId": "engine.fuel.tank_cap_gasket",
+              "position": [
+                -0.9195,
+                0.485,
+                -2.58
+              ],
+              "rotation": [
+                3.141592654,
+                -0.0,
+                1.570796327
+              ],
+              "explode": [
+                -0.255,
+                0.215,
+                0
+              ],
+              "id": "existing-fuel_tank-cap-gasket"
+            },
+            {
+              "partId": "engine.fuel.tank_inlet_box_ring_one",
+              "position": [
+                -0.905,
+                0.485,
+                -2.58
+              ],
+              "rotation": [
+                3.141592654,
+                -0.0,
+                1.570796327
+              ],
+              "explode": [
+                -0.25,
+                0.235,
+                -0.05
+              ],
+              "id": "existing-fuel_tank-ring-one"
+            },
+            {
+              "partId": "engine.fuel.tank_inlet_box_ring_two",
+              "position": [
+                -0.912,
+                0.485,
+                -2.58
+              ],
+              "rotation": [
+                3.141592654,
+                -0.0,
+                1.570796327
+              ],
+              "explode": [
+                -0.255,
+                0.085,
+                -0.05
+              ],
+              "id": "existing-fuel_tank-ring-two"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "panel-rh",
+        "wheelhouse-outer-rh",
+        "glass-rh",
+        "glass-dam-rh",
+        "panel-lh",
+        "wheelhouse-outer-lh",
+        "glass-lh",
+        "glass-dam-lh",
+        "fuel-lid",
+        "spacer-rh-1",
+        "spacer-rh-2",
+        "spacer-lh-1",
+        "spacer-lh-2",
+        "fuel-lid-stopper",
+        "existing-road-wheels-rear-lh-tyre",
+        "existing-road-wheels-rear-rh-tyre",
+        "existing-fuel_tank-cap",
+        "existing-fuel_tank-cap-thread",
+        "existing-fuel_tank-cap-gasket",
+        "existing-fuel_tank-ring-one",
+        "existing-fuel_tank-ring-two"
+      ]
     }
   ]
 }
