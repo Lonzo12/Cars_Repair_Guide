@@ -123,6 +123,7 @@ for suffix,sg in [('rh',1),('lh',-1)]:
   x+=sg*35;st.append(((x,y+2,z-22),68-12*v,25))
  q=channel('front_outer_pillar.'+suffix+'.formed_hinge_post_and_screen_rail',st,sg)
  for yy,zz in [(320,-630),(430,-578),(490,-522)]:cut(q,cyl_x('_hinge_post_service_aperture',7.2,180,station(820,yy,zz,sg)))
+ for yy,zz in [(308,-626),(332,-614),(418,-581),(442,-569),(362,-607),(388,-594)]:cut(q,cyl_x('_door_hinge_and_check_mount_bore',4.5,180,station(820,yy,zz,sg)))
  save('a-pillar-'+suffix,[q])
  # Center pillar is a tapering structural post between front and slide door.
  st=[(station(x,y,z,sg),w,d) for x,y,z,w,d in [(814,235,-1500,125,24),(814,280,-1500,115,25),(805,415,-1510,104,25),(798,580,-1518,100,25),(774,745,-1528,94,24),(736,930,-1541,85,23),(704,1040,-1550,76,20),(691,1116,-1550,68,18)]]

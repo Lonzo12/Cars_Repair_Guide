@@ -122436,6 +122436,5039 @@
         "front-guide-lh",
         "rear-guide-lh"
       ]
+    },
+    {
+      "id": "body_front_door_hinges",
+      "title": "Петли и ограничители передних дверей Toyota Raum EXZ10",
+      "subtitle": "Петли · пальцы · втулки · крепёж · ограничители",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция петель и ограничителей передних дверей EXZ10; размеры и внутренние детали оценочные, без проверки хода двери, нагрузки и прочности. Каталожный номер относится к сервисному узлу; его точную версию проверять по кузову. Не заводская CAD и не инструкция ремонта.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-window-regulator-hinge-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/"
+      ],
+      "direction": [
+        1.5,
+        0.6,
+        0.9
+      ],
+      "groups": [
+        {
+          "id": "lower-rh",
+          "title": "Нижняя петля правой двери",
+          "instances": [
+            {
+              "id": "pillar-leaf-lower-rh",
+              "partId": "body.structure.door_hinge_pillar_leaf_lower_rh",
+              "position": [
+                0.675149977,
+                0.312196508,
+                -0.64887321
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                0,
+                0.048
+              ]
+            },
+            {
+              "id": "door-leaf-lower-rh",
+              "partId": "body.structure.door_hinge_door_leaf_lower_rh",
+              "position": [
+                0.657999963,
+                0.325209647,
+                -0.70287317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.052,
+                0,
+                -0.065
+              ]
+            },
+            {
+              "id": "pin-lower-rh",
+              "partId": "body.structure.door_hinge_hinge_pin",
+              "position": [
+                0.646549988,
+                0.32,
+                -0.673
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.074,
+                0.037
+              ]
+            },
+            {
+              "id": "fork-bush-a-lower-rh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                0.646549988,
+                0.306583588,
+                -0.679708191
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.045,
+                -0.0225
+              ]
+            },
+            {
+              "id": "fork-bush-b-lower-rh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                0.646549988,
+                0.333416412,
+                -0.666291809
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.0225
+              ]
+            },
+            {
+              "id": "centre-bush-lower-rh",
+              "partId": "body.structure.door_hinge_centre_bush",
+              "position": [
+                0.646549988,
+                0.32,
+                -0.673
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "pillar-bolt-lower-rh-1",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                0.710900024,
+                0.308,
+                -0.626
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                -0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-lower-rh-1",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                0.676400024,
+                0.308,
+                -0.738
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                -0.018,
+                -0.025
+              ]
+            },
+            {
+              "id": "pillar-bolt-lower-rh-2",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                0.710900024,
+                0.332,
+                -0.614
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-lower-rh-2",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                0.676400024,
+                0.332,
+                -0.726
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                0.018,
+                -0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "upper-rh",
+          "title": "Верхняя петля правой двери",
+          "instances": [
+            {
+              "id": "pillar-leaf-upper-rh",
+              "partId": "body.structure.door_hinge_pillar_leaf_upper_rh",
+              "position": [
+                0.675549984,
+                0.422196507,
+                -0.598873168
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                0,
+                0.048
+              ]
+            },
+            {
+              "id": "door-leaf-upper-rh",
+              "partId": "body.structure.door_hinge_door_leaf_upper_rh",
+              "position": [
+                0.660149962,
+                0.435209662,
+                -0.647873163
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.052,
+                0,
+                -0.065
+              ]
+            },
+            {
+              "id": "pin-upper-rh",
+              "partId": "body.structure.door_hinge_hinge_pin",
+              "position": [
+                0.646549988,
+                0.43,
+                -0.618
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.074,
+                0.037
+              ]
+            },
+            {
+              "id": "fork-bush-a-upper-rh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                0.646549988,
+                0.416583588,
+                -0.624708191
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.045,
+                -0.0225
+              ]
+            },
+            {
+              "id": "fork-bush-b-upper-rh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                0.646549988,
+                0.443416412,
+                -0.611291809
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.0225
+              ]
+            },
+            {
+              "id": "centre-bush-upper-rh",
+              "partId": "body.structure.door_hinge_centre_bush",
+              "position": [
+                0.646549988,
+                0.43,
+                -0.618
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "pillar-bolt-upper-rh-1",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                0.711700012,
+                0.418,
+                -0.581
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                -0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-upper-rh-1",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                0.680700012,
+                0.418,
+                -0.683
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                -0.018,
+                -0.025
+              ]
+            },
+            {
+              "id": "pillar-bolt-upper-rh-2",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                0.711700012,
+                0.442,
+                -0.569
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-upper-rh-2",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                0.680700012,
+                0.442,
+                -0.671
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                0.018,
+                -0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "check-rh",
+          "title": "Ограничитель открывания правой двери",
+          "instances": [
+            {
+              "id": "check-bracket-rh",
+              "partId": "body.structure.door_hinge_check_bracket_rh",
+              "position": [
+                0.675999999,
+                0.375,
+                -0.622249991
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.04,
+                0.07
+              ]
+            },
+            {
+              "id": "check-link-rh",
+              "partId": "body.structure.door_hinge_check_link_rh",
+              "position": [
+                0.644549966,
+                0.375,
+                -0.694399983
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.05,
+                0.055
+              ]
+            },
+            {
+              "id": "check-stop-rh",
+              "partId": "body.structure.door_hinge_check_stop_rh",
+              "position": [
+                0.644549966,
+                0.375,
+                -0.750999987
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.025,
+                -0.07
+              ]
+            },
+            {
+              "id": "check-housing-rh",
+              "partId": "body.structure.door_hinge_check_housing_rh",
+              "position": [
+                0.656800002,
+                0.375,
+                -0.711999983
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0,
+                -0.04
+              ]
+            },
+            {
+              "id": "check-cover-rh",
+              "partId": "body.structure.door_hinge_check_cover_rh",
+              "position": [
+                0.629750013,
+                0.375,
+                -0.712000012
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0,
+                -0.025
+              ]
+            },
+            {
+              "id": "check-roller-top-rh",
+              "partId": "body.structure.door_hinge_check_roller",
+              "position": [
+                0.644549988,
+                0.383799988,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.018,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "check-roller-pin-top-rh",
+              "partId": "body.structure.door_hinge_check_roller_pin",
+              "position": [
+                0.644549988,
+                0.383799988,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "check-spring-top-rh",
+              "partId": "body.structure.door_hinge_check_spring",
+              "position": [
+                0.644549988,
+                0.393200012,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                0.018
+              ]
+            },
+            {
+              "id": "check-follower-top-rh",
+              "partId": "body.structure.door_hinge_check_follower",
+              "position": [
+                0.644549988,
+                0.38975,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.048,
+                -0.025
+              ]
+            },
+            {
+              "id": "check-roller-bottom-rh",
+              "partId": "body.structure.door_hinge_check_roller",
+              "position": [
+                0.644549988,
+                0.366200012,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.018,
+                -0.055,
+                0
+              ]
+            },
+            {
+              "id": "check-roller-pin-bottom-rh",
+              "partId": "body.structure.door_hinge_check_roller_pin",
+              "position": [
+                0.644549988,
+                0.366200012,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "check-spring-bottom-rh",
+              "partId": "body.structure.door_hinge_check_spring",
+              "position": [
+                0.644549988,
+                0.356799988,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.065,
+                0.018
+              ]
+            },
+            {
+              "id": "check-follower-bottom-rh",
+              "partId": "body.structure.door_hinge_check_follower",
+              "position": [
+                0.644549988,
+                0.36025,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.048,
+                -0.025
+              ]
+            },
+            {
+              "id": "check-pivot-rh",
+              "partId": "body.structure.door_hinge_check_pivot",
+              "position": [
+                0.644549988,
+                0.375,
+                -0.65
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "check-pillar-bolt-rh-1",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                0.711700012,
+                0.362,
+                -0.607
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.025,
+                0.02
+              ]
+            },
+            {
+              "id": "check-pillar-bolt-rh-2",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                0.711700012,
+                0.388,
+                -0.594
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.025,
+                0.02
+              ]
+            },
+            {
+              "id": "check-door-bolt-rh-1",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                0.6795,
+                0.362,
+                -0.713
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.025,
+                -0.02
+              ]
+            },
+            {
+              "id": "check-door-bolt-rh-2",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                0.6795,
+                0.388,
+                -0.7
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.025,
+                -0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lower-lh",
+          "title": "Нижняя петля левой двери",
+          "instances": [
+            {
+              "id": "pillar-leaf-lower-lh",
+              "partId": "body.structure.door_hinge_pillar_leaf_lower_lh",
+              "position": [
+                -0.882049978,
+                0.312196508,
+                -0.64887321
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0,
+                0.048
+              ]
+            },
+            {
+              "id": "door-leaf-lower-lh",
+              "partId": "body.structure.door_hinge_door_leaf_lower_lh",
+              "position": [
+                -0.864899993,
+                0.325209647,
+                -0.70287317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.052,
+                0,
+                -0.065
+              ]
+            },
+            {
+              "id": "pin-lower-lh",
+              "partId": "body.structure.door_hinge_hinge_pin",
+              "position": [
+                -0.853450012,
+                0.32,
+                -0.673
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.074,
+                0.037
+              ]
+            },
+            {
+              "id": "fork-bush-a-lower-lh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                -0.853450012,
+                0.306583588,
+                -0.679708191
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.045,
+                -0.0225
+              ]
+            },
+            {
+              "id": "fork-bush-b-lower-lh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                -0.853450012,
+                0.333416412,
+                -0.666291809
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.0225
+              ]
+            },
+            {
+              "id": "centre-bush-lower-lh",
+              "partId": "body.structure.door_hinge_centre_bush",
+              "position": [
+                -0.853450012,
+                0.32,
+                -0.673
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.032,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "pillar-bolt-lower-lh-1",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                -0.917799988,
+                0.308,
+                -0.626
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                -0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-lower-lh-1",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                -0.883299988,
+                0.308,
+                -0.738
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                -0.018,
+                -0.025
+              ]
+            },
+            {
+              "id": "pillar-bolt-lower-lh-2",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                -0.917799988,
+                0.332,
+                -0.614
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-lower-lh-2",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                -0.883299988,
+                0.332,
+                -0.726
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                0.018,
+                -0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "upper-lh",
+          "title": "Верхняя петля левой двери",
+          "instances": [
+            {
+              "id": "pillar-leaf-upper-lh",
+              "partId": "body.structure.door_hinge_pillar_leaf_upper_lh",
+              "position": [
+                -0.882449985,
+                0.422196507,
+                -0.598873168
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0,
+                0.048
+              ]
+            },
+            {
+              "id": "door-leaf-upper-lh",
+              "partId": "body.structure.door_hinge_door_leaf_upper_lh",
+              "position": [
+                -0.867049962,
+                0.435209662,
+                -0.647873163
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.052,
+                0,
+                -0.065
+              ]
+            },
+            {
+              "id": "pin-upper-lh",
+              "partId": "body.structure.door_hinge_hinge_pin",
+              "position": [
+                -0.853450012,
+                0.43,
+                -0.618
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.074,
+                0.037
+              ]
+            },
+            {
+              "id": "fork-bush-a-upper-lh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                -0.853450012,
+                0.416583588,
+                -0.624708191
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.045,
+                -0.0225
+              ]
+            },
+            {
+              "id": "fork-bush-b-upper-lh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                -0.853450012,
+                0.443416412,
+                -0.611291809
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.0225
+              ]
+            },
+            {
+              "id": "centre-bush-upper-lh",
+              "partId": "body.structure.door_hinge_centre_bush",
+              "position": [
+                -0.853450012,
+                0.43,
+                -0.618
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.032,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "pillar-bolt-upper-lh-1",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                -0.918599976,
+                0.418,
+                -0.581
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                -0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-upper-lh-1",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                -0.887599976,
+                0.418,
+                -0.683
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                -0.018,
+                -0.025
+              ]
+            },
+            {
+              "id": "pillar-bolt-upper-lh-2",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                -0.918599976,
+                0.442,
+                -0.569
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-upper-lh-2",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                -0.887599976,
+                0.442,
+                -0.671
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                0.018,
+                -0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "check-lh",
+          "title": "Ограничитель открывания левой двери",
+          "instances": [
+            {
+              "id": "check-bracket-lh",
+              "partId": "body.structure.door_hinge_check_bracket_lh",
+              "position": [
+                -0.882900029,
+                0.375,
+                -0.622249991
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.04,
+                0.07
+              ]
+            },
+            {
+              "id": "check-link-lh",
+              "partId": "body.structure.door_hinge_check_link_lh",
+              "position": [
+                -0.851450026,
+                0.375,
+                -0.694399983
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.05,
+                0.055
+              ]
+            },
+            {
+              "id": "check-stop-lh",
+              "partId": "body.structure.door_hinge_check_stop_lh",
+              "position": [
+                -0.851450026,
+                0.375,
+                -0.750999987
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.025,
+                -0.07
+              ]
+            },
+            {
+              "id": "check-housing-lh",
+              "partId": "body.structure.door_hinge_check_housing_lh",
+              "position": [
+                -0.863700032,
+                0.375,
+                -0.711999983
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0,
+                -0.04
+              ]
+            },
+            {
+              "id": "check-cover-lh",
+              "partId": "body.structure.door_hinge_check_cover_lh",
+              "position": [
+                -0.836650014,
+                0.375,
+                -0.712000012
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0,
+                -0.025
+              ]
+            },
+            {
+              "id": "check-roller-top-lh",
+              "partId": "body.structure.door_hinge_check_roller",
+              "position": [
+                -0.851450012,
+                0.383799988,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.018,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "check-roller-pin-top-lh",
+              "partId": "body.structure.door_hinge_check_roller_pin",
+              "position": [
+                -0.851450012,
+                0.383799988,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "check-spring-top-lh",
+              "partId": "body.structure.door_hinge_check_spring",
+              "position": [
+                -0.851450012,
+                0.393200012,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                0.018
+              ]
+            },
+            {
+              "id": "check-follower-top-lh",
+              "partId": "body.structure.door_hinge_check_follower",
+              "position": [
+                -0.851450012,
+                0.38975,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.048,
+                -0.025
+              ]
+            },
+            {
+              "id": "check-roller-bottom-lh",
+              "partId": "body.structure.door_hinge_check_roller",
+              "position": [
+                -0.851450012,
+                0.366200012,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.018,
+                -0.055,
+                0
+              ]
+            },
+            {
+              "id": "check-roller-pin-bottom-lh",
+              "partId": "body.structure.door_hinge_check_roller_pin",
+              "position": [
+                -0.851450012,
+                0.366200012,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "check-spring-bottom-lh",
+              "partId": "body.structure.door_hinge_check_spring",
+              "position": [
+                -0.851450012,
+                0.356799988,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.065,
+                0.018
+              ]
+            },
+            {
+              "id": "check-follower-bottom-lh",
+              "partId": "body.structure.door_hinge_check_follower",
+              "position": [
+                -0.851450012,
+                0.36025,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.048,
+                -0.025
+              ]
+            },
+            {
+              "id": "check-pivot-lh",
+              "partId": "body.structure.door_hinge_check_pivot",
+              "position": [
+                -0.851450012,
+                0.375,
+                -0.65
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "check-pillar-bolt-lh-1",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                -0.918599976,
+                0.362,
+                -0.607
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.025,
+                0.02
+              ]
+            },
+            {
+              "id": "check-pillar-bolt-lh-2",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                -0.918599976,
+                0.388,
+                -0.594
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.025,
+                0.02
+              ]
+            },
+            {
+              "id": "check-door-bolt-lh-1",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                -0.886400024,
+                0.362,
+                -0.713
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.025,
+                -0.02
+              ]
+            },
+            {
+              "id": "check-door-bolt-lh-2",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                -0.886400024,
+                0.388,
+                -0.7
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.025,
+                -0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "context-rh",
+          "title": "Существующие монтажные зоны правой двери",
+          "instances": [
+            {
+              "id": "existing-body-side-a-pillar-rh",
+              "partId": "body.structure.side_a_pillar_rh",
+              "position": [
+                0.653890938,
+                0.690386489,
+                -0.729668066
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-front-doors-inner-rh",
+              "partId": "body.structure.front_door_inner_rh",
+              "position": [
+                0.682861775,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "context-lh",
+          "title": "Существующие монтажные зоны левой двери",
+          "instances": [
+            {
+              "id": "existing-body-side-a-pillar-lh",
+              "partId": "body.structure.side_a_pillar_lh",
+              "position": [
+                -0.860790968,
+                0.690386489,
+                -0.729668066
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-front-doors-inner-lh",
+              "partId": "body.structure.front_door_inner_lh",
+              "position": [
+                -0.889761746,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "pillar-leaf-lower-rh",
+        "door-leaf-lower-rh",
+        "pin-lower-rh",
+        "fork-bush-a-lower-rh",
+        "fork-bush-b-lower-rh",
+        "centre-bush-lower-rh",
+        "pillar-bolt-lower-rh-1",
+        "door-bolt-lower-rh-1",
+        "pillar-bolt-lower-rh-2",
+        "door-bolt-lower-rh-2",
+        "pillar-leaf-upper-rh",
+        "door-leaf-upper-rh",
+        "pin-upper-rh",
+        "fork-bush-a-upper-rh",
+        "fork-bush-b-upper-rh",
+        "centre-bush-upper-rh",
+        "pillar-bolt-upper-rh-1",
+        "door-bolt-upper-rh-1",
+        "pillar-bolt-upper-rh-2",
+        "door-bolt-upper-rh-2",
+        "check-bracket-rh",
+        "check-link-rh",
+        "check-stop-rh",
+        "check-housing-rh",
+        "check-cover-rh",
+        "check-roller-top-rh",
+        "check-roller-pin-top-rh",
+        "check-spring-top-rh",
+        "check-follower-top-rh",
+        "check-roller-bottom-rh",
+        "check-roller-pin-bottom-rh",
+        "check-spring-bottom-rh",
+        "check-follower-bottom-rh",
+        "check-pivot-rh",
+        "check-pillar-bolt-rh-1",
+        "check-pillar-bolt-rh-2",
+        "check-door-bolt-rh-1",
+        "check-door-bolt-rh-2",
+        "pillar-leaf-lower-lh",
+        "door-leaf-lower-lh",
+        "pin-lower-lh",
+        "fork-bush-a-lower-lh",
+        "fork-bush-b-lower-lh",
+        "centre-bush-lower-lh",
+        "pillar-bolt-lower-lh-1",
+        "door-bolt-lower-lh-1",
+        "pillar-bolt-lower-lh-2",
+        "door-bolt-lower-lh-2",
+        "pillar-leaf-upper-lh",
+        "door-leaf-upper-lh",
+        "pin-upper-lh",
+        "fork-bush-a-upper-lh",
+        "fork-bush-b-upper-lh",
+        "centre-bush-upper-lh",
+        "pillar-bolt-upper-lh-1",
+        "door-bolt-upper-lh-1",
+        "pillar-bolt-upper-lh-2",
+        "door-bolt-upper-lh-2",
+        "check-bracket-lh",
+        "check-link-lh",
+        "check-stop-lh",
+        "check-housing-lh",
+        "check-cover-lh",
+        "check-roller-top-lh",
+        "check-roller-pin-top-lh",
+        "check-spring-top-lh",
+        "check-follower-top-lh",
+        "check-roller-bottom-lh",
+        "check-roller-pin-bottom-lh",
+        "check-spring-bottom-lh",
+        "check-follower-bottom-lh",
+        "check-pivot-lh",
+        "check-pillar-bolt-lh-1",
+        "check-pillar-bolt-lh-2",
+        "check-door-bolt-lh-1",
+        "check-door-bolt-lh-2"
+      ]
+    },
+    {
+      "id": "body_front_door_hinges_rh",
+      "title": "Петли и ограничитель правой передней двери",
+      "subtitle": "Петли · пальцы · втулки · крепёж · ограничители",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция петель и ограничителей передних дверей EXZ10; размеры и внутренние детали оценочные, без проверки хода двери, нагрузки и прочности. Каталожный номер относится к сервисному узлу; его точную версию проверять по кузову. Не заводская CAD и не инструкция ремонта.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-window-regulator-hinge-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/"
+      ],
+      "direction": [
+        1.3,
+        0.9,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "lower-rh",
+          "title": "Нижняя петля правой двери",
+          "instances": [
+            {
+              "id": "pillar-leaf-lower-rh",
+              "partId": "body.structure.door_hinge_pillar_leaf_lower_rh",
+              "position": [
+                0.675149977,
+                0.312196508,
+                -0.64887321
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                0,
+                0.048
+              ]
+            },
+            {
+              "id": "door-leaf-lower-rh",
+              "partId": "body.structure.door_hinge_door_leaf_lower_rh",
+              "position": [
+                0.657999963,
+                0.325209647,
+                -0.70287317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.052,
+                0,
+                -0.065
+              ]
+            },
+            {
+              "id": "pin-lower-rh",
+              "partId": "body.structure.door_hinge_hinge_pin",
+              "position": [
+                0.646549988,
+                0.32,
+                -0.673
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.074,
+                0.037
+              ]
+            },
+            {
+              "id": "fork-bush-a-lower-rh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                0.646549988,
+                0.306583588,
+                -0.679708191
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.045,
+                -0.0225
+              ]
+            },
+            {
+              "id": "fork-bush-b-lower-rh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                0.646549988,
+                0.333416412,
+                -0.666291809
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.0225
+              ]
+            },
+            {
+              "id": "centre-bush-lower-rh",
+              "partId": "body.structure.door_hinge_centre_bush",
+              "position": [
+                0.646549988,
+                0.32,
+                -0.673
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "pillar-bolt-lower-rh-1",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                0.710900024,
+                0.308,
+                -0.626
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                -0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-lower-rh-1",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                0.676400024,
+                0.308,
+                -0.738
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                -0.018,
+                -0.025
+              ]
+            },
+            {
+              "id": "pillar-bolt-lower-rh-2",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                0.710900024,
+                0.332,
+                -0.614
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-lower-rh-2",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                0.676400024,
+                0.332,
+                -0.726
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                0.018,
+                -0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "upper-rh",
+          "title": "Верхняя петля правой двери",
+          "instances": [
+            {
+              "id": "pillar-leaf-upper-rh",
+              "partId": "body.structure.door_hinge_pillar_leaf_upper_rh",
+              "position": [
+                0.675549984,
+                0.422196507,
+                -0.598873168
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                0,
+                0.048
+              ]
+            },
+            {
+              "id": "door-leaf-upper-rh",
+              "partId": "body.structure.door_hinge_door_leaf_upper_rh",
+              "position": [
+                0.660149962,
+                0.435209662,
+                -0.647873163
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.052,
+                0,
+                -0.065
+              ]
+            },
+            {
+              "id": "pin-upper-rh",
+              "partId": "body.structure.door_hinge_hinge_pin",
+              "position": [
+                0.646549988,
+                0.43,
+                -0.618
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.074,
+                0.037
+              ]
+            },
+            {
+              "id": "fork-bush-a-upper-rh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                0.646549988,
+                0.416583588,
+                -0.624708191
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.045,
+                -0.0225
+              ]
+            },
+            {
+              "id": "fork-bush-b-upper-rh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                0.646549988,
+                0.443416412,
+                -0.611291809
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.0225
+              ]
+            },
+            {
+              "id": "centre-bush-upper-rh",
+              "partId": "body.structure.door_hinge_centre_bush",
+              "position": [
+                0.646549988,
+                0.43,
+                -0.618
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "pillar-bolt-upper-rh-1",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                0.711700012,
+                0.418,
+                -0.581
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                -0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-upper-rh-1",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                0.680700012,
+                0.418,
+                -0.683
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                -0.018,
+                -0.025
+              ]
+            },
+            {
+              "id": "pillar-bolt-upper-rh-2",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                0.711700012,
+                0.442,
+                -0.569
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-upper-rh-2",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                0.680700012,
+                0.442,
+                -0.671
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                0.018,
+                -0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "check-rh",
+          "title": "Ограничитель открывания правой двери",
+          "instances": [
+            {
+              "id": "check-bracket-rh",
+              "partId": "body.structure.door_hinge_check_bracket_rh",
+              "position": [
+                0.675999999,
+                0.375,
+                -0.622249991
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.04,
+                0.07
+              ]
+            },
+            {
+              "id": "check-link-rh",
+              "partId": "body.structure.door_hinge_check_link_rh",
+              "position": [
+                0.644549966,
+                0.375,
+                -0.694399983
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.05,
+                0.055
+              ]
+            },
+            {
+              "id": "check-stop-rh",
+              "partId": "body.structure.door_hinge_check_stop_rh",
+              "position": [
+                0.644549966,
+                0.375,
+                -0.750999987
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.025,
+                -0.07
+              ]
+            },
+            {
+              "id": "check-housing-rh",
+              "partId": "body.structure.door_hinge_check_housing_rh",
+              "position": [
+                0.656800002,
+                0.375,
+                -0.711999983
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0,
+                -0.04
+              ]
+            },
+            {
+              "id": "check-cover-rh",
+              "partId": "body.structure.door_hinge_check_cover_rh",
+              "position": [
+                0.629750013,
+                0.375,
+                -0.712000012
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0,
+                -0.025
+              ]
+            },
+            {
+              "id": "check-roller-top-rh",
+              "partId": "body.structure.door_hinge_check_roller",
+              "position": [
+                0.644549988,
+                0.383799988,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.018,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "check-roller-pin-top-rh",
+              "partId": "body.structure.door_hinge_check_roller_pin",
+              "position": [
+                0.644549988,
+                0.383799988,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "check-spring-top-rh",
+              "partId": "body.structure.door_hinge_check_spring",
+              "position": [
+                0.644549988,
+                0.393200012,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                0.018
+              ]
+            },
+            {
+              "id": "check-follower-top-rh",
+              "partId": "body.structure.door_hinge_check_follower",
+              "position": [
+                0.644549988,
+                0.38975,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.048,
+                -0.025
+              ]
+            },
+            {
+              "id": "check-roller-bottom-rh",
+              "partId": "body.structure.door_hinge_check_roller",
+              "position": [
+                0.644549988,
+                0.366200012,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.018,
+                -0.055,
+                0
+              ]
+            },
+            {
+              "id": "check-roller-pin-bottom-rh",
+              "partId": "body.structure.door_hinge_check_roller_pin",
+              "position": [
+                0.644549988,
+                0.366200012,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "check-spring-bottom-rh",
+              "partId": "body.structure.door_hinge_check_spring",
+              "position": [
+                0.644549988,
+                0.356799988,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.065,
+                0.018
+              ]
+            },
+            {
+              "id": "check-follower-bottom-rh",
+              "partId": "body.structure.door_hinge_check_follower",
+              "position": [
+                0.644549988,
+                0.36025,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.048,
+                -0.025
+              ]
+            },
+            {
+              "id": "check-pivot-rh",
+              "partId": "body.structure.door_hinge_check_pivot",
+              "position": [
+                0.644549988,
+                0.375,
+                -0.65
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "check-pillar-bolt-rh-1",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                0.711700012,
+                0.362,
+                -0.607
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.025,
+                0.02
+              ]
+            },
+            {
+              "id": "check-pillar-bolt-rh-2",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                0.711700012,
+                0.388,
+                -0.594
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.025,
+                0.02
+              ]
+            },
+            {
+              "id": "check-door-bolt-rh-1",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                0.6795,
+                0.362,
+                -0.713
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.025,
+                -0.02
+              ]
+            },
+            {
+              "id": "check-door-bolt-rh-2",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                0.6795,
+                0.388,
+                -0.7
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.025,
+                -0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "context-rh",
+          "title": "Существующие монтажные зоны правой двери",
+          "instances": [
+            {
+              "id": "existing-body-side-a-pillar-rh",
+              "partId": "body.structure.side_a_pillar_rh",
+              "position": [
+                0.653890938,
+                0.690386489,
+                -0.729668066
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-front-doors-inner-rh",
+              "partId": "body.structure.front_door_inner_rh",
+              "position": [
+                0.682861775,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "pillar-leaf-lower-rh",
+        "door-leaf-lower-rh",
+        "pin-lower-rh",
+        "fork-bush-a-lower-rh",
+        "fork-bush-b-lower-rh",
+        "centre-bush-lower-rh",
+        "pillar-bolt-lower-rh-1",
+        "door-bolt-lower-rh-1",
+        "pillar-bolt-lower-rh-2",
+        "door-bolt-lower-rh-2",
+        "pillar-leaf-upper-rh",
+        "door-leaf-upper-rh",
+        "pin-upper-rh",
+        "fork-bush-a-upper-rh",
+        "fork-bush-b-upper-rh",
+        "centre-bush-upper-rh",
+        "pillar-bolt-upper-rh-1",
+        "door-bolt-upper-rh-1",
+        "pillar-bolt-upper-rh-2",
+        "door-bolt-upper-rh-2",
+        "check-bracket-rh",
+        "check-link-rh",
+        "check-stop-rh",
+        "check-housing-rh",
+        "check-cover-rh",
+        "check-roller-top-rh",
+        "check-roller-pin-top-rh",
+        "check-spring-top-rh",
+        "check-follower-top-rh",
+        "check-roller-bottom-rh",
+        "check-roller-pin-bottom-rh",
+        "check-spring-bottom-rh",
+        "check-follower-bottom-rh",
+        "check-pivot-rh",
+        "check-pillar-bolt-rh-1",
+        "check-pillar-bolt-rh-2",
+        "check-door-bolt-rh-1",
+        "check-door-bolt-rh-2"
+      ]
+    },
+    {
+      "id": "body_front_door_hinges_lh",
+      "title": "Петли и ограничитель левой передней двери",
+      "subtitle": "Петли · пальцы · втулки · крепёж · ограничители",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция петель и ограничителей передних дверей EXZ10; размеры и внутренние детали оценочные, без проверки хода двери, нагрузки и прочности. Каталожный номер относится к сервисному узлу; его точную версию проверять по кузову. Не заводская CAD и не инструкция ремонта.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-window-regulator-hinge-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/"
+      ],
+      "direction": [
+        -1.3,
+        0.9,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "lower-lh",
+          "title": "Нижняя петля левой двери",
+          "instances": [
+            {
+              "id": "pillar-leaf-lower-lh",
+              "partId": "body.structure.door_hinge_pillar_leaf_lower_lh",
+              "position": [
+                -0.882049978,
+                0.312196508,
+                -0.64887321
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0,
+                0.048
+              ]
+            },
+            {
+              "id": "door-leaf-lower-lh",
+              "partId": "body.structure.door_hinge_door_leaf_lower_lh",
+              "position": [
+                -0.864899993,
+                0.325209647,
+                -0.70287317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.052,
+                0,
+                -0.065
+              ]
+            },
+            {
+              "id": "pin-lower-lh",
+              "partId": "body.structure.door_hinge_hinge_pin",
+              "position": [
+                -0.853450012,
+                0.32,
+                -0.673
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.074,
+                0.037
+              ]
+            },
+            {
+              "id": "fork-bush-a-lower-lh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                -0.853450012,
+                0.306583588,
+                -0.679708191
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.045,
+                -0.0225
+              ]
+            },
+            {
+              "id": "fork-bush-b-lower-lh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                -0.853450012,
+                0.333416412,
+                -0.666291809
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.0225
+              ]
+            },
+            {
+              "id": "centre-bush-lower-lh",
+              "partId": "body.structure.door_hinge_centre_bush",
+              "position": [
+                -0.853450012,
+                0.32,
+                -0.673
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.032,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "pillar-bolt-lower-lh-1",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                -0.917799988,
+                0.308,
+                -0.626
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                -0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-lower-lh-1",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                -0.883299988,
+                0.308,
+                -0.738
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                -0.018,
+                -0.025
+              ]
+            },
+            {
+              "id": "pillar-bolt-lower-lh-2",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                -0.917799988,
+                0.332,
+                -0.614
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-lower-lh-2",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                -0.883299988,
+                0.332,
+                -0.726
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                0.018,
+                -0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "upper-lh",
+          "title": "Верхняя петля левой двери",
+          "instances": [
+            {
+              "id": "pillar-leaf-upper-lh",
+              "partId": "body.structure.door_hinge_pillar_leaf_upper_lh",
+              "position": [
+                -0.882449985,
+                0.422196507,
+                -0.598873168
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0,
+                0.048
+              ]
+            },
+            {
+              "id": "door-leaf-upper-lh",
+              "partId": "body.structure.door_hinge_door_leaf_upper_lh",
+              "position": [
+                -0.867049962,
+                0.435209662,
+                -0.647873163
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.052,
+                0,
+                -0.065
+              ]
+            },
+            {
+              "id": "pin-upper-lh",
+              "partId": "body.structure.door_hinge_hinge_pin",
+              "position": [
+                -0.853450012,
+                0.43,
+                -0.618
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.074,
+                0.037
+              ]
+            },
+            {
+              "id": "fork-bush-a-upper-lh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                -0.853450012,
+                0.416583588,
+                -0.624708191
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.045,
+                -0.0225
+              ]
+            },
+            {
+              "id": "fork-bush-b-upper-lh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                -0.853450012,
+                0.443416412,
+                -0.611291809
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.0225
+              ]
+            },
+            {
+              "id": "centre-bush-upper-lh",
+              "partId": "body.structure.door_hinge_centre_bush",
+              "position": [
+                -0.853450012,
+                0.43,
+                -0.618
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.032,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "pillar-bolt-upper-lh-1",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                -0.918599976,
+                0.418,
+                -0.581
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                -0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-upper-lh-1",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                -0.887599976,
+                0.418,
+                -0.683
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                -0.018,
+                -0.025
+              ]
+            },
+            {
+              "id": "pillar-bolt-upper-lh-2",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                -0.918599976,
+                0.442,
+                -0.569
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-upper-lh-2",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                -0.887599976,
+                0.442,
+                -0.671
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                0.018,
+                -0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "check-lh",
+          "title": "Ограничитель открывания левой двери",
+          "instances": [
+            {
+              "id": "check-bracket-lh",
+              "partId": "body.structure.door_hinge_check_bracket_lh",
+              "position": [
+                -0.882900029,
+                0.375,
+                -0.622249991
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.04,
+                0.07
+              ]
+            },
+            {
+              "id": "check-link-lh",
+              "partId": "body.structure.door_hinge_check_link_lh",
+              "position": [
+                -0.851450026,
+                0.375,
+                -0.694399983
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.05,
+                0.055
+              ]
+            },
+            {
+              "id": "check-stop-lh",
+              "partId": "body.structure.door_hinge_check_stop_lh",
+              "position": [
+                -0.851450026,
+                0.375,
+                -0.750999987
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.025,
+                -0.07
+              ]
+            },
+            {
+              "id": "check-housing-lh",
+              "partId": "body.structure.door_hinge_check_housing_lh",
+              "position": [
+                -0.863700032,
+                0.375,
+                -0.711999983
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0,
+                -0.04
+              ]
+            },
+            {
+              "id": "check-cover-lh",
+              "partId": "body.structure.door_hinge_check_cover_lh",
+              "position": [
+                -0.836650014,
+                0.375,
+                -0.712000012
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0,
+                -0.025
+              ]
+            },
+            {
+              "id": "check-roller-top-lh",
+              "partId": "body.structure.door_hinge_check_roller",
+              "position": [
+                -0.851450012,
+                0.383799988,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.018,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "check-roller-pin-top-lh",
+              "partId": "body.structure.door_hinge_check_roller_pin",
+              "position": [
+                -0.851450012,
+                0.383799988,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "check-spring-top-lh",
+              "partId": "body.structure.door_hinge_check_spring",
+              "position": [
+                -0.851450012,
+                0.393200012,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                0.018
+              ]
+            },
+            {
+              "id": "check-follower-top-lh",
+              "partId": "body.structure.door_hinge_check_follower",
+              "position": [
+                -0.851450012,
+                0.38975,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.048,
+                -0.025
+              ]
+            },
+            {
+              "id": "check-roller-bottom-lh",
+              "partId": "body.structure.door_hinge_check_roller",
+              "position": [
+                -0.851450012,
+                0.366200012,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.018,
+                -0.055,
+                0
+              ]
+            },
+            {
+              "id": "check-roller-pin-bottom-lh",
+              "partId": "body.structure.door_hinge_check_roller_pin",
+              "position": [
+                -0.851450012,
+                0.366200012,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "check-spring-bottom-lh",
+              "partId": "body.structure.door_hinge_check_spring",
+              "position": [
+                -0.851450012,
+                0.356799988,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.065,
+                0.018
+              ]
+            },
+            {
+              "id": "check-follower-bottom-lh",
+              "partId": "body.structure.door_hinge_check_follower",
+              "position": [
+                -0.851450012,
+                0.36025,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.048,
+                -0.025
+              ]
+            },
+            {
+              "id": "check-pivot-lh",
+              "partId": "body.structure.door_hinge_check_pivot",
+              "position": [
+                -0.851450012,
+                0.375,
+                -0.65
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "check-pillar-bolt-lh-1",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                -0.918599976,
+                0.362,
+                -0.607
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.025,
+                0.02
+              ]
+            },
+            {
+              "id": "check-pillar-bolt-lh-2",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                -0.918599976,
+                0.388,
+                -0.594
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.025,
+                0.02
+              ]
+            },
+            {
+              "id": "check-door-bolt-lh-1",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                -0.886400024,
+                0.362,
+                -0.713
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.025,
+                -0.02
+              ]
+            },
+            {
+              "id": "check-door-bolt-lh-2",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                -0.886400024,
+                0.388,
+                -0.7
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.025,
+                -0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "context-lh",
+          "title": "Существующие монтажные зоны левой двери",
+          "instances": [
+            {
+              "id": "existing-body-side-a-pillar-lh",
+              "partId": "body.structure.side_a_pillar_lh",
+              "position": [
+                -0.860790968,
+                0.690386489,
+                -0.729668066
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-front-doors-inner-lh",
+              "partId": "body.structure.front_door_inner_lh",
+              "position": [
+                -0.889761746,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "pillar-leaf-lower-lh",
+        "door-leaf-lower-lh",
+        "pin-lower-lh",
+        "fork-bush-a-lower-lh",
+        "fork-bush-b-lower-lh",
+        "centre-bush-lower-lh",
+        "pillar-bolt-lower-lh-1",
+        "door-bolt-lower-lh-1",
+        "pillar-bolt-lower-lh-2",
+        "door-bolt-lower-lh-2",
+        "pillar-leaf-upper-lh",
+        "door-leaf-upper-lh",
+        "pin-upper-lh",
+        "fork-bush-a-upper-lh",
+        "fork-bush-b-upper-lh",
+        "centre-bush-upper-lh",
+        "pillar-bolt-upper-lh-1",
+        "door-bolt-upper-lh-1",
+        "pillar-bolt-upper-lh-2",
+        "door-bolt-upper-lh-2",
+        "check-bracket-lh",
+        "check-link-lh",
+        "check-stop-lh",
+        "check-housing-lh",
+        "check-cover-lh",
+        "check-roller-top-lh",
+        "check-roller-pin-top-lh",
+        "check-spring-top-lh",
+        "check-follower-top-lh",
+        "check-roller-bottom-lh",
+        "check-roller-pin-bottom-lh",
+        "check-spring-bottom-lh",
+        "check-follower-bottom-lh",
+        "check-pivot-lh",
+        "check-pillar-bolt-lh-1",
+        "check-pillar-bolt-lh-2",
+        "check-door-bolt-lh-1",
+        "check-door-bolt-lh-2"
+      ]
+    },
+    {
+      "id": "body_front_door_lower_rh",
+      "title": "Нижняя петля правой двери",
+      "subtitle": "Петли · пальцы · втулки · крепёж · ограничители",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция петель и ограничителей передних дверей EXZ10; размеры и внутренние детали оценочные, без проверки хода двери, нагрузки и прочности. Каталожный номер относится к сервисному узлу; его точную версию проверять по кузову. Не заводская CAD и не инструкция ремонта.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-window-regulator-hinge-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/"
+      ],
+      "direction": [
+        0.9,
+        0.7,
+        1.3
+      ],
+      "groups": [
+        {
+          "id": "lower-rh",
+          "title": "Нижняя петля правой двери",
+          "instances": [
+            {
+              "id": "pillar-leaf-lower-rh",
+              "partId": "body.structure.door_hinge_pillar_leaf_lower_rh",
+              "position": [
+                0.675149977,
+                0.312196508,
+                -0.64887321
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                0,
+                0.048
+              ]
+            },
+            {
+              "id": "door-leaf-lower-rh",
+              "partId": "body.structure.door_hinge_door_leaf_lower_rh",
+              "position": [
+                0.657999963,
+                0.325209647,
+                -0.70287317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.052,
+                0,
+                -0.065
+              ]
+            },
+            {
+              "id": "pin-lower-rh",
+              "partId": "body.structure.door_hinge_hinge_pin",
+              "position": [
+                0.646549988,
+                0.32,
+                -0.673
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.074,
+                0.037
+              ]
+            },
+            {
+              "id": "fork-bush-a-lower-rh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                0.646549988,
+                0.306583588,
+                -0.679708191
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.045,
+                -0.0225
+              ]
+            },
+            {
+              "id": "fork-bush-b-lower-rh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                0.646549988,
+                0.333416412,
+                -0.666291809
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.0225
+              ]
+            },
+            {
+              "id": "centre-bush-lower-rh",
+              "partId": "body.structure.door_hinge_centre_bush",
+              "position": [
+                0.646549988,
+                0.32,
+                -0.673
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "pillar-bolt-lower-rh-1",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                0.710900024,
+                0.308,
+                -0.626
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                -0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-lower-rh-1",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                0.676400024,
+                0.308,
+                -0.738
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                -0.018,
+                -0.025
+              ]
+            },
+            {
+              "id": "pillar-bolt-lower-rh-2",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                0.710900024,
+                0.332,
+                -0.614
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-lower-rh-2",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                0.676400024,
+                0.332,
+                -0.726
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                0.018,
+                -0.025
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "pillar-leaf-lower-rh",
+        "door-leaf-lower-rh",
+        "pin-lower-rh",
+        "fork-bush-a-lower-rh",
+        "fork-bush-b-lower-rh",
+        "centre-bush-lower-rh",
+        "pillar-bolt-lower-rh-1",
+        "door-bolt-lower-rh-1",
+        "pillar-bolt-lower-rh-2",
+        "door-bolt-lower-rh-2"
+      ]
+    },
+    {
+      "id": "body_front_door_upper_rh",
+      "title": "Верхняя петля правой двери",
+      "subtitle": "Петли · пальцы · втулки · крепёж · ограничители",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция петель и ограничителей передних дверей EXZ10; размеры и внутренние детали оценочные, без проверки хода двери, нагрузки и прочности. Каталожный номер относится к сервисному узлу; его точную версию проверять по кузову. Не заводская CAD и не инструкция ремонта.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-window-regulator-hinge-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/"
+      ],
+      "direction": [
+        0.9,
+        0.7,
+        1.3
+      ],
+      "groups": [
+        {
+          "id": "upper-rh",
+          "title": "Верхняя петля правой двери",
+          "instances": [
+            {
+              "id": "pillar-leaf-upper-rh",
+              "partId": "body.structure.door_hinge_pillar_leaf_upper_rh",
+              "position": [
+                0.675549984,
+                0.422196507,
+                -0.598873168
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                0,
+                0.048
+              ]
+            },
+            {
+              "id": "door-leaf-upper-rh",
+              "partId": "body.structure.door_hinge_door_leaf_upper_rh",
+              "position": [
+                0.660149962,
+                0.435209662,
+                -0.647873163
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.052,
+                0,
+                -0.065
+              ]
+            },
+            {
+              "id": "pin-upper-rh",
+              "partId": "body.structure.door_hinge_hinge_pin",
+              "position": [
+                0.646549988,
+                0.43,
+                -0.618
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.074,
+                0.037
+              ]
+            },
+            {
+              "id": "fork-bush-a-upper-rh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                0.646549988,
+                0.416583588,
+                -0.624708191
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.045,
+                -0.0225
+              ]
+            },
+            {
+              "id": "fork-bush-b-upper-rh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                0.646549988,
+                0.443416412,
+                -0.611291809
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.0225
+              ]
+            },
+            {
+              "id": "centre-bush-upper-rh",
+              "partId": "body.structure.door_hinge_centre_bush",
+              "position": [
+                0.646549988,
+                0.43,
+                -0.618
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "pillar-bolt-upper-rh-1",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                0.711700012,
+                0.418,
+                -0.581
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                -0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-upper-rh-1",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                0.680700012,
+                0.418,
+                -0.683
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                -0.018,
+                -0.025
+              ]
+            },
+            {
+              "id": "pillar-bolt-upper-rh-2",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                0.711700012,
+                0.442,
+                -0.569
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-upper-rh-2",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                0.680700012,
+                0.442,
+                -0.671
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.064,
+                0.018,
+                -0.025
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "pillar-leaf-upper-rh",
+        "door-leaf-upper-rh",
+        "pin-upper-rh",
+        "fork-bush-a-upper-rh",
+        "fork-bush-b-upper-rh",
+        "centre-bush-upper-rh",
+        "pillar-bolt-upper-rh-1",
+        "door-bolt-upper-rh-1",
+        "pillar-bolt-upper-rh-2",
+        "door-bolt-upper-rh-2"
+      ]
+    },
+    {
+      "id": "body_front_door_check_rh",
+      "title": "Ограничитель открывания правой двери",
+      "subtitle": "Петли · пальцы · втулки · крепёж · ограничители",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция петель и ограничителей передних дверей EXZ10; размеры и внутренние детали оценочные, без проверки хода двери, нагрузки и прочности. Каталожный номер относится к сервисному узлу; его точную версию проверять по кузову. Не заводская CAD и не инструкция ремонта.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-window-regulator-hinge-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/"
+      ],
+      "direction": [
+        0.9,
+        0.7,
+        1.3
+      ],
+      "groups": [
+        {
+          "id": "check-rh",
+          "title": "Ограничитель открывания правой двери",
+          "instances": [
+            {
+              "id": "check-bracket-rh",
+              "partId": "body.structure.door_hinge_check_bracket_rh",
+              "position": [
+                0.675999999,
+                0.375,
+                -0.622249991
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.04,
+                0.07
+              ]
+            },
+            {
+              "id": "check-link-rh",
+              "partId": "body.structure.door_hinge_check_link_rh",
+              "position": [
+                0.644549966,
+                0.375,
+                -0.694399983
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.05,
+                0.055
+              ]
+            },
+            {
+              "id": "check-stop-rh",
+              "partId": "body.structure.door_hinge_check_stop_rh",
+              "position": [
+                0.644549966,
+                0.375,
+                -0.750999987
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.025,
+                -0.07
+              ]
+            },
+            {
+              "id": "check-housing-rh",
+              "partId": "body.structure.door_hinge_check_housing_rh",
+              "position": [
+                0.656800002,
+                0.375,
+                -0.711999983
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0,
+                -0.04
+              ]
+            },
+            {
+              "id": "check-cover-rh",
+              "partId": "body.structure.door_hinge_check_cover_rh",
+              "position": [
+                0.629750013,
+                0.375,
+                -0.712000012
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0,
+                -0.025
+              ]
+            },
+            {
+              "id": "check-roller-top-rh",
+              "partId": "body.structure.door_hinge_check_roller",
+              "position": [
+                0.644549988,
+                0.383799988,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.018,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "check-roller-pin-top-rh",
+              "partId": "body.structure.door_hinge_check_roller_pin",
+              "position": [
+                0.644549988,
+                0.383799988,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "check-spring-top-rh",
+              "partId": "body.structure.door_hinge_check_spring",
+              "position": [
+                0.644549988,
+                0.393200012,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                0.018
+              ]
+            },
+            {
+              "id": "check-follower-top-rh",
+              "partId": "body.structure.door_hinge_check_follower",
+              "position": [
+                0.644549988,
+                0.38975,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.048,
+                -0.025
+              ]
+            },
+            {
+              "id": "check-roller-bottom-rh",
+              "partId": "body.structure.door_hinge_check_roller",
+              "position": [
+                0.644549988,
+                0.366200012,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.018,
+                -0.055,
+                0
+              ]
+            },
+            {
+              "id": "check-roller-pin-bottom-rh",
+              "partId": "body.structure.door_hinge_check_roller_pin",
+              "position": [
+                0.644549988,
+                0.366200012,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "check-spring-bottom-rh",
+              "partId": "body.structure.door_hinge_check_spring",
+              "position": [
+                0.644549988,
+                0.356799988,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.065,
+                0.018
+              ]
+            },
+            {
+              "id": "check-follower-bottom-rh",
+              "partId": "body.structure.door_hinge_check_follower",
+              "position": [
+                0.644549988,
+                0.36025,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.048,
+                -0.025
+              ]
+            },
+            {
+              "id": "check-pivot-rh",
+              "partId": "body.structure.door_hinge_check_pivot",
+              "position": [
+                0.644549988,
+                0.375,
+                -0.65
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "check-pillar-bolt-rh-1",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                0.711700012,
+                0.362,
+                -0.607
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.025,
+                0.02
+              ]
+            },
+            {
+              "id": "check-pillar-bolt-rh-2",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                0.711700012,
+                0.388,
+                -0.594
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.025,
+                0.02
+              ]
+            },
+            {
+              "id": "check-door-bolt-rh-1",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                0.6795,
+                0.362,
+                -0.713
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.025,
+                -0.02
+              ]
+            },
+            {
+              "id": "check-door-bolt-rh-2",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                0.6795,
+                0.388,
+                -0.7
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.025,
+                -0.02
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "check-bracket-rh",
+        "check-link-rh",
+        "check-stop-rh",
+        "check-housing-rh",
+        "check-cover-rh",
+        "check-roller-top-rh",
+        "check-roller-pin-top-rh",
+        "check-spring-top-rh",
+        "check-follower-top-rh",
+        "check-roller-bottom-rh",
+        "check-roller-pin-bottom-rh",
+        "check-spring-bottom-rh",
+        "check-follower-bottom-rh",
+        "check-pivot-rh",
+        "check-pillar-bolt-rh-1",
+        "check-pillar-bolt-rh-2",
+        "check-door-bolt-rh-1",
+        "check-door-bolt-rh-2"
+      ]
+    },
+    {
+      "id": "body_front_door_lower_lh",
+      "title": "Нижняя петля левой двери",
+      "subtitle": "Петли · пальцы · втулки · крепёж · ограничители",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция петель и ограничителей передних дверей EXZ10; размеры и внутренние детали оценочные, без проверки хода двери, нагрузки и прочности. Каталожный номер относится к сервисному узлу; его точную версию проверять по кузову. Не заводская CAD и не инструкция ремонта.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-window-regulator-hinge-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/"
+      ],
+      "direction": [
+        -0.9,
+        0.7,
+        1.3
+      ],
+      "groups": [
+        {
+          "id": "lower-lh",
+          "title": "Нижняя петля левой двери",
+          "instances": [
+            {
+              "id": "pillar-leaf-lower-lh",
+              "partId": "body.structure.door_hinge_pillar_leaf_lower_lh",
+              "position": [
+                -0.882049978,
+                0.312196508,
+                -0.64887321
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0,
+                0.048
+              ]
+            },
+            {
+              "id": "door-leaf-lower-lh",
+              "partId": "body.structure.door_hinge_door_leaf_lower_lh",
+              "position": [
+                -0.864899993,
+                0.325209647,
+                -0.70287317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.052,
+                0,
+                -0.065
+              ]
+            },
+            {
+              "id": "pin-lower-lh",
+              "partId": "body.structure.door_hinge_hinge_pin",
+              "position": [
+                -0.853450012,
+                0.32,
+                -0.673
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.074,
+                0.037
+              ]
+            },
+            {
+              "id": "fork-bush-a-lower-lh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                -0.853450012,
+                0.306583588,
+                -0.679708191
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.045,
+                -0.0225
+              ]
+            },
+            {
+              "id": "fork-bush-b-lower-lh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                -0.853450012,
+                0.333416412,
+                -0.666291809
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.0225
+              ]
+            },
+            {
+              "id": "centre-bush-lower-lh",
+              "partId": "body.structure.door_hinge_centre_bush",
+              "position": [
+                -0.853450012,
+                0.32,
+                -0.673
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.032,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "pillar-bolt-lower-lh-1",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                -0.917799988,
+                0.308,
+                -0.626
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                -0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-lower-lh-1",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                -0.883299988,
+                0.308,
+                -0.738
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                -0.018,
+                -0.025
+              ]
+            },
+            {
+              "id": "pillar-bolt-lower-lh-2",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                -0.917799988,
+                0.332,
+                -0.614
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-lower-lh-2",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                -0.883299988,
+                0.332,
+                -0.726
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                0.018,
+                -0.025
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "pillar-leaf-lower-lh",
+        "door-leaf-lower-lh",
+        "pin-lower-lh",
+        "fork-bush-a-lower-lh",
+        "fork-bush-b-lower-lh",
+        "centre-bush-lower-lh",
+        "pillar-bolt-lower-lh-1",
+        "door-bolt-lower-lh-1",
+        "pillar-bolt-lower-lh-2",
+        "door-bolt-lower-lh-2"
+      ]
+    },
+    {
+      "id": "body_front_door_upper_lh",
+      "title": "Верхняя петля левой двери",
+      "subtitle": "Петли · пальцы · втулки · крепёж · ограничители",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция петель и ограничителей передних дверей EXZ10; размеры и внутренние детали оценочные, без проверки хода двери, нагрузки и прочности. Каталожный номер относится к сервисному узлу; его точную версию проверять по кузову. Не заводская CAD и не инструкция ремонта.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-window-regulator-hinge-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/"
+      ],
+      "direction": [
+        -0.9,
+        0.7,
+        1.3
+      ],
+      "groups": [
+        {
+          "id": "upper-lh",
+          "title": "Верхняя петля левой двери",
+          "instances": [
+            {
+              "id": "pillar-leaf-upper-lh",
+              "partId": "body.structure.door_hinge_pillar_leaf_upper_lh",
+              "position": [
+                -0.882449985,
+                0.422196507,
+                -0.598873168
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0,
+                0.048
+              ]
+            },
+            {
+              "id": "door-leaf-upper-lh",
+              "partId": "body.structure.door_hinge_door_leaf_upper_lh",
+              "position": [
+                -0.867049962,
+                0.435209662,
+                -0.647873163
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.052,
+                0,
+                -0.065
+              ]
+            },
+            {
+              "id": "pin-upper-lh",
+              "partId": "body.structure.door_hinge_hinge_pin",
+              "position": [
+                -0.853450012,
+                0.43,
+                -0.618
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.074,
+                0.037
+              ]
+            },
+            {
+              "id": "fork-bush-a-upper-lh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                -0.853450012,
+                0.416583588,
+                -0.624708191
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.045,
+                -0.0225
+              ]
+            },
+            {
+              "id": "fork-bush-b-upper-lh",
+              "partId": "body.structure.door_hinge_fork_bush",
+              "position": [
+                -0.853450012,
+                0.443416412,
+                -0.611291809
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.0225
+              ]
+            },
+            {
+              "id": "centre-bush-upper-lh",
+              "partId": "body.structure.door_hinge_centre_bush",
+              "position": [
+                -0.853450012,
+                0.43,
+                -0.618
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.032,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "pillar-bolt-upper-lh-1",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                -0.918599976,
+                0.418,
+                -0.581
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                -0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-upper-lh-1",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                -0.887599976,
+                0.418,
+                -0.683
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                -0.018,
+                -0.025
+              ]
+            },
+            {
+              "id": "pillar-bolt-upper-lh-2",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                -0.918599976,
+                0.442,
+                -0.569
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "door-bolt-upper-lh-2",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                -0.887599976,
+                0.442,
+                -0.671
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.064,
+                0.018,
+                -0.025
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "pillar-leaf-upper-lh",
+        "door-leaf-upper-lh",
+        "pin-upper-lh",
+        "fork-bush-a-upper-lh",
+        "fork-bush-b-upper-lh",
+        "centre-bush-upper-lh",
+        "pillar-bolt-upper-lh-1",
+        "door-bolt-upper-lh-1",
+        "pillar-bolt-upper-lh-2",
+        "door-bolt-upper-lh-2"
+      ]
+    },
+    {
+      "id": "body_front_door_check_lh",
+      "title": "Ограничитель открывания левой двери",
+      "subtitle": "Петли · пальцы · втулки · крепёж · ограничители",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция петель и ограничителей передних дверей EXZ10; размеры и внутренние детали оценочные, без проверки хода двери, нагрузки и прочности. Каталожный номер относится к сервисному узлу; его точную версию проверять по кузову. Не заводская CAD и не инструкция ремонта.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-window-regulator-hinge-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/"
+      ],
+      "direction": [
+        -0.9,
+        0.7,
+        1.3
+      ],
+      "groups": [
+        {
+          "id": "check-lh",
+          "title": "Ограничитель открывания левой двери",
+          "instances": [
+            {
+              "id": "check-bracket-lh",
+              "partId": "body.structure.door_hinge_check_bracket_lh",
+              "position": [
+                -0.882900029,
+                0.375,
+                -0.622249991
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.04,
+                0.07
+              ]
+            },
+            {
+              "id": "check-link-lh",
+              "partId": "body.structure.door_hinge_check_link_lh",
+              "position": [
+                -0.851450026,
+                0.375,
+                -0.694399983
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.05,
+                0.055
+              ]
+            },
+            {
+              "id": "check-stop-lh",
+              "partId": "body.structure.door_hinge_check_stop_lh",
+              "position": [
+                -0.851450026,
+                0.375,
+                -0.750999987
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.025,
+                -0.07
+              ]
+            },
+            {
+              "id": "check-housing-lh",
+              "partId": "body.structure.door_hinge_check_housing_lh",
+              "position": [
+                -0.863700032,
+                0.375,
+                -0.711999983
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0,
+                -0.04
+              ]
+            },
+            {
+              "id": "check-cover-lh",
+              "partId": "body.structure.door_hinge_check_cover_lh",
+              "position": [
+                -0.836650014,
+                0.375,
+                -0.712000012
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0,
+                -0.025
+              ]
+            },
+            {
+              "id": "check-roller-top-lh",
+              "partId": "body.structure.door_hinge_check_roller",
+              "position": [
+                -0.851450012,
+                0.383799988,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.018,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "check-roller-pin-top-lh",
+              "partId": "body.structure.door_hinge_check_roller_pin",
+              "position": [
+                -0.851450012,
+                0.383799988,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "check-spring-top-lh",
+              "partId": "body.structure.door_hinge_check_spring",
+              "position": [
+                -0.851450012,
+                0.393200012,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                0.018
+              ]
+            },
+            {
+              "id": "check-follower-top-lh",
+              "partId": "body.structure.door_hinge_check_follower",
+              "position": [
+                -0.851450012,
+                0.38975,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.048,
+                -0.025
+              ]
+            },
+            {
+              "id": "check-roller-bottom-lh",
+              "partId": "body.structure.door_hinge_check_roller",
+              "position": [
+                -0.851450012,
+                0.366200012,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.018,
+                -0.055,
+                0
+              ]
+            },
+            {
+              "id": "check-roller-pin-bottom-lh",
+              "partId": "body.structure.door_hinge_check_roller_pin",
+              "position": [
+                -0.851450012,
+                0.366200012,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.018,
+                0.025
+              ]
+            },
+            {
+              "id": "check-spring-bottom-lh",
+              "partId": "body.structure.door_hinge_check_spring",
+              "position": [
+                -0.851450012,
+                0.356799988,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.065,
+                0.018
+              ]
+            },
+            {
+              "id": "check-follower-bottom-lh",
+              "partId": "body.structure.door_hinge_check_follower",
+              "position": [
+                -0.851450012,
+                0.36025,
+                -0.712
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.048,
+                -0.025
+              ]
+            },
+            {
+              "id": "check-pivot-lh",
+              "partId": "body.structure.door_hinge_check_pivot",
+              "position": [
+                -0.851450012,
+                0.375,
+                -0.65
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "check-pillar-bolt-lh-1",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                -0.918599976,
+                0.362,
+                -0.607
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.025,
+                0.02
+              ]
+            },
+            {
+              "id": "check-pillar-bolt-lh-2",
+              "partId": "body.structure.door_hinge_pillar_bolt",
+              "position": [
+                -0.918599976,
+                0.388,
+                -0.594
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.025,
+                0.02
+              ]
+            },
+            {
+              "id": "check-door-bolt-lh-1",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                -0.886400024,
+                0.362,
+                -0.713
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.025,
+                -0.02
+              ]
+            },
+            {
+              "id": "check-door-bolt-lh-2",
+              "partId": "body.structure.door_hinge_door_bolt",
+              "position": [
+                -0.886400024,
+                0.388,
+                -0.7
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.025,
+                -0.02
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "check-bracket-lh",
+        "check-link-lh",
+        "check-stop-lh",
+        "check-housing-lh",
+        "check-cover-lh",
+        "check-roller-top-lh",
+        "check-roller-pin-top-lh",
+        "check-spring-top-lh",
+        "check-follower-top-lh",
+        "check-roller-bottom-lh",
+        "check-roller-pin-bottom-lh",
+        "check-spring-bottom-lh",
+        "check-follower-bottom-lh",
+        "check-pivot-lh",
+        "check-pillar-bolt-lh-1",
+        "check-pillar-bolt-lh-2",
+        "check-door-bolt-lh-1",
+        "check-door-bolt-lh-2"
+      ]
     }
   ]
 }
