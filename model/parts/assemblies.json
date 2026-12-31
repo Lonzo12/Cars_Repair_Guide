@@ -101280,14 +101280,14 @@
               "id": "clamp",
               "partId": "engine.controls.cable_accelerator_clamp",
               "position": [
-                0.515,
-                0.655,
-                -0.48
+                0.3,
+                0.52,
+                -0.43
               ],
               "rotation": [
-                0.73781506,
+                1.804539508,
                 0,
-                1.090005484
+                1.356105956
               ],
               "explode": [
                 0.07,
@@ -101299,14 +101299,14 @@
               "id": "clamp-bolt",
               "partId": "engine.transmission.a244l_cooler_clamp_bolt",
               "position": [
-                0.51333757,
-                0.64649329,
-                -0.469353506
+                0.298168045,
+                0.506677313,
+                -0.432761443
               ],
               "rotation": [
-                0.73781506,
+                1.804539508,
                 0,
-                1.090005484
+                1.356105956
               ],
               "explode": [
                 0.08,
@@ -111568,6 +111568,525 @@
         "extension-bolt-lh-2",
         "extension-bolt-rh-1",
         "extension-bolt-rh-2"
+      ]
+    },
+    {
+      "id": "body_windshield_cowl",
+      "title": "Жабо и лобовое стекло Toyota Raum EXZ10",
+      "subtitle": "Водоотвод · решётки · уплотнения · стекло · крепёж",
+      "group": "structure",
+      "description": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова. Лобовое стекло в общей сборке скрыто до добавления стоек и крыши; для просмотра выберите узел или покажите все детали.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
+      ],
+      "direction": [
+        1.1,
+        0.8,
+        1.6
+      ],
+      "groups": [
+        {
+          "id": "panel",
+          "title": "Водоотводная панель, боковые панели и крышки",
+          "instances": [
+            {
+              "id": "panel",
+              "partId": "body.structure.cowl_panel",
+              "position": [
+                -0.10345,
+                0.570899993,
+                -0.244599998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.08,
+                0.1
+              ]
+            },
+            {
+              "id": "panel-side-rh",
+              "partId": "body.structure.cowl_panel_side_rh",
+              "position": [
+                0.630616277,
+                0.563594967,
+                -0.267563328
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.025,
+                0.05
+              ]
+            },
+            {
+              "id": "panel-side-lh",
+              "partId": "body.structure.cowl_panel_side_lh",
+              "position": [
+                -0.837516278,
+                0.563594967,
+                -0.267563328
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.025,
+                0.05
+              ]
+            },
+            {
+              "id": "access-cover",
+              "partId": "body.structure.cowl_access_cover",
+              "position": [
+                -0.389099345,
+                0.57396397,
+                -0.242013521
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "heater-cover",
+              "partId": "body.structure.cowl_heater_cover",
+              "position": [
+                0.182204515,
+                0.572468281,
+                -0.235957287
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "water-seal",
+              "partId": "body.structure.cowl_water_seal",
+              "position": [
+                -0.10344997,
+                0.586956799,
+                -0.313425317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.05,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "louvers",
+          "title": "Съёмные решётки и уплотнение капота",
+          "instances": [
+            {
+              "id": "louver-rh",
+              "partId": "body.structure.cowl_louver_rh",
+              "position": [
+                0.236583032,
+                0.607589722,
+                -0.235581771
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0.1
+              ]
+            },
+            {
+              "id": "louver-lh",
+              "partId": "body.structure.cowl_louver_lh",
+              "position": [
+                -0.443483032,
+                0.607589722,
+                -0.235581771
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0.1
+              ]
+            },
+            {
+              "id": "hood-seal",
+              "partId": "body.structure.cowl_hood_seal",
+              "position": [
+                -0.10344997,
+                0.611158907,
+                -0.168062977
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glass",
+          "title": "Лобовое стекло, уплотнитель и фиксаторы",
+          "instances": [
+            {
+              "id": "windshield",
+              "partId": "body.structure.cowl_windshield",
+              "position": [
+                -0.10345,
+                0.880650014,
+                -0.686650008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.16,
+                0
+              ]
+            },
+            {
+              "id": "glass-dam",
+              "partId": "body.structure.cowl_glass_dam",
+              "position": [
+                -0.10345,
+                0.874249697,
+                -0.692942485
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                -0.12
+              ]
+            },
+            {
+              "id": "glass-stopper-one",
+              "partId": "body.structure.cowl_glass_stopper_one",
+              "position": [
+                0.341388375,
+                0.600114793,
+                -0.334984004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.08,
+                -0.1
+              ]
+            },
+            {
+              "id": "glass-stopper-two",
+              "partId": "body.structure.cowl_glass_stopper_two",
+              "position": [
+                -0.548288345,
+                0.600114793,
+                -0.334984004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.08,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hardware",
+          "title": "Винты, клипсы, заклёпки и заглушка",
+          "instances": [
+            {
+              "id": "screw-1",
+              "partId": "body.structure.cowl_screw",
+              "position": [
+                0.405236545,
+                0.607679773,
+                -0.175994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.22,
+                0
+              ]
+            },
+            {
+              "id": "insert-1",
+              "partId": "body.structure.cowl_insert",
+              "position": [
+                0.405236545,
+                0.593428834,
+                -0.175994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "screw-2",
+              "partId": "body.structure.cowl_screw",
+              "position": [
+                -0.612136545,
+                0.607679773,
+                -0.175994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.22,
+                0
+              ]
+            },
+            {
+              "id": "insert-2",
+              "partId": "body.structure.cowl_insert",
+              "position": [
+                -0.612136545,
+                0.593428834,
+                -0.175994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "heater-rivet-1",
+              "partId": "body.structure.cowl_rivet",
+              "position": [
+                0.153193692,
+                0.572181884,
+                -0.235824
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.17,
+                0
+              ]
+            },
+            {
+              "id": "heater-rivet-2",
+              "partId": "body.structure.cowl_rivet",
+              "position": [
+                0.211193692,
+                0.572181884,
+                -0.235824
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.17,
+                0
+              ]
+            },
+            {
+              "id": "access-rivet-1",
+              "partId": "body.structure.cowl_rivet",
+              "position": [
+                -0.408093692,
+                0.576385912,
+                -0.241944
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.17,
+                0
+              ]
+            },
+            {
+              "id": "access-rivet-2",
+              "partId": "body.structure.cowl_rivet",
+              "position": [
+                -0.370093692,
+                0.576385912,
+                -0.241944
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.17,
+                0
+              ]
+            },
+            {
+              "id": "seal-clip-1",
+              "partId": "body.structure.cowl_clip",
+              "position": [
+                0.309504481,
+                0.6124972,
+                -0.154706
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                0.08
+              ]
+            },
+            {
+              "id": "seal-clip-2",
+              "partId": "body.structure.cowl_clip",
+              "position": [
+                -0.516404481,
+                0.6124972,
+                -0.154706
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                0.08
+              ]
+            },
+            {
+              "id": "plug",
+              "partId": "body.structure.cowl_plug",
+              "position": [
+                -0.182762764,
+                0.592987561,
+                -0.254535751
+              ],
+              "rotation": [
+                0.7795186485940665,
+                0,
+                0.017262810545348235
+              ],
+              "explode": [
+                0,
+                0.15,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "panel",
+        "panel-side-rh",
+        "panel-side-lh",
+        "access-cover",
+        "heater-cover",
+        "louver-rh",
+        "louver-lh",
+        "hood-seal",
+        "water-seal",
+        "windshield",
+        "glass-dam",
+        "glass-stopper-one",
+        "glass-stopper-two",
+        "screw-1",
+        "screw-2",
+        "heater-rivet-1",
+        "heater-rivet-2",
+        "access-rivet-1",
+        "access-rivet-2"
       ]
     }
   ]

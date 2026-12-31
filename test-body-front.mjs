@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),front=getAssembly(vid,'body_front_structure'),rad=getAssembly(vid,'body_front_radiator_frame');
-for(const [a,n,v,u] of [[front,42,39,36],[rad,17,16,14],[car,4173,1629,1683]]){assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u)}
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,1803);const newParts=parts.filter(p=>p.id.startsWith('body.structure.front_'));assert.equal(newParts.length,33);
+for(const [a,n,v,u] of [[front,42,39,36],[rad,17,16,14],[car,4197,1644,1701]]){assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u)}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,1821);const newParts=parts.filter(p=>p.id.startsWith('body.structure.front_'));assert.equal(newParts.length,33);
 for(const p of newParts){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(front);
 for(const i of all){let id='body-front/'+i.id;let v=whole.find(x=>x.id===(car.physicalAliases[id]||id));assert(v,i.id);assert.equal(v.partId,i.partId);assert.deepEqual(v.position,i.position);assert.deepEqual(v.rotation,i.rotation)}

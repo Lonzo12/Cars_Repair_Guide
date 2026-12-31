@@ -32664,6 +32664,294 @@
       ],
       "geometryCertainty": "Оригинальная учебная реконструкция передней несущей части кузова GF-EXZ10 2000 2WD по EPC и существующей визуальной компоновке. Сечения и изгибы штамповок, посадки, толщины, сварные соединения и зазоры оценочные; точный кузовной обмер и VIN неизвестны. Стаканы согласованы с текущими визуальными верхними опорами стоек, радиаторная рамка с текущим радиатором. Щит моторного отсека и жабо будут отдельно. Не заводская CAD, не данные о прочности или инструкции ремонта.",
       "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.cowl_panel",
+      "nameRu": "Штампованная водоотводная панель жабо",
+      "nameEn": "Cowl panel sub-assembly",
+      "asset": "public/parts/raum-5efe/body-cowl-panel.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD; учебная реконструкция",
+      "oemReference": "55700-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, natural local centre; shared vehicle assembly datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
+      ],
+      "geometryCertainty": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.cowl_panel_side_rh",
+      "nameRu": "Правая боковая панель жабо",
+      "nameEn": "Cowl top side RH",
+      "asset": "public/parts/raum-5efe/body-cowl-panel-side-rh.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD; учебная реконструкция",
+      "oemReference": "55713-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, natural local centre; shared vehicle assembly datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
+      ],
+      "geometryCertainty": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.cowl_panel_side_lh",
+      "nameRu": "Левая боковая панель жабо",
+      "nameEn": "Cowl top side LH",
+      "asset": "public/parts/raum-5efe/body-cowl-panel-side-lh.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD; учебная реконструкция",
+      "oemReference": "55714-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, natural local centre; shared vehicle assembly datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
+      ],
+      "geometryCertainty": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.cowl_access_cover",
+      "nameRu": "Крышка технологического отверстия жабо",
+      "nameEn": "Cowl panel hole cover",
+      "asset": "public/parts/raum-5efe/body-cowl-access-cover.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD; учебная реконструкция",
+      "oemReference": "55729-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, natural local centre; shared vehicle assembly datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
+      ],
+      "geometryCertainty": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.cowl_heater_cover",
+      "nameRu": "Крышка воздухозаборника отопителя",
+      "nameEn": "Heater air duct cover",
+      "asset": "public/parts/raum-5efe/body-cowl-heater-cover.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD; учебная реконструкция",
+      "oemReference": "55759-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, natural local centre; shared vehicle assembly datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
+      ],
+      "geometryCertainty": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.cowl_louver_rh",
+      "nameRu": "Правая решётка жабо с отверстиями",
+      "nameEn": "Cowl top ventilator RH",
+      "asset": "public/parts/raum-5efe/body-cowl-louver-rh.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD; учебная реконструкция",
+      "oemReference": "55708-46010 / 55708-46020",
+      "dimensionsMm": null,
+      "origin": "glTF metres, natural local centre; shared vehicle assembly datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
+      ],
+      "geometryCertainty": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.cowl_louver_lh",
+      "nameRu": "Левая решётка жабо с отверстиями",
+      "nameEn": "Cowl top ventilator LH",
+      "asset": "public/parts/raum-5efe/body-cowl-louver-lh.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD; учебная реконструкция",
+      "oemReference": "55709-46010 / 55709-46020",
+      "dimensionsMm": null,
+      "origin": "glTF metres, natural local centre; shared vehicle assembly datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
+      ],
+      "geometryCertainty": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.cowl_hood_seal",
+      "nameRu": "Уплотнитель между капотом и жабо",
+      "nameEn": "Hood-to-cowl seal",
+      "asset": "public/parts/raum-5efe/body-cowl-hood-seal.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD; учебная реконструкция",
+      "oemReference": "53383-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, natural local centre; shared vehicle assembly datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
+      ],
+      "geometryCertainty": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.cowl_water_seal",
+      "nameRu": "Уплотнитель водоотводящего канала",
+      "nameEn": "Cowl water extract seal",
+      "asset": "public/parts/raum-5efe/body-cowl-water-seal.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD; учебная реконструкция",
+      "oemReference": "55797-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, natural local centre; shared vehicle assembly datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
+      ],
+      "geometryCertainty": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.cowl_windshield",
+      "nameRu": "Изогнутое ламинированное лобовое стекло",
+      "nameEn": "Windshield glass",
+      "asset": "public/parts/raum-5efe/body-cowl-windshield.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD; учебная реконструкция",
+      "oemReference": "56111-46020",
+      "dimensionsMm": null,
+      "origin": "glTF metres, natural local centre; shared vehicle assembly datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
+      ],
+      "geometryCertainty": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.cowl_glass_dam",
+      "nameRu": "Контурный уплотнитель лобового стекла",
+      "nameEn": "Windshield dam kit",
+      "asset": "public/parts/raum-5efe/body-cowl-glass-dam.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD; учебная реконструкция",
+      "oemReference": "04562-12010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, natural local centre; shared vehicle assembly datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
+      ],
+      "geometryCertainty": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.cowl_glass_stopper_one",
+      "nameRu": "Фиксатор лобового стекла № 1",
+      "nameEn": "Windshield stopper No.1",
+      "asset": "public/parts/raum-5efe/body-cowl-glass-stopper-one.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD; учебная реконструкция",
+      "oemReference": "56115-22010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, natural local centre; shared vehicle assembly datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
+      ],
+      "geometryCertainty": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.cowl_glass_stopper_two",
+      "nameRu": "Фиксатор лобового стекла № 2",
+      "nameEn": "Windshield stopper No.2",
+      "asset": "public/parts/raum-5efe/body-cowl-glass-stopper-two.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD; учебная реконструкция",
+      "oemReference": "56116-22050",
+      "dimensionsMm": null,
+      "origin": "glTF metres, natural local centre; shared vehicle assembly datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
+      ],
+      "geometryCertainty": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.cowl_screw",
+      "nameRu": "Винт крепления решётки жабо",
+      "nameEn": "Cowl louver screw",
+      "asset": "public/parts/raum-5efe/body-cowl-screw.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD; учебная реконструкция",
+      "oemReference": "90167-40050",
+      "dimensionsMm": null,
+      "origin": "glTF metres, natural local centre; shared vehicle assembly datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
+      ],
+      "geometryCertainty": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.cowl_insert",
+      "nameRu": "Вставка под винт решётки жабо",
+      "nameEn": "Cowl louver screw insert",
+      "asset": "public/parts/raum-5efe/body-cowl-insert.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD; учебная реконструкция",
+      "oemReference": "90189-04099",
+      "dimensionsMm": null,
+      "origin": "glTF metres, natural local centre; shared vehicle assembly datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
+      ],
+      "geometryCertainty": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.cowl_rivet",
+      "nameRu": "Заклёпка крышек жабо",
+      "nameEn": "Cowl cover rivet",
+      "asset": "public/parts/raum-5efe/body-cowl-rivet.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD; учебная реконструкция",
+      "oemReference": "90269-05012",
+      "dimensionsMm": null,
+      "origin": "glTF metres, natural local centre; shared vehicle assembly datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
+      ],
+      "geometryCertainty": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.cowl_clip",
+      "nameRu": "Клипса уплотнителя капота",
+      "nameEn": "Hood-to-cowl seal clip",
+      "asset": "public/parts/raum-5efe/body-cowl-clip.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD; учебная реконструкция",
+      "oemReference": "90467-10146",
+      "dimensionsMm": null,
+      "origin": "glTF metres, natural local centre; shared vehicle assembly datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
+      ],
+      "geometryCertainty": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова.",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.cowl_plug",
+      "nameRu": "Заглушка технологического отверстия панели",
+      "nameEn": "Cowl panel hole plug",
+      "asset": "public/parts/raum-5efe/body-cowl-plug.glb",
+      "variant": "Toyota Raum EXZ10 2000 2WD RHD; учебная реконструкция",
+      "oemReference": "90333-25003",
+      "dimensionsMm": null,
+      "origin": "glTF metres, natural local centre; shared vehicle assembly datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/cowl-panel-windshield-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/f5f/f5f9b081719de7f7facd26b635e07834.png"
+      ],
+      "geometryCertainty": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и прежнему силуэту машины; размеры оценочные, геометрия и количество крепежа не подтверждены заводскими CAD. Проверять применяемость по номеру кузова.",
+      "minimumTriangles": 48
     }
   ],
   "integration": {
