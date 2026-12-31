@@ -112,6 +112,19 @@ for label,v0,v1 in [('front',.035,.105),('rear',.88,.97)]:
  for t in (-.54,.54):
   x,y,z=hoodpt(t,(v0+v1)/2);cut(a,cyl('_inner_access_hole',8,70,(x,y,z),zinc))
  hood_inner.append(a)
+# Integral underside attachment lands for the independently modelled
+# hinges and striker. The outer painted skin remains unpierced.
+for sg in (-1,1):
+ hx=CX+sg*630
+ m=box('hood.integral_hinge_mount_land_'+str(sg),(hx,589.5,-80),(54,2.0,42),frame,3)
+ for dx in (-14,14):cut(m,cyl('_hinge_attachment_bore',4.7,24,(hx+dx,589.5,-80),zinc))
+ hood_inner.append(m)
+ # Return flanges connect the stamped land to the existing inner frame.
+ for dx in (-24,24):
+  hood_inner.append(box('hood.integral_hinge_mount_return_'+str(sg),(hx+dx,594.2,-80),(2,9.6,34),frame,1))
+sm=box('hood.integral_striker_mount_land',(0,441.0,470),(68,1.5,34),frame,3)
+hood_inner.append(sm)
+for dx in (-30,30):hood_inner.append(box('hood.integral_striker_mount_return',(dx,443.8,470),(2,6.4,26),frame,1))
 save('panel',[q,*hood_inner])
 def side_width(y,z):
  oldx=(-z-1434.6)/1000;oldy=(y+359.85)/1000

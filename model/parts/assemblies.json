@@ -114525,6 +114525,1683 @@
         "existing-body-front-apron-main-lh",
         "existing-body-front-apron-main-rh"
       ]
+    },
+    {
+      "id": "body_hood_hinges_latch",
+      "title": "Петли и замок капота Toyota Raum EXZ10",
+      "subtitle": "Две петли · оси и втулки · защёлки · пружины · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по каталожной схеме EXZ10. Геометрия, количество и размеры внутренних компонентов оценочные; не заводская CAD, не функциональная проверка замка. Точную применяемость вариантов проверять по номеру кузова. Капот можно включить для просмотра соединений; трос, салонная ручка и упор капота добавляются отдельно.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/hood-lock-hinge-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1fd/1fd75a7ad71f7ae7415164d72356f200.png"
+      ],
+      "direction": [
+        1.25,
+        0.85,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "hinges",
+          "title": "Правая и левая петли капота",
+          "instances": [
+            {
+              "id": "lower-rh",
+              "partId": "body.structure.hinge_lower_rh",
+              "position": [
+                0.52654998,
+                0.514249995,
+                -0.214499999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "upper-rh",
+              "partId": "body.structure.hinge_upper_rh",
+              "position": [
+                0.526549995,
+                0.567249984,
+                -0.089749999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.13,
+                0.03
+              ]
+            },
+            {
+              "id": "lower-lh",
+              "partId": "body.structure.hinge_lower_lh",
+              "position": [
+                -0.733449996,
+                0.514249995,
+                -0.214499999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "upper-lh",
+              "partId": "body.structure.hinge_upper_lh",
+              "position": [
+                -0.733449996,
+                0.567249984,
+                -0.089749999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.13,
+                0.03
+              ]
+            },
+            {
+              "id": "hinge-pin-rh",
+              "partId": "body.structure.hinge_hinge_pin",
+              "position": [
+                0.52655,
+                0.565,
+                -0.105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "hinge-bush-rh",
+              "partId": "body.structure.hinge_hinge_bush",
+              "position": [
+                0.52655,
+                0.565,
+                -0.105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "hinge-pin-lh",
+              "partId": "body.structure.hinge_hinge_pin",
+              "position": [
+                -0.73345,
+                0.565,
+                -0.105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "hinge-bush-lh",
+              "partId": "body.structure.hinge_hinge_bush",
+              "position": [
+                -0.73345,
+                0.565,
+                -0.105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.06,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "latch",
+          "title": "Корпус и защёлки замка, ответная скоба",
+          "instances": [
+            {
+              "id": "latch-base",
+              "partId": "body.structure.hinge_latch_base",
+              "position": [
+                0.0,
+                0.409399986,
+                0.469999999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "latch-cage",
+              "partId": "body.structure.hinge_latch_cage",
+              "position": [
+                0.0,
+                0.424500003,
+                0.468500003
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "latch-primary",
+              "partId": "body.structure.hinge_latch_primary",
+              "position": [
+                0.0,
+                0.42338334,
+                0.461499989
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "latch-secondary",
+              "partId": "body.structure.hinge_latch_secondary",
+              "position": [
+                0.008,
+                0.426500008,
+                0.478499994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "latch-release-lever",
+              "partId": "body.structure.hinge_latch_release_lever",
+              "position": [
+                -0.008,
+                0.42050001,
+                0.483500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "striker",
+              "partId": "body.structure.hinge_striker",
+              "position": [
+                0.0,
+                0.429958105,
+                0.469999999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "latch-pin-1",
+              "partId": "body.structure.hinge_latch_pin",
+              "position": [
+                0.0,
+                0.42,
+                0.454
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "latch-pin-2",
+              "partId": "body.structure.hinge_latch_side_pin",
+              "position": [
+                0.014,
+                0.428,
+                0.484
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "latch-pin-3",
+              "partId": "body.structure.hinge_latch_side_pin",
+              "position": [
+                -0.014,
+                0.416,
+                0.488
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "springs",
+          "title": "Три отдельные пружины",
+          "instances": [
+            {
+              "id": "spring-one",
+              "partId": "body.structure.hinge_spring_one",
+              "position": [
+                -0.015,
+                0.431999996,
+                0.453499988
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.04,
+                0.07
+              ]
+            },
+            {
+              "id": "spring-two",
+              "partId": "body.structure.hinge_spring_two",
+              "position": [
+                0.015,
+                0.420000002,
+                0.471000001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.04,
+                0.07
+              ]
+            },
+            {
+              "id": "spring-three",
+              "partId": "body.structure.hinge_spring_three",
+              "position": [
+                -0.018,
+                0.433500007,
+                0.473999992
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.04,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hardware",
+          "title": "Оси, втулки и крепёж",
+          "instances": [
+            {
+              "id": "pad-rh-1",
+              "partId": "body.structure.hinge_hinge_pad",
+              "position": [
+                0.50455,
+                0.4486,
+                -0.305
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                -0.09,
+                -0.04
+              ]
+            },
+            {
+              "id": "upper-bolt-rh-1",
+              "partId": "body.structure.hinge_upper_bolt",
+              "position": [
+                0.51255,
+                0.582,
+                -0.08
+              ],
+              "rotation": [
+                3.141592654,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.12,
+                0.03
+              ]
+            },
+            {
+              "id": "lower-bolt-rh-1",
+              "partId": "body.structure.hinge_lower_bolt",
+              "position": [
+                0.50455,
+                0.4526,
+                -0.305
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.1,
+                -0.03
+              ]
+            },
+            {
+              "id": "pad-rh-2",
+              "partId": "body.structure.hinge_hinge_pad",
+              "position": [
+                0.54855,
+                0.4486,
+                -0.305
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                -0.09,
+                -0.04
+              ]
+            },
+            {
+              "id": "upper-bolt-rh-2",
+              "partId": "body.structure.hinge_upper_bolt",
+              "position": [
+                0.54055,
+                0.582,
+                -0.08
+              ],
+              "rotation": [
+                3.141592654,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.12,
+                0.03
+              ]
+            },
+            {
+              "id": "lower-bolt-rh-2",
+              "partId": "body.structure.hinge_lower_bolt",
+              "position": [
+                0.54855,
+                0.4526,
+                -0.305
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.1,
+                -0.03
+              ]
+            },
+            {
+              "id": "pad-lh-1",
+              "partId": "body.structure.hinge_hinge_pad",
+              "position": [
+                -0.75545,
+                0.4486,
+                -0.305
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.09,
+                -0.04
+              ]
+            },
+            {
+              "id": "upper-bolt-lh-1",
+              "partId": "body.structure.hinge_upper_bolt",
+              "position": [
+                -0.74745,
+                0.582,
+                -0.08
+              ],
+              "rotation": [
+                3.141592654,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.12,
+                0.03
+              ]
+            },
+            {
+              "id": "lower-bolt-lh-1",
+              "partId": "body.structure.hinge_lower_bolt",
+              "position": [
+                -0.75545,
+                0.4526,
+                -0.305
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.1,
+                -0.03
+              ]
+            },
+            {
+              "id": "pad-lh-2",
+              "partId": "body.structure.hinge_hinge_pad",
+              "position": [
+                -0.71145,
+                0.4486,
+                -0.305
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.09,
+                -0.04
+              ]
+            },
+            {
+              "id": "upper-bolt-lh-2",
+              "partId": "body.structure.hinge_upper_bolt",
+              "position": [
+                -0.71945,
+                0.582,
+                -0.08
+              ],
+              "rotation": [
+                3.141592654,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.12,
+                0.03
+              ]
+            },
+            {
+              "id": "lower-bolt-lh-2",
+              "partId": "body.structure.hinge_lower_bolt",
+              "position": [
+                -0.71145,
+                0.4526,
+                -0.305
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.1,
+                -0.03
+              ]
+            },
+            {
+              "id": "latch-bolt-1",
+              "partId": "body.structure.hinge_latch_bolt",
+              "position": [
+                -0.04,
+                0.411,
+                0.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.13,
+                0
+              ]
+            },
+            {
+              "id": "latch-bolt-2",
+              "partId": "body.structure.hinge_latch_bolt",
+              "position": [
+                0.04,
+                0.411,
+                0.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.13,
+                0
+              ]
+            },
+            {
+              "id": "latch-bolt-3",
+              "partId": "body.structure.hinge_latch_bolt",
+              "position": [
+                0.0,
+                0.411,
+                0.5
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.13,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "existing",
+          "title": "Существующий капот и монтажные опоры",
+          "instances": [
+            {
+              "partId": "body.structure.hood_panel",
+              "position": [
+                -0.10345,
+                0.519844204,
+                0.191500008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0.04
+              ],
+              "id": "existing-body-hood-panel"
+            },
+            {
+              "partId": "body.structure.front_hood_lock_mount",
+              "position": [
+                0.0,
+                0.405,
+                0.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ],
+              "id": "existing-body-front-hood-lock-mount"
+            },
+            {
+              "partId": "body.structure.front_radiator_upper_support",
+              "position": [
+                0.0,
+                0.3875,
+                0.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ],
+              "id": "existing-body-front-radiator-upper-support"
+            },
+            {
+              "partId": "body.structure.front_apron_main_lh",
+              "position": [
+                -0.700412,
+                0.29527,
+                -0.215
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.34,
+                0.23,
+                -0.08
+              ],
+              "id": "existing-body-front-apron-main-lh"
+            },
+            {
+              "partId": "body.structure.front_apron_main_rh",
+              "position": [
+                0.537847,
+                0.29415,
+                -0.215
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.34,
+                0.23,
+                -0.08
+              ],
+              "id": "existing-body-front-apron-main-rh"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "lower-rh",
+        "upper-rh",
+        "lower-lh",
+        "upper-lh",
+        "latch-base",
+        "latch-cage",
+        "latch-primary",
+        "latch-secondary",
+        "latch-release-lever",
+        "spring-one",
+        "spring-two",
+        "spring-three",
+        "striker",
+        "hinge-pin-rh",
+        "hinge-bush-rh",
+        "pad-rh-1",
+        "upper-bolt-rh-1",
+        "lower-bolt-rh-1",
+        "pad-rh-2",
+        "upper-bolt-rh-2",
+        "lower-bolt-rh-2",
+        "hinge-pin-lh",
+        "hinge-bush-lh",
+        "pad-lh-1",
+        "upper-bolt-lh-1",
+        "lower-bolt-lh-1",
+        "pad-lh-2",
+        "upper-bolt-lh-2",
+        "lower-bolt-lh-2",
+        "latch-pin-1",
+        "latch-pin-2",
+        "latch-pin-3",
+        "latch-bolt-1",
+        "latch-bolt-2",
+        "latch-bolt-3",
+        "existing-body-front-hood-lock-mount",
+        "existing-body-front-radiator-upper-support",
+        "existing-body-front-apron-main-lh",
+        "existing-body-front-apron-main-rh"
+      ]
+    },
+    {
+      "id": "body_hood_latch_detail",
+      "title": "Замок капота Toyota Raum EXZ10 — детали",
+      "subtitle": "Корпус · защёлки · оси · пружины · ответная скоба",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по каталожной схеме EXZ10. Геометрия, количество и размеры внутренних компонентов оценочные; не заводская CAD, не функциональная проверка замка. Точную применяемость вариантов проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/hood-lock-hinge-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1fd/1fd75a7ad71f7ae7415164d72356f200.png"
+      ],
+      "direction": [
+        1.2,
+        0.9,
+        1.45
+      ],
+      "groups": [
+        {
+          "id": "latch",
+          "title": "Корпус и защёлки замка, ответная скоба",
+          "instances": [
+            {
+              "id": "latch-base",
+              "partId": "body.structure.hinge_latch_base",
+              "position": [
+                0.0,
+                0.409399986,
+                0.469999999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "latch-cage",
+              "partId": "body.structure.hinge_latch_cage",
+              "position": [
+                0.0,
+                0.424500003,
+                0.468500003
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "latch-primary",
+              "partId": "body.structure.hinge_latch_primary",
+              "position": [
+                0.0,
+                0.42338334,
+                0.461499989
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "latch-secondary",
+              "partId": "body.structure.hinge_latch_secondary",
+              "position": [
+                0.008,
+                0.426500008,
+                0.478499994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "latch-release-lever",
+              "partId": "body.structure.hinge_latch_release_lever",
+              "position": [
+                -0.008,
+                0.42050001,
+                0.483500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "striker",
+              "partId": "body.structure.hinge_striker",
+              "position": [
+                0.0,
+                0.429958105,
+                0.469999999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "latch-pin-1",
+              "partId": "body.structure.hinge_latch_pin",
+              "position": [
+                0.0,
+                0.42,
+                0.454
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "latch-pin-2",
+              "partId": "body.structure.hinge_latch_side_pin",
+              "position": [
+                0.014,
+                0.428,
+                0.484
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "latch-pin-3",
+              "partId": "body.structure.hinge_latch_side_pin",
+              "position": [
+                -0.014,
+                0.416,
+                0.488
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "springs",
+          "title": "Три отдельные пружины",
+          "instances": [
+            {
+              "id": "spring-one",
+              "partId": "body.structure.hinge_spring_one",
+              "position": [
+                -0.015,
+                0.431999996,
+                0.453499988
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.04,
+                0.07
+              ]
+            },
+            {
+              "id": "spring-two",
+              "partId": "body.structure.hinge_spring_two",
+              "position": [
+                0.015,
+                0.420000002,
+                0.471000001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.04,
+                0.07
+              ]
+            },
+            {
+              "id": "spring-three",
+              "partId": "body.structure.hinge_spring_three",
+              "position": [
+                -0.018,
+                0.433500007,
+                0.473999992
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.04,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hardware",
+          "title": "Оси, втулки и крепёж",
+          "instances": [
+            {
+              "id": "latch-bolt-1",
+              "partId": "body.structure.hinge_latch_bolt",
+              "position": [
+                -0.04,
+                0.411,
+                0.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.13,
+                0
+              ]
+            },
+            {
+              "id": "latch-bolt-2",
+              "partId": "body.structure.hinge_latch_bolt",
+              "position": [
+                0.04,
+                0.411,
+                0.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.13,
+                0
+              ]
+            },
+            {
+              "id": "latch-bolt-3",
+              "partId": "body.structure.hinge_latch_bolt",
+              "position": [
+                0.0,
+                0.411,
+                0.5
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.13,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "existing",
+          "title": "Существующий капот и монтажные опоры",
+          "instances": [
+            {
+              "partId": "body.structure.front_hood_lock_mount",
+              "position": [
+                0.0,
+                0.405,
+                0.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ],
+              "id": "existing-body-front-hood-lock-mount"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "latch-base",
+        "latch-cage",
+        "latch-primary",
+        "latch-secondary",
+        "latch-release-lever",
+        "striker",
+        "latch-pin-1",
+        "latch-pin-2",
+        "latch-pin-3",
+        "spring-one",
+        "spring-two",
+        "spring-three",
+        "latch-bolt-1",
+        "latch-bolt-2",
+        "latch-bolt-3",
+        "existing-body-front-hood-lock-mount"
+      ]
+    },
+    {
+      "id": "body_hood_hinge_rh",
+      "title": "Правая петля капота Toyota Raum EXZ10 — детали",
+      "subtitle": "Монтажные кронштейны · ось · втулка · шайбы · болты",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по каталожной схеме EXZ10. Геометрия, количество и размеры внутренних компонентов оценочные; не заводская CAD, не функциональная проверка замка. Точную применяемость вариантов проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/hood-lock-hinge-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1fd/1fd75a7ad71f7ae7415164d72356f200.png"
+      ],
+      "direction": [
+        1.15,
+        0.8,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "hinges",
+          "title": "Правая и левая петли капота",
+          "instances": [
+            {
+              "id": "lower-rh",
+              "partId": "body.structure.hinge_lower_rh",
+              "position": [
+                0.52654998,
+                0.514249995,
+                -0.214499999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "upper-rh",
+              "partId": "body.structure.hinge_upper_rh",
+              "position": [
+                0.526549995,
+                0.567249984,
+                -0.089749999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.13,
+                0.03
+              ]
+            },
+            {
+              "id": "hinge-pin-rh",
+              "partId": "body.structure.hinge_hinge_pin",
+              "position": [
+                0.52655,
+                0.565,
+                -0.105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "hinge-bush-rh",
+              "partId": "body.structure.hinge_hinge_bush",
+              "position": [
+                0.52655,
+                0.565,
+                -0.105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.06,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hardware",
+          "title": "Оси, втулки и крепёж",
+          "instances": [
+            {
+              "id": "pad-rh-1",
+              "partId": "body.structure.hinge_hinge_pad",
+              "position": [
+                0.50455,
+                0.4486,
+                -0.305
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                -0.09,
+                -0.04
+              ]
+            },
+            {
+              "id": "upper-bolt-rh-1",
+              "partId": "body.structure.hinge_upper_bolt",
+              "position": [
+                0.51255,
+                0.582,
+                -0.08
+              ],
+              "rotation": [
+                3.141592654,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.12,
+                0.03
+              ]
+            },
+            {
+              "id": "lower-bolt-rh-1",
+              "partId": "body.structure.hinge_lower_bolt",
+              "position": [
+                0.50455,
+                0.4526,
+                -0.305
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.1,
+                -0.03
+              ]
+            },
+            {
+              "id": "pad-rh-2",
+              "partId": "body.structure.hinge_hinge_pad",
+              "position": [
+                0.54855,
+                0.4486,
+                -0.305
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                -0.09,
+                -0.04
+              ]
+            },
+            {
+              "id": "upper-bolt-rh-2",
+              "partId": "body.structure.hinge_upper_bolt",
+              "position": [
+                0.54055,
+                0.582,
+                -0.08
+              ],
+              "rotation": [
+                3.141592654,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.12,
+                0.03
+              ]
+            },
+            {
+              "id": "lower-bolt-rh-2",
+              "partId": "body.structure.hinge_lower_bolt",
+              "position": [
+                0.54855,
+                0.4526,
+                -0.305
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.1,
+                -0.03
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "lower-rh",
+        "upper-rh",
+        "hinge-pin-rh",
+        "hinge-bush-rh",
+        "pad-rh-1",
+        "upper-bolt-rh-1",
+        "lower-bolt-rh-1",
+        "pad-rh-2",
+        "upper-bolt-rh-2",
+        "lower-bolt-rh-2"
+      ]
+    },
+    {
+      "id": "body_hood_hinge_lh",
+      "title": "Левая петля капота Toyota Raum EXZ10 — детали",
+      "subtitle": "Монтажные кронштейны · ось · втулка · шайбы · болты",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по каталожной схеме EXZ10. Геометрия, количество и размеры внутренних компонентов оценочные; не заводская CAD, не функциональная проверка замка. Точную применяемость вариантов проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/hood-lock-hinge-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/1fd/1fd75a7ad71f7ae7415164d72356f200.png"
+      ],
+      "direction": [
+        1.15,
+        0.8,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "hinges",
+          "title": "Правая и левая петли капота",
+          "instances": [
+            {
+              "id": "lower-lh",
+              "partId": "body.structure.hinge_lower_lh",
+              "position": [
+                -0.733449996,
+                0.514249995,
+                -0.214499999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                -0.04
+              ]
+            },
+            {
+              "id": "upper-lh",
+              "partId": "body.structure.hinge_upper_lh",
+              "position": [
+                -0.733449996,
+                0.567249984,
+                -0.089749999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.13,
+                0.03
+              ]
+            },
+            {
+              "id": "hinge-pin-lh",
+              "partId": "body.structure.hinge_hinge_pin",
+              "position": [
+                -0.73345,
+                0.565,
+                -0.105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "hinge-bush-lh",
+              "partId": "body.structure.hinge_hinge_bush",
+              "position": [
+                -0.73345,
+                0.565,
+                -0.105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.06,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hardware",
+          "title": "Оси, втулки и крепёж",
+          "instances": [
+            {
+              "id": "pad-lh-1",
+              "partId": "body.structure.hinge_hinge_pad",
+              "position": [
+                -0.75545,
+                0.4486,
+                -0.305
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.09,
+                -0.04
+              ]
+            },
+            {
+              "id": "upper-bolt-lh-1",
+              "partId": "body.structure.hinge_upper_bolt",
+              "position": [
+                -0.74745,
+                0.582,
+                -0.08
+              ],
+              "rotation": [
+                3.141592654,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.12,
+                0.03
+              ]
+            },
+            {
+              "id": "lower-bolt-lh-1",
+              "partId": "body.structure.hinge_lower_bolt",
+              "position": [
+                -0.75545,
+                0.4526,
+                -0.305
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.1,
+                -0.03
+              ]
+            },
+            {
+              "id": "pad-lh-2",
+              "partId": "body.structure.hinge_hinge_pad",
+              "position": [
+                -0.71145,
+                0.4486,
+                -0.305
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.09,
+                -0.04
+              ]
+            },
+            {
+              "id": "upper-bolt-lh-2",
+              "partId": "body.structure.hinge_upper_bolt",
+              "position": [
+                -0.71945,
+                0.582,
+                -0.08
+              ],
+              "rotation": [
+                3.141592654,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.12,
+                0.03
+              ]
+            },
+            {
+              "id": "lower-bolt-lh-2",
+              "partId": "body.structure.hinge_lower_bolt",
+              "position": [
+                -0.71145,
+                0.4526,
+                -0.305
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.1,
+                -0.03
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "lower-lh",
+        "upper-lh",
+        "hinge-pin-lh",
+        "hinge-bush-lh",
+        "pad-lh-1",
+        "upper-bolt-lh-1",
+        "lower-bolt-lh-1",
+        "pad-lh-2",
+        "upper-bolt-lh-2",
+        "lower-bolt-lh-2"
+      ]
     }
   ]
 }

@@ -205,6 +205,7 @@ save('hood-lock-support',[q])
 # Separate upper hood lock mount plate.
 q=box('hood_lock_mount.stamped_plate',(0,405,470),(116,4,75),rein,4)
 for x in (-40,40):cut(q,cyl('_hood_lock_bolt_passage',6,30,(x,405,470)))
+cut(q,cyl('_third_latch_attachment_bore',4.6,30,(0,405,500)))
 cut(q,box('_hood_lock_opening',(0,405,470),(42,40,26),steel,4))
 save('hood-lock-mount',[q])
 # Approximate apron main tower uses existing suspension top mount as axis.
@@ -266,7 +267,23 @@ for side,sg in [('lh',-1),('rh',1)]:
   return yy0*(1-frac)+yy*frac+2*sin(pi*frac)*cos((z+190)*pi/126)
  bridge=panel('apron.'+side+'.integral_tower_upper_flange',-246,-130,bridge_range,bridge_height,nx=32,nz=30)
  objs.append(bridge)
- save('apron-main-'+side,objs)
+ # Integral upper hinge mounting land, formed from the rear upper apron.
+ # This connects the separately modelled lower hinge bracket to the existing
+ # apron, rather than leaving it suspended above the strut tower.
+ hx=-103.45+sg*630
+ def hinge_range(z):
+  out,_,_=main_shape(z,1);return (out,hx+34) if sg<0 else (hx-34,out)
+ def hinge_height(x,z):
+  out,yy,_=main_shape(z,1);edge=hx+sg*34
+  frac=max(0,min(1,(x-edge)/(out-edge)))
+  return (447.3*(1-frac)+yy*frac)-4*sin(pi*frac)*cos((z+305)*pi/70)
+ hland=panel('apron.'+side+'.integral_hinge_mount_land',-338,-272,hinge_range,hinge_height,nx=34,nz=24,t=1.5)
+ for dx in (-22,22):cut(hland,cyl('_hinge_attachment_bore',4.8,30,(hx+dx,447,-305)))
+ objs.append(hland)
+ # Retain the established pre-hinge origin so all existing transform values
+ # remain byte-identical in the registry.
+ origin=(-700.412,295.27,-215) if sg<0 else (537.847,294.15,-215)
+ save('apron-main-'+side,objs,origin)
  def front_shape(z,u):
   t=(z-181)/266
   x0=-690 if sg<0 else 655;x1=-448 if sg<0 else 447
