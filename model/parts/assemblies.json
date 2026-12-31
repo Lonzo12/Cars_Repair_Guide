@@ -128839,6 +128839,2490 @@
         "existing-window-frame-lh",
         "existing-belt-reinf-lh"
       ]
+    },
+    {
+      "id": "body_front_window_regulators",
+      "title": "Передние ножничные стеклоподъёмники Toyota Raum EXZ10",
+      "subtitle": "Ножничные рычаги · зубчатые секторы · направляющие · ролики",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция ножничного стеклоподъёмника EXZ10 по схеме руководства. Размеры, число зубьев и зазоры оценочные; показано статическое закрытое положение, без подтверждённой кинематики и заводской геометрии. Электродвигатель моделируется отдельно. Точную комплектацию проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-window-regulator-hinge-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139"
+      ],
+      "direction": [
+        1.5,
+        0.5,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "rh-arms",
+          "title": "Ножничные рычаги и оси правой двери",
+          "instances": [
+            {
+              "id": "drive-arm-rh",
+              "partId": "body.structure.door_regulator_drive_arm_rh",
+              "position": [
+                0.701550007,
+                0.420999989,
+                -1.020000011
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.03,
+                0
+              ]
+            },
+            {
+              "id": "cross-arm-rh",
+              "partId": "body.structure.door_regulator_cross_arm_rh",
+              "position": [
+                0.705549985,
+                0.420999989,
+                -1.020000011
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.052,
+                -0.025,
+                0
+              ]
+            },
+            {
+              "id": "upper-drive-shaft-rh",
+              "partId": "body.structure.door_regulator_roller_shaft_long",
+              "position": [
+                0.7084,
+                0.532,
+                -0.86
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "upper-cross-shaft-rh",
+              "partId": "body.structure.door_regulator_roller_shaft_short",
+              "position": [
+                0.7103,
+                0.532,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "lower-cross-shaft-rh",
+              "partId": "body.structure.door_regulator_roller_shaft_short",
+              "position": [
+                0.7103,
+                0.31,
+                -0.86
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "center-pivot-rh",
+              "partId": "body.structure.door_regulator_cross_pivot",
+              "position": [
+                0.70355,
+                0.421,
+                -1.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.055
+              ]
+            },
+            {
+              "id": "center-spacer-rh",
+              "partId": "body.structure.door_regulator_cross_spacer",
+              "position": [
+                0.70355,
+                0.421,
+                -1.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0,
+                -0.045
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-drive",
+          "title": "Зубчатый сектор и опорная пластина правой двери",
+          "instances": [
+            {
+              "id": "sector-rh",
+              "partId": "body.structure.door_regulator_sector_rh",
+              "position": [
+                0.706949979,
+                0.335073054,
+                -1.154506683
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "drive-plate-rh",
+              "partId": "body.structure.door_regulator_drive_plate_rh",
+              "position": [
+                0.688690633,
+                0.300999999,
+                -1.155000031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "drive-pivot-rh",
+              "partId": "body.structure.door_regulator_drive_pivot",
+              "position": [
+                0.70185,
+                0.31,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "drive-bush-rh",
+              "partId": "body.structure.door_regulator_drive_bush",
+              "position": [
+                0.69935,
+                0.31,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.025,
+                0
+              ]
+            },
+            {
+              "id": "panel-bolt-1100-rh",
+              "partId": "body.structure.door_regulator_mount_bolt",
+              "position": [
+                0.682667142,
+                0.27,
+                -1.1
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "panel-bolt-1210-rh",
+              "partId": "body.structure.door_regulator_mount_bolt",
+              "position": [
+                0.681747495,
+                0.27,
+                -1.21
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-top",
+          "title": "Верхняя направляющая стекла и ролики правой двери",
+          "instances": [
+            {
+              "id": "shoe-bolt-790-rh",
+              "partId": "body.structure.door_regulator_glass_bolt",
+              "position": [
+                0.70395,
+                0.551,
+                -0.79
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "shoe-bolt-1240-rh",
+              "partId": "body.structure.door_regulator_glass_bolt",
+              "position": [
+                0.70395,
+                0.551,
+                -1.24
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "upper-rail-rh",
+              "partId": "body.structure.door_regulator_upper_rail_rh",
+              "position": [
+                0.711850017,
+                0.53945002,
+                -1.013999999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.1,
+                0
+              ]
+            },
+            {
+              "id": "upper-drive-roller-rh",
+              "partId": "body.structure.door_regulator_roller",
+              "position": [
+                0.71355,
+                0.532,
+                -0.86
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "upper-cross-roller-rh",
+              "partId": "body.structure.door_regulator_roller",
+              "position": [
+                0.71355,
+                0.532,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower",
+          "title": "Нижняя направляющая и крепления правой двери",
+          "instances": [
+            {
+              "id": "lower-rail-rh",
+              "partId": "body.structure.door_regulator_lower_rail_rh",
+              "position": [
+                0.697810888,
+                0.289000005,
+                -0.877000004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.095,
+                0
+              ]
+            },
+            {
+              "id": "lower-cross-roller-rh",
+              "partId": "body.structure.door_regulator_roller",
+              "position": [
+                0.71355,
+                0.31,
+                -0.86
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "panel-bolt-900-rh",
+              "partId": "body.structure.door_regulator_mount_bolt",
+              "position": [
+                0.681378017,
+                0.27,
+                -0.9
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "panel-bolt-820-rh",
+              "partId": "body.structure.door_regulator_mount_bolt",
+              "position": [
+                0.679959552,
+                0.27,
+                -0.82
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-arms",
+          "title": "Ножничные рычаги и оси левой двери",
+          "instances": [
+            {
+              "id": "drive-arm-lh",
+              "partId": "body.structure.door_regulator_drive_arm_lh",
+              "position": [
+                -0.908449978,
+                0.420999989,
+                -1.020000011
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.03,
+                0
+              ]
+            },
+            {
+              "id": "cross-arm-lh",
+              "partId": "body.structure.door_regulator_cross_arm_lh",
+              "position": [
+                -0.912449986,
+                0.420999989,
+                -1.020000011
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.052,
+                -0.025,
+                0
+              ]
+            },
+            {
+              "id": "upper-drive-shaft-lh",
+              "partId": "body.structure.door_regulator_roller_shaft_long",
+              "position": [
+                -0.9153,
+                0.532,
+                -0.86
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "upper-cross-shaft-lh",
+              "partId": "body.structure.door_regulator_roller_shaft_short",
+              "position": [
+                -0.9172,
+                0.532,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "lower-cross-shaft-lh",
+              "partId": "body.structure.door_regulator_roller_shaft_short",
+              "position": [
+                -0.9172,
+                0.31,
+                -0.86
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "center-pivot-lh",
+              "partId": "body.structure.door_regulator_cross_pivot",
+              "position": [
+                -0.91045,
+                0.421,
+                -1.02
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.055
+              ]
+            },
+            {
+              "id": "center-spacer-lh",
+              "partId": "body.structure.door_regulator_cross_spacer",
+              "position": [
+                -0.91045,
+                0.421,
+                -1.02
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0,
+                -0.045
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-drive",
+          "title": "Зубчатый сектор и опорная пластина левой двери",
+          "instances": [
+            {
+              "id": "sector-lh",
+              "partId": "body.structure.door_regulator_sector_lh",
+              "position": [
+                -0.91384998,
+                0.335073054,
+                -1.154506683
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "drive-plate-lh",
+              "partId": "body.structure.door_regulator_drive_plate_lh",
+              "position": [
+                -0.895590633,
+                0.300999999,
+                -1.155000031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "drive-pivot-lh",
+              "partId": "body.structure.door_regulator_drive_pivot",
+              "position": [
+                -0.90875,
+                0.31,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "drive-bush-lh",
+              "partId": "body.structure.door_regulator_drive_bush",
+              "position": [
+                -0.90625,
+                0.31,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                -0.025,
+                0
+              ]
+            },
+            {
+              "id": "panel-bolt-1100-lh",
+              "partId": "body.structure.door_regulator_mount_bolt",
+              "position": [
+                -0.889567142,
+                0.27,
+                -1.1
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "panel-bolt-1210-lh",
+              "partId": "body.structure.door_regulator_mount_bolt",
+              "position": [
+                -0.888647495,
+                0.27,
+                -1.21
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-top",
+          "title": "Верхняя направляющая стекла и ролики левой двери",
+          "instances": [
+            {
+              "id": "shoe-bolt-790-lh",
+              "partId": "body.structure.door_regulator_glass_bolt",
+              "position": [
+                -0.91085,
+                0.551,
+                -0.79
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "shoe-bolt-1240-lh",
+              "partId": "body.structure.door_regulator_glass_bolt",
+              "position": [
+                -0.91085,
+                0.551,
+                -1.24
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "upper-rail-lh",
+              "partId": "body.structure.door_regulator_upper_rail_lh",
+              "position": [
+                -0.918750018,
+                0.53945002,
+                -1.013999999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.1,
+                0
+              ]
+            },
+            {
+              "id": "upper-drive-roller-lh",
+              "partId": "body.structure.door_regulator_roller",
+              "position": [
+                -0.92045,
+                0.532,
+                -0.86
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "upper-cross-roller-lh",
+              "partId": "body.structure.door_regulator_roller",
+              "position": [
+                -0.92045,
+                0.532,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower",
+          "title": "Нижняя направляющая и крепления левой двери",
+          "instances": [
+            {
+              "id": "lower-rail-lh",
+              "partId": "body.structure.door_regulator_lower_rail_lh",
+              "position": [
+                -0.904710889,
+                0.289000005,
+                -0.877000004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.095,
+                0
+              ]
+            },
+            {
+              "id": "lower-cross-roller-lh",
+              "partId": "body.structure.door_regulator_roller",
+              "position": [
+                -0.92045,
+                0.31,
+                -0.86
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "panel-bolt-900-lh",
+              "partId": "body.structure.door_regulator_mount_bolt",
+              "position": [
+                -0.888278017,
+                0.27,
+                -0.9
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "panel-bolt-820-lh",
+              "partId": "body.structure.door_regulator_mount_bolt",
+              "position": [
+                -0.886859552,
+                0.27,
+                -0.82
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующее стекло, башмаки и каркас правой двери",
+          "instances": [
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.front_door_inner_rh",
+              "position": [
+                0.682861775,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-outer-rh",
+              "partId": "body.structure.front_door_outer_rh",
+              "position": [
+                0.718461096,
+                0.405999988,
+                -0.960999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.19,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-glass-rh",
+              "partId": "body.structure.door_glazing_pane_rh",
+              "position": [
+                0.652700007,
+                0.817499995,
+                -1.001100838
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.18,
+                0
+              ]
+            },
+            {
+              "id": "existing-shoe-a-rh",
+              "partId": "body.structure.door_glazing_shoe",
+              "position": [
+                0.70305,
+                0.5660000000000001,
+                -0.79
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                -0.06,
+                0
+              ]
+            },
+            {
+              "id": "existing-shoe-b-rh",
+              "partId": "body.structure.door_glazing_shoe",
+              "position": [
+                0.70305,
+                0.5660000000000001,
+                -1.24
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                -0.06,
+                0
+              ]
+            },
+            {
+              "id": "existing-front-guide-rh",
+              "partId": "body.structure.front_door_front_guide_rh",
+              "position": [
+                0.694114506,
+                0.395922296,
+                -0.725316674
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.03,
+                0.09
+              ]
+            },
+            {
+              "id": "existing-rear-guide-rh",
+              "partId": "body.structure.front_door_rear_guide_rh",
+              "position": [
+                0.693757474,
+                0.399097957,
+                -1.392715514
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.03,
+                -0.09
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующее стекло, башмаки и каркас левой двери",
+          "instances": [
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.front_door_inner_lh",
+              "position": [
+                -0.889761746,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-outer-lh",
+              "partId": "body.structure.front_door_outer_lh",
+              "position": [
+                -0.925361097,
+                0.405999988,
+                -0.960999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.19,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-glass-lh",
+              "partId": "body.structure.door_glazing_pane_lh",
+              "position": [
+                -0.859600008,
+                0.817499995,
+                -1.001100838
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.18,
+                0
+              ]
+            },
+            {
+              "id": "existing-shoe-a-lh",
+              "partId": "body.structure.door_glazing_shoe",
+              "position": [
+                -0.90995,
+                0.5660000000000001,
+                -0.79
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.045,
+                -0.06,
+                0
+              ]
+            },
+            {
+              "id": "existing-shoe-b-lh",
+              "partId": "body.structure.door_glazing_shoe",
+              "position": [
+                -0.90995,
+                0.5660000000000001,
+                -1.24
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.045,
+                -0.06,
+                0
+              ]
+            },
+            {
+              "id": "existing-front-guide-lh",
+              "partId": "body.structure.front_door_front_guide_lh",
+              "position": [
+                -0.901014507,
+                0.395922296,
+                -0.725316674
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.03,
+                0.09
+              ]
+            },
+            {
+              "id": "existing-rear-guide-lh",
+              "partId": "body.structure.front_door_rear_guide_lh",
+              "position": [
+                -0.900657445,
+                0.399097957,
+                -1.392715514
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.03,
+                -0.09
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "drive-arm-rh",
+        "cross-arm-rh",
+        "upper-drive-shaft-rh",
+        "upper-cross-shaft-rh",
+        "lower-cross-shaft-rh",
+        "center-pivot-rh",
+        "center-spacer-rh",
+        "sector-rh",
+        "drive-plate-rh",
+        "drive-pivot-rh",
+        "drive-bush-rh",
+        "panel-bolt-1100-rh",
+        "panel-bolt-1210-rh",
+        "shoe-bolt-790-rh",
+        "shoe-bolt-1240-rh",
+        "upper-rail-rh",
+        "upper-drive-roller-rh",
+        "upper-cross-roller-rh",
+        "lower-rail-rh",
+        "lower-cross-roller-rh",
+        "panel-bolt-900-rh",
+        "panel-bolt-820-rh",
+        "drive-arm-lh",
+        "cross-arm-lh",
+        "upper-drive-shaft-lh",
+        "upper-cross-shaft-lh",
+        "lower-cross-shaft-lh",
+        "center-pivot-lh",
+        "center-spacer-lh",
+        "sector-lh",
+        "drive-plate-lh",
+        "drive-pivot-lh",
+        "drive-bush-lh",
+        "panel-bolt-1100-lh",
+        "panel-bolt-1210-lh",
+        "shoe-bolt-790-lh",
+        "shoe-bolt-1240-lh",
+        "upper-rail-lh",
+        "upper-drive-roller-lh",
+        "upper-cross-roller-lh",
+        "lower-rail-lh",
+        "lower-cross-roller-lh",
+        "panel-bolt-900-lh",
+        "panel-bolt-820-lh",
+        "existing-glass-rh",
+        "existing-shoe-a-rh",
+        "existing-shoe-b-rh",
+        "existing-glass-lh",
+        "existing-shoe-a-lh",
+        "existing-shoe-b-lh"
+      ]
+    },
+    {
+      "id": "body_front_window_regulator_rh",
+      "title": "Правый передний стеклоподъёмник",
+      "subtitle": "Ножничные рычаги · зубчатые секторы · направляющие · ролики",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция ножничного стеклоподъёмника EXZ10 по схеме руководства. Размеры, число зубьев и зазоры оценочные; показано статическое закрытое положение, без подтверждённой кинематики и заводской геометрии. Электродвигатель моделируется отдельно. Точную комплектацию проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-window-regulator-hinge-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139"
+      ],
+      "direction": [
+        1.5,
+        0.35,
+        0.55
+      ],
+      "groups": [
+        {
+          "id": "rh-arms",
+          "title": "Ножничные рычаги и оси правой двери",
+          "instances": [
+            {
+              "id": "drive-arm-rh",
+              "partId": "body.structure.door_regulator_drive_arm_rh",
+              "position": [
+                0.701550007,
+                0.420999989,
+                -1.020000011
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.03,
+                0
+              ]
+            },
+            {
+              "id": "cross-arm-rh",
+              "partId": "body.structure.door_regulator_cross_arm_rh",
+              "position": [
+                0.705549985,
+                0.420999989,
+                -1.020000011
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.052,
+                -0.025,
+                0
+              ]
+            },
+            {
+              "id": "upper-drive-shaft-rh",
+              "partId": "body.structure.door_regulator_roller_shaft_long",
+              "position": [
+                0.7084,
+                0.532,
+                -0.86
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "upper-cross-shaft-rh",
+              "partId": "body.structure.door_regulator_roller_shaft_short",
+              "position": [
+                0.7103,
+                0.532,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "lower-cross-shaft-rh",
+              "partId": "body.structure.door_regulator_roller_shaft_short",
+              "position": [
+                0.7103,
+                0.31,
+                -0.86
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "center-pivot-rh",
+              "partId": "body.structure.door_regulator_cross_pivot",
+              "position": [
+                0.70355,
+                0.421,
+                -1.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.055
+              ]
+            },
+            {
+              "id": "center-spacer-rh",
+              "partId": "body.structure.door_regulator_cross_spacer",
+              "position": [
+                0.70355,
+                0.421,
+                -1.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0,
+                -0.045
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-drive",
+          "title": "Зубчатый сектор и опорная пластина правой двери",
+          "instances": [
+            {
+              "id": "sector-rh",
+              "partId": "body.structure.door_regulator_sector_rh",
+              "position": [
+                0.706949979,
+                0.335073054,
+                -1.154506683
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "drive-plate-rh",
+              "partId": "body.structure.door_regulator_drive_plate_rh",
+              "position": [
+                0.688690633,
+                0.300999999,
+                -1.155000031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "drive-pivot-rh",
+              "partId": "body.structure.door_regulator_drive_pivot",
+              "position": [
+                0.70185,
+                0.31,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "drive-bush-rh",
+              "partId": "body.structure.door_regulator_drive_bush",
+              "position": [
+                0.69935,
+                0.31,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.025,
+                0
+              ]
+            },
+            {
+              "id": "panel-bolt-1100-rh",
+              "partId": "body.structure.door_regulator_mount_bolt",
+              "position": [
+                0.682667142,
+                0.27,
+                -1.1
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "panel-bolt-1210-rh",
+              "partId": "body.structure.door_regulator_mount_bolt",
+              "position": [
+                0.681747495,
+                0.27,
+                -1.21
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-top",
+          "title": "Верхняя направляющая стекла и ролики правой двери",
+          "instances": [
+            {
+              "id": "shoe-bolt-790-rh",
+              "partId": "body.structure.door_regulator_glass_bolt",
+              "position": [
+                0.70395,
+                0.551,
+                -0.79
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "shoe-bolt-1240-rh",
+              "partId": "body.structure.door_regulator_glass_bolt",
+              "position": [
+                0.70395,
+                0.551,
+                -1.24
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "upper-rail-rh",
+              "partId": "body.structure.door_regulator_upper_rail_rh",
+              "position": [
+                0.711850017,
+                0.53945002,
+                -1.013999999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.1,
+                0
+              ]
+            },
+            {
+              "id": "upper-drive-roller-rh",
+              "partId": "body.structure.door_regulator_roller",
+              "position": [
+                0.71355,
+                0.532,
+                -0.86
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "upper-cross-roller-rh",
+              "partId": "body.structure.door_regulator_roller",
+              "position": [
+                0.71355,
+                0.532,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower",
+          "title": "Нижняя направляющая и крепления правой двери",
+          "instances": [
+            {
+              "id": "lower-rail-rh",
+              "partId": "body.structure.door_regulator_lower_rail_rh",
+              "position": [
+                0.697810888,
+                0.289000005,
+                -0.877000004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.095,
+                0
+              ]
+            },
+            {
+              "id": "lower-cross-roller-rh",
+              "partId": "body.structure.door_regulator_roller",
+              "position": [
+                0.71355,
+                0.31,
+                -0.86
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "panel-bolt-900-rh",
+              "partId": "body.structure.door_regulator_mount_bolt",
+              "position": [
+                0.681378017,
+                0.27,
+                -0.9
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "panel-bolt-820-rh",
+              "partId": "body.structure.door_regulator_mount_bolt",
+              "position": [
+                0.679959552,
+                0.27,
+                -0.82
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующее стекло, башмаки и каркас правой двери",
+          "instances": [
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.front_door_inner_rh",
+              "position": [
+                0.682861775,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-outer-rh",
+              "partId": "body.structure.front_door_outer_rh",
+              "position": [
+                0.718461096,
+                0.405999988,
+                -0.960999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.19,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-glass-rh",
+              "partId": "body.structure.door_glazing_pane_rh",
+              "position": [
+                0.652700007,
+                0.817499995,
+                -1.001100838
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.18,
+                0
+              ]
+            },
+            {
+              "id": "existing-shoe-a-rh",
+              "partId": "body.structure.door_glazing_shoe",
+              "position": [
+                0.70305,
+                0.5660000000000001,
+                -0.79
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                -0.06,
+                0
+              ]
+            },
+            {
+              "id": "existing-shoe-b-rh",
+              "partId": "body.structure.door_glazing_shoe",
+              "position": [
+                0.70305,
+                0.5660000000000001,
+                -1.24
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                -0.06,
+                0
+              ]
+            },
+            {
+              "id": "existing-front-guide-rh",
+              "partId": "body.structure.front_door_front_guide_rh",
+              "position": [
+                0.694114506,
+                0.395922296,
+                -0.725316674
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.03,
+                0.09
+              ]
+            },
+            {
+              "id": "existing-rear-guide-rh",
+              "partId": "body.structure.front_door_rear_guide_rh",
+              "position": [
+                0.693757474,
+                0.399097957,
+                -1.392715514
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.03,
+                -0.09
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "drive-arm-rh",
+        "cross-arm-rh",
+        "upper-drive-shaft-rh",
+        "upper-cross-shaft-rh",
+        "lower-cross-shaft-rh",
+        "center-pivot-rh",
+        "center-spacer-rh",
+        "sector-rh",
+        "drive-plate-rh",
+        "drive-pivot-rh",
+        "drive-bush-rh",
+        "panel-bolt-1100-rh",
+        "panel-bolt-1210-rh",
+        "shoe-bolt-790-rh",
+        "shoe-bolt-1240-rh",
+        "upper-rail-rh",
+        "upper-drive-roller-rh",
+        "upper-cross-roller-rh",
+        "lower-rail-rh",
+        "lower-cross-roller-rh",
+        "panel-bolt-900-rh",
+        "panel-bolt-820-rh",
+        "existing-glass-rh",
+        "existing-shoe-a-rh",
+        "existing-shoe-b-rh"
+      ]
+    },
+    {
+      "id": "body_front_window_regulator_lh",
+      "title": "Левый передний стеклоподъёмник",
+      "subtitle": "Ножничные рычаги · зубчатые секторы · направляющие · ролики",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция ножничного стеклоподъёмника EXZ10 по схеме руководства. Размеры, число зубьев и зазоры оценочные; показано статическое закрытое положение, без подтверждённой кинематики и заводской геометрии. Электродвигатель моделируется отдельно. Точную комплектацию проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-window-regulator-hinge-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139"
+      ],
+      "direction": [
+        -1.5,
+        0.35,
+        0.55
+      ],
+      "groups": [
+        {
+          "id": "lh-arms",
+          "title": "Ножничные рычаги и оси левой двери",
+          "instances": [
+            {
+              "id": "drive-arm-lh",
+              "partId": "body.structure.door_regulator_drive_arm_lh",
+              "position": [
+                -0.908449978,
+                0.420999989,
+                -1.020000011
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.03,
+                0
+              ]
+            },
+            {
+              "id": "cross-arm-lh",
+              "partId": "body.structure.door_regulator_cross_arm_lh",
+              "position": [
+                -0.912449986,
+                0.420999989,
+                -1.020000011
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.052,
+                -0.025,
+                0
+              ]
+            },
+            {
+              "id": "upper-drive-shaft-lh",
+              "partId": "body.structure.door_regulator_roller_shaft_long",
+              "position": [
+                -0.9153,
+                0.532,
+                -0.86
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "upper-cross-shaft-lh",
+              "partId": "body.structure.door_regulator_roller_shaft_short",
+              "position": [
+                -0.9172,
+                0.532,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "lower-cross-shaft-lh",
+              "partId": "body.structure.door_regulator_roller_shaft_short",
+              "position": [
+                -0.9172,
+                0.31,
+                -0.86
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "center-pivot-lh",
+              "partId": "body.structure.door_regulator_cross_pivot",
+              "position": [
+                -0.91045,
+                0.421,
+                -1.02
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.055
+              ]
+            },
+            {
+              "id": "center-spacer-lh",
+              "partId": "body.structure.door_regulator_cross_spacer",
+              "position": [
+                -0.91045,
+                0.421,
+                -1.02
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0,
+                -0.045
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-drive",
+          "title": "Зубчатый сектор и опорная пластина левой двери",
+          "instances": [
+            {
+              "id": "sector-lh",
+              "partId": "body.structure.door_regulator_sector_lh",
+              "position": [
+                -0.91384998,
+                0.335073054,
+                -1.154506683
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "drive-plate-lh",
+              "partId": "body.structure.door_regulator_drive_plate_lh",
+              "position": [
+                -0.895590633,
+                0.300999999,
+                -1.155000031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "drive-pivot-lh",
+              "partId": "body.structure.door_regulator_drive_pivot",
+              "position": [
+                -0.90875,
+                0.31,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "drive-bush-lh",
+              "partId": "body.structure.door_regulator_drive_bush",
+              "position": [
+                -0.90625,
+                0.31,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                -0.025,
+                0
+              ]
+            },
+            {
+              "id": "panel-bolt-1100-lh",
+              "partId": "body.structure.door_regulator_mount_bolt",
+              "position": [
+                -0.889567142,
+                0.27,
+                -1.1
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "panel-bolt-1210-lh",
+              "partId": "body.structure.door_regulator_mount_bolt",
+              "position": [
+                -0.888647495,
+                0.27,
+                -1.21
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-top",
+          "title": "Верхняя направляющая стекла и ролики левой двери",
+          "instances": [
+            {
+              "id": "shoe-bolt-790-lh",
+              "partId": "body.structure.door_regulator_glass_bolt",
+              "position": [
+                -0.91085,
+                0.551,
+                -0.79
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "shoe-bolt-1240-lh",
+              "partId": "body.structure.door_regulator_glass_bolt",
+              "position": [
+                -0.91085,
+                0.551,
+                -1.24
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "upper-rail-lh",
+              "partId": "body.structure.door_regulator_upper_rail_lh",
+              "position": [
+                -0.918750018,
+                0.53945002,
+                -1.013999999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.1,
+                0
+              ]
+            },
+            {
+              "id": "upper-drive-roller-lh",
+              "partId": "body.structure.door_regulator_roller",
+              "position": [
+                -0.92045,
+                0.532,
+                -0.86
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "upper-cross-roller-lh",
+              "partId": "body.structure.door_regulator_roller",
+              "position": [
+                -0.92045,
+                0.532,
+                -1.18
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower",
+          "title": "Нижняя направляющая и крепления левой двери",
+          "instances": [
+            {
+              "id": "lower-rail-lh",
+              "partId": "body.structure.door_regulator_lower_rail_lh",
+              "position": [
+                -0.904710889,
+                0.289000005,
+                -0.877000004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.095,
+                0
+              ]
+            },
+            {
+              "id": "lower-cross-roller-lh",
+              "partId": "body.structure.door_regulator_roller",
+              "position": [
+                -0.92045,
+                0.31,
+                -0.86
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "panel-bolt-900-lh",
+              "partId": "body.structure.door_regulator_mount_bolt",
+              "position": [
+                -0.888278017,
+                0.27,
+                -0.9
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "panel-bolt-820-lh",
+              "partId": "body.structure.door_regulator_mount_bolt",
+              "position": [
+                -0.886859552,
+                0.27,
+                -0.82
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующее стекло, башмаки и каркас левой двери",
+          "instances": [
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.front_door_inner_lh",
+              "position": [
+                -0.889761746,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-outer-lh",
+              "partId": "body.structure.front_door_outer_lh",
+              "position": [
+                -0.925361097,
+                0.405999988,
+                -0.960999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.19,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-glass-lh",
+              "partId": "body.structure.door_glazing_pane_lh",
+              "position": [
+                -0.859600008,
+                0.817499995,
+                -1.001100838
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.18,
+                0
+              ]
+            },
+            {
+              "id": "existing-shoe-a-lh",
+              "partId": "body.structure.door_glazing_shoe",
+              "position": [
+                -0.90995,
+                0.5660000000000001,
+                -0.79
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.045,
+                -0.06,
+                0
+              ]
+            },
+            {
+              "id": "existing-shoe-b-lh",
+              "partId": "body.structure.door_glazing_shoe",
+              "position": [
+                -0.90995,
+                0.5660000000000001,
+                -1.24
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.045,
+                -0.06,
+                0
+              ]
+            },
+            {
+              "id": "existing-front-guide-lh",
+              "partId": "body.structure.front_door_front_guide_lh",
+              "position": [
+                -0.901014507,
+                0.395922296,
+                -0.725316674
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.03,
+                0.09
+              ]
+            },
+            {
+              "id": "existing-rear-guide-lh",
+              "partId": "body.structure.front_door_rear_guide_lh",
+              "position": [
+                -0.900657445,
+                0.399097957,
+                -1.392715514
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.03,
+                -0.09
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "drive-arm-lh",
+        "cross-arm-lh",
+        "upper-drive-shaft-lh",
+        "upper-cross-shaft-lh",
+        "lower-cross-shaft-lh",
+        "center-pivot-lh",
+        "center-spacer-lh",
+        "sector-lh",
+        "drive-plate-lh",
+        "drive-pivot-lh",
+        "drive-bush-lh",
+        "panel-bolt-1100-lh",
+        "panel-bolt-1210-lh",
+        "shoe-bolt-790-lh",
+        "shoe-bolt-1240-lh",
+        "upper-rail-lh",
+        "upper-drive-roller-lh",
+        "upper-cross-roller-lh",
+        "lower-rail-lh",
+        "lower-cross-roller-lh",
+        "panel-bolt-900-lh",
+        "panel-bolt-820-lh",
+        "existing-glass-lh",
+        "existing-shoe-a-lh",
+        "existing-shoe-b-lh"
+      ]
     }
   ]
 }

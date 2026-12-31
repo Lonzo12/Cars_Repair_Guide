@@ -53,6 +53,7 @@ for side,s in [('rh',1),('lh',-1)]:
  q=sheet('front_door.'+side+'.pierced_inner_stamp',inside,60,32,(-s*1.8,0,0),inner)
  for y,z,dy,dz in [(378,-930,198,245),(383,-1265,188,190)]:rectangular_cut(q,s,y,z,dy,dz,22)
  for y,z,r in [(510,-810,9),(505,-1100,9),(510,-1350,9),(270,-800,7),(270,-1100,7),(270,-1375,7)]:round_cut_x(q,s,y,z,r)
+ for y,z in [(270,-1210),(270,-900),(270,-820)]:round_cut_x(q,s,y,z,4.5)
  for y,z in [(308,-738),(332,-726),(418,-683),(442,-671),(362,-713),(388,-700)]:round_cut_x(q,s,y,z,4.5)
  door_save('inner-'+side,[q])
  # Belt reinforcement, real open hat section, separate from thin skins.

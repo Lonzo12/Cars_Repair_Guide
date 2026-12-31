@@ -3,10 +3,10 @@ import fs from 'node:fs';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_front_door_glazing'),r=getAssembly(vid,'body_front_door_glazing_rh'),l=getAssembly(vid,'body_front_door_glazing_lh');
-for(const [x,n,v,u] of [[a,30,22,24],[r,15,11,13],[l,15,11,13],[car,4517,1965,1888]]){
+for(const [x,n,v,u] of [[a,30,22,24],[r,15,11,13],[l,15,11,13],[car,4561,2009,1909]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2000);
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2021);
 const np=parts.filter(p=>p.id.startsWith('body.structure.door_glazing_'));assert.equal(np.length,12);
 for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 for(const side of ['rh','lh']){
@@ -33,5 +33,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(11);await p.context().setOffline(false);
  await p.goto(root+'/'+partHref(vid,'body.structure.door_glazing_pane_rh'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert.deepEqual(errors,[]);
- console.log('BODY_DOOR_GLAZING_BROWSER_PASS: 2000 catalog models, 12 new models; 18 instances, 12 canonical mounts; transparent panes, local assemblies, explode, mobile and offline');
+ console.log('BODY_DOOR_GLAZING_BROWSER_PASS: 2021 catalog models, 12 new models; 18 instances, 12 canonical mounts; transparent panes, local assemblies, explode, mobile and offline');
 }finally{await browser.close()}

@@ -3,7 +3,7 @@ import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
 const counts={exhaust_front_connection:10,exhaust_catalyst:25,exhaust_tail:20,exhaust_system:55};
 for(const [id,n] of Object.entries(counts))assert.equal(validateAssembly(vid,getAssembly(vid,id)),n);
-const bay=getAssembly(vid,'engine_bay');assert.equal(validateAssembly(vid,bay),1422);assert.equal(filterParts(getVehicle(vid)).length,2000);
+const bay=getAssembly(vid,'engine_bay');assert.equal(validateAssembly(vid,bay),1422);assert.equal(filterParts(getVehicle(vid)).length,2021);
 assert.equal(bay.physicalAliases['exhaust_front_connection/shared-manifold'],'exhaust_manifold/casting');
 assert.equal(assemblyInstances(bay).filter(i=>i.partId==='engine.exhaust.manifold_exhaust_casting').length,1);
 const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:['--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});
