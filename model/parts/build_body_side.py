@@ -129,6 +129,13 @@ for suffix,sg in [('rh',1),('lh',-1)]:
  st=[(station(x,y,z,sg),w,d) for x,y,z,w,d in [(814,235,-1500,125,24),(814,280,-1500,115,25),(805,415,-1510,104,25),(798,580,-1518,100,25),(774,745,-1528,94,24),(736,930,-1541,85,23),(704,1040,-1550,76,20),(691,1116,-1550,68,18)]]
  q=channel('center_outer_pillar.'+suffix+'.open_pressed_post',st,sg)
  for x,y,z,r in [(814,300,-1500,8),(805,415,-1510,6),(798,580,-1518,8),(774,745,-1528,6),(736,930,-1541,7)]:cut(q,cyl_x('_pillar_mount_hole',r,140,station(x,y,z,sg)))
+ # Separate striker fasteners on the front return face.
+ for yy in (440,480):
+  zz=-1463.6-.071*(yy-460)
+  bore=cyl('_striker_mount_bore',4.35,24,station(790,yy,zz,sg),zinc,64)
+  axis=Vector((sg*sin(.245),-cos(.071)*cos(.245),sin(.071)*cos(.245)))
+  bore.rotation_mode='QUATERNION';bore.rotation_quaternion=Vector((0,0,1)).rotation_difference(axis.normalized())
+  cut(q,bore)
  save('b-pillar-'+suffix,[q])
  # Roof outer longitudinal rail, supported at A/B until rear quarter added.
  st=[(station(x,y,z,sg),w,d) for x,y,z,w,d in [(702,1139,-1126,42,22),(696,1142,-1190,45,24),(695,1144,-1450,48,24),(695,1144,-1700,49,24),(695,1144,-2100,47,24),(694,1143,-2450,48,24),(693,1141,-2810,45,23),(690,1138,-3090,43,20)]]

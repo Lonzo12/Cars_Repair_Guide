@@ -137903,6 +137903,1756 @@
         "retainer-lh",
         "face-seal-lh"
       ]
+    },
+    {
+      "id": "body_front_door_latches",
+      "title": "Защёлки и ответные скобы передних дверей Toyota Raum EXZ10",
+      "subtitle": "Защёлка · ответная скоба · крепления · средняя стойка",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция наружных частей защёлки и ответной скобы по каталогу EXZ10 и руководству, стр. 139. Форма, размеры, отверстия и крепления оценочные. Корпус непрозрачный, без воспроизведения функциональной внутренней геометрии замка; положение скобы и сопряжение условные. Не руководство по регулировке или ремонту. Исполнение проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-lock-handle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/lock-cylinder-set-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://sp.beforward.jp/toyota/raum/bf30976/id/24556/"
+      ],
+      "direction": [
+        1.5,
+        0.55,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "rh-striker",
+          "title": "Ответная скоба и крепёж правой двери",
+          "instances": [
+            {
+              "id": "striker-shim-rh",
+              "partId": "body.structure.door_latch_striker_shim_rh",
+              "position": [
+                0.686549991,
+                0.459999993,
+                -1.462599993
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0.025,
+                -0.045
+              ]
+            },
+            {
+              "id": "striker-plate-rh",
+              "partId": "body.structure.door_latch_striker_plate_rh",
+              "position": [
+                0.686549991,
+                0.459999993,
+                -1.460650027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0.025,
+                -0.025
+              ]
+            },
+            {
+              "id": "striker-bar-rh",
+              "partId": "body.structure.door_latch_striker_bar",
+              "position": [
+                0.68655,
+                0.46,
+                -1.4531
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0,
+                -0.015
+              ]
+            },
+            {
+              "id": "striker-washer0-rh",
+              "partId": "body.structure.door_latch_striker_washer",
+              "position": [
+                0.686707662,
+                0.440044734,
+                -1.457250999
+              ],
+              "rotation": [
+                -0.071,
+                0.245,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "striker-bolt0-rh",
+              "partId": "body.structure.door_latch_striker_screw",
+              "position": [
+                0.685543391,
+                0.439714389,
+                -1.461895926
+              ],
+              "rotation": [
+                -0.071,
+                0.245,
+                0
+              ],
+              "explode": [
+                -0.065,
+                0.065,
+                0.07
+              ]
+            },
+            {
+              "id": "striker-washer1-rh",
+              "partId": "body.structure.door_latch_striker_washer",
+              "position": [
+                0.686707662,
+                0.480044734,
+                -1.460090999
+              ],
+              "rotation": [
+                -0.071,
+                0.245,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "striker-bolt1-rh",
+              "partId": "body.structure.door_latch_striker_screw",
+              "position": [
+                0.685543391,
+                0.479714389,
+                -1.464735926
+              ],
+              "rotation": [
+                -0.071,
+                0.245,
+                0
+              ],
+              "explode": [
+                -0.065,
+                0.065,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-mount",
+          "title": "Монтажная отбортовка и винты правой двери",
+          "instances": [
+            {
+              "id": "edge-flange-rh",
+              "partId": "body.structure.door_latch_edge_flange_rh",
+              "position": [
+                0.706550002,
+                0.460000008,
+                -1.444800019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.08,
+                -0.045
+              ]
+            },
+            {
+              "id": "latch-washer0-rh",
+              "partId": "body.structure.door_latch_latch_washer",
+              "position": [
+                0.69755,
+                0.434,
+                -1.4462
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                -0.025,
+                -0.055
+              ]
+            },
+            {
+              "id": "latch-bolt0-rh",
+              "partId": "body.structure.door_latch_latch_screw",
+              "position": [
+                0.69755,
+                0.434,
+                -1.44155
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.075,
+                -0.08
+              ]
+            },
+            {
+              "id": "latch-washer1-rh",
+              "partId": "body.structure.door_latch_latch_washer",
+              "position": [
+                0.71555,
+                0.434,
+                -1.4462
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                -0.025,
+                -0.055
+              ]
+            },
+            {
+              "id": "latch-bolt1-rh",
+              "partId": "body.structure.door_latch_latch_screw",
+              "position": [
+                0.71555,
+                0.434,
+                -1.44155
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.075,
+                -0.08
+              ]
+            },
+            {
+              "id": "latch-washer2-rh",
+              "partId": "body.structure.door_latch_latch_washer",
+              "position": [
+                0.70655,
+                0.486,
+                -1.4462
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                -0.025,
+                -0.055
+              ]
+            },
+            {
+              "id": "latch-bolt2-rh",
+              "partId": "body.structure.door_latch_latch_screw",
+              "position": [
+                0.70655,
+                0.486,
+                -1.44155
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.075,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-latch",
+          "title": "Корпус защёлки и уплотнение правой двери",
+          "instances": [
+            {
+              "id": "case-gasket-rh",
+              "partId": "body.structure.door_latch_case_gasket_rh",
+              "position": [
+                0.706550002,
+                0.459999993,
+                -1.443300009
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.03,
+                0.015
+              ]
+            },
+            {
+              "id": "latch-face-rh",
+              "partId": "body.structure.door_latch_latch_face_rh",
+              "position": [
+                0.706550002,
+                0.459999993,
+                -1.441624999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "housing-rh",
+              "partId": "body.structure.door_latch_housing_rh",
+              "position": [
+                0.706550002,
+                0.460000008,
+                -1.43791008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.09,
+                0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-striker",
+          "title": "Ответная скоба и крепёж левой двери",
+          "instances": [
+            {
+              "id": "striker-shim-lh",
+              "partId": "body.structure.door_latch_striker_shim_lh",
+              "position": [
+                -0.893449992,
+                0.459999993,
+                -1.462599993
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0.025,
+                -0.045
+              ]
+            },
+            {
+              "id": "striker-plate-lh",
+              "partId": "body.structure.door_latch_striker_plate_lh",
+              "position": [
+                -0.893449992,
+                0.459999993,
+                -1.460650027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0.025,
+                -0.025
+              ]
+            },
+            {
+              "id": "striker-bar-lh",
+              "partId": "body.structure.door_latch_striker_bar",
+              "position": [
+                -0.89345,
+                0.46,
+                -1.4531
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                0,
+                -0.015
+              ]
+            },
+            {
+              "id": "striker-washer0-lh",
+              "partId": "body.structure.door_latch_striker_washer",
+              "position": [
+                -0.893607662,
+                0.440044734,
+                -1.457250999
+              ],
+              "rotation": [
+                -0.071,
+                -0.245,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "striker-bolt0-lh",
+              "partId": "body.structure.door_latch_striker_screw",
+              "position": [
+                -0.892443391,
+                0.439714389,
+                -1.461895926
+              ],
+              "rotation": [
+                -0.071,
+                -0.245,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.065,
+                0.07
+              ]
+            },
+            {
+              "id": "striker-washer1-lh",
+              "partId": "body.structure.door_latch_striker_washer",
+              "position": [
+                -0.893607662,
+                0.480044734,
+                -1.460090999
+              ],
+              "rotation": [
+                -0.071,
+                -0.245,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "striker-bolt1-lh",
+              "partId": "body.structure.door_latch_striker_screw",
+              "position": [
+                -0.892443391,
+                0.479714389,
+                -1.464735926
+              ],
+              "rotation": [
+                -0.071,
+                -0.245,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.065,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-mount",
+          "title": "Монтажная отбортовка и винты левой двери",
+          "instances": [
+            {
+              "id": "edge-flange-lh",
+              "partId": "body.structure.door_latch_edge_flange_lh",
+              "position": [
+                -0.913450003,
+                0.460000008,
+                -1.444800019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.08,
+                -0.045
+              ]
+            },
+            {
+              "id": "latch-washer0-lh",
+              "partId": "body.structure.door_latch_latch_washer",
+              "position": [
+                -0.90445,
+                0.434,
+                -1.4462
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                -0.025,
+                -0.055
+              ]
+            },
+            {
+              "id": "latch-bolt0-lh",
+              "partId": "body.structure.door_latch_latch_screw",
+              "position": [
+                -0.90445,
+                0.434,
+                -1.44155
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.075,
+                -0.08
+              ]
+            },
+            {
+              "id": "latch-washer1-lh",
+              "partId": "body.structure.door_latch_latch_washer",
+              "position": [
+                -0.92245,
+                0.434,
+                -1.4462
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                -0.025,
+                -0.055
+              ]
+            },
+            {
+              "id": "latch-bolt1-lh",
+              "partId": "body.structure.door_latch_latch_screw",
+              "position": [
+                -0.92245,
+                0.434,
+                -1.44155
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.075,
+                -0.08
+              ]
+            },
+            {
+              "id": "latch-washer2-lh",
+              "partId": "body.structure.door_latch_latch_washer",
+              "position": [
+                -0.91345,
+                0.486,
+                -1.4462
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                -0.025,
+                -0.055
+              ]
+            },
+            {
+              "id": "latch-bolt2-lh",
+              "partId": "body.structure.door_latch_latch_screw",
+              "position": [
+                -0.91345,
+                0.486,
+                -1.44155
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.075,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-latch",
+          "title": "Корпус защёлки и уплотнение левой двери",
+          "instances": [
+            {
+              "id": "case-gasket-lh",
+              "partId": "body.structure.door_latch_case_gasket_lh",
+              "position": [
+                -0.913450003,
+                0.459999993,
+                -1.443300009
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.03,
+                0.015
+              ]
+            },
+            {
+              "id": "latch-face-lh",
+              "partId": "body.structure.door_latch_latch_face_lh",
+              "position": [
+                -0.913450003,
+                0.459999993,
+                -1.441624999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "housing-lh",
+              "partId": "body.structure.door_latch_housing_lh",
+              "position": [
+                -0.913450003,
+                0.460000008,
+                -1.43791008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.09,
+                0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующие панели двери и средняя стойка правой двери",
+          "instances": [
+            {
+              "id": "existing-outer-rh",
+              "partId": "body.structure.front_door_outer_rh",
+              "position": [
+                0.718461096,
+                0.405999988,
+                -0.960999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.19,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.front_door_inner_rh",
+              "position": [
+                0.682861775,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-pillar-rh",
+              "partId": "body.structure.side_b_pillar_rh",
+              "position": [
+                0.639149994,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующие панели двери и средняя стойка левой двери",
+          "instances": [
+            {
+              "id": "existing-outer-lh",
+              "partId": "body.structure.front_door_outer_lh",
+              "position": [
+                -0.925361097,
+                0.405999988,
+                -0.960999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.19,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.front_door_inner_lh",
+              "position": [
+                -0.889761746,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-pillar-lh",
+              "partId": "body.structure.side_b_pillar_lh",
+              "position": [
+                -0.846050024,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.05,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "striker-shim-rh",
+        "striker-plate-rh",
+        "striker-bar-rh",
+        "striker-washer0-rh",
+        "striker-bolt0-rh",
+        "striker-washer1-rh",
+        "striker-bolt1-rh",
+        "edge-flange-rh",
+        "latch-washer0-rh",
+        "latch-bolt0-rh",
+        "latch-washer1-rh",
+        "latch-bolt1-rh",
+        "latch-washer2-rh",
+        "latch-bolt2-rh",
+        "case-gasket-rh",
+        "latch-face-rh",
+        "housing-rh",
+        "striker-shim-lh",
+        "striker-plate-lh",
+        "striker-bar-lh",
+        "striker-washer0-lh",
+        "striker-bolt0-lh",
+        "striker-washer1-lh",
+        "striker-bolt1-lh",
+        "edge-flange-lh",
+        "latch-washer0-lh",
+        "latch-bolt0-lh",
+        "latch-washer1-lh",
+        "latch-bolt1-lh",
+        "latch-washer2-lh",
+        "latch-bolt2-lh",
+        "case-gasket-lh",
+        "latch-face-lh",
+        "housing-lh"
+      ]
+    },
+    {
+      "id": "body_front_door_latch_rh",
+      "title": "Защёлка и скоба правой передней двери",
+      "subtitle": "Защёлка · ответная скоба · крепления · средняя стойка",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция наружных частей защёлки и ответной скобы по каталогу EXZ10 и руководству, стр. 139. Форма, размеры, отверстия и крепления оценочные. Корпус непрозрачный, без воспроизведения функциональной внутренней геометрии замка; положение скобы и сопряжение условные. Не руководство по регулировке или ремонту. Исполнение проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-lock-handle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/lock-cylinder-set-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://sp.beforward.jp/toyota/raum/bf30976/id/24556/"
+      ],
+      "direction": [
+        1.5,
+        0.45,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "rh-striker",
+          "title": "Ответная скоба и крепёж правой двери",
+          "instances": [
+            {
+              "id": "striker-shim-rh",
+              "partId": "body.structure.door_latch_striker_shim_rh",
+              "position": [
+                0.686549991,
+                0.459999993,
+                -1.462599993
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0.025,
+                -0.045
+              ]
+            },
+            {
+              "id": "striker-plate-rh",
+              "partId": "body.structure.door_latch_striker_plate_rh",
+              "position": [
+                0.686549991,
+                0.459999993,
+                -1.460650027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0.025,
+                -0.025
+              ]
+            },
+            {
+              "id": "striker-bar-rh",
+              "partId": "body.structure.door_latch_striker_bar",
+              "position": [
+                0.68655,
+                0.46,
+                -1.4531
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0,
+                -0.015
+              ]
+            },
+            {
+              "id": "striker-washer0-rh",
+              "partId": "body.structure.door_latch_striker_washer",
+              "position": [
+                0.686707662,
+                0.440044734,
+                -1.457250999
+              ],
+              "rotation": [
+                -0.071,
+                0.245,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "striker-bolt0-rh",
+              "partId": "body.structure.door_latch_striker_screw",
+              "position": [
+                0.685543391,
+                0.439714389,
+                -1.461895926
+              ],
+              "rotation": [
+                -0.071,
+                0.245,
+                0
+              ],
+              "explode": [
+                -0.065,
+                0.065,
+                0.07
+              ]
+            },
+            {
+              "id": "striker-washer1-rh",
+              "partId": "body.structure.door_latch_striker_washer",
+              "position": [
+                0.686707662,
+                0.480044734,
+                -1.460090999
+              ],
+              "rotation": [
+                -0.071,
+                0.245,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "striker-bolt1-rh",
+              "partId": "body.structure.door_latch_striker_screw",
+              "position": [
+                0.685543391,
+                0.479714389,
+                -1.464735926
+              ],
+              "rotation": [
+                -0.071,
+                0.245,
+                0
+              ],
+              "explode": [
+                -0.065,
+                0.065,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-mount",
+          "title": "Монтажная отбортовка и винты правой двери",
+          "instances": [
+            {
+              "id": "edge-flange-rh",
+              "partId": "body.structure.door_latch_edge_flange_rh",
+              "position": [
+                0.706550002,
+                0.460000008,
+                -1.444800019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.08,
+                -0.045
+              ]
+            },
+            {
+              "id": "latch-washer0-rh",
+              "partId": "body.structure.door_latch_latch_washer",
+              "position": [
+                0.69755,
+                0.434,
+                -1.4462
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                -0.025,
+                -0.055
+              ]
+            },
+            {
+              "id": "latch-bolt0-rh",
+              "partId": "body.structure.door_latch_latch_screw",
+              "position": [
+                0.69755,
+                0.434,
+                -1.44155
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.075,
+                -0.08
+              ]
+            },
+            {
+              "id": "latch-washer1-rh",
+              "partId": "body.structure.door_latch_latch_washer",
+              "position": [
+                0.71555,
+                0.434,
+                -1.4462
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                -0.025,
+                -0.055
+              ]
+            },
+            {
+              "id": "latch-bolt1-rh",
+              "partId": "body.structure.door_latch_latch_screw",
+              "position": [
+                0.71555,
+                0.434,
+                -1.44155
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.075,
+                -0.08
+              ]
+            },
+            {
+              "id": "latch-washer2-rh",
+              "partId": "body.structure.door_latch_latch_washer",
+              "position": [
+                0.70655,
+                0.486,
+                -1.4462
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                -0.025,
+                -0.055
+              ]
+            },
+            {
+              "id": "latch-bolt2-rh",
+              "partId": "body.structure.door_latch_latch_screw",
+              "position": [
+                0.70655,
+                0.486,
+                -1.44155
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.075,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-latch",
+          "title": "Корпус защёлки и уплотнение правой двери",
+          "instances": [
+            {
+              "id": "case-gasket-rh",
+              "partId": "body.structure.door_latch_case_gasket_rh",
+              "position": [
+                0.706550002,
+                0.459999993,
+                -1.443300009
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.03,
+                0.015
+              ]
+            },
+            {
+              "id": "latch-face-rh",
+              "partId": "body.structure.door_latch_latch_face_rh",
+              "position": [
+                0.706550002,
+                0.459999993,
+                -1.441624999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "housing-rh",
+              "partId": "body.structure.door_latch_housing_rh",
+              "position": [
+                0.706550002,
+                0.460000008,
+                -1.43791008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.09,
+                0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующие панели двери и средняя стойка правой двери",
+          "instances": [
+            {
+              "id": "existing-outer-rh",
+              "partId": "body.structure.front_door_outer_rh",
+              "position": [
+                0.718461096,
+                0.405999988,
+                -0.960999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.19,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.front_door_inner_rh",
+              "position": [
+                0.682861775,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-pillar-rh",
+              "partId": "body.structure.side_b_pillar_rh",
+              "position": [
+                0.639149994,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.05,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "striker-shim-rh",
+        "striker-plate-rh",
+        "striker-bar-rh",
+        "striker-washer0-rh",
+        "striker-bolt0-rh",
+        "striker-washer1-rh",
+        "striker-bolt1-rh",
+        "edge-flange-rh",
+        "latch-washer0-rh",
+        "latch-bolt0-rh",
+        "latch-washer1-rh",
+        "latch-bolt1-rh",
+        "latch-washer2-rh",
+        "latch-bolt2-rh",
+        "case-gasket-rh",
+        "latch-face-rh",
+        "housing-rh"
+      ]
+    },
+    {
+      "id": "body_front_door_latch_lh",
+      "title": "Защёлка и скоба левой передней двери",
+      "subtitle": "Защёлка · ответная скоба · крепления · средняя стойка",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция наружных частей защёлки и ответной скобы по каталогу EXZ10 и руководству, стр. 139. Форма, размеры, отверстия и крепления оценочные. Корпус непрозрачный, без воспроизведения функциональной внутренней геометрии замка; положение скобы и сопряжение условные. Не руководство по регулировке или ремонту. Исполнение проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-lock-handle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/lock-cylinder-set-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://sp.beforward.jp/toyota/raum/bf30976/id/24556/"
+      ],
+      "direction": [
+        -1.5,
+        0.45,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "lh-striker",
+          "title": "Ответная скоба и крепёж левой двери",
+          "instances": [
+            {
+              "id": "striker-shim-lh",
+              "partId": "body.structure.door_latch_striker_shim_lh",
+              "position": [
+                -0.893449992,
+                0.459999993,
+                -1.462599993
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0.025,
+                -0.045
+              ]
+            },
+            {
+              "id": "striker-plate-lh",
+              "partId": "body.structure.door_latch_striker_plate_lh",
+              "position": [
+                -0.893449992,
+                0.459999993,
+                -1.460650027
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0.025,
+                -0.025
+              ]
+            },
+            {
+              "id": "striker-bar-lh",
+              "partId": "body.structure.door_latch_striker_bar",
+              "position": [
+                -0.89345,
+                0.46,
+                -1.4531
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                0,
+                -0.015
+              ]
+            },
+            {
+              "id": "striker-washer0-lh",
+              "partId": "body.structure.door_latch_striker_washer",
+              "position": [
+                -0.893607662,
+                0.440044734,
+                -1.457250999
+              ],
+              "rotation": [
+                -0.071,
+                -0.245,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "striker-bolt0-lh",
+              "partId": "body.structure.door_latch_striker_screw",
+              "position": [
+                -0.892443391,
+                0.439714389,
+                -1.461895926
+              ],
+              "rotation": [
+                -0.071,
+                -0.245,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.065,
+                0.07
+              ]
+            },
+            {
+              "id": "striker-washer1-lh",
+              "partId": "body.structure.door_latch_striker_washer",
+              "position": [
+                -0.893607662,
+                0.480044734,
+                -1.460090999
+              ],
+              "rotation": [
+                -0.071,
+                -0.245,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.04,
+                0.035
+              ]
+            },
+            {
+              "id": "striker-bolt1-lh",
+              "partId": "body.structure.door_latch_striker_screw",
+              "position": [
+                -0.892443391,
+                0.479714389,
+                -1.464735926
+              ],
+              "rotation": [
+                -0.071,
+                -0.245,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.065,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-mount",
+          "title": "Монтажная отбортовка и винты левой двери",
+          "instances": [
+            {
+              "id": "edge-flange-lh",
+              "partId": "body.structure.door_latch_edge_flange_lh",
+              "position": [
+                -0.913450003,
+                0.460000008,
+                -1.444800019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.08,
+                -0.045
+              ]
+            },
+            {
+              "id": "latch-washer0-lh",
+              "partId": "body.structure.door_latch_latch_washer",
+              "position": [
+                -0.90445,
+                0.434,
+                -1.4462
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                -0.025,
+                -0.055
+              ]
+            },
+            {
+              "id": "latch-bolt0-lh",
+              "partId": "body.structure.door_latch_latch_screw",
+              "position": [
+                -0.90445,
+                0.434,
+                -1.44155
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.075,
+                -0.08
+              ]
+            },
+            {
+              "id": "latch-washer1-lh",
+              "partId": "body.structure.door_latch_latch_washer",
+              "position": [
+                -0.92245,
+                0.434,
+                -1.4462
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                -0.025,
+                -0.055
+              ]
+            },
+            {
+              "id": "latch-bolt1-lh",
+              "partId": "body.structure.door_latch_latch_screw",
+              "position": [
+                -0.92245,
+                0.434,
+                -1.44155
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.075,
+                -0.08
+              ]
+            },
+            {
+              "id": "latch-washer2-lh",
+              "partId": "body.structure.door_latch_latch_washer",
+              "position": [
+                -0.91345,
+                0.486,
+                -1.4462
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                -0.025,
+                -0.055
+              ]
+            },
+            {
+              "id": "latch-bolt2-lh",
+              "partId": "body.structure.door_latch_latch_screw",
+              "position": [
+                -0.91345,
+                0.486,
+                -1.44155
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.075,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-latch",
+          "title": "Корпус защёлки и уплотнение левой двери",
+          "instances": [
+            {
+              "id": "case-gasket-lh",
+              "partId": "body.structure.door_latch_case_gasket_lh",
+              "position": [
+                -0.913450003,
+                0.459999993,
+                -1.443300009
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.03,
+                0.015
+              ]
+            },
+            {
+              "id": "latch-face-lh",
+              "partId": "body.structure.door_latch_latch_face_lh",
+              "position": [
+                -0.913450003,
+                0.459999993,
+                -1.441624999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.03,
+                0.035
+              ]
+            },
+            {
+              "id": "housing-lh",
+              "partId": "body.structure.door_latch_housing_lh",
+              "position": [
+                -0.913450003,
+                0.460000008,
+                -1.43791008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.09,
+                0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующие панели двери и средняя стойка левой двери",
+          "instances": [
+            {
+              "id": "existing-outer-lh",
+              "partId": "body.structure.front_door_outer_lh",
+              "position": [
+                -0.925361097,
+                0.405999988,
+                -0.960999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.19,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.front_door_inner_lh",
+              "position": [
+                -0.889761746,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-pillar-lh",
+              "partId": "body.structure.side_b_pillar_lh",
+              "position": [
+                -0.846050024,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.05,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "striker-shim-lh",
+        "striker-plate-lh",
+        "striker-bar-lh",
+        "striker-washer0-lh",
+        "striker-bolt0-lh",
+        "striker-washer1-lh",
+        "striker-bolt1-lh",
+        "edge-flange-lh",
+        "latch-washer0-lh",
+        "latch-bolt0-lh",
+        "latch-washer1-lh",
+        "latch-bolt1-lh",
+        "latch-washer2-lh",
+        "latch-bolt2-lh",
+        "case-gasket-lh",
+        "latch-face-lh",
+        "housing-lh"
+      ]
     }
   ]
 }
