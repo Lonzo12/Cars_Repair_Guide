@@ -3,7 +3,7 @@ import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
 const counts={a244l_drive_plate:16,a244l_torque_converter:119,a244l_front_oil_pump:25,a244l_converter_interface:160};
 for(const [id,n] of Object.entries(counts))assert.equal(validateAssembly(vid,getAssembly(vid,id)),n)
-assert.equal(filterParts(getVehicle(vid)).length,2387);
+assert.equal(filterParts(getVehicle(vid)).length,2405);
 const all=assemblyInstances(getAssembly(vid,'a244l_converter_interface'));
 assert.equal(new Set(all.map(x=>x.partId)).size,40);
 for(const [sub,prefix] of [['a244l_drive_plate','drive/'],['a244l_torque_converter','converter/'],['a244l_front_oil_pump','pump/']]){

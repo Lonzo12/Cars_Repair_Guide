@@ -170888,6 +170888,1689 @@
         "lower-guide-pin-lh",
         "lower-guide-support-lh"
       ]
+    },
+    {
+      "id": "body_slide_glazing",
+      "title": "Остекление задних сдвижных дверей Toyota Raum EXZ10",
+      "subtitle": "Подвижное и неподвижное стекло · уплотнители · поясные молдинги · башмаки",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция остекления сдвижных дверей EXZ10: подвижное основное и неподвижное узкое стекло отдельно, условная толщина 3,5 мм, форма, профиль, уплотнения, башмаки и размеры оценочные. Статическое визуальное размещение в реконструированной дверной рамке, не заводская CAD. Ход стеклоподъёмника, герметичность, прочность стекла и заводскую комплектность не подтверждали. Применимость уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-panel-glass-05-1997-9705",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html"
+      ],
+      "direction": [
+        1.5,
+        0.5,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "rh-glass",
+          "title": "Подвижное и неподвижное стекло правой двери",
+          "instances": [
+            {
+              "id": "moving-rh",
+              "partId": "body.structure.slide_glazing_moving_rh",
+              "position": [
+                0.651618093,
+                0.829549998,
+                -1.979933798
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.19,
+                0
+              ]
+            },
+            {
+              "id": "fixed-rh",
+              "partId": "body.structure.slide_glazing_fixed_rh",
+              "position": [
+                0.644237846,
+                0.864100009,
+                -2.404227376
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.18,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-runs",
+          "title": "Ворсовые и контурные уплотнители правой двери",
+          "instances": [
+            {
+              "id": "main-run-rh",
+              "partId": "body.structure.slide_glazing_main_run_rh",
+              "position": [
+                0.648582876,
+                0.850768507,
+                -1.975843608
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.12,
+                0.03
+              ]
+            },
+            {
+              "id": "division-run-rh",
+              "partId": "body.structure.slide_glazing_division_run_rh",
+              "position": [
+                0.645197153,
+                0.866203308,
+                -2.3189224
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.14,
+                -0.055
+              ]
+            },
+            {
+              "id": "fixed-gasket-rh",
+              "partId": "body.structure.slide_glazing_fixed_gasket_rh",
+              "position": [
+                0.643729538,
+                0.864541322,
+                -2.404942513
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.12,
+                -0.08
+              ]
+            },
+            {
+              "id": "door-seal-rh",
+              "partId": "body.structure.slide_glazing_door_seal_rh",
+              "position": [
+                0.642708629,
+                0.665760882,
+                -2.059780777
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                -0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-belt",
+          "title": "Поясные молдинги правой двери",
+          "instances": [
+            {
+              "id": "outer-belt-rh",
+              "partId": "body.structure.slide_glazing_outer_belt_rh",
+              "position": [
+                0.700165302,
+                0.65056023,
+                -1.956499934
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "inner-belt-rh",
+              "partId": "body.structure.slide_glazing_inner_belt_rh",
+              "position": [
+                0.691232145,
+                0.65056023,
+                -1.956499934
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-glass",
+          "title": "Подвижное и неподвижное стекло левой двери",
+          "instances": [
+            {
+              "id": "moving-lh",
+              "partId": "body.structure.slide_glazing_moving_lh",
+              "position": [
+                -0.858518094,
+                0.829549998,
+                -1.979933798
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.19,
+                0
+              ]
+            },
+            {
+              "id": "fixed-lh",
+              "partId": "body.structure.slide_glazing_fixed_lh",
+              "position": [
+                -0.851137847,
+                0.864100009,
+                -2.404227376
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.18,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-runs",
+          "title": "Ворсовые и контурные уплотнители левой двери",
+          "instances": [
+            {
+              "id": "main-run-lh",
+              "partId": "body.structure.slide_glazing_main_run_lh",
+              "position": [
+                -0.855482876,
+                0.850768507,
+                -1.975843608
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.12,
+                0.03
+              ]
+            },
+            {
+              "id": "division-run-lh",
+              "partId": "body.structure.slide_glazing_division_run_lh",
+              "position": [
+                -0.852097154,
+                0.866203308,
+                -2.3189224
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.14,
+                -0.055
+              ]
+            },
+            {
+              "id": "fixed-gasket-lh",
+              "partId": "body.structure.slide_glazing_fixed_gasket_lh",
+              "position": [
+                -0.850629538,
+                0.864541322,
+                -2.404942513
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.12,
+                -0.08
+              ]
+            },
+            {
+              "id": "door-seal-lh",
+              "partId": "body.structure.slide_glazing_door_seal_lh",
+              "position": [
+                -0.84960869,
+                0.665760882,
+                -2.059780777
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-belt",
+          "title": "Поясные молдинги левой двери",
+          "instances": [
+            {
+              "id": "outer-belt-lh",
+              "partId": "body.structure.slide_glazing_outer_belt_lh",
+              "position": [
+                -0.907065302,
+                0.65056023,
+                -1.956499934
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "inner-belt-lh",
+              "partId": "body.structure.slide_glazing_inner_belt_lh",
+              "position": [
+                -0.898132145,
+                0.65056023,
+                -1.956499934
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-shoes",
+          "title": "Башмаки и вкладыши стекла правой двери",
+          "instances": [
+            {
+              "id": "shoe-rh-1",
+              "partId": "body.structure.slide_glazing_shoe",
+              "position": [
+                0.7021277892455363,
+                0.5981562148103875,
+                -1.7877919907736317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "shoe-pad-rh-1",
+              "partId": "body.structure.slide_glazing_shoe_pad",
+              "position": [
+                0.7021277892455363,
+                0.5981562148103875,
+                -1.7877919907736317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.04,
+                0.025
+              ]
+            },
+            {
+              "id": "shoe-rh-2",
+              "partId": "body.structure.slide_glazing_shoe",
+              "position": [
+                0.6980132640408387,
+                0.607455744,
+                -1.9964171711085714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "shoe-pad-rh-2",
+              "partId": "body.structure.slide_glazing_shoe_pad",
+              "position": [
+                0.6980132640408387,
+                0.607455744,
+                -1.9964171711085714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.04,
+                0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-shoes",
+          "title": "Башмаки и вкладыши стекла левой двери",
+          "instances": [
+            {
+              "id": "shoe-lh-1",
+              "partId": "body.structure.slide_glazing_shoe",
+              "position": [
+                -0.9090277892455364,
+                0.5981562148103875,
+                -1.7877919907736317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "shoe-pad-lh-1",
+              "partId": "body.structure.slide_glazing_shoe_pad",
+              "position": [
+                -0.9090277892455364,
+                0.5981562148103875,
+                -1.7877919907736317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.04,
+                0.025
+              ]
+            },
+            {
+              "id": "shoe-lh-2",
+              "partId": "body.structure.slide_glazing_shoe",
+              "position": [
+                -0.9049132640408388,
+                0.607455744,
+                -1.9964171711085714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "shoe-pad-lh-2",
+              "partId": "body.structure.slide_glazing_shoe_pad",
+              "position": [
+                -0.9049132640408388,
+                0.607455744,
+                -1.9964171711085714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.04,
+                0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующие штамповки, рамка и направляющие правой двери",
+          "instances": [
+            {
+              "id": "existing-outer-rh",
+              "partId": "body.structure.rear_slide_door_outer_rh",
+              "position": [
+                0.715002865,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.rear_slide_door_inner_rh",
+              "position": [
+                0.674680203,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-window-frame-rh",
+              "partId": "body.structure.rear_slide_door_window_frame_rh",
+              "position": [
+                0.646763235,
+                0.846999973,
+                -2.062607169
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.18,
+                0
+              ]
+            },
+            {
+              "id": "existing-belt-reinf-rh",
+              "partId": "body.structure.rear_slide_door_belt_reinf_rh",
+              "position": [
+                0.703349978,
+                0.582000285,
+                -2.024027824
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.085,
+                0
+              ]
+            },
+            {
+              "id": "existing-division-rh",
+              "partId": "body.structure.rear_slide_door_division_rh",
+              "position": [
+                0.645143002,
+                0.86618793,
+                -2.319574952
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.12,
+                -0.08
+              ]
+            },
+            {
+              "id": "existing-front-guide-rh",
+              "partId": "body.structure.rear_slide_door_front_guide_rh",
+              "position": [
+                0.69184947,
+                0.4233841,
+                -1.639499247
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.05,
+                0.085
+              ]
+            },
+            {
+              "id": "existing-rear-guide-rh",
+              "partId": "body.structure.rear_slide_door_rear_guide_rh",
+              "position": [
+                0.691621393,
+                0.423229679,
+                -2.293504238
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.05,
+                -0.085
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующие штамповки, рамка и направляющие левой двери",
+          "instances": [
+            {
+              "id": "existing-outer-lh",
+              "partId": "body.structure.rear_slide_door_outer_lh",
+              "position": [
+                -0.922879726,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.rear_slide_door_inner_lh",
+              "position": [
+                -0.882022679,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-window-frame-lh",
+              "partId": "body.structure.rear_slide_door_window_frame_lh",
+              "position": [
+                -0.853663236,
+                0.846999973,
+                -2.062607169
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.18,
+                0
+              ]
+            },
+            {
+              "id": "existing-belt-reinf-lh",
+              "partId": "body.structure.rear_slide_door_belt_reinf_lh",
+              "position": [
+                -0.910883933,
+                0.582000285,
+                -2.024027824
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.085,
+                0
+              ]
+            },
+            {
+              "id": "existing-division-lh",
+              "partId": "body.structure.rear_slide_door_division_lh",
+              "position": [
+                -0.852043003,
+                0.86618793,
+                -2.319574952
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0.12,
+                -0.08
+              ]
+            },
+            {
+              "id": "existing-front-guide-lh",
+              "partId": "body.structure.rear_slide_door_front_guide_lh",
+              "position": [
+                -0.89874953,
+                0.4233841,
+                -1.639499247
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.05,
+                0.085
+              ]
+            },
+            {
+              "id": "existing-rear-guide-lh",
+              "partId": "body.structure.rear_slide_door_rear_guide_lh",
+              "position": [
+                -0.898521394,
+                0.423229679,
+                -2.293504238
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.05,
+                -0.085
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "moving-rh",
+        "fixed-rh",
+        "main-run-rh",
+        "division-run-rh",
+        "fixed-gasket-rh",
+        "door-seal-rh",
+        "outer-belt-rh",
+        "inner-belt-rh",
+        "moving-lh",
+        "fixed-lh",
+        "main-run-lh",
+        "division-run-lh",
+        "fixed-gasket-lh",
+        "door-seal-lh",
+        "outer-belt-lh",
+        "inner-belt-lh",
+        "shoe-rh-1",
+        "shoe-pad-rh-1",
+        "shoe-rh-2",
+        "shoe-pad-rh-2",
+        "shoe-lh-1",
+        "shoe-pad-lh-1",
+        "shoe-lh-2",
+        "shoe-pad-lh-2",
+        "existing-window-frame-rh",
+        "existing-division-rh",
+        "existing-window-frame-lh",
+        "existing-division-lh"
+      ]
+    },
+    {
+      "id": "body_slide_glazing_rh",
+      "title": "Остекление правой сдвижной двери Toyota Raum EXZ10",
+      "subtitle": "Подвижное и неподвижное стекло · уплотнители · поясные молдинги · башмаки",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция остекления сдвижных дверей EXZ10: подвижное основное и неподвижное узкое стекло отдельно, условная толщина 3,5 мм, форма, профиль, уплотнения, башмаки и размеры оценочные. Статическое визуальное размещение в реконструированной дверной рамке, не заводская CAD. Ход стеклоподъёмника, герметичность, прочность стекла и заводскую комплектность не подтверждали. Применимость уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-panel-glass-05-1997-9705",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html"
+      ],
+      "direction": [
+        1.5,
+        0.35,
+        0.55
+      ],
+      "groups": [
+        {
+          "id": "rh-glass",
+          "title": "Подвижное и неподвижное стекло правой двери",
+          "instances": [
+            {
+              "id": "moving-rh",
+              "partId": "body.structure.slide_glazing_moving_rh",
+              "position": [
+                0.651618093,
+                0.829549998,
+                -1.979933798
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.19,
+                0
+              ]
+            },
+            {
+              "id": "fixed-rh",
+              "partId": "body.structure.slide_glazing_fixed_rh",
+              "position": [
+                0.644237846,
+                0.864100009,
+                -2.404227376
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.18,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-runs",
+          "title": "Ворсовые и контурные уплотнители правой двери",
+          "instances": [
+            {
+              "id": "main-run-rh",
+              "partId": "body.structure.slide_glazing_main_run_rh",
+              "position": [
+                0.648582876,
+                0.850768507,
+                -1.975843608
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.12,
+                0.03
+              ]
+            },
+            {
+              "id": "division-run-rh",
+              "partId": "body.structure.slide_glazing_division_run_rh",
+              "position": [
+                0.645197153,
+                0.866203308,
+                -2.3189224
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.14,
+                -0.055
+              ]
+            },
+            {
+              "id": "fixed-gasket-rh",
+              "partId": "body.structure.slide_glazing_fixed_gasket_rh",
+              "position": [
+                0.643729538,
+                0.864541322,
+                -2.404942513
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.12,
+                -0.08
+              ]
+            },
+            {
+              "id": "door-seal-rh",
+              "partId": "body.structure.slide_glazing_door_seal_rh",
+              "position": [
+                0.642708629,
+                0.665760882,
+                -2.059780777
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                -0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-belt",
+          "title": "Поясные молдинги правой двери",
+          "instances": [
+            {
+              "id": "outer-belt-rh",
+              "partId": "body.structure.slide_glazing_outer_belt_rh",
+              "position": [
+                0.700165302,
+                0.65056023,
+                -1.956499934
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "inner-belt-rh",
+              "partId": "body.structure.slide_glazing_inner_belt_rh",
+              "position": [
+                0.691232145,
+                0.65056023,
+                -1.956499934
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-shoes",
+          "title": "Башмаки и вкладыши стекла правой двери",
+          "instances": [
+            {
+              "id": "shoe-rh-1",
+              "partId": "body.structure.slide_glazing_shoe",
+              "position": [
+                0.7021277892455363,
+                0.5981562148103875,
+                -1.7877919907736317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "shoe-pad-rh-1",
+              "partId": "body.structure.slide_glazing_shoe_pad",
+              "position": [
+                0.7021277892455363,
+                0.5981562148103875,
+                -1.7877919907736317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.04,
+                0.025
+              ]
+            },
+            {
+              "id": "shoe-rh-2",
+              "partId": "body.structure.slide_glazing_shoe",
+              "position": [
+                0.6980132640408387,
+                0.607455744,
+                -1.9964171711085714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "shoe-pad-rh-2",
+              "partId": "body.structure.slide_glazing_shoe_pad",
+              "position": [
+                0.6980132640408387,
+                0.607455744,
+                -1.9964171711085714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.04,
+                0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующие штамповки, рамка и направляющие правой двери",
+          "instances": [
+            {
+              "id": "existing-outer-rh",
+              "partId": "body.structure.rear_slide_door_outer_rh",
+              "position": [
+                0.715002865,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.rear_slide_door_inner_rh",
+              "position": [
+                0.674680203,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-window-frame-rh",
+              "partId": "body.structure.rear_slide_door_window_frame_rh",
+              "position": [
+                0.646763235,
+                0.846999973,
+                -2.062607169
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.18,
+                0
+              ]
+            },
+            {
+              "id": "existing-belt-reinf-rh",
+              "partId": "body.structure.rear_slide_door_belt_reinf_rh",
+              "position": [
+                0.703349978,
+                0.582000285,
+                -2.024027824
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.085,
+                0
+              ]
+            },
+            {
+              "id": "existing-division-rh",
+              "partId": "body.structure.rear_slide_door_division_rh",
+              "position": [
+                0.645143002,
+                0.86618793,
+                -2.319574952
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.12,
+                -0.08
+              ]
+            },
+            {
+              "id": "existing-front-guide-rh",
+              "partId": "body.structure.rear_slide_door_front_guide_rh",
+              "position": [
+                0.69184947,
+                0.4233841,
+                -1.639499247
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.05,
+                0.085
+              ]
+            },
+            {
+              "id": "existing-rear-guide-rh",
+              "partId": "body.structure.rear_slide_door_rear_guide_rh",
+              "position": [
+                0.691621393,
+                0.423229679,
+                -2.293504238
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.05,
+                -0.085
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "moving-rh",
+        "fixed-rh",
+        "main-run-rh",
+        "division-run-rh",
+        "fixed-gasket-rh",
+        "door-seal-rh",
+        "outer-belt-rh",
+        "inner-belt-rh",
+        "shoe-rh-1",
+        "shoe-pad-rh-1",
+        "shoe-rh-2",
+        "shoe-pad-rh-2",
+        "existing-window-frame-rh",
+        "existing-division-rh"
+      ]
+    },
+    {
+      "id": "body_slide_glazing_lh",
+      "title": "Остекление левой сдвижной двери Toyota Raum EXZ10",
+      "subtitle": "Подвижное и неподвижное стекло · уплотнители · поясные молдинги · башмаки",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция остекления сдвижных дверей EXZ10: подвижное основное и неподвижное узкое стекло отдельно, условная толщина 3,5 мм, форма, профиль, уплотнения, башмаки и размеры оценочные. Статическое визуальное размещение в реконструированной дверной рамке, не заводская CAD. Ход стеклоподъёмника, герметичность, прочность стекла и заводскую комплектность не подтверждали. Применимость уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-panel-glass-05-1997-9705",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html"
+      ],
+      "direction": [
+        -1.5,
+        0.35,
+        0.55
+      ],
+      "groups": [
+        {
+          "id": "lh-glass",
+          "title": "Подвижное и неподвижное стекло левой двери",
+          "instances": [
+            {
+              "id": "moving-lh",
+              "partId": "body.structure.slide_glazing_moving_lh",
+              "position": [
+                -0.858518094,
+                0.829549998,
+                -1.979933798
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.19,
+                0
+              ]
+            },
+            {
+              "id": "fixed-lh",
+              "partId": "body.structure.slide_glazing_fixed_lh",
+              "position": [
+                -0.851137847,
+                0.864100009,
+                -2.404227376
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.18,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-runs",
+          "title": "Ворсовые и контурные уплотнители левой двери",
+          "instances": [
+            {
+              "id": "main-run-lh",
+              "partId": "body.structure.slide_glazing_main_run_lh",
+              "position": [
+                -0.855482876,
+                0.850768507,
+                -1.975843608
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.12,
+                0.03
+              ]
+            },
+            {
+              "id": "division-run-lh",
+              "partId": "body.structure.slide_glazing_division_run_lh",
+              "position": [
+                -0.852097154,
+                0.866203308,
+                -2.3189224
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.14,
+                -0.055
+              ]
+            },
+            {
+              "id": "fixed-gasket-lh",
+              "partId": "body.structure.slide_glazing_fixed_gasket_lh",
+              "position": [
+                -0.850629538,
+                0.864541322,
+                -2.404942513
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.12,
+                -0.08
+              ]
+            },
+            {
+              "id": "door-seal-lh",
+              "partId": "body.structure.slide_glazing_door_seal_lh",
+              "position": [
+                -0.84960869,
+                0.665760882,
+                -2.059780777
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-belt",
+          "title": "Поясные молдинги левой двери",
+          "instances": [
+            {
+              "id": "outer-belt-lh",
+              "partId": "body.structure.slide_glazing_outer_belt_lh",
+              "position": [
+                -0.907065302,
+                0.65056023,
+                -1.956499934
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "inner-belt-lh",
+              "partId": "body.structure.slide_glazing_inner_belt_lh",
+              "position": [
+                -0.898132145,
+                0.65056023,
+                -1.956499934
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-shoes",
+          "title": "Башмаки и вкладыши стекла левой двери",
+          "instances": [
+            {
+              "id": "shoe-lh-1",
+              "partId": "body.structure.slide_glazing_shoe",
+              "position": [
+                -0.9090277892455364,
+                0.5981562148103875,
+                -1.7877919907736317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "shoe-pad-lh-1",
+              "partId": "body.structure.slide_glazing_shoe_pad",
+              "position": [
+                -0.9090277892455364,
+                0.5981562148103875,
+                -1.7877919907736317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.04,
+                0.025
+              ]
+            },
+            {
+              "id": "shoe-lh-2",
+              "partId": "body.structure.slide_glazing_shoe",
+              "position": [
+                -0.9049132640408388,
+                0.607455744,
+                -1.9964171711085714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "shoe-pad-lh-2",
+              "partId": "body.structure.slide_glazing_shoe_pad",
+              "position": [
+                -0.9049132640408388,
+                0.607455744,
+                -1.9964171711085714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.04,
+                0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующие штамповки, рамка и направляющие левой двери",
+          "instances": [
+            {
+              "id": "existing-outer-lh",
+              "partId": "body.structure.rear_slide_door_outer_lh",
+              "position": [
+                -0.922879726,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.rear_slide_door_inner_lh",
+              "position": [
+                -0.882022679,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-window-frame-lh",
+              "partId": "body.structure.rear_slide_door_window_frame_lh",
+              "position": [
+                -0.853663236,
+                0.846999973,
+                -2.062607169
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.18,
+                0
+              ]
+            },
+            {
+              "id": "existing-belt-reinf-lh",
+              "partId": "body.structure.rear_slide_door_belt_reinf_lh",
+              "position": [
+                -0.910883933,
+                0.582000285,
+                -2.024027824
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.085,
+                0
+              ]
+            },
+            {
+              "id": "existing-division-lh",
+              "partId": "body.structure.rear_slide_door_division_lh",
+              "position": [
+                -0.852043003,
+                0.86618793,
+                -2.319574952
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0.12,
+                -0.08
+              ]
+            },
+            {
+              "id": "existing-front-guide-lh",
+              "partId": "body.structure.rear_slide_door_front_guide_lh",
+              "position": [
+                -0.89874953,
+                0.4233841,
+                -1.639499247
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.05,
+                0.085
+              ]
+            },
+            {
+              "id": "existing-rear-guide-lh",
+              "partId": "body.structure.rear_slide_door_rear_guide_lh",
+              "position": [
+                -0.898521394,
+                0.423229679,
+                -2.293504238
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.05,
+                -0.085
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "moving-lh",
+        "fixed-lh",
+        "main-run-lh",
+        "division-run-lh",
+        "fixed-gasket-lh",
+        "door-seal-lh",
+        "outer-belt-lh",
+        "inner-belt-lh",
+        "shoe-lh-1",
+        "shoe-pad-lh-1",
+        "shoe-lh-2",
+        "shoe-pad-lh-2",
+        "existing-window-frame-lh",
+        "existing-division-lh"
+      ]
     }
   ]
 }
