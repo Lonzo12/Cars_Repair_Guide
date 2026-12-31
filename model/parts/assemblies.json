@@ -141328,6 +141328,2901 @@
         "pivot-washer1-lh",
         "pivot-spring-lh"
       ]
+    },
+    {
+      "id": "body_front_lock_actuators",
+      "title": "Электроприводы замков передних дверей Toyota Raum EXZ10",
+      "subtitle": "Внешний корпус · кронштейн · жгут · разъём",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция внешних электроприводов замков EXZ10 по каталогу и фотографии переднего правого узла. Форма, размеры, размещение, крепления и разъём оценочные, не заводская CAD. Корпус непрозрачный; не воспроизводятся внутреннее устройство замка, функциональная кинематика, электрическая распиновка и подключения. Форма левого корпуса условно зеркальная. Комплектацию проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-lock-handle-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://partsworld.co.nz/parts/toyota/raum/1745_exz10/21_rhf%20door%20%26%20components"
+      ],
+      "direction": [
+        1.5,
+        0.55,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "rh-mount",
+          "title": "Кронштейн и отдельный крепёж правой двери",
+          "instances": [
+            {
+              "id": "support-rh",
+              "partId": "body.structure.door_actuator_support_rh",
+              "position": [
+                0.679549992,
+                0.459500015,
+                -1.363600016
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.04,
+                0.02
+              ]
+            },
+            {
+              "id": "spacer0-rh",
+              "partId": "body.structure.door_actuator_spacer_short",
+              "position": [
+                0.681055,
+                0.49,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                -0.03,
+                0.025
+              ]
+            },
+            {
+              "id": "washer0-rh",
+              "partId": "body.structure.door_actuator_mount_washer",
+              "position": [
+                0.6779,
+                0.49,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "bolt0-rh",
+              "partId": "body.structure.door_actuator_mount_screw",
+              "position": [
+                0.6859,
+                0.49,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.07,
+                0.025
+              ]
+            },
+            {
+              "id": "nut0-rh",
+              "partId": "body.structure.door_actuator_captive_nut",
+              "position": [
+                0.68707,
+                0.49,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                -0.065,
+                0.04
+              ]
+            },
+            {
+              "id": "spacer1-rh",
+              "partId": "body.structure.door_actuator_spacer_medium",
+              "position": [
+                0.681905,
+                0.49,
+                -1.32
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                -0.03,
+                0.025
+              ]
+            },
+            {
+              "id": "washer1-rh",
+              "partId": "body.structure.door_actuator_mount_washer",
+              "position": [
+                0.6779,
+                0.49,
+                -1.32
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "bolt1-rh",
+              "partId": "body.structure.door_actuator_mount_screw",
+              "position": [
+                0.6859,
+                0.49,
+                -1.32
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.07,
+                0.025
+              ]
+            },
+            {
+              "id": "nut1-rh",
+              "partId": "body.structure.door_actuator_captive_nut",
+              "position": [
+                0.68902,
+                0.49,
+                -1.32
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                -0.065,
+                0.04
+              ]
+            },
+            {
+              "id": "spacer2-rh",
+              "partId": "body.structure.door_actuator_spacer_long",
+              "position": [
+                0.68358,
+                0.425,
+                -1.411
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                -0.03,
+                0.025
+              ]
+            },
+            {
+              "id": "washer2-rh",
+              "partId": "body.structure.door_actuator_mount_washer",
+              "position": [
+                0.6779,
+                0.425,
+                -1.411
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "bolt2-rh",
+              "partId": "body.structure.door_actuator_mount_screw",
+              "position": [
+                0.6859,
+                0.425,
+                -1.411
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.07,
+                0.025
+              ]
+            },
+            {
+              "id": "nut2-rh",
+              "partId": "body.structure.door_actuator_captive_nut",
+              "position": [
+                0.69172,
+                0.425,
+                -1.411
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                -0.065,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-case",
+          "title": "Наружный корпус, крышка и уплотнение правой двери",
+          "instances": [
+            {
+              "id": "housing-rh",
+              "partId": "body.structure.door_actuator_housing_rh",
+              "position": [
+                0.672049999,
+                0.455238,
+                -1.364573777
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.035,
+                0.035
+              ]
+            },
+            {
+              "id": "gasket-rh",
+              "partId": "body.structure.door_actuator_gasket_rh",
+              "position": [
+                0.665450007,
+                0.455229834,
+                -1.364477515
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "cover-rh",
+              "partId": "body.structure.door_actuator_cover_rh",
+              "position": [
+                0.662499994,
+                0.455233335,
+                -1.364499986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.07,
+                -0.035
+              ]
+            },
+            {
+              "id": "case-screw0-rh",
+              "partId": "body.structure.door_actuator_case_screw",
+              "position": [
+                0.66585,
+                0.449,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0.08,
+                -0.035
+              ]
+            },
+            {
+              "id": "case-screw1-rh",
+              "partId": "body.structure.door_actuator_case_screw",
+              "position": [
+                0.66585,
+                0.466,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0.08,
+                0.0
+              ]
+            },
+            {
+              "id": "case-screw2-rh",
+              "partId": "body.structure.door_actuator_case_screw",
+              "position": [
+                0.66585,
+                0.448,
+                -1.335
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0.08,
+                0.035
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-harness",
+          "title": "Жгут, гофра и фиксатор правой двери",
+          "instances": [
+            {
+              "id": "outlet-boot-rh",
+              "partId": "body.structure.door_actuator_outlet_boot",
+              "position": [
+                0.67055,
+                0.452,
+                -1.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.055,
+                0.025
+              ]
+            },
+            {
+              "id": "pigtail-rh",
+              "partId": "body.structure.door_actuator_pigtail_rh",
+              "position": [
+                0.667549998,
+                0.489500016,
+                -1.317742825
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.11,
+                0.02
+              ]
+            },
+            {
+              "id": "cable-clip-rh",
+              "partId": "body.structure.door_actuator_cable_clip",
+              "position": [
+                0.66555,
+                0.491,
+                -1.29
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0.1,
+                0.04
+              ]
+            },
+            {
+              "id": "wire0-rh",
+              "partId": "body.structure.door_actuator_wire0_rh",
+              "position": [
+                0.662659705,
+                0.519867778,
+                -1.350941122
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.09,
+                0.07
+              ]
+            },
+            {
+              "id": "wire1-rh",
+              "partId": "body.structure.door_actuator_wire1_rh",
+              "position": [
+                0.662651896,
+                0.524131894,
+                -1.350918651
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.102,
+                0.07
+              ]
+            },
+            {
+              "id": "wire2-rh",
+              "partId": "body.structure.door_actuator_wire2_rh",
+              "position": [
+                0.666440278,
+                0.519867778,
+                -1.350941122
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.11399999999999999,
+                0.07
+              ]
+            },
+            {
+              "id": "wire3-rh",
+              "partId": "body.structure.door_actuator_wire3_rh",
+              "position": [
+                0.666448087,
+                0.524131894,
+                -1.350918651
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.126,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-connector",
+          "title": "Разъём и условные контакты правой двери",
+          "instances": [
+            {
+              "id": "connector-shell-rh",
+              "partId": "body.structure.door_actuator_connector_shell_rh",
+              "position": [
+                0.664550006,
+                0.521825016,
+                -1.366000056
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.12,
+                -0.07
+              ]
+            },
+            {
+              "id": "connector-retainer-rh",
+              "partId": "body.structure.door_actuator_connector_retainer_rh",
+              "position": [
+                0.664550006,
+                0.521000028,
+                -1.354400039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.08,
+                0.07
+              ]
+            },
+            {
+              "id": "terminal0-rh",
+              "partId": "body.structure.door_actuator_connector_terminal",
+              "position": [
+                0.66195,
+                0.518,
+                -1.3658
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.07,
+                -0.14
+              ]
+            },
+            {
+              "id": "terminal1-rh",
+              "partId": "body.structure.door_actuator_connector_terminal",
+              "position": [
+                0.66195,
+                0.524,
+                -1.3658
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.07,
+                -0.15200000000000002
+              ]
+            },
+            {
+              "id": "terminal2-rh",
+              "partId": "body.structure.door_actuator_connector_terminal",
+              "position": [
+                0.66715,
+                0.518,
+                -1.3658
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.07,
+                -0.164
+              ]
+            },
+            {
+              "id": "terminal3-rh",
+              "partId": "body.structure.door_actuator_connector_terminal",
+              "position": [
+                0.66715,
+                0.524,
+                -1.3658
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.07,
+                -0.17600000000000002
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-mount",
+          "title": "Кронштейн и отдельный крепёж левой двери",
+          "instances": [
+            {
+              "id": "support-lh",
+              "partId": "body.structure.door_actuator_support_lh",
+              "position": [
+                -0.886449993,
+                0.459500015,
+                -1.363600016
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.04,
+                0.02
+              ]
+            },
+            {
+              "id": "spacer0-lh",
+              "partId": "body.structure.door_actuator_spacer_short",
+              "position": [
+                -0.887955,
+                0.49,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                -0.03,
+                0.025
+              ]
+            },
+            {
+              "id": "washer0-lh",
+              "partId": "body.structure.door_actuator_mount_washer",
+              "position": [
+                -0.8848,
+                0.49,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "bolt0-lh",
+              "partId": "body.structure.door_actuator_mount_screw",
+              "position": [
+                -0.8928,
+                0.49,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.07,
+                0.025
+              ]
+            },
+            {
+              "id": "nut0-lh",
+              "partId": "body.structure.door_actuator_captive_nut",
+              "position": [
+                -0.89397,
+                0.49,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.095,
+                -0.065,
+                0.04
+              ]
+            },
+            {
+              "id": "spacer1-lh",
+              "partId": "body.structure.door_actuator_spacer_medium",
+              "position": [
+                -0.888805,
+                0.49,
+                -1.32
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                -0.03,
+                0.025
+              ]
+            },
+            {
+              "id": "washer1-lh",
+              "partId": "body.structure.door_actuator_mount_washer",
+              "position": [
+                -0.8848,
+                0.49,
+                -1.32
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "bolt1-lh",
+              "partId": "body.structure.door_actuator_mount_screw",
+              "position": [
+                -0.8928,
+                0.49,
+                -1.32
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.07,
+                0.025
+              ]
+            },
+            {
+              "id": "nut1-lh",
+              "partId": "body.structure.door_actuator_captive_nut",
+              "position": [
+                -0.89592,
+                0.49,
+                -1.32
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.095,
+                -0.065,
+                0.04
+              ]
+            },
+            {
+              "id": "spacer2-lh",
+              "partId": "body.structure.door_actuator_spacer_long",
+              "position": [
+                -0.89048,
+                0.425,
+                -1.411
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                -0.03,
+                0.025
+              ]
+            },
+            {
+              "id": "washer2-lh",
+              "partId": "body.structure.door_actuator_mount_washer",
+              "position": [
+                -0.8848,
+                0.425,
+                -1.411
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "bolt2-lh",
+              "partId": "body.structure.door_actuator_mount_screw",
+              "position": [
+                -0.8928,
+                0.425,
+                -1.411
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.07,
+                0.025
+              ]
+            },
+            {
+              "id": "nut2-lh",
+              "partId": "body.structure.door_actuator_captive_nut",
+              "position": [
+                -0.89862,
+                0.425,
+                -1.411
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.095,
+                -0.065,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-case",
+          "title": "Наружный корпус, крышка и уплотнение левой двери",
+          "instances": [
+            {
+              "id": "housing-lh",
+              "partId": "body.structure.door_actuator_housing_lh",
+              "position": [
+                -0.87895,
+                0.455238,
+                -1.364573777
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.035,
+                0.035
+              ]
+            },
+            {
+              "id": "gasket-lh",
+              "partId": "body.structure.door_actuator_gasket_lh",
+              "position": [
+                -0.872350007,
+                0.455229834,
+                -1.364477515
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "cover-lh",
+              "partId": "body.structure.door_actuator_cover_lh",
+              "position": [
+                -0.869399995,
+                0.455233335,
+                -1.364499986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.07,
+                -0.035
+              ]
+            },
+            {
+              "id": "case-screw0-lh",
+              "partId": "body.structure.door_actuator_case_screw",
+              "position": [
+                -0.87275,
+                0.449,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.17,
+                0.08,
+                -0.035
+              ]
+            },
+            {
+              "id": "case-screw1-lh",
+              "partId": "body.structure.door_actuator_case_screw",
+              "position": [
+                -0.87275,
+                0.466,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.17,
+                0.08,
+                0.0
+              ]
+            },
+            {
+              "id": "case-screw2-lh",
+              "partId": "body.structure.door_actuator_case_screw",
+              "position": [
+                -0.87275,
+                0.448,
+                -1.335
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.17,
+                0.08,
+                0.035
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-harness",
+          "title": "Жгут, гофра и фиксатор левой двери",
+          "instances": [
+            {
+              "id": "outlet-boot-lh",
+              "partId": "body.structure.door_actuator_outlet_boot",
+              "position": [
+                -0.87745,
+                0.452,
+                -1.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                -0.055,
+                0.025
+              ]
+            },
+            {
+              "id": "pigtail-lh",
+              "partId": "body.structure.door_actuator_pigtail_lh",
+              "position": [
+                -0.874449998,
+                0.489500016,
+                -1.317742825
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.11,
+                0.02
+              ]
+            },
+            {
+              "id": "cable-clip-lh",
+              "partId": "body.structure.door_actuator_cable_clip",
+              "position": [
+                -0.87245,
+                0.491,
+                -1.29
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                0.1,
+                0.04
+              ]
+            },
+            {
+              "id": "wire0-lh",
+              "partId": "body.structure.door_actuator_wire0_lh",
+              "position": [
+                -0.869559735,
+                0.519867778,
+                -1.350941122
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.09,
+                0.07
+              ]
+            },
+            {
+              "id": "wire1-lh",
+              "partId": "body.structure.door_actuator_wire1_lh",
+              "position": [
+                -0.869551927,
+                0.524131894,
+                -1.350918651
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.102,
+                0.07
+              ]
+            },
+            {
+              "id": "wire2-lh",
+              "partId": "body.structure.door_actuator_wire2_lh",
+              "position": [
+                -0.873340249,
+                0.519867778,
+                -1.350941122
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.11399999999999999,
+                0.07
+              ]
+            },
+            {
+              "id": "wire3-lh",
+              "partId": "body.structure.door_actuator_wire3_lh",
+              "position": [
+                -0.873348087,
+                0.524131894,
+                -1.350918651
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.126,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-connector",
+          "title": "Разъём и условные контакты левой двери",
+          "instances": [
+            {
+              "id": "connector-shell-lh",
+              "partId": "body.structure.door_actuator_connector_shell_lh",
+              "position": [
+                -0.871450007,
+                0.521825016,
+                -1.366000056
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.12,
+                -0.07
+              ]
+            },
+            {
+              "id": "connector-retainer-lh",
+              "partId": "body.structure.door_actuator_connector_retainer_lh",
+              "position": [
+                -0.871450007,
+                0.521000028,
+                -1.354400039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0.08,
+                0.07
+              ]
+            },
+            {
+              "id": "terminal0-lh",
+              "partId": "body.structure.door_actuator_connector_terminal",
+              "position": [
+                -0.86885,
+                0.518,
+                -1.3658
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.07,
+                -0.14
+              ]
+            },
+            {
+              "id": "terminal1-lh",
+              "partId": "body.structure.door_actuator_connector_terminal",
+              "position": [
+                -0.86885,
+                0.524,
+                -1.3658
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.07,
+                -0.15200000000000002
+              ]
+            },
+            {
+              "id": "terminal2-lh",
+              "partId": "body.structure.door_actuator_connector_terminal",
+              "position": [
+                -0.87405,
+                0.518,
+                -1.3658
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.07,
+                -0.164
+              ]
+            },
+            {
+              "id": "terminal3-lh",
+              "partId": "body.structure.door_actuator_connector_terminal",
+              "position": [
+                -0.87405,
+                0.524,
+                -1.3658
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.07,
+                -0.17600000000000002
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующая внутренняя панель и защёлка правой двери",
+          "instances": [
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.front_door_inner_rh",
+              "position": [
+                0.682861775,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-latch-rh",
+              "partId": "body.structure.door_latch_housing_rh",
+              "position": [
+                0.706550002,
+                0.460000008,
+                -1.43791008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.09,
+                0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующая внутренняя панель и защёлка левой двери",
+          "instances": [
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.front_door_inner_lh",
+              "position": [
+                -0.889761746,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-latch-lh",
+              "partId": "body.structure.door_latch_housing_lh",
+              "position": [
+                -0.913450003,
+                0.460000008,
+                -1.43791008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.09,
+                0.08
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "support-rh",
+        "spacer0-rh",
+        "washer0-rh",
+        "bolt0-rh",
+        "nut0-rh",
+        "spacer1-rh",
+        "washer1-rh",
+        "bolt1-rh",
+        "nut1-rh",
+        "spacer2-rh",
+        "washer2-rh",
+        "bolt2-rh",
+        "nut2-rh",
+        "housing-rh",
+        "gasket-rh",
+        "cover-rh",
+        "case-screw0-rh",
+        "case-screw1-rh",
+        "case-screw2-rh",
+        "outlet-boot-rh",
+        "pigtail-rh",
+        "cable-clip-rh",
+        "wire0-rh",
+        "wire1-rh",
+        "wire2-rh",
+        "wire3-rh",
+        "connector-shell-rh",
+        "connector-retainer-rh",
+        "terminal0-rh",
+        "terminal1-rh",
+        "terminal2-rh",
+        "terminal3-rh",
+        "support-lh",
+        "spacer0-lh",
+        "washer0-lh",
+        "bolt0-lh",
+        "nut0-lh",
+        "spacer1-lh",
+        "washer1-lh",
+        "bolt1-lh",
+        "nut1-lh",
+        "spacer2-lh",
+        "washer2-lh",
+        "bolt2-lh",
+        "nut2-lh",
+        "housing-lh",
+        "gasket-lh",
+        "cover-lh",
+        "case-screw0-lh",
+        "case-screw1-lh",
+        "case-screw2-lh",
+        "outlet-boot-lh",
+        "pigtail-lh",
+        "cable-clip-lh",
+        "wire0-lh",
+        "wire1-lh",
+        "wire2-lh",
+        "wire3-lh",
+        "connector-shell-lh",
+        "connector-retainer-lh",
+        "terminal0-lh",
+        "terminal1-lh",
+        "terminal2-lh",
+        "terminal3-lh"
+      ]
+    },
+    {
+      "id": "body_front_lock_actuator_rh",
+      "title": "Электропривод правой передней двери",
+      "subtitle": "Внешний корпус · кронштейн · жгут · разъём",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция внешних электроприводов замков EXZ10 по каталогу и фотографии переднего правого узла. Форма, размеры, размещение, крепления и разъём оценочные, не заводская CAD. Корпус непрозрачный; не воспроизводятся внутреннее устройство замка, функциональная кинематика, электрическая распиновка и подключения. Форма левого корпуса условно зеркальная. Комплектацию проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-lock-handle-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://partsworld.co.nz/parts/toyota/raum/1745_exz10/21_rhf%20door%20%26%20components"
+      ],
+      "direction": [
+        -2,
+        0.32,
+        0.6
+      ],
+      "groups": [
+        {
+          "id": "rh-mount",
+          "title": "Кронштейн и отдельный крепёж правой двери",
+          "instances": [
+            {
+              "id": "support-rh",
+              "partId": "body.structure.door_actuator_support_rh",
+              "position": [
+                0.679549992,
+                0.459500015,
+                -1.363600016
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.04,
+                0.02
+              ]
+            },
+            {
+              "id": "spacer0-rh",
+              "partId": "body.structure.door_actuator_spacer_short",
+              "position": [
+                0.681055,
+                0.49,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                -0.03,
+                0.025
+              ]
+            },
+            {
+              "id": "washer0-rh",
+              "partId": "body.structure.door_actuator_mount_washer",
+              "position": [
+                0.6779,
+                0.49,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "bolt0-rh",
+              "partId": "body.structure.door_actuator_mount_screw",
+              "position": [
+                0.6859,
+                0.49,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.07,
+                0.025
+              ]
+            },
+            {
+              "id": "nut0-rh",
+              "partId": "body.structure.door_actuator_captive_nut",
+              "position": [
+                0.68707,
+                0.49,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                -0.065,
+                0.04
+              ]
+            },
+            {
+              "id": "spacer1-rh",
+              "partId": "body.structure.door_actuator_spacer_medium",
+              "position": [
+                0.681905,
+                0.49,
+                -1.32
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                -0.03,
+                0.025
+              ]
+            },
+            {
+              "id": "washer1-rh",
+              "partId": "body.structure.door_actuator_mount_washer",
+              "position": [
+                0.6779,
+                0.49,
+                -1.32
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "bolt1-rh",
+              "partId": "body.structure.door_actuator_mount_screw",
+              "position": [
+                0.6859,
+                0.49,
+                -1.32
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.07,
+                0.025
+              ]
+            },
+            {
+              "id": "nut1-rh",
+              "partId": "body.structure.door_actuator_captive_nut",
+              "position": [
+                0.68902,
+                0.49,
+                -1.32
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                -0.065,
+                0.04
+              ]
+            },
+            {
+              "id": "spacer2-rh",
+              "partId": "body.structure.door_actuator_spacer_long",
+              "position": [
+                0.68358,
+                0.425,
+                -1.411
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                -0.03,
+                0.025
+              ]
+            },
+            {
+              "id": "washer2-rh",
+              "partId": "body.structure.door_actuator_mount_washer",
+              "position": [
+                0.6779,
+                0.425,
+                -1.411
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "bolt2-rh",
+              "partId": "body.structure.door_actuator_mount_screw",
+              "position": [
+                0.6859,
+                0.425,
+                -1.411
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.07,
+                0.025
+              ]
+            },
+            {
+              "id": "nut2-rh",
+              "partId": "body.structure.door_actuator_captive_nut",
+              "position": [
+                0.69172,
+                0.425,
+                -1.411
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                -0.065,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-case",
+          "title": "Наружный корпус, крышка и уплотнение правой двери",
+          "instances": [
+            {
+              "id": "housing-rh",
+              "partId": "body.structure.door_actuator_housing_rh",
+              "position": [
+                0.672049999,
+                0.455238,
+                -1.364573777
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.035,
+                0.035
+              ]
+            },
+            {
+              "id": "gasket-rh",
+              "partId": "body.structure.door_actuator_gasket_rh",
+              "position": [
+                0.665450007,
+                0.455229834,
+                -1.364477515
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "cover-rh",
+              "partId": "body.structure.door_actuator_cover_rh",
+              "position": [
+                0.662499994,
+                0.455233335,
+                -1.364499986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.07,
+                -0.035
+              ]
+            },
+            {
+              "id": "case-screw0-rh",
+              "partId": "body.structure.door_actuator_case_screw",
+              "position": [
+                0.66585,
+                0.449,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0.08,
+                -0.035
+              ]
+            },
+            {
+              "id": "case-screw1-rh",
+              "partId": "body.structure.door_actuator_case_screw",
+              "position": [
+                0.66585,
+                0.466,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0.08,
+                0.0
+              ]
+            },
+            {
+              "id": "case-screw2-rh",
+              "partId": "body.structure.door_actuator_case_screw",
+              "position": [
+                0.66585,
+                0.448,
+                -1.335
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0.08,
+                0.035
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-harness",
+          "title": "Жгут, гофра и фиксатор правой двери",
+          "instances": [
+            {
+              "id": "outlet-boot-rh",
+              "partId": "body.structure.door_actuator_outlet_boot",
+              "position": [
+                0.67055,
+                0.452,
+                -1.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.055,
+                0.025
+              ]
+            },
+            {
+              "id": "pigtail-rh",
+              "partId": "body.structure.door_actuator_pigtail_rh",
+              "position": [
+                0.667549998,
+                0.489500016,
+                -1.317742825
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.11,
+                0.02
+              ]
+            },
+            {
+              "id": "cable-clip-rh",
+              "partId": "body.structure.door_actuator_cable_clip",
+              "position": [
+                0.66555,
+                0.491,
+                -1.29
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0.1,
+                0.04
+              ]
+            },
+            {
+              "id": "wire0-rh",
+              "partId": "body.structure.door_actuator_wire0_rh",
+              "position": [
+                0.662659705,
+                0.519867778,
+                -1.350941122
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.09,
+                0.07
+              ]
+            },
+            {
+              "id": "wire1-rh",
+              "partId": "body.structure.door_actuator_wire1_rh",
+              "position": [
+                0.662651896,
+                0.524131894,
+                -1.350918651
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.102,
+                0.07
+              ]
+            },
+            {
+              "id": "wire2-rh",
+              "partId": "body.structure.door_actuator_wire2_rh",
+              "position": [
+                0.666440278,
+                0.519867778,
+                -1.350941122
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.11399999999999999,
+                0.07
+              ]
+            },
+            {
+              "id": "wire3-rh",
+              "partId": "body.structure.door_actuator_wire3_rh",
+              "position": [
+                0.666448087,
+                0.524131894,
+                -1.350918651
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.126,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-connector",
+          "title": "Разъём и условные контакты правой двери",
+          "instances": [
+            {
+              "id": "connector-shell-rh",
+              "partId": "body.structure.door_actuator_connector_shell_rh",
+              "position": [
+                0.664550006,
+                0.521825016,
+                -1.366000056
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0.12,
+                -0.07
+              ]
+            },
+            {
+              "id": "connector-retainer-rh",
+              "partId": "body.structure.door_actuator_connector_retainer_rh",
+              "position": [
+                0.664550006,
+                0.521000028,
+                -1.354400039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.08,
+                0.07
+              ]
+            },
+            {
+              "id": "terminal0-rh",
+              "partId": "body.structure.door_actuator_connector_terminal",
+              "position": [
+                0.66195,
+                0.518,
+                -1.3658
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.07,
+                -0.14
+              ]
+            },
+            {
+              "id": "terminal1-rh",
+              "partId": "body.structure.door_actuator_connector_terminal",
+              "position": [
+                0.66195,
+                0.524,
+                -1.3658
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.07,
+                -0.15200000000000002
+              ]
+            },
+            {
+              "id": "terminal2-rh",
+              "partId": "body.structure.door_actuator_connector_terminal",
+              "position": [
+                0.66715,
+                0.518,
+                -1.3658
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.07,
+                -0.164
+              ]
+            },
+            {
+              "id": "terminal3-rh",
+              "partId": "body.structure.door_actuator_connector_terminal",
+              "position": [
+                0.66715,
+                0.524,
+                -1.3658
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.07,
+                -0.17600000000000002
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующая внутренняя панель и защёлка правой двери",
+          "instances": [
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.front_door_inner_rh",
+              "position": [
+                0.682861775,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-latch-rh",
+              "partId": "body.structure.door_latch_housing_rh",
+              "position": [
+                0.706550002,
+                0.460000008,
+                -1.43791008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.09,
+                0.08
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "support-rh",
+        "spacer0-rh",
+        "washer0-rh",
+        "bolt0-rh",
+        "nut0-rh",
+        "spacer1-rh",
+        "washer1-rh",
+        "bolt1-rh",
+        "nut1-rh",
+        "spacer2-rh",
+        "washer2-rh",
+        "bolt2-rh",
+        "nut2-rh",
+        "housing-rh",
+        "gasket-rh",
+        "cover-rh",
+        "case-screw0-rh",
+        "case-screw1-rh",
+        "case-screw2-rh",
+        "outlet-boot-rh",
+        "pigtail-rh",
+        "cable-clip-rh",
+        "wire0-rh",
+        "wire1-rh",
+        "wire2-rh",
+        "wire3-rh",
+        "connector-shell-rh",
+        "connector-retainer-rh",
+        "terminal0-rh",
+        "terminal1-rh",
+        "terminal2-rh",
+        "terminal3-rh"
+      ]
+    },
+    {
+      "id": "body_front_lock_actuator_lh",
+      "title": "Электропривод левой передней двери",
+      "subtitle": "Внешний корпус · кронштейн · жгут · разъём",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция внешних электроприводов замков EXZ10 по каталогу и фотографии переднего правого узла. Форма, размеры, размещение, крепления и разъём оценочные, не заводская CAD. Корпус непрозрачный; не воспроизводятся внутреннее устройство замка, функциональная кинематика, электрическая распиновка и подключения. Форма левого корпуса условно зеркальная. Комплектацию проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-lock-handle-05-1997-9705",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
+        "https://partsworld.co.nz/parts/toyota/raum/1745_exz10/21_rhf%20door%20%26%20components"
+      ],
+      "direction": [
+        2,
+        0.32,
+        0.6
+      ],
+      "groups": [
+        {
+          "id": "lh-mount",
+          "title": "Кронштейн и отдельный крепёж левой двери",
+          "instances": [
+            {
+              "id": "support-lh",
+              "partId": "body.structure.door_actuator_support_lh",
+              "position": [
+                -0.886449993,
+                0.459500015,
+                -1.363600016
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.04,
+                0.02
+              ]
+            },
+            {
+              "id": "spacer0-lh",
+              "partId": "body.structure.door_actuator_spacer_short",
+              "position": [
+                -0.887955,
+                0.49,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                -0.03,
+                0.025
+              ]
+            },
+            {
+              "id": "washer0-lh",
+              "partId": "body.structure.door_actuator_mount_washer",
+              "position": [
+                -0.8848,
+                0.49,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "bolt0-lh",
+              "partId": "body.structure.door_actuator_mount_screw",
+              "position": [
+                -0.8928,
+                0.49,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.07,
+                0.025
+              ]
+            },
+            {
+              "id": "nut0-lh",
+              "partId": "body.structure.door_actuator_captive_nut",
+              "position": [
+                -0.89397,
+                0.49,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.095,
+                -0.065,
+                0.04
+              ]
+            },
+            {
+              "id": "spacer1-lh",
+              "partId": "body.structure.door_actuator_spacer_medium",
+              "position": [
+                -0.888805,
+                0.49,
+                -1.32
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                -0.03,
+                0.025
+              ]
+            },
+            {
+              "id": "washer1-lh",
+              "partId": "body.structure.door_actuator_mount_washer",
+              "position": [
+                -0.8848,
+                0.49,
+                -1.32
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "bolt1-lh",
+              "partId": "body.structure.door_actuator_mount_screw",
+              "position": [
+                -0.8928,
+                0.49,
+                -1.32
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.07,
+                0.025
+              ]
+            },
+            {
+              "id": "nut1-lh",
+              "partId": "body.structure.door_actuator_captive_nut",
+              "position": [
+                -0.89592,
+                0.49,
+                -1.32
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.095,
+                -0.065,
+                0.04
+              ]
+            },
+            {
+              "id": "spacer2-lh",
+              "partId": "body.structure.door_actuator_spacer_long",
+              "position": [
+                -0.89048,
+                0.425,
+                -1.411
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                -0.03,
+                0.025
+              ]
+            },
+            {
+              "id": "washer2-lh",
+              "partId": "body.structure.door_actuator_mount_washer",
+              "position": [
+                -0.8848,
+                0.425,
+                -1.411
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "bolt2-lh",
+              "partId": "body.structure.door_actuator_mount_screw",
+              "position": [
+                -0.8928,
+                0.425,
+                -1.411
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.07,
+                0.025
+              ]
+            },
+            {
+              "id": "nut2-lh",
+              "partId": "body.structure.door_actuator_captive_nut",
+              "position": [
+                -0.89862,
+                0.425,
+                -1.411
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.095,
+                -0.065,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-case",
+          "title": "Наружный корпус, крышка и уплотнение левой двери",
+          "instances": [
+            {
+              "id": "housing-lh",
+              "partId": "body.structure.door_actuator_housing_lh",
+              "position": [
+                -0.87895,
+                0.455238,
+                -1.364573777
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.035,
+                0.035
+              ]
+            },
+            {
+              "id": "gasket-lh",
+              "partId": "body.structure.door_actuator_gasket_lh",
+              "position": [
+                -0.872350007,
+                0.455229834,
+                -1.364477515
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.035,
+                0
+              ]
+            },
+            {
+              "id": "cover-lh",
+              "partId": "body.structure.door_actuator_cover_lh",
+              "position": [
+                -0.869399995,
+                0.455233335,
+                -1.364499986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.07,
+                -0.035
+              ]
+            },
+            {
+              "id": "case-screw0-lh",
+              "partId": "body.structure.door_actuator_case_screw",
+              "position": [
+                -0.87275,
+                0.449,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.17,
+                0.08,
+                -0.035
+              ]
+            },
+            {
+              "id": "case-screw1-lh",
+              "partId": "body.structure.door_actuator_case_screw",
+              "position": [
+                -0.87275,
+                0.466,
+                -1.375
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.17,
+                0.08,
+                0.0
+              ]
+            },
+            {
+              "id": "case-screw2-lh",
+              "partId": "body.structure.door_actuator_case_screw",
+              "position": [
+                -0.87275,
+                0.448,
+                -1.335
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.17,
+                0.08,
+                0.035
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-harness",
+          "title": "Жгут, гофра и фиксатор левой двери",
+          "instances": [
+            {
+              "id": "outlet-boot-lh",
+              "partId": "body.structure.door_actuator_outlet_boot",
+              "position": [
+                -0.87745,
+                0.452,
+                -1.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                -0.055,
+                0.025
+              ]
+            },
+            {
+              "id": "pigtail-lh",
+              "partId": "body.structure.door_actuator_pigtail_lh",
+              "position": [
+                -0.874449998,
+                0.489500016,
+                -1.317742825
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.11,
+                0.02
+              ]
+            },
+            {
+              "id": "cable-clip-lh",
+              "partId": "body.structure.door_actuator_cable_clip",
+              "position": [
+                -0.87245,
+                0.491,
+                -1.29
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                0.1,
+                0.04
+              ]
+            },
+            {
+              "id": "wire0-lh",
+              "partId": "body.structure.door_actuator_wire0_lh",
+              "position": [
+                -0.869559735,
+                0.519867778,
+                -1.350941122
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.09,
+                0.07
+              ]
+            },
+            {
+              "id": "wire1-lh",
+              "partId": "body.structure.door_actuator_wire1_lh",
+              "position": [
+                -0.869551927,
+                0.524131894,
+                -1.350918651
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.102,
+                0.07
+              ]
+            },
+            {
+              "id": "wire2-lh",
+              "partId": "body.structure.door_actuator_wire2_lh",
+              "position": [
+                -0.873340249,
+                0.519867778,
+                -1.350941122
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.11399999999999999,
+                0.07
+              ]
+            },
+            {
+              "id": "wire3-lh",
+              "partId": "body.structure.door_actuator_wire3_lh",
+              "position": [
+                -0.873348087,
+                0.524131894,
+                -1.350918651
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.126,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-connector",
+          "title": "Разъём и условные контакты левой двери",
+          "instances": [
+            {
+              "id": "connector-shell-lh",
+              "partId": "body.structure.door_actuator_connector_shell_lh",
+              "position": [
+                -0.871450007,
+                0.521825016,
+                -1.366000056
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.12,
+                -0.07
+              ]
+            },
+            {
+              "id": "connector-retainer-lh",
+              "partId": "body.structure.door_actuator_connector_retainer_lh",
+              "position": [
+                -0.871450007,
+                0.521000028,
+                -1.354400039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0.08,
+                0.07
+              ]
+            },
+            {
+              "id": "terminal0-lh",
+              "partId": "body.structure.door_actuator_connector_terminal",
+              "position": [
+                -0.86885,
+                0.518,
+                -1.3658
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.07,
+                -0.14
+              ]
+            },
+            {
+              "id": "terminal1-lh",
+              "partId": "body.structure.door_actuator_connector_terminal",
+              "position": [
+                -0.86885,
+                0.524,
+                -1.3658
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.07,
+                -0.15200000000000002
+              ]
+            },
+            {
+              "id": "terminal2-lh",
+              "partId": "body.structure.door_actuator_connector_terminal",
+              "position": [
+                -0.87405,
+                0.518,
+                -1.3658
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.07,
+                -0.164
+              ]
+            },
+            {
+              "id": "terminal3-lh",
+              "partId": "body.structure.door_actuator_connector_terminal",
+              "position": [
+                -0.87405,
+                0.524,
+                -1.3658
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.07,
+                -0.17600000000000002
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующая внутренняя панель и защёлка левой двери",
+          "instances": [
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.front_door_inner_lh",
+              "position": [
+                -0.889761746,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-latch-lh",
+              "partId": "body.structure.door_latch_housing_lh",
+              "position": [
+                -0.913450003,
+                0.460000008,
+                -1.43791008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.09,
+                0.08
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "support-lh",
+        "spacer0-lh",
+        "washer0-lh",
+        "bolt0-lh",
+        "nut0-lh",
+        "spacer1-lh",
+        "washer1-lh",
+        "bolt1-lh",
+        "nut1-lh",
+        "spacer2-lh",
+        "washer2-lh",
+        "bolt2-lh",
+        "nut2-lh",
+        "housing-lh",
+        "gasket-lh",
+        "cover-lh",
+        "case-screw0-lh",
+        "case-screw1-lh",
+        "case-screw2-lh",
+        "outlet-boot-lh",
+        "pigtail-lh",
+        "cable-clip-lh",
+        "wire0-lh",
+        "wire1-lh",
+        "wire2-lh",
+        "wire3-lh",
+        "connector-shell-lh",
+        "connector-retainer-lh",
+        "terminal0-lh",
+        "terminal1-lh",
+        "terminal2-lh",
+        "terminal3-lh"
+      ]
     }
   ]
 }

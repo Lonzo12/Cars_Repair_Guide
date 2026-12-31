@@ -61,6 +61,8 @@ for side,s in [('rh',1),('lh',-1)]:
  for y,z in [(308,-738),(332,-726),(418,-683),(442,-671),(362,-713),(388,-700)]:round_cut_x(q,s,y,z,4.5)
  # Dedicated interior handle mounting holes in the pressed inner panel.
  for y,z in [(524,-910),(520,-849)]:round_cut_x(q,s,y,z,3.8)
+ # Separate actuator mounting bracket on the reconstructed inner stamp.
+ for y,z in [(490,-1395),(490,-1320),(425,-1411)]:round_cut_x(q,s,y,z,3.9)
  door_save('inner-'+side,[q])
  # Belt reinforcement, real open hat section, separate from thin skins.
  st=[(pt(s,561,z,-6),22,4) for z in (-602,-660,-850,-1050,-1250,-1425)]
