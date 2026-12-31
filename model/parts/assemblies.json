@@ -121717,6 +121717,725 @@
         "existing-body-front-front-cross-reinf-lh",
         "existing-body-front-front-cross-reinf-rh"
       ]
+    },
+    {
+      "id": "body_front_doors",
+      "title": "Передние двери Toyota Raum EXZ10",
+      "subtitle": "Наружные панели · внутренние штамповки · оконные рамки · усилители",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция передней двери EXZ10. Форма, размеры и расположение технологических отверстий оценочные; не заводская CAD, не расчёт бокового удара и не инструкция ремонта. Внутренние детали сварной сборки показаны раздельно в учебных целях; номера и комплектность проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "direction": [
+        1.65,
+        0.52,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "rh-shell",
+          "title": "Наружная и внутренняя штамповки правой двери",
+          "instances": [
+            {
+              "id": "outer-rh",
+              "partId": "body.structure.front_door_outer_rh",
+              "position": [
+                0.718461096,
+                0.405999988,
+                -0.960999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.19,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "inner-rh",
+              "partId": "body.structure.front_door_inner_rh",
+              "position": [
+                0.682861775,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-reinforcement",
+          "title": "Боковой и подоконный усилители правой двери",
+          "instances": [
+            {
+              "id": "belt-reinf-rh",
+              "partId": "body.structure.front_door_belt_reinf_rh",
+              "position": [
+                0.70656088,
+                0.56099999,
+                -1.013499975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.08,
+                0
+              ]
+            },
+            {
+              "id": "intrusion-beam-rh",
+              "partId": "body.structure.front_door_intrusion_beam_rh",
+              "position": [
+                0.716607332,
+                0.374529213,
+                -1.04727754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-frame",
+          "title": "Рамка оконного проёма правой двери",
+          "instances": [
+            {
+              "id": "window-frame-rh",
+              "partId": "body.structure.front_door_window_frame_rh",
+              "position": [
+                0.647760153,
+                0.846000016,
+                -0.986501351
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guides",
+          "title": "Нижние направляющие стекла правой двери",
+          "instances": [
+            {
+              "id": "front-guide-rh",
+              "partId": "body.structure.front_door_front_guide_rh",
+              "position": [
+                0.694114506,
+                0.395922296,
+                -0.725316674
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.03,
+                0.09
+              ]
+            },
+            {
+              "id": "rear-guide-rh",
+              "partId": "body.structure.front_door_rear_guide_rh",
+              "position": [
+                0.693757474,
+                0.399097957,
+                -1.392715514
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.03,
+                -0.09
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-shell",
+          "title": "Наружная и внутренняя штамповки левой двери",
+          "instances": [
+            {
+              "id": "outer-lh",
+              "partId": "body.structure.front_door_outer_lh",
+              "position": [
+                -0.925361097,
+                0.405999988,
+                -0.960999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.19,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "inner-lh",
+              "partId": "body.structure.front_door_inner_lh",
+              "position": [
+                -0.889761746,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-reinforcement",
+          "title": "Боковой и подоконный усилители левой двери",
+          "instances": [
+            {
+              "id": "belt-reinf-lh",
+              "partId": "body.structure.front_door_belt_reinf_lh",
+              "position": [
+                -0.91346091,
+                0.56099999,
+                -1.013499975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.08,
+                0
+              ]
+            },
+            {
+              "id": "intrusion-beam-lh",
+              "partId": "body.structure.front_door_intrusion_beam_lh",
+              "position": [
+                -0.923507333,
+                0.374529213,
+                -1.04727754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-frame",
+          "title": "Рамка оконного проёма левой двери",
+          "instances": [
+            {
+              "id": "window-frame-lh",
+              "partId": "body.structure.front_door_window_frame_lh",
+              "position": [
+                -0.854660153,
+                0.846000016,
+                -0.986501351
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guides",
+          "title": "Нижние направляющие стекла левой двери",
+          "instances": [
+            {
+              "id": "front-guide-lh",
+              "partId": "body.structure.front_door_front_guide_lh",
+              "position": [
+                -0.901014507,
+                0.395922296,
+                -0.725316674
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.03,
+                0.09
+              ]
+            },
+            {
+              "id": "rear-guide-lh",
+              "partId": "body.structure.front_door_rear_guide_lh",
+              "position": [
+                -0.900657445,
+                0.399097957,
+                -1.392715514
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.03,
+                -0.09
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "outer-rh",
+        "inner-rh",
+        "belt-reinf-rh",
+        "intrusion-beam-rh",
+        "window-frame-rh",
+        "front-guide-rh",
+        "rear-guide-rh",
+        "outer-lh",
+        "inner-lh",
+        "belt-reinf-lh",
+        "intrusion-beam-lh",
+        "window-frame-lh",
+        "front-guide-lh",
+        "rear-guide-lh"
+      ]
+    },
+    {
+      "id": "body_front_door_rh",
+      "title": "Правая передняя дверь Toyota Raum EXZ10",
+      "subtitle": "Наружные панели · внутренние штамповки · оконные рамки · усилители",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция передней двери EXZ10. Форма, размеры и расположение технологических отверстий оценочные; не заводская CAD, не расчёт бокового удара и не инструкция ремонта. Внутренние детали сварной сборки показаны раздельно в учебных целях; номера и комплектность проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "direction": [
+        1.65,
+        0.28,
+        0.5
+      ],
+      "groups": [
+        {
+          "id": "rh-shell",
+          "title": "Наружная и внутренняя штамповки правой двери",
+          "instances": [
+            {
+              "id": "outer-rh",
+              "partId": "body.structure.front_door_outer_rh",
+              "position": [
+                0.718461096,
+                0.405999988,
+                -0.960999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.19,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "inner-rh",
+              "partId": "body.structure.front_door_inner_rh",
+              "position": [
+                0.682861775,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-reinforcement",
+          "title": "Боковой и подоконный усилители правой двери",
+          "instances": [
+            {
+              "id": "belt-reinf-rh",
+              "partId": "body.structure.front_door_belt_reinf_rh",
+              "position": [
+                0.70656088,
+                0.56099999,
+                -1.013499975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.08,
+                0
+              ]
+            },
+            {
+              "id": "intrusion-beam-rh",
+              "partId": "body.structure.front_door_intrusion_beam_rh",
+              "position": [
+                0.716607332,
+                0.374529213,
+                -1.04727754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-frame",
+          "title": "Рамка оконного проёма правой двери",
+          "instances": [
+            {
+              "id": "window-frame-rh",
+              "partId": "body.structure.front_door_window_frame_rh",
+              "position": [
+                0.647760153,
+                0.846000016,
+                -0.986501351
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guides",
+          "title": "Нижние направляющие стекла правой двери",
+          "instances": [
+            {
+              "id": "front-guide-rh",
+              "partId": "body.structure.front_door_front_guide_rh",
+              "position": [
+                0.694114506,
+                0.395922296,
+                -0.725316674
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.03,
+                0.09
+              ]
+            },
+            {
+              "id": "rear-guide-rh",
+              "partId": "body.structure.front_door_rear_guide_rh",
+              "position": [
+                0.693757474,
+                0.399097957,
+                -1.392715514
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.03,
+                -0.09
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "outer-rh",
+        "inner-rh",
+        "belt-reinf-rh",
+        "intrusion-beam-rh",
+        "window-frame-rh",
+        "front-guide-rh",
+        "rear-guide-rh"
+      ]
+    },
+    {
+      "id": "body_front_door_lh",
+      "title": "Левая передняя дверь Toyota Raum EXZ10",
+      "subtitle": "Наружные панели · внутренние штамповки · оконные рамки · усилители",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция передней двери EXZ10. Форма, размеры и расположение технологических отверстий оценочные; не заводская CAD, не расчёт бокового удара и не инструкция ремонта. Внутренние детали сварной сборки показаны раздельно в учебных целях; номера и комплектность проверять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-door-panel-glass-05-1997-9705",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "direction": [
+        -1.65,
+        0.28,
+        0.5
+      ],
+      "groups": [
+        {
+          "id": "lh-shell",
+          "title": "Наружная и внутренняя штамповки левой двери",
+          "instances": [
+            {
+              "id": "outer-lh",
+              "partId": "body.structure.front_door_outer_lh",
+              "position": [
+                -0.925361097,
+                0.405999988,
+                -0.960999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.19,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "inner-lh",
+              "partId": "body.structure.front_door_inner_lh",
+              "position": [
+                -0.889761746,
+                0.406000003,
+                -0.968800008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-reinforcement",
+          "title": "Боковой и подоконный усилители левой двери",
+          "instances": [
+            {
+              "id": "belt-reinf-lh",
+              "partId": "body.structure.front_door_belt_reinf_lh",
+              "position": [
+                -0.91346091,
+                0.56099999,
+                -1.013499975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.08,
+                0
+              ]
+            },
+            {
+              "id": "intrusion-beam-lh",
+              "partId": "body.structure.front_door_intrusion_beam_lh",
+              "position": [
+                -0.923507333,
+                0.374529213,
+                -1.04727754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-frame",
+          "title": "Рамка оконного проёма левой двери",
+          "instances": [
+            {
+              "id": "window-frame-lh",
+              "partId": "body.structure.front_door_window_frame_lh",
+              "position": [
+                -0.854660153,
+                0.846000016,
+                -0.986501351
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guides",
+          "title": "Нижние направляющие стекла левой двери",
+          "instances": [
+            {
+              "id": "front-guide-lh",
+              "partId": "body.structure.front_door_front_guide_lh",
+              "position": [
+                -0.901014507,
+                0.395922296,
+                -0.725316674
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.03,
+                0.09
+              ]
+            },
+            {
+              "id": "rear-guide-lh",
+              "partId": "body.structure.front_door_rear_guide_lh",
+              "position": [
+                -0.900657445,
+                0.399097957,
+                -1.392715514
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.03,
+                -0.09
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "outer-lh",
+        "inner-lh",
+        "belt-reinf-lh",
+        "intrusion-beam-lh",
+        "window-frame-lh",
+        "front-guide-lh",
+        "rear-guide-lh"
+      ]
     }
   ]
 }
