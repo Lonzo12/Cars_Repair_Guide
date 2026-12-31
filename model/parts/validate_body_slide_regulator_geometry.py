@@ -65,7 +65,11 @@ for side,sg in [('rh',1),('lh',-1)]:
  assert hits(q,pt(d,sg*20,8,0),(-sg,0,0),.03),('bearing material absent',side)
  q=load('motor-case-'+side)
  assert not hits(q,pt(d,sg*15),(-sg,0,0),.012),('case recess absent',side)
- assert hits(q,pt(d,sg*15),(-sg,0,0),.030),('case cavity has no base',side)
+ assert not hits(q,pt(d,sg*15),(-sg,0,0),.030),('output through hole obstructed',side)
+ assert not hits(q,pt(d,sg*15,8,0),(-sg,0,0),.006),('counterbore absent',side)
+ assert hits(q,pt(d,sg*15,8,0),(-sg,0,0),.014),('counterbore floor absent',side)
+ assert not hits(q,pt(d,-sg*15,8,0),(sg,0,0),.015),('gear cavity closed',side)
+ assert hits(q,pt(d,-sg*15,8,0),(sg,0,0),.030),('gear cavity outer wall absent',side)
  # Photo-backed new details: verify real sheave bore, groove vs flange
  # radius, independent drum cavity and both cable exit openings.
  for key,d in zip(('upper','lower'),D['pulleys']):
@@ -99,6 +103,40 @@ for side,sg in [('rh',1),('lh',-1)]:
  assert not hits(q,d+a*.018,-a,.025),('motor can cavity blocked',side)
  assert hits(q,d+a*.018,-a,.04),('motor can bottom missing',side)
  assert hits(q,d,(sg,0,0),.018),('motor can side wall missing',side)
+ # Verify separately rendered motor interior, using the actual tilted
+ # axis rather than a world-axis approximation. The 8/32 teeth and coil
+ # counts are modeled estimates, not manufacturer measurements.
+ frame=Matrix.Rotation(ang,3,'X')
+ def mp(t,x=0,z=0):return d+frame@Vector((x*.001,t*.001,z*.001))
+ q=load('armature-core-'+side);center=mp(-2);axis=frame@Vector((0,1,0))
+ assert not hits(q,center+axis*.010,-axis,.020),('armature bore absent',side)
+ for k in range(8):
+  for offset,lo,hi in [(0,.0025,.0031),(.5,.00095,.00145)]:
+   theta=2*math.pi*(k+offset)/8;v=frame@Vector((math.cos(theta),0,math.sin(theta)));p=center+v*.0085
+   g=hits(q,p,-v,.0045)
+   assert g and lo<(g[0][1]-C@p).length<hi,('armature slot or tooth missing',side,k,offset,g)
+ for j,sign in [(1,1),(2,-1)]:
+  q=load('stator-magnet-'+side+'-'+str(j));p=mp(-2.1);v=Vector((sign,0,0));g=hits(q,p,v,.012)
+  assert g and .0083<(g[0][1]-C@p).length<.0089,('stator arc material absent',side,j)
+ for j,sign in [(1,-1),(2,1)]:
+  q=load('brush-guide-'+side+'-'+str(j));p=Vector(inst['brush-guide-'+side+'-'+str(j)]['position'])
+  assert not hits(q,p+Vector((.004,0,0)),(-1,0,0),.008),('brush guide channel obstructed',side,j)
+ q=load('worm-'+side);center=mp(45.2)
+ assert not hits(q,center+axis*.015,-axis,.030),('worm bore blocked',side)
+ # More than one radial phase of true helical ridge protrudes beyond root.
+ distances=[]
+ for j in range(48):
+  t=45.2;theta=2*math.pi*j/48;v=frame@Vector((math.cos(theta),0,math.sin(theta)));p=mp(t)+v*.0045
+  g=hits(q,p,-v,.0031)
+  if g:distances.append(min((hit[1]-C@p).length for hit in g))
+ assert distances and min(distances)<.0022,('worm ridge absent',side,distances)
+ q=load('reduction-wheel-'+side);center=Vector(D['gearCenter'])*.001
+ assert not hits(q,center+Vector((.012,0,0)),(-1,0,0),.024),('wheel bore blocked',side)
+ for k in range(32):
+  for offset,lo,hi in [(0,.00245,.0031),(.5,.00110,.00165)]:
+   theta=2*math.pi*(k+offset)/32;v=Vector((0,math.cos(theta),math.sin(theta)));p=center+v*.012
+   g=hits(q,p,-v,.004)
+   assert g and lo<(g[0][1]-C@p).length<hi,('reduction tooth or valley absent',side,k,offset,g)
 for name in inst:
  q=load(name);assert all(len(o.data.polygons)>0 and all(math.isfinite(k) for v in o.data.vertices for k in v.co) for o,M in q),name
-print('BODY_SLIDE_REGULATOR_GEOMETRY_PASS: actual C-guide opening, roller and carrier bores, existing panel holes, motor bearing and case cavity, both sides; pulley bores and groove flanges, drum grooves and exit slots, jacket lumen and motor can cavity')
+print('BODY_SLIDE_REGULATOR_GEOMETRY_PASS: actual C-guide opening, roller and carrier bores, existing panel holes, motor bearing and case cavity, both sides; pulley bores and groove flanges, drum grooves and exit slots, jacket lumen and motor can cavity; actual armature slots, magnet arcs, brush guides, helical worm, 32 wheel teeth and output bore')

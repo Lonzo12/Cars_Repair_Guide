@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),both=getAssembly(vid,'body_front_doors'),rh=getAssembly(vid,'body_front_door_rh'),lh=getAssembly(vid,'body_front_door_lh');
-for(const [a,n,v,u] of [[both,14,14,14],[rh,7,7,7],[lh,7,7,7],[car,5479,2837,2360]]){
+for(const [a,n,v,u] of [[both,14,14,14],[rh,7,7,7],[lh,7,7,7],[car,5567,2837,2382]]){
  assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u);assert(assemblyPresentation(a).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2472);
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2494);
 const np=parts.filter(p=>p.id.startsWith('body.structure.front_door_'));assert.equal(np.length,14);
 for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car);

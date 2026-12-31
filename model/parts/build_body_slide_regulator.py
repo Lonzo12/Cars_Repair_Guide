@@ -9,6 +9,11 @@ cast=material('Cast motor reduction housing',(.40,.44,.49,1),.62,.45)
 black=material('Moulded black carriage polymer',(.085,.093,.105,1),.06,.6)
 mtr=material('Pressed dark gray motor shell',(.19,.22,.24,1),.62,.42)
 seal=material('Elastomer end seal',(.035,.039,.044,1),.01,.85)
+copper=material('Enamelled copper armature winding',(.69,.28,.09,1),.79,.35)
+commat=material('Commutator copper contacts',(.76,.39,.14,1),.76,.29)
+ferrite=material('Dark ferrite stator magnet',(.12,.13,.15,1),.10,.73)
+carbon=material('Graphite brush',(.105,.11,.115,1),.12,.69)
+lam=material('Laminated electrical steel armature',(.36,.40,.44,1),.75,.40)
 cream=material('Ivory glass carriage polymer',(.78,.73,.52,1),.01,.60)
 yellow=material('Yellow nylon cable end ferrules',(.72,.59,.19,1),.02,.58)
 cablemat=material('Bright steel flexible cable',(.60,.63,.66,1),.77,.36)
@@ -77,6 +82,92 @@ def rotbox(n,s,w,y,z,d,mat,b,ang):
 q=turned('regulator.cable_guide.grooved_sheave',[(-2.7,3.2),(-2.7,10.5),(-1.5,10.5),(-1.25,8.25),(1.25,8.25),(1.5,10.5),(2.7,10.5),(2.7,3.2)],(0,0,0),cream);save_r('cable-pulley',[q],(0,0,0))
 q=rod('regulator.cable_pulley.axle',2.95,11,(0,0,0));save_r('cable-pulley-pin',[q],(0,0,0))
 q=ring('regulator.cable_pulley.thrust_washer',4.9,3.15,1,(0,0,0),zinc);save_r('cable-pulley-washer',[q],(0,0,0))
+# Shared generic internals. The photos establish the exterior only;
+# contemporary ASMO patent describes this architecture, not these sizes.
+def ringy(n,ro,ri,h,mat,p=(0,0,0)):
+ q=cyl(n,ro,h,p,mat,N=64);cut(q,cyl('_through_bore',ri,h+6,p,mat,N=64));return q
+def poly_y(n,poly,lo,hi,mat):
+ N=len(poly);v=[(x,t,z) for t in (lo,hi) for x,z in poly]
+ f=[tuple(reversed(range(N))),tuple(range(N,2*N))]+[(k,(k+1)%N,N+(k+1)%N,N+k) for k in range(N)]
+ return mesh(n,v,f,mat)
+def poly_x(n,poly,lo,hi,mat):
+ N=len(poly);v=[(t,y,z) for t in (lo,hi) for y,z in poly]
+ f=[tuple(reversed(range(N))),tuple(range(N,2*N))]+[(k,(k+1)%N,N+(k+1)%N,N+k) for k in range(N)]
+ return mesh(n,v,f,mat)
+def polar(n,ri,ro,a0,a1,h,mat,N=36):
+ pp=[(ro*cos(a0+(a1-a0)*i/N),ro*sin(a0+(a1-a0)*i/N)) for i in range(N+1)]+[(ri*cos(a1-(a1-a0)*i/N),ri*sin(a1-(a1-a0)*i/N)) for i in range(N+1)]
+ return poly_y(n,pp,-h/2,h/2,mat)
+def toothpoly(N,rr,rt):
+ return [(r*cos(2*pi*(k+u)/N),r*sin(2*pi*(k+u)/N)) for k in range(N) for u,r in [(0,rr),(.20,rr),(.32,rt),(.68,rt),(.80,rr)]]
+def local(n,os):save_r(n,os,(0,0,0))
+q=ringy('motor.armature.rear_brass_bush',4.3,1.98,2.6,zinc);local('rear-bearing',[q])
+q=ringy('motor.armature.front_brass_bush',4.25,1.98,2.4,zinc);local('front-bearing',[q])
+q=ringy('motor.armature.thrust_washer',3.6,1.98,.65,steel);local('armature-washer',[q])
+q=cyl('motor.armature.separate_steel_shaft',1.80,32.4,(0,0,0),steel,N=48);local('armature-axis',[q])
+q=poly_y('motor.armature.eight_slotted_laminations',toothpoly(8,5.65,7.35),-6.5,6.5,lam);cut(q,cyl('_armature_shaft_bore',1.93,18,(0,0,0),zinc));local('armature-core',[q])
+# Three distinct closed enamelled turns around each actual tooth; adjacent
+# slot sides use opposite angular offsets, and end turns clear the iron.
+obs=[];pitch=2*pi/8
+for j,r in enumerate((6.30,6.88,7.46)):
+ a=.080;b=pitch-.080;T=7.75+.51*j
+ pts=[(r*cos(a),-T,r*sin(a)),(r*cos(a),T,r*sin(a))]
+ for k in range(1,10):
+  t=a+(b-a)*k/9;pts.append((r*cos(t),T,r*sin(t)))
+ pts.append((r*cos(b),-T,r*sin(b)))
+ for k in range(1,9):
+  t=b-(b-a)*k/9;pts.append((r*cos(t),-T,r*sin(t)))
+ obs.append(tube('motor.armature.copper_turn_'+str(j+1),pts,.205,copper,True,12))
+local('armature-winding',obs)
+q=polar('motor.stator.curved_ferrite_arc',8.55,10.65,-pi*.42,pi*.42,16.5,ferrite,48);local('stator-magnet',[q])
+q=ringy('motor.commutator.insulating_hub',2.80,1.95,3.9,black);local('commutator-hub',[q])
+q=polar('motor.commutator.copper_segment',2.86,3.78,-pi/8+.035,pi/8-.035,3.75,commat,20);local('commutator-segment',[q])
+q=box('motor.carbon_brush',(0,0,0),(2.65,2.45,3.1),carbon,.2);local('carbon-brush',[q])
+q=box('motor.brush.hollow_rectangular_guide',(0,0,0),(4.0,3.75,4.5),black,.35);cut(q,box('_brush_channel',(0,0,0),(6.5,2.8,3.5),black,.12));local('brush-guide',[q])
+pts=[(2.35*(j/120-.5),.96*cos(2*pi*5*j/120),.96*sin(2*pi*5*j/120)) for j in range(121)]
+local('brush-spring',[tube('motor.brush.actual_helical_spring',pts,.15,steel,N=10)])
+q=ringy('motor.brush.insulating_holder_plate',9.6,4.55,1.1,black);local('brush-plate',[q])
+q=ringy('motor.front.mounting_flange',9.9,4.5,1.9,cast);local('motor-front-flange',[q])
+q=ringy('motor.armature.shaft_coupler',3.25,1.98,3.0,steel);local('shaft-coupler',[q])
+q=cyl('motor.reducer.separate_worm_axis',1.80,39,(0,0,0),steel,N=48);local('worm-axis',[q])
+q=ringy('motor.reducer.worm_base',2.1,1.95,22.5,steel);v=[];f=[];N=8*48
+for j in range(N+1):
+ a=2*pi*j/48;t=-10.5+21*j/N
+ for r,dt in ((2.08,-.82),(2.82,-.34),(2.82,.34),(2.08,.82)):v.append((r*cos(a),t+dt,r*sin(a)))
+for j in range(N):
+ for k in range(4):l=(k+1)%4;f.append((4*j+k,4*j+l,4*(j+1)+l,4*(j+1)+k))
+f.extend([(3,2,1,0),tuple(range(4*N,4*N+4))]);local('worm',[q,mesh('motor.reducer.real_helical_ridge',v,f,steel,True)])
+q=poly_x('motor.reducer.32_tooth_illustrative_wheel',toothpoly(32,9.3,10.65),-2.85,2.85,cream);cut(q,cyl_x('_wheel_output_bore',5.35,16,(0,0,0)));local('reduction-wheel',[q])
+q=ring('motor.reducer.output_thrust_ring',7.4,5.35,.8,(0,0,0),steel);local('output-thrust-ring',[q])
+q=ringy('motor.reducer.worm_end_bushing',3.7,1.98,2.0,zinc);local('worm-bushing',[q])
+q=box('motor.connector.brass_terminal',(0,0,0),(4.2,1.45,1.3),commat,.12);local('motor-terminal',[q])
+q=rod('motor.cover.screw_shank',1.54,5.8,(0,0,0));b=rod('motor.cover.low_head',2.6,1.6,(-3.85,0,0));cut(b,box('_slotted_screw_drive',(-4.5,0,0),(1.2,.65,4.7),zinc));local('motor-cover-screw',[q,b])
+def motor_ex(n,j,s):
+ # Motor internals are millimetre-scale, not door-scale. Keep separate
+ # exploded vectors to distinguish windings, brush parts and shaft stack.
+ if n in ('armature-winding','commutator-segment'):
+  a=2*pi*(int(j)-1)/8;r=.020 if n=='armature-winding' else .014
+  return [s*r*cos(a),-.012 if n=='armature-winding' else .018,r*sin(a)]
+ if n=='stator-magnet':return [s*(.034 if int(j)==1 else -.034),-.010,.006]
+ if n in ('carbon-brush','brush-guide','brush-spring'):
+  f={'carbon-brush':.016,'brush-guide':.026,'brush-spring':.037}[n]
+  return [s*f*(1 if int(j)==2 else -1),.008,.010]
+ if n=='armature-washer':return [s*.009,-.035 if j=='rear' else .023,-.012]
+ if n=='output-thrust-ring':return [s*(.009 if j=='rear' else .039),.006,-.008]
+ if n=='motor-terminal':return [s*-.028,.012,(int(j)-1.5)*.022]
+ if n=='motor-cover-screw':return [s*-.021,.012 if int(j)>0 else -.012,-.013]
+ return [s*{
+  'armature-axis':.010,'rear-bearing':.012,'front-bearing':.010,'armature-core':0.,
+  'commutator-hub':0.,'brush-plate':0.,'motor-front-flange':.002,'shaft-coupler':.012,
+  'worm-axis':-.018,'worm':.019,'worm-bushing':.012,'reduction-wheel':.028
+ }.get(n,.018),{
+  'armature-axis':-.043,'rear-bearing':-.040,'front-bearing':.011,'armature-core':-.018,
+  'commutator-hub':.016,'brush-plate':.024,'motor-front-flange':.031,'shaft-coupler':.037,
+  'worm-axis':.010,'worm':.008,'worm-bushing':.023,'reduction-wheel':.004
+ }.get(n,.015),{
+  'armature-axis':-.007,'rear-bearing':-.013,'front-bearing':-.017,'armature-core':0.,
+  'commutator-hub':.009,'brush-plate':.019,'motor-front-flange':-.010,'shaft-coupler':.005,
+  'worm-axis':-.005,'worm':0.,'worm-bushing':-.008,'reduction-wheel':.007
+ }.get(n,.008)]
 datum={};shared=[];gg=json.loads((P/'body_slide_glazing_positions.json').read_text())
 for side,s in [('rh',1),('lh',-1)]:
  def save_side(n,obs):save_r(n+'-'+side,obs)
@@ -121,22 +212,59 @@ for side,s in [('rh',1),('lh',-1)]:
  # Separate motor shell and reduction cover at the lower guide.
  # Motor is on cabin-facing side rather than occupying door glass path.
  mw=inner_w(s,339,-2052);W=727;my=339;mz=-2060
+ ang=.30;mc_y=my-43.5;mc_z=mz-28.0
+ def motor_point(t,x=0,b=0):return (W+x,mc_y+t*cos(ang)-b*sin(ang),mc_z+t*sin(ang)+b*cos(ang))
+ def M(n,t,x=0,b=0,theta=0,j='',ex=None):
+  # Local Y-axis parts are shared by both handed motors.
+  w,y,z=motor_point(t,x,b)
+  shared.append(dict(name=n,id=n+'-'+side+('-'+str(j) if j else ''),side=side,p=[a*.001 for a in xy(s,w,y,z)],rot=[ang,-theta if s>0 else theta,0],g='internals',ex=motor_ex(n,j,s)))
+ def X(n,w,y,z,j='',rev=False):
+  shared.append(dict(name=n,id=n+'-'+side+('-'+str(j) if j else ''),side=side,p=[a*.001 for a in xy(s,w,y,z)],rot=[0,pi if ((s<0)^rev) else 0,0],g='internals',ex=motor_ex(n,j,s)))
  q=box('regulator.motor.cast_reduction_case',xy(s,W,my,mz),(18,51,52),cast,8)
- cut(q,cyl_x('_motor_output_cavity',12,10,xy(s,W+7,my,mz)))
+ cut(q,box('_actual_open_reducer_wheel_compartment',xy(s,W-7,my,mz),(23,43,43),cast,6.8))
+ cut(q,cyl_x('_motor_output_counterbore',12,4.2,xy(s,W+8.5,my,mz)))
+ cut(q,cyl_x('_coaxial_output_shaft_passthrough',5.65,30,xy(s,W,my,mz)))
+ tw,ty,tz=motor_point(26)
+ bore=cyl('_worm_motor_neck_tunnel',4.55,28,xy(s,tw,ty,tz),cast,N=64);bore.rotation_euler.x=ang;cut(q,bore)
+ for dy,dz in [(-20,-20),(20,20)]:cut(q,cyl_x('_cover_screw_pilot',1.85,9,xy(s,W-7.0,my+dy,mz+dz)))
  save_side('motor-case',[q])
  q=ring('regulator.motor.output_bearing',11.1,5.5,5,xy(s,W+10.7,my,mz),cast);save_side('motor-output-bearing',[q])
- q=rod('regulator.motor.output_stub',5.1,11,xy(s,W+11,my,mz));save_side('motor-output-stub',[q])
+ q=rod('regulator.motor.output_stub',5.1,24,xy(s,W+9,my,mz));save_side('motor-output-stub',[q])
  q=box('regulator.motor.separate_reducer_cover',xy(s,W-10.4,my,mz),(2.4,49,50),mtr,7)
- for dy,dz in [(-17,-17),(17,17)]:cut(q,cyl_x('_cover_fastener_bore',2.1,12,xy(s,W-10.4,my+dy,mz+dz)))
+ for dy,dz in [(-20,-20),(20,20)]:
+  cut(q,cyl_x('_cover_fastener_bore',2.1,12,xy(s,W-10.4,my+dy,mz+dz)))
+  X('motor-cover-screw',W-9.0,my+dy,mz+dz,str(dy))
  save_side('motor-cover',[q])
- ang=.30
- q=rotbox('regulator.motor.rounded_rectangular_steel_can',s,W,my-43.5,mz-9,(26,30,27),motorsteel,5,ang)
- cut(q,rotbox('_open_can_inner_cavity',s,W,my-42.3,mz-8.6,(22.8,30,23.8),motorsteel,4,ang))
+ q=rotbox('regulator.motor.rounded_rectangular_steel_can',s,W,mc_y,mc_z,(26,30,27),motorsteel,5,ang)
+ cut(q,rotbox('_open_can_inner_cavity',s,W,mc_y+1.2,mc_z+.4,(22.8,30,23.8),motorsteel,4,ang))
  save_side('motor-can',[q])
- q=rotbox('regulator.motor.separate_rounded_endcap',s,W,my-59.4,mz-14.0,(25.2,2.6,26.3),black,.9,ang);save_side('motor-endcap',[q])
- q=box('regulator.motor.two_position_connector_shell',xy(s,W-20,my-46,mz-9),(12,13,14),black,2)
- cut(q,box('_actual_two_position_socket_cavity',xy(s,W-25,my-46,mz-9),(8,9,10),black,.8));save_side('motor-connector',[q])
- q=tube('regulator.motor.short_pigtail',[xy(s,W-26,my-46,mz-9),xy(s,W-31,my-49,mz+1),xy(s,W-32,my-55,mz+15),xy(s,W-32,my-58,mz+28)],2.2,wire,N=14);save_side('motor-lead',[q])
+ ew,ey,ez=motor_point(-16.65)
+ q=rotbox('regulator.motor.separate_rounded_endcap',s,ew,ey,ez,(25.2,2.6,26.3),black,.9,ang);save_side('motor-endcap',[q])
+ q=box('regulator.motor.two_position_connector_shell',xy(s,W-20,my-46,mc_z),(12,13,14),black,2)
+ cut(q,box('_actual_two_position_socket_cavity',xy(s,W-25,my-46,mc_z),(8,9,10),black,.8));save_side('motor-connector',[q])
+ q=tube('regulator.motor.short_pigtail',[xy(s,W-28,my-46,mc_z),xy(s,W-31,my-49,mc_z+10),xy(s,W-32,my-55,mc_z+24),xy(s,W-32,my-58,mc_z+37)],2.2,wire,N=14);save_side('motor-lead',[q])
+ # Stationary magnets and rotor. The rotor shaft stops short of the
+ # closed back wall and couples coaxially to the separate worm shaft.
+ M('armature-axis',2.7);M('rear-bearing',-12.25);M('front-bearing',15.8)
+ M('armature-washer',-9.9,j='rear');M('armature-washer',13.2,j='front')
+ M('armature-core',-2.0)
+ for j in range(8):M('armature-winding',-2.0,theta=2*pi*j/8,j=j+1,ex=[s*.09,.025+.008*j,.045])
+ for j in range(2):M('stator-magnet',-2.1,theta=j*pi,j=j+1,ex=[s*(.10 if j==0 else -.10),-.04,.02])
+ M('commutator-hub',10.0)
+ for j in range(8):M('commutator-segment',10.0,theta=2*pi*j/8,j=j+1,ex=[s*.11,.045+.005*j,-.035])
+ for j,sign in enumerate((-1,1),1):
+  M('carbon-brush',10.0,x=sign*5.2,j=j)
+  M('brush-guide',10.0,x=sign*6.45,j=j)
+  M('brush-spring',10.0,x=sign*7.95,j=j)
+ M('brush-plate',13.65)
+ M('motor-front-flange',15.75)
+ M('shaft-coupler',19.15)
+ M('worm-axis',39.0)
+ M('worm',45.2)
+ M('worm-bushing',57.7)
+ X('reduction-wheel',W,my,mz)
+ X('output-thrust-ring',W-3.4,my,mz,'rear');X('output-thrust-ring',W+3.4,my,mz,'front')
+ for j,dz in enumerate((-2.3,2.3),1):X('motor-terminal',W-23.4,my-46,mc_z+dz,j)
  # Lower motor support links the case to existing fourth real panel mount.
  q=pierced_plate('regulator.motor.side_mount_flange',s,mw-3.5,my,-2052,22,4.5,steel,2,30)
  def mt(u,v):return xy(s,mix(W+9.8,mw-4.65,u),my+mix(-6,6,v),mix(mz+24,-2052-12.5,cl((u-.35)/.65)))
@@ -200,6 +328,6 @@ for side,s in [('rh',1),('lh',-1)]:
   q=box('regulator.cable.'+key+'_end_block',xy(s,pw,y0,z0),(3.5,6.0,6.8),cream,1)
   cut(q,cyl('_open_cable_anchor_hole',1.65,12,xy(s,pw,y0,z0),cream,N=36))
   save_side('end-block-'+key,[q])
- datum[side]=dict(pulleys=[xy(s,pw,y,z) for y,z in ((top,tz),(low,lz))],drum=xy(s,dw,cy,cz),sheaths=[along_path(up_tail[:4],s),along_path(down_tail[1:3],s)],motorCan=xy(s,W,my-43.5,mz-9),motorAngle=ang,roller=xy(s,750,y,z),shoe=xy(s,sw,sy,sz),mounts=dd,rail=[xy(s,750,y,railz(y)) for y in (320,450,540)],motor=xy(s,W,my,mz),motorMount=xy(s,mw,my,-2052))
+ datum[side]=dict(pulleys=[xy(s,pw,y,z) for y,z in ((top,tz),(low,lz))],drum=xy(s,dw,cy,cz),sheaths=[along_path(up_tail[:4],s),along_path(down_tail[1:3],s)],motorCan=xy(s,W,mc_y,mc_z),motorAngle=ang,wormCenter=xy(s,*motor_point(45.2)),gearCenter=xy(s,W,my,mz),roller=xy(s,750,y,z),shoe=xy(s,sw,sy,sz),mounts=dd,rail=[xy(s,750,y,railz(y)) for y in (320,450,540)],motor=xy(s,W,my,mz),motorMount=xy(s,mw,my,-2052))
 (P/'body_slide_regulator_positions.json').write_text(json.dumps(dict(assets=pos,shared=shared,datum=datum),indent=2)+'\n')
 print('SLIDE_REGULATOR',len(pos),len(shared))

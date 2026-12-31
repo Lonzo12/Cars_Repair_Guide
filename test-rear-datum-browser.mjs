@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,getAssembly,assemblyInstances,validateAssembly} from './vehicle-registry.js';
 const under=getAssembly(vid,'underbody_fuel_exhaust'),car=getAssembly(vid,'vehicle_systems'),rear=getAssembly(vid,'rear_axle_beam');
-assert.equal(validateAssembly(vid,under),272);assert.equal(under.initialVisible.length,203);assert.equal(validateAssembly(vid,car),5479);
+assert.equal(validateAssembly(vid,under),272);assert.equal(under.initialVisible.length,203);assert.equal(validateAssembly(vid,car),5567);
 let all=assemblyInstances(car),u=assemblyInstances(under);
 for(const i of assemblyInstances(rear)){let j=all.find(x=>x.id==='rear_axle_beam/'+i.id),k=u.find(x=>x.id===j?.id);assert(j&&k);assert.equal(j.partId,k.partId);assert.deepEqual(j.position,k.position)}
 const cap=all.find(x=>x.id==='fuel_tank/cap');assert(Math.abs(cap.position[2]+2.58)<.001,'previous fuel flap position changed');
