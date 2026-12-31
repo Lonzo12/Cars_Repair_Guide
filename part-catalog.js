@@ -510,7 +510,7 @@ function assemblyPage(main, vehicle, assembly) {
     </div>
     <div class="part-detail-info">
       <section class="part-detail-card assembly-tree"><h2>Состав сборки</h2><p id="assembly-count" role="status">${progressive ? "Загрузка обзора…" : instances.length + " из " + instances.length + " видимы"}</p>
-      ${progressive ? `<p class="assembly-load-note" id="assembly-load-count">Геометрия загружается по выбору. Откройте узел, чтобы видеть его детали, или загрузите все.</p><div class="assembly-selection-actions"><button type="button" id="assembly-overview" disabled>Только обзор</button><button type="button" id="assembly-show-all" disabled>Показать все детали</button></div>` : `<button type="button" id="assembly-show-all" disabled>Показать всё</button>`}
+      ${progressive ? `<p class="assembly-load-note" id="assembly-load-count">Геометрия загружается по выбору. Откройте узел, чтобы видеть его детали, или загрузите все.</p><div class="assembly-selection-actions"><button type="button" id="assembly-overview" disabled>Только обзор</button><button type="button" id="assembly-show-all" disabled>Показать все детали</button>${assembly.id === "vehicle_systems" ? `<button type="button" id="assembly-mechanical" disabled>Без кузова</button>` : ""}</div>` : `<button type="button" id="assembly-show-all" disabled>Показать всё</button>`}
       ${contents}
       </section>
       <section class="part-detail-card"><h2>О модели</h2><div class="part-caution">${icon(Info)}<div><b>Локальная учебная компоновка</b><p>${esc(assembly.description)}</p></div></div></section>
@@ -521,7 +521,7 @@ function assemblyPage(main, vehicle, assembly) {
   const selected = new Set(progressive ? assembly.initialVisible : allIds);
   let explodeMode = hierarchical ? "sections" : "parts";
   const controls = main.querySelectorAll(
-    "#assembly-explode, #assembly-assemble, #assembly-disassemble, #assembly-show-all, #assembly-overview, [data-explode-mode], [data-group-check], [data-section-check], [data-instance-check], [data-isolate], [data-isolate-group], [data-isolate-section]",
+    "#assembly-explode, #assembly-assemble, #assembly-disassemble, #assembly-show-all, #assembly-overview, #assembly-mechanical, [data-explode-mode], [data-group-check], [data-section-check], [data-instance-check], [data-isolate], [data-isolate-group], [data-isolate-section]",
   );
   const slider = main.querySelector("#assembly-explode");
   const host = main.querySelector(".part-model-canvas");
@@ -625,6 +625,20 @@ function assemblyPage(main, vehicle, assembly) {
     overview.onclick = () => {
       selected.clear();
       assembly.initialVisible.forEach((id) => selected.add(id));
+      slider.value = "0";
+      chooseMode(hierarchical ? "sections" : "parts");
+      update();
+    };
+  const mechanical = main.querySelector("#assembly-mechanical");
+  if (mechanical)
+    mechanical.onclick = () => {
+      // Restore the original mechanical-only overview without discarding
+      // any vehicle data or affecting physical/canonical instance IDs.
+      selected.clear();
+      for (const id of assembly.initialVisible) {
+        const part = instancesById.get(id);
+        if (part && !part.partId.startsWith("body.structure.")) selected.add(id);
+      }
       slider.value = "0";
       chooseMode(hierarchical ? "sections" : "parts");
       update();

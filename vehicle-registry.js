@@ -145,7 +145,7 @@ export function getAssembly(vehicleId, assemblyId) {
 const vehicleDatumAssemblies = new Set([
   "vehicle_systems", "engine_bay", "underbody_fuel_exhaust", "front_steering_support",
   "fuel_long_lines", "exhaust_system", "brake_pipe_network", "pedal_controls",
-  "parking_brake_cables", "accelerator_cable", "steering_rack", "steering_column", "road_wheels", "body_floor_structure", "body_floor_spare_well", "body_front_structure", "body_front_radiator_frame", "body_windshield_cowl", "body_dash_panel", "body_side_outer", "body_rear_quarter", "body_roof_frame",
+  "parking_brake_cables", "accelerator_cable", "steering_rack", "steering_column", "road_wheels", "body_floor_structure", "body_floor_spare_well", "body_front_structure", "body_front_radiator_frame", "body_windshield_cowl", "body_dash_panel", "body_side_outer", "body_rear_quarter", "body_roof_frame", "body_hood_fenders",
   "rear_axle_beam", "front_stabilizer", "front_engine_undercovers",
 ]);
 export function assemblyPresentation(assembly) {
@@ -154,7 +154,7 @@ export function assemblyPresentation(assembly) {
   const views = { rear: [0, 1.0, -1.65], front: [0, .85, 1.65], top: [0, 2, -.12] };
   return {
     mirrorX: true,
-    direction: assembly.id === "vehicle_systems" ? views.rear : (assembly.direction || [1, .72, 1.45]).map((v, i) => i === 0 ? -v : v),
+    direction: assembly.id === "vehicle_systems" ? [-1.25, .9, 1.65] : (assembly.direction || [1, .72, 1.45]).map((v, i) => i === 0 ? -v : v),
     views,
   };
 }

@@ -113834,6 +113834,697 @@
         "existing-body-cowl-glass-stopper-one",
         "existing-body-cowl-glass-stopper-two"
       ]
+    },
+    {
+      "id": "body_hood_fenders",
+      "title": "Капот, передние крылья и подкрылки Toyota Raum EXZ10",
+      "subtitle": "Капот · передние крылья · подкрылки · упоры и крепёж",
+      "group": "structure",
+      "description": "Оригинальная визуальная реконструкция по каталожной схеме EXZ10 и ранее созданному кузову. Размеры и крепёж оценочные, не заводская CAD. Проверять точный вариант по номеру кузова. Петли и замок капота, фары и бампер добавляются отдельно. Уже созданные шины, внутренние брызговики и верхняя опора радиатора переиспользуются.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/hood-front-fender-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/fd0/fd034e65966a6183545bd3c47606669c.png",
+        "https://toyotaepc.com/toyota/raum/JP/side-member?model_dir=146110"
+      ],
+      "direction": [
+        1.25,
+        1.0,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "hood",
+          "title": "Капот и уплотнения над фарами",
+          "instances": [
+            {
+              "id": "panel",
+              "partId": "body.structure.hood_panel",
+              "position": [
+                -0.10345,
+                0.519844204,
+                0.191500008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0.04
+              ]
+            },
+            {
+              "id": "headlamp-seal-rh",
+              "partId": "body.structure.hood_headlamp_seal_rh",
+              "position": [
+                0.200325815,
+                0.419196531,
+                0.533910751
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                0.08
+              ]
+            },
+            {
+              "id": "headlamp-seal-lh",
+              "partId": "body.structure.hood_headlamp_seal_lh",
+              "position": [
+                -0.407225817,
+                0.419196531,
+                0.533910751
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fenders",
+          "title": "Передние наружные крылья",
+          "instances": [
+            {
+              "id": "fender-rh",
+              "partId": "body.structure.hood_fender_rh",
+              "position": [
+                0.589307308,
+                0.352781907,
+                -0.055000007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.06,
+                0.0
+              ]
+            },
+            {
+              "id": "fender-lh",
+              "partId": "body.structure.hood_fender_lh",
+              "position": [
+                -0.796207309,
+                0.352781907,
+                -0.055000007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.06,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "liners",
+          "title": "Подкрылки и боковые защитные накладки",
+          "instances": [
+            {
+              "id": "liner-rh",
+              "partId": "body.structure.hood_liner_rh",
+              "position": [
+                0.647049993,
+                0.127207557,
+                -0.19687999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.12,
+                0.0
+              ]
+            },
+            {
+              "id": "protector-rh",
+              "partId": "body.structure.hood_protector_rh",
+              "position": [
+                0.70054999,
+                0.199999996,
+                -0.521499991
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.12,
+                0.0
+              ]
+            },
+            {
+              "id": "liner-lh",
+              "partId": "body.structure.hood_liner_lh",
+              "position": [
+                -0.853949994,
+                0.127207557,
+                -0.200060003
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                -0.12,
+                0.0
+              ]
+            },
+            {
+              "id": "protector-lh",
+              "partId": "body.structure.hood_protector_lh",
+              "position": [
+                -0.907449991,
+                0.199999996,
+                -0.521499991
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                -0.12,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hardware",
+          "title": "Кронштейны, фиксаторы, резиновые упоры и заглушки",
+          "instances": [
+            {
+              "id": "rear-bracket-rh",
+              "partId": "body.structure.hood_rear_bracket",
+              "position": [
+                0.605630705,
+                0.594010043,
+                -0.08236
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "liner-rh-1",
+              "partId": "body.structure.hood_liner_retainer",
+              "position": [
+                0.69283,
+                0.114783676,
+                0.071939328
+              ],
+              "rotation": [
+                0.972637086,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "liner-rh-2",
+              "partId": "body.structure.hood_liner_clip",
+              "position": [
+                0.69283,
+                0.233905569,
+                -0.0767491
+              ],
+              "rotation": [
+                0.378247755,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "liner-rh-3",
+              "partId": "body.structure.hood_liner_clip",
+              "position": [
+                0.69283,
+                0.233905569,
+                -0.3170109
+              ],
+              "rotation": [
+                -0.378247755,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "liner-rh-4",
+              "partId": "body.structure.hood_liner_clip",
+              "position": [
+                0.69283,
+                0.114783676,
+                -0.465699328
+              ],
+              "rotation": [
+                -0.972637086,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "liner-bracket-rh",
+              "partId": "body.structure.hood_liner_bracket",
+              "position": [
+                0.68655,
+                0.255295277,
+                -0.115309717
+              ],
+              "rotation": [
+                0.251327412,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.12,
+                0
+              ]
+            },
+            {
+              "id": "rear-bracket-lh",
+              "partId": "body.structure.hood_rear_bracket",
+              "position": [
+                -0.812530705,
+                0.594010043,
+                -0.08236
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "liner-lh-1",
+              "partId": "body.structure.hood_liner_retainer",
+              "position": [
+                -0.89973,
+                0.114783676,
+                0.068759328
+              ],
+              "rotation": [
+                0.972637086,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "liner-lh-2",
+              "partId": "body.structure.hood_liner_clip",
+              "position": [
+                -0.89973,
+                0.233905569,
+                -0.0799291
+              ],
+              "rotation": [
+                0.378247755,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "liner-lh-3",
+              "partId": "body.structure.hood_liner_clip",
+              "position": [
+                -0.89973,
+                0.233905569,
+                -0.3201909
+              ],
+              "rotation": [
+                -0.378247755,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "liner-lh-4",
+              "partId": "body.structure.hood_liner_clip",
+              "position": [
+                -0.89973,
+                0.114783676,
+                -0.468879328
+              ],
+              "rotation": [
+                -0.972637086,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "liner-bracket-lh",
+              "partId": "body.structure.hood_liner_bracket",
+              "position": [
+                -0.89345,
+                0.255295277,
+                -0.118489717
+              ],
+              "rotation": [
+                0.251327412,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.12,
+                0
+              ]
+            },
+            {
+              "id": "upper-side-plate",
+              "partId": "body.structure.hood_upper_side_plate",
+              "position": [
+                0.638986067,
+                0.54583508,
+                0.11821
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.13,
+                0
+              ]
+            },
+            {
+              "id": "hood-bumper-1",
+              "partId": "body.structure.hood_hood_bumper",
+              "position": [
+                -0.384797105,
+                0.423227681,
+                0.508208076
+              ],
+              "rotation": [
+                3.141592654,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                0.05
+              ]
+            },
+            {
+              "id": "hood-plug-1",
+              "partId": "body.structure.hood_hood_plug",
+              "position": [
+                -0.471894178,
+                0.60366342,
+                -0.08676351
+              ],
+              "rotation": [
+                3.141592654,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                -0.05
+              ]
+            },
+            {
+              "id": "hood-bumper-2",
+              "partId": "body.structure.hood_hood_bumper",
+              "position": [
+                0.177897105,
+                0.423227681,
+                0.508208076
+              ],
+              "rotation": [
+                3.141592654,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                0.05
+              ]
+            },
+            {
+              "id": "hood-plug-2",
+              "partId": "body.structure.hood_hood_plug",
+              "position": [
+                0.264994178,
+                0.60366342,
+                -0.08676351
+              ],
+              "rotation": [
+                3.141592654,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                -0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "existing",
+          "title": "Существующие шины, брызговики и опоры",
+          "instances": [
+            {
+              "partId": "engine.suspension.road_wheel_tyre_175_65r14",
+              "position": [
+                -0.791165608,
+                -0.068532218,
+                -0.200064435
+              ],
+              "rotation": [
+                1.559060465,
+                0.075550497,
+                -2.987334962
+              ],
+              "explode": [
+                0.157649143,
+                0.012220864,
+                0.024441728
+              ],
+              "id": "existing-road-wheels-front-lh-tyre"
+            },
+            {
+              "partId": "engine.suspension.road_wheel_tyre_175_65r14",
+              "position": [
+                0.584119944,
+                -0.066939841,
+                -0.19687968
+              ],
+              "rotation": [
+                1.569407834,
+                -0.026305858,
+                -0.052739811
+              ],
+              "explode": [
+                -0.159722253,
+                0.004214307,
+                0.008428615
+              ],
+              "id": "existing-road-wheels-front-rh-tyre"
+            },
+            {
+              "partId": "body.structure.cowl_hood_seal",
+              "position": [
+                -0.10344997,
+                0.611158907,
+                -0.168062977
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0.1
+              ],
+              "id": "existing-body-cowl-hood-seal"
+            },
+            {
+              "partId": "body.structure.front_radiator_upper_support",
+              "position": [
+                0.0,
+                0.3875,
+                0.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.19,
+                0.2
+              ],
+              "id": "existing-body-front-radiator-upper-support"
+            },
+            {
+              "partId": "body.structure.front_apron_main_lh",
+              "position": [
+                -0.700412,
+                0.29527,
+                -0.215
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.34,
+                0.23,
+                -0.08
+              ],
+              "id": "existing-body-front-apron-main-lh"
+            },
+            {
+              "partId": "body.structure.front_apron_main_rh",
+              "position": [
+                0.537847,
+                0.29415,
+                -0.215
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.34,
+                0.23,
+                -0.08
+              ],
+              "id": "existing-body-front-apron-main-rh"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "panel",
+        "fender-rh",
+        "liner-rh",
+        "protector-rh",
+        "headlamp-seal-rh",
+        "fender-lh",
+        "liner-lh",
+        "protector-lh",
+        "headlamp-seal-lh",
+        "rear-bracket-rh",
+        "liner-rh-1",
+        "liner-rh-2",
+        "liner-rh-3",
+        "liner-rh-4",
+        "liner-bracket-rh",
+        "rear-bracket-lh",
+        "liner-lh-1",
+        "liner-lh-2",
+        "liner-lh-3",
+        "liner-lh-4",
+        "liner-bracket-lh",
+        "upper-side-plate",
+        "hood-bumper-1",
+        "hood-plug-1",
+        "hood-bumper-2",
+        "hood-plug-2",
+        "existing-road-wheels-front-lh-tyre",
+        "existing-road-wheels-front-rh-tyre",
+        "existing-body-cowl-hood-seal",
+        "existing-body-front-radiator-upper-support",
+        "existing-body-front-apron-main-lh",
+        "existing-body-front-apron-main-rh"
+      ]
     }
   ]
 }
