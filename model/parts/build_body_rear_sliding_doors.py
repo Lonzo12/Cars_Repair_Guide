@@ -145,6 +145,8 @@ for side,s in [('rh',1),('lh',-1)]:
  for u in (.18,.42,.70):
   a=slit(u,0);b=slit(u,1);metadata[side]['slotSamples'].append(dict(start=[a[0]+s*2.9,a[1],a[2]],end=[b[0]+s*2.9,b[1],b[2]]))
  cut(q,sheet('_window_through_slot',slit,72,12,(s*5.8,0,0),black))
+ # Upper roller mounting provision, two actual bores in front upper corner.
+ for yy in (1054,1076):bore(q,s,yy,-1615,3.2)
  save_door('window-frame-'+side,[q])
  # Separate rear fixed-window divider, continuous U channel and pierced
  # lower extension. Keeping gap to upper frame until glass package.

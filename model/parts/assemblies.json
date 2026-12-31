@@ -167589,6 +167589,3305 @@
         "guide-pin-lh",
         "guide-support-lh"
       ]
+    },
+    {
+      "id": "body_slide_ul",
+      "title": "Верхние и нижние ролики сдвижных дверей Toyota Raum EXZ10",
+      "subtitle": "Верхние и нижние направляющие · каретки · ролики · оси · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция верхних и нижних опор сдвижных дверей EXZ10 по каталожным агрегатам и фотографиям первого поколения. Размеры, профиль, зазоры, крепёж и положение осей оценочные, не заводская CAD. Номера агрегатов не являются артикулами внутренних деталей. Статическая компоновка без подтверждённой кинематики, расчёта нагрузки и ремонтных размеров; применимость по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html"
+      ],
+      "direction": [
+        1.65,
+        0.52,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "rh-upper-rail",
+          "title": "Верхний рельс и ограничитель правой двери",
+          "instances": [
+            {
+              "id": "upper-rail-rh",
+              "partId": "body.structure.slide_ul_upper_rail_rh",
+              "position": [
+                0.550549984,
+                1.10650003,
+                -2.065999925
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "upper-stop-rh",
+              "partId": "body.structure.slide_ul_upper_stop_rh",
+              "position": [
+                0.550549984,
+                1.106999993,
+                -2.506000042
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.06,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-upper-unit",
+          "title": "Верхняя опора, ролик и ось правой двери",
+          "instances": [
+            {
+              "id": "upper-mount-rh",
+              "partId": "body.structure.slide_ul_upper_mount_rh",
+              "position": [
+                0.590544641,
+                1.065500021,
+                -1.616999984
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                -0.07,
+                0.06
+              ]
+            },
+            {
+              "id": "upper-arm-rh",
+              "partId": "body.structure.slide_ul_upper_arm_rh",
+              "position": [
+                0.572866797,
+                1.07650739,
+                -1.633295536
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.05,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-support-rh",
+              "partId": "body.structure.slide_ul_upper_support_rh",
+              "position": [
+                0.550549984,
+                1.087800026,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.07,
+                -0.025
+              ]
+            },
+            {
+              "id": "upper-wheel-rh",
+              "partId": "body.structure.slide_ul_upper_wheel_rh",
+              "position": [
+                0.550549984,
+                1.10619998,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-hub-rh",
+              "partId": "body.structure.slide_ul_upper_hub_rh",
+              "position": [
+                0.550549984,
+                1.10619998,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.09,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-pin-rh",
+              "partId": "body.structure.slide_ul_upper_pin_rh",
+              "position": [
+                0.550549984,
+                1.097200036,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.13,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-washer-rh",
+              "partId": "body.structure.slide_ul_upper_washer_rh",
+              "position": [
+                0.550549984,
+                1.100999951,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.1,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower-rail",
+          "title": "Нижний рельс и буфер правой двери",
+          "instances": [
+            {
+              "id": "lower-rail-rh",
+              "partId": "body.structure.slide_ul_lower_rail_rh",
+              "position": [
+                0.646800011,
+                0.247500002,
+                -2.004499972
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.1,
+                0
+              ]
+            },
+            {
+              "id": "lower-stop-rh",
+              "partId": "body.structure.slide_ul_lower_stop_rh",
+              "position": [
+                0.646449983,
+                0.259601228,
+                -2.398999929
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                -0.06,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower-unit",
+          "title": "Нижняя опора, каретка и ролики правой двери",
+          "instances": [
+            {
+              "id": "lower-base-rh",
+              "partId": "body.structure.slide_ul_lower_base_rh",
+              "position": [
+                0.672059268,
+                0.283499986,
+                -1.619499981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.07,
+                0.055
+              ]
+            },
+            {
+              "id": "lower-arm-rh",
+              "partId": "body.structure.slide_ul_lower_arm_rh",
+              "position": [
+                0.657167196,
+                0.263027534,
+                -1.634964883
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.08,
+                0.015
+              ]
+            },
+            {
+              "id": "lower-carrier-rh",
+              "partId": "body.structure.slide_ul_lower_carrier_rh",
+              "position": [
+                0.666050017,
+                0.236625761,
+                -1.649999976
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.04,
+                -0.025
+              ]
+            },
+            {
+              "id": "lower-wheel-rh",
+              "partId": "body.structure.slide_ul_lower_wheel_rh",
+              "position": [
+                0.641550004,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-hub-rh",
+              "partId": "body.structure.slide_ul_lower_hub_rh",
+              "position": [
+                0.641550004,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-pin-rh",
+              "partId": "body.structure.slide_ul_lower_pin_rh",
+              "position": [
+                0.652549982,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-washer-rh",
+              "partId": "body.structure.slide_ul_lower_washer_rh",
+              "position": [
+                0.646650016,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-guide-wheel-rh",
+              "partId": "body.structure.slide_ul_lower_guide_wheel_rh",
+              "position": [
+                0.643249989,
+                0.23631902,
+                -1.639999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.09,
+                0.04
+              ]
+            },
+            {
+              "id": "lower-guide-pin-rh",
+              "partId": "body.structure.slide_ul_lower_guide_pin_rh",
+              "position": [
+                0.643249989,
+                0.23631902,
+                -1.639999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.14,
+                0.04
+              ]
+            },
+            {
+              "id": "lower-guide-support-rh",
+              "partId": "body.structure.slide_ul_lower_guide_support_rh",
+              "position": [
+                0.651350021,
+                0.231169015,
+                -1.639999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.12,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Болты верхней и нижней опор правой двери",
+          "instances": [
+            {
+              "id": "upper-bolt-rh-0",
+              "partId": "body.structure.slide_ul_upper_bolt",
+              "position": [
+                0.5967200287544376,
+                1.054,
+                -1.615
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "upper-bolt-rh-1",
+              "partId": "body.structure.slide_ul_upper_bolt",
+              "position": [
+                0.5897974289510041,
+                1.076,
+                -1.615
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "lower-bolt-rh-0",
+              "partId": "body.structure.slide_ul_lower_bolt",
+              "position": [
+                0.6726344273895776,
+                0.274,
+                -1.615
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                -0.1,
+                0
+              ]
+            },
+            {
+              "id": "lower-bolt-rh-1",
+              "partId": "body.structure.slide_ul_lower_bolt",
+              "position": [
+                0.6763500670268418,
+                0.293,
+                -1.62
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                -0.1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-upper-rail",
+          "title": "Верхний рельс и ограничитель левой двери",
+          "instances": [
+            {
+              "id": "upper-rail-lh",
+              "partId": "body.structure.slide_ul_upper_rail_lh",
+              "position": [
+                -0.757449985,
+                1.10650003,
+                -2.065999925
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "upper-stop-lh",
+              "partId": "body.structure.slide_ul_upper_stop_lh",
+              "position": [
+                -0.757449985,
+                1.106999993,
+                -2.506000042
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.06,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-upper-unit",
+          "title": "Верхняя опора, ролик и ось левой двери",
+          "instances": [
+            {
+              "id": "upper-mount-lh",
+              "partId": "body.structure.slide_ul_upper_mount_lh",
+              "position": [
+                -0.797444642,
+                1.065500021,
+                -1.616999984
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                -0.07,
+                0.06
+              ]
+            },
+            {
+              "id": "upper-arm-lh",
+              "partId": "body.structure.slide_ul_upper_arm_lh",
+              "position": [
+                -0.779766828,
+                1.07650739,
+                -1.633295536
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.05,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-support-lh",
+              "partId": "body.structure.slide_ul_upper_support_lh",
+              "position": [
+                -0.757449985,
+                1.087800026,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.07,
+                -0.025
+              ]
+            },
+            {
+              "id": "upper-wheel-lh",
+              "partId": "body.structure.slide_ul_upper_wheel_lh",
+              "position": [
+                -0.757449985,
+                1.10619998,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-hub-lh",
+              "partId": "body.structure.slide_ul_upper_hub_lh",
+              "position": [
+                -0.757449985,
+                1.10619998,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.09,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-pin-lh",
+              "partId": "body.structure.slide_ul_upper_pin_lh",
+              "position": [
+                -0.757449985,
+                1.097200036,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.13,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-washer-lh",
+              "partId": "body.structure.slide_ul_upper_washer_lh",
+              "position": [
+                -0.757449985,
+                1.100999951,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.1,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower-rail",
+          "title": "Нижний рельс и буфер левой двери",
+          "instances": [
+            {
+              "id": "lower-rail-lh",
+              "partId": "body.structure.slide_ul_lower_rail_lh",
+              "position": [
+                -0.853700012,
+                0.247500002,
+                -2.004499972
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.1,
+                0
+              ]
+            },
+            {
+              "id": "lower-stop-lh",
+              "partId": "body.structure.slide_ul_lower_stop_lh",
+              "position": [
+                -0.853349984,
+                0.259601228,
+                -2.398999929
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                -0.06,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower-unit",
+          "title": "Нижняя опора, каретка и ролики левой двери",
+          "instances": [
+            {
+              "id": "lower-base-lh",
+              "partId": "body.structure.slide_ul_lower_base_lh",
+              "position": [
+                -0.878959268,
+                0.283499986,
+                -1.619499981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.07,
+                0.055
+              ]
+            },
+            {
+              "id": "lower-arm-lh",
+              "partId": "body.structure.slide_ul_lower_arm_lh",
+              "position": [
+                -0.864067197,
+                0.263027534,
+                -1.634964883
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.08,
+                0.015
+              ]
+            },
+            {
+              "id": "lower-carrier-lh",
+              "partId": "body.structure.slide_ul_lower_carrier_lh",
+              "position": [
+                -0.872950017,
+                0.236625761,
+                -1.649999976
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.04,
+                -0.025
+              ]
+            },
+            {
+              "id": "lower-wheel-lh",
+              "partId": "body.structure.slide_ul_lower_wheel_lh",
+              "position": [
+                -0.848450005,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-hub-lh",
+              "partId": "body.structure.slide_ul_lower_hub_lh",
+              "position": [
+                -0.848450005,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-pin-lh",
+              "partId": "body.structure.slide_ul_lower_pin_lh",
+              "position": [
+                -0.859449983,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-washer-lh",
+              "partId": "body.structure.slide_ul_lower_washer_lh",
+              "position": [
+                -0.853550017,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-guide-wheel-lh",
+              "partId": "body.structure.slide_ul_lower_guide_wheel_lh",
+              "position": [
+                -0.850149989,
+                0.23631902,
+                -1.639999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.09,
+                0.04
+              ]
+            },
+            {
+              "id": "lower-guide-pin-lh",
+              "partId": "body.structure.slide_ul_lower_guide_pin_lh",
+              "position": [
+                -0.850149989,
+                0.23631902,
+                -1.639999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.14,
+                0.04
+              ]
+            },
+            {
+              "id": "lower-guide-support-lh",
+              "partId": "body.structure.slide_ul_lower_guide_support_lh",
+              "position": [
+                -0.858250022,
+                0.231169015,
+                -1.639999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.12,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Болты верхней и нижней опор левой двери",
+          "instances": [
+            {
+              "id": "upper-bolt-lh-0",
+              "partId": "body.structure.slide_ul_upper_bolt",
+              "position": [
+                -0.8036200287544377,
+                1.054,
+                -1.615
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "upper-bolt-lh-1",
+              "partId": "body.structure.slide_ul_upper_bolt",
+              "position": [
+                -0.7966974289510041,
+                1.076,
+                -1.615
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "lower-bolt-lh-0",
+              "partId": "body.structure.slide_ul_lower_bolt",
+              "position": [
+                -0.8795344273895777,
+                0.274,
+                -1.615
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.1,
+                0
+              ]
+            },
+            {
+              "id": "lower-bolt-lh-1",
+              "partId": "body.structure.slide_ul_lower_bolt",
+              "position": [
+                -0.8832500670268418,
+                0.293,
+                -1.62
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующий проём кузова и дверь (правая сторона)",
+          "instances": [
+            {
+              "partId": "body.structure.side_roof_rail_rh",
+              "position": [
+                0.581649989,
+                1.142500818,
+                -2.107479095
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.18,
+                0
+              ],
+              "id": "existing-roof-rail-rh"
+            },
+            {
+              "partId": "body.structure.side_rocker_rh",
+              "position": [
+                0.697650015,
+                0.170036912,
+                -1.550888002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.22,
+                -0.09,
+                0
+              ],
+              "id": "existing-rocker-rh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_window_frame_rh",
+              "position": [
+                0.646763235,
+                0.846999973,
+                -2.062607169
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.18,
+                0
+              ],
+              "id": "existing-window-frame-rh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_inner_rh",
+              "position": [
+                0.674680203,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0,
+                0
+              ],
+              "id": "existing-inner-door-rh"
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующий проём кузова и дверь (левая сторона)",
+          "instances": [
+            {
+              "partId": "body.structure.side_roof_rail_lh",
+              "position": [
+                -0.788550019,
+                1.142500818,
+                -2.107479095
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.18,
+                0
+              ],
+              "id": "existing-roof-rail-lh"
+            },
+            {
+              "partId": "body.structure.side_rocker_lh",
+              "position": [
+                -0.904550016,
+                0.170036912,
+                -1.550888002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.22,
+                -0.09,
+                0
+              ],
+              "id": "existing-rocker-lh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_window_frame_lh",
+              "position": [
+                -0.853663236,
+                0.846999973,
+                -2.062607169
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.18,
+                0
+              ],
+              "id": "existing-window-frame-lh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_inner_lh",
+              "position": [
+                -0.882022679,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0,
+                0
+              ],
+              "id": "existing-inner-door-lh"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "upper-rail-rh",
+        "upper-stop-rh",
+        "upper-mount-rh",
+        "upper-arm-rh",
+        "upper-support-rh",
+        "upper-wheel-rh",
+        "upper-hub-rh",
+        "upper-pin-rh",
+        "upper-washer-rh",
+        "lower-rail-rh",
+        "lower-stop-rh",
+        "lower-base-rh",
+        "lower-arm-rh",
+        "lower-carrier-rh",
+        "lower-wheel-rh",
+        "lower-hub-rh",
+        "lower-pin-rh",
+        "lower-washer-rh",
+        "lower-guide-wheel-rh",
+        "lower-guide-pin-rh",
+        "lower-guide-support-rh",
+        "upper-bolt-rh-0",
+        "upper-bolt-rh-1",
+        "lower-bolt-rh-0",
+        "lower-bolt-rh-1",
+        "upper-rail-lh",
+        "upper-stop-lh",
+        "upper-mount-lh",
+        "upper-arm-lh",
+        "upper-support-lh",
+        "upper-wheel-lh",
+        "upper-hub-lh",
+        "upper-pin-lh",
+        "upper-washer-lh",
+        "lower-rail-lh",
+        "lower-stop-lh",
+        "lower-base-lh",
+        "lower-arm-lh",
+        "lower-carrier-lh",
+        "lower-wheel-lh",
+        "lower-hub-lh",
+        "lower-pin-lh",
+        "lower-washer-lh",
+        "lower-guide-wheel-lh",
+        "lower-guide-pin-lh",
+        "lower-guide-support-lh",
+        "upper-bolt-lh-0",
+        "upper-bolt-lh-1",
+        "lower-bolt-lh-0",
+        "lower-bolt-lh-1"
+      ]
+    },
+    {
+      "id": "body_slide_ul_rh",
+      "title": "Верхние и нижние ролики правой сдвижной двери Toyota Raum EXZ10",
+      "subtitle": "Верхние и нижние направляющие · каретки · ролики · оси · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция верхних и нижних опор сдвижных дверей EXZ10 по каталожным агрегатам и фотографиям первого поколения. Размеры, профиль, зазоры, крепёж и положение осей оценочные, не заводская CAD. Номера агрегатов не являются артикулами внутренних деталей. Статическая компоновка без подтверждённой кинематики, расчёта нагрузки и ремонтных размеров; применимость по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html"
+      ],
+      "direction": [
+        1.65,
+        0.28,
+        0.5
+      ],
+      "groups": [
+        {
+          "id": "rh-upper-rail",
+          "title": "Верхний рельс и ограничитель правой двери",
+          "instances": [
+            {
+              "id": "upper-rail-rh",
+              "partId": "body.structure.slide_ul_upper_rail_rh",
+              "position": [
+                0.550549984,
+                1.10650003,
+                -2.065999925
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "upper-stop-rh",
+              "partId": "body.structure.slide_ul_upper_stop_rh",
+              "position": [
+                0.550549984,
+                1.106999993,
+                -2.506000042
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.06,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-upper-unit",
+          "title": "Верхняя опора, ролик и ось правой двери",
+          "instances": [
+            {
+              "id": "upper-mount-rh",
+              "partId": "body.structure.slide_ul_upper_mount_rh",
+              "position": [
+                0.590544641,
+                1.065500021,
+                -1.616999984
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                -0.07,
+                0.06
+              ]
+            },
+            {
+              "id": "upper-arm-rh",
+              "partId": "body.structure.slide_ul_upper_arm_rh",
+              "position": [
+                0.572866797,
+                1.07650739,
+                -1.633295536
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.05,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-support-rh",
+              "partId": "body.structure.slide_ul_upper_support_rh",
+              "position": [
+                0.550549984,
+                1.087800026,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.07,
+                -0.025
+              ]
+            },
+            {
+              "id": "upper-wheel-rh",
+              "partId": "body.structure.slide_ul_upper_wheel_rh",
+              "position": [
+                0.550549984,
+                1.10619998,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-hub-rh",
+              "partId": "body.structure.slide_ul_upper_hub_rh",
+              "position": [
+                0.550549984,
+                1.10619998,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.09,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-pin-rh",
+              "partId": "body.structure.slide_ul_upper_pin_rh",
+              "position": [
+                0.550549984,
+                1.097200036,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.13,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-washer-rh",
+              "partId": "body.structure.slide_ul_upper_washer_rh",
+              "position": [
+                0.550549984,
+                1.100999951,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.1,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower-rail",
+          "title": "Нижний рельс и буфер правой двери",
+          "instances": [
+            {
+              "id": "lower-rail-rh",
+              "partId": "body.structure.slide_ul_lower_rail_rh",
+              "position": [
+                0.646800011,
+                0.247500002,
+                -2.004499972
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.1,
+                0
+              ]
+            },
+            {
+              "id": "lower-stop-rh",
+              "partId": "body.structure.slide_ul_lower_stop_rh",
+              "position": [
+                0.646449983,
+                0.259601228,
+                -2.398999929
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                -0.06,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower-unit",
+          "title": "Нижняя опора, каретка и ролики правой двери",
+          "instances": [
+            {
+              "id": "lower-base-rh",
+              "partId": "body.structure.slide_ul_lower_base_rh",
+              "position": [
+                0.672059268,
+                0.283499986,
+                -1.619499981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.07,
+                0.055
+              ]
+            },
+            {
+              "id": "lower-arm-rh",
+              "partId": "body.structure.slide_ul_lower_arm_rh",
+              "position": [
+                0.657167196,
+                0.263027534,
+                -1.634964883
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.08,
+                0.015
+              ]
+            },
+            {
+              "id": "lower-carrier-rh",
+              "partId": "body.structure.slide_ul_lower_carrier_rh",
+              "position": [
+                0.666050017,
+                0.236625761,
+                -1.649999976
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.04,
+                -0.025
+              ]
+            },
+            {
+              "id": "lower-wheel-rh",
+              "partId": "body.structure.slide_ul_lower_wheel_rh",
+              "position": [
+                0.641550004,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-hub-rh",
+              "partId": "body.structure.slide_ul_lower_hub_rh",
+              "position": [
+                0.641550004,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-pin-rh",
+              "partId": "body.structure.slide_ul_lower_pin_rh",
+              "position": [
+                0.652549982,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-washer-rh",
+              "partId": "body.structure.slide_ul_lower_washer_rh",
+              "position": [
+                0.646650016,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-guide-wheel-rh",
+              "partId": "body.structure.slide_ul_lower_guide_wheel_rh",
+              "position": [
+                0.643249989,
+                0.23631902,
+                -1.639999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.09,
+                0.04
+              ]
+            },
+            {
+              "id": "lower-guide-pin-rh",
+              "partId": "body.structure.slide_ul_lower_guide_pin_rh",
+              "position": [
+                0.643249989,
+                0.23631902,
+                -1.639999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.14,
+                0.04
+              ]
+            },
+            {
+              "id": "lower-guide-support-rh",
+              "partId": "body.structure.slide_ul_lower_guide_support_rh",
+              "position": [
+                0.651350021,
+                0.231169015,
+                -1.639999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.12,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Болты верхней и нижней опор правой двери",
+          "instances": [
+            {
+              "id": "upper-bolt-rh-0",
+              "partId": "body.structure.slide_ul_upper_bolt",
+              "position": [
+                0.5967200287544376,
+                1.054,
+                -1.615
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "upper-bolt-rh-1",
+              "partId": "body.structure.slide_ul_upper_bolt",
+              "position": [
+                0.5897974289510041,
+                1.076,
+                -1.615
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "lower-bolt-rh-0",
+              "partId": "body.structure.slide_ul_lower_bolt",
+              "position": [
+                0.6726344273895776,
+                0.274,
+                -1.615
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                -0.1,
+                0
+              ]
+            },
+            {
+              "id": "lower-bolt-rh-1",
+              "partId": "body.structure.slide_ul_lower_bolt",
+              "position": [
+                0.6763500670268418,
+                0.293,
+                -1.62
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                -0.1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующий проём кузова и дверь (правая сторона)",
+          "instances": [
+            {
+              "partId": "body.structure.side_roof_rail_rh",
+              "position": [
+                0.581649989,
+                1.142500818,
+                -2.107479095
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.18,
+                0
+              ],
+              "id": "existing-roof-rail-rh"
+            },
+            {
+              "partId": "body.structure.side_rocker_rh",
+              "position": [
+                0.697650015,
+                0.170036912,
+                -1.550888002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.22,
+                -0.09,
+                0
+              ],
+              "id": "existing-rocker-rh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_window_frame_rh",
+              "position": [
+                0.646763235,
+                0.846999973,
+                -2.062607169
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.18,
+                0
+              ],
+              "id": "existing-window-frame-rh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_inner_rh",
+              "position": [
+                0.674680203,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0,
+                0
+              ],
+              "id": "existing-inner-door-rh"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "upper-rail-rh",
+        "upper-stop-rh",
+        "upper-mount-rh",
+        "upper-arm-rh",
+        "upper-support-rh",
+        "upper-wheel-rh",
+        "upper-hub-rh",
+        "upper-pin-rh",
+        "upper-washer-rh",
+        "lower-rail-rh",
+        "lower-stop-rh",
+        "lower-base-rh",
+        "lower-arm-rh",
+        "lower-carrier-rh",
+        "lower-wheel-rh",
+        "lower-hub-rh",
+        "lower-pin-rh",
+        "lower-washer-rh",
+        "lower-guide-wheel-rh",
+        "lower-guide-pin-rh",
+        "lower-guide-support-rh",
+        "upper-bolt-rh-0",
+        "upper-bolt-rh-1",
+        "lower-bolt-rh-0",
+        "lower-bolt-rh-1"
+      ]
+    },
+    {
+      "id": "body_slide_ul_lh",
+      "title": "Верхние и нижние ролики левой сдвижной двери Toyota Raum EXZ10",
+      "subtitle": "Верхние и нижние направляющие · каретки · ролики · оси · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция верхних и нижних опор сдвижных дверей EXZ10 по каталожным агрегатам и фотографиям первого поколения. Размеры, профиль, зазоры, крепёж и положение осей оценочные, не заводская CAD. Номера агрегатов не являются артикулами внутренних деталей. Статическая компоновка без подтверждённой кинематики, расчёта нагрузки и ремонтных размеров; применимость по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html"
+      ],
+      "direction": [
+        -1.65,
+        0.28,
+        0.5
+      ],
+      "groups": [
+        {
+          "id": "lh-upper-rail",
+          "title": "Верхний рельс и ограничитель левой двери",
+          "instances": [
+            {
+              "id": "upper-rail-lh",
+              "partId": "body.structure.slide_ul_upper_rail_lh",
+              "position": [
+                -0.757449985,
+                1.10650003,
+                -2.065999925
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "upper-stop-lh",
+              "partId": "body.structure.slide_ul_upper_stop_lh",
+              "position": [
+                -0.757449985,
+                1.106999993,
+                -2.506000042
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.06,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-upper-unit",
+          "title": "Верхняя опора, ролик и ось левой двери",
+          "instances": [
+            {
+              "id": "upper-mount-lh",
+              "partId": "body.structure.slide_ul_upper_mount_lh",
+              "position": [
+                -0.797444642,
+                1.065500021,
+                -1.616999984
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                -0.07,
+                0.06
+              ]
+            },
+            {
+              "id": "upper-arm-lh",
+              "partId": "body.structure.slide_ul_upper_arm_lh",
+              "position": [
+                -0.779766828,
+                1.07650739,
+                -1.633295536
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.05,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-support-lh",
+              "partId": "body.structure.slide_ul_upper_support_lh",
+              "position": [
+                -0.757449985,
+                1.087800026,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.07,
+                -0.025
+              ]
+            },
+            {
+              "id": "upper-wheel-lh",
+              "partId": "body.structure.slide_ul_upper_wheel_lh",
+              "position": [
+                -0.757449985,
+                1.10619998,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-hub-lh",
+              "partId": "body.structure.slide_ul_upper_hub_lh",
+              "position": [
+                -0.757449985,
+                1.10619998,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.09,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-pin-lh",
+              "partId": "body.structure.slide_ul_upper_pin_lh",
+              "position": [
+                -0.757449985,
+                1.097200036,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.13,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-washer-lh",
+              "partId": "body.structure.slide_ul_upper_washer_lh",
+              "position": [
+                -0.757449985,
+                1.100999951,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.1,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower-rail",
+          "title": "Нижний рельс и буфер левой двери",
+          "instances": [
+            {
+              "id": "lower-rail-lh",
+              "partId": "body.structure.slide_ul_lower_rail_lh",
+              "position": [
+                -0.853700012,
+                0.247500002,
+                -2.004499972
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.1,
+                0
+              ]
+            },
+            {
+              "id": "lower-stop-lh",
+              "partId": "body.structure.slide_ul_lower_stop_lh",
+              "position": [
+                -0.853349984,
+                0.259601228,
+                -2.398999929
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                -0.06,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower-unit",
+          "title": "Нижняя опора, каретка и ролики левой двери",
+          "instances": [
+            {
+              "id": "lower-base-lh",
+              "partId": "body.structure.slide_ul_lower_base_lh",
+              "position": [
+                -0.878959268,
+                0.283499986,
+                -1.619499981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.07,
+                0.055
+              ]
+            },
+            {
+              "id": "lower-arm-lh",
+              "partId": "body.structure.slide_ul_lower_arm_lh",
+              "position": [
+                -0.864067197,
+                0.263027534,
+                -1.634964883
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.08,
+                0.015
+              ]
+            },
+            {
+              "id": "lower-carrier-lh",
+              "partId": "body.structure.slide_ul_lower_carrier_lh",
+              "position": [
+                -0.872950017,
+                0.236625761,
+                -1.649999976
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.04,
+                -0.025
+              ]
+            },
+            {
+              "id": "lower-wheel-lh",
+              "partId": "body.structure.slide_ul_lower_wheel_lh",
+              "position": [
+                -0.848450005,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-hub-lh",
+              "partId": "body.structure.slide_ul_lower_hub_lh",
+              "position": [
+                -0.848450005,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-pin-lh",
+              "partId": "body.structure.slide_ul_lower_pin_lh",
+              "position": [
+                -0.859449983,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-washer-lh",
+              "partId": "body.structure.slide_ul_lower_washer_lh",
+              "position": [
+                -0.853550017,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-guide-wheel-lh",
+              "partId": "body.structure.slide_ul_lower_guide_wheel_lh",
+              "position": [
+                -0.850149989,
+                0.23631902,
+                -1.639999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.09,
+                0.04
+              ]
+            },
+            {
+              "id": "lower-guide-pin-lh",
+              "partId": "body.structure.slide_ul_lower_guide_pin_lh",
+              "position": [
+                -0.850149989,
+                0.23631902,
+                -1.639999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.14,
+                0.04
+              ]
+            },
+            {
+              "id": "lower-guide-support-lh",
+              "partId": "body.structure.slide_ul_lower_guide_support_lh",
+              "position": [
+                -0.858250022,
+                0.231169015,
+                -1.639999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.12,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Болты верхней и нижней опор левой двери",
+          "instances": [
+            {
+              "id": "upper-bolt-lh-0",
+              "partId": "body.structure.slide_ul_upper_bolt",
+              "position": [
+                -0.8036200287544377,
+                1.054,
+                -1.615
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "upper-bolt-lh-1",
+              "partId": "body.structure.slide_ul_upper_bolt",
+              "position": [
+                -0.7966974289510041,
+                1.076,
+                -1.615
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.11,
+                0
+              ]
+            },
+            {
+              "id": "lower-bolt-lh-0",
+              "partId": "body.structure.slide_ul_lower_bolt",
+              "position": [
+                -0.8795344273895777,
+                0.274,
+                -1.615
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.1,
+                0
+              ]
+            },
+            {
+              "id": "lower-bolt-lh-1",
+              "partId": "body.structure.slide_ul_lower_bolt",
+              "position": [
+                -0.8832500670268418,
+                0.293,
+                -1.62
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующий проём кузова и дверь (левая сторона)",
+          "instances": [
+            {
+              "partId": "body.structure.side_roof_rail_lh",
+              "position": [
+                -0.788550019,
+                1.142500818,
+                -2.107479095
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.18,
+                0
+              ],
+              "id": "existing-roof-rail-lh"
+            },
+            {
+              "partId": "body.structure.side_rocker_lh",
+              "position": [
+                -0.904550016,
+                0.170036912,
+                -1.550888002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.22,
+                -0.09,
+                0
+              ],
+              "id": "existing-rocker-lh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_window_frame_lh",
+              "position": [
+                -0.853663236,
+                0.846999973,
+                -2.062607169
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.18,
+                0
+              ],
+              "id": "existing-window-frame-lh"
+            },
+            {
+              "partId": "body.structure.rear_slide_door_inner_lh",
+              "position": [
+                -0.882022679,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0,
+                0
+              ],
+              "id": "existing-inner-door-lh"
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "upper-rail-lh",
+        "upper-stop-lh",
+        "upper-mount-lh",
+        "upper-arm-lh",
+        "upper-support-lh",
+        "upper-wheel-lh",
+        "upper-hub-lh",
+        "upper-pin-lh",
+        "upper-washer-lh",
+        "lower-rail-lh",
+        "lower-stop-lh",
+        "lower-base-lh",
+        "lower-arm-lh",
+        "lower-carrier-lh",
+        "lower-wheel-lh",
+        "lower-hub-lh",
+        "lower-pin-lh",
+        "lower-washer-lh",
+        "lower-guide-wheel-lh",
+        "lower-guide-pin-lh",
+        "lower-guide-support-lh",
+        "upper-bolt-lh-0",
+        "upper-bolt-lh-1",
+        "lower-bolt-lh-0",
+        "lower-bolt-lh-1"
+      ]
+    },
+    {
+      "id": "body_slide_upper_rh",
+      "title": "Верхняя опора правой сдвижной двери Toyota Raum EXZ10",
+      "subtitle": "Монтажная пластина · рычаг · ролики · отдельные втулки и оси",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция верхних и нижних опор сдвижных дверей EXZ10 по каталожным агрегатам и фотографиям первого поколения. Размеры, профиль, зазоры, крепёж и положение осей оценочные, не заводская CAD. Номера агрегатов не являются артикулами внутренних деталей. Статическая компоновка без подтверждённой кинематики, расчёта нагрузки и ремонтных размеров; применимость по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html"
+      ],
+      "direction": [
+        1.25,
+        0.8,
+        0.85
+      ],
+      "groups": [
+        {
+          "id": "rh-upper-unit",
+          "title": "Верхняя опора, ролик и ось правой двери",
+          "instances": [
+            {
+              "id": "upper-mount-rh",
+              "partId": "body.structure.slide_ul_upper_mount_rh",
+              "position": [
+                0.590544641,
+                1.065500021,
+                -1.616999984
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                -0.07,
+                0.06
+              ]
+            },
+            {
+              "id": "upper-arm-rh",
+              "partId": "body.structure.slide_ul_upper_arm_rh",
+              "position": [
+                0.572866797,
+                1.07650739,
+                -1.633295536
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.05,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-support-rh",
+              "partId": "body.structure.slide_ul_upper_support_rh",
+              "position": [
+                0.550549984,
+                1.087800026,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.07,
+                -0.025
+              ]
+            },
+            {
+              "id": "upper-wheel-rh",
+              "partId": "body.structure.slide_ul_upper_wheel_rh",
+              "position": [
+                0.550549984,
+                1.10619998,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-hub-rh",
+              "partId": "body.structure.slide_ul_upper_hub_rh",
+              "position": [
+                0.550549984,
+                1.10619998,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.09,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-pin-rh",
+              "partId": "body.structure.slide_ul_upper_pin_rh",
+              "position": [
+                0.550549984,
+                1.097200036,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.13,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-washer-rh",
+              "partId": "body.structure.slide_ul_upper_washer_rh",
+              "position": [
+                0.550549984,
+                1.100999951,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.1,
+                0.04
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "upper-mount-rh",
+        "upper-arm-rh",
+        "upper-support-rh",
+        "upper-wheel-rh",
+        "upper-hub-rh",
+        "upper-pin-rh",
+        "upper-washer-rh"
+      ]
+    },
+    {
+      "id": "body_slide_lower_rh",
+      "title": "Нижняя опора правой сдвижной двери Toyota Raum EXZ10",
+      "subtitle": "Монтажная пластина · рычаг · ролики · отдельные втулки и оси",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция верхних и нижних опор сдвижных дверей EXZ10 по каталожным агрегатам и фотографиям первого поколения. Размеры, профиль, зазоры, крепёж и положение осей оценочные, не заводская CAD. Номера агрегатов не являются артикулами внутренних деталей. Статическая компоновка без подтверждённой кинематики, расчёта нагрузки и ремонтных размеров; применимость по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html"
+      ],
+      "direction": [
+        1.25,
+        0.8,
+        0.85
+      ],
+      "groups": [
+        {
+          "id": "rh-lower-unit",
+          "title": "Нижняя опора, каретка и ролики правой двери",
+          "instances": [
+            {
+              "id": "lower-base-rh",
+              "partId": "body.structure.slide_ul_lower_base_rh",
+              "position": [
+                0.672059268,
+                0.283499986,
+                -1.619499981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.07,
+                0.055
+              ]
+            },
+            {
+              "id": "lower-arm-rh",
+              "partId": "body.structure.slide_ul_lower_arm_rh",
+              "position": [
+                0.657167196,
+                0.263027534,
+                -1.634964883
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.08,
+                0.015
+              ]
+            },
+            {
+              "id": "lower-carrier-rh",
+              "partId": "body.structure.slide_ul_lower_carrier_rh",
+              "position": [
+                0.666050017,
+                0.236625761,
+                -1.649999976
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.04,
+                -0.025
+              ]
+            },
+            {
+              "id": "lower-wheel-rh",
+              "partId": "body.structure.slide_ul_lower_wheel_rh",
+              "position": [
+                0.641550004,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-hub-rh",
+              "partId": "body.structure.slide_ul_lower_hub_rh",
+              "position": [
+                0.641550004,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-pin-rh",
+              "partId": "body.structure.slide_ul_lower_pin_rh",
+              "position": [
+                0.652549982,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-washer-rh",
+              "partId": "body.structure.slide_ul_lower_washer_rh",
+              "position": [
+                0.646650016,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-guide-wheel-rh",
+              "partId": "body.structure.slide_ul_lower_guide_wheel_rh",
+              "position": [
+                0.643249989,
+                0.23631902,
+                -1.639999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.09,
+                0.04
+              ]
+            },
+            {
+              "id": "lower-guide-pin-rh",
+              "partId": "body.structure.slide_ul_lower_guide_pin_rh",
+              "position": [
+                0.643249989,
+                0.23631902,
+                -1.639999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.14,
+                0.04
+              ]
+            },
+            {
+              "id": "lower-guide-support-rh",
+              "partId": "body.structure.slide_ul_lower_guide_support_rh",
+              "position": [
+                0.651350021,
+                0.231169015,
+                -1.639999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.12,
+                0.04
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "lower-base-rh",
+        "lower-arm-rh",
+        "lower-carrier-rh",
+        "lower-wheel-rh",
+        "lower-hub-rh",
+        "lower-pin-rh",
+        "lower-washer-rh",
+        "lower-guide-wheel-rh",
+        "lower-guide-pin-rh",
+        "lower-guide-support-rh"
+      ]
+    },
+    {
+      "id": "body_slide_upper_lh",
+      "title": "Верхняя опора левой сдвижной двери Toyota Raum EXZ10",
+      "subtitle": "Монтажная пластина · рычаг · ролики · отдельные втулки и оси",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция верхних и нижних опор сдвижных дверей EXZ10 по каталожным агрегатам и фотографиям первого поколения. Размеры, профиль, зазоры, крепёж и положение осей оценочные, не заводская CAD. Номера агрегатов не являются артикулами внутренних деталей. Статическая компоновка без подтверждённой кинематики, расчёта нагрузки и ремонтных размеров; применимость по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html"
+      ],
+      "direction": [
+        -1.25,
+        0.8,
+        0.85
+      ],
+      "groups": [
+        {
+          "id": "lh-upper-unit",
+          "title": "Верхняя опора, ролик и ось левой двери",
+          "instances": [
+            {
+              "id": "upper-mount-lh",
+              "partId": "body.structure.slide_ul_upper_mount_lh",
+              "position": [
+                -0.797444642,
+                1.065500021,
+                -1.616999984
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                -0.07,
+                0.06
+              ]
+            },
+            {
+              "id": "upper-arm-lh",
+              "partId": "body.structure.slide_ul_upper_arm_lh",
+              "position": [
+                -0.779766828,
+                1.07650739,
+                -1.633295536
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.05,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-support-lh",
+              "partId": "body.structure.slide_ul_upper_support_lh",
+              "position": [
+                -0.757449985,
+                1.087800026,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.07,
+                -0.025
+              ]
+            },
+            {
+              "id": "upper-wheel-lh",
+              "partId": "body.structure.slide_ul_upper_wheel_lh",
+              "position": [
+                -0.757449985,
+                1.10619998,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-hub-lh",
+              "partId": "body.structure.slide_ul_upper_hub_lh",
+              "position": [
+                -0.757449985,
+                1.10619998,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.09,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-pin-lh",
+              "partId": "body.structure.slide_ul_upper_pin_lh",
+              "position": [
+                -0.757449985,
+                1.097200036,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.13,
+                0.04
+              ]
+            },
+            {
+              "id": "upper-washer-lh",
+              "partId": "body.structure.slide_ul_upper_washer_lh",
+              "position": [
+                -0.757449985,
+                1.100999951,
+                -1.644999981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.1,
+                0.04
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "upper-mount-lh",
+        "upper-arm-lh",
+        "upper-support-lh",
+        "upper-wheel-lh",
+        "upper-hub-lh",
+        "upper-pin-lh",
+        "upper-washer-lh"
+      ]
+    },
+    {
+      "id": "body_slide_lower_lh",
+      "title": "Нижняя опора левой сдвижной двери Toyota Raum EXZ10",
+      "subtitle": "Монтажная пластина · рычаг · ролики · отдельные втулки и оси",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция верхних и нижних опор сдвижных дверей EXZ10 по каталожным агрегатам и фотографиям первого поколения. Размеры, профиль, зазоры, крепёж и положение осей оценочные, не заводская CAD. Номера агрегатов не являются артикулами внутренних деталей. Статическая компоновка без подтверждённой кинематики, расчёта нагрузки и ремонтных размеров; применимость по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-window-regulator-hinge-05-1997-9705",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-57229.html"
+      ],
+      "direction": [
+        -1.25,
+        0.8,
+        0.85
+      ],
+      "groups": [
+        {
+          "id": "lh-lower-unit",
+          "title": "Нижняя опора, каретка и ролики левой двери",
+          "instances": [
+            {
+              "id": "lower-base-lh",
+              "partId": "body.structure.slide_ul_lower_base_lh",
+              "position": [
+                -0.878959268,
+                0.283499986,
+                -1.619499981
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.07,
+                0.055
+              ]
+            },
+            {
+              "id": "lower-arm-lh",
+              "partId": "body.structure.slide_ul_lower_arm_lh",
+              "position": [
+                -0.864067197,
+                0.263027534,
+                -1.634964883
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.08,
+                0.015
+              ]
+            },
+            {
+              "id": "lower-carrier-lh",
+              "partId": "body.structure.slide_ul_lower_carrier_lh",
+              "position": [
+                -0.872950017,
+                0.236625761,
+                -1.649999976
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.04,
+                -0.025
+              ]
+            },
+            {
+              "id": "lower-wheel-lh",
+              "partId": "body.structure.slide_ul_lower_wheel_lh",
+              "position": [
+                -0.848450005,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-hub-lh",
+              "partId": "body.structure.slide_ul_lower_hub_lh",
+              "position": [
+                -0.848450005,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-pin-lh",
+              "partId": "body.structure.slide_ul_lower_pin_lh",
+              "position": [
+                -0.859449983,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-washer-lh",
+              "partId": "body.structure.slide_ul_lower_washer_lh",
+              "position": [
+                -0.853550017,
+                0.236901835,
+                -1.659000039
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                -0.08,
+                -0.04
+              ]
+            },
+            {
+              "id": "lower-guide-wheel-lh",
+              "partId": "body.structure.slide_ul_lower_guide_wheel_lh",
+              "position": [
+                -0.850149989,
+                0.23631902,
+                -1.639999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.09,
+                0.04
+              ]
+            },
+            {
+              "id": "lower-guide-pin-lh",
+              "partId": "body.structure.slide_ul_lower_guide_pin_lh",
+              "position": [
+                -0.850149989,
+                0.23631902,
+                -1.639999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.14,
+                0.04
+              ]
+            },
+            {
+              "id": "lower-guide-support-lh",
+              "partId": "body.structure.slide_ul_lower_guide_support_lh",
+              "position": [
+                -0.858250022,
+                0.231169015,
+                -1.639999986
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.12,
+                0.04
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "lower-base-lh",
+        "lower-arm-lh",
+        "lower-carrier-lh",
+        "lower-wheel-lh",
+        "lower-hub-lh",
+        "lower-pin-lh",
+        "lower-washer-lh",
+        "lower-guide-wheel-lh",
+        "lower-guide-pin-lh",
+        "lower-guide-support-lh"
+      ]
     }
   ]
 }
