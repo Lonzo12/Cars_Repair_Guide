@@ -3,10 +3,10 @@ import fs from 'node:fs';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_front_door_links'),r=getAssembly(vid,'body_front_door_link_rh'),l=getAssembly(vid,'body_front_door_link_lh');
-for(const [x,n,v,u] of [[a,56,42,32],[r,28,21,20],[l,28,21,20],[car,5924,3057,2572]]){
+for(const [x,n,v,u] of [[a,56,42,32],[r,28,21,20],[l,28,21,20],[car,5932,3060,2580]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2684);
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2692);
 const np=parts.filter(p=>p.id.startsWith('body.structure.door_link_'));assert.equal(np.length,19);
 for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(a);
@@ -29,5 +29,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(21);await p.context().setOffline(false);
  await p.goto(root+'/'+partHref(vid,'body.structure.door_link_remote_link_rh'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert.deepEqual(errors,[]);
- console.log('BODY_DOOR_LINK_BROWSER_PASS: 2684 catalog models, 19 new models; 42 physical instances, 14 canonical door contexts; static links, guide mounts, anti-rattle sleeves and knobs, local assemblies, explode, mobile and offline');
+ console.log('BODY_DOOR_LINK_BROWSER_PASS: 2692 catalog models, 19 new models; 42 physical instances, 14 canonical door contexts; static links, guide mounts, anti-rattle sleeves and knobs, local assemblies, explode, mobile and offline');
 }finally{await browser.close()}

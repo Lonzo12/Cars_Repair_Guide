@@ -202551,6 +202551,306 @@
         "mount-screw-1",
         "mount-screw-2"
       ]
+    },
+    {
+      "id": "body_back_door_shell",
+      "title": "Кузовные панели задней двери Toyota Raum EXZ10",
+      "subtitle": "Распашная дверь · штамповки · проём стекла · усилители",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция задней распашной двери EXZ10 по EPC 6708/6709 (петли справа, замок и наружная ручка слева), руководству и фотографиям снятой двери. Наружная панель имеет настоящий проём заднего стекла, вдавленное место номерного знака, отверстия ручки, дворника и подсветки. Внутренняя штамповка имеет отдельные технологические проёмы, крепёжные гнёзда и условные усилители. Геометрия, размеры, форма штамповок, положения отверстий, материал и посадка оценочные; 67005 — узел двери, внутренние панели и усилители не отдельные подтверждённые OEM-номера. Не заводская CAD, применимость уточнять по VIN. Петли, замок и стекло добавляются отдельными узлами; открывание/прочность не подтверждены.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/back-door-panel-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/back-door-lock-handle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/42b/42b014b48c6031325f8fab22705845c3.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=142",
+        "https://img5.lalafo.com/i/posters/original/68/0f/d8/ac10af51ba5e7707838736f709.jpeg",
+        "https://static.baza.drom.ru/drom/1739797924529_bulletin",
+        "https://static.baza.drom.ru/drom/1739797925692_bulletin",
+        "https://static.baza.drom.ru/drom/1739797928010_bulletin",
+        "https://static.baza.drom.ru/drom/1739797929165_bulletin"
+      ],
+      "direction": [
+        0.65,
+        0.4,
+        -1.65
+      ],
+      "groups": [
+        {
+          "id": "shell",
+          "title": "Наружная и внутренняя штампованные панели",
+          "instances": [
+            {
+              "id": "outer-panel",
+              "partId": "body.structure.back_door_outer_panel",
+              "position": [
+                -0.10345,
+                0.796500012,
+                -3.281939626
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.28
+              ]
+            },
+            {
+              "id": "inner-panel",
+              "partId": "body.structure.back_door_inner_panel",
+              "position": [
+                -0.10345,
+                0.796499997,
+                -3.260500908
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.06,
+                0.24
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reinforcement",
+          "title": "Фланец и усилители",
+          "instances": [
+            {
+              "id": "window-seat",
+              "partId": "body.structure.back_door_window_seat",
+              "position": [
+                -0.10345003,
+                0.896499991,
+                -3.269490242
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                0.13
+              ]
+            },
+            {
+              "id": "upper-reinforcement",
+              "partId": "body.structure.back_door_upper_reinforcement",
+              "position": [
+                -0.10345,
+                1.138000011,
+                -3.13988328
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.23,
+                0.17
+              ]
+            },
+            {
+              "id": "lower-reinforcement",
+              "partId": "body.structure.back_door_lower_reinforcement",
+              "position": [
+                -0.103449985,
+                0.464999989,
+                -3.408899903
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.18,
+                0.14
+              ]
+            },
+            {
+              "id": "hinge-reinforcement-upper",
+              "partId": "body.structure.back_door_hinge_reinforcement_upper",
+              "position": [
+                0.538550019,
+                0.775000006,
+                -3.326669097
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0.05,
+                0.12
+              ]
+            },
+            {
+              "id": "hinge-reinforcement-lower",
+              "partId": "body.structure.back_door_hinge_reinforcement_lower",
+              "position": [
+                0.550550014,
+                0.50500001,
+                -3.403303385
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0.05,
+                0.12
+              ]
+            },
+            {
+              "id": "latch-reinforcement",
+              "partId": "body.structure.back_door_latch_reinforcement",
+              "position": [
+                -0.767450005,
+                0.550999999,
+                -3.402451754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.04,
+                0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-context",
+          "title": "Существующие задние боковины и проём крыши",
+          "instances": [
+            {
+              "id": "existing-0",
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.26,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "existing-1",
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.26,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "existing-2",
+              "partId": "body.structure.roof_back_opening_header",
+              "position": [
+                -0.10345,
+                1.140501022,
+                -3.066077948
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "existing-3",
+              "partId": "body.structure.roof_panel",
+              "position": [
+                -0.10345,
+                1.161374986,
+                -2.069999993
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.28,
+                0
+              ]
+            },
+            {
+              "id": "existing-4",
+              "partId": "body.structure.floor_lower_back_panel",
+              "position": [
+                -0.10345,
+                0.335,
+                -3.400314
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.16,
+                -0.45
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "outer-panel",
+        "inner-panel",
+        "window-seat",
+        "upper-reinforcement",
+        "lower-reinforcement",
+        "hinge-reinforcement-upper",
+        "hinge-reinforcement-lower",
+        "latch-reinforcement"
+      ]
     }
   ]
 }
