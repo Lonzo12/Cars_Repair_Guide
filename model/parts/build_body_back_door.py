@@ -151,6 +151,8 @@ for x,y in hinge_sites:
   cut(inn,zhole('_right_hinge_mount_bore',x,y+dy,4.6))
 latch_mounts=[(8,-18),(-7,0),(8,18)]
 for dx,dy in latch_mounts:cut(inn,zhole('_left_latch_mount_bore',CX-664+dx,551+dy,3.7))
+# Three rear wiper carrier mounting bores around the central service opening.
+for dx,dy in [(-57,-48),(49,42),(145,-48)]:cut(inn,zhole('_rear_wiper_carrier_mount',CX+83+dx,615+dy,3.65))
 cut(inn,zhole('_lower_buffer_stem_bore',CX-568,488,5.5))
 for xx in (CX-636-13,CX-636+13):cut(inn,zhole('_rear_locator_mount',xx,494,3.7))
 rr_cut(inn,'_rear_check_strap_passage',CX+646,610,34,15,4)
