@@ -180994,6 +180994,1580 @@
         "existing-shoe-lh",
         "existing-shoe-pad-lh"
       ]
+    },
+    {
+      "id": "body_slide_handles",
+      "title": "Наружные ручки задних сдвижных дверей Toyota Raum EXZ10",
+      "subtitle": "Наружная ручка · утопленная чашка · опорная пластина · шарниры и крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция наружных ручек задних сдвижных дверей EXZ10. Каталог подтверждает отдельные правый и левый узлы, фотографии автомобиля — горизонтальное расположение под линией остекления. Размеры, выемка, опорная пластина, шарниры и крепления оценочные. Чёрное исполнение; существуют цветовые варианты. Не заводская CAD, не проверены ход, нагрузка или монтаж; детали замка и секретного механизма не реконструированы. Уточнять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-lock-handle-05-1997-9705",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6706/illustration/670679E",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://sp.beforward.jp/toyota/raum/bf35969/id/29587/"
+      ],
+      "direction": [
+        1.5,
+        0.45,
+        0.65
+      ],
+      "groups": [
+        {
+          "id": "rh-outer",
+          "title": "Рамка, чашка, ручка и прокладка правой сдвижной двери",
+          "instances": [
+            {
+              "id": "gasket-rh",
+              "partId": "body.structure.slide_handle_gasket_rh",
+              "position": [
+                0.727645487,
+                0.522000015,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.033,
+                -0.033,
+                0
+              ]
+            },
+            {
+              "id": "bezel-rh",
+              "partId": "body.structure.slide_handle_bezel_rh",
+              "position": [
+                0.731098175,
+                0.521999985,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.077,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "finger-bowl-rh",
+              "partId": "body.structure.slide_handle_finger_bowl_rh",
+              "position": [
+                0.722247779,
+                0.521999985,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.048,
+                -0.064,
+                0
+              ]
+            },
+            {
+              "id": "paddle-rh",
+              "partId": "body.structure.slide_handle_paddle_rh",
+              "position": [
+                0.732972831,
+                0.52957502,
+                -1.683999956
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.118,
+                0.061,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-inner",
+          "title": "Опора, шарниры, пружина и крепёж правой сдвижной двери",
+          "instances": [
+            {
+              "id": "support-rh",
+              "partId": "body.structure.slide_handle_support_rh",
+              "position": [
+                0.723565519,
+                0.521999985,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.015,
+                0
+              ]
+            },
+            {
+              "id": "hinge-pin-0-rh",
+              "partId": "body.structure.slide_handle_long_hinge_pin",
+              "position": [
+                0.728240708,
+                0.526,
+                -1.718
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.035,
+                -0.048
+              ]
+            },
+            {
+              "id": "hinge-spacer-0-0-rh",
+              "partId": "body.structure.slide_handle_hinge_spacer",
+              "position": [
+                0.728240708,
+                0.526,
+                -1.7206
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.042,
+                0.055,
+                -0.034
+              ]
+            },
+            {
+              "id": "hinge-spacer-0-1-rh",
+              "partId": "body.structure.slide_handle_hinge_spacer",
+              "position": [
+                0.728240708,
+                0.526,
+                -1.7154
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.042,
+                0.055,
+                0.034
+              ]
+            },
+            {
+              "id": "hinge-pin-1-rh",
+              "partId": "body.structure.slide_handle_hinge_pin",
+              "position": [
+                0.728497198,
+                0.526,
+                -1.65
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.035,
+                0.048
+              ]
+            },
+            {
+              "id": "hinge-spacer-1-0-rh",
+              "partId": "body.structure.slide_handle_hinge_spacer",
+              "position": [
+                0.728497198,
+                0.526,
+                -1.6526
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.042,
+                0.055,
+                -0.034
+              ]
+            },
+            {
+              "id": "hinge-spacer-1-1-rh",
+              "partId": "body.structure.slide_handle_hinge_spacer",
+              "position": [
+                0.728497198,
+                0.526,
+                -1.6474
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.042,
+                0.055,
+                0.034
+              ]
+            },
+            {
+              "id": "return-spring-rh",
+              "partId": "body.structure.slide_handle_return_spring",
+              "position": [
+                0.728240708,
+                0.526,
+                -1.7065
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.055,
+                -0.05
+              ]
+            },
+            {
+              "id": "hinge-fork-rh",
+              "partId": "body.structure.slide_handle_hinge_fork_rh",
+              "position": [
+                0.727468967,
+                0.526000023,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.092,
+                0.046,
+                0
+              ]
+            },
+            {
+              "id": "mount-washer-0-rh",
+              "partId": "body.structure.slide_handle_mount_washer",
+              "position": [
+                0.721847274,
+                0.516,
+                -1.745
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.036,
+                -0.04
+              ]
+            },
+            {
+              "id": "mount-screw-0-rh",
+              "partId": "body.structure.slide_handle_mount_screw",
+              "position": [
+                0.727747274,
+                0.516,
+                -1.745
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.112,
+                -0.046,
+                -0.055
+              ]
+            },
+            {
+              "id": "mount-washer-1-rh",
+              "partId": "body.structure.slide_handle_mount_washer",
+              "position": [
+                0.722177389,
+                0.516,
+                -1.62
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.036,
+                0.04
+              ]
+            },
+            {
+              "id": "mount-screw-1-rh",
+              "partId": "body.structure.slide_handle_mount_screw",
+              "position": [
+                0.728077389,
+                0.516,
+                -1.62
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.112,
+                -0.046,
+                0.055
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-outer",
+          "title": "Рамка, чашка, ручка и прокладка левой сдвижной двери",
+          "instances": [
+            {
+              "id": "gasket-lh",
+              "partId": "body.structure.slide_handle_gasket_lh",
+              "position": [
+                -0.934545487,
+                0.522000015,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.033,
+                -0.033,
+                0
+              ]
+            },
+            {
+              "id": "bezel-lh",
+              "partId": "body.structure.slide_handle_bezel_lh",
+              "position": [
+                -0.937998176,
+                0.521999985,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.077,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "finger-bowl-lh",
+              "partId": "body.structure.slide_handle_finger_bowl_lh",
+              "position": [
+                -0.92914778,
+                0.521999985,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.048,
+                -0.064,
+                0
+              ]
+            },
+            {
+              "id": "paddle-lh",
+              "partId": "body.structure.slide_handle_paddle_lh",
+              "position": [
+                -0.939872831,
+                0.52957502,
+                -1.683999956
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.118,
+                0.061,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-inner",
+          "title": "Опора, шарниры, пружина и крепёж левой сдвижной двери",
+          "instances": [
+            {
+              "id": "support-lh",
+              "partId": "body.structure.slide_handle_support_lh",
+              "position": [
+                -0.930465519,
+                0.521999985,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.015,
+                0
+              ]
+            },
+            {
+              "id": "hinge-pin-0-lh",
+              "partId": "body.structure.slide_handle_long_hinge_pin",
+              "position": [
+                -0.935140708,
+                0.526,
+                -1.718
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.035,
+                -0.048
+              ]
+            },
+            {
+              "id": "hinge-spacer-0-0-lh",
+              "partId": "body.structure.slide_handle_hinge_spacer",
+              "position": [
+                -0.935140708,
+                0.526,
+                -1.7206
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.042,
+                0.055,
+                -0.034
+              ]
+            },
+            {
+              "id": "hinge-spacer-0-1-lh",
+              "partId": "body.structure.slide_handle_hinge_spacer",
+              "position": [
+                -0.935140708,
+                0.526,
+                -1.7154
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.042,
+                0.055,
+                0.034
+              ]
+            },
+            {
+              "id": "hinge-pin-1-lh",
+              "partId": "body.structure.slide_handle_hinge_pin",
+              "position": [
+                -0.935397198,
+                0.526,
+                -1.65
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.035,
+                0.048
+              ]
+            },
+            {
+              "id": "hinge-spacer-1-0-lh",
+              "partId": "body.structure.slide_handle_hinge_spacer",
+              "position": [
+                -0.935397198,
+                0.526,
+                -1.6526
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.042,
+                0.055,
+                -0.034
+              ]
+            },
+            {
+              "id": "hinge-spacer-1-1-lh",
+              "partId": "body.structure.slide_handle_hinge_spacer",
+              "position": [
+                -0.935397198,
+                0.526,
+                -1.6474
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.042,
+                0.055,
+                0.034
+              ]
+            },
+            {
+              "id": "return-spring-lh",
+              "partId": "body.structure.slide_handle_return_spring",
+              "position": [
+                -0.935140708,
+                0.526,
+                -1.7065
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.055,
+                -0.05
+              ]
+            },
+            {
+              "id": "hinge-fork-lh",
+              "partId": "body.structure.slide_handle_hinge_fork_lh",
+              "position": [
+                -0.934368968,
+                0.526000023,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.092,
+                0.046,
+                0
+              ]
+            },
+            {
+              "id": "mount-washer-0-lh",
+              "partId": "body.structure.slide_handle_mount_washer",
+              "position": [
+                -0.928747274,
+                0.516,
+                -1.745
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.036,
+                -0.04
+              ]
+            },
+            {
+              "id": "mount-screw-0-lh",
+              "partId": "body.structure.slide_handle_mount_screw",
+              "position": [
+                -0.934647274,
+                0.516,
+                -1.745
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.112,
+                -0.046,
+                -0.055
+              ]
+            },
+            {
+              "id": "mount-washer-1-lh",
+              "partId": "body.structure.slide_handle_mount_washer",
+              "position": [
+                -0.929077389,
+                0.516,
+                -1.62
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.036,
+                0.04
+              ]
+            },
+            {
+              "id": "mount-screw-1-lh",
+              "partId": "body.structure.slide_handle_mount_screw",
+              "position": [
+                -0.934977389,
+                0.516,
+                -1.62
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.112,
+                -0.046,
+                0.055
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующая наружная панель правой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-outer-rh",
+              "partId": "body.structure.rear_slide_door_outer_rh",
+              "position": [
+                0.715002865,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующая наружная панель левой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-outer-lh",
+              "partId": "body.structure.rear_slide_door_outer_lh",
+              "position": [
+                -0.922879726,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "gasket-rh",
+        "bezel-rh",
+        "finger-bowl-rh",
+        "paddle-rh",
+        "support-rh",
+        "hinge-pin-0-rh",
+        "hinge-spacer-0-0-rh",
+        "hinge-spacer-0-1-rh",
+        "hinge-pin-1-rh",
+        "hinge-spacer-1-0-rh",
+        "hinge-spacer-1-1-rh",
+        "return-spring-rh",
+        "hinge-fork-rh",
+        "mount-washer-0-rh",
+        "mount-screw-0-rh",
+        "mount-washer-1-rh",
+        "mount-screw-1-rh",
+        "gasket-lh",
+        "bezel-lh",
+        "finger-bowl-lh",
+        "paddle-lh",
+        "support-lh",
+        "hinge-pin-0-lh",
+        "hinge-spacer-0-0-lh",
+        "hinge-spacer-0-1-lh",
+        "hinge-pin-1-lh",
+        "hinge-spacer-1-0-lh",
+        "hinge-spacer-1-1-lh",
+        "return-spring-lh",
+        "hinge-fork-lh",
+        "mount-washer-0-lh",
+        "mount-screw-0-lh",
+        "mount-washer-1-lh",
+        "mount-screw-1-lh"
+      ]
+    },
+    {
+      "id": "body_slide_handle_rh",
+      "title": "Наружная ручка правой сдвижной двери",
+      "subtitle": "Наружная ручка · утопленная чашка · опорная пластина · шарниры и крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция наружных ручек задних сдвижных дверей EXZ10. Каталог подтверждает отдельные правый и левый узлы, фотографии автомобиля — горизонтальное расположение под линией остекления. Размеры, выемка, опорная пластина, шарниры и крепления оценочные. Чёрное исполнение; существуют цветовые варианты. Не заводская CAD, не проверены ход, нагрузка или монтаж; детали замка и секретного механизма не реконструированы. Уточнять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-lock-handle-05-1997-9705",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6706/illustration/670679E",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://sp.beforward.jp/toyota/raum/bf35969/id/29587/"
+      ],
+      "direction": [
+        1.5,
+        0.35,
+        0.65
+      ],
+      "groups": [
+        {
+          "id": "rh-outer",
+          "title": "Рамка, чашка, ручка и прокладка правой сдвижной двери",
+          "instances": [
+            {
+              "id": "gasket-rh",
+              "partId": "body.structure.slide_handle_gasket_rh",
+              "position": [
+                0.727645487,
+                0.522000015,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.033,
+                -0.033,
+                0
+              ]
+            },
+            {
+              "id": "bezel-rh",
+              "partId": "body.structure.slide_handle_bezel_rh",
+              "position": [
+                0.731098175,
+                0.521999985,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.077,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "finger-bowl-rh",
+              "partId": "body.structure.slide_handle_finger_bowl_rh",
+              "position": [
+                0.722247779,
+                0.521999985,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.048,
+                -0.064,
+                0
+              ]
+            },
+            {
+              "id": "paddle-rh",
+              "partId": "body.structure.slide_handle_paddle_rh",
+              "position": [
+                0.732972831,
+                0.52957502,
+                -1.683999956
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.118,
+                0.061,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-inner",
+          "title": "Опора, шарниры, пружина и крепёж правой сдвижной двери",
+          "instances": [
+            {
+              "id": "support-rh",
+              "partId": "body.structure.slide_handle_support_rh",
+              "position": [
+                0.723565519,
+                0.521999985,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.015,
+                0
+              ]
+            },
+            {
+              "id": "hinge-pin-0-rh",
+              "partId": "body.structure.slide_handle_long_hinge_pin",
+              "position": [
+                0.728240708,
+                0.526,
+                -1.718
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.035,
+                -0.048
+              ]
+            },
+            {
+              "id": "hinge-spacer-0-0-rh",
+              "partId": "body.structure.slide_handle_hinge_spacer",
+              "position": [
+                0.728240708,
+                0.526,
+                -1.7206
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.042,
+                0.055,
+                -0.034
+              ]
+            },
+            {
+              "id": "hinge-spacer-0-1-rh",
+              "partId": "body.structure.slide_handle_hinge_spacer",
+              "position": [
+                0.728240708,
+                0.526,
+                -1.7154
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.042,
+                0.055,
+                0.034
+              ]
+            },
+            {
+              "id": "hinge-pin-1-rh",
+              "partId": "body.structure.slide_handle_hinge_pin",
+              "position": [
+                0.728497198,
+                0.526,
+                -1.65
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.035,
+                0.048
+              ]
+            },
+            {
+              "id": "hinge-spacer-1-0-rh",
+              "partId": "body.structure.slide_handle_hinge_spacer",
+              "position": [
+                0.728497198,
+                0.526,
+                -1.6526
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.042,
+                0.055,
+                -0.034
+              ]
+            },
+            {
+              "id": "hinge-spacer-1-1-rh",
+              "partId": "body.structure.slide_handle_hinge_spacer",
+              "position": [
+                0.728497198,
+                0.526,
+                -1.6474
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.042,
+                0.055,
+                0.034
+              ]
+            },
+            {
+              "id": "return-spring-rh",
+              "partId": "body.structure.slide_handle_return_spring",
+              "position": [
+                0.728240708,
+                0.526,
+                -1.7065
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.055,
+                -0.05
+              ]
+            },
+            {
+              "id": "hinge-fork-rh",
+              "partId": "body.structure.slide_handle_hinge_fork_rh",
+              "position": [
+                0.727468967,
+                0.526000023,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.092,
+                0.046,
+                0
+              ]
+            },
+            {
+              "id": "mount-washer-0-rh",
+              "partId": "body.structure.slide_handle_mount_washer",
+              "position": [
+                0.721847274,
+                0.516,
+                -1.745
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.036,
+                -0.04
+              ]
+            },
+            {
+              "id": "mount-screw-0-rh",
+              "partId": "body.structure.slide_handle_mount_screw",
+              "position": [
+                0.727747274,
+                0.516,
+                -1.745
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.112,
+                -0.046,
+                -0.055
+              ]
+            },
+            {
+              "id": "mount-washer-1-rh",
+              "partId": "body.structure.slide_handle_mount_washer",
+              "position": [
+                0.722177389,
+                0.516,
+                -1.62
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.036,
+                0.04
+              ]
+            },
+            {
+              "id": "mount-screw-1-rh",
+              "partId": "body.structure.slide_handle_mount_screw",
+              "position": [
+                0.728077389,
+                0.516,
+                -1.62
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.112,
+                -0.046,
+                0.055
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующая наружная панель правой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-outer-rh",
+              "partId": "body.structure.rear_slide_door_outer_rh",
+              "position": [
+                0.715002865,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "gasket-rh",
+        "bezel-rh",
+        "finger-bowl-rh",
+        "paddle-rh",
+        "support-rh",
+        "hinge-pin-0-rh",
+        "hinge-spacer-0-0-rh",
+        "hinge-spacer-0-1-rh",
+        "hinge-pin-1-rh",
+        "hinge-spacer-1-0-rh",
+        "hinge-spacer-1-1-rh",
+        "return-spring-rh",
+        "hinge-fork-rh",
+        "mount-washer-0-rh",
+        "mount-screw-0-rh",
+        "mount-washer-1-rh",
+        "mount-screw-1-rh"
+      ]
+    },
+    {
+      "id": "body_slide_handle_lh",
+      "title": "Наружная ручка левой сдвижной двери",
+      "subtitle": "Наружная ручка · утопленная чашка · опорная пластина · шарниры и крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция наружных ручек задних сдвижных дверей EXZ10. Каталог подтверждает отдельные правый и левый узлы, фотографии автомобиля — горизонтальное расположение под линией остекления. Размеры, выемка, опорная пластина, шарниры и крепления оценочные. Чёрное исполнение; существуют цветовые варианты. Не заводская CAD, не проверены ход, нагрузка или монтаж; детали замка и секретного механизма не реконструированы. Уточнять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-lock-handle-05-1997-9705",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6706/illustration/670679E",
+        "https://www.drom.ru/reviews/toyota/raum/37879/",
+        "https://sp.beforward.jp/toyota/raum/bf35969/id/29587/"
+      ],
+      "direction": [
+        -1.5,
+        0.35,
+        0.65
+      ],
+      "groups": [
+        {
+          "id": "lh-outer",
+          "title": "Рамка, чашка, ручка и прокладка левой сдвижной двери",
+          "instances": [
+            {
+              "id": "gasket-lh",
+              "partId": "body.structure.slide_handle_gasket_lh",
+              "position": [
+                -0.934545487,
+                0.522000015,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.033,
+                -0.033,
+                0
+              ]
+            },
+            {
+              "id": "bezel-lh",
+              "partId": "body.structure.slide_handle_bezel_lh",
+              "position": [
+                -0.937998176,
+                0.521999985,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.077,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "finger-bowl-lh",
+              "partId": "body.structure.slide_handle_finger_bowl_lh",
+              "position": [
+                -0.92914778,
+                0.521999985,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.048,
+                -0.064,
+                0
+              ]
+            },
+            {
+              "id": "paddle-lh",
+              "partId": "body.structure.slide_handle_paddle_lh",
+              "position": [
+                -0.939872831,
+                0.52957502,
+                -1.683999956
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.118,
+                0.061,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-inner",
+          "title": "Опора, шарниры, пружина и крепёж левой сдвижной двери",
+          "instances": [
+            {
+              "id": "support-lh",
+              "partId": "body.structure.slide_handle_support_lh",
+              "position": [
+                -0.930465519,
+                0.521999985,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.015,
+                0
+              ]
+            },
+            {
+              "id": "hinge-pin-0-lh",
+              "partId": "body.structure.slide_handle_long_hinge_pin",
+              "position": [
+                -0.935140708,
+                0.526,
+                -1.718
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.035,
+                -0.048
+              ]
+            },
+            {
+              "id": "hinge-spacer-0-0-lh",
+              "partId": "body.structure.slide_handle_hinge_spacer",
+              "position": [
+                -0.935140708,
+                0.526,
+                -1.7206
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.042,
+                0.055,
+                -0.034
+              ]
+            },
+            {
+              "id": "hinge-spacer-0-1-lh",
+              "partId": "body.structure.slide_handle_hinge_spacer",
+              "position": [
+                -0.935140708,
+                0.526,
+                -1.7154
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.042,
+                0.055,
+                0.034
+              ]
+            },
+            {
+              "id": "hinge-pin-1-lh",
+              "partId": "body.structure.slide_handle_hinge_pin",
+              "position": [
+                -0.935397198,
+                0.526,
+                -1.65
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.035,
+                0.048
+              ]
+            },
+            {
+              "id": "hinge-spacer-1-0-lh",
+              "partId": "body.structure.slide_handle_hinge_spacer",
+              "position": [
+                -0.935397198,
+                0.526,
+                -1.6526
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.042,
+                0.055,
+                -0.034
+              ]
+            },
+            {
+              "id": "hinge-spacer-1-1-lh",
+              "partId": "body.structure.slide_handle_hinge_spacer",
+              "position": [
+                -0.935397198,
+                0.526,
+                -1.6474
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.042,
+                0.055,
+                0.034
+              ]
+            },
+            {
+              "id": "return-spring-lh",
+              "partId": "body.structure.slide_handle_return_spring",
+              "position": [
+                -0.935140708,
+                0.526,
+                -1.7065
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.055,
+                -0.05
+              ]
+            },
+            {
+              "id": "hinge-fork-lh",
+              "partId": "body.structure.slide_handle_hinge_fork_lh",
+              "position": [
+                -0.934368968,
+                0.526000023,
+                -1.684000015
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.092,
+                0.046,
+                0
+              ]
+            },
+            {
+              "id": "mount-washer-0-lh",
+              "partId": "body.structure.slide_handle_mount_washer",
+              "position": [
+                -0.928747274,
+                0.516,
+                -1.745
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.036,
+                -0.04
+              ]
+            },
+            {
+              "id": "mount-screw-0-lh",
+              "partId": "body.structure.slide_handle_mount_screw",
+              "position": [
+                -0.934647274,
+                0.516,
+                -1.745
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.112,
+                -0.046,
+                -0.055
+              ]
+            },
+            {
+              "id": "mount-washer-1-lh",
+              "partId": "body.structure.slide_handle_mount_washer",
+              "position": [
+                -0.929077389,
+                0.516,
+                -1.62
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.036,
+                0.04
+              ]
+            },
+            {
+              "id": "mount-screw-1-lh",
+              "partId": "body.structure.slide_handle_mount_screw",
+              "position": [
+                -0.934977389,
+                0.516,
+                -1.62
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.112,
+                -0.046,
+                0.055
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующая наружная панель левой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-outer-lh",
+              "partId": "body.structure.rear_slide_door_outer_lh",
+              "position": [
+                -0.922879726,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "gasket-lh",
+        "bezel-lh",
+        "finger-bowl-lh",
+        "paddle-lh",
+        "support-lh",
+        "hinge-pin-0-lh",
+        "hinge-spacer-0-0-lh",
+        "hinge-spacer-0-1-lh",
+        "hinge-pin-1-lh",
+        "hinge-spacer-1-0-lh",
+        "hinge-spacer-1-1-lh",
+        "return-spring-lh",
+        "hinge-fork-lh",
+        "mount-washer-0-lh",
+        "mount-screw-0-lh",
+        "mount-washer-1-lh",
+        "mount-screw-1-lh"
+      ]
     }
   ]
 }
