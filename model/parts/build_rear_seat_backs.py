@@ -99,6 +99,14 @@ def surface(cover=False):
  # Remove unused bottom boundary vertices only if any remain.
  used=sorted(set(k for f in F for k in f));remap={k:i for i,k in enumerate(used)};V=[V[k] for k in used];F=[tuple(remap[k] for k in f) for f in F]
  F,M=tri(F,M);return V,F,M
+def adjuster_openings(q,fw):
+ # Real lower-edge reliefs for the EPC adjuster plates and pin. The
+ # dimensions are illustrative, shared by foam and separate cloth shell.
+ for sg in (-1,1):
+  c=box('_recliner_lower_edge_relief',T(sg*(fw-14),39,-24),(31.3,132.7,75.3),foam,0)
+  c.rotation_euler.x=-TH
+  cut(q,c)
+ bpy.context.view_layer.objects.active=q;tr=q.modifiers.new('Triangulated adjuster relief','TRIANGULATE');bpy.ops.object.modifier_apply(modifier=tr.name)
 def guide_openings(q,r):
  # Real apertures for future plastic guide inserts; a chamfer/collar is
  # not added until its own model is created. Through bore in the cover
@@ -130,14 +138,20 @@ for SIDE,LABEL,CXSEAT,W,GUIDE_X,PADREF,COVREF in sides:
  pts += [T(fw-42+42*cos(a),441+42*sin(a),-15) for a in [pi/2-pi/2*j/24 for j in range(1,25)]]
  pts.append(T(fw,58,-15))
  obs=[hollow_tube(SIDE+'.rear_backrest.integral_open_tubular_U_frame',pts,7.25,5.35,frame)]
- L=rr(0,80,2*fw-15,29,6)
- H=[rr(x,80,(2*fw-53)/3,12,4.5) for x in (-fw*.58,0,fw*.58)]
+ # Integral pierced mounting ears for the catalogue's separate reclining
+ # adjusters. Two bolt bores per ear; original educational geometry.
+ for sg in (-1,1):
+  inward=-sg
+  LUG=cap_hull((30,-15),(80,-15),10.5,10.5)
+  obs.append(pierced(SIDE+'.integral_adjuster_mount_ear_'+str(sg),LUG,[circle(s,-15,5.35,64) for s in (30,80)],lambda s,d,h:T(sg*fw+inward*(7.50+h),s,d),3.0,frame))
+ L=rr(0,115,2*fw-15,29,6)
+ H=[rr(x,115,(2*fw-53)/3,12,4.5) for x in (-fw*.58,0,fw*.58)]
  obs.append(pierced(SIDE+'.rear_backrest.integral_pierced_lower_crossbrace',L,H,lambda x,s,d:T(x,s,-18.0+d),2.4,frame))
  if SIDE=='lh':
   # Additional thin center rear stiffener on the wide frame, behind
   # the seatback transverse springs (not a separate part in the EPC).
   obs.append(hollow_tube('lh.rear_backrest.integral_center_stiffener',[T(0,101,-30.0),T(0,472,-30.0)],4.7,3.1,frame,normal=(1,0,0),N=32))
- finish('frame-'+SIDE,obs,'Каркас '+LABEL+' спинки заднего сиденья (учебная реконструкция)','Original rear seatback frame '+SIDE.upper(),'Часть сборки раздельной спинки; точная внутренняя конструкция не подтверждена',(0,600,0))
+ finish('frame-'+SIDE,obs,'Каркас '+LABEL+' спинки заднего сиденья (учебная реконструкция)','Original rear seatback frame '+SIDE.upper(),'71017-46010' if SIDE=='rh' else '71018-46020',(0,600,0))
  place('frame-'+SIDE,'frame-'+SIDE,CXSEAT,BZ,SIDE,'frame',[0,0,-.20])
  points=[T(-fw+8.2+(2*fw-16.4)*j/180,7.2*sin(2*pi*j/(21 if SIDE=='lh' else 30))*min(1,j/12,(180-j)/12),-15) for j in range(181)]
  finish('spring-'+SIDE,[tube(SIDE+'.rear_backrest.transverse_sinuous_wire',points,1.8,support,False,16)],'Упругая проволока '+LABEL+' задней спинки (схема)','Illustrative rear seatback support wire '+SIDE.upper(),'Внутренняя часть каркаса; число и форма условные',(0,BY,0))
@@ -148,6 +162,7 @@ for SIDE,LABEL,CXSEAT,W,GUIDE_X,PADREF,COVREF in sides:
  datum.append(dict(side=SIDE,cx=CXSEAT,width=W*2,guideX=GUIDE_X))
  V,F,_=surface(False);q=mesh('backrest.closed_molded_foam_pad_with_rear_cavity',V,F,foam,True)
  guide_openings(q,9.15)
+ adjuster_openings(q,fw)
  finish('pad-'+SIDE,[q],'Формованная подушка '+LABEL+' спинки заднего сиденья','Molded rear seatback foam pad '+SIDE.upper(),PADREF,(0,600,0))
  place('pad-'+SIDE,'pad-'+SIDE,CXSEAT,BZ,SIDE,'pad',[0,.04,.14])
  V,F,M=surface(True)
@@ -171,6 +186,7 @@ for SIDE,LABEL,CXSEAT,W,GUIDE_X,PADREF,COVREF in sides:
  for loop in q.data.loops:
   c=q.data.vertices[loop.vertex_index].co;uvl.data[loop.index].uv=(c.x/.052,c.z/.052)
  guide_openings(q,9.15)
+ adjuster_openings(q,fw)
  finish('cover-'+SIDE,[q],'Тканевый чехол '+LABEL+' спинки заднего сиденья (серый тип F)','Rear seatback medium grey Type F cover '+SIDE.upper(),COVREF,(0,600,0))
  place('cover-'+SIDE,'cover-'+SIDE,CXSEAT,BZ,SIDE,'cover',[0,.17,.33])
 (P/'rear_seat_backs_positions.json').write_text(json.dumps(dict(assets=assets,instances=instances,datum={'backs':datum,'baseY':BY,'baseZ':BZ,'reclineDegrees':12,'receiverD':-31.5,'receiverTopS':523}),ensure_ascii=False,indent=2)+'\n')

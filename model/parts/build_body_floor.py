@@ -132,6 +132,15 @@ cut(q,box('_hatch_rounded_opening',(3.45,130,-2320),(169,400,138),steel,10))
 cut(q,ell_cutter((-512,150,-2280),25,22))
 for x,z in [(-365,-1770),(365,-1770),(-365,-2045),(365,-2045),(-350,-2500),(350,-2500)]:
  cut(q,cyl('_center_floor_drain',12,400,(x,140,z)))
+# SEPA rear seatback adjuster floor fastener apertures, educational positions.
+# Triangulate the curved floor beforehand to avoid nonplanar Boolean faces.
+bpy.context.view_layer.objects.active=q;tr=q.modifiers.new("Triangulate curved floor before adjuster bores","TRIANGULATE");bpy.ops.object.modifier_apply(modifier=tr.name)
+for x in (197,469,-471,36.7):
+ for z in (-2490,-2456):
+  cut(q,cyl('_rear_seatback_adjuster_bore',4.45,90,(x,165,z),N=64))
+# Collapse numerical microedges from the precise through-bore Boolean
+# (sub-micrometre relative to the millimetre reconstruction).
+bm=bmesh.new();bm.from_mesh(q.data);bmesh.ops.remove_doubles(bm,verts=list(bm.verts),dist=1.5e-6);bmesh.ops.dissolve_degenerate(bm,edges=list(bm.edges),dist=1.5e-6);bmesh.ops.triangulate(bm,faces=list(bm.faces));bmesh.ops.recalc_face_normals(bm,faces=list(bm.faces));bm.to_mesh(q.data);bm.free()
 save('center-pan',[q])
 for side,sg in [('lh',-1),('rh',1)]:
  def r(z):

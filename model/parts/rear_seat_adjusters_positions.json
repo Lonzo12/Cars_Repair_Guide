@@ -1,0 +1,742 @@
+{
+  "assets": {
+    "pivot": {
+      "ru": "Заклёпка шарнира регулировки задней спинки (схема)",
+      "en": "Rear backrest adjuster shoulder pivot",
+      "ref": "Внутренняя деталь сборки 72710/72720/72730/72740; оценочная",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "upper-bolt": {
+      "ru": "Болт верхнего крепления регулятора спинки",
+      "en": "Rear seatback adjuster upper bolt",
+      "ref": "91515-81025 (форма и видимая длина оценочные)",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "floor-bolt": {
+      "ru": "Болт нижнего крепления регулятора задней спинки",
+      "en": "Rear seatback adjuster lower mounting bolt",
+      "ref": "91511-60816 (форма и длина оценочные)",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "rh-inner-upper": {
+      "ru": "Верхний рычаг регулятора спинки, правый внутренний",
+      "en": "Rear seatback adjuster upper link rh-inner",
+      "ref": "72710-46010 (элемент сборки)",
+      "origin": [
+        179,
+        349.9008574240428,
+        -2401.5151008717003
+      ]
+    },
+    "rh-inner-lower": {
+      "ru": "Опора регулятора спинки, правый внутренний",
+      "en": "Rear seatback adjuster lower support rh-inner",
+      "ref": "72710-46010 (элемент сборки)",
+      "origin": [
+        179,
+        349.9008574240428,
+        -2401.5151008717003
+      ]
+    },
+    "rh-outer-upper": {
+      "ru": "Верхний рычаг регулятора спинки, правый наружный",
+      "en": "Rear seatback adjuster upper link rh-outer",
+      "ref": "72730-46020 (элемент сборки)",
+      "origin": [
+        487,
+        349.9008574240428,
+        -2401.5151008717003
+      ]
+    },
+    "rh-outer-lower": {
+      "ru": "Опора регулятора спинки, правый наружный",
+      "en": "Rear seatback adjuster lower support rh-outer",
+      "ref": "72730-46020 (элемент сборки)",
+      "origin": [
+        487,
+        349.9008574240428,
+        -2401.5151008717003
+      ]
+    },
+    "lh-inner-upper": {
+      "ru": "Верхний рычаг регулятора спинки, левый внутренний",
+      "en": "Rear seatback adjuster upper link lh-inner",
+      "ref": "72720-46010 (элемент сборки)",
+      "origin": [
+        51,
+        349.9008574240428,
+        -2401.5151008717003
+      ]
+    },
+    "lh-inner-lower": {
+      "ru": "Опора регулятора спинки, левый внутренний",
+      "en": "Rear seatback adjuster lower support lh-inner",
+      "ref": "72720-46010 (элемент сборки)",
+      "origin": [
+        51,
+        349.9008574240428,
+        -2401.5151008717003
+      ]
+    },
+    "lh-outer-upper": {
+      "ru": "Верхний рычаг регулятора спинки, левый наружный",
+      "en": "Rear seatback adjuster upper link lh-outer",
+      "ref": "72740-46030 (элемент сборки)",
+      "origin": [
+        -489,
+        349.9008574240428,
+        -2401.5151008717003
+      ]
+    },
+    "lh-outer-lower": {
+      "ru": "Опора регулятора спинки, левый наружный",
+      "en": "Rear seatback adjuster lower support lh-outer",
+      "ref": "72740-46030 (элемент сборки)",
+      "origin": [
+        -489,
+        349.9008574240428,
+        -2401.5151008717003
+      ]
+    }
+  },
+  "instances": [
+    {
+      "id": "rh-inner-upper",
+      "asset": "rh-inner-upper",
+      "p": [
+        0.07555,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-inner-upper",
+      "ex": [
+        0.09,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "rh-inner-lower",
+      "asset": "rh-inner-lower",
+      "p": [
+        0.07555,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-inner-lower",
+      "ex": [
+        -0.09,
+        -0.12,
+        -0.08
+      ]
+    },
+    {
+      "id": "rh-inner-pivot",
+      "asset": "pivot",
+      "p": [
+        0.09075,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-inner-pivot",
+      "ex": [
+        0.13,
+        0,
+        0.025
+      ]
+    },
+    {
+      "id": "rh-inner-upper-bolt-0",
+      "asset": "upper-bolt",
+      "p": [
+        0.08765,
+        0.37622575,
+        -2.39790956
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-inner-fasteners",
+      "ex": [
+        0.15,
+        0.04,
+        0
+      ]
+    },
+    {
+      "id": "rh-inner-upper-bolt-1",
+      "asset": "upper-bolt",
+      "p": [
+        0.08765,
+        0.42513313,
+        -2.40830515
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-inner-fasteners",
+      "ex": [
+        0.15,
+        0.04,
+        0
+      ]
+    },
+    {
+      "id": "rh-inner-floor-bolt-0",
+      "asset": "floor-bolt",
+      "p": [
+        0.09355,
+        0.1703,
+        -2.49
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-inner-fasteners",
+      "ex": [
+        0,
+        0.095,
+        -0.05
+      ]
+    },
+    {
+      "id": "rh-inner-floor-bolt-1",
+      "asset": "floor-bolt",
+      "p": [
+        0.09355,
+        0.1703,
+        -2.456
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-inner-fasteners",
+      "ex": [
+        0,
+        0.095,
+        -0.05
+      ]
+    },
+    {
+      "id": "rh-outer-upper",
+      "asset": "rh-outer-upper",
+      "p": [
+        0.38355,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-outer-upper",
+      "ex": [
+        -0.09,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "rh-outer-lower",
+      "asset": "rh-outer-lower",
+      "p": [
+        0.38355,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-outer-lower",
+      "ex": [
+        0.09,
+        -0.12,
+        -0.08
+      ]
+    },
+    {
+      "id": "rh-outer-pivot",
+      "asset": "pivot",
+      "p": [
+        0.36835,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-outer-pivot",
+      "ex": [
+        -0.13,
+        0,
+        0.025
+      ]
+    },
+    {
+      "id": "rh-outer-upper-bolt-0",
+      "asset": "upper-bolt",
+      "p": [
+        0.37145,
+        0.37622575,
+        -2.39790956
+      ],
+      "r": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-outer-fasteners",
+      "ex": [
+        -0.15,
+        0.04,
+        0
+      ]
+    },
+    {
+      "id": "rh-outer-upper-bolt-1",
+      "asset": "upper-bolt",
+      "p": [
+        0.37145,
+        0.42513313,
+        -2.40830515
+      ],
+      "r": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-outer-fasteners",
+      "ex": [
+        -0.15,
+        0.04,
+        0
+      ]
+    },
+    {
+      "id": "rh-outer-floor-bolt-0",
+      "asset": "floor-bolt",
+      "p": [
+        0.36555,
+        0.1703,
+        -2.49
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-outer-fasteners",
+      "ex": [
+        0,
+        0.095,
+        -0.05
+      ]
+    },
+    {
+      "id": "rh-outer-floor-bolt-1",
+      "asset": "floor-bolt",
+      "p": [
+        0.36555,
+        0.1703,
+        -2.456
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-outer-fasteners",
+      "ex": [
+        0,
+        0.095,
+        -0.05
+      ]
+    },
+    {
+      "id": "lh-inner-upper",
+      "asset": "lh-inner-upper",
+      "p": [
+        -0.05245,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "lh-inner-upper",
+      "ex": [
+        -0.09,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "lh-inner-lower",
+      "asset": "lh-inner-lower",
+      "p": [
+        -0.05245,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "lh-inner-lower",
+      "ex": [
+        0.09,
+        -0.12,
+        -0.08
+      ]
+    },
+    {
+      "id": "lh-inner-pivot",
+      "asset": "pivot",
+      "p": [
+        -0.06765,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "lh-inner-pivot",
+      "ex": [
+        -0.13,
+        0,
+        0.025
+      ]
+    },
+    {
+      "id": "lh-inner-upper-bolt-0",
+      "asset": "upper-bolt",
+      "p": [
+        -0.06455,
+        0.37622575,
+        -2.39790956
+      ],
+      "r": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "side": "lh",
+      "group": "lh-inner-fasteners",
+      "ex": [
+        -0.15,
+        0.04,
+        0
+      ]
+    },
+    {
+      "id": "lh-inner-upper-bolt-1",
+      "asset": "upper-bolt",
+      "p": [
+        -0.06455,
+        0.42513313,
+        -2.40830515
+      ],
+      "r": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "side": "lh",
+      "group": "lh-inner-fasteners",
+      "ex": [
+        -0.15,
+        0.04,
+        0
+      ]
+    },
+    {
+      "id": "lh-inner-floor-bolt-0",
+      "asset": "floor-bolt",
+      "p": [
+        -0.06675,
+        0.1703,
+        -2.49
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "lh-inner-fasteners",
+      "ex": [
+        0,
+        0.095,
+        -0.05
+      ]
+    },
+    {
+      "id": "lh-inner-floor-bolt-1",
+      "asset": "floor-bolt",
+      "p": [
+        -0.06675,
+        0.1703,
+        -2.456
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "lh-inner-fasteners",
+      "ex": [
+        0,
+        0.095,
+        -0.05
+      ]
+    },
+    {
+      "id": "lh-outer-upper",
+      "asset": "lh-outer-upper",
+      "p": [
+        -0.59245,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "lh-outer-upper",
+      "ex": [
+        0.09,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "lh-outer-lower",
+      "asset": "lh-outer-lower",
+      "p": [
+        -0.59245,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "lh-outer-lower",
+      "ex": [
+        -0.09,
+        -0.12,
+        -0.08
+      ]
+    },
+    {
+      "id": "lh-outer-pivot",
+      "asset": "pivot",
+      "p": [
+        -0.57725,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "lh-outer-pivot",
+      "ex": [
+        0.13,
+        0,
+        0.025
+      ]
+    },
+    {
+      "id": "lh-outer-upper-bolt-0",
+      "asset": "upper-bolt",
+      "p": [
+        -0.58035,
+        0.37622575,
+        -2.39790956
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "lh-outer-fasteners",
+      "ex": [
+        0.15,
+        0.04,
+        0
+      ]
+    },
+    {
+      "id": "lh-outer-upper-bolt-1",
+      "asset": "upper-bolt",
+      "p": [
+        -0.58035,
+        0.42513313,
+        -2.40830515
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "lh-outer-fasteners",
+      "ex": [
+        0.15,
+        0.04,
+        0
+      ]
+    },
+    {
+      "id": "lh-outer-floor-bolt-0",
+      "asset": "floor-bolt",
+      "p": [
+        -0.57445,
+        0.1703,
+        -2.49
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "lh-outer-fasteners",
+      "ex": [
+        0,
+        0.095,
+        -0.05
+      ]
+    },
+    {
+      "id": "lh-outer-floor-bolt-1",
+      "asset": "floor-bolt",
+      "p": [
+        -0.57445,
+        0.1703,
+        -2.456
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "lh-outer-fasteners",
+      "ex": [
+        0,
+        0.095,
+        -0.05
+      ]
+    }
+  ],
+  "datum": [
+    {
+      "name": "rh-inner",
+      "x": 179,
+      "sg": 1,
+      "px": 197.0,
+      "pivotY": 349.9008574240428,
+      "pivotZ": -2401.5151008717003,
+      "ref": "72710-46010"
+    },
+    {
+      "name": "rh-outer",
+      "x": 487,
+      "sg": -1,
+      "px": 469.0,
+      "pivotY": 349.9008574240428,
+      "pivotZ": -2401.5151008717003,
+      "ref": "72730-46020"
+    },
+    {
+      "name": "lh-inner",
+      "x": 51,
+      "sg": -1,
+      "px": 36.7,
+      "pivotY": 349.9008574240428,
+      "pivotZ": -2401.5151008717003,
+      "ref": "72720-46010"
+    },
+    {
+      "name": "lh-outer",
+      "x": -489,
+      "sg": 1,
+      "px": -471.0,
+      "pivotY": 349.9008574240428,
+      "pivotZ": -2401.5151008717003,
+      "ref": "72740-46030"
+    }
+  ]
+}

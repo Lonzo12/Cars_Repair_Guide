@@ -8,7 +8,7 @@ for(const [v,n,ov] of cases){assert.equal(validateAssembly(vid,v),n);assert.equa
 const all=assemblyInstances(a),whole=assemblyInstances(car),parts=filterParts(getVehicle(vid));
 assert.equal(whole.length,GLOBAL_COUNTS.physical);assert.equal(parts.length,GLOBAL_COUNTS.catalog);
 const np=parts.filter(p=>p.id.startsWith('body.structure.rear_seat_back_'));assert.equal(np.length,9);assert(np.every(p=>partGroup(p).id==='structure'&&p.geometryCertainty.includes('оценочные')));
-for(const [n,ref,count] of [['frame_rh','каркаса',1],['frame_lh','каркаса',1],['spring_rh','каркаса',3],['spring_lh','каркаса',3],['receiver','каркаса',4],['pad_rh','71651-46010',1],['pad_lh','71652-46020',1],['cover_rh','71077-46090-B1',1],['cover_lh','71078-46100-B1',1]]){
+for(const [n,ref,count] of [['frame_rh','71017-46010',1],['frame_lh','71018-46020',1],['spring_rh','каркаса',3],['spring_lh','каркаса',3],['receiver','каркаса',4],['pad_rh','71651-46010',1],['pad_lh','71652-46020',1],['cover_rh','71077-46090-B1',1],['cover_lh','71078-46100-B1',1]]){
  const p=np.find(p=>p.id==='body.structure.rear_seat_back_'+n);assert(p.oemReference.includes(ref)||p.oemReference.includes('спинки'));assert.equal(all.filter(i=>i.partId===p.id).length,count);
 }
 for(const i of all){const v=whole.find(x=>x.id==='body-rear-seat-back/'+i.id);assert(v,i.id);assert.equal(v.partId,i.partId);assert.deepEqual(v.position,i.position);assert.deepEqual(v.rotation,i.rotation);assert(i.id.includes('rh')?i.position[0]>0:i.position[0]<0)}
