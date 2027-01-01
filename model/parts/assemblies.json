@@ -217714,6 +217714,709 @@
         "thrust-collar",
         "crank"
       ]
+    },
+    {
+      "id": "body_standard_tools",
+      "title": "Штатный набор инструментов Toyota Raum EXZ10",
+      "subtitle": "Сумка · ключи · клещи · отвёртка · складной упор",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция штатного комплекта Toyota Raum EXZ10 по EPC 090044-B и изображениям деталей: сумка 09120-16030 с центральным ремешком, баллонный ключ 09150-40010, рожковые 99914-10810 и 99914-11214, клещи 99913-11500, отвёртка 99915-10700 и складной упор 09184-00010. Форма, габариты, материал, отдельные шарниры и положение в багажнике оценочные; показана условная укладка, способ крепления не подтверждён. Это не заводская CAD, не подтверждение посадки инструмента или грузоподъёмности упора. Проверять комплектность, пригодность и безопасное применение по VIN и руководству.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/standard-tool-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/0ab/0abbef2bd4aa3c42b31d464d48416060.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=16",
+        "https://www.toyotapartsdeal.com/oem/toyota~bag~tool~09120-16030.html",
+        "https://www.toyotapartsnow.com/oem/toyota~wrench-hub-nut-box~09150-40010",
+        "https://www.toyotapartsnow.com/resources/encry/actual-picture/tpd/large/abb308fa68d2251f189f14a81ab30eb8/6e13de682a40a5941bfcca14dcde0252.jpg",
+        "https://www.toyotapartsnow.com/resources/encry/actual-picture/tpd/medium/dd863dc45bd7220a34c1454ce365f692/4fc68d2cba91fe3bc5186b93c5491e26.jpg",
+        "https://www.toyotapartsnow.com/resources/encry/actual-picture/tpd/medium/5b3318bef54752354972af52a050c71e/85d835881fe10533a2e3a571124e8439.jpg",
+        "https://www.toyotapartsnow.com/resources/encry/actual-picture/tpd/medium/63dd74864d132ef0faa085da847c482f/6197ae021767f6cfa6e1470ec5768743.jpg",
+        "https://toyotadirectparts.co.uk/product/toyota-collapsible-wheel-chock/"
+      ],
+      "direction": [
+        1.4,
+        1.2,
+        -1.3
+      ],
+      "groups": [
+        {
+          "id": "bag",
+          "title": "Сумка с ремешком",
+          "instances": [
+            {
+              "id": "bag",
+              "partId": "body.structure.standard_tools_bag",
+              "position": [
+                -0.2600000202655792,
+                0.30127501487731934,
+                -3.065000057220459
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0,
+                0.2,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wrenches",
+          "title": "Баллонный и рожковые ключи",
+          "instances": [
+            {
+              "id": "wheel-wrench",
+              "partId": "body.structure.standard_tools_wheel_wrench",
+              "position": [
+                -0.2989234924316406,
+                0.30150002241134644,
+                -3.067199945449829
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.09,
+                -0.13
+              ]
+            },
+            {
+              "id": "spanner-8-10",
+              "partId": "body.structure.standard_tools_spanner_8_10",
+              "position": [
+                -0.20799970626831055,
+                0.2891000211238861,
+                -2.9858477115631104
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.08,
+                0.13
+              ]
+            },
+            {
+              "id": "spanner-12-14",
+              "partId": "body.structure.standard_tools_spanner_12_14",
+              "position": [
+                -0.20800384879112244,
+                0.2891000211238861,
+                -3.134896993637085
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.08,
+                0.13
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pliers",
+          "title": "Клещи и ось шарнира",
+          "instances": [
+            {
+              "id": "pliers-lower",
+              "partId": "body.structure.standard_tools_pliers_lower",
+              "position": [
+                -0.2590000331401825,
+                0.2938750088214874,
+                -3.001500129699707
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                -0.1
+              ]
+            },
+            {
+              "id": "pliers-upper",
+              "partId": "body.structure.standard_tools_pliers_upper",
+              "position": [
+                -0.24100002646446228,
+                0.29657500982284546,
+                -3.001500129699707
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                0.1
+              ]
+            },
+            {
+              "id": "pliers-pin",
+              "partId": "body.structure.standard_tools_pliers_pin",
+              "position": [
+                -0.2500000298023224,
+                0.29535001516342163,
+                -3.009000062942505
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0,
+                0.17,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "driver",
+          "title": "Рукоятка и стержень отвёртки",
+          "instances": [
+            {
+              "id": "screwdriver-handle",
+              "partId": "body.structure.standard_tools_screwdriver_handle",
+              "position": [
+                -0.24800002574920654,
+                0.2970000207424164,
+                -3.111999988555908
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "screwdriver-bit",
+              "partId": "body.structure.standard_tools_screwdriver_bit",
+              "position": [
+                -0.24800002574920654,
+                0.2970000207424164,
+                -3.1752500534057617
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.24,
+                0.09,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chock",
+          "title": "Складной противооткатный упор",
+          "instances": [
+            {
+              "id": "chock-base",
+              "partId": "body.structure.standard_tools_chock_base",
+              "position": [
+                0.08000000566244125,
+                0.28300002217292786,
+                -3.070000171661377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.06,
+                0
+              ]
+            },
+            {
+              "id": "chock-face",
+              "partId": "body.structure.standard_tools_chock_face",
+              "position": [
+                0.03500000014901161,
+                0.28839999437332153,
+                -3.070000171661377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "chock-brace",
+              "partId": "body.structure.standard_tools_chock_brace",
+              "position": [
+                0.125,
+                0.2937999963760376,
+                -3.070000171661377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "chock-pin-1",
+              "partId": "body.structure.standard_tools_chock_pin",
+              "position": [
+                0.03500000014901161,
+                0.28839999437332153,
+                -3.070000171661377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                -0.12
+              ]
+            },
+            {
+              "id": "chock-pin-2",
+              "partId": "body.structure.standard_tools_chock_pin",
+              "position": [
+                0.125,
+                0.2937999963760376,
+                -3.070000171661377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.12
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "bag",
+        "wheel-wrench",
+        "spanner-8-10",
+        "spanner-12-14",
+        "pliers-lower",
+        "pliers-upper",
+        "pliers-pin",
+        "screwdriver-handle",
+        "screwdriver-bit",
+        "chock-base",
+        "chock-face",
+        "chock-brace",
+        "chock-pin-1",
+        "chock-pin-2"
+      ]
+    },
+    {
+      "id": "body_standard_chock_open",
+      "title": "Складной противооткатный упор (раскрытый вид)",
+      "subtitle": "Пластина · опора · распорка · две оси",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция штатного комплекта Toyota Raum EXZ10 по EPC 090044-B и изображениям деталей: сумка 09120-16030 с центральным ремешком, баллонный ключ 09150-40010, рожковые 99914-10810 и 99914-11214, клещи 99913-11500, отвёртка 99915-10700 и складной упор 09184-00010. Форма, габариты, материал, отдельные шарниры и положение в багажнике оценочные; показана условная укладка, способ крепления не подтверждён. Это не заводская CAD, не подтверждение посадки инструмента или грузоподъёмности упора. Проверять комплектность, пригодность и безопасное применение по VIN и руководству. Раскрытая поза иллюстративная; геометрия не подтверждает фиксацию или безопасность упора.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/standard-tool-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/0ab/0abbef2bd4aa3c42b31d464d48416060.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=16",
+        "https://www.toyotapartsdeal.com/oem/toyota~bag~tool~09120-16030.html",
+        "https://www.toyotapartsnow.com/oem/toyota~wrench-hub-nut-box~09150-40010",
+        "https://www.toyotapartsnow.com/resources/encry/actual-picture/tpd/large/abb308fa68d2251f189f14a81ab30eb8/6e13de682a40a5941bfcca14dcde0252.jpg",
+        "https://www.toyotapartsnow.com/resources/encry/actual-picture/tpd/medium/dd863dc45bd7220a34c1454ce365f692/4fc68d2cba91fe3bc5186b93c5491e26.jpg",
+        "https://www.toyotapartsnow.com/resources/encry/actual-picture/tpd/medium/5b3318bef54752354972af52a050c71e/85d835881fe10533a2e3a571124e8439.jpg",
+        "https://www.toyotapartsnow.com/resources/encry/actual-picture/tpd/medium/63dd74864d132ef0faa085da847c482f/6197ae021767f6cfa6e1470ec5768743.jpg",
+        "https://toyotadirectparts.co.uk/product/toyota-collapsible-wheel-chock/"
+      ],
+      "direction": [
+        -1.4,
+        0.75,
+        1.4
+      ],
+      "groups": [
+        {
+          "id": "chock",
+          "title": "Складной противооткатный упор",
+          "instances": [
+            {
+              "id": "chock-base",
+              "partId": "body.structure.standard_tools_chock_base",
+              "position": [
+                0.08000000566244125,
+                0.28300002217292786,
+                -3.070000171661377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.06,
+                0
+              ]
+            },
+            {
+              "id": "chock-face",
+              "partId": "body.structure.standard_tools_chock_face",
+              "position": [
+                0.03500000014901161,
+                0.28839999437332153,
+                -3.070000171661377
+              ],
+              "rotation": [
+                0,
+                0,
+                0.8901179185171081
+              ],
+              "explode": [
+                0.08,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "chock-brace",
+              "partId": "body.structure.standard_tools_chock_brace",
+              "position": [
+                0.125,
+                0.2937999963760376,
+                -3.070000171661377
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.0122909661567112
+              ],
+              "explode": [
+                -0.08,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "chock-pin-1",
+              "partId": "body.structure.standard_tools_chock_pin",
+              "position": [
+                0.03500000014901161,
+                0.28839999437332153,
+                -3.070000171661377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                -0.12
+              ]
+            },
+            {
+              "id": "chock-pin-2",
+              "partId": "body.structure.standard_tools_chock_pin",
+              "position": [
+                0.125,
+                0.2937999963760376,
+                -3.070000171661377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.12
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "chock-base",
+        "chock-face",
+        "chock-brace",
+        "chock-pin-1",
+        "chock-pin-2"
+      ]
+    },
+    {
+      "id": "body_standard_tool_pouch",
+      "title": "Содержимое штатной сумки инструментов",
+      "subtitle": "Баллонный ключ · рожковые ключи · клещи · отвёртка · сумка",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция штатного комплекта Toyota Raum EXZ10 по EPC 090044-B и изображениям деталей: сумка 09120-16030 с центральным ремешком, баллонный ключ 09150-40010, рожковые 99914-10810 и 99914-11214, клещи 99913-11500, отвёртка 99915-10700 и складной упор 09184-00010. Форма, габариты, материал, отдельные шарниры и положение в багажнике оценочные; показана условная укладка, способ крепления не подтверждён. Это не заводская CAD, не подтверждение посадки инструмента или грузоподъёмности упора. Проверять комплектность, пригодность и безопасное применение по VIN и руководству.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/standard-tool-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/0ab/0abbef2bd4aa3c42b31d464d48416060.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=16",
+        "https://www.toyotapartsdeal.com/oem/toyota~bag~tool~09120-16030.html",
+        "https://www.toyotapartsnow.com/oem/toyota~wrench-hub-nut-box~09150-40010",
+        "https://www.toyotapartsnow.com/resources/encry/actual-picture/tpd/large/abb308fa68d2251f189f14a81ab30eb8/6e13de682a40a5941bfcca14dcde0252.jpg",
+        "https://www.toyotapartsnow.com/resources/encry/actual-picture/tpd/medium/dd863dc45bd7220a34c1454ce365f692/4fc68d2cba91fe3bc5186b93c5491e26.jpg",
+        "https://www.toyotapartsnow.com/resources/encry/actual-picture/tpd/medium/5b3318bef54752354972af52a050c71e/85d835881fe10533a2e3a571124e8439.jpg",
+        "https://www.toyotapartsnow.com/resources/encry/actual-picture/tpd/medium/63dd74864d132ef0faa085da847c482f/6197ae021767f6cfa6e1470ec5768743.jpg",
+        "https://toyotadirectparts.co.uk/product/toyota-collapsible-wheel-chock/"
+      ],
+      "direction": [
+        1.1,
+        1.6,
+        -1.3
+      ],
+      "groups": [
+        {
+          "id": "bag",
+          "title": "Сумка с ремешком",
+          "instances": [
+            {
+              "id": "bag",
+              "partId": "body.structure.standard_tools_bag",
+              "position": [
+                -0.2600000202655792,
+                0.30127501487731934,
+                -3.065000057220459
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0,
+                0.2,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wrenches",
+          "title": "Баллонный и рожковые ключи",
+          "instances": [
+            {
+              "id": "wheel-wrench",
+              "partId": "body.structure.standard_tools_wheel_wrench",
+              "position": [
+                -0.2989234924316406,
+                0.30150002241134644,
+                -3.067199945449829
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.09,
+                -0.13
+              ]
+            },
+            {
+              "id": "spanner-8-10",
+              "partId": "body.structure.standard_tools_spanner_8_10",
+              "position": [
+                -0.20799970626831055,
+                0.2891000211238861,
+                -2.9858477115631104
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.08,
+                0.13
+              ]
+            },
+            {
+              "id": "spanner-12-14",
+              "partId": "body.structure.standard_tools_spanner_12_14",
+              "position": [
+                -0.20800384879112244,
+                0.2891000211238861,
+                -3.134896993637085
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.08,
+                0.13
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pliers",
+          "title": "Клещи и ось шарнира",
+          "instances": [
+            {
+              "id": "pliers-lower",
+              "partId": "body.structure.standard_tools_pliers_lower",
+              "position": [
+                -0.2590000331401825,
+                0.2938750088214874,
+                -3.001500129699707
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                -0.1
+              ]
+            },
+            {
+              "id": "pliers-upper",
+              "partId": "body.structure.standard_tools_pliers_upper",
+              "position": [
+                -0.24100002646446228,
+                0.29657500982284546,
+                -3.001500129699707
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                0.1
+              ]
+            },
+            {
+              "id": "pliers-pin",
+              "partId": "body.structure.standard_tools_pliers_pin",
+              "position": [
+                -0.2500000298023224,
+                0.29535001516342163,
+                -3.009000062942505
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0,
+                0.17,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "driver",
+          "title": "Рукоятка и стержень отвёртки",
+          "instances": [
+            {
+              "id": "screwdriver-handle",
+              "partId": "body.structure.standard_tools_screwdriver_handle",
+              "position": [
+                -0.24800002574920654,
+                0.2970000207424164,
+                -3.111999988555908
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.09,
+                0.02
+              ]
+            },
+            {
+              "id": "screwdriver-bit",
+              "partId": "body.structure.standard_tools_screwdriver_bit",
+              "position": [
+                -0.24800002574920654,
+                0.2970000207424164,
+                -3.1752500534057617
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.24,
+                0.09,
+                0.02
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "wheel-wrench",
+        "spanner-8-10",
+        "spanner-12-14",
+        "pliers-lower",
+        "pliers-upper",
+        "pliers-pin",
+        "screwdriver-handle",
+        "screwdriver-bit"
+      ]
     }
   ]
 }
