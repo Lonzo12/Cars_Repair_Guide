@@ -214481,6 +214481,397 @@
         "clip-4",
         "clip-5"
       ]
+    },
+    {
+      "id": "body_deck_side",
+      "title": "Боковые панели багажника Toyota Raum EXZ10",
+      "subtitle": "Две боковые панели · шесть съёмных крышек · открытые решётки динамиков",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 640245-B и фотографиям снятых боковых панелей Toyota Raum EXZ10 2000: две зеркальные формованные оболочки со сложным рельефом над колесной аркой, отверстиями решётки динамика и тремя отдельными сервисными крышками на сторону. Размеры, фактура, радиусы и точные положения оценочные; не заводская CAD, не инструкция натурного монтажа. Выбран вариант DK.GRAY TRIM1# со спикерными решётками; проверять VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/deck-board-deck-trim-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/861/8617384708f0722565c9ed0b7cc377fe.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6404/illustration/640245B",
+        "https://www.farpost.ru/krasnoyarsk/zapchasti/obshivka-bagazhnika-toyota-raum-2000-levaja-g17137839181.html",
+        "https://www.farpost.ru/krasnoyarsk/zapchasti/obshivka-bagazhnika-toyota-raum-2000-pravaja-g17137839170.html"
+      ],
+      "direction": [
+        0.25,
+        0.4,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "boards",
+          "title": "Правая и левая боковые оболочки",
+          "instances": [
+            {
+              "id": "board-rh",
+              "partId": "body.structure.deck_side_board_rh",
+              "position": [
+                0.389804095,
+                0.451999992,
+                -2.912500024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.035,
+                0.02
+              ]
+            },
+            {
+              "id": "board-lh",
+              "partId": "body.structure.deck_side_board_lh",
+              "position": [
+                -0.596704096,
+                0.451999992,
+                -2.912500024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0.035,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "covers",
+          "title": "Съёмные крышки",
+          "instances": [
+            {
+              "id": "absorber-cap-rh",
+              "partId": "body.structure.deck_side_absorber_cap_rh",
+              "position": [
+                0.331012473,
+                0.478,
+                -2.875
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.035,
+                0.02
+              ]
+            },
+            {
+              "id": "rear-cover-rh",
+              "partId": "body.structure.deck_side_rear_cover_rh",
+              "position": [
+                0.594876707,
+                0.399999991,
+                -3.180000067
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.035,
+                0.02
+              ]
+            },
+            {
+              "id": "front-cover-rh",
+              "partId": "body.structure.deck_side_front_cover_rh",
+              "position": [
+                0.597115308,
+                0.343999997,
+                -3.254999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.035,
+                0.02
+              ]
+            },
+            {
+              "id": "absorber-cap-lh",
+              "partId": "body.structure.deck_side_absorber_cap_lh",
+              "position": [
+                -0.537912488,
+                0.478,
+                -2.875
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0.035,
+                0.02
+              ]
+            },
+            {
+              "id": "rear-cover-lh",
+              "partId": "body.structure.deck_side_rear_cover_lh",
+              "position": [
+                -0.710401535,
+                0.399999991,
+                -3.180000067
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0.035,
+                0.02
+              ]
+            },
+            {
+              "id": "front-cover-lh",
+              "partId": "body.structure.deck_side_front_cover_lh",
+              "position": [
+                -0.71557638,
+                0.343999997,
+                -3.254999995
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0.035,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-context",
+          "title": "Существующие детали кузова и подвески",
+          "instances": [
+            {
+              "id": "existing-0",
+              "partId": "body.structure.floor_rear_pan",
+              "position": [
+                -0.10345,
+                0.15525,
+                -2.9854
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.19,
+                -0.25
+              ]
+            },
+            {
+              "id": "existing-1",
+              "partId": "body.structure.floor_rear_side_rh",
+              "position": [
+                0.45795,
+                0.24925,
+                -2.9854
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.28,
+                0.24,
+                -0.16
+              ]
+            },
+            {
+              "id": "existing-2",
+              "partId": "body.structure.floor_rear_side_lh",
+              "position": [
+                -0.66485,
+                0.24925,
+                -2.9854
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.28,
+                0.24,
+                -0.16
+              ]
+            },
+            {
+              "id": "existing-3",
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.26,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "existing-4",
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.26,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "existing-5",
+              "partId": "body.structure.roof_side_trim_garnish_rh",
+              "position": [
+                0.608702898,
+                0.865500033,
+                -2.942645669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "existing-6",
+              "partId": "body.structure.roof_side_trim_garnish_lh",
+              "position": [
+                -0.816530257,
+                0.865500033,
+                -2.942645669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "existing-7",
+              "partId": "body.structure.deck_sill_cover",
+              "position": [
+                -0.10345,
+                0.349999994,
+                -3.358097076
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0.17
+              ]
+            },
+            {
+              "id": "existing-8",
+              "partId": "engine.suspension.rear_strut_support_shell",
+              "position": [
+                0.41155,
+                0.3197,
+                -2.8746
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.27,
+                0.0
+              ]
+            },
+            {
+              "id": "existing-9",
+              "partId": "engine.suspension.rear_strut_support_shell",
+              "position": [
+                -0.61845,
+                0.3197,
+                -2.8746
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.27,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "board-rh",
+        "board-lh",
+        "absorber-cap-rh",
+        "rear-cover-rh",
+        "front-cover-rh",
+        "absorber-cap-lh",
+        "rear-cover-lh",
+        "front-cover-lh"
+      ]
     }
   ]
 }
