@@ -39,7 +39,7 @@ try {
     join(source, "public/parts/raum-5efe/oil-filter-w68-3.glb"),
     target,
   );
-  const hash = createHash("sha256").update(readFileSync(target)).digest("hex");
+  const sourceHash = createHash("sha256").update(readFileSync(target)).digest("hex");
   const mf = join(tmp, "model/parts/parts.json");
   const manifest = JSON.parse(readFileSync(mf, "utf8"));
   const n = manifest.parts.length;
@@ -59,6 +59,8 @@ try {
     encoding: "utf8",
   });
   if (build.status !== 0) throw new Error(build.stdout + "\n" + build.stderr);
+  assert.equal(createHash("sha256").update(readFileSync(target)).digest("hex"), sourceHash);
+  const hash = createHash("sha256").update(readFileSync(join(tmp, "dist", path))).digest("hex");
   const sw = readFileSync(join(tmp, "dist/sw.js"), "utf8");
   assert(
     !sw.includes(path),

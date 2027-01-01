@@ -1,5 +1,6 @@
 import * as T from "three";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
 import { serviceParts } from "./service-scenes.js";
 import { DEFAULT_VEHICLE_ID } from "./vehicle-registry.js";
 import { modelUrl } from "./model-assets.js";
@@ -84,7 +85,7 @@ export function viewer(host, id) {
     dead = false,
     single = "all",
     motionProgress = 0;
-  const loader = new GLTFLoader(),
+  const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder),
     assetCache = new Map(),
     stage = new T.Group();
   stage.visible = false;

@@ -1,18 +1,40 @@
 import { defineConfig } from "vite";
 import { VitePWA } from "vite-plugin-pwa";
-import { readFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { readyGeometryPacker, packGeometry } from "./model/pack-geometry.mjs";
 import { createHash } from "node:crypto";
 import { corePartPaths, listedPartPaths, MODEL_CACHE } from "./model-assets.js";
 
-const revisions = Object.fromEntries(
-  [...listedPartPaths].map((path) => [
-    path,
-    createHash("sha256")
-      .update(readFileSync(new URL("./public/" + path, import.meta.url)))
-      .digest("hex"),
-  ]),
-);
-export default defineConfig({
+export default defineConfig(async ({ command }) => {
+  const packed = new Map(), revisions = {};
+  let originalBytes = 0, packedBytes = 0;
+  if (command === "build") await readyGeometryPacker();
+  for (const path of listedPartPaths) {
+    const source = readFileSync(new URL("./public/" + path, import.meta.url));
+    // Keep core guide assets byte-exact, and preserve source models for
+    // authoring, download and independent geometry checks.
+    const bytes = command === "build" && !corePartPaths.has(path) && source.length >= 131072
+      ? packGeometry(source) : source;
+    if (bytes !== source) {
+      packed.set(path, bytes);
+      originalBytes += source.length;
+      packedBytes += bytes.length;
+    }
+    revisions[path] = createHash("sha256").update(bytes).digest("hex");
+  }
+  let outDir;
+  const packingPlugin = {
+    name: "lossless-catalogue-geometry-packing",
+    apply: "build",
+    configResolved(config) { outDir = resolve(config.root, config.build.outDir); },
+    writeBundle: { sequential: true, handler() {
+      for (const [path, bytes] of packed) writeFileSync(resolve(outDir, path), bytes);
+      console.log("Catalogue geometry: " + packed.size + " packed models, " +
+        (originalBytes-packedBytes) + " bytes saved; original assets unchanged.");
+    }},
+  };
+  return {
   define: { __PART_VERSIONS__: JSON.stringify(revisions) },
   build: {
     // Keep data chunks independently versioned and smaller than the service
@@ -30,6 +52,7 @@ export default defineConfig({
     },
   },
   plugins: [
+    packingPlugin,
     VitePWA({
       registerType: "autoUpdate",
       workbox: {
@@ -70,4 +93,5 @@ export default defineConfig({
       },
     }),
   ],
+  };
 });

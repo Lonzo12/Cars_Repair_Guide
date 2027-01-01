@@ -1,5 +1,6 @@
 import * as T from "three";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { validateModelBytes, MODEL_CACHE } from "./model-assets.js";
 
@@ -310,7 +311,7 @@ export function partViewer(host, url, options = {}) {
         }
       }
       if (dead) throw new DOMException("Aborted", "AbortError");
-      const gltf = await new GLTFLoader().parseAsync(
+      const gltf = await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).parseAsync(
         data,
         new URL(".", response.url || location.href).href,
       );
