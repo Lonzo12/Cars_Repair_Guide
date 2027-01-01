@@ -3,10 +3,10 @@ import fs from 'node:fs';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_slide_glazing'),r=getAssembly(vid,'body_slide_glazing_rh'),l=getAssembly(vid,'body_slide_glazing_lh');
-for(const [x,n,v,u] of [[a,34,24,32],[r,17,12,17],[l,17,12,17],[car,5683,2953,2445]]){
+for(const [x,n,v,u] of [[a,34,24,32],[r,17,12,17],[l,17,12,17],[car,5713,2983,2453]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2557);
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2565);
 const np=parts.filter(p=>p.id.startsWith('body.structure.slide_glazing_'));assert.equal(np.length,18);
 for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(a);
@@ -29,5 +29,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(12);await p.context().setOffline(false);
  await p.goto(root+'/'+partHref(vid,'body.structure.slide_glazing_moving_rh'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert.deepEqual(errors,[]);
- console.log('BODY_SLIDE_GLAZING_BROWSER_PASS: 2557 catalog models, 18 new models; 20 physical instances, 14 canonical body contexts; two distinct panes per side, U-channels, seals, belt mouldings and shoes, local assemblies, explode, mobile and offline');
+ console.log('BODY_SLIDE_GLAZING_BROWSER_PASS: 2565 catalog models, 18 new models; 20 physical instances, 14 canonical body contexts; two distinct panes per side, U-channels, seals, belt mouldings and shoes, local assemblies, explode, mobile and offline');
 }finally{await browser.close()}

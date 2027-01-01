@@ -3,7 +3,7 @@ import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
 const counts={charcoal_canister:14,purge_vsv:9,air_control_valve:6,crankcase_ventilation:10,map_vacuum_sensor:13,evap_purge_system:28,oxygen_sensor:10,efi_temperature_knock_sensors:13};
 for(const [id,n] of Object.entries(counts))assert.equal(validateAssembly(vid,getAssembly(vid,id)),n);
-assert.equal(filterParts(getVehicle(vid)).length,2557);
+assert.equal(filterParts(getVehicle(vid)).length,2565);
 assert.equal(validateAssembly(vid,getAssembly(vid,'engine_bay')),1422);
 const evap=getAssembly(vid,'evap_purge_system'),ins=assemblyInstances(evap);
 assert.equal(ins.filter(i=>i.partId==='engine.air.vacuum_canister_shell').length,1);

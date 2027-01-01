@@ -3,10 +3,10 @@ import fs from 'node:fs';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_front_mirror_adjusters'),r=getAssembly(vid,'body_front_mirror_adjuster_rh'),l=getAssembly(vid,'body_front_mirror_adjuster_lh');
-for(const [x,n,v,u] of [[a,118,110,38],[r,59,55,31],[l,59,55,31],[car,5683,2953,2445]]){
+for(const [x,n,v,u] of [[a,118,110,38],[r,59,55,31],[l,59,55,31],[car,5713,2983,2453]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2557);
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2565);
 const np=parts.filter(p=>p.id.startsWith('body.structure.mirror_adjust_'));assert.equal(np.length,30);
 for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(a);
@@ -34,5 +34,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(55);await p.context().setOffline(false);
  await p.goto(root+'/'+partHref(vid,'body.structure.mirror_adjust_reduction_wheel'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert.deepEqual(errors,[]);
- console.log('BODY_MIRROR_ADJUST_BROWSER_PASS: 2557 catalog models, 30 new models; 110 physical instances, 8 canonical mirror contexts; four detailed motors and worms, gears, linkages and support posts, local assemblies, explode, mobile and offline');
+ console.log('BODY_MIRROR_ADJUST_BROWSER_PASS: 2565 catalog models, 30 new models; 110 physical instances, 8 canonical mirror contexts; four detailed motors and worms, gears, linkages and support posts, local assemblies, explode, mobile and offline');
 }finally{await browser.close()}
