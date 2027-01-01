@@ -182568,6 +182568,4717 @@
         "mount-washer-1-lh",
         "mount-screw-1-lh"
       ]
+    },
+    {
+      "id": "body_slide_latches",
+      "title": "Передние и задние защёлки сдвижных дверей Toyota Raum EXZ10",
+      "subtitle": "Передний и задний корпус · ответные опоры · уплотнения и крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция наружных корпусов передних и задних защёлок и ответных опор сдвижных дверей EXZ10. Каталог подтверждает отдельные передние/задние и правые/левые узлы. Все формы, размеры, крепления, положения и сопряжения оценочные; корпуса непрозрачные, никакие функциональные внутренние механизмы замков не реконструированы. Статическая иллюстрация, не заводская CAD и не руководство по ремонту или регулировке. Уточнять применение по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-lock-handle-05-1997-9705",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/rear-door-lock-handle-17761801",
+        "https://toyotaepc.com/part/69470-46010"
+      ],
+      "direction": [
+        1.5,
+        0.45,
+        0.65
+      ],
+      "groups": [
+        {
+          "id": "rh-front",
+          "title": "Передний корпус, монтажная пластина и крепёж правой сдвижной двери",
+          "instances": [
+            {
+              "id": "return-front-rh",
+              "partId": "body.structure.slide_latch_return_front_rh",
+              "position": [
+                0.668850005,
+                0.420000002,
+                -1.590550005
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.045,
+                -0.07
+              ]
+            },
+            {
+              "id": "gasket-front-rh",
+              "partId": "body.structure.slide_latch_gasket_front_rh",
+              "position": [
+                0.668550014,
+                0.420000002,
+                -1.58495003
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                -0.055,
+                -0.045
+              ]
+            },
+            {
+              "id": "face-front-rh",
+              "partId": "body.structure.slide_latch_face_front_rh",
+              "position": [
+                0.668550014,
+                0.419999987,
+                -1.583099961
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.055,
+                0.075
+              ]
+            },
+            {
+              "id": "housing-front-rh",
+              "partId": "body.structure.slide_latch_housing_front_rh",
+              "position": [
+                0.668550014,
+                0.420000002,
+                -1.595375001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.09,
+                -0.085
+              ]
+            },
+            {
+              "id": "face-washer-front0-rh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                0.66155,
+                0.397,
+                -1.58155
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.035,
+                0.115
+              ]
+            },
+            {
+              "id": "face-bolt-front0-rh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                0.66155,
+                0.397,
+                -1.58105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.06,
+                0.145
+              ]
+            },
+            {
+              "id": "face-washer-front1-rh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                0.67555,
+                0.443,
+                -1.58155
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.035,
+                0.115
+              ]
+            },
+            {
+              "id": "face-bolt-front1-rh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                0.67555,
+                0.443,
+                -1.58105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.06,
+                0.145
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-striker-front",
+          "title": "Передняя ответная пластина, скоба и крепёж правой сдвижной двери",
+          "instances": [
+            {
+              "id": "striker-support-front-rh",
+              "partId": "body.structure.slide_latch_striker_support_front_rh",
+              "position": [
+                0.689550012,
+                0.420000002,
+                -1.561140001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.035,
+                -0.0569
+              ]
+            },
+            {
+              "id": "striker-shim-front-rh",
+              "partId": "body.structure.slide_latch_striker_shim_front_rh",
+              "position": [
+                0.689549983,
+                0.420000002,
+                -1.56268996
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.035,
+                -0.0842
+              ]
+            },
+            {
+              "id": "striker-plate-front-rh",
+              "partId": "body.structure.slide_latch_striker_plate_front_rh",
+              "position": [
+                0.689549983,
+                0.420000002,
+                -1.564390004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.037,
+                -0.09655
+              ]
+            },
+            {
+              "id": "front-loop-rh",
+              "partId": "body.structure.slide_latch_front_loop",
+              "position": [
+                0.68955,
+                0.42,
+                -1.56829
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.065,
+                -0.09
+              ]
+            },
+            {
+              "id": "striker-washer-front0-rh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                0.68955,
+                0.402,
+                -1.567152
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.045,
+                -0.11
+              ]
+            },
+            {
+              "id": "striker-bolt-front0-rh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                0.68955,
+                0.402,
+                -1.567852
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.065,
+                -0.14
+              ]
+            },
+            {
+              "id": "striker-washer-front1-rh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                0.68955,
+                0.438,
+                -1.567728
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.045,
+                -0.11
+              ]
+            },
+            {
+              "id": "striker-bolt-front1-rh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                0.68955,
+                0.438,
+                -1.568428
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.065,
+                -0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-rear",
+          "title": "Задний корпус, монтажная пластина и крепёж правой сдвижной двери",
+          "instances": [
+            {
+              "id": "return-rear-rh",
+              "partId": "body.structure.slide_latch_return_rear_rh",
+              "position": [
+                0.666523129,
+                0.398000002,
+                -2.448225021
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.045,
+                0.07
+              ]
+            },
+            {
+              "id": "gasket-rear-rh",
+              "partId": "body.structure.slide_latch_gasket_rear_rh",
+              "position": [
+                0.661580861,
+                0.398000002,
+                -2.448050022
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                -0.055,
+                0.045
+              ]
+            },
+            {
+              "id": "face-rear-rh",
+              "partId": "body.structure.slide_latch_face_rear_rh",
+              "position": [
+                0.661580861,
+                0.397999987,
+                -2.449899912
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.055,
+                -0.075
+              ]
+            },
+            {
+              "id": "housing-rear-rh",
+              "partId": "body.structure.slide_latch_housing_rear_rh",
+              "position": [
+                0.661580861,
+                0.398000002,
+                -2.434125066
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.09,
+                0.085
+              ]
+            },
+            {
+              "id": "face-washer-rear0-rh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                0.654580867,
+                0.369,
+                -2.45145
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.035,
+                -0.115
+              ]
+            },
+            {
+              "id": "face-bolt-rear0-rh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                0.654580867,
+                0.369,
+                -2.45195
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.06,
+                -0.145
+              ]
+            },
+            {
+              "id": "face-washer-rear1-rh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                0.668580867,
+                0.427,
+                -2.45145
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.035,
+                -0.115
+              ]
+            },
+            {
+              "id": "face-bolt-rear1-rh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                0.668580867,
+                0.427,
+                -2.45195
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.06,
+                -0.145
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-striker-rear",
+          "title": "Задняя ответная пластина, скоба и крепёж правой сдвижной двери",
+          "instances": [
+            {
+              "id": "striker-support-rear-rh",
+              "partId": "body.structure.slide_latch_striker_support_rear_rh",
+              "position": [
+                0.691093028,
+                0.398000002,
+                -2.483549953
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.035,
+                0.04
+              ]
+            },
+            {
+              "id": "striker-shim-rear-rh",
+              "partId": "body.structure.slide_latch_striker_shim_rear_rh",
+              "position": [
+                0.664484084,
+                0.398000002,
+                -2.481549978
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.035,
+                0.0673
+              ]
+            },
+            {
+              "id": "striker-plate-rear-rh",
+              "partId": "body.structure.slide_latch_striker_plate_rear_rh",
+              "position": [
+                0.664484084,
+                0.398000002,
+                -2.479850054
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.037,
+                0.07965
+              ]
+            },
+            {
+              "id": "rear-loop-rh",
+              "partId": "body.structure.slide_latch_rear_loop",
+              "position": [
+                0.664484069,
+                0.398,
+                -2.47595
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.065,
+                0.09
+              ]
+            },
+            {
+              "id": "striker-washer-rear0-rh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                0.664484069,
+                0.376,
+                -2.47795
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.045,
+                0.11
+              ]
+            },
+            {
+              "id": "striker-bolt-rear0-rh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                0.664484069,
+                0.376,
+                -2.47725
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.065,
+                0.14
+              ]
+            },
+            {
+              "id": "striker-washer-rear1-rh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                0.664484069,
+                0.42,
+                -2.47795
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.045,
+                0.11
+              ]
+            },
+            {
+              "id": "striker-bolt-rear1-rh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                0.664484069,
+                0.42,
+                -2.47725
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.065,
+                0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-front",
+          "title": "Передний корпус, монтажная пластина и крепёж левой сдвижной двери",
+          "instances": [
+            {
+              "id": "return-front-lh",
+              "partId": "body.structure.slide_latch_return_front_lh",
+              "position": [
+                -0.875750005,
+                0.420000002,
+                -1.590550005
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.045,
+                -0.07
+              ]
+            },
+            {
+              "id": "gasket-front-lh",
+              "partId": "body.structure.slide_latch_gasket_front_lh",
+              "position": [
+                -0.875450015,
+                0.420000002,
+                -1.58495003
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                -0.055,
+                -0.045
+              ]
+            },
+            {
+              "id": "face-front-lh",
+              "partId": "body.structure.slide_latch_face_front_lh",
+              "position": [
+                -0.875450015,
+                0.419999987,
+                -1.583099961
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                0.055,
+                0.075
+              ]
+            },
+            {
+              "id": "housing-front-lh",
+              "partId": "body.structure.slide_latch_housing_front_lh",
+              "position": [
+                -0.875450015,
+                0.420000002,
+                -1.595375001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.09,
+                -0.085
+              ]
+            },
+            {
+              "id": "face-washer-front0-lh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                -0.86845,
+                0.397,
+                -1.58155
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.035,
+                0.115
+              ]
+            },
+            {
+              "id": "face-bolt-front0-lh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                -0.86845,
+                0.397,
+                -1.58105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.06,
+                0.145
+              ]
+            },
+            {
+              "id": "face-washer-front1-lh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                -0.88245,
+                0.443,
+                -1.58155
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.035,
+                0.115
+              ]
+            },
+            {
+              "id": "face-bolt-front1-lh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                -0.88245,
+                0.443,
+                -1.58105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.06,
+                0.145
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-striker-front",
+          "title": "Передняя ответная пластина, скоба и крепёж левой сдвижной двери",
+          "instances": [
+            {
+              "id": "striker-support-front-lh",
+              "partId": "body.structure.slide_latch_striker_support_front_lh",
+              "position": [
+                -0.896450013,
+                0.420000002,
+                -1.561140001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.035,
+                -0.0569
+              ]
+            },
+            {
+              "id": "striker-shim-front-lh",
+              "partId": "body.structure.slide_latch_striker_shim_front_lh",
+              "position": [
+                -0.896449983,
+                0.420000002,
+                -1.56268996
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.035,
+                -0.0842
+              ]
+            },
+            {
+              "id": "striker-plate-front-lh",
+              "partId": "body.structure.slide_latch_striker_plate_front_lh",
+              "position": [
+                -0.896449983,
+                0.420000002,
+                -1.564390004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.037,
+                -0.09655
+              ]
+            },
+            {
+              "id": "front-loop-lh",
+              "partId": "body.structure.slide_latch_front_loop",
+              "position": [
+                -0.89645,
+                0.42,
+                -1.56829
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.065,
+                -0.09
+              ]
+            },
+            {
+              "id": "striker-washer-front0-lh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                -0.89645,
+                0.402,
+                -1.567152
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.045,
+                -0.11
+              ]
+            },
+            {
+              "id": "striker-bolt-front0-lh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                -0.89645,
+                0.402,
+                -1.567852
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.065,
+                -0.14
+              ]
+            },
+            {
+              "id": "striker-washer-front1-lh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                -0.89645,
+                0.438,
+                -1.567728
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.045,
+                -0.11
+              ]
+            },
+            {
+              "id": "striker-bolt-front1-lh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                -0.89645,
+                0.438,
+                -1.568428
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.065,
+                -0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-rear",
+          "title": "Задний корпус, монтажная пластина и крепёж левой сдвижной двери",
+          "instances": [
+            {
+              "id": "return-rear-lh",
+              "partId": "body.structure.slide_latch_return_rear_lh",
+              "position": [
+                -0.876790911,
+                0.398000002,
+                -2.448225021
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.045,
+                0.07
+              ]
+            },
+            {
+              "id": "gasket-rear-lh",
+              "partId": "body.structure.slide_latch_gasket_rear_lh",
+              "position": [
+                -0.872440755,
+                0.398000002,
+                -2.448050022
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                -0.055,
+                0.045
+              ]
+            },
+            {
+              "id": "face-rear-lh",
+              "partId": "body.structure.slide_latch_face_rear_lh",
+              "position": [
+                -0.872440755,
+                0.397999987,
+                -2.449899912
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                0.055,
+                -0.075
+              ]
+            },
+            {
+              "id": "housing-rear-lh",
+              "partId": "body.structure.slide_latch_housing_rear_lh",
+              "position": [
+                -0.872440755,
+                0.398000002,
+                -2.434125066
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.09,
+                0.085
+              ]
+            },
+            {
+              "id": "face-washer-rear0-lh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                -0.865440763,
+                0.369,
+                -2.45145
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.035,
+                -0.115
+              ]
+            },
+            {
+              "id": "face-bolt-rear0-lh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                -0.865440763,
+                0.369,
+                -2.45195
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.06,
+                -0.145
+              ]
+            },
+            {
+              "id": "face-washer-rear1-lh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                -0.879440763,
+                0.427,
+                -2.45145
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.035,
+                -0.115
+              ]
+            },
+            {
+              "id": "face-bolt-rear1-lh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                -0.879440763,
+                0.427,
+                -2.45195
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.06,
+                -0.145
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-striker-rear",
+          "title": "Задняя ответная пластина, скоба и крепёж левой сдвижной двери",
+          "instances": [
+            {
+              "id": "striker-support-rear-lh",
+              "partId": "body.structure.slide_latch_striker_support_rear_lh",
+              "position": [
+                -0.906765878,
+                0.398000002,
+                -2.483549953
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.035,
+                0.04
+              ]
+            },
+            {
+              "id": "striker-shim-rear-lh",
+              "partId": "body.structure.slide_latch_striker_shim_rear_lh",
+              "position": [
+                -0.879247129,
+                0.398000002,
+                -2.481549978
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.035,
+                0.0673
+              ]
+            },
+            {
+              "id": "striker-plate-rear-lh",
+              "partId": "body.structure.slide_latch_striker_plate_rear_lh",
+              "position": [
+                -0.879247129,
+                0.398000002,
+                -2.479850054
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.037,
+                0.07965
+              ]
+            },
+            {
+              "id": "rear-loop-lh",
+              "partId": "body.structure.slide_latch_rear_loop",
+              "position": [
+                -0.879247115,
+                0.398,
+                -2.47595
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.065,
+                0.09
+              ]
+            },
+            {
+              "id": "striker-washer-rear0-lh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                -0.879247115,
+                0.376,
+                -2.47795
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.045,
+                0.11
+              ]
+            },
+            {
+              "id": "striker-bolt-rear0-lh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                -0.879247115,
+                0.376,
+                -2.47725
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.065,
+                0.14
+              ]
+            },
+            {
+              "id": "striker-washer-rear1-lh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                -0.879247115,
+                0.42,
+                -2.47795
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.045,
+                0.11
+              ]
+            },
+            {
+              "id": "striker-bolt-rear1-lh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                -0.879247115,
+                0.42,
+                -2.47725
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.065,
+                0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующие дверные панели, стойка и задняя четверть правой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-outer-rh",
+              "partId": "body.structure.rear_slide_door_outer_rh",
+              "position": [
+                0.715002865,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.rear_slide_door_inner_rh",
+              "position": [
+                0.674680203,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-pillar-rh",
+              "partId": "body.structure.side_b_pillar_rh",
+              "position": [
+                0.639149994,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "existing-quarter-rh",
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.26,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующие дверные панели, стойка и задняя четверть левой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-outer-lh",
+              "partId": "body.structure.rear_slide_door_outer_lh",
+              "position": [
+                -0.922879726,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.rear_slide_door_inner_lh",
+              "position": [
+                -0.882022679,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-pillar-lh",
+              "partId": "body.structure.side_b_pillar_lh",
+              "position": [
+                -0.846050024,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "existing-quarter-lh",
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.26,
+                0.02,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "return-front-rh",
+        "gasket-front-rh",
+        "face-front-rh",
+        "housing-front-rh",
+        "face-washer-front0-rh",
+        "face-bolt-front0-rh",
+        "face-washer-front1-rh",
+        "face-bolt-front1-rh",
+        "striker-support-front-rh",
+        "striker-shim-front-rh",
+        "striker-plate-front-rh",
+        "front-loop-rh",
+        "striker-washer-front0-rh",
+        "striker-bolt-front0-rh",
+        "striker-washer-front1-rh",
+        "striker-bolt-front1-rh",
+        "return-rear-rh",
+        "gasket-rear-rh",
+        "face-rear-rh",
+        "housing-rear-rh",
+        "face-washer-rear0-rh",
+        "face-bolt-rear0-rh",
+        "face-washer-rear1-rh",
+        "face-bolt-rear1-rh",
+        "striker-support-rear-rh",
+        "striker-shim-rear-rh",
+        "striker-plate-rear-rh",
+        "rear-loop-rh",
+        "striker-washer-rear0-rh",
+        "striker-bolt-rear0-rh",
+        "striker-washer-rear1-rh",
+        "striker-bolt-rear1-rh",
+        "return-front-lh",
+        "gasket-front-lh",
+        "face-front-lh",
+        "housing-front-lh",
+        "face-washer-front0-lh",
+        "face-bolt-front0-lh",
+        "face-washer-front1-lh",
+        "face-bolt-front1-lh",
+        "striker-support-front-lh",
+        "striker-shim-front-lh",
+        "striker-plate-front-lh",
+        "front-loop-lh",
+        "striker-washer-front0-lh",
+        "striker-bolt-front0-lh",
+        "striker-washer-front1-lh",
+        "striker-bolt-front1-lh",
+        "return-rear-lh",
+        "gasket-rear-lh",
+        "face-rear-lh",
+        "housing-rear-lh",
+        "face-washer-rear0-lh",
+        "face-bolt-rear0-lh",
+        "face-washer-rear1-lh",
+        "face-bolt-rear1-lh",
+        "striker-support-rear-lh",
+        "striker-shim-rear-lh",
+        "striker-plate-rear-lh",
+        "rear-loop-lh",
+        "striker-washer-rear0-lh",
+        "striker-bolt-rear0-lh",
+        "striker-washer-rear1-lh",
+        "striker-bolt-rear1-lh"
+      ]
+    },
+    {
+      "id": "body_slide_latch_rh",
+      "title": "Защёлки правой сдвижной двери",
+      "subtitle": "Передний и задний корпус · ответные опоры · уплотнения и крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция наружных корпусов передних и задних защёлок и ответных опор сдвижных дверей EXZ10. Каталог подтверждает отдельные передние/задние и правые/левые узлы. Все формы, размеры, крепления, положения и сопряжения оценочные; корпуса непрозрачные, никакие функциональные внутренние механизмы замков не реконструированы. Статическая иллюстрация, не заводская CAD и не руководство по ремонту или регулировке. Уточнять применение по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-lock-handle-05-1997-9705",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/rear-door-lock-handle-17761801",
+        "https://toyotaepc.com/part/69470-46010"
+      ],
+      "direction": [
+        1.5,
+        0.35,
+        0.65
+      ],
+      "groups": [
+        {
+          "id": "rh-front",
+          "title": "Передний корпус, монтажная пластина и крепёж правой сдвижной двери",
+          "instances": [
+            {
+              "id": "return-front-rh",
+              "partId": "body.structure.slide_latch_return_front_rh",
+              "position": [
+                0.668850005,
+                0.420000002,
+                -1.590550005
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.045,
+                -0.07
+              ]
+            },
+            {
+              "id": "gasket-front-rh",
+              "partId": "body.structure.slide_latch_gasket_front_rh",
+              "position": [
+                0.668550014,
+                0.420000002,
+                -1.58495003
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                -0.055,
+                -0.045
+              ]
+            },
+            {
+              "id": "face-front-rh",
+              "partId": "body.structure.slide_latch_face_front_rh",
+              "position": [
+                0.668550014,
+                0.419999987,
+                -1.583099961
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.055,
+                0.075
+              ]
+            },
+            {
+              "id": "housing-front-rh",
+              "partId": "body.structure.slide_latch_housing_front_rh",
+              "position": [
+                0.668550014,
+                0.420000002,
+                -1.595375001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.09,
+                -0.085
+              ]
+            },
+            {
+              "id": "face-washer-front0-rh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                0.66155,
+                0.397,
+                -1.58155
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.035,
+                0.115
+              ]
+            },
+            {
+              "id": "face-bolt-front0-rh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                0.66155,
+                0.397,
+                -1.58105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.06,
+                0.145
+              ]
+            },
+            {
+              "id": "face-washer-front1-rh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                0.67555,
+                0.443,
+                -1.58155
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.035,
+                0.115
+              ]
+            },
+            {
+              "id": "face-bolt-front1-rh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                0.67555,
+                0.443,
+                -1.58105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.06,
+                0.145
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-striker-front",
+          "title": "Передняя ответная пластина, скоба и крепёж правой сдвижной двери",
+          "instances": [
+            {
+              "id": "striker-support-front-rh",
+              "partId": "body.structure.slide_latch_striker_support_front_rh",
+              "position": [
+                0.689550012,
+                0.420000002,
+                -1.561140001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.035,
+                -0.0569
+              ]
+            },
+            {
+              "id": "striker-shim-front-rh",
+              "partId": "body.structure.slide_latch_striker_shim_front_rh",
+              "position": [
+                0.689549983,
+                0.420000002,
+                -1.56268996
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.035,
+                -0.0842
+              ]
+            },
+            {
+              "id": "striker-plate-front-rh",
+              "partId": "body.structure.slide_latch_striker_plate_front_rh",
+              "position": [
+                0.689549983,
+                0.420000002,
+                -1.564390004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.037,
+                -0.09655
+              ]
+            },
+            {
+              "id": "front-loop-rh",
+              "partId": "body.structure.slide_latch_front_loop",
+              "position": [
+                0.68955,
+                0.42,
+                -1.56829
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.065,
+                -0.09
+              ]
+            },
+            {
+              "id": "striker-washer-front0-rh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                0.68955,
+                0.402,
+                -1.567152
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.045,
+                -0.11
+              ]
+            },
+            {
+              "id": "striker-bolt-front0-rh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                0.68955,
+                0.402,
+                -1.567852
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.065,
+                -0.14
+              ]
+            },
+            {
+              "id": "striker-washer-front1-rh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                0.68955,
+                0.438,
+                -1.567728
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.045,
+                -0.11
+              ]
+            },
+            {
+              "id": "striker-bolt-front1-rh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                0.68955,
+                0.438,
+                -1.568428
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.065,
+                -0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-rear",
+          "title": "Задний корпус, монтажная пластина и крепёж правой сдвижной двери",
+          "instances": [
+            {
+              "id": "return-rear-rh",
+              "partId": "body.structure.slide_latch_return_rear_rh",
+              "position": [
+                0.666523129,
+                0.398000002,
+                -2.448225021
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.045,
+                0.07
+              ]
+            },
+            {
+              "id": "gasket-rear-rh",
+              "partId": "body.structure.slide_latch_gasket_rear_rh",
+              "position": [
+                0.661580861,
+                0.398000002,
+                -2.448050022
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                -0.055,
+                0.045
+              ]
+            },
+            {
+              "id": "face-rear-rh",
+              "partId": "body.structure.slide_latch_face_rear_rh",
+              "position": [
+                0.661580861,
+                0.397999987,
+                -2.449899912
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.055,
+                -0.075
+              ]
+            },
+            {
+              "id": "housing-rear-rh",
+              "partId": "body.structure.slide_latch_housing_rear_rh",
+              "position": [
+                0.661580861,
+                0.398000002,
+                -2.434125066
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.09,
+                0.085
+              ]
+            },
+            {
+              "id": "face-washer-rear0-rh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                0.654580867,
+                0.369,
+                -2.45145
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.035,
+                -0.115
+              ]
+            },
+            {
+              "id": "face-bolt-rear0-rh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                0.654580867,
+                0.369,
+                -2.45195
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.06,
+                -0.145
+              ]
+            },
+            {
+              "id": "face-washer-rear1-rh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                0.668580867,
+                0.427,
+                -2.45145
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.035,
+                -0.115
+              ]
+            },
+            {
+              "id": "face-bolt-rear1-rh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                0.668580867,
+                0.427,
+                -2.45195
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.06,
+                -0.145
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-striker-rear",
+          "title": "Задняя ответная пластина, скоба и крепёж правой сдвижной двери",
+          "instances": [
+            {
+              "id": "striker-support-rear-rh",
+              "partId": "body.structure.slide_latch_striker_support_rear_rh",
+              "position": [
+                0.691093028,
+                0.398000002,
+                -2.483549953
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.035,
+                0.04
+              ]
+            },
+            {
+              "id": "striker-shim-rear-rh",
+              "partId": "body.structure.slide_latch_striker_shim_rear_rh",
+              "position": [
+                0.664484084,
+                0.398000002,
+                -2.481549978
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.035,
+                0.0673
+              ]
+            },
+            {
+              "id": "striker-plate-rear-rh",
+              "partId": "body.structure.slide_latch_striker_plate_rear_rh",
+              "position": [
+                0.664484084,
+                0.398000002,
+                -2.479850054
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.037,
+                0.07965
+              ]
+            },
+            {
+              "id": "rear-loop-rh",
+              "partId": "body.structure.slide_latch_rear_loop",
+              "position": [
+                0.664484069,
+                0.398,
+                -2.47595
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.065,
+                0.09
+              ]
+            },
+            {
+              "id": "striker-washer-rear0-rh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                0.664484069,
+                0.376,
+                -2.47795
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.045,
+                0.11
+              ]
+            },
+            {
+              "id": "striker-bolt-rear0-rh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                0.664484069,
+                0.376,
+                -2.47725
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.065,
+                0.14
+              ]
+            },
+            {
+              "id": "striker-washer-rear1-rh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                0.664484069,
+                0.42,
+                -2.47795
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.045,
+                0.11
+              ]
+            },
+            {
+              "id": "striker-bolt-rear1-rh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                0.664484069,
+                0.42,
+                -2.47725
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.065,
+                0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующие дверные панели, стойка и задняя четверть правой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-outer-rh",
+              "partId": "body.structure.rear_slide_door_outer_rh",
+              "position": [
+                0.715002865,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.rear_slide_door_inner_rh",
+              "position": [
+                0.674680203,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-pillar-rh",
+              "partId": "body.structure.side_b_pillar_rh",
+              "position": [
+                0.639149994,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "existing-quarter-rh",
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.26,
+                0.02,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "return-front-rh",
+        "gasket-front-rh",
+        "face-front-rh",
+        "housing-front-rh",
+        "face-washer-front0-rh",
+        "face-bolt-front0-rh",
+        "face-washer-front1-rh",
+        "face-bolt-front1-rh",
+        "striker-support-front-rh",
+        "striker-shim-front-rh",
+        "striker-plate-front-rh",
+        "front-loop-rh",
+        "striker-washer-front0-rh",
+        "striker-bolt-front0-rh",
+        "striker-washer-front1-rh",
+        "striker-bolt-front1-rh",
+        "return-rear-rh",
+        "gasket-rear-rh",
+        "face-rear-rh",
+        "housing-rear-rh",
+        "face-washer-rear0-rh",
+        "face-bolt-rear0-rh",
+        "face-washer-rear1-rh",
+        "face-bolt-rear1-rh",
+        "striker-support-rear-rh",
+        "striker-shim-rear-rh",
+        "striker-plate-rear-rh",
+        "rear-loop-rh",
+        "striker-washer-rear0-rh",
+        "striker-bolt-rear0-rh",
+        "striker-washer-rear1-rh",
+        "striker-bolt-rear1-rh"
+      ]
+    },
+    {
+      "id": "body_slide_latch_lh",
+      "title": "Защёлки левой сдвижной двери",
+      "subtitle": "Передний и задний корпус · ответные опоры · уплотнения и крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция наружных корпусов передних и задних защёлок и ответных опор сдвижных дверей EXZ10. Каталог подтверждает отдельные передние/задние и правые/левые узлы. Все формы, размеры, крепления, положения и сопряжения оценочные; корпуса непрозрачные, никакие функциональные внутренние механизмы замков не реконструированы. Статическая иллюстрация, не заводская CAD и не руководство по ремонту или регулировке. Уточнять применение по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-lock-handle-05-1997-9705",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/rear-door-lock-handle-17761801",
+        "https://toyotaepc.com/part/69470-46010"
+      ],
+      "direction": [
+        -1.5,
+        0.35,
+        0.65
+      ],
+      "groups": [
+        {
+          "id": "lh-front",
+          "title": "Передний корпус, монтажная пластина и крепёж левой сдвижной двери",
+          "instances": [
+            {
+              "id": "return-front-lh",
+              "partId": "body.structure.slide_latch_return_front_lh",
+              "position": [
+                -0.875750005,
+                0.420000002,
+                -1.590550005
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.045,
+                -0.07
+              ]
+            },
+            {
+              "id": "gasket-front-lh",
+              "partId": "body.structure.slide_latch_gasket_front_lh",
+              "position": [
+                -0.875450015,
+                0.420000002,
+                -1.58495003
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                -0.055,
+                -0.045
+              ]
+            },
+            {
+              "id": "face-front-lh",
+              "partId": "body.structure.slide_latch_face_front_lh",
+              "position": [
+                -0.875450015,
+                0.419999987,
+                -1.583099961
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                0.055,
+                0.075
+              ]
+            },
+            {
+              "id": "housing-front-lh",
+              "partId": "body.structure.slide_latch_housing_front_lh",
+              "position": [
+                -0.875450015,
+                0.420000002,
+                -1.595375001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.09,
+                -0.085
+              ]
+            },
+            {
+              "id": "face-washer-front0-lh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                -0.86845,
+                0.397,
+                -1.58155
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.035,
+                0.115
+              ]
+            },
+            {
+              "id": "face-bolt-front0-lh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                -0.86845,
+                0.397,
+                -1.58105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.06,
+                0.145
+              ]
+            },
+            {
+              "id": "face-washer-front1-lh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                -0.88245,
+                0.443,
+                -1.58155
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.035,
+                0.115
+              ]
+            },
+            {
+              "id": "face-bolt-front1-lh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                -0.88245,
+                0.443,
+                -1.58105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.06,
+                0.145
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-striker-front",
+          "title": "Передняя ответная пластина, скоба и крепёж левой сдвижной двери",
+          "instances": [
+            {
+              "id": "striker-support-front-lh",
+              "partId": "body.structure.slide_latch_striker_support_front_lh",
+              "position": [
+                -0.896450013,
+                0.420000002,
+                -1.561140001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.035,
+                -0.0569
+              ]
+            },
+            {
+              "id": "striker-shim-front-lh",
+              "partId": "body.structure.slide_latch_striker_shim_front_lh",
+              "position": [
+                -0.896449983,
+                0.420000002,
+                -1.56268996
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.035,
+                -0.0842
+              ]
+            },
+            {
+              "id": "striker-plate-front-lh",
+              "partId": "body.structure.slide_latch_striker_plate_front_lh",
+              "position": [
+                -0.896449983,
+                0.420000002,
+                -1.564390004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.037,
+                -0.09655
+              ]
+            },
+            {
+              "id": "front-loop-lh",
+              "partId": "body.structure.slide_latch_front_loop",
+              "position": [
+                -0.89645,
+                0.42,
+                -1.56829
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.065,
+                -0.09
+              ]
+            },
+            {
+              "id": "striker-washer-front0-lh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                -0.89645,
+                0.402,
+                -1.567152
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.045,
+                -0.11
+              ]
+            },
+            {
+              "id": "striker-bolt-front0-lh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                -0.89645,
+                0.402,
+                -1.567852
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.065,
+                -0.14
+              ]
+            },
+            {
+              "id": "striker-washer-front1-lh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                -0.89645,
+                0.438,
+                -1.567728
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.045,
+                -0.11
+              ]
+            },
+            {
+              "id": "striker-bolt-front1-lh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                -0.89645,
+                0.438,
+                -1.568428
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.065,
+                -0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-rear",
+          "title": "Задний корпус, монтажная пластина и крепёж левой сдвижной двери",
+          "instances": [
+            {
+              "id": "return-rear-lh",
+              "partId": "body.structure.slide_latch_return_rear_lh",
+              "position": [
+                -0.876790911,
+                0.398000002,
+                -2.448225021
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.045,
+                0.07
+              ]
+            },
+            {
+              "id": "gasket-rear-lh",
+              "partId": "body.structure.slide_latch_gasket_rear_lh",
+              "position": [
+                -0.872440755,
+                0.398000002,
+                -2.448050022
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                -0.055,
+                0.045
+              ]
+            },
+            {
+              "id": "face-rear-lh",
+              "partId": "body.structure.slide_latch_face_rear_lh",
+              "position": [
+                -0.872440755,
+                0.397999987,
+                -2.449899912
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                0.055,
+                -0.075
+              ]
+            },
+            {
+              "id": "housing-rear-lh",
+              "partId": "body.structure.slide_latch_housing_rear_lh",
+              "position": [
+                -0.872440755,
+                0.398000002,
+                -2.434125066
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.09,
+                0.085
+              ]
+            },
+            {
+              "id": "face-washer-rear0-lh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                -0.865440763,
+                0.369,
+                -2.45145
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.035,
+                -0.115
+              ]
+            },
+            {
+              "id": "face-bolt-rear0-lh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                -0.865440763,
+                0.369,
+                -2.45195
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.06,
+                -0.145
+              ]
+            },
+            {
+              "id": "face-washer-rear1-lh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                -0.879440763,
+                0.427,
+                -2.45145
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.035,
+                -0.115
+              ]
+            },
+            {
+              "id": "face-bolt-rear1-lh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                -0.879440763,
+                0.427,
+                -2.45195
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.06,
+                -0.145
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-striker-rear",
+          "title": "Задняя ответная пластина, скоба и крепёж левой сдвижной двери",
+          "instances": [
+            {
+              "id": "striker-support-rear-lh",
+              "partId": "body.structure.slide_latch_striker_support_rear_lh",
+              "position": [
+                -0.906765878,
+                0.398000002,
+                -2.483549953
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.035,
+                0.04
+              ]
+            },
+            {
+              "id": "striker-shim-rear-lh",
+              "partId": "body.structure.slide_latch_striker_shim_rear_lh",
+              "position": [
+                -0.879247129,
+                0.398000002,
+                -2.481549978
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.035,
+                0.0673
+              ]
+            },
+            {
+              "id": "striker-plate-rear-lh",
+              "partId": "body.structure.slide_latch_striker_plate_rear_lh",
+              "position": [
+                -0.879247129,
+                0.398000002,
+                -2.479850054
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.037,
+                0.07965
+              ]
+            },
+            {
+              "id": "rear-loop-lh",
+              "partId": "body.structure.slide_latch_rear_loop",
+              "position": [
+                -0.879247115,
+                0.398,
+                -2.47595
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.065,
+                0.09
+              ]
+            },
+            {
+              "id": "striker-washer-rear0-lh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                -0.879247115,
+                0.376,
+                -2.47795
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.045,
+                0.11
+              ]
+            },
+            {
+              "id": "striker-bolt-rear0-lh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                -0.879247115,
+                0.376,
+                -2.47725
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.065,
+                0.14
+              ]
+            },
+            {
+              "id": "striker-washer-rear1-lh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                -0.879247115,
+                0.42,
+                -2.47795
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.045,
+                0.11
+              ]
+            },
+            {
+              "id": "striker-bolt-rear1-lh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                -0.879247115,
+                0.42,
+                -2.47725
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.065,
+                0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующие дверные панели, стойка и задняя четверть левой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-outer-lh",
+              "partId": "body.structure.rear_slide_door_outer_lh",
+              "position": [
+                -0.922879726,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.rear_slide_door_inner_lh",
+              "position": [
+                -0.882022679,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-pillar-lh",
+              "partId": "body.structure.side_b_pillar_lh",
+              "position": [
+                -0.846050024,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "existing-quarter-lh",
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.26,
+                0.02,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "return-front-lh",
+        "gasket-front-lh",
+        "face-front-lh",
+        "housing-front-lh",
+        "face-washer-front0-lh",
+        "face-bolt-front0-lh",
+        "face-washer-front1-lh",
+        "face-bolt-front1-lh",
+        "striker-support-front-lh",
+        "striker-shim-front-lh",
+        "striker-plate-front-lh",
+        "front-loop-lh",
+        "striker-washer-front0-lh",
+        "striker-bolt-front0-lh",
+        "striker-washer-front1-lh",
+        "striker-bolt-front1-lh",
+        "return-rear-lh",
+        "gasket-rear-lh",
+        "face-rear-lh",
+        "housing-rear-lh",
+        "face-washer-rear0-lh",
+        "face-bolt-rear0-lh",
+        "face-washer-rear1-lh",
+        "face-bolt-rear1-lh",
+        "striker-support-rear-lh",
+        "striker-shim-rear-lh",
+        "striker-plate-rear-lh",
+        "rear-loop-lh",
+        "striker-washer-rear0-lh",
+        "striker-bolt-rear0-lh",
+        "striker-washer-rear1-lh",
+        "striker-bolt-rear1-lh"
+      ]
+    },
+    {
+      "id": "body_slide_latch_front_rh",
+      "title": "Передняя защёлка правой сдвижной двери",
+      "subtitle": "Передний корпус · ответная опора · уплотнения и крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция наружных корпусов передних и задних защёлок и ответных опор сдвижных дверей EXZ10. Каталог подтверждает отдельные передние/задние и правые/левые узлы. Все формы, размеры, крепления, положения и сопряжения оценочные; корпуса непрозрачные, никакие функциональные внутренние механизмы замков не реконструированы. Статическая иллюстрация, не заводская CAD и не руководство по ремонту или регулировке. Уточнять применение по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-lock-handle-05-1997-9705",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/rear-door-lock-handle-17761801",
+        "https://toyotaepc.com/part/69470-46010"
+      ],
+      "direction": [
+        -0.85,
+        0.35,
+        0.9
+      ],
+      "groups": [
+        {
+          "id": "rh-front",
+          "title": "Передний корпус, монтажная пластина и крепёж правой сдвижной двери",
+          "instances": [
+            {
+              "id": "return-front-rh",
+              "partId": "body.structure.slide_latch_return_front_rh",
+              "position": [
+                0.668850005,
+                0.420000002,
+                -1.590550005
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0832836,
+                0.1065,
+                0.0841279
+              ]
+            },
+            {
+              "id": "gasket-front-rh",
+              "partId": "body.structure.slide_latch_gasket_front_rh",
+              "position": [
+                0.668550014,
+                0.420000002,
+                -1.58495003
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0348737,
+                0.1065,
+                0.0325241
+              ]
+            },
+            {
+              "id": "face-front-rh",
+              "partId": "body.structure.slide_latch_face_front_rh",
+              "position": [
+                0.668550014,
+                0.419999987,
+                -1.583099961
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0138362,
+                0.1065,
+                -0.0153297
+              ]
+            },
+            {
+              "id": "housing-front-rh",
+              "partId": "body.structure.slide_latch_housing_front_rh",
+              "position": [
+                0.668550014,
+                0.420000002,
+                -1.595375001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0625461,
+                0.1065,
+                -0.0490585
+              ]
+            },
+            {
+              "id": "face-washer-front0-rh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                0.66155,
+                0.397,
+                -1.58155
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0555461,
+                0.0585,
+                -0.0628835
+              ]
+            },
+            {
+              "id": "face-bolt-front0-rh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                0.66155,
+                0.397,
+                -1.58105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0068362,
+                0.0585,
+                -0.0173797
+              ]
+            },
+            {
+              "id": "face-washer-front1-rh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                0.67555,
+                0.443,
+                -1.58155
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0278737,
+                0.0125,
+                0.0291241
+              ]
+            },
+            {
+              "id": "face-bolt-front1-rh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                0.67555,
+                0.443,
+                -1.58105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0765836,
+                0.0125,
+                0.0746279
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-striker-front",
+          "title": "Передняя ответная пластина, скоба и крепёж правой сдвижной двери",
+          "instances": [
+            {
+              "id": "striker-support-front-rh",
+              "partId": "body.structure.slide_latch_striker_support_front_rh",
+              "position": [
+                0.689550012,
+                0.420000002,
+                -1.561140001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0835461,
+                -0.0355,
+                -0.0832935
+              ]
+            },
+            {
+              "id": "striker-shim-front-rh",
+              "partId": "body.structure.slide_latch_striker_shim_front_rh",
+              "position": [
+                0.689549983,
+                0.420000002,
+                -1.56268996
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0348362,
+                -0.0355,
+                -0.0357397
+              ]
+            },
+            {
+              "id": "striker-plate-front-rh",
+              "partId": "body.structure.slide_latch_striker_plate_front_rh",
+              "position": [
+                0.689549983,
+                0.420000002,
+                -1.564390004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0138737,
+                -0.0355,
+                0.0119641
+              ]
+            },
+            {
+              "id": "front-loop-rh",
+              "partId": "body.structure.slide_latch_front_loop",
+              "position": [
+                0.68955,
+                0.42,
+                -1.56829
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.0625836,
+                -0.0355,
+                0.0618679
+              ]
+            },
+            {
+              "id": "striker-washer-front0-rh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                0.68955,
+                0.402,
+                -1.567152
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.0835461,
+                -0.0885,
+                -0.0772815
+              ]
+            },
+            {
+              "id": "striker-bolt-front0-rh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                0.68955,
+                0.402,
+                -1.567852
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.0348362,
+                -0.0885,
+                -0.0305777
+              ]
+            },
+            {
+              "id": "striker-washer-front1-rh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                0.68955,
+                0.438,
+                -1.567728
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.0138737,
+                -0.1245,
+                0.0153021
+              ]
+            },
+            {
+              "id": "striker-bolt-front1-rh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                0.68955,
+                0.438,
+                -1.568428
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.0625836,
+                -0.1245,
+                0.0620059
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующие дверные панели, стойка и задняя четверть правой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-outer-rh",
+              "partId": "body.structure.rear_slide_door_outer_rh",
+              "position": [
+                0.715002865,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.rear_slide_door_inner_rh",
+              "position": [
+                0.674680203,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-pillar-rh",
+              "partId": "body.structure.side_b_pillar_rh",
+              "position": [
+                0.639149994,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.05,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "return-front-rh",
+        "gasket-front-rh",
+        "face-front-rh",
+        "housing-front-rh",
+        "face-washer-front0-rh",
+        "face-bolt-front0-rh",
+        "face-washer-front1-rh",
+        "face-bolt-front1-rh",
+        "striker-support-front-rh",
+        "striker-shim-front-rh",
+        "striker-plate-front-rh",
+        "front-loop-rh",
+        "striker-washer-front0-rh",
+        "striker-bolt-front0-rh",
+        "striker-washer-front1-rh",
+        "striker-bolt-front1-rh"
+      ]
+    },
+    {
+      "id": "body_slide_latch_rear_rh",
+      "title": "Задняя защёлка правой сдвижной двери",
+      "subtitle": "Задний корпус · ответная опора · уплотнения и крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция наружных корпусов передних и задних защёлок и ответных опор сдвижных дверей EXZ10. Каталог подтверждает отдельные передние/задние и правые/левые узлы. Все формы, размеры, крепления, положения и сопряжения оценочные; корпуса непрозрачные, никакие функциональные внутренние механизмы замков не реконструированы. Статическая иллюстрация, не заводская CAD и не руководство по ремонту или регулировке. Уточнять применение по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-lock-handle-05-1997-9705",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/rear-door-lock-handle-17761801",
+        "https://toyotaepc.com/part/69470-46010"
+      ],
+      "direction": [
+        -0.85,
+        0.35,
+        -0.9
+      ],
+      "groups": [
+        {
+          "id": "rh-rear",
+          "title": "Задний корпус, монтажная пластина и крепёж правой сдвижной двери",
+          "instances": [
+            {
+              "id": "return-rear-rh",
+              "partId": "body.structure.slide_latch_return_rear_rh",
+              "position": [
+                0.666523129,
+                0.398000002,
+                -2.448225021
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0745835,
+                0.1065,
+                0.0535807
+              ]
+            },
+            {
+              "id": "gasket-rear-rh",
+              "partId": "body.structure.slide_latch_gasket_rear_rh",
+              "position": [
+                0.661580861,
+                0.398000002,
+                -2.448050022
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0209314,
+                0.1065,
+                0.0074019
+              ]
+            },
+            {
+              "id": "face-rear-rh",
+              "partId": "body.structure.slide_latch_face_rear_rh",
+              "position": [
+                0.661580861,
+                0.397999987,
+                -2.449899912
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0277785,
+                0.1065,
+                -0.036752
+              ]
+            },
+            {
+              "id": "housing-rear-rh",
+              "partId": "body.structure.slide_latch_housing_rear_rh",
+              "position": [
+                0.661580861,
+                0.398000002,
+                -2.434125066
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0764884,
+                0.1065,
+                -0.0985306
+              ]
+            },
+            {
+              "id": "face-washer-rear0-rh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                0.654580867,
+                0.369,
+                -2.45145
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.0834884,
+                0.0645,
+                -0.0812057
+              ]
+            },
+            {
+              "id": "face-bolt-rear0-rh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                0.654580867,
+                0.369,
+                -2.45195
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.0347785,
+                0.0645,
+                -0.0347019
+              ]
+            },
+            {
+              "id": "face-washer-rear1-rh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                0.668580867,
+                0.427,
+                -2.45145
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.0279314,
+                0.0065,
+                0.0108019
+              ]
+            },
+            {
+              "id": "face-bolt-rear1-rh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                0.668580867,
+                0.427,
+                -2.45195
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.0766413,
+                0.0065,
+                0.0573057
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-striker-rear",
+          "title": "Задняя ответная пластина, скоба и крепёж правой сдвижной двери",
+          "instances": [
+            {
+              "id": "striker-support-rear-rh",
+              "partId": "body.structure.slide_latch_striker_support_rear_rh",
+              "position": [
+                0.691093028,
+                0.398000002,
+                -2.483549953
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0469762,
+                -0.0355,
+                -0.0491057
+              ]
+            },
+            {
+              "id": "striker-shim-rear-rh",
+              "partId": "body.structure.slide_latch_striker_shim_rear_rh",
+              "position": [
+                0.664484084,
+                0.398000002,
+                -2.481549978
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0248753,
+                -0.0355,
+                -0.0051019
+              ]
+            },
+            {
+              "id": "striker-plate-rear-rh",
+              "partId": "body.structure.slide_latch_striker_plate_rear_rh",
+              "position": [
+                0.664484084,
+                0.398000002,
+                -2.479850054
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0238346,
+                -0.0355,
+                0.0392019
+              ]
+            },
+            {
+              "id": "rear-loop-rh",
+              "partId": "body.structure.slide_latch_rear_loop",
+              "position": [
+                0.664484069,
+                0.398,
+                -2.47595
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0725445,
+                -0.0355,
+                0.0813057
+              ]
+            },
+            {
+              "id": "striker-washer-rear0-rh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                0.664484069,
+                0.376,
+                -2.47795
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0735852,
+                -0.0845,
+                -0.0547057
+              ]
+            },
+            {
+              "id": "striker-bolt-rear0-rh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                0.664484069,
+                0.376,
+                -2.47725
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0248753,
+                -0.0845,
+                -0.0094019
+              ]
+            },
+            {
+              "id": "striker-washer-rear1-rh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                0.664484069,
+                0.42,
+                -2.47795
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0238346,
+                -0.1285,
+                0.0373019
+              ]
+            },
+            {
+              "id": "striker-bolt-rear1-rh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                0.664484069,
+                0.42,
+                -2.47725
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0725445,
+                -0.1285,
+                0.0826057
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующие дверные панели, стойка и задняя четверть правой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-outer-rh",
+              "partId": "body.structure.rear_slide_door_outer_rh",
+              "position": [
+                0.715002865,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.rear_slide_door_inner_rh",
+              "position": [
+                0.674680203,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-quarter-rh",
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.26,
+                0.02,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "return-rear-rh",
+        "gasket-rear-rh",
+        "face-rear-rh",
+        "housing-rear-rh",
+        "face-washer-rear0-rh",
+        "face-bolt-rear0-rh",
+        "face-washer-rear1-rh",
+        "face-bolt-rear1-rh",
+        "striker-support-rear-rh",
+        "striker-shim-rear-rh",
+        "striker-plate-rear-rh",
+        "rear-loop-rh",
+        "striker-washer-rear0-rh",
+        "striker-bolt-rear0-rh",
+        "striker-washer-rear1-rh",
+        "striker-bolt-rear1-rh"
+      ]
+    },
+    {
+      "id": "body_slide_latch_front_lh",
+      "title": "Передняя защёлка левой сдвижной двери",
+      "subtitle": "Передний корпус · ответная опора · уплотнения и крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция наружных корпусов передних и задних защёлок и ответных опор сдвижных дверей EXZ10. Каталог подтверждает отдельные передние/задние и правые/левые узлы. Все формы, размеры, крепления, положения и сопряжения оценочные; корпуса непрозрачные, никакие функциональные внутренние механизмы замков не реконструированы. Статическая иллюстрация, не заводская CAD и не руководство по ремонту или регулировке. Уточнять применение по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-lock-handle-05-1997-9705",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/rear-door-lock-handle-17761801",
+        "https://toyotaepc.com/part/69470-46010"
+      ],
+      "direction": [
+        0.85,
+        0.35,
+        0.9
+      ],
+      "groups": [
+        {
+          "id": "lh-front",
+          "title": "Передний корпус, монтажная пластина и крепёж левой сдвижной двери",
+          "instances": [
+            {
+              "id": "return-front-lh",
+              "partId": "body.structure.slide_latch_return_front_lh",
+              "position": [
+                -0.875750005,
+                0.420000002,
+                -1.590550005
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0628461,
+                0.1065,
+                -0.0538835
+              ]
+            },
+            {
+              "id": "gasket-front-lh",
+              "partId": "body.structure.slide_latch_gasket_front_lh",
+              "position": [
+                -0.875450015,
+                0.420000002,
+                -1.58495003
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0138362,
+                0.1065,
+                -0.0134797
+              ]
+            },
+            {
+              "id": "face-front-lh",
+              "partId": "body.structure.slide_latch_face_front_lh",
+              "position": [
+                -0.875450015,
+                0.419999987,
+                -1.583099961
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0348737,
+                0.1065,
+                0.030674
+              ]
+            },
+            {
+              "id": "housing-front-lh",
+              "partId": "body.structure.slide_latch_housing_front_lh",
+              "position": [
+                -0.875450015,
+                0.420000002,
+                -1.595375001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0835836,
+                0.1065,
+                0.0889529
+              ]
+            },
+            {
+              "id": "face-washer-front0-lh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                -0.86845,
+                0.397,
+                -1.58155
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0905836,
+                0.0585,
+                0.0751279
+              ]
+            },
+            {
+              "id": "face-bolt-front0-lh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                -0.86845,
+                0.397,
+                -1.58105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0418737,
+                0.0585,
+                0.0286241
+              ]
+            },
+            {
+              "id": "face-washer-front1-lh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                -0.88245,
+                0.443,
+                -1.58155
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0208362,
+                0.0125,
+                -0.0168797
+              ]
+            },
+            {
+              "id": "face-bolt-front1-lh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                -0.88245,
+                0.443,
+                -1.58105
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0695461,
+                0.0125,
+                -0.0633835
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-striker-front",
+          "title": "Передняя ответная пластина, скоба и крепёж левой сдвижной двери",
+          "instances": [
+            {
+              "id": "striker-support-front-lh",
+              "partId": "body.structure.slide_latch_striker_support_front_lh",
+              "position": [
+                -0.896450013,
+                0.420000002,
+                -1.561140001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0625836,
+                -0.0355,
+                0.0547179
+              ]
+            },
+            {
+              "id": "striker-shim-front-lh",
+              "partId": "body.structure.slide_latch_striker_shim_front_lh",
+              "position": [
+                -0.896449983,
+                0.420000002,
+                -1.56268996
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0138737,
+                -0.0355,
+                0.010264
+              ]
+            },
+            {
+              "id": "striker-plate-front-lh",
+              "partId": "body.structure.slide_latch_striker_plate_front_lh",
+              "position": [
+                -0.896449983,
+                0.420000002,
+                -1.564390004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0348362,
+                -0.0355,
+                -0.0340397
+              ]
+            },
+            {
+              "id": "front-loop-lh",
+              "partId": "body.structure.slide_latch_front_loop",
+              "position": [
+                -0.89645,
+                0.42,
+                -1.56829
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.0835461,
+                -0.0355,
+                -0.0761435
+              ]
+            },
+            {
+              "id": "striker-washer-front0-lh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                -0.89645,
+                0.402,
+                -1.567152
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.0625836,
+                -0.0885,
+                0.0607299
+              ]
+            },
+            {
+              "id": "striker-bolt-front0-lh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                -0.89645,
+                0.402,
+                -1.567852
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.0138737,
+                -0.0885,
+                0.0154261
+              ]
+            },
+            {
+              "id": "striker-washer-front1-lh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                -0.89645,
+                0.438,
+                -1.567728
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.0348362,
+                -0.1245,
+                -0.0307017
+              ]
+            },
+            {
+              "id": "striker-bolt-front1-lh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                -0.89645,
+                0.438,
+                -1.568428
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.0835461,
+                -0.1245,
+                -0.0760055
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующие дверные панели, стойка и задняя четверть левой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-outer-lh",
+              "partId": "body.structure.rear_slide_door_outer_lh",
+              "position": [
+                -0.922879726,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.rear_slide_door_inner_lh",
+              "position": [
+                -0.882022679,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-pillar-lh",
+              "partId": "body.structure.side_b_pillar_lh",
+              "position": [
+                -0.846050024,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.05,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "return-front-lh",
+        "gasket-front-lh",
+        "face-front-lh",
+        "housing-front-lh",
+        "face-washer-front0-lh",
+        "face-bolt-front0-lh",
+        "face-washer-front1-lh",
+        "face-bolt-front1-lh",
+        "striker-support-front-lh",
+        "striker-shim-front-lh",
+        "striker-plate-front-lh",
+        "front-loop-lh",
+        "striker-washer-front0-lh",
+        "striker-bolt-front0-lh",
+        "striker-washer-front1-lh",
+        "striker-bolt-front1-lh"
+      ]
+    },
+    {
+      "id": "body_slide_latch_rear_lh",
+      "title": "Задняя защёлка левой сдвижной двери",
+      "subtitle": "Задний корпус · ответная опора · уплотнения и крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция наружных корпусов передних и задних защёлок и ответных опор сдвижных дверей EXZ10. Каталог подтверждает отдельные передние/задние и правые/левые узлы. Все формы, размеры, крепления, положения и сопряжения оценочные; корпуса непрозрачные, никакие функциональные внутренние механизмы замков не реконструированы. Статическая иллюстрация, не заводская CAD и не руководство по ремонту или регулировке. Уточнять применение по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-lock-handle-05-1997-9705",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/rear-door-lock-handle-17761801",
+        "https://toyotaepc.com/part/69470-46010"
+      ],
+      "direction": [
+        0.85,
+        0.35,
+        -0.9
+      ],
+      "groups": [
+        {
+          "id": "lh-rear",
+          "title": "Задний корпус, монтажная пластина и крепёж левой сдвижной двери",
+          "instances": [
+            {
+              "id": "return-rear-lh",
+              "partId": "body.structure.slide_latch_return_rear_lh",
+              "position": [
+                -0.876790911,
+                0.398000002,
+                -2.448225021
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0741097,
+                0.1065,
+                -0.0844306
+              ]
+            },
+            {
+              "id": "gasket-rear-lh",
+              "partId": "body.structure.slide_latch_gasket_rear_lh",
+              "position": [
+                -0.872440755,
+                0.398000002,
+                -2.448050022
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0297499,
+                0.1065,
+                -0.0386019
+              ]
+            },
+            {
+              "id": "face-rear-lh",
+              "partId": "body.structure.slide_latch_face_rear_lh",
+              "position": [
+                -0.872440755,
+                0.397999987,
+                -2.449899912
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0189599,
+                0.1065,
+                0.0092518
+              ]
+            },
+            {
+              "id": "housing-rear-lh",
+              "partId": "body.structure.slide_latch_housing_rear_lh",
+              "position": [
+                -0.872440755,
+                0.398000002,
+                -2.434125066
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0676698,
+                0.1065,
+                0.0394807
+              ]
+            },
+            {
+              "id": "face-washer-rear0-lh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                -0.865440763,
+                0.369,
+                -2.45145
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.0606698,
+                0.0645,
+                0.0568057
+              ]
+            },
+            {
+              "id": "face-bolt-rear0-lh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                -0.865440763,
+                0.369,
+                -2.45195
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.01196,
+                0.0645,
+                0.0113019
+              ]
+            },
+            {
+              "id": "face-washer-rear1-lh",
+              "partId": "body.structure.slide_latch_face_washer",
+              "position": [
+                -0.879440763,
+                0.427,
+                -2.45145
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.0227499,
+                0.0065,
+                -0.0352019
+              ]
+            },
+            {
+              "id": "face-bolt-rear1-lh",
+              "partId": "body.structure.slide_latch_face_screw",
+              "position": [
+                -0.879440763,
+                0.427,
+                -2.45195
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.0714598,
+                0.0065,
+                -0.0807057
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-striker-rear",
+          "title": "Задняя ответная пластина, скоба и крепёж левой сдвижной двери",
+          "instances": [
+            {
+              "id": "striker-support-rear-lh",
+              "partId": "body.structure.slide_latch_striker_support_rear_lh",
+              "position": [
+                -0.906765878,
+                0.398000002,
+                -2.483549953
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.101995,
+                -0.0355,
+                0.0889056
+              ]
+            },
+            {
+              "id": "striker-shim-rear-lh",
+              "partId": "body.structure.slide_latch_striker_shim_rear_lh",
+              "position": [
+                -0.879247129,
+                0.398000002,
+                -2.481549978
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0257663,
+                -0.0355,
+                0.0409019
+              ]
+            },
+            {
+              "id": "striker-plate-rear-lh",
+              "partId": "body.structure.slide_latch_striker_plate_rear_lh",
+              "position": [
+                -0.879247129,
+                0.398000002,
+                -2.479850054
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0229436,
+                -0.0355,
+                -0.0068018
+              ]
+            },
+            {
+              "id": "rear-loop-lh",
+              "partId": "body.structure.slide_latch_rear_loop",
+              "position": [
+                -0.879247115,
+                0.398,
+                -2.47595
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0716535,
+                -0.0355,
+                -0.0567057
+              ]
+            },
+            {
+              "id": "striker-washer-rear0-lh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                -0.879247115,
+                0.376,
+                -2.47795
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0744762,
+                -0.0845,
+                0.0833057
+              ]
+            },
+            {
+              "id": "striker-bolt-rear0-lh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                -0.879247115,
+                0.376,
+                -2.47725
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0257663,
+                -0.0845,
+                0.0366019
+              ]
+            },
+            {
+              "id": "striker-washer-rear1-lh",
+              "partId": "body.structure.slide_latch_striker_washer",
+              "position": [
+                -0.879247115,
+                0.42,
+                -2.47795
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0229436,
+                -0.1285,
+                -0.0087019
+              ]
+            },
+            {
+              "id": "striker-bolt-rear1-lh",
+              "partId": "body.structure.slide_latch_striker_screw",
+              "position": [
+                -0.879247115,
+                0.42,
+                -2.47725
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0716535,
+                -0.1285,
+                -0.0554057
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующие дверные панели, стойка и задняя четверть левой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-outer-lh",
+              "partId": "body.structure.rear_slide_door_outer_lh",
+              "position": [
+                -0.922879726,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.rear_slide_door_inner_lh",
+              "position": [
+                -0.882022679,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-quarter-lh",
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.26,
+                0.02,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "return-rear-lh",
+        "gasket-rear-lh",
+        "face-rear-lh",
+        "housing-rear-lh",
+        "face-washer-rear0-lh",
+        "face-bolt-rear0-lh",
+        "face-washer-rear1-lh",
+        "face-bolt-rear1-lh",
+        "striker-support-rear-lh",
+        "striker-shim-rear-lh",
+        "striker-plate-rear-lh",
+        "rear-loop-lh",
+        "striker-washer-rear0-lh",
+        "striker-bolt-rear0-lh",
+        "striker-washer-rear1-lh",
+        "striker-bolt-rear1-lh"
+      ]
     }
   ]
 }

@@ -1,0 +1,13 @@
+# Toyota Raum EXZ10 — sliding-door closure service assemblies
+
+Independent original visual reconstruction, not factory CAD or a functional door locking mechanism.
+
+The EXZ10 [rear-door parts catalogue](https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-lock-handle-05-1997-9705) and [EXZ10 AH SXK catalogue](https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/rear-door-lock-handle-17761801) identify four separate units: 69370-46010 / 69380-46010 (front RH/LH), 69330-46010 / 69340-46010 (rear RH/LH). The separate striker plate references are 69440-46010 (front, variant 69440-28020) and [69470-46010](https://toyotaepc.com/part/69470-46010) (rear). These references are for service assemblies, not for the individual reconstructed internal or mounting elements.
+
+- Four distinct opaque service bodies, with external contour and ribs, separate mounting faces, return flanges and gaskets. The generic external striker shapes have independently selectable support plates, shims, plates and loops. Small illustrative mounting screws and washers are shared geometry with separate per-position instances.
+- Each of four localized assemblies includes the original door panels and corresponding B-pillar or rear-quarter panel as canonical context. Complete right and left assemblies and a combined pair are also available. The global body includes 64 new physical instances, representing 34 original catalog models; eight pre-existing panel contexts are aliases, never duplicate physical parts.
+- The plate positions and formed return tabs are reconciled to the existing stylized body and continuous door seal. Actual vehicle dimensions, fastener shape, engagement/adjustment, load, security mechanism and motion are not confirmed or reproduced. The nonfunctional opaque housings and generic exterior loops do not represent actual lock operation. This is not a guide to operating, adjusting or bypassing a lock.
+- Generator: `blender -b --python-exit-code 1 --python model/parts/build_body_slide_latches.py`, followed by `python model/parts/build_body_slide_latch_assemblies.py`.
+- Ray tests check opaque bodies and actual mounting holes in reconstructed plates/gaskets/supports, and full-scene BVH checks for unintended triangle intersections with all existing parts (including hidden ones) and new parts. Browser tests exercise four close-up assemblies, handed/pair views, selection, exploded view, mobile/offline and global section isolation.
+
+No original body skin or existing closure assets were regenerated. Total: 2,546 catalog models, 5,665 physical instances.

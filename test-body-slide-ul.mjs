@@ -3,10 +3,10 @@ import fs from 'node:fs';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_slide_ul'),r=getAssembly(vid,'body_slide_ul_rh'),l=getAssembly(vid,'body_slide_ul_lh');
-for(const [x,n,v,u] of [[a,58,50,52],[r,29,25,27],[l,29,25,27],[car,5601,2871,2400]]){
+for(const [x,n,v,u] of [[a,58,50,52],[r,29,25,27],[l,29,25,27],[car,5665,2935,2434]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2512);
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2546);
 const np=parts.filter(p=>p.id.startsWith('body.structure.slide_ul_'));assert.equal(np.length,44);
 for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(a);
@@ -33,5 +33,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(25);await p.context().setOffline(false);
  await p.goto(root+'/'+partHref(vid,'body.structure.slide_ul_upper_hub_rh'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert.deepEqual(errors,[]);
- console.log('BODY_SLIDE_UL_BROWSER_PASS: 2512 catalog models, 44 new models; 50 physical instances, 8 canonical body contexts; upper and lower guides, carriers, rollers, mounts and axles, local assemblies, explode, mobile and offline');
+ console.log('BODY_SLIDE_UL_BROWSER_PASS: 2546 catalog models, 44 new models; 50 physical instances, 8 canonical body contexts; upper and lower guides, carriers, rollers, mounts and axles, local assemblies, explode, mobile and offline');
 }finally{await browser.close()}
