@@ -217359,6 +217359,361 @@
         "existing-spare-clamp-anchor",
         "existing-spare-clamp-screw"
       ]
+    },
+    {
+      "id": "body_standard_jack",
+      "title": "Штатный винтовой домкрат Toyota Raum EXZ10",
+      "subtitle": "Складной домкрат · рычаги · шарниры · винт · рукоятка",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция складного винтового домкрата 09111-46010 по EPC 090044-B, фотографиям снятого узла Raum EXZ10 2001 года и руководству 1997–2003. Штатная рукоятка 09113-52010. Каталог указывает домкрат в сборе: внутренние элементы и их геометрия, резьба и размеры оценочные, не заводская CAD. Положение инструмента в багажнике условное (перед запаской, один из вариантов сумки типа 1); точный способ фиксации не подтверждён. Не применять чертёж для изготовления, подбора или проверки грузоподъёмности; реальный домкрат устанавливать только в точках, указанных производителем; не работать под автомобилем на одном домкрате. Проверять VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/standard-tool-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/0ab/0abbef2bd4aa3c42b31d464d48416060.png",
+        "https://partsouq.com/en/catalog/genuine/unit?c=Toyota&cid=4&q=&ssd=%24%2AKwHR5fT_ua-LqIK73KrY7YmdvbqknZeMg_rPioCLgcbZ1snF3N3MwdjH3NDS1MWWlsGNwN_G29HV0o2Nip6ck42Hop7F2deK2cLH1dfX1taKloTDwIyQwdjFxer1-qKvx8jDwIiEmI6IwaOp0dOwyKb_5OaowMnEwZSGxYCUxpaOicjDwIOO3paSw9PVmQAAAAAVBntS%24&uid=46942&vid=0",
+        "https://baza.drom.ru/g18364346059.html",
+        "https://static.baza.drom.ru/drom/1781755308239_bulletin",
+        "https://static.baza.drom.ru/drom/1781755308213_bulletin",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=16"
+      ],
+      "direction": [
+        1.1,
+        0.56,
+        1.7
+      ],
+      "groups": [
+        {
+          "id": "arms",
+          "title": "Штампованные рычаги",
+          "instances": [
+            {
+              "id": "upper-left",
+              "partId": "body.structure.standard_jack_upper_left",
+              "position": [
+                -0.1734500009482422,
+                0.302500001,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.105,
+                0.035
+              ]
+            },
+            {
+              "id": "upper-right",
+              "partId": "body.structure.standard_jack_upper_right",
+              "position": [
+                -0.03344999294824219,
+                0.302500001,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.105,
+                0.035
+              ]
+            },
+            {
+              "id": "lower-left",
+              "partId": "body.structure.standard_jack_lower_left",
+              "position": [
+                -0.1734499999482422,
+                0.275000001,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                -0.08,
+                -0.035
+              ]
+            },
+            {
+              "id": "lower-right",
+              "partId": "body.structure.standard_jack_lower_right",
+              "position": [
+                -0.03344999394824219,
+                0.275000001,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.08,
+                -0.035
+              ]
+            }
+          ]
+        },
+        {
+          "id": "plates",
+          "title": "Подошва и опорная головка",
+          "instances": [
+            {
+              "id": "base",
+              "partId": "body.structure.standard_jack_base",
+              "position": [
+                -0.1034499969482422,
+                0.259,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0
+              ]
+            },
+            {
+              "id": "saddle",
+              "partId": "body.structure.standard_jack_saddle",
+              "position": [
+                -0.1034499969482422,
+                0.327,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pivots",
+          "title": "Шарниры и оси",
+          "instances": [
+            {
+              "id": "base-pin-left",
+              "partId": "body.structure.standard_jack_base_pin",
+              "position": [
+                -0.1174499969482422,
+                0.261,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                -0.035,
+                -0.14
+              ]
+            },
+            {
+              "id": "base-pin-right",
+              "partId": "body.structure.standard_jack_base_pin",
+              "position": [
+                -0.08944999694824218,
+                0.261,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                -0.035,
+                0.14
+              ]
+            },
+            {
+              "id": "saddle-pin-left",
+              "partId": "body.structure.standard_jack_saddle_pin",
+              "position": [
+                -0.1174499969482422,
+                0.316,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0.035,
+                -0.14
+              ]
+            },
+            {
+              "id": "saddle-pin-right",
+              "partId": "body.structure.standard_jack_saddle_pin",
+              "position": [
+                -0.08944999694824218,
+                0.316,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                0.035,
+                0.14
+              ]
+            },
+            {
+              "id": "trunnion-left",
+              "partId": "body.structure.standard_jack_trunnion_left",
+              "position": [
+                -0.2294499949482422,
+                0.289,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "trunnion-right",
+              "partId": "body.structure.standard_jack_trunnion_right",
+              "position": [
+                0.022550001051757806,
+                0.289,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "screw",
+          "title": "Ходовой винт и упорная втулка",
+          "instances": [
+            {
+              "id": "lead-screw",
+              "partId": "body.structure.standard_jack_lead_screw",
+              "position": [
+                -0.1209499949482422,
+                0.289000001,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.21,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "thrust-collar",
+              "partId": "body.structure.standard_jack_thrust_collar",
+              "position": [
+                -0.2430499979482422,
+                0.289,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.23,
+                0.035,
+                0.045
+              ]
+            }
+          ]
+        },
+        {
+          "id": "handle",
+          "title": "Съёмная рукоятка",
+          "instances": [
+            {
+              "id": "crank",
+              "partId": "body.structure.standard_jack_crank",
+              "position": [
+                -0.1065499969482422,
+                0.28700000000000003,
+                -2.639496283
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                0.16
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "upper-left",
+        "upper-right",
+        "lower-left",
+        "lower-right",
+        "base",
+        "saddle",
+        "base-pin-left",
+        "base-pin-right",
+        "saddle-pin-left",
+        "saddle-pin-right",
+        "trunnion-left",
+        "trunnion-right",
+        "lead-screw",
+        "thrust-collar",
+        "crank"
+      ]
     }
   ]
 }
