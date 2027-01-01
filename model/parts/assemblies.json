@@ -214169,6 +214169,318 @@
         "trough-rh",
         "trough-lh"
       ]
+    },
+    {
+      "id": "body_deck_sill",
+      "title": "Задняя накладка порога багажника Toyota Raum EXZ10",
+      "subtitle": "Формованная накладка · пять клипс · общий кузовной отгиб",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция задней накладки порога багажника по EPC 640245-B и фото снятой детали Toyota Raum 2000 EXZ10: длинная тёмно-серая формованная оболочка с верхней полкой, нижним загибом и обратными рёбрами, без центрального отверстия замка (замок сбоку). Пять клипс 64716E согласно каталогу для 07.1999+, настоящие отверстия и посадочный отгиб нижней задней кузовной панели. Размеры, фактура, радиусы, точные позиции и форма клипс оценочные; не заводская CAD, не инструкция натурного монтажа. Сверять с VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/deck-board-deck-trim-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/861/8617384708f0722565c9ed0b7cc377fe.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6404/illustration/640245B",
+        "https://www.farpost.ru/vladivostok/zapchasti/nakladka-zamka-bagazhnika-toyota-raum-2000-6471646010b1-exz10-5e-fe-g12484737175.html"
+      ],
+      "direction": [
+        0.25,
+        0.4,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "trim",
+          "title": "Формованная задняя накладка",
+          "instances": [
+            {
+              "id": "cover",
+              "partId": "body.structure.deck_sill_cover",
+              "position": [
+                -0.10345,
+                0.349999994,
+                -3.358097076
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0.17
+              ]
+            }
+          ]
+        },
+        {
+          "id": "clips",
+          "title": "Пять съёмных клипс",
+          "instances": [
+            {
+              "id": "clip-1",
+              "partId": "body.structure.deck_sill_clip",
+              "position": [
+                -0.63845,
+                0.42,
+                -3.35973047
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                0.03
+              ]
+            },
+            {
+              "id": "clip-2",
+              "partId": "body.structure.deck_sill_clip",
+              "position": [
+                -0.35345,
+                0.42,
+                -3.365891503
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                0.03
+              ]
+            },
+            {
+              "id": "clip-3",
+              "partId": "body.structure.deck_sill_clip",
+              "position": [
+                -0.10345,
+                0.42,
+                -3.362194379
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                0.03
+              ]
+            },
+            {
+              "id": "clip-4",
+              "partId": "body.structure.deck_sill_clip",
+              "position": [
+                0.14655,
+                0.42,
+                -3.365891503
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                0.03
+              ]
+            },
+            {
+              "id": "clip-5",
+              "partId": "body.structure.deck_sill_clip",
+              "position": [
+                0.43155,
+                0.42,
+                -3.35973047
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                0.03
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-context",
+          "title": "Существующие элементы кузова и задней двери",
+          "instances": [
+            {
+              "id": "existing-0",
+              "partId": "body.structure.floor_lower_back_panel",
+              "position": [
+                -0.10345,
+                0.335,
+                -3.400314
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.16,
+                -0.45
+              ]
+            },
+            {
+              "id": "existing-1",
+              "partId": "body.structure.floor_rear_pan",
+              "position": [
+                -0.10345,
+                0.15525,
+                -2.9854
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.19,
+                -0.25
+              ]
+            },
+            {
+              "id": "existing-2",
+              "partId": "body.structure.floor_rear_extension_rh",
+              "position": [
+                0.60205,
+                0.27125,
+                -3.27
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.28,
+                0.24,
+                -0.16
+              ]
+            },
+            {
+              "id": "existing-3",
+              "partId": "body.structure.floor_rear_extension_lh",
+              "position": [
+                -0.80895,
+                0.27125,
+                -3.27
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.28,
+                0.24,
+                -0.16
+              ]
+            },
+            {
+              "id": "existing-4",
+              "partId": "body.structure.back_seal_weatherstrip",
+              "position": [
+                -0.103441924,
+                0.752853498,
+                -3.223555565
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.05,
+                -0.16
+              ]
+            },
+            {
+              "id": "existing-5",
+              "partId": "body.structure.back_seal_trough_rh",
+              "position": [
+                0.475745693,
+                0.74366723,
+                -3.185130477
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.02,
+                0.09
+              ]
+            },
+            {
+              "id": "existing-6",
+              "partId": "body.structure.back_seal_trough_lh",
+              "position": [
+                -0.682322562,
+                0.743666857,
+                -3.185079694
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.02,
+                0.09
+              ]
+            },
+            {
+              "id": "existing-7",
+              "partId": "body.structure.back_door_inner_panel",
+              "position": [
+                -0.10345,
+                0.796499997,
+                -3.260500908
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.06,
+                0.24
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "cover",
+        "clip-1",
+        "clip-2",
+        "clip-3",
+        "clip-4",
+        "clip-5"
+      ]
     }
   ]
 }

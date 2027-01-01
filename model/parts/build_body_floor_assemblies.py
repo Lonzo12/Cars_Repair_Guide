@@ -60,7 +60,11 @@ assert set(positions)=={n for n,*_ in rows},(positions.keys()-{n for n,*_ in row
 rp=P/'parts.json';reg=json.loads(rp.read_text());new=[]
 for n,ru,en,oem,g in rows:
  asset='public/parts/raum-5efe/body-floor-'+n+'.glb';assert (P.parent.parent/asset).is_file()
- new.append(dict(id=pid(n),nameRu=ru,nameEn=en,asset=asset,variant='Toyota Raum EXZ10 2000 2WD; учебная реконструкция',oemReference=oem,dimensionsMm=None,origin='glTF metres, natural part centre, common vehicle datum',sources=src,geometryCertainty=cert,minimumTriangles=48))
+ local_src=src;local_cert=cert
+ if n=='lower-back-panel':
+  local_src=src+['https://xparts.kbsr.co.jp/chassis/EXZ10/deck-board-deck-trim-cover-05-1997-9705','https://xparts.kbsr.co.jp/catalog/M/861/8617384708f0722565c9ed0b7cc377fe.png','https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6404/illustration/640245B','https://www.farpost.ru/vladivostok/zapchasti/nakladka-zamka-bagazhnika-toyota-raum-2000-6471646010b1-exz10-5e-fe-g12484737175.html']
+  local_cert+=' Дополнена условная верхняя внутренняя полка с пятью настоящими отверстиями для клипс задней облицовки; исходная штамповка и её положение сохранены.'
+ new.append(dict(id=pid(n),nameRu=ru,nameEn=en,asset=asset,variant='Toyota Raum EXZ10 2000 2WD; учебная реконструкция',oemReference=oem,dimensionsMm=None,origin='glTF metres, natural part centre, common vehicle datum',sources=local_src,geometryCertainty=local_cert,minimumTriangles=48))
 reg['parts']=[x for x in reg['parts'] if not x['id'].startswith('body.structure.floor_')]+new;rp.write_text(json.dumps(reg,ensure_ascii=False,indent=2)+'\n')
 titles={'pan':'Панели пола, боковины и нижняя задняя панель','rails':'Продольные балки и нижние усилители','cross':'Поперечины пола','brackets':'Опоры и усилители сидений, ремней, пола','plugs':'Сервисные и дренажные заглушки','spare':'Крепление и запасное колесо'}
 groups={n:dict(id=n,title=t,instances=[]) for n,t in titles.items()}

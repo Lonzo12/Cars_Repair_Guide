@@ -31014,9 +31014,13 @@
         "https://xparts.kbsr.co.jp/chassis/EXZ10/floor-side-member-05-1997-9705-exz10",
         "https://xparts.kbsr.co.jp/catalog/M/b1c/b1c0612bb98c83eb5cdfb545fb0c4ab1.png",
         "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012598/index.html",
-        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2"
+        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/deck-board-deck-trim-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/861/8617384708f0722565c9ed0b7cc377fe.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6404/illustration/640245B",
+        "https://www.farpost.ru/vladivostok/zapchasti/nakladka-zamka-bagazhnika-toyota-raum-2000-6471646010b1-exz10-5e-fe-g12484737175.html"
       ],
-      "geometryCertainty": "Оригинальная учебная реконструкция штампованных панелей пола GF-EXZ10 2000 2WD по EPC и общей колёсной базе 2520 мм. Геометрия профилей, швов, рёбер, отверстий, толщины листа, крепления и координаты оценочные; точный вариант комплектации неизвестен. Сварные панели условно разделены для изучения; это не руководство по кузовному ремонту или данные о прочности. Ниша запасного колеса и сервисный доступ бака согласованы с визуальным датумом, не заводские CAD.",
+      "geometryCertainty": "Оригинальная учебная реконструкция штампованных панелей пола GF-EXZ10 2000 2WD по EPC и общей колёсной базе 2520 мм. Геометрия профилей, швов, рёбер, отверстий, толщины листа, крепления и координаты оценочные; точный вариант комплектации неизвестен. Сварные панели условно разделены для изучения; это не руководство по кузовному ремонту или данные о прочности. Ниша запасного колеса и сервисный доступ бака согласованы с визуальным датумом, не заводские CAD. Дополнена условная верхняя внутренняя полка с пятью настоящими отверстиями для клипс задней облицовки; исходная штамповка и её положение сохранены.",
       "minimumTriangles": 48
     },
     {
@@ -53812,6 +53816,44 @@
         "https://yoshiparts.com/parts/toyota-6162246010"
       ],
       "geometryCertainty": "Оригинальная учебная реконструкция контура уплотнения задней распашной двери Toyota Raum EXZ10 и отдельных правого/левого водосточных желобов. Замкнутый EPDM-профиль с полой камерой и открытым П-образным захватом, два штампованных желоба с настоящим открытым каналом. Геометрия согласована с существующим учебным кузовом; контур, сечения, зазоры и размеры оценочные, не заводская CAD и не подтверждённая герметичность или инструкция натурного монтажа. Сверять с VIN и руководством.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.deck_sill_cover",
+      "nameRu": "Задняя формованная накладка порога багажника",
+      "nameEn": "Rear deck trim cover, curved lip and ribbed skirt",
+      "asset": "public/parts/raum-5efe/body-deck-sill-cover.glb",
+      "variant": "Toyota Raum EXZ10 1999–2003 2WD; учебная реконструкция",
+      "oemReference": "64716-46010-B1",
+      "dimensionsMm": null,
+      "origin": "glTF metres; common body datum",
+      "category": "structure",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/deck-board-deck-trim-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/861/8617384708f0722565c9ed0b7cc377fe.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6404/illustration/640245B",
+        "https://www.farpost.ru/vladivostok/zapchasti/nakladka-zamka-bagazhnika-toyota-raum-2000-6471646010b1-exz10-5e-fe-g12484737175.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция задней накладки порога багажника по EPC 640245-B и фото снятой детали Toyota Raum 2000 EXZ10: длинная тёмно-серая формованная оболочка с верхней полкой, нижним загибом и обратными рёбрами, без центрального отверстия замка (замок сбоку). Пять клипс 64716E согласно каталогу для 07.1999+, настоящие отверстия и посадочный отгиб нижней задней кузовной панели. Размеры, фактура, радиусы, точные позиции и форма клипс оценочные; не заводская CAD, не инструкция натурного монтажа. Сверять с VIN.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.deck_sill_clip",
+      "nameRu": "Клипса крепления задней накладки порога багажника",
+      "nameEn": "Deck trim rear cover push-in plastic retainer",
+      "asset": "public/parts/raum-5efe/body-deck-sill-clip.glb",
+      "variant": "Toyota Raum EXZ10 1999–2003 2WD; учебная реконструкция",
+      "oemReference": "90467-05140-B1",
+      "dimensionsMm": null,
+      "origin": "glTF metres; common body datum",
+      "category": "structure",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/deck-board-deck-trim-cover-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/861/8617384708f0722565c9ed0b7cc377fe.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6404/illustration/640245B",
+        "https://www.farpost.ru/vladivostok/zapchasti/nakladka-zamka-bagazhnika-toyota-raum-2000-6471646010b1-exz10-5e-fe-g12484737175.html"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция задней накладки порога багажника по EPC 640245-B и фото снятой детали Toyota Raum 2000 EXZ10: длинная тёмно-серая формованная оболочка с верхней полкой, нижним загибом и обратными рёбрами, без центрального отверстия замка (замок сбоку). Пять клипс 64716E согласно каталогу для 07.1999+, настоящие отверстия и посадочный отгиб нижней задней кузовной панели. Размеры, фактура, радиусы, точные позиции и форма клипс оценочные; не заводская CAD, не инструкция натурного монтажа. Сверять с VIN.",
       "minimumTriangles": 24
     }
   ],

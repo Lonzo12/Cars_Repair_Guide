@@ -219,7 +219,30 @@ def back_panel():
  q=mesh('lower_back.integral_pressed_panel',v,f,steel,True)
  for x in (-550,550):cut(q,cyl('_lower_back_service_hole',10,80,(x,345,-3380),axis='Z'))
  return q
-save('lower-back-panel',[back_panel()])
+# Rear deck cover attachment: the top inward return is part of the same
+# stamped lower-back panel (not a new OEM part). Five true vertical
+# 5.6 mm pierced bores for the EPC 64716E trim retainers.
+def deck_lip_rear_z(x):
+ return -3409+15*(abs(x)/670)**5+14*sum(exp(-((x-u)/35)**4) for u in (-500,-330,-160,0,160,330,500))*sin(pi*(415-238)/194)
+def deck_lip():
+ v=[];f=[];NX=100;NZ=18
+ for layer in (0,1):
+  for j in range(NZ+1):
+   for k in range(NX+1):
+    x=-620+1240*k/NX;extent=64-27*exp(-((abs(x)-485)/43)**4);z=deck_lip_rear_z(x)+extent*j/NZ
+    v.append((x,415-1.6*layer,z))
+ N=(NX+1)*(NZ+1)
+ for j in range(NZ):
+  for k in range(NX):
+   a=j*(NX+1)+k;b=a+NX+1;f.extend([(a,a+1,b+1,b),(N+a,N+b,N+b+1,N+a+1)])
+ edge=list(range(NX+1))+[(j+1)*(NX+1)+NX for j in range(NZ)]+[NZ*(NX+1)+k for k in range(NX-1,-1,-1)]+[j*(NX+1) for j in range(NZ-1,0,-1)]
+ for j,a in enumerate(edge):b=edge[(j+1)%len(edge)];f.append((a,b,b+N,a+N))
+ q=mesh('lower_back.integral_inward_trim_mounting_return',v,f,steel,True)
+ bpy.context.view_layer.objects.active=q;tri=q.modifiers.new('Triangulated mounting return','TRIANGULATE');bpy.ops.object.modifier_apply(modifier=tri.name)
+ for x in (-535,-250,0,250,535):
+  cut(q,cyl('_deck_trim_retainer_bore',2.8,30,(x,415,deck_lip_rear_z(x)+43)))
+ return q
+save('lower-back-panel',[back_panel(),deck_lip()],origin=(0,335,-3400.314))
 # Pressed brackets and reinforcements with genuine mounting holes.
 def bracket(n,x,z,y,w,l,h,mat=rein):
  q=box(n+'.stamped_base',(x,y,z),(w,2.8,l),mat,1)
