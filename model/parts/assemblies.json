@@ -187279,6 +187279,943 @@
         "striker-washer-rear1-lh",
         "striker-bolt-rear1-lh"
       ]
+    },
+    {
+      "id": "body_slide_inside_handles",
+      "title": "Внутренние ручки задних сдвижных дверей Toyota Raum EXZ10",
+      "subtitle": "Изогнутая внутренняя рукоять · круглая накладка · опора и втулки",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция внутренних ручек сдвижных дверей EXZ10. Каталог подтверждает отдельные 69070/69080 правый и левый узлы; фотографии снятой детали показывают изогнутую рукоять с круглым основанием, полостями и рёбрами на обороте, отдельное круглое декоративное кольцо. Фотографии карт EXZ15 того же поколения подтверждают расположение у верхнего переднего угла. Контуры, диаметры, положение верхнего монтажного отверстия и опоры оценочные. Ход, нагрузка, точные шлицы и функциональная геометрия замка/тяги не воспроизведены. Тёмно-серое исполнение, не заводская CAD и не руководство по ремонту. Применимость уточнять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-lock-handle-05-1997-9705",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/rear-door-lock-handle-17761801",
+        "https://baza.drom.ru/g18375769107.html",
+        "https://baza.drom.ru/irkutsk/sell_spare_parts/ruchka-dveri-vnutrennjaja-toyota-raum-1999-07-6907046011b1-exz10-5e-fe-138251323.html",
+        "https://baza.drom.ru/g18551550331.html"
+      ],
+      "direction": [
+        1.5,
+        0.45,
+        0.65
+      ],
+      "groups": [
+        {
+          "id": "rh-mount",
+          "title": "Опорное кольцо, втулки и условная ось правой сдвижной двери",
+          "instances": [
+            {
+              "id": "mount-rh",
+              "partId": "body.structure.slide_inside_mount_rh",
+              "position": [
+                0.672980189,
+                0.548000008,
+                -1.664000034
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "bushing-rh",
+              "partId": "body.structure.slide_inside_bushing",
+              "position": [
+                0.675431028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "trim-spacer-rh",
+              "partId": "body.structure.slide_inside_trim_spacer",
+              "position": [
+                0.665431028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                -0.035,
+                0.015
+              ]
+            },
+            {
+              "id": "spindle-rh",
+              "partId": "body.structure.slide_inside_spindle",
+              "position": [
+                0.664631028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                -0.05,
+                0.028
+              ]
+            },
+            {
+              "id": "back-washer-rh",
+              "partId": "body.structure.slide_inside_back_washer",
+              "position": [
+                0.680081028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.027,
+                -0.022
+              ]
+            },
+            {
+              "id": "end-cap-rh",
+              "partId": "body.structure.slide_inside_end_cap",
+              "position": [
+                0.682281028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.045,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-trim",
+          "title": "Рукоять, накладка и прокладка правой сдвижной двери",
+          "instances": [
+            {
+              "id": "lever-rh",
+              "partId": "body.structure.slide_inside_lever_rh",
+              "position": [
+                0.640196383,
+                0.547999978,
+                -1.705500007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.078,
+                0.047,
+                0.015
+              ]
+            },
+            {
+              "id": "anti-rattle-rh",
+              "partId": "body.structure.slide_inside_anti_rattle",
+              "position": [
+                0.660781028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                -0.038,
+                -0.016
+              ]
+            },
+            {
+              "id": "escutcheon-rh",
+              "partId": "body.structure.slide_inside_escutcheon",
+              "position": [
+                0.657431028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.063,
+                0.035,
+                -0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-mount",
+          "title": "Опорное кольцо, втулки и условная ось левой сдвижной двери",
+          "instances": [
+            {
+              "id": "mount-lh",
+              "partId": "body.structure.slide_inside_mount_lh",
+              "position": [
+                -0.87988019,
+                0.548000008,
+                -1.664000034
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0.035,
+                0
+              ]
+            },
+            {
+              "id": "bushing-lh",
+              "partId": "body.structure.slide_inside_bushing",
+              "position": [
+                -0.882331028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "trim-spacer-lh",
+              "partId": "body.structure.slide_inside_trim_spacer",
+              "position": [
+                -0.872331028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.035,
+                -0.035,
+                0.015
+              ]
+            },
+            {
+              "id": "spindle-lh",
+              "partId": "body.structure.slide_inside_spindle",
+              "position": [
+                -0.871531028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.055,
+                -0.05,
+                0.028
+              ]
+            },
+            {
+              "id": "back-washer-lh",
+              "partId": "body.structure.slide_inside_back_washer",
+              "position": [
+                -0.886981028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.065,
+                0.027,
+                -0.022
+              ]
+            },
+            {
+              "id": "end-cap-lh",
+              "partId": "body.structure.slide_inside_end_cap",
+              "position": [
+                -0.889181028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.045,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-trim",
+          "title": "Рукоять, накладка и прокладка левой сдвижной двери",
+          "instances": [
+            {
+              "id": "lever-lh",
+              "partId": "body.structure.slide_inside_lever_lh",
+              "position": [
+                -0.847096384,
+                0.547999978,
+                -1.705500007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.078,
+                0.047,
+                0.015
+              ]
+            },
+            {
+              "id": "anti-rattle-lh",
+              "partId": "body.structure.slide_inside_anti_rattle",
+              "position": [
+                -0.867681028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.038,
+                -0.016
+              ]
+            },
+            {
+              "id": "escutcheon-lh",
+              "partId": "body.structure.slide_inside_escutcheon",
+              "position": [
+                -0.864331028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.063,
+                0.035,
+                -0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующая внутренняя панель правой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.rear_slide_door_inner_rh",
+              "position": [
+                0.674680203,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующая внутренняя панель левой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.rear_slide_door_inner_lh",
+              "position": [
+                -0.882022679,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "mount-rh",
+        "bushing-rh",
+        "trim-spacer-rh",
+        "spindle-rh",
+        "back-washer-rh",
+        "end-cap-rh",
+        "lever-rh",
+        "anti-rattle-rh",
+        "escutcheon-rh",
+        "mount-lh",
+        "bushing-lh",
+        "trim-spacer-lh",
+        "spindle-lh",
+        "back-washer-lh",
+        "end-cap-lh",
+        "lever-lh",
+        "anti-rattle-lh",
+        "escutcheon-lh"
+      ]
+    },
+    {
+      "id": "body_slide_inside_rh",
+      "title": "Внутренняя ручка правой сдвижной двери",
+      "subtitle": "Изогнутая внутренняя рукоять · круглая накладка · опора и втулки",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция внутренних ручек сдвижных дверей EXZ10. Каталог подтверждает отдельные 69070/69080 правый и левый узлы; фотографии снятой детали показывают изогнутую рукоять с круглым основанием, полостями и рёбрами на обороте, отдельное круглое декоративное кольцо. Фотографии карт EXZ15 того же поколения подтверждают расположение у верхнего переднего угла. Контуры, диаметры, положение верхнего монтажного отверстия и опоры оценочные. Ход, нагрузка, точные шлицы и функциональная геометрия замка/тяги не воспроизведены. Тёмно-серое исполнение, не заводская CAD и не руководство по ремонту. Применимость уточнять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-lock-handle-05-1997-9705",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/rear-door-lock-handle-17761801",
+        "https://baza.drom.ru/g18375769107.html",
+        "https://baza.drom.ru/irkutsk/sell_spare_parts/ruchka-dveri-vnutrennjaja-toyota-raum-1999-07-6907046011b1-exz10-5e-fe-138251323.html",
+        "https://baza.drom.ru/g18551550331.html"
+      ],
+      "direction": [
+        -1.5,
+        0.35,
+        0.65
+      ],
+      "groups": [
+        {
+          "id": "rh-mount",
+          "title": "Опорное кольцо, втулки и условная ось правой сдвижной двери",
+          "instances": [
+            {
+              "id": "mount-rh",
+              "partId": "body.structure.slide_inside_mount_rh",
+              "position": [
+                0.672980189,
+                0.548000008,
+                -1.664000034
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0202422,
+                0.004,
+                0.0568651
+              ]
+            },
+            {
+              "id": "bushing-rh",
+              "partId": "body.structure.slide_inside_bushing",
+              "position": [
+                0.675431028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0354881,
+                -0.044,
+                -0.0660873
+              ]
+            },
+            {
+              "id": "trim-spacer-rh",
+              "partId": "body.structure.slide_inside_trim_spacer",
+              "position": [
+                0.665431028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0102966,
+                0.004,
+                0.0164927
+              ]
+            },
+            {
+              "id": "spindle-rh",
+              "partId": "body.structure.slide_inside_spindle",
+              "position": [
+                0.664631028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0071934,
+                -0.044,
+                -0.0257149
+              ]
+            },
+            {
+              "id": "back-washer-rh",
+              "partId": "body.structure.slide_inside_back_washer",
+              "position": [
+                0.680081028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0043534,
+                -0.044,
+                0.0164927
+              ]
+            },
+            {
+              "id": "end-cap-rh",
+              "partId": "body.structure.slide_inside_end_cap",
+              "position": [
+                0.682281028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0109413,
+                -0.044,
+                0.0568651
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-trim",
+          "title": "Рукоять, накладка и прокладка правой сдвижной двери",
+          "instances": [
+            {
+              "id": "lever-rh",
+              "partId": "body.structure.slide_inside_lever_rh",
+              "position": [
+                0.640196383,
+                0.547999978,
+                -1.705500007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0263863,
+                0.051,
+                0.0368889
+              ]
+            },
+            {
+              "id": "anti-rattle-rh",
+              "partId": "body.structure.slide_inside_anti_rattle",
+              "position": [
+                0.660781028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0033434,
+                0.004,
+                -0.0257149
+              ]
+            },
+            {
+              "id": "escutcheon-rh",
+              "partId": "body.structure.slide_inside_escutcheon",
+              "position": [
+                0.657431028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0174881,
+                0.004,
+                -0.0660873
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующая внутренняя панель правой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.rear_slide_door_inner_rh",
+              "position": [
+                0.674680203,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "mount-rh",
+        "bushing-rh",
+        "trim-spacer-rh",
+        "spindle-rh",
+        "back-washer-rh",
+        "end-cap-rh",
+        "lever-rh",
+        "anti-rattle-rh",
+        "escutcheon-rh"
+      ]
+    },
+    {
+      "id": "body_slide_inside_lh",
+      "title": "Внутренняя ручка левой сдвижной двери",
+      "subtitle": "Изогнутая внутренняя рукоять · круглая накладка · опора и втулки",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция внутренних ручек сдвижных дверей EXZ10. Каталог подтверждает отдельные 69070/69080 правый и левый узлы; фотографии снятой детали показывают изогнутую рукоять с круглым основанием, полостями и рёбрами на обороте, отдельное круглое декоративное кольцо. Фотографии карт EXZ15 того же поколения подтверждают расположение у верхнего переднего угла. Контуры, диаметры, положение верхнего монтажного отверстия и опоры оценочные. Ход, нагрузка, точные шлицы и функциональная геометрия замка/тяги не воспроизведены. Тёмно-серое исполнение, не заводская CAD и не руководство по ремонту. Применимость уточнять по номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-lock-handle-05-1997-9705",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/rear-door-lock-handle-17761801",
+        "https://baza.drom.ru/g18375769107.html",
+        "https://baza.drom.ru/irkutsk/sell_spare_parts/ruchka-dveri-vnutrennjaja-toyota-raum-1999-07-6907046011b1-exz10-5e-fe-138251323.html",
+        "https://baza.drom.ru/g18551550331.html"
+      ],
+      "direction": [
+        1.5,
+        0.35,
+        0.65
+      ],
+      "groups": [
+        {
+          "id": "lh-mount",
+          "title": "Опорное кольцо, втулки и условная ось левой сдвижной двери",
+          "instances": [
+            {
+              "id": "mount-lh",
+              "partId": "body.structure.slide_inside_mount_lh",
+              "position": [
+                -0.87988019,
+                0.548000008,
+                -1.664000034
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0330372,
+                0.004,
+                -0.0660873
+              ]
+            },
+            {
+              "id": "bushing-lh",
+              "partId": "body.structure.slide_inside_bushing",
+              "position": [
+                -0.882331028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.0177913,
+                -0.044,
+                0.0568651
+              ]
+            },
+            {
+              "id": "trim-spacer-lh",
+              "partId": "body.structure.slide_inside_trim_spacer",
+              "position": [
+                -0.872331028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.0079934,
+                0.004,
+                -0.0257149
+              ]
+            },
+            {
+              "id": "spindle-lh",
+              "partId": "body.structure.slide_inside_spindle",
+              "position": [
+                -0.871531028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.0110966,
+                -0.044,
+                0.0164927
+              ]
+            },
+            {
+              "id": "back-washer-lh",
+              "partId": "body.structure.slide_inside_back_washer",
+              "position": [
+                -0.886981028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.0226434,
+                -0.044,
+                -0.0257149
+              ]
+            },
+            {
+              "id": "end-cap-lh",
+              "partId": "body.structure.slide_inside_end_cap",
+              "position": [
+                -0.889181028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.0423381,
+                -0.044,
+                -0.0660873
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-trim",
+          "title": "Рукоять, накладка и прокладка левой сдвижной двери",
+          "instances": [
+            {
+              "id": "lever-lh",
+              "partId": "body.structure.slide_inside_lever_lh",
+              "position": [
+                -0.847096384,
+                0.547999978,
+                -1.705500007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.0263863,
+                0.051,
+                0.0368889
+              ]
+            },
+            {
+              "id": "anti-rattle-lh",
+              "partId": "body.structure.slide_inside_anti_rattle",
+              "position": [
+                -0.867681028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.0149466,
+                0.004,
+                0.0164927
+              ]
+            },
+            {
+              "id": "escutcheon-lh",
+              "partId": "body.structure.slide_inside_escutcheon",
+              "position": [
+                -0.864331028,
+                0.548,
+                -1.664
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.0357913,
+                0.004,
+                0.0568651
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующая внутренняя панель левой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.rear_slide_door_inner_lh",
+              "position": [
+                -0.882022679,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "mount-lh",
+        "bushing-lh",
+        "trim-spacer-lh",
+        "spindle-lh",
+        "back-washer-lh",
+        "end-cap-lh",
+        "lever-lh",
+        "anti-rattle-lh",
+        "escutcheon-lh"
+      ]
     }
   ]
 }

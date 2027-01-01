@@ -103,6 +103,8 @@ for side,s in [('rh',1),('lh',-1)]:
  for y,z in [(274,-1615),(293,-1620),(271,-2402),(290,-2402),(505,-2402),(531,-2402),(476,-2405),(524,-2405)]:bore(q,s,y,z,4.5)
  for y,z in [(327,-2018),(354,-2018),(339,-2052)]:bore(q,s,y,z,4)
  # Independent interior mount holes for future trim and handle.
+ # Upper round handle mount: photo-informed location (estimated), separate from service holes.
+ bore(q,s,548,-1664,9.0)
  for y,z in [(290,-1775),(290,-2195),(529,-1798),(537,-2030),(548,-2280),(423,-1640),(429,-2406)]:bore(q,s,y,z,4.8)
  save_door('inner-'+side,[q])
  # Continuous pressed hat-section belt reinforcement (open profile).
