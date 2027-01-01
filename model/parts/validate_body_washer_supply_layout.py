@@ -32,6 +32,7 @@ allowed={frozenset((prefix+a,prefix+b)) for a,b in [
  ('tee','front-feed'),('tee','front-branch-lh'),('tee','front-branch-rh'),
  ('front-branch-lh','front-nozzle-lh'),('front-branch-rh','front-nozzle-rh'),('rear-feed','rear-front-joint')]}
 for tag in ('lh','rh'):allowed.add(frozenset((prefix+'front-nozzle-'+tag,'body-hood/panel')))
+allowed.add(frozenset((prefix+'rear-front-joint','body-washer-rear-line/firewall-feed')))
 seen=set()
 candidates=[json.loads(subprocess.check_output(['node','test-body-washer-supply-layout.mjs',mode],cwd=P,text=True)) for mode in ('--json','--internal')];memo={}
 def get(id):

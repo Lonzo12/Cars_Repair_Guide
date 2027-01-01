@@ -29,6 +29,7 @@ allowed={frozenset(('body-back-washer/'+a,'body-back-washer/'+b)) for a,b in [
  ('nozzle','nozzle-seal'),('nozzle','nozzle-hose'),('nozzle-hose','upper-joint'),
  ('upper-joint','upper-door-hose'),('upper-door-hose','left-joint'),
  ('left-joint','lower-door-hose'),('lower-door-hose','check-valve'),('check-valve','hinge-hose')]}
+allowed.add(frozenset(('body-back-washer/hinge-hose','body-washer-rear-line/door-joint')))
 seen=set()
 candidates=[json.loads(subprocess.check_output(['node','test-body-back-washer-layout.mjs',mode],cwd=P,text=True)) for mode in ('--json','--internal')];memo={}
 def get(id):

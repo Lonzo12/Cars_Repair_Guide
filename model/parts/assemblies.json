@@ -206926,7 +206926,7 @@
       "title": "Омыватель стекла задней двери Toyota Raum EXZ10",
       "subtitle": "Верхняя форсунка · внутренние шланги · соединители · клапан · крепления",
       "group": "structure",
-      "description": "Оригинальная учебная реконструкция заднего омывателя EXZ10 по каталогу 850244-F и фото Toyota Raum 2000. Центральная верхняя форсунка 85395-46010, шланг вдоль левой рамки и нижней части распашной двери к правому краю, соединители, корпус клапана, клипсы и защитные обкладки. Сечения и длины, точные места клипс, форма жиклёра и уплотнения оценочные; не заводская CAD, не проверенные параметры струи, давления, гидравлики или схема установки. Путь от бачка до двери будет добавлен отдельно; сверять детали и маршруты с VIN и руководством.",
+      "description": "Оригинальная учебная реконструкция заднего омывателя EXZ10 по каталогу 850244-F и фото Toyota Raum 2000. Центральная верхняя форсунка 85395-46010, шланг вдоль левой рамки и нижней части распашной двери к правому краю, соединители, корпус клапана, клипсы и защитные обкладки. Сечения и длины, точные места клипс, форма жиклёра и уплотнения оценочные; не заводская CAD, не проверенные параметры струи, давления, гидравлики или схема установки. Путь от бачка до двери представлен отдельной сборкой длинной магистрали; сверять детали и маршруты с VIN и руководством.",
       "sources": [
         "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-washer-05-1997-9705",
         "https://xparts.kbsr.co.jp/catalog/M/122/122eeb92558af41c51bb8ba8d234f210.png",
@@ -207433,7 +207433,7 @@
       "title": "Общий бачок и насос омывателей Toyota Raum EXZ10",
       "subtitle": "Один бачок · два выхода насоса · передняя магистраль · задний вывод",
       "group": "washer",
-      "description": "Оригинальная учебная реконструкция EXZ10 с задним стеклоочистителем на основе руководства стр. 168, 171, EPC 850498/850244-F и фотографий. Один общий бачок 85315-46010 под левой фарой, один насос 85330-10290 с двумя противоположными выходами и тремя контактами, крепёж, передняя магистраль с двумя форсунками на капоте и начальный шланг задней магистрали до передней перегородки. Геометрия насосного корпуса, длины, размеры, трассы, посадки, точки крепления оценочные; истинная гидравлика, распайка и кинематика капота не моделируются. Не заводская CAD и не инструкция монтажа. Длинный задний шланг от передней перегородки к задней двери будет добавлен отдельно.",
+      "description": "Оригинальная учебная реконструкция EXZ10 с задним стеклоочистителем на основе руководства стр. 168, 171, EPC 850498/850244-F и фотографий. Один общий бачок 85315-46010 под левой фарой, один насос 85330-10290 с двумя противоположными выходами и тремя контактами, крепёж, передняя магистраль с двумя форсунками на капоте и начальный шланг задней магистрали до передней перегородки. Геометрия насосного корпуса, длины, размеры, трассы, посадки, точки крепления оценочные; истинная гидравлика, распайка и кинематика капота не моделируются. Не заводская CAD и не инструкция монтажа. Длинный задний шланг от передней перегородки к двери представлен отдельной сборкой.",
       "sources": [
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=168",
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=171",
@@ -208020,6 +208020,1000 @@
         "clip-3",
         "clip-4",
         "clip-5"
+      ]
+    },
+    {
+      "id": "body_washer_rear_line",
+      "title": "Полная магистраль заднего омывателя Toyota Raum EXZ10",
+      "subtitle": "Общий насос · левая сторона кузова · правая петля · задняя форсунка",
+      "group": "washer",
+      "description": "Оригинальная учебная реконструкция длинной магистрали заднего омывателя EXZ10 по EPC 850244-F: от общего насоса и соединителя у передней перегородки через левую сторону кузова, область левой задней арки, заднюю часть кузова и изгиб у правой петли распашной двери до ранее смоделированных шлангов и задней форсунки. Длины, сечения, точная трасса, места крепления, конфигурация втулки и число клипс оценочные; реальная заводская прокладка, динамический зазор при открывании двери и гидравлика не валидированы. Не заводская CAD, не схема монтажа. Сверять с VIN и руководством.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-washer-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/122/122eeb92558af41c51bb8ba8d234f210.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=168",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=171",
+        "https://www.toyotapartsdeal.com/oem/toyota~grommet~wiring~harn~82819-16190.html"
+      ],
+      "direction": [
+        -1.0,
+        0.8,
+        0.85
+      ],
+      "groups": [
+        {
+          "id": "hoses",
+          "title": "Шесть участков длинной магистрали и гибкая петля",
+          "instances": [
+            {
+              "id": "firewall-feed",
+              "partId": "body.washer.rear_line_firewall_feed",
+              "position": [
+                -0.757252276,
+                0.321728647,
+                -0.708077207
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.08
+              ]
+            },
+            {
+              "id": "front-sill",
+              "partId": "body.washer.rear_line_front_sill",
+              "position": [
+                -0.754905164,
+                0.211768843,
+                -1.252662569
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.08
+              ]
+            },
+            {
+              "id": "rear-sill",
+              "partId": "body.washer.rear_line_rear_sill",
+              "position": [
+                -0.679457545,
+                0.249902464,
+                -1.890509486
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.08
+              ]
+            },
+            {
+              "id": "left-quarter",
+              "partId": "body.washer.rear_line_left_quarter",
+              "position": [
+                -0.675170779,
+                0.400224999,
+                -2.723749757
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.08
+              ]
+            },
+            {
+              "id": "rear-cross",
+              "partId": "body.washer.rear_line_rear_cross",
+              "position": [
+                -0.080212772,
+                0.329260468,
+                -3.191109419
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.08
+              ]
+            },
+            {
+              "id": "hinge-loop",
+              "partId": "body.washer.rear_line_hinge_loop",
+              "position": [
+                0.560234904,
+                0.516729191,
+                -3.253946185
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.045,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "joints",
+          "title": "Соединители шлангов",
+          "instances": [
+            {
+              "id": "joint-1",
+              "partId": "body.washer.rear_line_straight_joint",
+              "position": [
+                -0.763,
+                0.203,
+                -0.975
+              ],
+              "rotation": [
+                -1.566141839361006,
+                -3.972832473674762e-06,
+                1.569942784400243
+              ],
+              "explode": [
+                0,
+                0.07,
+                0.1
+              ]
+            },
+            {
+              "id": "joint-2",
+              "partId": "body.washer.rear_line_straight_joint",
+              "position": [
+                -0.746,
+                0.222,
+                -1.53
+              ],
+              "rotation": [
+                -1.5174387551654722,
+                -0.0031867477032403503,
+                1.5111993974997082
+              ],
+              "explode": [
+                0,
+                0.07,
+                0.1
+              ]
+            },
+            {
+              "id": "joint-3",
+              "partId": "body.washer.rear_line_straight_joint",
+              "position": [
+                -0.615,
+                0.29,
+                -2.25
+              ],
+              "rotation": [
+                -1.1723046701014357,
+                0.0018690203255019092,
+                1.57000943927781
+              ],
+              "explode": [
+                0,
+                0.07,
+                0.1
+              ]
+            },
+            {
+              "id": "joint-4",
+              "partId": "body.washer.rear_line_straight_joint",
+              "position": [
+                -0.68,
+                0.33,
+                -3.19
+              ],
+              "rotation": [
+                0.07123647123523863,
+                0.31281277748693526,
+                -0.22785125682348176
+              ],
+              "explode": [
+                0,
+                0.07,
+                0.1
+              ]
+            },
+            {
+              "id": "joint-5",
+              "partId": "body.washer.rear_line_straight_joint",
+              "position": [
+                0.52,
+                0.33,
+                -3.19
+              ],
+              "rotation": [
+                0.0006673268498069924,
+                -0.003746474078467675,
+                0.17627304410137
+              ],
+              "explode": [
+                0,
+                0.07,
+                0.1
+              ]
+            },
+            {
+              "id": "door-joint",
+              "partId": "body.washer.rear_line_straight_joint",
+              "position": [
+                0.55065686,
+                0.644581238,
+                -3.321013428
+              ],
+              "rotation": [
+                0.190733354253966,
+                -0.04166383074253866,
+                1.3583297618444043
+              ],
+              "explode": [
+                0.05,
+                0.07,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grommet",
+          "title": "Проходная втулка передней перегородки",
+          "instances": [
+            {
+              "id": "firewall-grommet",
+              "partId": "body.washer.rear_line_firewall_grommet",
+              "position": [
+                -0.735000014,
+                0.400000006,
+                -0.636000007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.04,
+                0.09
+              ]
+            }
+          ]
+        },
+        {
+          "id": "clips",
+          "title": "Крепления длинной магистрали",
+          "instances": [
+            {
+              "id": "clip-1",
+              "partId": "body.washer.rear_line_route_clip",
+              "position": [
+                -0.789560974,
+                0.441813385,
+                -0.485230072
+              ],
+              "rotation": [
+                -1.6237855017058533,
+                0.007527504424481948,
+                1.4298147762247428
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.09
+              ]
+            },
+            {
+              "id": "clip-2",
+              "partId": "body.washer.rear_line_route_clip",
+              "position": [
+                -0.760538086,
+                0.203,
+                -1.144649536
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0.0,
+                1.550948922618185
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.09
+              ]
+            },
+            {
+              "id": "clip-3",
+              "partId": "body.washer.rear_line_route_clip",
+              "position": [
+                -0.758857239,
+                0.204371155,
+                -1.372712158
+              ],
+              "rotation": [
+                -1.4906482641907193,
+                -0.005425694010592129,
+                1.5033482578321045
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.09
+              ]
+            },
+            {
+              "id": "clip-4",
+              "partId": "body.washer.rear_line_route_clip",
+              "position": [
+                -0.732910645,
+                0.221734039,
+                -1.776254761
+              ],
+              "rotation": [
+                -1.5788177364250686,
+                0.0004270148767941246,
+                1.5176132793169526
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.09
+              ]
+            },
+            {
+              "id": "clip-5",
+              "partId": "body.washer.rear_line_route_clip",
+              "position": [
+                -0.630332214,
+                0.227802628,
+                -2.067698975
+              ],
+              "rotation": [
+                -1.235759734374607,
+                -0.07381853261895022,
+                1.3620511792457002
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.09
+              ]
+            },
+            {
+              "id": "clip-6",
+              "partId": "body.washer.rear_line_route_clip",
+              "position": [
+                -0.675382324,
+                0.424665222,
+                -2.532030518
+              ],
+              "rotation": [
+                -2.867834763517419,
+                1.2651084524445322,
+                -3.141592653589793
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.09
+              ]
+            },
+            {
+              "id": "clip-7",
+              "partId": "body.washer.rear_line_route_clip",
+              "position": [
+                -0.73618335,
+                0.501217133,
+                -2.883057861
+              ],
+              "rotation": [
+                2.9926800804887486,
+                1.5427989647853861,
+                -3.1415926369556417
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.09
+              ]
+            },
+            {
+              "id": "clip-8",
+              "partId": "body.washer.rear_line_route_clip",
+              "position": [
+                -0.342787384,
+                0.33,
+                -3.19
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.09
+              ]
+            },
+            {
+              "id": "clip-9",
+              "partId": "body.washer.rear_line_route_clip",
+              "position": [
+                0.17753569,
+                0.33,
+                -3.19
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.09
+              ]
+            },
+            {
+              "id": "clip-10",
+              "partId": "body.washer.rear_line_route_clip",
+              "position": [
+                0.576127014,
+                0.423726532,
+                -3.207205078
+              ],
+              "rotation": [
+                -0.30774027819655125,
+                -0.42464504483591037,
+                1.4405889476595481
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.09
+              ]
+            }
+          ]
+        },
+        {
+          "id": "supply-context",
+          "title": "Общий бачок, насос и передний вывод",
+          "instances": [
+            {
+              "id": "supply-context-0",
+              "partId": "body.washer.reservoir",
+              "position": [
+                -0.78,
+                0.11,
+                0.42
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.07,
+                0.03
+              ]
+            },
+            {
+              "id": "supply-context-1",
+              "partId": "body.washer.cap",
+              "position": [
+                -0.787,
+                0.343,
+                0.345
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0.12,
+                0.02
+              ]
+            },
+            {
+              "id": "supply-context-2",
+              "partId": "body.washer.pump_dual",
+              "position": [
+                -0.73,
+                0.137,
+                0.42
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.015,
+                0.045
+              ]
+            },
+            {
+              "id": "supply-context-3",
+              "partId": "body.washer.supply_rear_feed",
+              "position": [
+                -0.734393418,
+                0.313318491,
+                0.023937568
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.015,
+                0.06
+              ]
+            },
+            {
+              "id": "supply-context-4",
+              "partId": "body.washer.inline_joint",
+              "position": [
+                -0.79005365,
+                0.442193909,
+                -0.440997986
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.05,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "door-context",
+          "title": "Существующая магистраль задней двери и форсунка",
+          "instances": [
+            {
+              "id": "door-context-0",
+              "partId": "body.structure.back_washer_nozzle",
+              "position": [
+                -0.10345,
+                1.139999986,
+                -3.147121429
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.05,
+                -0.06
+              ]
+            },
+            {
+              "id": "door-context-1",
+              "partId": "body.structure.back_washer_nozzle_hose",
+              "position": [
+                -0.157750282,
+                1.140000045,
+                -3.128183484
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                0.075
+              ]
+            },
+            {
+              "id": "door-context-2",
+              "partId": "body.structure.back_washer_upper_joint",
+              "position": [
+                -0.22445,
+                1.140000045,
+                -3.123121381
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.09
+              ]
+            },
+            {
+              "id": "door-context-3",
+              "partId": "body.structure.back_washer_upper_door_hose",
+              "position": [
+                -0.503511459,
+                0.879591346,
+                -3.258103132
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                0.11
+              ]
+            },
+            {
+              "id": "door-context-4",
+              "partId": "body.structure.back_washer_left_joint",
+              "position": [
+                -0.636544436,
+                0.617726862,
+                -3.394280314
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.09
+              ]
+            },
+            {
+              "id": "door-context-5",
+              "partId": "body.structure.back_washer_lower_door_hose",
+              "position": [
+                -0.076860279,
+                0.542452469,
+                -3.367714643
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.07,
+                0.13
+              ]
+            },
+            {
+              "id": "door-context-6",
+              "partId": "body.structure.back_washer_check_valve",
+              "position": [
+                0.480631068,
+                0.517424375,
+                -3.344133973
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.04,
+                0.1
+              ]
+            },
+            {
+              "id": "door-context-7",
+              "partId": "body.structure.back_washer_hinge_hose",
+              "position": [
+                0.518897399,
+                0.579423368,
+                -3.333946943
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.03,
+                0.13
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-context",
+          "title": "Существующие панели кузова и обшивка",
+          "instances": [
+            {
+              "id": "body-context-0",
+              "partId": "body.structure.dash_panel",
+              "position": [
+                -0.10345,
+                0.387874998,
+                -0.510392547
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.12
+              ]
+            },
+            {
+              "id": "body-context-1",
+              "partId": "body.structure.dash_insulator",
+              "position": [
+                -0.10345,
+                0.377574995,
+                -0.550335258
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.16
+              ]
+            },
+            {
+              "id": "body-context-2",
+              "partId": "body.structure.side_rocker_lh",
+              "position": [
+                -0.904550016,
+                0.170036912,
+                -1.550888002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.22,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "body-context-3",
+              "partId": "body.structure.scuff_front_inner_lh",
+              "position": [
+                -0.808023244,
+                0.218354948,
+                -1.077999979
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.1,
+                0.03
+              ]
+            },
+            {
+              "id": "body-context-4",
+              "partId": "body.structure.scuff_rear_lh",
+              "position": [
+                -0.688482493,
+                0.256999999,
+                -2.017499983
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.1,
+                -0.1
+              ]
+            },
+            {
+              "id": "body-context-5",
+              "partId": "body.structure.quarter_wheelhouse_outer_lh",
+              "position": [
+                -0.854950011,
+                0.104798663,
+                -2.766759515
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                -0.1,
+                0.04
+              ]
+            },
+            {
+              "id": "body-context-6",
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.26,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "body-context-7",
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.26,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "body-context-8",
+              "partId": "body.structure.back_door_inner_panel",
+              "position": [
+                -0.10345,
+                0.796499997,
+                -3.260500908
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.06,
+                0.24
+              ]
+            },
+            {
+              "id": "body-context-9",
+              "partId": "body.structure.back_hinges_door_leaf_upper",
+              "position": [
+                0.568924993,
+                0.775000006,
+                -3.309126019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                0,
+                -0.055
+              ]
+            },
+            {
+              "id": "body-context-10",
+              "partId": "body.structure.back_hinges_door_leaf_lower",
+              "position": [
+                0.574925005,
+                0.504999995,
+                -3.39102757
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                0,
+                -0.055
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "firewall-feed",
+        "front-sill",
+        "rear-sill",
+        "left-quarter",
+        "rear-cross",
+        "hinge-loop",
+        "joint-1",
+        "joint-2",
+        "joint-3",
+        "joint-4",
+        "joint-5",
+        "door-joint",
+        "firewall-grommet",
+        "clip-1",
+        "clip-2",
+        "clip-3",
+        "clip-4",
+        "clip-5",
+        "clip-6",
+        "clip-7",
+        "clip-8",
+        "clip-9",
+        "clip-10",
+        "supply-context-0",
+        "supply-context-1",
+        "supply-context-2",
+        "supply-context-3",
+        "supply-context-4",
+        "door-context-0",
+        "door-context-1",
+        "door-context-2",
+        "door-context-3",
+        "door-context-4",
+        "door-context-5",
+        "door-context-6",
+        "door-context-7"
       ]
     }
   ]

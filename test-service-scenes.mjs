@@ -764,6 +764,19 @@ try {
       );
     }
     await page.locator("#next").click();
+    await ready(washerScenes[4].ids);
+    assert.equal(await page.locator(".scene").getAttribute("data-stage-instances"),"26");
+    assert((await page.locator(".stage-assembly-link").getAttribute("href")).includes("body_washer_rear_line"));
+    await shot("washer-rear-route");
+    await page.locator('[data-part="body.washer.rear_line_rear_sill"]').click();
+    await ready(["body.washer.rear_line_rear_sill"]);
+    await page.locator("#next").click();
+    await ready(washerScenes[5].ids);
+    assert.equal(await page.locator(".scene").getAttribute("data-stage-instances"),"5");
+    await shot("washer-rear-hinge");
+    await page.reload();
+    await ready(washerScenes[5].ids);
+    await page.locator("#next").click();
     assert.equal(
       await page.locator("#step h2").textContent(),
       "Работа завершена",

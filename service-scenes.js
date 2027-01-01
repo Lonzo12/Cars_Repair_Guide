@@ -1409,6 +1409,31 @@ export const washerScenes = [
   },
 ];
 
+// Canonical rear washer circuit. Use the exact same physical model
+// poses as the vehicle registry. Contexts are aliases, never new parts.
+const rearWasherFull = getAssembly(DEFAULT_VEHICLE_ID, "body_washer_rear_line");
+function rearWasherScene(filter, props) {
+  const instances = {};
+  for (const inst of assemblyInstances(rearWasherFull).filter(filter)) {
+    const part = getPart(DEFAULT_VEHICLE_ID, inst.partId);
+    if (!serviceParts[part.id]) serviceParts[part.id] = {title:part.nameRu,file:part.asset.split("/").at(-1)};
+    (instances[part.id] ??= []).push({position:inst.position,rotation:inst.rotation});
+  }
+  return {mode:5,ids:Object.keys(instances),instances,direction:[-1.1,.85,.95],fitScale:1.15,displayMirrorX:true,...props};
+}
+washerScenes.push(
+  rearWasherScene(i=>i.groupId!=="body-context"&&i.groupId!=="clips",{
+    title:"Путь жидкости к заднему стеклу",
+    info:"Один общий насос под левой фарой, передняя перегородка, левый порог, задняя часть кузова и гибкий переход к правой петле. Показаны те же полые детали, что в общей компоновке; длина и трасса условные. Можно выбрать отдельный участок шланга или соединитель. Это не гидравлическая симуляция.",
+  }),
+  rearWasherScene(i=>["hinge-loop","door-joint","door-context-7","body-context-9","body-context-10"].includes(i.id),{
+    title:"Гибкий переход к правой петле задней двери",
+    direction:[.5,.32,-1.4],
+    fitScale:1.3,
+    info:"Участок соединён с уже созданным шлангом внутри распашной двери. При осмотре ищите утечку, повреждение и пережатие; перемещение двери и заводская укладка не моделируются. Фактическую длину и свободный ход проверяйте по руководству и на автомобиле.",
+  }),
+);
+
 // Separate local ignition scene, using the existing four-well cover and
 // repeated plug instances. The flexible leads are explicitly staged, not
 // a complete vehicle routing diagram or pinout.

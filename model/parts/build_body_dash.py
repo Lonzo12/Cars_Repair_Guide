@@ -109,6 +109,8 @@ for x,y,r in [(430,380,23.5),(393,343,4.8),(393,417,4.8),(467,343,4.8),(467,417,
  hole_z(q,x,y,r)
 # Dedicated representative hood release cable and bracket passages.
 for x,y,r in [(600,470,8.6),(580,440,2.9),(614,440,2.9)]:hole_z(q,x,y,r)
+# Actual illustrative rear washer hose pass-through near LH firewall edge.
+hole_z(q,-735,400,6.6)
 # Actual two insulating-panel fastener passages; later trim will use same holes.
 for x,y in [(-650,445),(85,440)]:hole_z(q,x,y,3.2)
 # Angled steering shaft tunnel. Three.js XYZ Euler converted to a common
@@ -162,6 +164,7 @@ for x,y,w,h in [(430,405,150,232),(560,376,90,134),(326,295,114,120),(380,345,10
  cut(q,box('_mount_relief',(x,y,-642),(w,h,420),dark,8))
 for x,y,r in [(-445,390,22.0),(-220,415,16.5),(-610,310,10),(-72,415,14),(-650,445,4),(85,440,4),(600,470,8.8),(580,440,3.3),(614,440,3.3)]:
  hole_z(q,x,y,r)
+hole_z(q,-735,400,9.4)
 save('insulator',[q])
 # Separate moulded plugs, lip and stem with observable insertion seat.
 for n,r in [('plate-plug',15),('instrument-plug',8.5),('service-plug',12.5)]:

@@ -180,12 +180,12 @@ async function repair(g) {
         ? '<a class="stage-assembly-link" href="' +
           assemblyHref(
             DEFAULT_VEHICLE_ID,
-            id === "filter" ? "air_cleaner_with_iat" : id === "rear-wiper" ? "body_back_wiper_arm" : id === "washer" ? "body_washer_supply" : "ignition_on_head",
+            id === "filter" ? "air_cleaner_with_iat" : id === "rear-wiper" ? "body_back_wiper_arm" : id === "washer" ? (n >= 4 ? "body_washer_rear_line" : "body_washer_supply") : "ignition_on_head",
           ) +
           '">' +
           (id === "filter"
             ? "Открыть полную разборную сборку впуска "
-            : id === "rear-wiper" ? "Открыть разборную сборку заднего дворника " : id === "washer" ? "Открыть общий бачок и магистраль омывателя " : "Открыть разборную систему зажигания ") +
+            : id === "rear-wiper" ? "Открыть разборную сборку заднего дворника " : id === "washer" ? (n >= 4 ? "Открыть полную магистраль заднего омывателя " : "Открыть общий бачок и магистраль омывателя ") : "Открыть разборную систему зажигания ") +
           icon(Box) +
           "</a>"
         : "") +
