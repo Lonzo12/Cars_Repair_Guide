@@ -1,0 +1,392 @@
+{
+  "assets": {
+    "housing": {
+      "ref": "87810-12270-B7 / B0 (в составе)",
+      "ru": "Корпус салонного зеркала с полостью",
+      "en": "Tapered hollow inside mirror housing"
+    },
+    "glass": {
+      "ref": "87810-12270-B7 / B0 (в составе)",
+      "ru": "Призматическое стекло салонного зеркала",
+      "en": "Prismatic day/night mirror glass"
+    },
+    "glass-edge": {
+      "ref": "87810-12270-B7 / B0 (в составе)",
+      "ru": "Упругая окантовка зеркального элемента",
+      "en": "Open mirror glazing edge"
+    },
+    "carrier": {
+      "ref": "87810-12270-B7 / B0 (в составе)",
+      "ru": "Внутренняя опорная пластина зеркала (условно)",
+      "en": "Illustrative internal mirror carrier"
+    },
+    "ball-socket": {
+      "ref": "87810-12270-B7 / B0 (в составе)",
+      "ru": "Шаровая опора корпуса зеркала (условно)",
+      "en": "Illustrative open ball socket"
+    },
+    "ball-stud": {
+      "ref": "87810-12270-B7 / B0 (в составе)",
+      "ru": "Шарнирный палец с шаром",
+      "en": "Ball pivot and integral stud"
+    },
+    "day-night-lever": {
+      "ref": "87810-12270-B7 / B0 (в составе)",
+      "ru": "Рычажок переключения день/ночь",
+      "en": "Day/night anti-glare lever"
+    },
+    "lever-pin": {
+      "ref": "87810-12270-B7 / B0 (в составе)",
+      "ru": "Ось рычажка зеркала",
+      "en": "Day/night lever pivot pin"
+    },
+    "lever-detent": {
+      "ref": "87810-12270-B7 / B0 (в составе)",
+      "ru": "Условная пружинная пластина рычажка",
+      "en": "Illustrative lever detent spring"
+    },
+    "stay": {
+      "ref": "87810-12270-B7 / B0 (в составе)",
+      "ru": "Кронштейн салонного зеркала с монтажным лотком",
+      "en": "Tapered inner mirror stay with pierced mount tray"
+    },
+    "spring-plate": {
+      "ref": "74372-30030",
+      "ru": "Пружинная монтажная пластина зеркала с двумя отверстиями",
+      "en": "Inner mirror stamped spring plate"
+    },
+    "stay-cover": {
+      "ref": "87834-16010-B1",
+      "ru": "Крышка кронштейна салонного зеркала",
+      "en": "Inner mirror stay trim cover"
+    },
+    "mount-screw": {
+      "ref": "90154-50005",
+      "ru": "Крестовой винт крепления салонного зеркала",
+      "en": "Inner mirror stay cross-recess screw"
+    }
+  },
+  "instances": [
+    {
+      "id": "housing",
+      "asset": "housing",
+      "p": [
+        -0.103450002,
+        1.027999997,
+        -1.07950002
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        0,
+        0.1
+      ],
+      "group": "mirror",
+      "visible": true
+    },
+    {
+      "id": "glass",
+      "asset": "glass",
+      "p": [
+        -0.103449998,
+        1.027999997,
+        -1.090965331
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        0.045,
+        -0.2
+      ],
+      "group": "mirror",
+      "visible": true
+    },
+    {
+      "id": "glass-edge",
+      "asset": "glass-edge",
+      "p": [
+        -0.103449997,
+        1.028000027,
+        -1.090200007
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.085,
+        0.02,
+        -0.16
+      ],
+      "group": "mirror",
+      "visible": true
+    },
+    {
+      "id": "carrier",
+      "asset": "carrier",
+      "p": [
+        -0.103449997,
+        1.027999997,
+        -1.085900009
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.065,
+        0.07,
+        -0.12
+      ],
+      "group": "mirror",
+      "visible": true
+    },
+    {
+      "id": "ball-socket",
+      "asset": "ball-socket",
+      "p": [
+        -0.10345,
+        1.038000047,
+        -1.067000031
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.06,
+        0.04,
+        0.12
+      ],
+      "group": "pivot",
+      "visible": true
+    },
+    {
+      "id": "ball-stud",
+      "asset": "ball-stud",
+      "p": [
+        -0.10345,
+        1.037999988,
+        -1.060799956
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        0.07,
+        0.14
+      ],
+      "group": "pivot",
+      "visible": true
+    },
+    {
+      "id": "day-night-lever",
+      "asset": "day-night-lever",
+      "p": [
+        -0.10345,
+        0.994825035,
+        -1.083049953
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        -0.15,
+        -0.07
+      ],
+      "group": "lever",
+      "visible": true
+    },
+    {
+      "id": "lever-pin",
+      "asset": "lever-pin",
+      "p": [
+        -0.10345,
+        1.004500031,
+        -1.082999945
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.09,
+        -0.08,
+        0.01
+      ],
+      "group": "lever",
+      "visible": true
+    },
+    {
+      "id": "lever-detent",
+      "asset": "lever-detent",
+      "p": [
+        -0.10345,
+        1.011200011,
+        -1.078500032
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.07,
+        -0.04,
+        0.09
+      ],
+      "group": "lever",
+      "visible": true
+    },
+    {
+      "id": "stay",
+      "asset": "stay",
+      "p": [
+        -0.10345,
+        1.0752514,
+        -1.10224998
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.05,
+        0.1,
+        0.09
+      ],
+      "group": "mount",
+      "visible": true
+    },
+    {
+      "id": "spring-plate",
+      "asset": "spring-plate",
+      "p": [
+        -0.10345,
+        1.113712549,
+        -1.138125002
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.06,
+        0.11,
+        -0.02
+      ],
+      "group": "mount",
+      "visible": true
+    },
+    {
+      "id": "stay-cover",
+      "asset": "stay-cover",
+      "p": [
+        -0.103450004,
+        1.101305902,
+        -1.138000011
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        -0.15,
+        -0.09
+      ],
+      "group": "mount",
+      "visible": true
+    },
+    {
+      "id": "mount-screw-1",
+      "asset": "mount-screw",
+      "p": [
+        -0.11545,
+        1.104762509,
+        -1.138
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.084,
+        -0.11,
+        -0.04
+      ],
+      "group": "mount",
+      "visible": false
+    },
+    {
+      "id": "mount-screw-2",
+      "asset": "mount-screw",
+      "p": [
+        -0.09145,
+        1.104762509,
+        -1.138
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.084,
+        -0.11,
+        -0.04
+      ],
+      "group": "mount",
+      "visible": false
+    }
+  ],
+  "probes": [
+    {
+      "p": [
+        -115.45,
+        1114.962508840608,
+        -1138
+      ],
+      "kind": "mount"
+    },
+    {
+      "p": [
+        -91.45,
+        1114.962508840608,
+        -1138
+      ],
+      "kind": "mount"
+    }
+  ],
+  "datum": {
+    "cx": -103.45,
+    "y": 1028,
+    "z": -1092,
+    "ballY": 1038,
+    "ballZ": -1066,
+    "mountY": 1114.962508840608,
+    "mountZ": -1138
+  }
+}

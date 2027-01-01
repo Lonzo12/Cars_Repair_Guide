@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_slide_protection'),r=getAssembly(vid,'body_slide_protection_rh'),l=getAssembly(vid,'body_slide_protection_lh');
-for(const [x,n,v,u] of [[a,26,18,19],[r,13,9,10],[l,13,9,10],[car,5910,3051,2559]]){
+for(const [x,n,v,u] of [[a,26,18,19],[r,13,9,10],[l,13,9,10],[car,5924,3057,2572]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2671);const np=parts.filter(p=>p.id.startsWith('body.structure.slide_protect_'));assert.equal(np.length,11);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2684);const np=parts.filter(p=>p.id.startsWith('body.structure.slide_protect_'));assert.equal(np.length,11);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 assert.equal(parts.find(p=>p.id==='body.structure.slide_protect_lower_seal_rh').oemReference,'67871-46010');assert.equal(parts.find(p=>p.id==='body.structure.slide_protect_lower_seal_lh').oemReference,'67872-46010');
 for(const side of ['rh','lh']){assert(!parts.find(p=>p.id==='body.structure.slide_glazing_door_seal_'+side).oemReference.includes('67871'));assert(parts.find(p=>p.id==='body.structure.slide_glazing_door_seal_'+side).geometryCertainty.includes('670673-G'))}
 const whole=assemblyInstances(car),all=assemblyInstances(a),ids=new Map(whole.map(i=>[i.id,i]));
@@ -29,5 +29,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(9);await p.context().setOffline(false);
  await p.goto(root+'/'+partHref(vid,'body.structure.slide_protect_cover_rh'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert.deepEqual(errors,[]);
- console.log('BODY_SLIDE_PROTECT_BROWSER_PASS: 2671 catalogue models; 11 new; 18 physical and 8 canonical contexts; corrected distinct lower weatherstrip identification; handed assembly, explode, mobile/offline');
+ console.log('BODY_SLIDE_PROTECT_BROWSER_PASS: 2684 catalogue models; 11 new; 18 physical and 8 canonical contexts; corrected distinct lower weatherstrip identification; handed assembly, explode, mobile/offline');
 }finally{await browser.close()}

@@ -34,9 +34,12 @@ def headpt(u,v):
 q=sheet('headlining.continuous_curved_fabric_shell',headpt,90,112,(0,3.2,0),liner)
 bpy.context.view_layer.objects.active=q;md=q.modifiers.new('Triangulated curved surface','TRIANGULATE');bpy.ops.object.modifier_apply(modifier=md.name)
 holes=[]
-for typ,x,z,dx,dz in [('front-lamp',CX,-1240,108,63),('center-lamp',CX,-2480,120,72),('front-small',CX,-1138,24,15)]:
+for typ,x,z,dx,dz in [('front-lamp',CX,-1240,108,63),('center-lamp',CX,-2480,120,72),('front-small',CX,-1138,10,12)]:
  cut(q,box('_actual_'+typ,(x,inner_y(x,z),z),(dx,90,dz),liner,5 if typ!='front-small' else 2))
  holes.append(dict(type=typ,x=x,z=z,dx=dx,dz=dz))
+# Mirror stay screw bores flanking its small central relief.
+for x in (CX-12,CX+12):
+ cut(q,cyl('_mirror_stay_screw_hole',3.6,80,(x,inner_y(x,-1138),-1138),clipmat,N=48));holes.append(dict(type='mirror-stay',x=x,z=-1138,r=3.6))
 # Five illustrative clip seats, and paired visor/grab mounting points.
 clips=[(CX-340,-1390),(CX+340,-1390),(CX,-2030),(CX-335,-2890),(CX+335,-2890)]
 for j,(x,z) in enumerate(clips):

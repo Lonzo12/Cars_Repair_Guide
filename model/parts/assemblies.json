@@ -202159,6 +202159,398 @@
         "grip-cover-rear-rh-2",
         "grip-screw-rear-rh-2"
       ]
+    },
+    {
+      "id": "body_inner_mirror",
+      "title": "Салонное зеркало заднего вида Toyota Raum EXZ10",
+      "subtitle": "Призматическое стекло · шарнир · рычажок · крепление крыши",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 871255-A для EXZ10 1999–2002 и фотографиям снятого зеркала 87810-12270-B3. Каталог указывает B7/B0 для светло-серой отделки; вариант B3 использован как визуальный образец. Отдельно выполнены корпус с полостью, призматическое стекло, шарнир, рычажок день/ночь, монтажный кронштейн, пружинная пластина, крышка и два крепёжных винта. Внутренние опорная пластина, шаровая опора и пружина рычажка условные. Размеры, формы, посадка, оттенки и механизм оценочные; оптические характеристики, нагрузка и работа переключения не подтверждаются. Не заводская CAD; применимость уточнять по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsqk-912731/mirror-17761880",
+        "https://storage.megazip.ru/catalog/M/218/2189f15f07d70365b1fc882f6d51ed21.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/mirror-05-1997-9705",
+        "https://www.farpost.ru/komsomolsk-na-amure/zapchasti/zerkalo-zadnego-vida-salonnoe-toyota-raum-8781012270b3-exz10-5efe-g17499573906.html",
+        "https://static.baza.farpost.ru/v/1786897286986_bulletin",
+        "https://static.baza.farpost.ru/v/1786897287096_bulletin",
+        "https://www.toyotapartsdeal.com/oem/toyota~mirror~assy~inner~rear~view~87810-12270-b1.html"
+      ],
+      "direction": [
+        0.9,
+        -0.6,
+        -1.5
+      ],
+      "groups": [
+        {
+          "id": "mirror",
+          "title": "Зеркальный элемент и корпус",
+          "instances": [
+            {
+              "id": "housing",
+              "partId": "body.structure.inner_mirror_housing",
+              "position": [
+                -0.103450002,
+                1.027999997,
+                -1.07950002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "glass",
+              "partId": "body.structure.inner_mirror_glass",
+              "position": [
+                -0.103449998,
+                1.027999997,
+                -1.090965331
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                -0.2
+              ]
+            },
+            {
+              "id": "glass-edge",
+              "partId": "body.structure.inner_mirror_glass_edge",
+              "position": [
+                -0.103449997,
+                1.028000027,
+                -1.090200007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.02,
+                -0.16
+              ]
+            },
+            {
+              "id": "carrier",
+              "partId": "body.structure.inner_mirror_carrier",
+              "position": [
+                -0.103449997,
+                1.027999997,
+                -1.085900009
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.07,
+                -0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pivot",
+          "title": "Шарнир регулировки",
+          "instances": [
+            {
+              "id": "ball-socket",
+              "partId": "body.structure.inner_mirror_ball_socket",
+              "position": [
+                -0.10345,
+                1.038000047,
+                -1.067000031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.04,
+                0.12
+              ]
+            },
+            {
+              "id": "ball-stud",
+              "partId": "body.structure.inner_mirror_ball_stud",
+              "position": [
+                -0.10345,
+                1.037999988,
+                -1.060799956
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lever",
+          "title": "Переключение день/ночь",
+          "instances": [
+            {
+              "id": "day-night-lever",
+              "partId": "body.structure.inner_mirror_day_night_lever",
+              "position": [
+                -0.10345,
+                0.994825035,
+                -1.083049953
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.15,
+                -0.07
+              ]
+            },
+            {
+              "id": "lever-pin",
+              "partId": "body.structure.inner_mirror_lever_pin",
+              "position": [
+                -0.10345,
+                1.004500031,
+                -1.082999945
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                -0.08,
+                0.01
+              ]
+            },
+            {
+              "id": "lever-detent",
+              "partId": "body.structure.inner_mirror_lever_detent",
+              "position": [
+                -0.10345,
+                1.011200011,
+                -1.078500032
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.04,
+                0.09
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mount",
+          "title": "Кронштейн, пружина, крышка и винты",
+          "instances": [
+            {
+              "id": "stay",
+              "partId": "body.structure.inner_mirror_stay",
+              "position": [
+                -0.10345,
+                1.0752514,
+                -1.10224998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.1,
+                0.09
+              ]
+            },
+            {
+              "id": "spring-plate",
+              "partId": "body.structure.inner_mirror_spring_plate",
+              "position": [
+                -0.10345,
+                1.113712549,
+                -1.138125002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.11,
+                -0.02
+              ]
+            },
+            {
+              "id": "stay-cover",
+              "partId": "body.structure.inner_mirror_stay_cover",
+              "position": [
+                -0.103450004,
+                1.101305902,
+                -1.138000011
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.15,
+                -0.09
+              ]
+            },
+            {
+              "id": "mount-screw-1",
+              "partId": "body.structure.inner_mirror_mount_screw",
+              "position": [
+                -0.11545,
+                1.104762509,
+                -1.138
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.084,
+                -0.11,
+                -0.04
+              ]
+            },
+            {
+              "id": "mount-screw-2",
+              "partId": "body.structure.inner_mirror_mount_screw",
+              "position": [
+                -0.09145,
+                1.104762509,
+                -1.138
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.084,
+                -0.11,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roof-context",
+          "title": "Существующая обивка, балка и плафон",
+          "instances": [
+            {
+              "id": "existing-0",
+              "partId": "body.structure.headlining_shell",
+              "position": [
+                -0.10344997,
+                1.103553474,
+                -2.08950007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.3,
+                0
+              ]
+            },
+            {
+              "id": "existing-1",
+              "partId": "body.structure.roof_windshield_header",
+              "position": [
+                -0.10345,
+                1.141098976,
+                -1.091677547
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "existing-2",
+              "partId": "body.structure.interior_lamp_map_housing",
+              "position": [
+                -0.10345,
+                1.12174958,
+                -1.24000001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "housing",
+        "glass",
+        "glass-edge",
+        "carrier",
+        "ball-socket",
+        "ball-stud",
+        "day-night-lever",
+        "lever-pin",
+        "lever-detent",
+        "stay",
+        "spring-plate",
+        "stay-cover",
+        "mount-screw-1",
+        "mount-screw-2"
+      ]
     }
   ]
 }
