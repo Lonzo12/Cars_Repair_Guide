@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_aperture_seals'),r=getAssembly(vid,'body_aperture_seals_rh'),l=getAssembly(vid,'body_aperture_seals_lh');
-for(const [x,n,v,u] of [[a,16,6,16],[r,8,3,8],[l,8,3,8],[car,5848,3024,2516]]){
+for(const [x,n,v,u] of [[a,16,6,16],[r,8,3,8],[l,8,3,8],[car,5873,3032,2539]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2628);const np=parts.filter(p=>p.id.startsWith('body.structure.aperture_seal_'));assert.equal(np.length,6);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2651);const np=parts.filter(p=>p.id.startsWith('body.structure.aperture_seal_'));assert.equal(np.length,6);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 for(const [key,rh,lh] of [['front','62311','62312'],['rear','62331','62332'],['roof','62381','62382']])for(const [side,ref] of [['rh',rh],['lh',lh]]){
  const p=parts.find(p=>p.id==='body.structure.aperture_seal_'+key+'_'+side);assert.equal(p.oemReference,ref+'-46010');
 }
@@ -27,5 +27,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(3);await p.context().setOffline(false);
  await p.goto(root+'/'+partHref(vid,'body.structure.aperture_seal_front_rh'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert.deepEqual(errors,[]);
- console.log('BODY_APERTURE_SEAL_BROWSER_PASS: 2628 catalogue models; 6 new body mounted seals, 10 canonical contexts, distinct door-mounted weatherstrips; handed layout, explode, mobile/offline');
+ console.log('BODY_APERTURE_SEAL_BROWSER_PASS: 2651 catalogue models; 6 new body mounted seals, 10 canonical contexts, distinct door-mounted weatherstrips; handed layout, explode, mobile/offline');
 }finally{await browser.close()}

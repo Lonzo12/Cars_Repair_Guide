@@ -3,10 +3,10 @@ import fs from 'node:fs';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_front_door_speakers'),r=getAssembly(vid,'body_front_door_speaker_rh'),l=getAssembly(vid,'body_front_door_speaker_lh');
-for(const [x,n,v,u] of [[a,44,40,29],[r,22,20,21],[l,22,20,21],[car,5848,3024,2516]]){
+for(const [x,n,v,u] of [[a,44,40,29],[r,22,20,21],[l,22,20,21],[car,5873,3032,2539]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2628);
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2651);
 const np=parts.filter(p=>p.id.startsWith('body.structure.door_speaker_'));assert.equal(np.length,25);
 for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(a);
@@ -29,5 +29,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(20);await p.context().setOffline(false);
  await p.goto(root+'/'+partHref(vid,'body.structure.door_speaker_basket'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert.deepEqual(errors,[]);
- console.log('BODY_DOOR_SPEAKER_BROWSER_PASS: 2628 catalog models, 25 new models; 40 physical instances, 4 canonical panel and grille contexts; vented baskets, coil, magnet, cone and mounts, local assemblies, explode, mobile and offline');
+ console.log('BODY_DOOR_SPEAKER_BROWSER_PASS: 2651 catalog models, 25 new models; 40 physical instances, 4 canonical panel and grille contexts; vented baskets, coil, magnet, cone and mounts, local assemblies, explode, mobile and offline');
 }finally{await browser.close()}

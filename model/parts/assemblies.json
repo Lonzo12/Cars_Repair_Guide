@@ -198956,6 +198956,1358 @@
         "screw-rear-lh-1",
         "screw-rear-lh-2"
       ]
+    },
+    {
+      "id": "body_interior_lamps",
+      "title": "Плафоны салона Toyota Raum EXZ10",
+      "subtitle": "Корпус · рассеиватель · лампа · контакты · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция стандартных переднего и центрального плафонов EXZ10 по EPC 810491-A и фотографиям снятых деталей. Реальные проёмы рассеивателей и гнёзда, объёмная оптическая микрогеометрия, отдельно корпус, лампа с нитью накала, ползунок, контакты, разъём, короткие провода и крепление. Геометрия, размеры, оттенки, профиль резьбы, положение контактов и проводов оценочные, не заводская CAD; распиновка и электрическая работоспособность не подтверждаются. Вариант двух люков не включён; применимость уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/interior-lamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/404/404669ab8e83d3340b7be9f8edfedf26.png",
+        "https://toyotaepc.com/toyota/raum/JP/interior-lamp?model_dir=146110",
+        "https://cdn2.ap25.ru/productphoto/A125/6/7/931-%D0%A6000376_0.jpg",
+        "https://cdn2.ap25.ru/productphoto/A125/6/7/931-%D0%A6000376_1.jpg",
+        "https://cdn2.ap25.ru/productphoto/A125/0/3/931-%D0%A6000130_0.jpg",
+        "https://cdn2.ap25.ru/productphoto/A125/0/3/931-%D0%A6000130_1.jpg"
+      ],
+      "direction": [
+        1,
+        -1.5,
+        1.3
+      ],
+      "groups": [
+        {
+          "id": "map-housing",
+          "title": "Передний: Корпус",
+          "instances": [
+            {
+              "id": "map-housing",
+              "partId": "body.structure.interior_lamp_map_housing",
+              "position": [
+                -0.10345,
+                1.12174958,
+                -1.24000001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "map-optics",
+          "title": "Передний: Рассеиватель и лампа",
+          "instances": [
+            {
+              "id": "map-lens",
+              "partId": "body.structure.interior_lamp_map_lens",
+              "position": [
+                -0.103449998,
+                1.111159563,
+                -1.249000013
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.105,
+                0
+              ]
+            },
+            {
+              "id": "map-bulb",
+              "partId": "body.structure.interior_lamp_map_bulb",
+              "position": [
+                -0.10345,
+                1.122599542,
+                -1.242999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                -0.06,
+                0
+              ]
+            },
+            {
+              "id": "map-access-cover",
+              "partId": "body.structure.interior_lamp_map_access_cover",
+              "position": [
+                -0.119450003,
+                1.11007458,
+                -1.248999953
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "map-access-cover-two",
+              "partId": "body.structure.interior_lamp_map_access_cover",
+              "position": [
+                -0.087450003,
+                1.11007458,
+                -1.248999953
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                -0.12,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "map-switch",
+          "title": "Передний: Переключатель",
+          "instances": [
+            {
+              "id": "map-slider",
+              "partId": "body.structure.interior_lamp_map_slider",
+              "position": [
+                -0.10345,
+                1.115474582,
+                -1.213999987
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "map-switch-contact",
+              "partId": "body.structure.interior_lamp_map_switch_contact",
+              "position": [
+                -0.10345,
+                1.122562051,
+                -1.213999987
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.07,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "map-electrical",
+          "title": "Передний: Контакты и разъём",
+          "instances": [
+            {
+              "id": "map-terminal-one",
+              "partId": "body.structure.interior_lamp_map_terminal_one",
+              "position": [
+                -0.10345,
+                1.121024549,
+                -1.261249959
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "map-terminal-two",
+              "partId": "body.structure.interior_lamp_map_terminal_two",
+              "position": [
+                -0.10345,
+                1.121024549,
+                -1.224749982
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "map-connector",
+              "partId": "body.structure.interior_lamp_map_connector",
+              "position": [
+                -0.142450005,
+                1.124274492,
+                -1.236000061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "map-wire-1",
+              "partId": "body.structure.interior_lamp_map_wire_1",
+              "position": [
+                -0.139154091,
+                1.127739131,
+                -1.243957758
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.08,
+                -0.0125
+              ]
+            },
+            {
+              "id": "map-wire-2",
+              "partId": "body.structure.interior_lamp_map_wire_2",
+              "position": [
+                -0.133154087,
+                1.127739131,
+                -1.243957758
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.08,
+                0.0125
+              ]
+            }
+          ]
+        },
+        {
+          "id": "map-hardware",
+          "title": "Передний: Крепёж",
+          "instances": [
+            {
+              "id": "map-screw",
+              "partId": "body.structure.interior_lamp_map_screw",
+              "position": [
+                -0.138449997,
+                1.121099472,
+                -1.256999969
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.075,
+                0.05
+              ]
+            },
+            {
+              "id": "map-screw-two",
+              "partId": "body.structure.interior_lamp_map_screw",
+              "position": [
+                -0.06844999699999998,
+                1.121099472,
+                -1.224999969
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.075,
+                0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "room-housing",
+          "title": "Центральный: Корпус",
+          "instances": [
+            {
+              "id": "room-housing",
+              "partId": "body.structure.interior_lamp_room_housing",
+              "position": [
+                -0.103449997,
+                1.121862173,
+                -2.480000019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "room-optics",
+          "title": "Центральный: Рассеиватель и лампа",
+          "instances": [
+            {
+              "id": "room-lens",
+              "partId": "body.structure.interior_lamp_room_lens",
+              "position": [
+                -0.103450004,
+                1.112622142,
+                -2.480000019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.105,
+                0
+              ]
+            },
+            {
+              "id": "room-bulb",
+              "partId": "body.structure.interior_lamp_room_bulb",
+              "position": [
+                -0.091449998,
+                1.124062121,
+                -2.480000019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                -0.06,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "room-switch",
+          "title": "Центральный: Переключатель",
+          "instances": [
+            {
+              "id": "room-slider",
+              "partId": "body.structure.interior_lamp_room_slider",
+              "position": [
+                -0.146449998,
+                1.113187134,
+                -2.480000019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "room-switch-contact",
+              "partId": "body.structure.interior_lamp_room_switch_contact",
+              "position": [
+                -0.146449998,
+                1.121899605,
+                -2.480000019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.07,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "room-electrical",
+          "title": "Центральный: Контакты и разъём",
+          "instances": [
+            {
+              "id": "room-terminal-one",
+              "partId": "body.structure.interior_lamp_room_terminal_one",
+              "position": [
+                -0.109700002,
+                1.122487128,
+                -2.480000019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "room-terminal-two",
+              "partId": "body.structure.interior_lamp_room_terminal_two",
+              "position": [
+                -0.073200002,
+                1.122487128,
+                -2.480000019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "room-connector",
+              "partId": "body.structure.interior_lamp_room_connector",
+              "position": [
+                -0.13745001,
+                1.125737071,
+                -2.487999916
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "room-wire-1",
+              "partId": "body.structure.interior_lamp_room_wire_1",
+              "position": [
+                -0.134154089,
+                1.12920171,
+                -2.495957732
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.08,
+                -0.0125
+              ]
+            },
+            {
+              "id": "room-wire-2",
+              "partId": "body.structure.interior_lamp_room_wire_2",
+              "position": [
+                -0.128154092,
+                1.12920171,
+                -2.495957732
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.08,
+                0.0125
+              ]
+            }
+          ]
+        },
+        {
+          "id": "room-hardware",
+          "title": "Центральный: Крепёж",
+          "instances": [
+            {
+              "id": "room-screw",
+              "partId": "body.structure.interior_lamp_room_screw",
+              "position": [
+                -0.119450003,
+                1.122562051,
+                -2.502000093
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.075,
+                0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "map-context",
+          "title": "Существующая обивка и балка крыши",
+          "instances": [
+            {
+              "id": "map-existing-shell",
+              "partId": "body.structure.headlining_shell",
+              "position": [
+                -0.10344997,
+                1.103553474,
+                -2.08950007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.3,
+                0
+              ]
+            },
+            {
+              "id": "map-existing-beam",
+              "partId": "body.structure.roof_windshield_header",
+              "position": [
+                -0.10345,
+                1.141098976,
+                -1.091677547
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "room-context",
+          "title": "Существующая обивка и балка крыши",
+          "instances": [
+            {
+              "id": "room-existing-beam",
+              "partId": "body.structure.roof_brace_three",
+              "position": [
+                -0.10345,
+                1.147746682,
+                -2.370000005
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "map-housing",
+        "map-lens",
+        "map-bulb",
+        "map-access-cover",
+        "map-access-cover-two",
+        "map-slider",
+        "map-switch-contact",
+        "map-terminal-one",
+        "map-terminal-two",
+        "map-connector",
+        "map-wire-1",
+        "map-wire-2",
+        "map-screw",
+        "map-screw-two",
+        "room-housing",
+        "room-lens",
+        "room-bulb",
+        "room-slider",
+        "room-switch-contact",
+        "room-terminal-one",
+        "room-terminal-two",
+        "room-connector",
+        "room-wire-1",
+        "room-wire-2",
+        "room-screw"
+      ]
+    },
+    {
+      "id": "body_map_lamp",
+      "title": "Передний плафон Toyota Raum EXZ10",
+      "subtitle": "Корпус · рассеиватель · лампа · контакты · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция стандартных переднего и центрального плафонов EXZ10 по EPC 810491-A и фотографиям снятых деталей. Реальные проёмы рассеивателей и гнёзда, объёмная оптическая микрогеометрия, отдельно корпус, лампа с нитью накала, ползунок, контакты, разъём, короткие провода и крепление. Геометрия, размеры, оттенки, профиль резьбы, положение контактов и проводов оценочные, не заводская CAD; распиновка и электрическая работоспособность не подтверждаются. Вариант двух люков не включён; применимость уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/interior-lamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/404/404669ab8e83d3340b7be9f8edfedf26.png",
+        "https://toyotaepc.com/toyota/raum/JP/interior-lamp?model_dir=146110",
+        "https://cdn2.ap25.ru/productphoto/A125/6/7/931-%D0%A6000376_0.jpg",
+        "https://cdn2.ap25.ru/productphoto/A125/6/7/931-%D0%A6000376_1.jpg",
+        "https://cdn2.ap25.ru/productphoto/A125/0/3/931-%D0%A6000130_0.jpg",
+        "https://cdn2.ap25.ru/productphoto/A125/0/3/931-%D0%A6000130_1.jpg"
+      ],
+      "direction": [
+        1,
+        -1.25,
+        1
+      ],
+      "groups": [
+        {
+          "id": "map-housing",
+          "title": "Передний: Корпус",
+          "instances": [
+            {
+              "id": "map-housing",
+              "partId": "body.structure.interior_lamp_map_housing",
+              "position": [
+                -0.10345,
+                1.12174958,
+                -1.24000001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "map-optics",
+          "title": "Передний: Рассеиватель и лампа",
+          "instances": [
+            {
+              "id": "map-lens",
+              "partId": "body.structure.interior_lamp_map_lens",
+              "position": [
+                -0.103449998,
+                1.111159563,
+                -1.249000013
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.105,
+                0
+              ]
+            },
+            {
+              "id": "map-bulb",
+              "partId": "body.structure.interior_lamp_map_bulb",
+              "position": [
+                -0.10345,
+                1.122599542,
+                -1.242999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                -0.06,
+                0
+              ]
+            },
+            {
+              "id": "map-access-cover",
+              "partId": "body.structure.interior_lamp_map_access_cover",
+              "position": [
+                -0.119450003,
+                1.11007458,
+                -1.248999953
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "map-access-cover-two",
+              "partId": "body.structure.interior_lamp_map_access_cover",
+              "position": [
+                -0.087450003,
+                1.11007458,
+                -1.248999953
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                -0.12,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "map-switch",
+          "title": "Передний: Переключатель",
+          "instances": [
+            {
+              "id": "map-slider",
+              "partId": "body.structure.interior_lamp_map_slider",
+              "position": [
+                -0.10345,
+                1.115474582,
+                -1.213999987
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "map-switch-contact",
+              "partId": "body.structure.interior_lamp_map_switch_contact",
+              "position": [
+                -0.10345,
+                1.122562051,
+                -1.213999987
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.07,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "map-electrical",
+          "title": "Передний: Контакты и разъём",
+          "instances": [
+            {
+              "id": "map-terminal-one",
+              "partId": "body.structure.interior_lamp_map_terminal_one",
+              "position": [
+                -0.10345,
+                1.121024549,
+                -1.261249959
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "map-terminal-two",
+              "partId": "body.structure.interior_lamp_map_terminal_two",
+              "position": [
+                -0.10345,
+                1.121024549,
+                -1.224749982
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "map-connector",
+              "partId": "body.structure.interior_lamp_map_connector",
+              "position": [
+                -0.142450005,
+                1.124274492,
+                -1.236000061
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "map-wire-1",
+              "partId": "body.structure.interior_lamp_map_wire_1",
+              "position": [
+                -0.139154091,
+                1.127739131,
+                -1.243957758
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.08,
+                -0.0125
+              ]
+            },
+            {
+              "id": "map-wire-2",
+              "partId": "body.structure.interior_lamp_map_wire_2",
+              "position": [
+                -0.133154087,
+                1.127739131,
+                -1.243957758
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.08,
+                0.0125
+              ]
+            }
+          ]
+        },
+        {
+          "id": "map-hardware",
+          "title": "Передний: Крепёж",
+          "instances": [
+            {
+              "id": "map-screw",
+              "partId": "body.structure.interior_lamp_map_screw",
+              "position": [
+                -0.138449997,
+                1.121099472,
+                -1.256999969
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.075,
+                0.05
+              ]
+            },
+            {
+              "id": "map-screw-two",
+              "partId": "body.structure.interior_lamp_map_screw",
+              "position": [
+                -0.06844999699999998,
+                1.121099472,
+                -1.224999969
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.075,
+                0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "map-context",
+          "title": "Существующая обивка и балка крыши",
+          "instances": [
+            {
+              "id": "map-existing-shell",
+              "partId": "body.structure.headlining_shell",
+              "position": [
+                -0.10344997,
+                1.103553474,
+                -2.08950007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.3,
+                0
+              ]
+            },
+            {
+              "id": "map-existing-beam",
+              "partId": "body.structure.roof_windshield_header",
+              "position": [
+                -0.10345,
+                1.141098976,
+                -1.091677547
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "map-housing",
+        "map-lens",
+        "map-bulb",
+        "map-access-cover",
+        "map-access-cover-two",
+        "map-slider",
+        "map-switch-contact",
+        "map-terminal-one",
+        "map-terminal-two",
+        "map-connector",
+        "map-wire-1",
+        "map-wire-2",
+        "map-screw",
+        "map-screw-two"
+      ]
+    },
+    {
+      "id": "body_room_lamp",
+      "title": "Центральный плафон Toyota Raum EXZ10",
+      "subtitle": "Корпус · рассеиватель · лампа · контакты · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция стандартных переднего и центрального плафонов EXZ10 по EPC 810491-A и фотографиям снятых деталей. Реальные проёмы рассеивателей и гнёзда, объёмная оптическая микрогеометрия, отдельно корпус, лампа с нитью накала, ползунок, контакты, разъём, короткие провода и крепление. Геометрия, размеры, оттенки, профиль резьбы, положение контактов и проводов оценочные, не заводская CAD; распиновка и электрическая работоспособность не подтверждаются. Вариант двух люков не включён; применимость уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/interior-lamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/404/404669ab8e83d3340b7be9f8edfedf26.png",
+        "https://toyotaepc.com/toyota/raum/JP/interior-lamp?model_dir=146110",
+        "https://cdn2.ap25.ru/productphoto/A125/6/7/931-%D0%A6000376_0.jpg",
+        "https://cdn2.ap25.ru/productphoto/A125/6/7/931-%D0%A6000376_1.jpg",
+        "https://cdn2.ap25.ru/productphoto/A125/0/3/931-%D0%A6000130_0.jpg",
+        "https://cdn2.ap25.ru/productphoto/A125/0/3/931-%D0%A6000130_1.jpg"
+      ],
+      "direction": [
+        1,
+        -1.25,
+        1
+      ],
+      "groups": [
+        {
+          "id": "room-housing",
+          "title": "Центральный: Корпус",
+          "instances": [
+            {
+              "id": "room-housing",
+              "partId": "body.structure.interior_lamp_room_housing",
+              "position": [
+                -0.103449997,
+                1.121862173,
+                -2.480000019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "room-optics",
+          "title": "Центральный: Рассеиватель и лампа",
+          "instances": [
+            {
+              "id": "room-lens",
+              "partId": "body.structure.interior_lamp_room_lens",
+              "position": [
+                -0.103450004,
+                1.112622142,
+                -2.480000019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.105,
+                0
+              ]
+            },
+            {
+              "id": "room-bulb",
+              "partId": "body.structure.interior_lamp_room_bulb",
+              "position": [
+                -0.091449998,
+                1.124062121,
+                -2.480000019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                -0.06,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "room-switch",
+          "title": "Центральный: Переключатель",
+          "instances": [
+            {
+              "id": "room-slider",
+              "partId": "body.structure.interior_lamp_room_slider",
+              "position": [
+                -0.146449998,
+                1.113187134,
+                -2.480000019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "room-switch-contact",
+              "partId": "body.structure.interior_lamp_room_switch_contact",
+              "position": [
+                -0.146449998,
+                1.121899605,
+                -2.480000019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.07,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "room-electrical",
+          "title": "Центральный: Контакты и разъём",
+          "instances": [
+            {
+              "id": "room-terminal-one",
+              "partId": "body.structure.interior_lamp_room_terminal_one",
+              "position": [
+                -0.109700002,
+                1.122487128,
+                -2.480000019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "room-terminal-two",
+              "partId": "body.structure.interior_lamp_room_terminal_two",
+              "position": [
+                -0.073200002,
+                1.122487128,
+                -2.480000019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "room-connector",
+              "partId": "body.structure.interior_lamp_room_connector",
+              "position": [
+                -0.13745001,
+                1.125737071,
+                -2.487999916
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "room-wire-1",
+              "partId": "body.structure.interior_lamp_room_wire_1",
+              "position": [
+                -0.134154089,
+                1.12920171,
+                -2.495957732
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.08,
+                -0.0125
+              ]
+            },
+            {
+              "id": "room-wire-2",
+              "partId": "body.structure.interior_lamp_room_wire_2",
+              "position": [
+                -0.128154092,
+                1.12920171,
+                -2.495957732
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.08,
+                0.0125
+              ]
+            }
+          ]
+        },
+        {
+          "id": "room-hardware",
+          "title": "Центральный: Крепёж",
+          "instances": [
+            {
+              "id": "room-screw",
+              "partId": "body.structure.interior_lamp_room_screw",
+              "position": [
+                -0.119450003,
+                1.122562051,
+                -2.502000093
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.075,
+                0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "room-context",
+          "title": "Существующая обивка и балка крыши",
+          "instances": [
+            {
+              "id": "room-existing-shell",
+              "partId": "body.structure.headlining_shell",
+              "position": [
+                -0.10344997,
+                1.103553474,
+                -2.08950007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.3,
+                0
+              ]
+            },
+            {
+              "id": "room-existing-beam",
+              "partId": "body.structure.roof_brace_three",
+              "position": [
+                -0.10345,
+                1.147746682,
+                -2.370000005
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "room-housing",
+        "room-lens",
+        "room-bulb",
+        "room-slider",
+        "room-switch-contact",
+        "room-terminal-one",
+        "room-terminal-two",
+        "room-connector",
+        "room-wire-1",
+        "room-wire-2",
+        "room-screw"
+      ]
     }
   ]
 }

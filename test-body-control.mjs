@@ -3,10 +3,10 @@ import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),control=getAssembly(vid,'body_hood_control');
 const prop=getAssembly(vid,'body_hood_prop'),cable=getAssembly(vid,'body_hood_control_cable'),handle=getAssembly(vid,'body_hood_pull_handle');
-for(const [a,n,v,u] of [[control,21,18,19],[prop,5,4,5],[cable,8,8,8],[handle,7,7,6],[car,5848,3024,2516]]){
+for(const [a,n,v,u] of [[control,21,18,19],[prop,5,4,5],[cable,8,8,8],[handle,7,7,6],[car,5873,3032,2539]]){
  assert.equal(validateAssembly(vid,a),n); assert.equal(a.initialVisible.length,v); assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u);assert(assemblyPresentation(a).mirrorX)
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2628);const newParts=parts.filter(p=>p.id.startsWith('body.structure.control_'));assert.equal(newParts.length,15);
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2651);const newParts=parts.filter(p=>p.id.startsWith('body.structure.control_'));assert.equal(newParts.length,15);
 for(const p of newParts){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(control);
 for(const i of all){let id='body-control/'+i.id;let v=whole.find(x=>x.id===(car.physicalAliases[id]||id));assert(v,i.id);assert.equal(v.partId,i.partId);assert.deepEqual(v.position,i.position);assert.deepEqual(v.rotation,i.rotation)}

@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_slide_switches'),r=getAssembly(vid,'body_slide_switch_rh'),l=getAssembly(vid,'body_slide_switch_lh');
-for(const [x,n,v,u] of [[a,54,18,18],[r,27,9,16],[l,27,9,16],[car,5848,3024,2516]]){
+for(const [x,n,v,u] of [[a,54,18,18],[r,27,9,16],[l,27,9,16],[car,5873,3032,2539]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2628);const np=parts.filter(p=>p.id.startsWith('body.structure.slide_switch_'));assert.equal(np.length,14);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'));assert(p.geometryCertainty.includes('без заводской распиновки'))}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2651);const np=parts.filter(p=>p.id.startsWith('body.structure.slide_switch_'));assert.equal(np.length,14);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'));assert(p.geometryCertainty.includes('без заводской распиновки'))}
 const whole=assemblyInstances(car),all=assemblyInstances(a),ids=new Map(whole.map(i=>[i.id,i]));
 for(const x of [a,r,l])for(const i of assemblyInstances(x)){const key='body-slide-switch/'+i.id,v=ids.get(car.physicalAliases[key]||key);assert(v,i.id);assert.equal(v.partId,i.partId);assert.deepEqual(v.position,i.position);assert.deepEqual(v.rotation,i.rotation)}
 assert.equal(all.filter(i=>i.id.startsWith('existing-')).length,4);
@@ -33,5 +33,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(9);await p.context().setOffline(false);
  await p.goto(root+'/'+partHref(vid,'body.structure.slide_switch_rocker'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert.deepEqual(errors,[]);
- console.log('BODY_SLIDE_SWITCH_BROWSER_PASS: 2628 catalogue models; 14 new; 50 physical and 4 canonical contexts; handed assembly and explode, retrofitted trim aliases, mobile/offline');
+ console.log('BODY_SLIDE_SWITCH_BROWSER_PASS: 2651 catalogue models; 14 new; 50 physical and 4 canonical contexts; handed assembly and explode, retrofitted trim aliases, mobile/offline');
 }finally{await browser.close()}
