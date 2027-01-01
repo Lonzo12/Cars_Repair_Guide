@@ -225730,6 +225730,4489 @@
         "front-seat-outside-bracket-rh",
         "front-seat-outside-bracket-lh"
       ]
+    },
+    {
+      "id": "body_front_seat_cushions",
+      "title": "Подушки передних сидений Toyota Raum EXZ10 (раздельный вариант)",
+      "subtitle": "Каркас · пружины · пеноматериал · ткань · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция подушки раздельного переднего сиденья Toyota Raum EXZ10 2000, представительный вариант X/SEPA, серый тип F, 07.1999–04.2002. EPC 710577K подтверждает отдельные каркасы 71011-10230 / 71011-10220, пеноматериал 71511-46010 / 71512-46010 и тканевые чехлы 71071-46080-B0 / 71072-46080-B0. Форма подушки и обивки ориентирована на фото Toyota; собственная текстура ткани, скруглённые боковые валики, центральная вставка, полый чехол с открытым низом. Размеры, подштамповки, внутренние пружины, отверстия, положение салазок и крепёж оценочные; точное число и тип внутренних элементов не подтверждены. Не заводская CAD, не проверка прочности, не указание для ремонта креплений или заказа деталей без VIN.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg",
+        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2"
+      ],
+      "direction": [
+        1.0,
+        1.25,
+        1.4
+      ],
+      "groups": [
+        {
+          "id": "rh-frame",
+          "title": "Правое сиденье · Штампованный каркас подушки",
+          "instances": [
+            {
+              "id": "frame-rh",
+              "partId": "body.structure.front_seat_cushion_frame_rh",
+              "position": [
+                0.28155,
+                0.263,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-frame",
+          "title": "Левое сиденье · Штампованный каркас подушки",
+          "instances": [
+            {
+              "id": "frame-lh",
+              "partId": "body.structure.front_seat_cushion_frame_lh",
+              "position": [
+                -0.48845,
+                0.263,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-support",
+          "title": "Правое сиденье · Зигзагообразные опорные пружины (схема)",
+          "instances": [
+            {
+              "id": "spring-rh-0",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                0.19155,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05399999999999999,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-rh-1",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                0.25155,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.018,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-rh-2",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                0.31155,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.018,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-rh-3",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                0.37155,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05399999999999999,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-support",
+          "title": "Левое сиденье · Зигзагообразные опорные пружины (схема)",
+          "instances": [
+            {
+              "id": "spring-lh-0",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                -0.57845,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05399999999999999,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-lh-1",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                -0.51845,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.018,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-lh-2",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                -0.45845,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.018,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-lh-3",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                -0.39845,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05399999999999999,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-pad",
+          "title": "Правое сиденье · Формованная подушка из пеноматериала",
+          "instances": [
+            {
+              "id": "pad-rh",
+              "partId": "body.structure.front_seat_cushion_pad_rh",
+              "position": [
+                0.28155,
+                0.332,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.13,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-cover",
+          "title": "Правое сиденье · Тканевый чехол с центральной вставкой",
+          "instances": [
+            {
+              "id": "cover-rh",
+              "partId": "body.structure.front_seat_cushion_cover_rh",
+              "position": [
+                0.28155,
+                0.332,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.3,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-pad",
+          "title": "Левое сиденье · Формованная подушка из пеноматериала",
+          "instances": [
+            {
+              "id": "pad-lh",
+              "partId": "body.structure.front_seat_cushion_pad_lh",
+              "position": [
+                -0.48845,
+                0.332,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.13,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-cover",
+          "title": "Левое сиденье · Тканевый чехол с центральной вставкой",
+          "instances": [
+            {
+              "id": "cover-lh",
+              "partId": "body.structure.front_seat_cushion_cover_lh",
+              "position": [
+                -0.48845,
+                0.332,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.3,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Правое сиденье · Болты и закладные гайки каркаса",
+          "instances": [
+            {
+              "id": "frame-bolt-rh-0",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                0.13155,
+                0.2377,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-rh-0",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                0.13155,
+                0.23015,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-rh-1",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                0.13155,
+                0.2377,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-rh-1",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                0.13155,
+                0.23015,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-rh-2",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                0.43155,
+                0.2377,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-rh-2",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                0.43155,
+                0.23015,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-rh-3",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                0.43155,
+                0.2377,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-rh-3",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                0.43155,
+                0.23015,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Левое сиденье · Болты и закладные гайки каркаса",
+          "instances": [
+            {
+              "id": "frame-bolt-lh-4",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                -0.63845,
+                0.2377,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-lh-4",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                -0.63845,
+                0.23015,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-lh-5",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                -0.63845,
+                0.2377,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-lh-5",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                -0.63845,
+                0.23015,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-lh-6",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                -0.33845,
+                0.2377,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-lh-6",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                -0.33845,
+                0.23015,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-lh-7",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                -0.33845,
+                0.2377,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-lh-7",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                -0.33845,
+                0.23015,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "frame-rh",
+        "frame-lh",
+        "spring-rh-0",
+        "spring-rh-1",
+        "spring-rh-2",
+        "spring-rh-3",
+        "spring-lh-0",
+        "spring-lh-1",
+        "spring-lh-2",
+        "spring-lh-3",
+        "pad-rh",
+        "cover-rh",
+        "pad-lh",
+        "cover-lh",
+        "frame-bolt-rh-0",
+        "frame-nut-rh-0",
+        "frame-bolt-rh-1",
+        "frame-nut-rh-1",
+        "frame-bolt-rh-2",
+        "frame-nut-rh-2",
+        "frame-bolt-rh-3",
+        "frame-nut-rh-3",
+        "frame-bolt-lh-4",
+        "frame-nut-lh-4",
+        "frame-bolt-lh-5",
+        "frame-nut-lh-5",
+        "frame-bolt-lh-6",
+        "frame-nut-lh-6",
+        "frame-bolt-lh-7",
+        "frame-nut-lh-7"
+      ]
+    },
+    {
+      "id": "body_front_seat_cushion_rh",
+      "title": "Подушка правого переднего сиденья",
+      "subtitle": "Каркас · пружины · пеноматериал · ткань · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция подушки раздельного переднего сиденья Toyota Raum EXZ10 2000, представительный вариант X/SEPA, серый тип F, 07.1999–04.2002. EPC 710577K подтверждает отдельные каркасы 71011-10230 / 71011-10220, пеноматериал 71511-46010 / 71512-46010 и тканевые чехлы 71071-46080-B0 / 71072-46080-B0. Форма подушки и обивки ориентирована на фото Toyota; собственная текстура ткани, скруглённые боковые валики, центральная вставка, полый чехол с открытым низом. Размеры, подштамповки, внутренние пружины, отверстия, положение салазок и крепёж оценочные; точное число и тип внутренних элементов не подтверждены. Не заводская CAD, не проверка прочности, не указание для ремонта креплений или заказа деталей без VIN.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg",
+        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2"
+      ],
+      "direction": [
+        1.0,
+        1.25,
+        1.4
+      ],
+      "groups": [
+        {
+          "id": "rh-frame",
+          "title": "Правое сиденье · Штампованный каркас подушки",
+          "instances": [
+            {
+              "id": "frame-rh",
+              "partId": "body.structure.front_seat_cushion_frame_rh",
+              "position": [
+                0.28155,
+                0.263,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-support",
+          "title": "Правое сиденье · Зигзагообразные опорные пружины (схема)",
+          "instances": [
+            {
+              "id": "spring-rh-0",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                0.19155,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05399999999999999,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-rh-1",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                0.25155,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.018,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-rh-2",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                0.31155,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.018,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-rh-3",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                0.37155,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05399999999999999,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-pad",
+          "title": "Правое сиденье · Формованная подушка из пеноматериала",
+          "instances": [
+            {
+              "id": "pad-rh",
+              "partId": "body.structure.front_seat_cushion_pad_rh",
+              "position": [
+                0.28155,
+                0.332,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.13,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-cover",
+          "title": "Правое сиденье · Тканевый чехол с центральной вставкой",
+          "instances": [
+            {
+              "id": "cover-rh",
+              "partId": "body.structure.front_seat_cushion_cover_rh",
+              "position": [
+                0.28155,
+                0.332,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.3,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Правое сиденье · Болты и закладные гайки каркаса",
+          "instances": [
+            {
+              "id": "frame-bolt-rh-0",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                0.13155,
+                0.2377,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-rh-0",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                0.13155,
+                0.23015,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-rh-1",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                0.13155,
+                0.2377,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-rh-1",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                0.13155,
+                0.23015,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-rh-2",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                0.43155,
+                0.2377,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-rh-2",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                0.43155,
+                0.23015,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-rh-3",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                0.43155,
+                0.2377,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-rh-3",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                0.43155,
+                0.23015,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "frame-rh",
+        "spring-rh-0",
+        "spring-rh-1",
+        "spring-rh-2",
+        "spring-rh-3",
+        "pad-rh",
+        "cover-rh",
+        "frame-bolt-rh-0",
+        "frame-nut-rh-0",
+        "frame-bolt-rh-1",
+        "frame-nut-rh-1",
+        "frame-bolt-rh-2",
+        "frame-nut-rh-2",
+        "frame-bolt-rh-3",
+        "frame-nut-rh-3"
+      ]
+    },
+    {
+      "id": "body_front_seat_cushion_frame_rh",
+      "title": "Каркас подушки правого переднего сиденья",
+      "subtitle": "Каркас · пружины · пеноматериал · ткань · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция подушки раздельного переднего сиденья Toyota Raum EXZ10 2000, представительный вариант X/SEPA, серый тип F, 07.1999–04.2002. EPC 710577K подтверждает отдельные каркасы 71011-10230 / 71011-10220, пеноматериал 71511-46010 / 71512-46010 и тканевые чехлы 71071-46080-B0 / 71072-46080-B0. Форма подушки и обивки ориентирована на фото Toyota; собственная текстура ткани, скруглённые боковые валики, центральная вставка, полый чехол с открытым низом. Размеры, подштамповки, внутренние пружины, отверстия, положение салазок и крепёж оценочные; точное число и тип внутренних элементов не подтверждены. Не заводская CAD, не проверка прочности, не указание для ремонта креплений или заказа деталей без VIN.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg",
+        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2"
+      ],
+      "direction": [
+        1.0,
+        1.25,
+        1.4
+      ],
+      "groups": [
+        {
+          "id": "rh-frame",
+          "title": "Правое сиденье · Штампованный каркас подушки",
+          "instances": [
+            {
+              "id": "frame-rh",
+              "partId": "body.structure.front_seat_cushion_frame_rh",
+              "position": [
+                0.28155,
+                0.263,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-support",
+          "title": "Правое сиденье · Зигзагообразные опорные пружины (схема)",
+          "instances": [
+            {
+              "id": "spring-rh-0",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                0.19155,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05399999999999999,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-rh-1",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                0.25155,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.018,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-rh-2",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                0.31155,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.018,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-rh-3",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                0.37155,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05399999999999999,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Правое сиденье · Болты и закладные гайки каркаса",
+          "instances": [
+            {
+              "id": "frame-bolt-rh-0",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                0.13155,
+                0.2377,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-rh-0",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                0.13155,
+                0.23015,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-rh-1",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                0.13155,
+                0.2377,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-rh-1",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                0.13155,
+                0.23015,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-rh-2",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                0.43155,
+                0.2377,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-rh-2",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                0.43155,
+                0.23015,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-rh-3",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                0.43155,
+                0.2377,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-rh-3",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                0.43155,
+                0.23015,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "frame-rh",
+        "spring-rh-0",
+        "spring-rh-1",
+        "spring-rh-2",
+        "spring-rh-3",
+        "frame-bolt-rh-0",
+        "frame-nut-rh-0",
+        "frame-bolt-rh-1",
+        "frame-nut-rh-1",
+        "frame-bolt-rh-2",
+        "frame-nut-rh-2",
+        "frame-bolt-rh-3",
+        "frame-nut-rh-3"
+      ]
+    },
+    {
+      "id": "body_front_seat_cushion_lh",
+      "title": "Подушка левого переднего сиденья",
+      "subtitle": "Каркас · пружины · пеноматериал · ткань · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция подушки раздельного переднего сиденья Toyota Raum EXZ10 2000, представительный вариант X/SEPA, серый тип F, 07.1999–04.2002. EPC 710577K подтверждает отдельные каркасы 71011-10230 / 71011-10220, пеноматериал 71511-46010 / 71512-46010 и тканевые чехлы 71071-46080-B0 / 71072-46080-B0. Форма подушки и обивки ориентирована на фото Toyota; собственная текстура ткани, скруглённые боковые валики, центральная вставка, полый чехол с открытым низом. Размеры, подштамповки, внутренние пружины, отверстия, положение салазок и крепёж оценочные; точное число и тип внутренних элементов не подтверждены. Не заводская CAD, не проверка прочности, не указание для ремонта креплений или заказа деталей без VIN.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg",
+        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2"
+      ],
+      "direction": [
+        1.0,
+        1.25,
+        1.4
+      ],
+      "groups": [
+        {
+          "id": "lh-frame",
+          "title": "Левое сиденье · Штампованный каркас подушки",
+          "instances": [
+            {
+              "id": "frame-lh",
+              "partId": "body.structure.front_seat_cushion_frame_lh",
+              "position": [
+                -0.48845,
+                0.263,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-support",
+          "title": "Левое сиденье · Зигзагообразные опорные пружины (схема)",
+          "instances": [
+            {
+              "id": "spring-lh-0",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                -0.57845,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05399999999999999,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-lh-1",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                -0.51845,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.018,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-lh-2",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                -0.45845,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.018,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-lh-3",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                -0.39845,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05399999999999999,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-pad",
+          "title": "Левое сиденье · Формованная подушка из пеноматериала",
+          "instances": [
+            {
+              "id": "pad-lh",
+              "partId": "body.structure.front_seat_cushion_pad_lh",
+              "position": [
+                -0.48845,
+                0.332,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.13,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-cover",
+          "title": "Левое сиденье · Тканевый чехол с центральной вставкой",
+          "instances": [
+            {
+              "id": "cover-lh",
+              "partId": "body.structure.front_seat_cushion_cover_lh",
+              "position": [
+                -0.48845,
+                0.332,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.3,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Левое сиденье · Болты и закладные гайки каркаса",
+          "instances": [
+            {
+              "id": "frame-bolt-lh-4",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                -0.63845,
+                0.2377,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-lh-4",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                -0.63845,
+                0.23015,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-lh-5",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                -0.63845,
+                0.2377,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-lh-5",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                -0.63845,
+                0.23015,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-lh-6",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                -0.33845,
+                0.2377,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-lh-6",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                -0.33845,
+                0.23015,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-lh-7",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                -0.33845,
+                0.2377,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-lh-7",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                -0.33845,
+                0.23015,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "frame-lh",
+        "spring-lh-0",
+        "spring-lh-1",
+        "spring-lh-2",
+        "spring-lh-3",
+        "pad-lh",
+        "cover-lh",
+        "frame-bolt-lh-4",
+        "frame-nut-lh-4",
+        "frame-bolt-lh-5",
+        "frame-nut-lh-5",
+        "frame-bolt-lh-6",
+        "frame-nut-lh-6",
+        "frame-bolt-lh-7",
+        "frame-nut-lh-7"
+      ]
+    },
+    {
+      "id": "body_front_seat_cushion_frame_lh",
+      "title": "Каркас подушки левого переднего сиденья",
+      "subtitle": "Каркас · пружины · пеноматериал · ткань · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция подушки раздельного переднего сиденья Toyota Raum EXZ10 2000, представительный вариант X/SEPA, серый тип F, 07.1999–04.2002. EPC 710577K подтверждает отдельные каркасы 71011-10230 / 71011-10220, пеноматериал 71511-46010 / 71512-46010 и тканевые чехлы 71071-46080-B0 / 71072-46080-B0. Форма подушки и обивки ориентирована на фото Toyota; собственная текстура ткани, скруглённые боковые валики, центральная вставка, полый чехол с открытым низом. Размеры, подштамповки, внутренние пружины, отверстия, положение салазок и крепёж оценочные; точное число и тип внутренних элементов не подтверждены. Не заводская CAD, не проверка прочности, не указание для ремонта креплений или заказа деталей без VIN.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg",
+        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2"
+      ],
+      "direction": [
+        1.0,
+        1.25,
+        1.4
+      ],
+      "groups": [
+        {
+          "id": "lh-frame",
+          "title": "Левое сиденье · Штампованный каркас подушки",
+          "instances": [
+            {
+              "id": "frame-lh",
+              "partId": "body.structure.front_seat_cushion_frame_lh",
+              "position": [
+                -0.48845,
+                0.263,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-support",
+          "title": "Левое сиденье · Зигзагообразные опорные пружины (схема)",
+          "instances": [
+            {
+              "id": "spring-lh-0",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                -0.57845,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05399999999999999,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-lh-1",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                -0.51845,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.018,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-lh-2",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                -0.45845,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.018,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-lh-3",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                -0.39845,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05399999999999999,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Левое сиденье · Болты и закладные гайки каркаса",
+          "instances": [
+            {
+              "id": "frame-bolt-lh-4",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                -0.63845,
+                0.2377,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-lh-4",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                -0.63845,
+                0.23015,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-lh-5",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                -0.63845,
+                0.2377,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-lh-5",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                -0.63845,
+                0.23015,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-lh-6",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                -0.33845,
+                0.2377,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-lh-6",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                -0.33845,
+                0.23015,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-lh-7",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                -0.33845,
+                0.2377,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-lh-7",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                -0.33845,
+                0.23015,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "frame-lh",
+        "spring-lh-0",
+        "spring-lh-1",
+        "spring-lh-2",
+        "spring-lh-3",
+        "frame-bolt-lh-4",
+        "frame-nut-lh-4",
+        "frame-bolt-lh-5",
+        "frame-nut-lh-5",
+        "frame-bolt-lh-6",
+        "frame-nut-lh-6",
+        "frame-bolt-lh-7",
+        "frame-nut-lh-7"
+      ]
+    },
+    {
+      "id": "body_front_seat_cushions_mounted",
+      "title": "Подушки передних сидений на салазках и полу кузова",
+      "subtitle": "Каркас · пружины · пеноматериал · ткань · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция подушки раздельного переднего сиденья Toyota Raum EXZ10 2000, представительный вариант X/SEPA, серый тип F, 07.1999–04.2002. EPC 710577K подтверждает отдельные каркасы 71011-10230 / 71011-10220, пеноматериал 71511-46010 / 71512-46010 и тканевые чехлы 71071-46080-B0 / 71072-46080-B0. Форма подушки и обивки ориентирована на фото Toyota; собственная текстура ткани, скруглённые боковые валики, центральная вставка, полый чехол с открытым низом. Размеры, подштамповки, внутренние пружины, отверстия, положение салазок и крепёж оценочные; точное число и тип внутренних элементов не подтверждены. Не заводская CAD, не проверка прочности, не указание для ремонта креплений или заказа деталей без VIN.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg",
+        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2"
+      ],
+      "direction": [
+        1.0,
+        1.25,
+        1.4
+      ],
+      "groups": [
+        {
+          "id": "rh-frame",
+          "title": "Правое сиденье · Штампованный каркас подушки",
+          "instances": [
+            {
+              "id": "frame-rh",
+              "partId": "body.structure.front_seat_cushion_frame_rh",
+              "position": [
+                0.28155,
+                0.263,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-frame",
+          "title": "Левое сиденье · Штампованный каркас подушки",
+          "instances": [
+            {
+              "id": "frame-lh",
+              "partId": "body.structure.front_seat_cushion_frame_lh",
+              "position": [
+                -0.48845,
+                0.263,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-support",
+          "title": "Правое сиденье · Зигзагообразные опорные пружины (схема)",
+          "instances": [
+            {
+              "id": "spring-rh-0",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                0.19155,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05399999999999999,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-rh-1",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                0.25155,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.018,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-rh-2",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                0.31155,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.018,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-rh-3",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                0.37155,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05399999999999999,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-support",
+          "title": "Левое сиденье · Зигзагообразные опорные пружины (схема)",
+          "instances": [
+            {
+              "id": "spring-lh-0",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                -0.57845,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05399999999999999,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-lh-1",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                -0.51845,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.018,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-lh-2",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                -0.45845,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.018,
+                0.075,
+                0
+              ]
+            },
+            {
+              "id": "spring-lh-3",
+              "partId": "body.structure.front_seat_cushion_spring",
+              "position": [
+                -0.39845,
+                0.2889,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05399999999999999,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-pad",
+          "title": "Правое сиденье · Формованная подушка из пеноматериала",
+          "instances": [
+            {
+              "id": "pad-rh",
+              "partId": "body.structure.front_seat_cushion_pad_rh",
+              "position": [
+                0.28155,
+                0.332,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.13,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-cover",
+          "title": "Правое сиденье · Тканевый чехол с центральной вставкой",
+          "instances": [
+            {
+              "id": "cover-rh",
+              "partId": "body.structure.front_seat_cushion_cover_rh",
+              "position": [
+                0.28155,
+                0.332,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.3,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-pad",
+          "title": "Левое сиденье · Формованная подушка из пеноматериала",
+          "instances": [
+            {
+              "id": "pad-lh",
+              "partId": "body.structure.front_seat_cushion_pad_lh",
+              "position": [
+                -0.48845,
+                0.332,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.13,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-cover",
+          "title": "Левое сиденье · Тканевый чехол с центральной вставкой",
+          "instances": [
+            {
+              "id": "cover-lh",
+              "partId": "body.structure.front_seat_cushion_cover_lh",
+              "position": [
+                -0.48845,
+                0.332,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.3,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Правое сиденье · Болты и закладные гайки каркаса",
+          "instances": [
+            {
+              "id": "frame-bolt-rh-0",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                0.13155,
+                0.2377,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-rh-0",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                0.13155,
+                0.23015,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-rh-1",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                0.13155,
+                0.2377,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-rh-1",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                0.13155,
+                0.23015,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-rh-2",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                0.43155,
+                0.2377,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-rh-2",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                0.43155,
+                0.23015,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-rh-3",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                0.43155,
+                0.2377,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-rh-3",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                0.43155,
+                0.23015,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Левое сиденье · Болты и закладные гайки каркаса",
+          "instances": [
+            {
+              "id": "frame-bolt-lh-4",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                -0.63845,
+                0.2377,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-lh-4",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                -0.63845,
+                0.23015,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-lh-5",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                -0.63845,
+                0.2377,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-lh-5",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                -0.63845,
+                0.23015,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-lh-6",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                -0.33845,
+                0.2377,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-lh-6",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                -0.33845,
+                0.23015,
+                -1.41
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-bolt-lh-7",
+              "partId": "body.structure.front_seat_cushion_frame_bolt",
+              "position": [
+                -0.33845,
+                0.2377,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "frame-nut-lh-7",
+              "partId": "body.structure.front_seat_cushion_frame_nut",
+              "position": [
+                -0.33845,
+                0.23015,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "original-track-rh-outer",
+          "title": "Правое сиденье · Наружная направляющая",
+          "instances": [
+            {
+              "id": "lower-rh-outer",
+              "partId": "body.structure.front_seat_track_lower_rh_outer",
+              "position": [
+                0.43155,
+                0.206,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "upper-rh-outer",
+              "partId": "body.structure.front_seat_track_upper",
+              "position": [
+                0.43155,
+                0.206,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.17,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "original-track-rh-rolling",
+          "title": "Правое сиденье · Ролики и обоймы (учебное сечение)",
+          "instances": [
+            {
+              "id": "cage-rh-outer-0--1",
+              "partId": "body.structure.front_seat_track_cage",
+              "position": [
+                0.4214,
+                0.21275,
+                -1.38
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "roller-rh-outer-0--1--1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                0.41755,
+                0.21275,
+                -1.398
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                -0.018
+              ]
+            },
+            {
+              "id": "roller-rh-outer-0--1-1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                0.41755,
+                0.21275,
+                -1.362
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                0.018
+              ]
+            },
+            {
+              "id": "cage-rh-outer-0-1",
+              "partId": "body.structure.front_seat_track_cage",
+              "position": [
+                0.4417,
+                0.21275,
+                -1.38
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "roller-rh-outer-0-1--1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                0.44555,
+                0.21275,
+                -1.398
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                -0.018
+              ]
+            },
+            {
+              "id": "roller-rh-outer-0-1-1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                0.44555,
+                0.21275,
+                -1.362
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                0.018
+              ]
+            },
+            {
+              "id": "cage-rh-outer-1--1",
+              "partId": "body.structure.front_seat_track_cage",
+              "position": [
+                0.4214,
+                0.21275,
+                -1.178
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "roller-rh-outer-1--1--1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                0.41755,
+                0.21275,
+                -1.196
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                -0.018
+              ]
+            },
+            {
+              "id": "roller-rh-outer-1--1-1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                0.41755,
+                0.21275,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                0.018
+              ]
+            },
+            {
+              "id": "cage-rh-outer-1-1",
+              "partId": "body.structure.front_seat_track_cage",
+              "position": [
+                0.4417,
+                0.21275,
+                -1.178
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "roller-rh-outer-1-1--1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                0.44555,
+                0.21275,
+                -1.196
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                -0.018
+              ]
+            },
+            {
+              "id": "roller-rh-outer-1-1-1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                0.44555,
+                0.21275,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                0.018
+              ]
+            },
+            {
+              "id": "cage-rh-inner-0--1",
+              "partId": "body.structure.front_seat_track_cage",
+              "position": [
+                0.1214,
+                0.21275,
+                -1.38
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "roller-rh-inner-0--1--1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                0.11755,
+                0.21275,
+                -1.398
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                -0.018
+              ]
+            },
+            {
+              "id": "roller-rh-inner-0--1-1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                0.11755,
+                0.21275,
+                -1.362
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                0.018
+              ]
+            },
+            {
+              "id": "cage-rh-inner-0-1",
+              "partId": "body.structure.front_seat_track_cage",
+              "position": [
+                0.1417,
+                0.21275,
+                -1.38
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "roller-rh-inner-0-1--1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                0.14555,
+                0.21275,
+                -1.398
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                -0.018
+              ]
+            },
+            {
+              "id": "roller-rh-inner-0-1-1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                0.14555,
+                0.21275,
+                -1.362
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                0.018
+              ]
+            },
+            {
+              "id": "cage-rh-inner-1--1",
+              "partId": "body.structure.front_seat_track_cage",
+              "position": [
+                0.1214,
+                0.21275,
+                -1.178
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "roller-rh-inner-1--1--1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                0.11755,
+                0.21275,
+                -1.196
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                -0.018
+              ]
+            },
+            {
+              "id": "roller-rh-inner-1--1-1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                0.11755,
+                0.21275,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                0.018
+              ]
+            },
+            {
+              "id": "cage-rh-inner-1-1",
+              "partId": "body.structure.front_seat_track_cage",
+              "position": [
+                0.1417,
+                0.21275,
+                -1.178
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "roller-rh-inner-1-1--1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                0.14555,
+                0.21275,
+                -1.196
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                -0.018
+              ]
+            },
+            {
+              "id": "roller-rh-inner-1-1-1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                0.14555,
+                0.21275,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                0.018
+              ]
+            }
+          ]
+        },
+        {
+          "id": "original-track-rh-covers",
+          "title": "Правое сиденье · Крышки и защитные наконечники",
+          "instances": [
+            {
+              "id": "upper-cover-rh-outer",
+              "partId": "body.structure.front_seat_track_upper_cover",
+              "position": [
+                0.43155,
+                0.206,
+                -1.45
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.11,
+                -0.085
+              ]
+            },
+            {
+              "id": "protector-rh-outer-rear",
+              "partId": "body.structure.front_seat_track_protector",
+              "position": [
+                0.43155,
+                0.206,
+                -1.49
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                -0.11
+              ]
+            },
+            {
+              "id": "protector-rh-outer-front",
+              "partId": "body.structure.front_seat_track_protector",
+              "position": [
+                0.43155,
+                0.206,
+                -1.08
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.11
+              ]
+            },
+            {
+              "id": "upper-cover-rh-inner",
+              "partId": "body.structure.front_seat_track_upper_cover",
+              "position": [
+                0.13155,
+                0.206,
+                -1.45
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.11,
+                -0.085
+              ]
+            },
+            {
+              "id": "protector-rh-inner-rear",
+              "partId": "body.structure.front_seat_track_protector",
+              "position": [
+                0.13155,
+                0.206,
+                -1.49
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                -0.11
+              ]
+            },
+            {
+              "id": "protector-rh-inner-front",
+              "partId": "body.structure.front_seat_track_protector",
+              "position": [
+                0.13155,
+                0.206,
+                -1.08
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.11
+              ]
+            }
+          ]
+        },
+        {
+          "id": "original-track-rh-fasteners",
+          "title": "Правое сиденье · Фланцевые болты и закладные гайки",
+          "instances": [
+            {
+              "id": "bolt-rh-outer-front",
+              "partId": "body.structure.front_seat_track_bolt",
+              "position": [
+                0.40655,
+                0.14805,
+                -1.13
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "nut-rh-outer-front",
+              "partId": "body.structure.front_seat_track_nut",
+              "position": [
+                0.40655,
+                0.14182,
+                -1.13
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "bolt-rh-outer-rear",
+              "partId": "body.structure.front_seat_track_bolt",
+              "position": [
+                0.48655,
+                0.14825,
+                -1.41552
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "nut-rh-outer-rear",
+              "partId": "body.structure.front_seat_track_nut",
+              "position": [
+                0.48655,
+                0.14122,
+                -1.41552
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "bolt-rh-inner-front",
+              "partId": "body.structure.front_seat_track_bolt",
+              "position": [
+                0.13155,
+                0.15565,
+                -1.13
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "nut-rh-inner-front",
+              "partId": "body.structure.front_seat_track_nut",
+              "position": [
+                0.13155,
+                0.14942,
+                -1.13
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "bolt-rh-inner-rear",
+              "partId": "body.structure.front_seat_track_bolt",
+              "position": [
+                0.13155,
+                0.16265,
+                -1.435
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "nut-rh-inner-rear",
+              "partId": "body.structure.front_seat_track_nut",
+              "position": [
+                0.13155,
+                0.15642,
+                -1.435
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "original-track-rh-inner",
+          "title": "Правое сиденье · Внутренняя направляющая",
+          "instances": [
+            {
+              "id": "lower-rh-inner",
+              "partId": "body.structure.front_seat_track_lower_rh_inner",
+              "position": [
+                0.13155,
+                0.206,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "upper-rh-inner",
+              "partId": "body.structure.front_seat_track_upper",
+              "position": [
+                0.13155,
+                0.206,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.17,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "original-track-lh-outer",
+          "title": "Левое сиденье · Наружная направляющая",
+          "instances": [
+            {
+              "id": "lower-lh-outer",
+              "partId": "body.structure.front_seat_track_lower_lh_outer",
+              "position": [
+                -0.63845,
+                0.206,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "upper-lh-outer",
+              "partId": "body.structure.front_seat_track_upper",
+              "position": [
+                -0.63845,
+                0.206,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.17,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "original-track-lh-rolling",
+          "title": "Левое сиденье · Ролики и обоймы (учебное сечение)",
+          "instances": [
+            {
+              "id": "cage-lh-outer-0--1",
+              "partId": "body.structure.front_seat_track_cage",
+              "position": [
+                -0.6486,
+                0.21275,
+                -1.38
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "roller-lh-outer-0--1--1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                -0.65245,
+                0.21275,
+                -1.398
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                -0.018
+              ]
+            },
+            {
+              "id": "roller-lh-outer-0--1-1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                -0.65245,
+                0.21275,
+                -1.362
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                0.018
+              ]
+            },
+            {
+              "id": "cage-lh-outer-0-1",
+              "partId": "body.structure.front_seat_track_cage",
+              "position": [
+                -0.6283,
+                0.21275,
+                -1.38
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "roller-lh-outer-0-1--1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                -0.62445,
+                0.21275,
+                -1.398
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                -0.018
+              ]
+            },
+            {
+              "id": "roller-lh-outer-0-1-1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                -0.62445,
+                0.21275,
+                -1.362
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                0.018
+              ]
+            },
+            {
+              "id": "cage-lh-outer-1--1",
+              "partId": "body.structure.front_seat_track_cage",
+              "position": [
+                -0.6486,
+                0.21275,
+                -1.178
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "roller-lh-outer-1--1--1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                -0.65245,
+                0.21275,
+                -1.196
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                -0.018
+              ]
+            },
+            {
+              "id": "roller-lh-outer-1--1-1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                -0.65245,
+                0.21275,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                0.018
+              ]
+            },
+            {
+              "id": "cage-lh-outer-1-1",
+              "partId": "body.structure.front_seat_track_cage",
+              "position": [
+                -0.6283,
+                0.21275,
+                -1.178
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "roller-lh-outer-1-1--1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                -0.62445,
+                0.21275,
+                -1.196
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                -0.018
+              ]
+            },
+            {
+              "id": "roller-lh-outer-1-1-1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                -0.62445,
+                0.21275,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                0.018
+              ]
+            },
+            {
+              "id": "cage-lh-inner-0--1",
+              "partId": "body.structure.front_seat_track_cage",
+              "position": [
+                -0.3486,
+                0.21275,
+                -1.38
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "roller-lh-inner-0--1--1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                -0.35245,
+                0.21275,
+                -1.398
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                -0.018
+              ]
+            },
+            {
+              "id": "roller-lh-inner-0--1-1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                -0.35245,
+                0.21275,
+                -1.362
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                0.018
+              ]
+            },
+            {
+              "id": "cage-lh-inner-0-1",
+              "partId": "body.structure.front_seat_track_cage",
+              "position": [
+                -0.3283,
+                0.21275,
+                -1.38
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "roller-lh-inner-0-1--1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                -0.32445,
+                0.21275,
+                -1.398
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                -0.018
+              ]
+            },
+            {
+              "id": "roller-lh-inner-0-1-1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                -0.32445,
+                0.21275,
+                -1.362
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                0.018
+              ]
+            },
+            {
+              "id": "cage-lh-inner-1--1",
+              "partId": "body.structure.front_seat_track_cage",
+              "position": [
+                -0.3486,
+                0.21275,
+                -1.178
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "roller-lh-inner-1--1--1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                -0.35245,
+                0.21275,
+                -1.196
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                -0.018
+              ]
+            },
+            {
+              "id": "roller-lh-inner-1--1-1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                -0.35245,
+                0.21275,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.105,
+                0.075,
+                0.018
+              ]
+            },
+            {
+              "id": "cage-lh-inner-1-1",
+              "partId": "body.structure.front_seat_track_cage",
+              "position": [
+                -0.3283,
+                0.21275,
+                -1.178
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "roller-lh-inner-1-1--1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                -0.32445,
+                0.21275,
+                -1.196
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                -0.018
+              ]
+            },
+            {
+              "id": "roller-lh-inner-1-1-1",
+              "partId": "body.structure.front_seat_track_roller",
+              "position": [
+                -0.32445,
+                0.21275,
+                -1.16
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.075,
+                0.018
+              ]
+            }
+          ]
+        },
+        {
+          "id": "original-track-lh-covers",
+          "title": "Левое сиденье · Крышки и защитные наконечники",
+          "instances": [
+            {
+              "id": "upper-cover-lh-outer",
+              "partId": "body.structure.front_seat_track_upper_cover",
+              "position": [
+                -0.63845,
+                0.206,
+                -1.45
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.11,
+                -0.085
+              ]
+            },
+            {
+              "id": "protector-lh-outer-rear",
+              "partId": "body.structure.front_seat_track_protector",
+              "position": [
+                -0.63845,
+                0.206,
+                -1.49
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                -0.11
+              ]
+            },
+            {
+              "id": "protector-lh-outer-front",
+              "partId": "body.structure.front_seat_track_protector",
+              "position": [
+                -0.63845,
+                0.206,
+                -1.08
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.11
+              ]
+            },
+            {
+              "id": "upper-cover-lh-inner",
+              "partId": "body.structure.front_seat_track_upper_cover",
+              "position": [
+                -0.33845,
+                0.206,
+                -1.45
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.11,
+                -0.085
+              ]
+            },
+            {
+              "id": "protector-lh-inner-rear",
+              "partId": "body.structure.front_seat_track_protector",
+              "position": [
+                -0.33845,
+                0.206,
+                -1.49
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                -0.11
+              ]
+            },
+            {
+              "id": "protector-lh-inner-front",
+              "partId": "body.structure.front_seat_track_protector",
+              "position": [
+                -0.33845,
+                0.206,
+                -1.08
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.11
+              ]
+            }
+          ]
+        },
+        {
+          "id": "original-track-lh-fasteners",
+          "title": "Левое сиденье · Фланцевые болты и закладные гайки",
+          "instances": [
+            {
+              "id": "bolt-lh-outer-front",
+              "partId": "body.structure.front_seat_track_bolt",
+              "position": [
+                -0.61345,
+                0.14805,
+                -1.13
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "nut-lh-outer-front",
+              "partId": "body.structure.front_seat_track_nut",
+              "position": [
+                -0.61345,
+                0.14182,
+                -1.13
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "bolt-lh-outer-rear",
+              "partId": "body.structure.front_seat_track_bolt",
+              "position": [
+                -0.69345,
+                0.14825,
+                -1.41552
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "nut-lh-outer-rear",
+              "partId": "body.structure.front_seat_track_nut",
+              "position": [
+                -0.69345,
+                0.14122,
+                -1.41552
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "bolt-lh-inner-front",
+              "partId": "body.structure.front_seat_track_bolt",
+              "position": [
+                -0.33845,
+                0.15565,
+                -1.13
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "nut-lh-inner-front",
+              "partId": "body.structure.front_seat_track_nut",
+              "position": [
+                -0.33845,
+                0.14942,
+                -1.13
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "bolt-lh-inner-rear",
+              "partId": "body.structure.front_seat_track_bolt",
+              "position": [
+                -0.33845,
+                0.16265,
+                -1.435
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "nut-lh-inner-rear",
+              "partId": "body.structure.front_seat_track_nut",
+              "position": [
+                -0.33845,
+                0.15642,
+                -1.435
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "original-track-lh-inner",
+          "title": "Левое сиденье · Внутренняя направляющая",
+          "instances": [
+            {
+              "id": "lower-lh-inner",
+              "partId": "body.structure.front_seat_track_lower_lh_inner",
+              "position": [
+                -0.33845,
+                0.206,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "upper-lh-inner",
+              "partId": "body.structure.front_seat_track_upper",
+              "position": [
+                -0.33845,
+                0.206,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.17,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "original-track-original-floor",
+          "title": "Канонический пол, поперечины и кронштейны",
+          "instances": [
+            {
+              "id": "front-pan",
+              "partId": "body.structure.floor_front_pan",
+              "position": [
+                -0.10345,
+                0.15925,
+                -1.055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ],
+              "sourceAssembly": "body_floor_structure",
+              "sourceInstanceId": "front-pan",
+              "sectionExplode": [
+                0,
+                0.23,
+                0
+              ]
+            },
+            {
+              "id": "front-cross-one",
+              "partId": "body.structure.floor_front_cross_one",
+              "position": [
+                -0.10345,
+                0.1457,
+                -1.13
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ],
+              "sourceAssembly": "body_floor_structure",
+              "sourceInstanceId": "front-cross-one",
+              "sectionExplode": [
+                0,
+                0.23,
+                0
+              ]
+            },
+            {
+              "id": "front-cross-two",
+              "partId": "body.structure.floor_front_cross_two",
+              "position": [
+                -0.10345,
+                0.1492,
+                -1.435
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ],
+              "sourceAssembly": "body_floor_structure",
+              "sourceInstanceId": "front-cross-two",
+              "sectionExplode": [
+                0,
+                0.23,
+                0
+              ]
+            },
+            {
+              "id": "front-seat-outside-bracket-rh",
+              "partId": "body.structure.floor_front_seat_outside_bracket_rh",
+              "position": [
+                0.48655,
+                0.1533,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ],
+              "sourceAssembly": "body_floor_structure",
+              "sourceInstanceId": "front-seat-outside-bracket-rh",
+              "sectionExplode": [
+                0,
+                0.23,
+                0
+              ]
+            },
+            {
+              "id": "front-seat-outside-bracket-lh",
+              "partId": "body.structure.floor_front_seat_outside_bracket_lh",
+              "position": [
+                -0.69345,
+                0.1533,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ],
+              "sourceAssembly": "body_floor_structure",
+              "sourceInstanceId": "front-seat-outside-bracket-lh",
+              "sectionExplode": [
+                0,
+                0.23,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "lower-rh-outer",
+        "upper-rh-outer",
+        "upper-cover-rh-outer",
+        "protector-rh-outer-rear",
+        "protector-rh-outer-front",
+        "upper-cover-rh-inner",
+        "protector-rh-inner-rear",
+        "protector-rh-inner-front",
+        "bolt-rh-outer-front",
+        "nut-rh-outer-front",
+        "bolt-rh-outer-rear",
+        "nut-rh-outer-rear",
+        "bolt-rh-inner-front",
+        "nut-rh-inner-front",
+        "bolt-rh-inner-rear",
+        "nut-rh-inner-rear",
+        "lower-rh-inner",
+        "upper-rh-inner",
+        "lower-lh-outer",
+        "upper-lh-outer",
+        "upper-cover-lh-outer",
+        "protector-lh-outer-rear",
+        "protector-lh-outer-front",
+        "upper-cover-lh-inner",
+        "protector-lh-inner-rear",
+        "protector-lh-inner-front",
+        "bolt-lh-outer-front",
+        "nut-lh-outer-front",
+        "bolt-lh-outer-rear",
+        "nut-lh-outer-rear",
+        "bolt-lh-inner-front",
+        "nut-lh-inner-front",
+        "bolt-lh-inner-rear",
+        "nut-lh-inner-rear",
+        "lower-lh-inner",
+        "upper-lh-inner",
+        "front-pan",
+        "front-cross-one",
+        "front-cross-two",
+        "front-seat-outside-bracket-rh",
+        "front-seat-outside-bracket-lh",
+        "frame-rh",
+        "frame-lh",
+        "pad-rh",
+        "cover-rh",
+        "pad-lh",
+        "cover-lh"
+      ]
     }
   ]
 }

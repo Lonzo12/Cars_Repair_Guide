@@ -1,0 +1,784 @@
+{
+  "assets": {
+    "frame-rh": {
+      "ru": "Штампованный каркас подушки правого переднего сиденья",
+      "en": "Pressed front seat cushion frame RH",
+      "ref": "71011-10230",
+      "origin": [
+        0,
+        263,
+        0
+      ]
+    },
+    "frame-lh": {
+      "ru": "Штампованный каркас подушки левого переднего сиденья",
+      "en": "Pressed front seat cushion frame LH",
+      "ref": "71011-10220",
+      "origin": [
+        0,
+        263,
+        0
+      ]
+    },
+    "spring": {
+      "ru": "Зигзагообразная опорная пружина подушки (схема)",
+      "en": "Illustrative sinuous cushion support wire",
+      "ref": "Внутренняя часть каркаса 71011; точный тип и число не подтверждены",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "pad-rh": {
+      "ru": "Формованная подушка из пеноматериала правого переднего сиденья",
+      "en": "Contoured front seat cushion foam pad RH",
+      "ref": "71511-46010",
+      "origin": [
+        0,
+        332,
+        0
+      ]
+    },
+    "cover-rh": {
+      "ru": "Тканевый чехол подушки правого переднего сиденья (серый тип F)",
+      "en": "Separate medium-grey type-F cushion fabric cover RH",
+      "ref": "71071-46080-B0",
+      "origin": [
+        0,
+        332,
+        0
+      ]
+    },
+    "pad-lh": {
+      "ru": "Формованная подушка из пеноматериала левого переднего сиденья",
+      "en": "Contoured front seat cushion foam pad LH",
+      "ref": "71512-46010",
+      "origin": [
+        0,
+        332,
+        0
+      ]
+    },
+    "cover-lh": {
+      "ru": "Тканевый чехол подушки левого переднего сиденья (серый тип F)",
+      "en": "Separate medium-grey type-F cushion fabric cover LH",
+      "ref": "71072-46080-B0",
+      "origin": [
+        0,
+        332,
+        0
+      ]
+    },
+    "frame-bolt": {
+      "ru": "Фланцевый болт крепления каркаса к салазкам (условный размер)",
+      "en": "Representative frame-to-slider flange bolt",
+      "ref": "Крепёж группы 7101; точный номер, класс, резьба по VIN",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "frame-nut": {
+      "ru": "Закладная гайка каркаса на салазках (схема)",
+      "en": "Representative frame captive nut",
+      "ref": "Внутренний крепёж; точная конструкция и размер не подтверждены",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "instances": [
+    {
+      "id": "frame-rh",
+      "asset": "frame-rh",
+      "p": [
+        0.28155,
+        0.263,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "frame",
+      "ex": [
+        0,
+        -0.13,
+        0
+      ]
+    },
+    {
+      "id": "frame-lh",
+      "asset": "frame-lh",
+      "p": [
+        -0.48845,
+        0.263,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "frame",
+      "ex": [
+        0,
+        -0.13,
+        0
+      ]
+    },
+    {
+      "id": "spring-rh-0",
+      "asset": "spring",
+      "p": [
+        0.19155,
+        0.2889,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "support",
+      "ex": [
+        -0.05399999999999999,
+        0.075,
+        0
+      ]
+    },
+    {
+      "id": "spring-rh-1",
+      "asset": "spring",
+      "p": [
+        0.25155,
+        0.2889,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "support",
+      "ex": [
+        -0.018,
+        0.075,
+        0
+      ]
+    },
+    {
+      "id": "spring-rh-2",
+      "asset": "spring",
+      "p": [
+        0.31155,
+        0.2889,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "support",
+      "ex": [
+        0.018,
+        0.075,
+        0
+      ]
+    },
+    {
+      "id": "spring-rh-3",
+      "asset": "spring",
+      "p": [
+        0.37155,
+        0.2889,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "support",
+      "ex": [
+        0.05399999999999999,
+        0.075,
+        0
+      ]
+    },
+    {
+      "id": "spring-lh-0",
+      "asset": "spring",
+      "p": [
+        -0.57845,
+        0.2889,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "support",
+      "ex": [
+        -0.05399999999999999,
+        0.075,
+        0
+      ]
+    },
+    {
+      "id": "spring-lh-1",
+      "asset": "spring",
+      "p": [
+        -0.51845,
+        0.2889,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "support",
+      "ex": [
+        -0.018,
+        0.075,
+        0
+      ]
+    },
+    {
+      "id": "spring-lh-2",
+      "asset": "spring",
+      "p": [
+        -0.45845,
+        0.2889,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "support",
+      "ex": [
+        0.018,
+        0.075,
+        0
+      ]
+    },
+    {
+      "id": "spring-lh-3",
+      "asset": "spring",
+      "p": [
+        -0.39845,
+        0.2889,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "support",
+      "ex": [
+        0.05399999999999999,
+        0.075,
+        0
+      ]
+    },
+    {
+      "id": "pad-rh",
+      "asset": "pad-rh",
+      "p": [
+        0.28155,
+        0.332,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "pad",
+      "ex": [
+        0,
+        0.13,
+        0
+      ]
+    },
+    {
+      "id": "cover-rh",
+      "asset": "cover-rh",
+      "p": [
+        0.28155,
+        0.332,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "cover",
+      "ex": [
+        0,
+        0.3,
+        0
+      ]
+    },
+    {
+      "id": "pad-lh",
+      "asset": "pad-lh",
+      "p": [
+        -0.48845,
+        0.332,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "pad",
+      "ex": [
+        0,
+        0.13,
+        0
+      ]
+    },
+    {
+      "id": "cover-lh",
+      "asset": "cover-lh",
+      "p": [
+        -0.48845,
+        0.332,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "cover",
+      "ex": [
+        0,
+        0.3,
+        0
+      ]
+    },
+    {
+      "id": "frame-bolt-rh-0",
+      "asset": "frame-bolt",
+      "p": [
+        0.13155,
+        0.2377,
+        -1.41
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "frame-nut-rh-0",
+      "asset": "frame-nut",
+      "p": [
+        0.13155,
+        0.23015,
+        -1.41
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        -0.14,
+        0
+      ]
+    },
+    {
+      "id": "frame-bolt-rh-1",
+      "asset": "frame-bolt",
+      "p": [
+        0.13155,
+        0.2377,
+        -1.16
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "frame-nut-rh-1",
+      "asset": "frame-nut",
+      "p": [
+        0.13155,
+        0.23015,
+        -1.16
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        -0.14,
+        0
+      ]
+    },
+    {
+      "id": "frame-bolt-rh-2",
+      "asset": "frame-bolt",
+      "p": [
+        0.43155,
+        0.2377,
+        -1.41
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "frame-nut-rh-2",
+      "asset": "frame-nut",
+      "p": [
+        0.43155,
+        0.23015,
+        -1.41
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        -0.14,
+        0
+      ]
+    },
+    {
+      "id": "frame-bolt-rh-3",
+      "asset": "frame-bolt",
+      "p": [
+        0.43155,
+        0.2377,
+        -1.16
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "frame-nut-rh-3",
+      "asset": "frame-nut",
+      "p": [
+        0.43155,
+        0.23015,
+        -1.16
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        -0.14,
+        0
+      ]
+    },
+    {
+      "id": "frame-bolt-lh-4",
+      "asset": "frame-bolt",
+      "p": [
+        -0.63845,
+        0.2377,
+        -1.41
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "frame-nut-lh-4",
+      "asset": "frame-nut",
+      "p": [
+        -0.63845,
+        0.23015,
+        -1.41
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        -0.14,
+        0
+      ]
+    },
+    {
+      "id": "frame-bolt-lh-5",
+      "asset": "frame-bolt",
+      "p": [
+        -0.63845,
+        0.2377,
+        -1.16
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "frame-nut-lh-5",
+      "asset": "frame-nut",
+      "p": [
+        -0.63845,
+        0.23015,
+        -1.16
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        -0.14,
+        0
+      ]
+    },
+    {
+      "id": "frame-bolt-lh-6",
+      "asset": "frame-bolt",
+      "p": [
+        -0.33845,
+        0.2377,
+        -1.41
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "frame-nut-lh-6",
+      "asset": "frame-nut",
+      "p": [
+        -0.33845,
+        0.23015,
+        -1.41
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        -0.14,
+        0
+      ]
+    },
+    {
+      "id": "frame-bolt-lh-7",
+      "asset": "frame-bolt",
+      "p": [
+        -0.33845,
+        0.2377,
+        -1.16
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "frame-nut-lh-7",
+      "asset": "frame-nut",
+      "p": [
+        -0.33845,
+        0.23015,
+        -1.16
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        -0.14,
+        0
+      ]
+    }
+  ],
+  "mounts": [
+    {
+      "side": "rh",
+      "x": 235,
+      "z": -1410,
+      "y": 234.55
+    },
+    {
+      "side": "rh",
+      "x": 235,
+      "z": -1160,
+      "y": 234.55
+    },
+    {
+      "side": "rh",
+      "x": 535,
+      "z": -1410,
+      "y": 234.55
+    },
+    {
+      "side": "rh",
+      "x": 535,
+      "z": -1160,
+      "y": 234.55
+    },
+    {
+      "side": "lh",
+      "x": -535,
+      "z": -1410,
+      "y": 234.55
+    },
+    {
+      "side": "lh",
+      "x": -535,
+      "z": -1160,
+      "y": 234.55
+    },
+    {
+      "side": "lh",
+      "x": -235,
+      "z": -1410,
+      "y": 234.55
+    },
+    {
+      "side": "lh",
+      "x": -235,
+      "z": -1160,
+      "y": 234.55
+    }
+  ],
+  "datum": {
+    "seatCentersX": [
+      -385,
+      385
+    ],
+    "seatCenterZ": -1285,
+    "upperRailTopY": 234
+  }
+}

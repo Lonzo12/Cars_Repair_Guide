@@ -55302,6 +55302,186 @@
       "geometryCertainty": "Оригинальная учебная 3D-реконструкция направляющих раздельных передних сидений Toyota Raum EXZ10 2000 (представительный вариант X/SEPA, не PB и не поворотный пассажирский вариант). EPC 7101 подтверждает четыре узла регулировки 72011/72012/72021/72022, верхнюю заднюю крышку 72125-16020 и защиту нижней салазки 72129-16020; рисунок 711446H использован только как аналогичная конструкция. Сечение, количество и устройство роликов, окна фиксации, крепёж и положения посадки оценочные. Рельсы, гнёзда и крепления разделены для самостоятельного изучения, не являются отдельными подтверждёнными OEM позициями. Точный вариант правых узлов, наличие регулировок и размеры проверять по VIN и заводскому руководству. Не заводская CAD, не проверка прочности или инструкция по ремонту креплений сиденья.",
       "category": "structure",
       "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.front_seat_cushion_frame_rh",
+      "nameRu": "Штампованный каркас подушки правого переднего сиденья",
+      "nameEn": "Pressed front seat cushion frame RH",
+      "asset": "public/parts/raum-5efe/body-seat-cushion-frame-rh.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD X/SEPA Type F; учебная реконструкция",
+      "oemReference": "71011-10230",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local datum; common body datum",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg",
+        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция подушки раздельного переднего сиденья Toyota Raum EXZ10 2000, представительный вариант X/SEPA, серый тип F, 07.1999–04.2002. EPC 710577K подтверждает отдельные каркасы 71011-10230 / 71011-10220, пеноматериал 71511-46010 / 71512-46010 и тканевые чехлы 71071-46080-B0 / 71072-46080-B0. Форма подушки и обивки ориентирована на фото Toyota; собственная текстура ткани, скруглённые боковые валики, центральная вставка, полый чехол с открытым низом. Размеры, подштамповки, внутренние пружины, отверстия, положение салазок и крепёж оценочные; точное число и тип внутренних элементов не подтверждены. Не заводская CAD, не проверка прочности, не указание для ремонта креплений или заказа деталей без VIN.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.front_seat_cushion_frame_lh",
+      "nameRu": "Штампованный каркас подушки левого переднего сиденья",
+      "nameEn": "Pressed front seat cushion frame LH",
+      "asset": "public/parts/raum-5efe/body-seat-cushion-frame-lh.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD X/SEPA Type F; учебная реконструкция",
+      "oemReference": "71011-10220",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local datum; common body datum",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg",
+        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция подушки раздельного переднего сиденья Toyota Raum EXZ10 2000, представительный вариант X/SEPA, серый тип F, 07.1999–04.2002. EPC 710577K подтверждает отдельные каркасы 71011-10230 / 71011-10220, пеноматериал 71511-46010 / 71512-46010 и тканевые чехлы 71071-46080-B0 / 71072-46080-B0. Форма подушки и обивки ориентирована на фото Toyota; собственная текстура ткани, скруглённые боковые валики, центральная вставка, полый чехол с открытым низом. Размеры, подштамповки, внутренние пружины, отверстия, положение салазок и крепёж оценочные; точное число и тип внутренних элементов не подтверждены. Не заводская CAD, не проверка прочности, не указание для ремонта креплений или заказа деталей без VIN.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.front_seat_cushion_spring",
+      "nameRu": "Зигзагообразная опорная пружина подушки (схема)",
+      "nameEn": "Illustrative sinuous cushion support wire",
+      "asset": "public/parts/raum-5efe/body-seat-cushion-spring.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD X/SEPA Type F; учебная реконструкция",
+      "oemReference": "Внутренняя часть каркаса 71011; точный тип и число не подтверждены",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local datum; common body datum",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg",
+        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция подушки раздельного переднего сиденья Toyota Raum EXZ10 2000, представительный вариант X/SEPA, серый тип F, 07.1999–04.2002. EPC 710577K подтверждает отдельные каркасы 71011-10230 / 71011-10220, пеноматериал 71511-46010 / 71512-46010 и тканевые чехлы 71071-46080-B0 / 71072-46080-B0. Форма подушки и обивки ориентирована на фото Toyota; собственная текстура ткани, скруглённые боковые валики, центральная вставка, полый чехол с открытым низом. Размеры, подштамповки, внутренние пружины, отверстия, положение салазок и крепёж оценочные; точное число и тип внутренних элементов не подтверждены. Не заводская CAD, не проверка прочности, не указание для ремонта креплений или заказа деталей без VIN.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.front_seat_cushion_pad_rh",
+      "nameRu": "Формованная подушка из пеноматериала правого переднего сиденья",
+      "nameEn": "Contoured front seat cushion foam pad RH",
+      "asset": "public/parts/raum-5efe/body-seat-cushion-pad-rh.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD X/SEPA Type F; учебная реконструкция",
+      "oemReference": "71511-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local datum; common body datum",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg",
+        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция подушки раздельного переднего сиденья Toyota Raum EXZ10 2000, представительный вариант X/SEPA, серый тип F, 07.1999–04.2002. EPC 710577K подтверждает отдельные каркасы 71011-10230 / 71011-10220, пеноматериал 71511-46010 / 71512-46010 и тканевые чехлы 71071-46080-B0 / 71072-46080-B0. Форма подушки и обивки ориентирована на фото Toyota; собственная текстура ткани, скруглённые боковые валики, центральная вставка, полый чехол с открытым низом. Размеры, подштамповки, внутренние пружины, отверстия, положение салазок и крепёж оценочные; точное число и тип внутренних элементов не подтверждены. Не заводская CAD, не проверка прочности, не указание для ремонта креплений или заказа деталей без VIN.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.front_seat_cushion_cover_rh",
+      "nameRu": "Тканевый чехол подушки правого переднего сиденья (серый тип F)",
+      "nameEn": "Separate medium-grey type-F cushion fabric cover RH",
+      "asset": "public/parts/raum-5efe/body-seat-cushion-cover-rh.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD X/SEPA Type F; учебная реконструкция",
+      "oemReference": "71071-46080-B0",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local datum; common body datum",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg",
+        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция подушки раздельного переднего сиденья Toyota Raum EXZ10 2000, представительный вариант X/SEPA, серый тип F, 07.1999–04.2002. EPC 710577K подтверждает отдельные каркасы 71011-10230 / 71011-10220, пеноматериал 71511-46010 / 71512-46010 и тканевые чехлы 71071-46080-B0 / 71072-46080-B0. Форма подушки и обивки ориентирована на фото Toyota; собственная текстура ткани, скруглённые боковые валики, центральная вставка, полый чехол с открытым низом. Размеры, подштамповки, внутренние пружины, отверстия, положение салазок и крепёж оценочные; точное число и тип внутренних элементов не подтверждены. Не заводская CAD, не проверка прочности, не указание для ремонта креплений или заказа деталей без VIN.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.front_seat_cushion_pad_lh",
+      "nameRu": "Формованная подушка из пеноматериала левого переднего сиденья",
+      "nameEn": "Contoured front seat cushion foam pad LH",
+      "asset": "public/parts/raum-5efe/body-seat-cushion-pad-lh.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD X/SEPA Type F; учебная реконструкция",
+      "oemReference": "71512-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local datum; common body datum",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg",
+        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция подушки раздельного переднего сиденья Toyota Raum EXZ10 2000, представительный вариант X/SEPA, серый тип F, 07.1999–04.2002. EPC 710577K подтверждает отдельные каркасы 71011-10230 / 71011-10220, пеноматериал 71511-46010 / 71512-46010 и тканевые чехлы 71071-46080-B0 / 71072-46080-B0. Форма подушки и обивки ориентирована на фото Toyota; собственная текстура ткани, скруглённые боковые валики, центральная вставка, полый чехол с открытым низом. Размеры, подштамповки, внутренние пружины, отверстия, положение салазок и крепёж оценочные; точное число и тип внутренних элементов не подтверждены. Не заводская CAD, не проверка прочности, не указание для ремонта креплений или заказа деталей без VIN.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.front_seat_cushion_cover_lh",
+      "nameRu": "Тканевый чехол подушки левого переднего сиденья (серый тип F)",
+      "nameEn": "Separate medium-grey type-F cushion fabric cover LH",
+      "asset": "public/parts/raum-5efe/body-seat-cushion-cover-lh.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD X/SEPA Type F; учебная реконструкция",
+      "oemReference": "71072-46080-B0",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local datum; common body datum",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg",
+        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция подушки раздельного переднего сиденья Toyota Raum EXZ10 2000, представительный вариант X/SEPA, серый тип F, 07.1999–04.2002. EPC 710577K подтверждает отдельные каркасы 71011-10230 / 71011-10220, пеноматериал 71511-46010 / 71512-46010 и тканевые чехлы 71071-46080-B0 / 71072-46080-B0. Форма подушки и обивки ориентирована на фото Toyota; собственная текстура ткани, скруглённые боковые валики, центральная вставка, полый чехол с открытым низом. Размеры, подштамповки, внутренние пружины, отверстия, положение салазок и крепёж оценочные; точное число и тип внутренних элементов не подтверждены. Не заводская CAD, не проверка прочности, не указание для ремонта креплений или заказа деталей без VIN.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.front_seat_cushion_frame_bolt",
+      "nameRu": "Фланцевый болт крепления каркаса к салазкам (условный размер)",
+      "nameEn": "Representative frame-to-slider flange bolt",
+      "asset": "public/parts/raum-5efe/body-seat-cushion-frame-bolt.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD X/SEPA Type F; учебная реконструкция",
+      "oemReference": "Крепёж группы 7101; точный номер, класс, резьба по VIN",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local datum; common body datum",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg",
+        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция подушки раздельного переднего сиденья Toyota Raum EXZ10 2000, представительный вариант X/SEPA, серый тип F, 07.1999–04.2002. EPC 710577K подтверждает отдельные каркасы 71011-10230 / 71011-10220, пеноматериал 71511-46010 / 71512-46010 и тканевые чехлы 71071-46080-B0 / 71072-46080-B0. Форма подушки и обивки ориентирована на фото Toyota; собственная текстура ткани, скруглённые боковые валики, центральная вставка, полый чехол с открытым низом. Размеры, подштамповки, внутренние пружины, отверстия, положение салазок и крепёж оценочные; точное число и тип внутренних элементов не подтверждены. Не заводская CAD, не проверка прочности, не указание для ремонта креплений или заказа деталей без VIN.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.front_seat_cushion_frame_nut",
+      "nameRu": "Закладная гайка каркаса на салазках (схема)",
+      "nameEn": "Representative frame captive nut",
+      "asset": "public/parts/raum-5efe/body-seat-cushion-frame-nut.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD X/SEPA Type F; учебная реконструкция",
+      "oemReference": "Внутренний крепёж; точная конструкция и размер не подтверждены",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local datum; common body datum",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg",
+        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция подушки раздельного переднего сиденья Toyota Raum EXZ10 2000, представительный вариант X/SEPA, серый тип F, 07.1999–04.2002. EPC 710577K подтверждает отдельные каркасы 71011-10230 / 71011-10220, пеноматериал 71511-46010 / 71512-46010 и тканевые чехлы 71071-46080-B0 / 71072-46080-B0. Форма подушки и обивки ориентирована на фото Toyota; собственная текстура ткани, скруглённые боковые валики, центральная вставка, полый чехол с открытым низом. Размеры, подштамповки, внутренние пружины, отверстия, положение салазок и крепёж оценочные; точное число и тип внутренних элементов не подтверждены. Не заводская CAD, не проверка прочности, не указание для ремонта креплений или заказа деталей без VIN.",
+      "category": "structure",
+      "minimumTriangles": 24
     }
   ],
   "integration": {
