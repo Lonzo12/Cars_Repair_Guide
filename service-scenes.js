@@ -1668,6 +1668,45 @@ export const rearWiperScenes=[
   rearScene({raised:true,detail:true},{title:"Освобождение задней щётки",info:"На условном U-крючке показано разнесение щётки и адаптера после освобождения фиксатора. Не точная кинематическая симуляция: сверяйте фактический замок и инструкцию изготовителя. Удерживайте поводок.",motion:{title:"Учебное снятие щётки",labelStart:"Зафиксирована",labelEnd:"Снята",items:rearRemovalMotion}}),
   rearScene({raised:true,detail:true,removed:true},{title:"Возврат щётки к крючку и проверка фиксации",info:"Условный обратный ход модели. Фактический адаптер фиксируйте по его инструкции; проверьте закрепление лёгким движением, опускайте рычаг плавно и проверяйте только на мокром стекле.",motion:{title:"Учебная установка щётки",labelStart:"Снята",labelEnd:"Зафиксирована",items:rearInstallMotion}})
 ];
+
+// Licence plate-light service uses the registered EXZ10 parts in their
+// canonical physical poses, including the actual interior trim and reused
+// T10 type. Motion is schematic separation, not a real clip-force model.
+const plateCar=getAssembly(DEFAULT_VEHICLE_ID,"vehicle_systems");
+const plateWhole=assemblyInstances(plateCar);
+const plateGarnish=plateWhole.filter(i=>i.id.startsWith("body-back-garnish/"));
+const plateTrim=plateWhole.filter(i=>i.id.startsWith("body-back-trim/"));
+const plateCtx=(...ids)=>ids.map(id=>{const i=plateWhole.find(p=>p.id===id);if(!i)throw new Error("Missing licence guide context "+id);return i;});
+const platePick=(rows,...names)=>rows.filter(i=>names.some(n=>i.id.endsWith("/"+n)));
+const plateOuter=plateCtx("body-back-door/outer-panel","body-back-glazing/pane");
+const plateInner=plateCtx("body-back-door/inner-panel","body-back-glazing/pane");
+const boardAndClips=plateTrim.filter(i=>i.id.endsWith("/lower-board")||i.id.includes("/board-clip-"));
+const garnishFasteners=platePick(plateGarnish,"garnish","garnish-bolt-2","garnish-nut-2","garnish-ring","garnish-clip-lh","garnish-clip-rh");
+const rightLight=plateGarnish.filter(i=>i.id.includes("/lamp-")&&(i.id.endsWith("-rh")||i.id.includes("-rh-")));
+const bothLights=plateGarnish.filter(i=>i.id.includes("/lamp-"));
+function plateScene(rows,props,moving=[],offset=[0,0,0]){
+ const instances={},counts={},items={};
+ for(const i of rows)counts[i.partId]=(counts[i.partId]||0)+1;
+ for(const i of rows){
+  const part=getPart(DEFAULT_VEHICLE_ID,i.partId);
+  if(!serviceParts[part.id])serviceParts[part.id]={title:part.nameRu,file:part.asset.split("/").at(-1)};
+  const arr=instances[i.partId]??=[];arr.push({position:[...i.position],rotation:[...i.rotation]});
+  if(moving.some(x=>x.id===i.id)){
+   const key=counts[i.partId]>1?i.partId+"#"+arr.length:i.partId;
+   items[key]={segments:[{offset:[...offset],from:0,to:1}]};
+  }
+ }
+ const motion=Object.keys(items).length?{title:"Учебное разнесение деталей",labelStart:"Установлено",labelEnd:"Разнесено",items}:undefined;
+ return {mode:5,ids:Object.keys(instances),instances,direction:[.3,.2,1.55],fitScale:1.18,displayMirrorX:true,...(motion?{motion}:{}),...props};
+}
+export const plateLightScenes=[
+ plateScene([...plateInner,...plateTrim.filter(i=>i.id.includes("/window-")),...boardAndClips],{title:"Снять нижнюю внутреннюю отделку задней двери",info:"Показана реальная зарегистрированная нижняя панель и её отдельные клипсы; учебное движение в салон после освобождения фиксаторов. Руководство по Raum, стр. 167: сначала снимается нижняя отделочная панель."},boardAndClips,[0,0,.15]),
+ plateScene(garnishFasteners,{title:"Центральная гайка и две боковые клипсы",info:"Одна центральная гайка и две боковые клипсы по рисунку стр. 167. Защитите краску; учебное осевое разнесение гайки не симулирует точную резьбу.",fitScale:1.3},platePick(plateGarnish,"garnish-nut-2","garnish-ring"),[0,0,.050]),
+ plateScene([...plateOuter,...garnishFasteners,...plateGarnish.filter(i=>i.id.includes("/lamp-lens-"))],{title:"Наружная накладка над номером",info:"После центральной гайки и освобождения двух клипс накладка выводится от двери, без рывков и натяжения провода. Здесь статические детали и условное направление снятия.",direction:[.28,.18,-1.55]},platePick(plateGarnish,"garnish","garnish-bolt-2","garnish-clip-lh","garnish-clip-rh"),[0,0,-.115]),
+ plateScene(rightLight,{title:"Извлечь правый фонарь подсветки",info:"Пример правого фонаря. Раздельно видны прозрачный рассеиватель, корпус, патрон, контакты и короткий условный провод. Отсоедините колодку и освободите фонарь по руководству; показанное направление является учебным.",fitScale:1.4},rightLight.filter(i=>i.id.includes("socket")||i.id.includes("terminal")||i.id.includes("lead")),[0,0,.036]),
+ plateScene(rightLight.filter(i=>i.id.includes("socket")||i.id.includes("terminal")||i.id.includes("lead")||i.id.includes("bulb")),{title:"Вынуть и сравнить лампу T10 12 В 5 Вт",info:"Использована та же зарегистрированная модель T10, что и в переднем габарите, артикулы 99132-12050 / 90080-81053. Условное осевое снятие лампы, без моделирования защёлки и электрических контактов в работе.",fitScale:1.42},rightLight.filter(i=>i.id.includes("bulb")),[0,0,-.034]),
+ plateScene([...plateOuter,...garnishFasteners,...bothLights.filter(i=>i.id.includes("/lamp-lens-")||i.id.includes("/lamp-housing-")||i.id.includes("/lamp-bulb-"))],{title:"Собранные фонари и наружная накладка",info:"Установите оба фонаря, колодки, центр крепления и клипсы в обратном порядке. Верните внутреннюю обшивку; проверьте свет обеих ламп при включённых габаритах. Модель учебная, без фотометрического расчёта.",direction:[.3,.18,-1.6]})
+];
 const scenesByGuide = {
   ignition: ignitionScenes,
   washer: washerScenes,
@@ -1677,6 +1716,7 @@ const scenesByGuide = {
   battery: batteryScenes,
   wiper: wiperScenes,
   "rear-wiper": rearWiperScenes,
+  "plate-light": plateLightScenes,
 };
 export function getStepScene(guideId, n) {
   return scenesByGuide[guideId]?.[n] || null;

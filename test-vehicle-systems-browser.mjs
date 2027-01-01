@@ -131,6 +131,7 @@ try{
  await p.locator('[data-isolate-section="body-rear-lamp-lh"]').click();await ready(24);
  await p.locator('[data-isolate-section="body-rear-bumper"]').click();await ready(52);
  await p.locator('[data-isolate-section="body-back-garnish"]').click();await ready(31);
+ await p.locator('[data-isolate-section="body-back-trim"]').click();await ready(34);
  await p.locator('#assembly-show-all').click();await ready(GLOBAL_COUNTS.physical);console.log(`all vehicle systems ${GLOBAL_COUNTS.physical} loaded`);
  await p.locator('#assembly-overview').click();await ready(GLOBAL_COUNTS.overview);
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot('vehicle-system-mobile');

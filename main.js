@@ -176,16 +176,16 @@ async function repair(g) {
       spec.info +
       "</p>" +
       '<button class="stage-open active" type="button">Показать этот шаг в 3D</button>' +
-      (["filter", "ignition", "rear-wiper", "washer"].includes(id)
+      (["filter", "ignition", "rear-wiper", "washer", "plate-light"].includes(id)
         ? '<a class="stage-assembly-link" href="' +
           assemblyHref(
             DEFAULT_VEHICLE_ID,
-            id === "filter" ? "air_cleaner_with_iat" : id === "rear-wiper" ? "body_back_wiper_arm" : id === "washer" ? (n >= 4 ? "body_washer_rear_line" : "body_washer_supply") : "ignition_on_head",
+            id === "plate-light" ? (n === 0 ? "body_back_trim" : n === 3 || n === 4 ? "body_license_lamps" : "body_back_garnish") : id === "filter" ? "air_cleaner_with_iat" : id === "rear-wiper" ? "body_back_wiper_arm" : id === "washer" ? (n >= 4 ? "body_washer_rear_line" : "body_washer_supply") : "ignition_on_head",
           ) +
           '">' +
           (id === "filter"
             ? "Открыть полную разборную сборку впуска "
-            : id === "rear-wiper" ? "Открыть разборную сборку заднего дворника " : id === "washer" ? (n >= 4 ? "Открыть полную магистраль заднего омывателя " : "Открыть общий бачок и магистраль омывателя ") : "Открыть разборную систему зажигания ") +
+            : id === "plate-light" ? "Открыть разборную сборку этого узла " : id === "rear-wiper" ? "Открыть разборную сборку заднего дворника " : id === "washer" ? (n >= 4 ? "Открыть полную магистраль заднего омывателя " : "Открыть общий бачок и магистраль омывателя ") : "Открыть разборную систему зажигания ") +
           icon(Box) +
           "</a>"
         : "") +
