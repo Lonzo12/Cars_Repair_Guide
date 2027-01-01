@@ -214485,15 +214485,17 @@
     {
       "id": "body_deck_side",
       "title": "Боковые панели багажника Toyota Raum EXZ10",
-      "subtitle": "Две боковые панели · шесть съёмных крышек · открытые решётки динамиков",
+      "subtitle": "Две боковые панели · шесть съёмных крышек · 12 клипс · открытые решётки динамиков",
       "group": "structure",
-      "description": "Оригинальная учебная реконструкция по EPC 640245-B и фотографиям снятых боковых панелей Toyota Raum EXZ10 2000: две зеркальные формованные оболочки со сложным рельефом над колесной аркой, отверстиями решётки динамика и тремя отдельными сервисными крышками на сторону. Размеры, фактура, радиусы и точные положения оценочные; не заводская CAD, не инструкция натурного монтажа. Выбран вариант DK.GRAY TRIM1# со спикерными решётками; проверять VIN.",
+      "description": "Оригинальная учебная реконструкция по EPC 640245-B и фотографиям снятых боковых панелей Toyota Raum EXZ10 2000: две зеркальные формованные оболочки со сложным рельефом над колесной аркой, отверстиями решётки динамика и тремя отдельными сервисными крышками на сторону. Размеры, фактура, радиусы и точные положения оценочные; не заводская CAD, не инструкция натурного монтажа. Выбран вариант DK.GRAY TRIM1# со спикерными решётками; проверять VIN. Учебная реконструкция креплений боковой обшивки EXZ10 по EPC 640245-B: четыре клипсы 90467-10161 и две 90468-05077 на каждую сторону. Для второй клипсы форма восстановлена по опубликованному фото; размеры, точные позиции, условные посадочные пластины и геометрия защёлки оценочные. Не заводская CAD, проверять VIN и фактический крепёж. В варианте с динамиками винты 90168-40108 для варианта без динамиков не добавлены.",
       "sources": [
         "https://xparts.kbsr.co.jp/chassis/EXZ10/deck-board-deck-trim-cover-05-1997-9705",
         "https://xparts.kbsr.co.jp/catalog/M/861/8617384708f0722565c9ed0b7cc377fe.png",
         "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6404/illustration/640245B",
         "https://www.farpost.ru/krasnoyarsk/zapchasti/obshivka-bagazhnika-toyota-raum-2000-levaja-g17137839181.html",
-        "https://www.farpost.ru/krasnoyarsk/zapchasti/obshivka-bagazhnika-toyota-raum-2000-pravaja-g17137839170.html"
+        "https://www.farpost.ru/krasnoyarsk/zapchasti/obshivka-bagazhnika-toyota-raum-2000-pravaja-g17137839170.html",
+        "https://www.toyotapartsdeal.com/oem/toyota~clip~for~roof~side~inner~garnish~90468-05077.html",
+        "https://www.nengun.com/oem/toyota/90468-05077"
       ],
       "direction": [
         0.25,
@@ -214660,6 +214662,240 @@
               "explode": [
                 0.16,
                 0.035,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retainers",
+          "title": "Двенадцать съёмных клипс",
+          "instances": [
+            {
+              "id": "white-1-rh",
+              "partId": "body.structure.pillar_trim_clip",
+              "position": [
+                0.530936118,
+                0.378,
+                -2.64
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.03,
+                0.02
+              ]
+            },
+            {
+              "id": "white-2-rh",
+              "partId": "body.structure.pillar_trim_clip",
+              "position": [
+                0.613756353,
+                0.548,
+                -2.665
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.03,
+                0.02
+              ]
+            },
+            {
+              "id": "white-3-rh",
+              "partId": "body.structure.pillar_trim_clip",
+              "position": [
+                0.613818674,
+                0.54,
+                -3.1
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.03,
+                0.02
+              ]
+            },
+            {
+              "id": "white-4-rh",
+              "partId": "body.structure.pillar_trim_clip",
+              "position": [
+                0.607698829,
+                0.433,
+                -3.27
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.03,
+                0.02
+              ]
+            },
+            {
+              "id": "black-5-rh",
+              "partId": "body.structure.deck_mount_black_retainer",
+              "position": [
+                0.614549959,
+                0.607,
+                -2.695
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.03,
+                0.02
+              ]
+            },
+            {
+              "id": "black-6-rh",
+              "partId": "body.structure.deck_mount_black_retainer",
+              "position": [
+                0.614549996,
+                0.608,
+                -3.17
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.03,
+                0.02
+              ]
+            },
+            {
+              "id": "white-1-lh",
+              "partId": "body.structure.pillar_trim_clip",
+              "position": [
+                -0.725723381,
+                0.378,
+                -2.64
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.03,
+                0.02
+              ]
+            },
+            {
+              "id": "white-2-lh",
+              "partId": "body.structure.pillar_trim_clip",
+              "position": [
+                -0.796438928,
+                0.548,
+                -2.665
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.03,
+                0.02
+              ]
+            },
+            {
+              "id": "white-3-lh",
+              "partId": "body.structure.pillar_trim_clip",
+              "position": [
+                -0.820718674,
+                0.54,
+                -3.1
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.03,
+                0.02
+              ]
+            },
+            {
+              "id": "white-4-lh",
+              "partId": "body.structure.pillar_trim_clip",
+              "position": [
+                -0.814432825,
+                0.433,
+                -3.27
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.03,
+                0.02
+              ]
+            },
+            {
+              "id": "black-5-lh",
+              "partId": "body.structure.deck_mount_black_retainer",
+              "position": [
+                -0.821449959,
+                0.607,
+                -2.695
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.03,
+                0.02
+              ]
+            },
+            {
+              "id": "black-6-lh",
+              "partId": "body.structure.deck_mount_black_retainer",
+              "position": [
+                -0.821449996,
+                0.608,
+                -3.17
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.03,
                 0.02
               ]
             }
@@ -214870,7 +215106,19 @@
         "front-cover-rh",
         "absorber-cap-lh",
         "rear-cover-lh",
-        "front-cover-lh"
+        "front-cover-lh",
+        "white-1-rh",
+        "white-2-rh",
+        "white-3-rh",
+        "white-4-rh",
+        "black-5-rh",
+        "black-6-rh",
+        "white-1-lh",
+        "white-2-lh",
+        "white-3-lh",
+        "white-4-lh",
+        "black-5-lh",
+        "black-6-lh"
       ]
     }
   ]

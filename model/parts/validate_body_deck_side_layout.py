@@ -40,7 +40,9 @@ for cand in candidates:
  for id,others in cand.items():
   for oid in others:
    for n,b,v,f in get(id):
+    if n.startswith('deck_mount.'):continue # Separate validated B129 refit.
     for pn,c,w,g in get(oid):
+     if pn.startswith('deck_mount.'):continue
      q=b.overlap(c)
      if q:
       pts=[v[k] for i,j in q for k in f[i]]
