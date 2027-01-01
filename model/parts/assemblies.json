@@ -258438,6 +258438,3111 @@
         "rear-seat-back-cover-rh",
         "rear-seat-back-cover-lh"
       ]
+    },
+    {
+      "id": "body_rear_headrests",
+      "title": "Задние подголовники Toyota Raum EXZ10 (серый тип F)",
+      "subtitle": "Задний подголовник · стержни · направляющие · кнопка · ткань",
+      "group": "structure",
+      "description": "Оригинальная учебная 3D-реконструкция двух низких задних подголовников Toyota Raum EXZ10 2000, раздельные сиденья X/SEPA, серый тип F. EPC подтверждает задний подголовник 71940-46010-B2 и те же две направляющие BLUE GRAY, что спереди: с фиксатором 71930-46010-B1, без фиксатора 71931-12040-P6. Направляющие и отдельная условная кнопка повторно используют ранее созданные модели, без дублирования артикулов. Три новые модели: цельная П-образная опора с двумя стержнями, формованная мягкая подушка с каналом и низкий полый тканевый чехол. Габариты, глубина установки, насечки и внутренняя конструкция оценочные. Не заводская CAD, не инструкция по регулировке, ремонту или безопасности подголовника; точные параметры по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/rear-seat-seat-track?model_dir=146110",
+        "https://xparts.kbsr.co.jp/catalog/M/f70/f7028958657e5f4d02a99ec92ca39557.png",
+        "https://autoparts.toyota.com/products/product/support-fr-seat-hea-7193112040p6",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "direction": [
+        1.2,
+        1.15,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "rh-guides",
+          "title": "Правый подголовник · Штатные направляющие: с фиксатором и без",
+          "instances": [
+            {
+              "id": "rear-headrest-guide-lock-rh",
+              "partId": "body.structure.front_headrest_guide_lock",
+              "position": [
+                0.15955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-headrest-guide-plain-rh",
+              "partId": "body.structure.front_headrest_guide_plain",
+              "position": [
+                0.29955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-control",
+          "title": "Правый подголовник · Кнопка (внутренняя деталь направляющей)",
+          "instances": [
+            {
+              "id": "rear-headrest-button-rh",
+              "partId": "body.structure.front_headrest_button",
+              "position": [
+                0.15955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.065,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-stay",
+          "title": "Правый подголовник · П-образная опора и два стержня",
+          "instances": [
+            {
+              "id": "rear-headrest-stay-rh",
+              "partId": "body.structure.rear_headrest_stay",
+              "position": [
+                0.22955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                -0.16
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-pad",
+          "title": "Правый подголовник · Мягкая подушка с каналом опоры",
+          "instances": [
+            {
+              "id": "rear-headrest-pad-rh",
+              "partId": "body.structure.rear_headrest_pad",
+              "position": [
+                0.22955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-cover",
+          "title": "Правый подголовник · Полый тканевый чехол",
+          "instances": [
+            {
+              "id": "rear-headrest-cover-rh",
+              "partId": "body.structure.rear_headrest_cover",
+              "position": [
+                0.22955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0.15
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guides",
+          "title": "Левый подголовник · Штатные направляющие: с фиксатором и без",
+          "instances": [
+            {
+              "id": "rear-headrest-guide-lock-lh",
+              "partId": "body.structure.front_headrest_guide_lock",
+              "position": [
+                -0.50845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-headrest-guide-plain-lh",
+              "partId": "body.structure.front_headrest_guide_plain",
+              "position": [
+                -0.36845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-control",
+          "title": "Левый подголовник · Кнопка (внутренняя деталь направляющей)",
+          "instances": [
+            {
+              "id": "rear-headrest-button-lh",
+              "partId": "body.structure.front_headrest_button",
+              "position": [
+                -0.50845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.065,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-stay",
+          "title": "Левый подголовник · П-образная опора и два стержня",
+          "instances": [
+            {
+              "id": "rear-headrest-stay-lh",
+              "partId": "body.structure.rear_headrest_stay",
+              "position": [
+                -0.43845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                -0.16
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-pad",
+          "title": "Левый подголовник · Мягкая подушка с каналом опоры",
+          "instances": [
+            {
+              "id": "rear-headrest-pad-lh",
+              "partId": "body.structure.rear_headrest_pad",
+              "position": [
+                -0.43845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-cover",
+          "title": "Левый подголовник · Полый тканевый чехол",
+          "instances": [
+            {
+              "id": "rear-headrest-cover-lh",
+              "partId": "body.structure.rear_headrest_cover",
+              "position": [
+                -0.43845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0.15
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-headrest-guide-lock-rh",
+        "rear-headrest-guide-plain-rh",
+        "rear-headrest-button-rh",
+        "rear-headrest-stay-rh",
+        "rear-headrest-pad-rh",
+        "rear-headrest-cover-rh",
+        "rear-headrest-guide-lock-lh",
+        "rear-headrest-guide-plain-lh",
+        "rear-headrest-button-lh",
+        "rear-headrest-stay-lh",
+        "rear-headrest-pad-lh",
+        "rear-headrest-cover-lh"
+      ]
+    },
+    {
+      "id": "body_rear_headrest_rh",
+      "title": "Задний подголовник правого места",
+      "subtitle": "Задний подголовник · стержни · направляющие · кнопка · ткань",
+      "group": "structure",
+      "description": "Оригинальная учебная 3D-реконструкция двух низких задних подголовников Toyota Raum EXZ10 2000, раздельные сиденья X/SEPA, серый тип F. EPC подтверждает задний подголовник 71940-46010-B2 и те же две направляющие BLUE GRAY, что спереди: с фиксатором 71930-46010-B1, без фиксатора 71931-12040-P6. Направляющие и отдельная условная кнопка повторно используют ранее созданные модели, без дублирования артикулов. Три новые модели: цельная П-образная опора с двумя стержнями, формованная мягкая подушка с каналом и низкий полый тканевый чехол. Габариты, глубина установки, насечки и внутренняя конструкция оценочные. Не заводская CAD, не инструкция по регулировке, ремонту или безопасности подголовника; точные параметры по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/rear-seat-seat-track?model_dir=146110",
+        "https://xparts.kbsr.co.jp/catalog/M/f70/f7028958657e5f4d02a99ec92ca39557.png",
+        "https://autoparts.toyota.com/products/product/support-fr-seat-hea-7193112040p6",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "direction": [
+        1.2,
+        1.15,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "rh-guides",
+          "title": "Правый подголовник · Штатные направляющие: с фиксатором и без",
+          "instances": [
+            {
+              "id": "rear-headrest-guide-lock-rh",
+              "partId": "body.structure.front_headrest_guide_lock",
+              "position": [
+                0.15955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-headrest-guide-plain-rh",
+              "partId": "body.structure.front_headrest_guide_plain",
+              "position": [
+                0.29955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-control",
+          "title": "Правый подголовник · Кнопка (внутренняя деталь направляющей)",
+          "instances": [
+            {
+              "id": "rear-headrest-button-rh",
+              "partId": "body.structure.front_headrest_button",
+              "position": [
+                0.15955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.065,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-stay",
+          "title": "Правый подголовник · П-образная опора и два стержня",
+          "instances": [
+            {
+              "id": "rear-headrest-stay-rh",
+              "partId": "body.structure.rear_headrest_stay",
+              "position": [
+                0.22955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                -0.16
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-pad",
+          "title": "Правый подголовник · Мягкая подушка с каналом опоры",
+          "instances": [
+            {
+              "id": "rear-headrest-pad-rh",
+              "partId": "body.structure.rear_headrest_pad",
+              "position": [
+                0.22955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-cover",
+          "title": "Правый подголовник · Полый тканевый чехол",
+          "instances": [
+            {
+              "id": "rear-headrest-cover-rh",
+              "partId": "body.structure.rear_headrest_cover",
+              "position": [
+                0.22955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0.15
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-headrest-guide-lock-rh",
+        "rear-headrest-guide-plain-rh",
+        "rear-headrest-button-rh",
+        "rear-headrest-stay-rh",
+        "rear-headrest-pad-rh",
+        "rear-headrest-cover-rh"
+      ]
+    },
+    {
+      "id": "body_rear_headrest_support_rh",
+      "title": "Опора и направляющие заднего подголовника правого места",
+      "subtitle": "Задний подголовник · стержни · направляющие · кнопка · ткань",
+      "group": "structure",
+      "description": "Оригинальная учебная 3D-реконструкция двух низких задних подголовников Toyota Raum EXZ10 2000, раздельные сиденья X/SEPA, серый тип F. EPC подтверждает задний подголовник 71940-46010-B2 и те же две направляющие BLUE GRAY, что спереди: с фиксатором 71930-46010-B1, без фиксатора 71931-12040-P6. Направляющие и отдельная условная кнопка повторно используют ранее созданные модели, без дублирования артикулов. Три новые модели: цельная П-образная опора с двумя стержнями, формованная мягкая подушка с каналом и низкий полый тканевый чехол. Габариты, глубина установки, насечки и внутренняя конструкция оценочные. Не заводская CAD, не инструкция по регулировке, ремонту или безопасности подголовника; точные параметры по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/rear-seat-seat-track?model_dir=146110",
+        "https://xparts.kbsr.co.jp/catalog/M/f70/f7028958657e5f4d02a99ec92ca39557.png",
+        "https://autoparts.toyota.com/products/product/support-fr-seat-hea-7193112040p6",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "direction": [
+        1.2,
+        1.15,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "rh-guides",
+          "title": "Правый подголовник · Штатные направляющие: с фиксатором и без",
+          "instances": [
+            {
+              "id": "rear-headrest-guide-lock-rh",
+              "partId": "body.structure.front_headrest_guide_lock",
+              "position": [
+                0.15955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-headrest-guide-plain-rh",
+              "partId": "body.structure.front_headrest_guide_plain",
+              "position": [
+                0.29955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-control",
+          "title": "Правый подголовник · Кнопка (внутренняя деталь направляющей)",
+          "instances": [
+            {
+              "id": "rear-headrest-button-rh",
+              "partId": "body.structure.front_headrest_button",
+              "position": [
+                0.15955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.065,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-stay",
+          "title": "Правый подголовник · П-образная опора и два стержня",
+          "instances": [
+            {
+              "id": "rear-headrest-stay-rh",
+              "partId": "body.structure.rear_headrest_stay",
+              "position": [
+                0.22955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                -0.16
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-headrest-guide-lock-rh",
+        "rear-headrest-guide-plain-rh",
+        "rear-headrest-button-rh",
+        "rear-headrest-stay-rh"
+      ]
+    },
+    {
+      "id": "body_rear_headrest_lh",
+      "title": "Задний подголовник левого места",
+      "subtitle": "Задний подголовник · стержни · направляющие · кнопка · ткань",
+      "group": "structure",
+      "description": "Оригинальная учебная 3D-реконструкция двух низких задних подголовников Toyota Raum EXZ10 2000, раздельные сиденья X/SEPA, серый тип F. EPC подтверждает задний подголовник 71940-46010-B2 и те же две направляющие BLUE GRAY, что спереди: с фиксатором 71930-46010-B1, без фиксатора 71931-12040-P6. Направляющие и отдельная условная кнопка повторно используют ранее созданные модели, без дублирования артикулов. Три новые модели: цельная П-образная опора с двумя стержнями, формованная мягкая подушка с каналом и низкий полый тканевый чехол. Габариты, глубина установки, насечки и внутренняя конструкция оценочные. Не заводская CAD, не инструкция по регулировке, ремонту или безопасности подголовника; точные параметры по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/rear-seat-seat-track?model_dir=146110",
+        "https://xparts.kbsr.co.jp/catalog/M/f70/f7028958657e5f4d02a99ec92ca39557.png",
+        "https://autoparts.toyota.com/products/product/support-fr-seat-hea-7193112040p6",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "direction": [
+        1.2,
+        1.15,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "lh-guides",
+          "title": "Левый подголовник · Штатные направляющие: с фиксатором и без",
+          "instances": [
+            {
+              "id": "rear-headrest-guide-lock-lh",
+              "partId": "body.structure.front_headrest_guide_lock",
+              "position": [
+                -0.50845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-headrest-guide-plain-lh",
+              "partId": "body.structure.front_headrest_guide_plain",
+              "position": [
+                -0.36845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-control",
+          "title": "Левый подголовник · Кнопка (внутренняя деталь направляющей)",
+          "instances": [
+            {
+              "id": "rear-headrest-button-lh",
+              "partId": "body.structure.front_headrest_button",
+              "position": [
+                -0.50845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.065,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-stay",
+          "title": "Левый подголовник · П-образная опора и два стержня",
+          "instances": [
+            {
+              "id": "rear-headrest-stay-lh",
+              "partId": "body.structure.rear_headrest_stay",
+              "position": [
+                -0.43845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                -0.16
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-pad",
+          "title": "Левый подголовник · Мягкая подушка с каналом опоры",
+          "instances": [
+            {
+              "id": "rear-headrest-pad-lh",
+              "partId": "body.structure.rear_headrest_pad",
+              "position": [
+                -0.43845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-cover",
+          "title": "Левый подголовник · Полый тканевый чехол",
+          "instances": [
+            {
+              "id": "rear-headrest-cover-lh",
+              "partId": "body.structure.rear_headrest_cover",
+              "position": [
+                -0.43845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0.15
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-headrest-guide-lock-lh",
+        "rear-headrest-guide-plain-lh",
+        "rear-headrest-button-lh",
+        "rear-headrest-stay-lh",
+        "rear-headrest-pad-lh",
+        "rear-headrest-cover-lh"
+      ]
+    },
+    {
+      "id": "body_rear_headrest_support_lh",
+      "title": "Опора и направляющие заднего подголовника левого места",
+      "subtitle": "Задний подголовник · стержни · направляющие · кнопка · ткань",
+      "group": "structure",
+      "description": "Оригинальная учебная 3D-реконструкция двух низких задних подголовников Toyota Raum EXZ10 2000, раздельные сиденья X/SEPA, серый тип F. EPC подтверждает задний подголовник 71940-46010-B2 и те же две направляющие BLUE GRAY, что спереди: с фиксатором 71930-46010-B1, без фиксатора 71931-12040-P6. Направляющие и отдельная условная кнопка повторно используют ранее созданные модели, без дублирования артикулов. Три новые модели: цельная П-образная опора с двумя стержнями, формованная мягкая подушка с каналом и низкий полый тканевый чехол. Габариты, глубина установки, насечки и внутренняя конструкция оценочные. Не заводская CAD, не инструкция по регулировке, ремонту или безопасности подголовника; точные параметры по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/rear-seat-seat-track?model_dir=146110",
+        "https://xparts.kbsr.co.jp/catalog/M/f70/f7028958657e5f4d02a99ec92ca39557.png",
+        "https://autoparts.toyota.com/products/product/support-fr-seat-hea-7193112040p6",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "direction": [
+        1.2,
+        1.15,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "lh-guides",
+          "title": "Левый подголовник · Штатные направляющие: с фиксатором и без",
+          "instances": [
+            {
+              "id": "rear-headrest-guide-lock-lh",
+              "partId": "body.structure.front_headrest_guide_lock",
+              "position": [
+                -0.50845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-headrest-guide-plain-lh",
+              "partId": "body.structure.front_headrest_guide_plain",
+              "position": [
+                -0.36845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-control",
+          "title": "Левый подголовник · Кнопка (внутренняя деталь направляющей)",
+          "instances": [
+            {
+              "id": "rear-headrest-button-lh",
+              "partId": "body.structure.front_headrest_button",
+              "position": [
+                -0.50845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.065,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-stay",
+          "title": "Левый подголовник · П-образная опора и два стержня",
+          "instances": [
+            {
+              "id": "rear-headrest-stay-lh",
+              "partId": "body.structure.rear_headrest_stay",
+              "position": [
+                -0.43845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                -0.16
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-headrest-guide-lock-lh",
+        "rear-headrest-guide-plain-lh",
+        "rear-headrest-button-lh",
+        "rear-headrest-stay-lh"
+      ]
+    },
+    {
+      "id": "body_rear_seat_with_headrests",
+      "title": "Заднее сиденье с раздельными спинками и подголовниками",
+      "subtitle": "Задний подголовник · стержни · направляющие · кнопка · ткань",
+      "group": "structure",
+      "description": "Оригинальная учебная 3D-реконструкция двух низких задних подголовников Toyota Raum EXZ10 2000, раздельные сиденья X/SEPA, серый тип F. EPC подтверждает задний подголовник 71940-46010-B2 и те же две направляющие BLUE GRAY, что спереди: с фиксатором 71930-46010-B1, без фиксатора 71931-12040-P6. Направляющие и отдельная условная кнопка повторно используют ранее созданные модели, без дублирования артикулов. Три новые модели: цельная П-образная опора с двумя стержнями, формованная мягкая подушка с каналом и низкий полый тканевый чехол. Габариты, глубина установки, насечки и внутренняя конструкция оценочные. Не заводская CAD, не инструкция по регулировке, ремонту или безопасности подголовника; точные параметры по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/rear-seat-seat-track?model_dir=146110",
+        "https://xparts.kbsr.co.jp/catalog/M/f70/f7028958657e5f4d02a99ec92ca39557.png",
+        "https://autoparts.toyota.com/products/product/support-fr-seat-hea-7193112040p6",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "direction": [
+        1.2,
+        1.15,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "rh-guides",
+          "title": "Правый подголовник · Штатные направляющие: с фиксатором и без",
+          "instances": [
+            {
+              "id": "rear-headrest-guide-lock-rh",
+              "partId": "body.structure.front_headrest_guide_lock",
+              "position": [
+                0.15955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-headrest-guide-plain-rh",
+              "partId": "body.structure.front_headrest_guide_plain",
+              "position": [
+                0.29955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-control",
+          "title": "Правый подголовник · Кнопка (внутренняя деталь направляющей)",
+          "instances": [
+            {
+              "id": "rear-headrest-button-rh",
+              "partId": "body.structure.front_headrest_button",
+              "position": [
+                0.15955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.065,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-stay",
+          "title": "Правый подголовник · П-образная опора и два стержня",
+          "instances": [
+            {
+              "id": "rear-headrest-stay-rh",
+              "partId": "body.structure.rear_headrest_stay",
+              "position": [
+                0.22955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                -0.16
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-pad",
+          "title": "Правый подголовник · Мягкая подушка с каналом опоры",
+          "instances": [
+            {
+              "id": "rear-headrest-pad-rh",
+              "partId": "body.structure.rear_headrest_pad",
+              "position": [
+                0.22955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-cover",
+          "title": "Правый подголовник · Полый тканевый чехол",
+          "instances": [
+            {
+              "id": "rear-headrest-cover-rh",
+              "partId": "body.structure.rear_headrest_cover",
+              "position": [
+                0.22955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0.15
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guides",
+          "title": "Левый подголовник · Штатные направляющие: с фиксатором и без",
+          "instances": [
+            {
+              "id": "rear-headrest-guide-lock-lh",
+              "partId": "body.structure.front_headrest_guide_lock",
+              "position": [
+                -0.50845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-headrest-guide-plain-lh",
+              "partId": "body.structure.front_headrest_guide_plain",
+              "position": [
+                -0.36845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-control",
+          "title": "Левый подголовник · Кнопка (внутренняя деталь направляющей)",
+          "instances": [
+            {
+              "id": "rear-headrest-button-lh",
+              "partId": "body.structure.front_headrest_button",
+              "position": [
+                -0.50845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.065,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-stay",
+          "title": "Левый подголовник · П-образная опора и два стержня",
+          "instances": [
+            {
+              "id": "rear-headrest-stay-lh",
+              "partId": "body.structure.rear_headrest_stay",
+              "position": [
+                -0.43845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                -0.16
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-pad",
+          "title": "Левый подголовник · Мягкая подушка с каналом опоры",
+          "instances": [
+            {
+              "id": "rear-headrest-pad-lh",
+              "partId": "body.structure.rear_headrest_pad",
+              "position": [
+                -0.43845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-cover",
+          "title": "Левый подголовник · Полый тканевый чехол",
+          "instances": [
+            {
+              "id": "rear-headrest-cover-lh",
+              "partId": "body.structure.rear_headrest_cover",
+              "position": [
+                -0.43845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0.15
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-frame",
+          "title": "Проволочный каркас",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-frame",
+              "partId": "body.structure.rear_seat_cushion_frame",
+              "position": [
+                -0.10345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-support",
+          "title": "Опорные проволоки",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-spring-0",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.50345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-1",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.40345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-2",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.30345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-3",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.20345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-4",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.10345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-5",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.00345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-6",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                0.09655,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-7",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                0.19655,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-8",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                0.29655,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.09,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-loops",
+          "title": "П-образные скобы каркаса",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-frame-loop-lh",
+              "partId": "body.structure.rear_seat_cushion_frame_loop",
+              "position": [
+                -0.42345,
+                0.209,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08959999999999999,
+                -0.15,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-frame-loop-rh",
+              "partId": "body.structure.rear_seat_cushion_frame_loop",
+              "position": [
+                0.21655,
+                0.209,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08959999999999999,
+                -0.15,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-hooks",
+          "title": "Два фиксатора в поперечине пола",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-lock-hook-lh",
+              "partId": "body.structure.rear_seat_cushion_lock_hook",
+              "position": [
+                -0.42345,
+                0.19,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1056,
+                -0.25,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-lock-hook-rh",
+              "partId": "body.structure.rear_seat_cushion_lock_hook",
+              "position": [
+                0.21655,
+                0.19,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1056,
+                -0.25,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-pad",
+          "title": "Формованная сплошная подушка",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-pad",
+              "partId": "body.structure.rear_seat_cushion_pad",
+              "position": [
+                -0.10345,
+                0.313,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-cover",
+          "title": "Серый тканевый чехол",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-cover",
+              "partId": "body.structure.rear_seat_cushion_cover",
+              "position": [
+                -0.10345,
+                0.313,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.36,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-rh-frame",
+          "title": "Правая узкая · Каркас спинки",
+          "instances": [
+            {
+              "id": "rear-seat-back-frame-rh",
+              "partId": "body.structure.rear_seat_back_frame_rh",
+              "position": [
+                0.22955,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-rh-support",
+          "title": "Правая узкая · Поперечные опорные проволоки",
+          "instances": [
+            {
+              "id": "rear-seat-back-spring-rh-0",
+              "partId": "body.structure.rear_seat_back_spring_rh",
+              "position": [
+                0.22955,
+                0.4918314,
+                -2.4071472
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.12
+              ]
+            },
+            {
+              "id": "rear-seat-back-spring-rh-1",
+              "partId": "body.structure.rear_seat_back_spring_rh",
+              "position": [
+                0.22955,
+                0.62094689,
+                -2.43459154
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.12
+              ]
+            },
+            {
+              "id": "rear-seat-back-spring-rh-2",
+              "partId": "body.structure.rear_seat_back_spring_rh",
+              "position": [
+                0.22955,
+                0.74614978,
+                -2.46120423
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-rh-receivers",
+          "title": "Правая узкая · Полые трубки направляющих подголовника",
+          "instances": [
+            {
+              "id": "rear-seat-back-receiver-rh-0",
+              "partId": "body.structure.rear_seat_back_receiver",
+              "position": [
+                0.15955,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.17,
+                -0.04
+              ]
+            },
+            {
+              "id": "rear-seat-back-receiver-rh-1",
+              "partId": "body.structure.rear_seat_back_receiver",
+              "position": [
+                0.29955,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.17,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-rh-pad",
+          "title": "Правая узкая · Формованная подушка спинки",
+          "instances": [
+            {
+              "id": "rear-seat-back-pad-rh",
+              "partId": "body.structure.rear_seat_back_pad_rh",
+              "position": [
+                0.22955,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-rh-cover",
+          "title": "Правая узкая · Серый тканевый чехол спинки",
+          "instances": [
+            {
+              "id": "rear-seat-back-cover-rh",
+              "partId": "body.structure.rear_seat_back_cover_rh",
+              "position": [
+                0.22955,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.17,
+                0.33
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-lh-frame",
+          "title": "Левая широкая · Каркас спинки",
+          "instances": [
+            {
+              "id": "rear-seat-back-frame-lh",
+              "partId": "body.structure.rear_seat_back_frame_lh",
+              "position": [
+                -0.32245,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-lh-support",
+          "title": "Левая широкая · Поперечные опорные проволоки",
+          "instances": [
+            {
+              "id": "rear-seat-back-spring-lh-0",
+              "partId": "body.structure.rear_seat_back_spring_lh",
+              "position": [
+                -0.32245,
+                0.4918314,
+                -2.4071472
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.12
+              ]
+            },
+            {
+              "id": "rear-seat-back-spring-lh-1",
+              "partId": "body.structure.rear_seat_back_spring_lh",
+              "position": [
+                -0.32245,
+                0.62094689,
+                -2.43459154
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.12
+              ]
+            },
+            {
+              "id": "rear-seat-back-spring-lh-2",
+              "partId": "body.structure.rear_seat_back_spring_lh",
+              "position": [
+                -0.32245,
+                0.74614978,
+                -2.46120423
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-lh-receivers",
+          "title": "Левая широкая · Полые трубки направляющих подголовника",
+          "instances": [
+            {
+              "id": "rear-seat-back-receiver-lh-0",
+              "partId": "body.structure.rear_seat_back_receiver",
+              "position": [
+                -0.50845,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.17,
+                -0.04
+              ]
+            },
+            {
+              "id": "rear-seat-back-receiver-lh-1",
+              "partId": "body.structure.rear_seat_back_receiver",
+              "position": [
+                -0.36845,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.17,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-lh-pad",
+          "title": "Левая широкая · Формованная подушка спинки",
+          "instances": [
+            {
+              "id": "rear-seat-back-pad-lh",
+              "partId": "body.structure.rear_seat_back_pad_lh",
+              "position": [
+                -0.32245,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-lh-cover",
+          "title": "Левая широкая · Серый тканевый чехол спинки",
+          "instances": [
+            {
+              "id": "rear-seat-back-cover-lh",
+              "partId": "body.structure.rear_seat_back_cover_lh",
+              "position": [
+                -0.32245,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.17,
+                0.33
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-seat-cushion-cover",
+        "rear-seat-cushion-lock-hook-lh",
+        "rear-seat-cushion-lock-hook-rh",
+        "rear-seat-back-cover-rh",
+        "rear-seat-back-cover-lh",
+        "rear-headrest-guide-lock-rh",
+        "rear-headrest-guide-plain-rh",
+        "rear-headrest-button-rh",
+        "rear-headrest-stay-rh",
+        "rear-headrest-cover-rh",
+        "rear-headrest-guide-lock-lh",
+        "rear-headrest-guide-plain-lh",
+        "rear-headrest-button-lh",
+        "rear-headrest-stay-lh",
+        "rear-headrest-cover-lh"
+      ]
+    },
+    {
+      "id": "body_rear_seat_with_headrests_mounted",
+      "title": "Заднее сиденье с подголовниками на полу кузова",
+      "subtitle": "Задний подголовник · стержни · направляющие · кнопка · ткань",
+      "group": "structure",
+      "description": "Оригинальная учебная 3D-реконструкция двух низких задних подголовников Toyota Raum EXZ10 2000, раздельные сиденья X/SEPA, серый тип F. EPC подтверждает задний подголовник 71940-46010-B2 и те же две направляющие BLUE GRAY, что спереди: с фиксатором 71930-46010-B1, без фиксатора 71931-12040-P6. Направляющие и отдельная условная кнопка повторно используют ранее созданные модели, без дублирования артикулов. Три новые модели: цельная П-образная опора с двумя стержнями, формованная мягкая подушка с каналом и низкий полый тканевый чехол. Габариты, глубина установки, насечки и внутренняя конструкция оценочные. Не заводская CAD, не инструкция по регулировке, ремонту или безопасности подголовника; точные параметры по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/rear-seat-seat-track?model_dir=146110",
+        "https://xparts.kbsr.co.jp/catalog/M/f70/f7028958657e5f4d02a99ec92ca39557.png",
+        "https://autoparts.toyota.com/products/product/support-fr-seat-hea-7193112040p6",
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+      ],
+      "direction": [
+        1.2,
+        1.15,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "rh-guides",
+          "title": "Правый подголовник · Штатные направляющие: с фиксатором и без",
+          "instances": [
+            {
+              "id": "rear-headrest-guide-lock-rh",
+              "partId": "body.structure.front_headrest_guide_lock",
+              "position": [
+                0.15955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-headrest-guide-plain-rh",
+              "partId": "body.structure.front_headrest_guide_plain",
+              "position": [
+                0.29955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-control",
+          "title": "Правый подголовник · Кнопка (внутренняя деталь направляющей)",
+          "instances": [
+            {
+              "id": "rear-headrest-button-rh",
+              "partId": "body.structure.front_headrest_button",
+              "position": [
+                0.15955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.065,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-stay",
+          "title": "Правый подголовник · П-образная опора и два стержня",
+          "instances": [
+            {
+              "id": "rear-headrest-stay-rh",
+              "partId": "body.structure.rear_headrest_stay",
+              "position": [
+                0.22955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                -0.16
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-pad",
+          "title": "Правый подголовник · Мягкая подушка с каналом опоры",
+          "instances": [
+            {
+              "id": "rear-headrest-pad-rh",
+              "partId": "body.structure.rear_headrest_pad",
+              "position": [
+                0.22955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-cover",
+          "title": "Правый подголовник · Полый тканевый чехол",
+          "instances": [
+            {
+              "id": "rear-headrest-cover-rh",
+              "partId": "body.structure.rear_headrest_cover",
+              "position": [
+                0.22955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0.15
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guides",
+          "title": "Левый подголовник · Штатные направляющие: с фиксатором и без",
+          "instances": [
+            {
+              "id": "rear-headrest-guide-lock-lh",
+              "partId": "body.structure.front_headrest_guide_lock",
+              "position": [
+                -0.50845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-headrest-guide-plain-lh",
+              "partId": "body.structure.front_headrest_guide_plain",
+              "position": [
+                -0.36845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-control",
+          "title": "Левый подголовник · Кнопка (внутренняя деталь направляющей)",
+          "instances": [
+            {
+              "id": "rear-headrest-button-lh",
+              "partId": "body.structure.front_headrest_button",
+              "position": [
+                -0.50845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.065,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-stay",
+          "title": "Левый подголовник · П-образная опора и два стержня",
+          "instances": [
+            {
+              "id": "rear-headrest-stay-lh",
+              "partId": "body.structure.rear_headrest_stay",
+              "position": [
+                -0.43845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                -0.16
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-pad",
+          "title": "Левый подголовник · Мягкая подушка с каналом опоры",
+          "instances": [
+            {
+              "id": "rear-headrest-pad-lh",
+              "partId": "body.structure.rear_headrest_pad",
+              "position": [
+                -0.43845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-cover",
+          "title": "Левый подголовник · Полый тканевый чехол",
+          "instances": [
+            {
+              "id": "rear-headrest-cover-lh",
+              "partId": "body.structure.rear_headrest_cover",
+              "position": [
+                -0.43845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0.15
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-frame",
+          "title": "Проволочный каркас",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-frame",
+              "partId": "body.structure.rear_seat_cushion_frame",
+              "position": [
+                -0.10345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-support",
+          "title": "Опорные проволоки",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-spring-0",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.50345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-1",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.40345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-2",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.30345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-3",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.20345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-4",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.10345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-5",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.00345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-6",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                0.09655,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-7",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                0.19655,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-8",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                0.29655,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.09,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-loops",
+          "title": "П-образные скобы каркаса",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-frame-loop-lh",
+              "partId": "body.structure.rear_seat_cushion_frame_loop",
+              "position": [
+                -0.42345,
+                0.209,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08959999999999999,
+                -0.15,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-frame-loop-rh",
+              "partId": "body.structure.rear_seat_cushion_frame_loop",
+              "position": [
+                0.21655,
+                0.209,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08959999999999999,
+                -0.15,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-hooks",
+          "title": "Два фиксатора в поперечине пола",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-lock-hook-lh",
+              "partId": "body.structure.rear_seat_cushion_lock_hook",
+              "position": [
+                -0.42345,
+                0.19,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1056,
+                -0.25,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-lock-hook-rh",
+              "partId": "body.structure.rear_seat_cushion_lock_hook",
+              "position": [
+                0.21655,
+                0.19,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1056,
+                -0.25,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-pad",
+          "title": "Формованная сплошная подушка",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-pad",
+              "partId": "body.structure.rear_seat_cushion_pad",
+              "position": [
+                -0.10345,
+                0.313,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-cover",
+          "title": "Серый тканевый чехол",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-cover",
+              "partId": "body.structure.rear_seat_cushion_cover",
+              "position": [
+                -0.10345,
+                0.313,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.36,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-floor",
+          "title": "Поперечины и крепления пола кузова",
+          "instances": [
+            {
+              "id": "body-floor/center-pan",
+              "partId": "body.structure.floor_center_pan",
+              "position": [
+                -0.10345,
+                0.11675,
+                -2.0779
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.42,
+                0
+              ],
+              "sourceAssembly": "body_floor_structure",
+              "sourceInstanceId": "center-pan",
+              "sectionExplode": [
+                0,
+                0.23,
+                0
+              ]
+            },
+            {
+              "id": "body-floor/rear-cross-front",
+              "partId": "body.structure.floor_rear_cross_front",
+              "position": [
+                -0.10345,
+                0.177774,
+                -2.15
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.42,
+                0
+              ],
+              "sourceAssembly": "body_floor_structure",
+              "sourceInstanceId": "rear-cross-front",
+              "sectionExplode": [
+                0,
+                0.23,
+                0
+              ]
+            },
+            {
+              "id": "body-floor/rear-seat-mount-reinforcement",
+              "partId": "body.structure.floor_rear_seat_mount_reinforcement",
+              "position": [
+                -0.10345,
+                0.163195,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.42,
+                0
+              ],
+              "sourceAssembly": "body_floor_structure",
+              "sourceInstanceId": "rear-seat-mount-reinforcement",
+              "sectionExplode": [
+                0,
+                0.23,
+                0
+              ]
+            },
+            {
+              "id": "body-floor/rear-seat-hinge-bracket-one",
+              "partId": "body.structure.floor_rear_seat_hinge_bracket_one",
+              "position": [
+                -0.23345,
+                0.1653,
+                -1.855
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.42,
+                0
+              ],
+              "sourceAssembly": "body_floor_structure",
+              "sourceInstanceId": "rear-seat-hinge-bracket-one",
+              "sectionExplode": [
+                0,
+                0.23,
+                0
+              ]
+            },
+            {
+              "id": "body-floor/rear-seat-hinge-bracket-two",
+              "partId": "body.structure.floor_rear_seat_hinge_bracket_two",
+              "position": [
+                0.02655,
+                0.1653,
+                -1.855
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.42,
+                0
+              ],
+              "sourceAssembly": "body_floor_structure",
+              "sourceInstanceId": "rear-seat-hinge-bracket-two",
+              "sectionExplode": [
+                0,
+                0.23,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-rh-frame",
+          "title": "Правая узкая · Каркас спинки",
+          "instances": [
+            {
+              "id": "rear-seat-back-frame-rh",
+              "partId": "body.structure.rear_seat_back_frame_rh",
+              "position": [
+                0.22955,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-rh-support",
+          "title": "Правая узкая · Поперечные опорные проволоки",
+          "instances": [
+            {
+              "id": "rear-seat-back-spring-rh-0",
+              "partId": "body.structure.rear_seat_back_spring_rh",
+              "position": [
+                0.22955,
+                0.4918314,
+                -2.4071472
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.12
+              ]
+            },
+            {
+              "id": "rear-seat-back-spring-rh-1",
+              "partId": "body.structure.rear_seat_back_spring_rh",
+              "position": [
+                0.22955,
+                0.62094689,
+                -2.43459154
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.12
+              ]
+            },
+            {
+              "id": "rear-seat-back-spring-rh-2",
+              "partId": "body.structure.rear_seat_back_spring_rh",
+              "position": [
+                0.22955,
+                0.74614978,
+                -2.46120423
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-rh-receivers",
+          "title": "Правая узкая · Полые трубки направляющих подголовника",
+          "instances": [
+            {
+              "id": "rear-seat-back-receiver-rh-0",
+              "partId": "body.structure.rear_seat_back_receiver",
+              "position": [
+                0.15955,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.17,
+                -0.04
+              ]
+            },
+            {
+              "id": "rear-seat-back-receiver-rh-1",
+              "partId": "body.structure.rear_seat_back_receiver",
+              "position": [
+                0.29955,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.17,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-rh-pad",
+          "title": "Правая узкая · Формованная подушка спинки",
+          "instances": [
+            {
+              "id": "rear-seat-back-pad-rh",
+              "partId": "body.structure.rear_seat_back_pad_rh",
+              "position": [
+                0.22955,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-rh-cover",
+          "title": "Правая узкая · Серый тканевый чехол спинки",
+          "instances": [
+            {
+              "id": "rear-seat-back-cover-rh",
+              "partId": "body.structure.rear_seat_back_cover_rh",
+              "position": [
+                0.22955,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.17,
+                0.33
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-lh-frame",
+          "title": "Левая широкая · Каркас спинки",
+          "instances": [
+            {
+              "id": "rear-seat-back-frame-lh",
+              "partId": "body.structure.rear_seat_back_frame_lh",
+              "position": [
+                -0.32245,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-lh-support",
+          "title": "Левая широкая · Поперечные опорные проволоки",
+          "instances": [
+            {
+              "id": "rear-seat-back-spring-lh-0",
+              "partId": "body.structure.rear_seat_back_spring_lh",
+              "position": [
+                -0.32245,
+                0.4918314,
+                -2.4071472
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.12
+              ]
+            },
+            {
+              "id": "rear-seat-back-spring-lh-1",
+              "partId": "body.structure.rear_seat_back_spring_lh",
+              "position": [
+                -0.32245,
+                0.62094689,
+                -2.43459154
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.12
+              ]
+            },
+            {
+              "id": "rear-seat-back-spring-lh-2",
+              "partId": "body.structure.rear_seat_back_spring_lh",
+              "position": [
+                -0.32245,
+                0.74614978,
+                -2.46120423
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-lh-receivers",
+          "title": "Левая широкая · Полые трубки направляющих подголовника",
+          "instances": [
+            {
+              "id": "rear-seat-back-receiver-lh-0",
+              "partId": "body.structure.rear_seat_back_receiver",
+              "position": [
+                -0.50845,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.17,
+                -0.04
+              ]
+            },
+            {
+              "id": "rear-seat-back-receiver-lh-1",
+              "partId": "body.structure.rear_seat_back_receiver",
+              "position": [
+                -0.36845,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.17,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-lh-pad",
+          "title": "Левая широкая · Формованная подушка спинки",
+          "instances": [
+            {
+              "id": "rear-seat-back-pad-lh",
+              "partId": "body.structure.rear_seat_back_pad_lh",
+              "position": [
+                -0.32245,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "base-seat-lh-cover",
+          "title": "Левая широкая · Серый тканевый чехол спинки",
+          "instances": [
+            {
+              "id": "rear-seat-back-cover-lh",
+              "partId": "body.structure.rear_seat_back_cover_lh",
+              "position": [
+                -0.32245,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.17,
+                0.33
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-seat-cushion-cover",
+        "rear-seat-cushion-lock-hook-lh",
+        "rear-seat-cushion-lock-hook-rh",
+        "body-floor/center-pan",
+        "body-floor/rear-seat-mount-reinforcement",
+        "body-floor/rear-cross-front",
+        "body-floor/rear-seat-hinge-bracket-one",
+        "body-floor/rear-seat-hinge-bracket-two",
+        "rear-seat-back-cover-rh",
+        "rear-seat-back-cover-lh",
+        "rear-headrest-guide-lock-rh",
+        "rear-headrest-guide-plain-rh",
+        "rear-headrest-button-rh",
+        "rear-headrest-stay-rh",
+        "rear-headrest-cover-rh",
+        "rear-headrest-guide-lock-lh",
+        "rear-headrest-guide-plain-lh",
+        "rear-headrest-button-lh",
+        "rear-headrest-stay-lh",
+        "rear-headrest-cover-lh"
+      ]
     }
   ]
 }
