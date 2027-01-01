@@ -198097,6 +198097,865 @@
         "clip-1-lh",
         "clip-2-lh"
       ]
+    },
+    {
+      "id": "body_headlining",
+      "title": "Обивка потолка Toyota Raum EXZ10",
+      "subtitle": "Стандартная крыша · прокладки · проставки · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция потолка стандартной крыши EXZ10 по EPC 640243-B и фото снятой обивки. Два сквозных проёма для плафонов и крепёжные отверстия, отдельные накладки и прокладки, решётчатые боковые проставки, клипса и саморез. Геометрия, размеры, число клипс, положения отверстий, цвет и посадка оценочные; точный номер прокладки позиции 63342 не подтверждён. Вариант с двумя люками не включён; не заводская CAD, применимость уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/roof-headlining-silencer-pad-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/9a5/9a510d25979055a94de5df811ab5a67a.png",
+        "https://static.baza.drom.ru/drom/1663135195615_bulletin",
+        "https://static.baza.drom.ru/drom/1691653613964_bulletin",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6402/illustration/640243B",
+        "https://www.monotaro.com/p/7943/3138/",
+        "https://www.toyotapartsdeal.com/oem/toyota~screw~tapping~93560-15012.html"
+      ],
+      "direction": [
+        1.2,
+        -1.4,
+        0.75
+      ],
+      "groups": [
+        {
+          "id": "shell",
+          "title": "Формованная обивка потолка",
+          "instances": [
+            {
+              "id": "shell",
+              "partId": "body.structure.headlining_shell",
+              "position": [
+                -0.10344997,
+                1.103553474,
+                -2.08950007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.3,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pads",
+          "title": "Шумоизоляция и прокладки",
+          "instances": [
+            {
+              "id": "silencer-one",
+              "partId": "body.structure.headlining_silencer_one",
+              "position": [
+                -0.10345,
+                1.128121138,
+                -1.350000024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                0.08
+              ]
+            },
+            {
+              "id": "front-pad",
+              "partId": "body.structure.headlining_front_pad",
+              "position": [
+                -0.103449998,
+                1.138354182,
+                -1.170000017
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.15,
+                0.16
+              ]
+            },
+            {
+              "id": "silencer-two-1",
+              "partId": "body.structure.headlining_silencer_two",
+              "position": [
+                -0.103450015,
+                1.128124833,
+                -1.730000019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.13,
+                -0.07
+              ]
+            },
+            {
+              "id": "silencer-two-2",
+              "partId": "body.structure.headlining_silencer_two",
+              "position": [
+                -0.103450015,
+                1.128124833,
+                -2.160000019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.13,
+                0.0
+              ]
+            },
+            {
+              "id": "silencer-two-3",
+              "partId": "body.structure.headlining_silencer_two",
+              "position": [
+                -0.103450015,
+                1.128124833,
+                -2.580000019
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.13,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "spacers",
+          "title": "Решётчатые боковые проставки",
+          "instances": [
+            {
+              "id": "spacer-front-rh",
+              "partId": "body.structure.headlining_spacer_front_rh",
+              "position": [
+                0.461549997,
+                1.112699032,
+                -1.74000001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "spacer-rear-rh",
+              "partId": "body.structure.headlining_spacer_rear_rh",
+              "position": [
+                0.461549997,
+                1.112475276,
+                -2.690000057
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "spacer-front-lh",
+              "partId": "body.structure.headlining_spacer_front_lh",
+              "position": [
+                -0.668449998,
+                1.112699032,
+                -1.74000001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "spacer-rear-lh",
+              "partId": "body.structure.headlining_spacer_rear_lh",
+              "position": [
+                -0.668449998,
+                1.112475276,
+                -2.690000057
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hardware",
+          "title": "Клипсы и саморезы",
+          "instances": [
+            {
+              "id": "clip-1",
+              "partId": "body.structure.headlining_clip",
+              "position": [
+                -0.44345,
+                1.1078727423943349,
+                -1.3900000000000001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.15,
+                0.06
+              ]
+            },
+            {
+              "id": "clip-2",
+              "partId": "body.structure.headlining_clip",
+              "position": [
+                0.23655,
+                1.1078727423943349,
+                -1.3900000000000001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.15,
+                0.06
+              ]
+            },
+            {
+              "id": "clip-3",
+              "partId": "body.structure.headlining_clip",
+              "position": [
+                -0.10345,
+                1.1195447212429872,
+                -2.0300000000000002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.15,
+                -0.06
+              ]
+            },
+            {
+              "id": "clip-4",
+              "partId": "body.structure.headlining_clip",
+              "position": [
+                -0.43845,
+                1.107781501128882,
+                -2.89
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.15,
+                -0.06
+              ]
+            },
+            {
+              "id": "clip-5",
+              "partId": "body.structure.headlining_clip",
+              "position": [
+                0.23155,
+                1.107781501128882,
+                -2.89
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.15,
+                -0.06
+              ]
+            },
+            {
+              "id": "screw-front-rh-1",
+              "partId": "body.structure.headlining_screw",
+              "position": [
+                0.46155,
+                1.105799072751663,
+                -1.857
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                -0.05
+              ]
+            },
+            {
+              "id": "screw-front-rh-2",
+              "partId": "body.structure.headlining_screw",
+              "position": [
+                0.46155,
+                1.105799072751663,
+                -1.74
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                -0.05
+              ]
+            },
+            {
+              "id": "screw-front-rh-3",
+              "partId": "body.structure.headlining_screw",
+              "position": [
+                0.46155,
+                1.105799072751663,
+                -1.623
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                -0.05
+              ]
+            },
+            {
+              "id": "screw-rear-rh-1",
+              "partId": "body.structure.headlining_screw",
+              "position": [
+                0.46155,
+                1.1055752557387657,
+                -2.762
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                -0.05
+              ]
+            },
+            {
+              "id": "screw-rear-rh-2",
+              "partId": "body.structure.headlining_screw",
+              "position": [
+                0.46155,
+                1.1055752557387657,
+                -2.618
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                -0.05
+              ]
+            },
+            {
+              "id": "screw-front-lh-1",
+              "partId": "body.structure.headlining_screw",
+              "position": [
+                -0.6684500000000001,
+                1.105799072751663,
+                -1.857
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                -0.05
+              ]
+            },
+            {
+              "id": "screw-front-lh-2",
+              "partId": "body.structure.headlining_screw",
+              "position": [
+                -0.6684500000000001,
+                1.105799072751663,
+                -1.74
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                -0.05
+              ]
+            },
+            {
+              "id": "screw-front-lh-3",
+              "partId": "body.structure.headlining_screw",
+              "position": [
+                -0.6684500000000001,
+                1.105799072751663,
+                -1.623
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                -0.05
+              ]
+            },
+            {
+              "id": "screw-rear-lh-1",
+              "partId": "body.structure.headlining_screw",
+              "position": [
+                -0.6684500000000001,
+                1.1055752557387657,
+                -2.762
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                -0.05
+              ]
+            },
+            {
+              "id": "screw-rear-lh-2",
+              "partId": "body.structure.headlining_screw",
+              "position": [
+                -0.6684500000000001,
+                1.1055752557387657,
+                -2.618
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                -0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roof-context",
+          "title": "Существующие крыша, балки и облицовки стоек",
+          "instances": [
+            {
+              "id": "existing-body-roof-panel",
+              "partId": "body.structure.roof_panel",
+              "position": [
+                -0.10345,
+                1.161374986,
+                -2.069999993
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.28,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-roof-windshield-header",
+              "partId": "body.structure.roof_windshield_header",
+              "position": [
+                -0.10345,
+                1.141098976,
+                -1.091677547
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-roof-back-opening-header",
+              "partId": "body.structure.roof_back_opening_header",
+              "position": [
+                -0.10345,
+                1.140501022,
+                -3.066077948
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-roof-brace-one",
+              "partId": "body.structure.roof_brace_one",
+              "position": [
+                -0.10345,
+                1.147884309,
+                -1.50999999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-roof-brace-two",
+              "partId": "body.structure.roof_brace_two",
+              "position": [
+                -0.10345,
+                1.147369564,
+                -1.939999998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-roof-brace-three",
+              "partId": "body.structure.roof_brace_three",
+              "position": [
+                -0.10345,
+                1.147746682,
+                -2.370000005
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-roof-brace-four",
+              "partId": "body.structure.roof_brace_four",
+              "position": [
+                -0.10345,
+                1.146104932,
+                -2.779999971
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-roof-center-silencer",
+              "partId": "body.structure.roof_center_silencer",
+              "position": [
+                -0.103450015,
+                1.166742086,
+                -1.339999974
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.2,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-side-roof-rail-rh",
+              "partId": "body.structure.side_roof_rail_rh",
+              "position": [
+                0.581649989,
+                1.142500818,
+                -2.107479095
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.18,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-pillar-trim-a-rh",
+              "partId": "body.structure.pillar_trim_a_rh",
+              "position": [
+                0.567003161,
+                0.845305115,
+                -0.763097048
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.04,
+                0.05
+              ]
+            },
+            {
+              "id": "existing-body-pillar-trim-b-upper-rh",
+              "partId": "body.structure.pillar_trim_b_upper_rh",
+              "position": [
+                0.590050012,
+                0.864030957,
+                -1.537355959
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.09,
+                -0.04
+              ]
+            },
+            {
+              "id": "existing-body-roof-side-trim-garnish-rh",
+              "partId": "body.structure.roof_side_trim_garnish_rh",
+              "position": [
+                0.608702898,
+                0.865500033,
+                -2.942645669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-side-roof-rail-lh",
+              "partId": "body.structure.side_roof_rail_lh",
+              "position": [
+                -0.788550019,
+                1.142500818,
+                -2.107479095
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.18,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-pillar-trim-a-lh",
+              "partId": "body.structure.pillar_trim_a_lh",
+              "position": [
+                -0.773903161,
+                0.845305115,
+                -0.763097048
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0.04,
+                0.05
+              ]
+            },
+            {
+              "id": "existing-body-pillar-trim-b-upper-lh",
+              "partId": "body.structure.pillar_trim_b_upper_lh",
+              "position": [
+                -0.796950012,
+                0.864030957,
+                -1.537355959
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.09,
+                -0.04
+              ]
+            },
+            {
+              "id": "existing-body-roof-side-trim-garnish-lh",
+              "partId": "body.structure.roof_side_trim_garnish_lh",
+              "position": [
+                -0.816530257,
+                0.865500033,
+                -2.942645669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.06,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "shell",
+        "silencer-one",
+        "front-pad",
+        "silencer-two-1",
+        "silencer-two-2",
+        "silencer-two-3",
+        "spacer-front-rh",
+        "spacer-rear-rh",
+        "spacer-front-lh",
+        "spacer-rear-lh",
+        "clip-1",
+        "clip-2",
+        "clip-3",
+        "clip-4",
+        "clip-5",
+        "screw-front-rh-1",
+        "screw-front-rh-2",
+        "screw-front-rh-3",
+        "screw-rear-rh-1",
+        "screw-rear-rh-2",
+        "screw-front-lh-1",
+        "screw-front-lh-2",
+        "screw-front-lh-3",
+        "screw-rear-lh-1",
+        "screw-rear-lh-2"
+      ]
     }
   ]
 }
