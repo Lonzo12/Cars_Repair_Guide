@@ -12,7 +12,7 @@ for side,ru,en,ref in [('lh','Левый','Left','81150-46010 / 81170-46010'),('
 rows+= [
  ('turn-bulb','Лампа указателя поворота передней фары 21 Вт','Front amber signal bulb','90981-15009','body-lamp-turn-bulb.glb'),
  ('turn-socket','Патрон указателя поворота передней фары','Front signal socket','90075-60006','body-lamp-turn-socket.glb'),
- ('position-bulb','Лампа переднего габарита 5 Вт','Front position bulb','90080-81053 / 99132-12050','body-lamp-position-bulb.glb'),
+ ('position-bulb','Лампа T10 12 В 5 Вт (габарит и подсветка номера)','T10 12V 5W front position and rear license plate bulb','90080-81053 / 99132-12050','body-lamp-position-bulb.glb'),
  ('position-socket','Патрон переднего габарита','Front position bulb socket','90075-60004','body-lamp-position-socket.glb'),
  ('mount-grommet','Втулка винта крепления фары','Headlamp screw grommet','90189-05142','body-lamp-mount-grommet.glb'),
  ('mount-screw','Винт крепления фары','Headlamp mounting screw','90159-50311 / 90159-A0034','body-lamp-mount-screw.glb')]

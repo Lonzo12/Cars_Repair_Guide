@@ -212133,6 +212133,1048 @@
         "reflector-lens-lh",
         "reflector-case-lh"
       ]
+    },
+    {
+      "id": "body_back_garnish",
+      "title": "Наружная накладка и подсветка номера Toyota Raum EXZ10",
+      "subtitle": "Накладка · два T10 · рассеиватели · крепёж · подушки",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция наружной накладки и двух фонарей номера EXZ10 по EPC 750204-A/810437-A, каталогу Stanley и фото рестайлинга 2000. Две физические лампы T10 12В 5Вт используют существующую модель передней габаритной лампы с теми же каталожными номерами (без копии модели). Одна центральная гайка и две боковые клипсы соответствуют рисункам снятия в руководстве. Контуры, патроны, оптические поверхности, цвета условных проводов, форма и резьба крепежа оценочные; не заводская CAD, не фотометрия, не схема проводки. Номерной знак не добавлен; воспроизведены его подушки. Проверять номера деталей и применяемость по VIN/номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-moulding-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/a1e/a1e4a6f9a28886c4cbbc16acfde31acc.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-license-plate-lamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/ec5/ec5fc033a4c66e24a8e8e9c34d43d825.png",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=167",
+        "https://www.picknbuy24.com/detail/?refno=0120109877"
+      ],
+      "direction": [
+        0.4,
+        0.25,
+        -1.6
+      ],
+      "groups": [
+        {
+          "id": "garnish",
+          "title": "Наружная накладка и две подушки номера",
+          "instances": [
+            {
+              "id": "garnish",
+              "partId": "body.structure.back_garnish_garnish",
+              "position": [
+                -0.103449993,
+                0.576119065,
+                -3.431208253
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.055,
+                -0.14
+              ]
+            },
+            {
+              "id": "plate-cushion-lh",
+              "partId": "body.structure.back_garnish_plate_cushion_lh",
+              "position": [
+                -0.218450002,
+                0.474000007,
+                -3.403381228
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                -0.04,
+                -0.07
+              ]
+            },
+            {
+              "id": "plate-cushion-rh",
+              "partId": "body.structure.back_garnish_plate_cushion_rh",
+              "position": [
+                0.01155,
+                0.474000007,
+                -3.403381228
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                -0.04,
+                -0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lights-rh",
+          "title": "Правый фонарь номера: лампа, патрон, рассеиватель",
+          "instances": [
+            {
+              "id": "lamp-gasket-rh",
+              "partId": "body.structure.back_garnish_lamp_gasket_rh",
+              "position": [
+                -0.000449999,
+                0.567000002,
+                -3.414598703
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.03,
+                -0.075
+              ]
+            },
+            {
+              "id": "lamp-housing-rh",
+              "partId": "body.structure.back_garnish_lamp_housing",
+              "position": [
+                -0.00045,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0,
+                -0.06
+              ]
+            },
+            {
+              "id": "lamp-reflector-rh",
+              "partId": "body.structure.back_garnish_lamp_reflector",
+              "position": [
+                -0.00045,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.025,
+                -0.095
+              ]
+            },
+            {
+              "id": "lamp-lens-rh",
+              "partId": "body.structure.back_garnish_lamp_lens",
+              "position": [
+                -0.00045,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                -0.05,
+                -0.12
+              ]
+            },
+            {
+              "id": "lamp-socket-rh",
+              "partId": "body.structure.back_garnish_lamp_socket",
+              "position": [
+                -0.00045,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.035,
+                0.085
+              ]
+            },
+            {
+              "id": "lamp-lead-rh",
+              "partId": "body.structure.back_garnish_lamp_lead",
+              "position": [
+                -0.00045,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.035,
+                0.11
+              ]
+            },
+            {
+              "id": "lamp-bulb-rh",
+              "partId": "electric.headlamp.position_bulb",
+              "position": [
+                -0.00045,
+                0.567,
+                -3.406143889
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.03,
+                0.07
+              ]
+            },
+            {
+              "id": "lamp-terminal-rh-1",
+              "partId": "body.structure.back_garnish_lamp_terminal",
+              "position": [
+                -0.00255,
+                0.567,
+                -3.395393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.045,
+                0.105
+              ]
+            },
+            {
+              "id": "lamp-terminal-rh-2",
+              "partId": "body.structure.back_garnish_lamp_terminal",
+              "position": [
+                0.00165,
+                0.567,
+                -3.395393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.045,
+                0.105
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lights-lh",
+          "title": "Левый фонарь номера: лампа, патрон, рассеиватель",
+          "instances": [
+            {
+              "id": "lamp-gasket-lh",
+              "partId": "body.structure.back_garnish_lamp_gasket_lh",
+              "position": [
+                -0.20645,
+                0.567000002,
+                -3.414598703
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.03,
+                -0.075
+              ]
+            },
+            {
+              "id": "lamp-housing-lh",
+              "partId": "body.structure.back_garnish_lamp_housing",
+              "position": [
+                -0.20645,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0,
+                -0.06
+              ]
+            },
+            {
+              "id": "lamp-reflector-lh",
+              "partId": "body.structure.back_garnish_lamp_reflector",
+              "position": [
+                -0.20645,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.025,
+                -0.095
+              ]
+            },
+            {
+              "id": "lamp-lens-lh",
+              "partId": "body.structure.back_garnish_lamp_lens",
+              "position": [
+                -0.20645,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.05,
+                -0.12
+              ]
+            },
+            {
+              "id": "lamp-socket-lh",
+              "partId": "body.structure.back_garnish_lamp_socket",
+              "position": [
+                -0.20645,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.035,
+                0.085
+              ]
+            },
+            {
+              "id": "lamp-lead-lh",
+              "partId": "body.structure.back_garnish_lamp_lead",
+              "position": [
+                -0.20645,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.035,
+                0.11
+              ]
+            },
+            {
+              "id": "lamp-bulb-lh",
+              "partId": "electric.headlamp.position_bulb",
+              "position": [
+                -0.20645,
+                0.567,
+                -3.406143889
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                0.03,
+                0.07
+              ]
+            },
+            {
+              "id": "lamp-terminal-lh-1",
+              "partId": "body.structure.back_garnish_lamp_terminal",
+              "position": [
+                -0.20855,
+                0.567,
+                -3.395393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.045,
+                0.105
+              ]
+            },
+            {
+              "id": "lamp-terminal-lh-2",
+              "partId": "body.structure.back_garnish_lamp_terminal",
+              "position": [
+                -0.20435,
+                0.567,
+                -3.395393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.045,
+                0.105
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hardware",
+          "title": "Болты, гайки, кольца и клипса накладки",
+          "instances": [
+            {
+              "id": "garnish-ring",
+              "partId": "body.structure.back_garnish_garnish_ring",
+              "position": [
+                -0.10345,
+                0.567999989,
+                -3.401428103
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.075
+              ]
+            },
+            {
+              "id": "garnish-bolt-2",
+              "partId": "body.structure.back_garnish_garnish_bolt",
+              "position": [
+                -0.10345,
+                0.568,
+                -3.399260396
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                -0.1
+              ]
+            },
+            {
+              "id": "garnish-nut-2",
+              "partId": "body.structure.back_garnish_garnish_nut",
+              "position": [
+                -0.10345,
+                0.568,
+                -3.396359425
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.11
+              ]
+            },
+            {
+              "id": "garnish-clip-lh",
+              "partId": "body.structure.back_garnish_garnish_clip",
+              "position": [
+                -0.33945,
+                0.568,
+                -3.421220445
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.055,
+                -0.12
+              ]
+            },
+            {
+              "id": "garnish-clip-rh",
+              "partId": "body.structure.back_garnish_garnish_clip",
+              "position": [
+                0.13255,
+                0.568,
+                -3.421220445
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.055,
+                -0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-context",
+          "title": "Существующая задняя дверь и ручка",
+          "instances": [
+            {
+              "id": "existing-0",
+              "partId": "body.structure.back_door_outer_panel",
+              "position": [
+                -0.10345,
+                0.796500012,
+                -3.281939626
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.28
+              ]
+            },
+            {
+              "id": "existing-1",
+              "partId": "body.structure.back_door_inner_panel",
+              "position": [
+                -0.10345,
+                0.796499997,
+                -3.260500908
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.06,
+                0.24
+              ]
+            },
+            {
+              "id": "existing-2",
+              "partId": "body.structure.back_handle_bezel",
+              "position": [
+                -0.626450002,
+                0.601999998,
+                -3.4261657
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.055,
+                -0.075
+              ]
+            },
+            {
+              "id": "existing-3",
+              "partId": "body.structure.back_handle_paddle",
+              "position": [
+                -0.640450001,
+                0.602025002,
+                -3.419867396
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                -0.12
+              ]
+            },
+            {
+              "id": "existing-4",
+              "partId": "body.structure.back_glazing_pane",
+              "position": [
+                -0.10345,
+                0.895999998,
+                -3.288892031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                -0.24
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "garnish",
+        "plate-cushion-lh",
+        "plate-cushion-rh",
+        "lamp-housing-rh",
+        "lamp-reflector-rh",
+        "lamp-lens-rh",
+        "lamp-bulb-rh",
+        "lamp-housing-lh",
+        "lamp-reflector-lh",
+        "lamp-lens-lh",
+        "lamp-bulb-lh"
+      ]
+    },
+    {
+      "id": "body_license_lamps",
+      "title": "Фонари подсветки номера Toyota Raum EXZ10",
+      "subtitle": "Две лампы T10 · патроны · прозрачные рассеиватели",
+      "group": "electrical",
+      "description": "Оригинальная учебная реконструкция наружной накладки и двух фонарей номера EXZ10 по EPC 750204-A/810437-A, каталогу Stanley и фото рестайлинга 2000. Две физические лампы T10 12В 5Вт используют существующую модель передней габаритной лампы с теми же каталожными номерами (без копии модели). Одна центральная гайка и две боковые клипсы соответствуют рисункам снятия в руководстве. Контуры, патроны, оптические поверхности, цвета условных проводов, форма и резьба крепежа оценочные; не заводская CAD, не фотометрия, не схема проводки. Номерной знак не добавлен; воспроизведены его подушки. Проверять номера деталей и применяемость по VIN/номеру кузова.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-moulding-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/a1e/a1e4a6f9a28886c4cbbc16acfde31acc.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-license-plate-lamp-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/ec5/ec5fc033a4c66e24a8e8e9c34d43d825.png",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=167",
+        "https://www.picknbuy24.com/detail/?refno=0120109877"
+      ],
+      "direction": [
+        0.4,
+        0.25,
+        -1.6
+      ],
+      "groups": [
+        {
+          "id": "lights-rh",
+          "title": "Правый фонарь номера: лампа, патрон, рассеиватель",
+          "instances": [
+            {
+              "id": "lamp-gasket-rh",
+              "partId": "body.structure.back_garnish_lamp_gasket_rh",
+              "position": [
+                -0.000449999,
+                0.567000002,
+                -3.414598703
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.03,
+                -0.075
+              ]
+            },
+            {
+              "id": "lamp-housing-rh",
+              "partId": "body.structure.back_garnish_lamp_housing",
+              "position": [
+                -0.00045,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0,
+                -0.06
+              ]
+            },
+            {
+              "id": "lamp-reflector-rh",
+              "partId": "body.structure.back_garnish_lamp_reflector",
+              "position": [
+                -0.00045,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.025,
+                -0.095
+              ]
+            },
+            {
+              "id": "lamp-lens-rh",
+              "partId": "body.structure.back_garnish_lamp_lens",
+              "position": [
+                -0.00045,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                -0.05,
+                -0.12
+              ]
+            },
+            {
+              "id": "lamp-socket-rh",
+              "partId": "body.structure.back_garnish_lamp_socket",
+              "position": [
+                -0.00045,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.035,
+                0.085
+              ]
+            },
+            {
+              "id": "lamp-lead-rh",
+              "partId": "body.structure.back_garnish_lamp_lead",
+              "position": [
+                -0.00045,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.035,
+                0.11
+              ]
+            },
+            {
+              "id": "lamp-bulb-rh",
+              "partId": "electric.headlamp.position_bulb",
+              "position": [
+                -0.00045,
+                0.567,
+                -3.406143889
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.03,
+                0.07
+              ]
+            },
+            {
+              "id": "lamp-terminal-rh-1",
+              "partId": "body.structure.back_garnish_lamp_terminal",
+              "position": [
+                -0.00255,
+                0.567,
+                -3.395393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.045,
+                0.105
+              ]
+            },
+            {
+              "id": "lamp-terminal-rh-2",
+              "partId": "body.structure.back_garnish_lamp_terminal",
+              "position": [
+                0.00165,
+                0.567,
+                -3.395393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.045,
+                0.105
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lights-lh",
+          "title": "Левый фонарь номера: лампа, патрон, рассеиватель",
+          "instances": [
+            {
+              "id": "lamp-gasket-lh",
+              "partId": "body.structure.back_garnish_lamp_gasket_lh",
+              "position": [
+                -0.20645,
+                0.567000002,
+                -3.414598703
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.03,
+                -0.075
+              ]
+            },
+            {
+              "id": "lamp-housing-lh",
+              "partId": "body.structure.back_garnish_lamp_housing",
+              "position": [
+                -0.20645,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0,
+                -0.06
+              ]
+            },
+            {
+              "id": "lamp-reflector-lh",
+              "partId": "body.structure.back_garnish_lamp_reflector",
+              "position": [
+                -0.20645,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.025,
+                -0.095
+              ]
+            },
+            {
+              "id": "lamp-lens-lh",
+              "partId": "body.structure.back_garnish_lamp_lens",
+              "position": [
+                -0.20645,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                -0.05,
+                -0.12
+              ]
+            },
+            {
+              "id": "lamp-socket-lh",
+              "partId": "body.structure.back_garnish_lamp_socket",
+              "position": [
+                -0.20645,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.035,
+                0.085
+              ]
+            },
+            {
+              "id": "lamp-lead-lh",
+              "partId": "body.structure.back_garnish_lamp_lead",
+              "position": [
+                -0.20645,
+                0.567,
+                -3.407393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.035,
+                0.11
+              ]
+            },
+            {
+              "id": "lamp-bulb-lh",
+              "partId": "electric.headlamp.position_bulb",
+              "position": [
+                -0.20645,
+                0.567,
+                -3.406143889
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                0.03,
+                0.07
+              ]
+            },
+            {
+              "id": "lamp-terminal-lh-1",
+              "partId": "body.structure.back_garnish_lamp_terminal",
+              "position": [
+                -0.20855,
+                0.567,
+                -3.395393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.045,
+                0.105
+              ]
+            },
+            {
+              "id": "lamp-terminal-lh-2",
+              "partId": "body.structure.back_garnish_lamp_terminal",
+              "position": [
+                -0.20435,
+                0.567,
+                -3.395393889
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.045,
+                0.105
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "lamp-housing-rh",
+        "lamp-reflector-rh",
+        "lamp-lens-rh",
+        "lamp-bulb-rh",
+        "lamp-housing-lh",
+        "lamp-reflector-lh",
+        "lamp-lens-lh",
+        "lamp-bulb-lh"
+      ]
     }
   ]
 }
