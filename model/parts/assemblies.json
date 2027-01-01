@@ -215120,6 +215120,1912 @@
         "black-5-lh",
         "black-6-lh"
       ]
+    },
+    {
+      "id": "body_rear_deck_speakers",
+      "title": "Задние динамики Toyota Raum EXZ10",
+      "subtitle": "Диффузор · подвес · корзина · катушка · магнит · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция задних динамиков Toyota Raum EXZ10 по EPC 860370: 86160-46020 RH и 86160-46030 LH с тремя монтажными ушками и тремя заклёпками 90269-05035 на сторону. Внутренняя конструкция подвижной катушки, диффузора и магнита иллюстративная; форма, размеры, точные посадочные места и заклёпки оценочные, не заводская CAD. Каталог подтверждает узлы в сборе, но не внутреннюю геометрию, мощность, сопротивление или монтажные размеры. Проверять VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/speaker-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4a/c4af51d6f15d0ef2c81fc3041c1073e8.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/4/diagram/8602/illustration/860370",
+        "https://www.toyotapartsdeal.com/oem/toyota~rivet~90269-05035.html"
+      ],
+      "direction": [
+        1.5,
+        0.55,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "rh-diaphragm",
+          "title": "Диффузор и подвесы правой стороны",
+          "instances": [
+            {
+              "id": "surround-rh",
+              "partId": "body.structure.rear_speaker_surround",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "cone-rh",
+              "partId": "body.structure.rear_speaker_cone",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "dust-cap-rh",
+              "partId": "body.structure.rear_speaker_dust_cap",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "spider-rh",
+              "partId": "body.structure.rear_speaker_spider",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-frame",
+          "title": "Корзина и фланец правой стороны",
+          "instances": [
+            {
+              "id": "basket-rh",
+              "partId": "body.structure.rear_speaker_basket",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "flange-rh",
+              "partId": "body.structure.rear_speaker_flange_rh",
+              "position": [
+                0.612874985,
+                0.550834417,
+                -3.188514709
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-motor",
+          "title": "Магнитная система и катушка правой стороны",
+          "instances": [
+            {
+              "id": "bobbin-rh",
+              "partId": "body.structure.rear_speaker_bobbin",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "voice-coil-rh",
+              "partId": "body.structure.rear_speaker_voice_coil",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "top-plate-rh",
+              "partId": "body.structure.rear_speaker_top_plate",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "magnet-rh",
+              "partId": "body.structure.rear_speaker_magnet",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.25,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "back-plate-rh",
+              "partId": "body.structure.rear_speaker_back_plate",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.31,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "pole-piece-rh",
+              "partId": "body.structure.rear_speaker_pole_piece",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.36,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-terminal",
+          "title": "Контакты правой стороны",
+          "instances": [
+            {
+              "id": "terminal-block-rh",
+              "partId": "body.structure.rear_speaker_terminal_block",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "contact0-rh",
+              "partId": "body.structure.rear_speaker_terminal_contact",
+              "position": [
+                0.62855,
+                0.587152,
+                -3.1944
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "contact1-rh",
+              "partId": "body.structure.rear_speaker_terminal_contact",
+              "position": [
+                0.62855,
+                0.587152,
+                -3.1856
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-mount",
+          "title": "Прокладки и заклёпки правой стороны",
+          "instances": [
+            {
+              "id": "gasket-rh",
+              "partId": "body.structure.rear_speaker_gasket_rh",
+              "position": [
+                0.614014983,
+                0.545000002,
+                -3.190000057
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.058,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rivet-1-rh",
+              "partId": "body.structure.rear_speaker_rivet",
+              "position": [
+                0.61192,
+                0.616,
+                -3.218
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.07,
+                0.02
+              ]
+            },
+            {
+              "id": "rivet-2-rh",
+              "partId": "body.structure.rear_speaker_rivet",
+              "position": [
+                0.61192,
+                0.493,
+                -3.127
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.07,
+                0.02
+              ]
+            },
+            {
+              "id": "rivet-3-rh",
+              "partId": "body.structure.rear_speaker_rivet",
+              "position": [
+                0.61192,
+                0.486,
+                -3.25
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.07,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-diaphragm",
+          "title": "Диффузор и подвесы левой стороны",
+          "instances": [
+            {
+              "id": "surround-lh",
+              "partId": "body.structure.rear_speaker_surround",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "cone-lh",
+              "partId": "body.structure.rear_speaker_cone",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "dust-cap-lh",
+              "partId": "body.structure.rear_speaker_dust_cap",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "spider-lh",
+              "partId": "body.structure.rear_speaker_spider",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-frame",
+          "title": "Корзина и фланец левой стороны",
+          "instances": [
+            {
+              "id": "basket-lh",
+              "partId": "body.structure.rear_speaker_basket",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "flange-lh",
+              "partId": "body.structure.rear_speaker_flange_lh",
+              "position": [
+                -0.819774985,
+                0.548344955,
+                -3.188056469
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-motor",
+          "title": "Магнитная система и катушка левой стороны",
+          "instances": [
+            {
+              "id": "bobbin-lh",
+              "partId": "body.structure.rear_speaker_bobbin",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "voice-coil-lh",
+              "partId": "body.structure.rear_speaker_voice_coil",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "top-plate-lh",
+              "partId": "body.structure.rear_speaker_top_plate",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "magnet-lh",
+              "partId": "body.structure.rear_speaker_magnet",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.25,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "back-plate-lh",
+              "partId": "body.structure.rear_speaker_back_plate",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.31,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "pole-piece-lh",
+              "partId": "body.structure.rear_speaker_pole_piece",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.36,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-terminal",
+          "title": "Контакты левой стороны",
+          "instances": [
+            {
+              "id": "terminal-block-lh",
+              "partId": "body.structure.rear_speaker_terminal_block",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "contact0-lh",
+              "partId": "body.structure.rear_speaker_terminal_contact",
+              "position": [
+                -0.83545,
+                0.587152,
+                -3.1944
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.18,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "contact1-lh",
+              "partId": "body.structure.rear_speaker_terminal_contact",
+              "position": [
+                -0.83545,
+                0.587152,
+                -3.1856
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.18,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-mount",
+          "title": "Прокладки и заклёпки левой стороны",
+          "instances": [
+            {
+              "id": "gasket-lh",
+              "partId": "body.structure.rear_speaker_gasket_lh",
+              "position": [
+                -0.820914984,
+                0.545000002,
+                -3.190000057
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.058,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rivet-1-lh",
+              "partId": "body.structure.rear_speaker_rivet",
+              "position": [
+                -0.81882,
+                0.615,
+                -3.22
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.07,
+                0.02
+              ]
+            },
+            {
+              "id": "rivet-2-lh",
+              "partId": "body.structure.rear_speaker_rivet",
+              "position": [
+                -0.81882,
+                0.495,
+                -3.128
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.07,
+                0.02
+              ]
+            },
+            {
+              "id": "rivet-3-lh",
+              "partId": "body.structure.rear_speaker_rivet",
+              "position": [
+                -0.81882,
+                0.482,
+                -3.248
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.07,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующая кузовная панель правой стороны",
+          "instances": [
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.26,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-grille-context",
+          "title": "Боковая облицовка с решёткой динамика правой стороны",
+          "instances": [
+            {
+              "id": "existing-grille-rh",
+              "partId": "body.structure.deck_side_board_rh",
+              "position": [
+                0.389804095,
+                0.451999992,
+                -2.912500024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.035,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующая кузовная панель левой стороны",
+          "instances": [
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.26,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-grille-context",
+          "title": "Боковая облицовка с решёткой динамика левой стороны",
+          "instances": [
+            {
+              "id": "existing-grille-lh",
+              "partId": "body.structure.deck_side_board_lh",
+              "position": [
+                -0.596704096,
+                0.451999992,
+                -2.912500024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0.035,
+                0.02
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "surround-rh",
+        "cone-rh",
+        "dust-cap-rh",
+        "spider-rh",
+        "basket-rh",
+        "flange-rh",
+        "bobbin-rh",
+        "voice-coil-rh",
+        "top-plate-rh",
+        "magnet-rh",
+        "back-plate-rh",
+        "pole-piece-rh",
+        "terminal-block-rh",
+        "contact0-rh",
+        "contact1-rh",
+        "gasket-rh",
+        "rivet-1-rh",
+        "rivet-2-rh",
+        "rivet-3-rh",
+        "surround-lh",
+        "cone-lh",
+        "dust-cap-lh",
+        "spider-lh",
+        "basket-lh",
+        "flange-lh",
+        "bobbin-lh",
+        "voice-coil-lh",
+        "top-plate-lh",
+        "magnet-lh",
+        "back-plate-lh",
+        "pole-piece-lh",
+        "terminal-block-lh",
+        "contact0-lh",
+        "contact1-lh",
+        "gasket-lh",
+        "rivet-1-lh",
+        "rivet-2-lh",
+        "rivet-3-lh"
+      ]
+    },
+    {
+      "id": "body_rear_deck_speaker_rh",
+      "title": "Правый задний динамик",
+      "subtitle": "Диффузор · подвес · корзина · катушка · магнит · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция задних динамиков Toyota Raum EXZ10 по EPC 860370: 86160-46020 RH и 86160-46030 LH с тремя монтажными ушками и тремя заклёпками 90269-05035 на сторону. Внутренняя конструкция подвижной катушки, диффузора и магнита иллюстративная; форма, размеры, точные посадочные места и заклёпки оценочные, не заводская CAD. Каталог подтверждает узлы в сборе, но не внутреннюю геометрию, мощность, сопротивление или монтажные размеры. Проверять VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/speaker-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4a/c4af51d6f15d0ef2c81fc3041c1073e8.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/4/diagram/8602/illustration/860370",
+        "https://www.toyotapartsdeal.com/oem/toyota~rivet~90269-05035.html"
+      ],
+      "direction": [
+        -1.25,
+        0.45,
+        1.8
+      ],
+      "groups": [
+        {
+          "id": "rh-diaphragm",
+          "title": "Диффузор и подвесы правой стороны",
+          "instances": [
+            {
+              "id": "surround-rh",
+              "partId": "body.structure.rear_speaker_surround",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "cone-rh",
+              "partId": "body.structure.rear_speaker_cone",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "dust-cap-rh",
+              "partId": "body.structure.rear_speaker_dust_cap",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "spider-rh",
+              "partId": "body.structure.rear_speaker_spider",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-frame",
+          "title": "Корзина и фланец правой стороны",
+          "instances": [
+            {
+              "id": "basket-rh",
+              "partId": "body.structure.rear_speaker_basket",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "flange-rh",
+              "partId": "body.structure.rear_speaker_flange_rh",
+              "position": [
+                0.612874985,
+                0.550834417,
+                -3.188514709
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-motor",
+          "title": "Магнитная система и катушка правой стороны",
+          "instances": [
+            {
+              "id": "bobbin-rh",
+              "partId": "body.structure.rear_speaker_bobbin",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "voice-coil-rh",
+              "partId": "body.structure.rear_speaker_voice_coil",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "top-plate-rh",
+              "partId": "body.structure.rear_speaker_top_plate",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "magnet-rh",
+              "partId": "body.structure.rear_speaker_magnet",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.25,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "back-plate-rh",
+              "partId": "body.structure.rear_speaker_back_plate",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.31,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "pole-piece-rh",
+              "partId": "body.structure.rear_speaker_pole_piece",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.36,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-terminal",
+          "title": "Контакты правой стороны",
+          "instances": [
+            {
+              "id": "terminal-block-rh",
+              "partId": "body.structure.rear_speaker_terminal_block",
+              "position": [
+                0.60755,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "contact0-rh",
+              "partId": "body.structure.rear_speaker_terminal_contact",
+              "position": [
+                0.62855,
+                0.587152,
+                -3.1944
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "contact1-rh",
+              "partId": "body.structure.rear_speaker_terminal_contact",
+              "position": [
+                0.62855,
+                0.587152,
+                -3.1856
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-mount",
+          "title": "Прокладки и заклёпки правой стороны",
+          "instances": [
+            {
+              "id": "gasket-rh",
+              "partId": "body.structure.rear_speaker_gasket_rh",
+              "position": [
+                0.614014983,
+                0.545000002,
+                -3.190000057
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.058,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rivet-1-rh",
+              "partId": "body.structure.rear_speaker_rivet",
+              "position": [
+                0.61192,
+                0.616,
+                -3.218
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.07,
+                0.02
+              ]
+            },
+            {
+              "id": "rivet-2-rh",
+              "partId": "body.structure.rear_speaker_rivet",
+              "position": [
+                0.61192,
+                0.493,
+                -3.127
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.07,
+                0.02
+              ]
+            },
+            {
+              "id": "rivet-3-rh",
+              "partId": "body.structure.rear_speaker_rivet",
+              "position": [
+                0.61192,
+                0.486,
+                -3.25
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.07,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующая кузовная панель правой стороны",
+          "instances": [
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.26,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-grille-context",
+          "title": "Боковая облицовка с решёткой динамика правой стороны",
+          "instances": [
+            {
+              "id": "existing-grille-rh",
+              "partId": "body.structure.deck_side_board_rh",
+              "position": [
+                0.389804095,
+                0.451999992,
+                -2.912500024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.035,
+                0.02
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "surround-rh",
+        "cone-rh",
+        "dust-cap-rh",
+        "spider-rh",
+        "basket-rh",
+        "flange-rh",
+        "bobbin-rh",
+        "voice-coil-rh",
+        "top-plate-rh",
+        "magnet-rh",
+        "back-plate-rh",
+        "pole-piece-rh",
+        "terminal-block-rh",
+        "contact0-rh",
+        "contact1-rh",
+        "gasket-rh",
+        "rivet-1-rh",
+        "rivet-2-rh",
+        "rivet-3-rh"
+      ]
+    },
+    {
+      "id": "body_rear_deck_speaker_lh",
+      "title": "Левый задний динамик",
+      "subtitle": "Диффузор · подвес · корзина · катушка · магнит · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция задних динамиков Toyota Raum EXZ10 по EPC 860370: 86160-46020 RH и 86160-46030 LH с тремя монтажными ушками и тремя заклёпками 90269-05035 на сторону. Внутренняя конструкция подвижной катушки, диффузора и магнита иллюстративная; форма, размеры, точные посадочные места и заклёпки оценочные, не заводская CAD. Каталог подтверждает узлы в сборе, но не внутреннюю геометрию, мощность, сопротивление или монтажные размеры. Проверять VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/speaker-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/c4a/c4af51d6f15d0ef2c81fc3041c1073e8.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/4/diagram/8602/illustration/860370",
+        "https://www.toyotapartsdeal.com/oem/toyota~rivet~90269-05035.html"
+      ],
+      "direction": [
+        1.25,
+        0.45,
+        1.8
+      ],
+      "groups": [
+        {
+          "id": "lh-diaphragm",
+          "title": "Диффузор и подвесы левой стороны",
+          "instances": [
+            {
+              "id": "surround-lh",
+              "partId": "body.structure.rear_speaker_surround",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "cone-lh",
+              "partId": "body.structure.rear_speaker_cone",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "dust-cap-lh",
+              "partId": "body.structure.rear_speaker_dust_cap",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "spider-lh",
+              "partId": "body.structure.rear_speaker_spider",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.095,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-frame",
+          "title": "Корзина и фланец левой стороны",
+          "instances": [
+            {
+              "id": "basket-lh",
+              "partId": "body.structure.rear_speaker_basket",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "flange-lh",
+              "partId": "body.structure.rear_speaker_flange_lh",
+              "position": [
+                -0.819774985,
+                0.548344955,
+                -3.188056469
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-motor",
+          "title": "Магнитная система и катушка левой стороны",
+          "instances": [
+            {
+              "id": "bobbin-lh",
+              "partId": "body.structure.rear_speaker_bobbin",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "voice-coil-lh",
+              "partId": "body.structure.rear_speaker_voice_coil",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "top-plate-lh",
+              "partId": "body.structure.rear_speaker_top_plate",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "magnet-lh",
+              "partId": "body.structure.rear_speaker_magnet",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.25,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "back-plate-lh",
+              "partId": "body.structure.rear_speaker_back_plate",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.31,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "pole-piece-lh",
+              "partId": "body.structure.rear_speaker_pole_piece",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.36,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-terminal",
+          "title": "Контакты левой стороны",
+          "instances": [
+            {
+              "id": "terminal-block-lh",
+              "partId": "body.structure.rear_speaker_terminal_block",
+              "position": [
+                -0.81445,
+                0.545,
+                -3.19
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "contact0-lh",
+              "partId": "body.structure.rear_speaker_terminal_contact",
+              "position": [
+                -0.83545,
+                0.587152,
+                -3.1944
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.18,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "contact1-lh",
+              "partId": "body.structure.rear_speaker_terminal_contact",
+              "position": [
+                -0.83545,
+                0.587152,
+                -3.1856
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.18,
+                -0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-mount",
+          "title": "Прокладки и заклёпки левой стороны",
+          "instances": [
+            {
+              "id": "gasket-lh",
+              "partId": "body.structure.rear_speaker_gasket_lh",
+              "position": [
+                -0.820914984,
+                0.545000002,
+                -3.190000057
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.058,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rivet-1-lh",
+              "partId": "body.structure.rear_speaker_rivet",
+              "position": [
+                -0.81882,
+                0.615,
+                -3.22
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.07,
+                0.02
+              ]
+            },
+            {
+              "id": "rivet-2-lh",
+              "partId": "body.structure.rear_speaker_rivet",
+              "position": [
+                -0.81882,
+                0.495,
+                -3.128
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.07,
+                0.02
+              ]
+            },
+            {
+              "id": "rivet-3-lh",
+              "partId": "body.structure.rear_speaker_rivet",
+              "position": [
+                -0.81882,
+                0.482,
+                -3.248
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.07,
+                0.02
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующая кузовная панель левой стороны",
+          "instances": [
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.26,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-grille-context",
+          "title": "Боковая облицовка с решёткой динамика левой стороны",
+          "instances": [
+            {
+              "id": "existing-grille-lh",
+              "partId": "body.structure.deck_side_board_lh",
+              "position": [
+                -0.596704096,
+                0.451999992,
+                -2.912500024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0.035,
+                0.02
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "surround-lh",
+        "cone-lh",
+        "dust-cap-lh",
+        "spider-lh",
+        "basket-lh",
+        "flange-lh",
+        "bobbin-lh",
+        "voice-coil-lh",
+        "top-plate-lh",
+        "magnet-lh",
+        "back-plate-lh",
+        "pole-piece-lh",
+        "terminal-block-lh",
+        "contact0-lh",
+        "contact1-lh",
+        "gasket-lh",
+        "rivet-1-lh",
+        "rivet-2-lh",
+        "rivet-3-lh"
+      ]
     }
   ]
 }
