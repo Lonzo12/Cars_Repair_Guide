@@ -209015,6 +209015,1891 @@
         "door-context-6",
         "door-context-7"
       ]
+    },
+    {
+      "id": "body_rear_lamps",
+      "title": "Задние комбинированные фонари Toyota Raum EXZ10",
+      "subtitle": "Красный стоп/габарит · бесцветные поворот и задний ход · T20",
+      "group": "electrical",
+      "description": "Оригинальная учебная реконструкция задних фонарей Toyota Raum EXZ10 рестайлинг 1999–2003 по EPC, каталогу Stanley и фото 2000 года: красный стоп/габарит, прозрачный поворот с янтарной T20, прозрачный задний ход. Точные размеры, оптические поверхности, геометрия корпуса, крепёж, патроны и проводка оценочные; не заводская CAD и не расчёт света. Сверять с VIN/номером кузова и руководством.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-combination-lamp-05-1997-9705",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.picknbuy24.com/detail/?refno=0120109877",
+        "https://commons.wikimedia.org/wiki/File:1999-2003_Toyota_Raum_rear.jpg",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=167"
+      ],
+      "direction": [
+        0,
+        0.35,
+        -1.5
+      ],
+      "groups": [
+        {
+          "id": "rh",
+          "title": "Правый задний фонарь: корпус, оптика, патроны и лампы",
+          "instances": [
+            {
+              "id": "case-rh",
+              "partId": "body.structure.rear_lamp_case_rh",
+              "position": [
+                0.5953421,
+                0.895000011,
+                -3.314287424
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.09
+              ]
+            },
+            {
+              "id": "bezel-rh",
+              "partId": "body.structure.rear_lamp_bezel_rh",
+              "position": [
+                0.5953421,
+                0.895000011,
+                -3.339987278
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.075
+              ]
+            },
+            {
+              "id": "gasket-rh",
+              "partId": "body.structure.rear_lamp_gasket_rh",
+              "position": [
+                0.59540987,
+                0.895000011,
+                -3.288576245
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.14
+              ]
+            },
+            {
+              "id": "reverse-lens-rh",
+              "partId": "body.structure.rear_lamp_reverse_lens_rh",
+              "position": [
+                0.631392419,
+                0.747999996,
+                -3.421906829
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                0,
+                -0.18
+              ]
+            },
+            {
+              "id": "reverse-reflector-rh",
+              "partId": "body.structure.rear_lamp_reverse_reflector_rh",
+              "position": [
+                0.631392419,
+                0.747999996,
+                -3.403710008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                -0.12
+              ]
+            },
+            {
+              "id": "turn-lens-rh",
+              "partId": "body.structure.rear_lamp_turn_lens_rh",
+              "position": [
+                0.604775012,
+                0.879000008,
+                -3.349493742
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                0,
+                -0.18
+              ]
+            },
+            {
+              "id": "turn-reflector-rh",
+              "partId": "body.structure.rear_lamp_turn_reflector_rh",
+              "position": [
+                0.604774982,
+                0.879000008,
+                -3.332137465
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                -0.12
+              ]
+            },
+            {
+              "id": "stop-lens-rh",
+              "partId": "body.structure.rear_lamp_stop_lens_rh",
+              "position": [
+                0.570421189,
+                1.022999972,
+                -3.269307256
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                0,
+                -0.18
+              ]
+            },
+            {
+              "id": "stop-reflector-rh",
+              "partId": "body.structure.rear_lamp_stop_reflector_rh",
+              "position": [
+                0.570428461,
+                1.023000032,
+                -3.256627679
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                -0.12
+              ]
+            },
+            {
+              "id": "stop-socket-rh",
+              "partId": "body.structure.rear_lamp_stop_socket_rh",
+              "position": [
+                0.570650011,
+                1.023000002,
+                -3.21013999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.2
+              ]
+            },
+            {
+              "id": "stop-bulb-rh",
+              "partId": "body.structure.rear_lamp_stop_bulb",
+              "position": [
+                0.57065,
+                1.023,
+                -3.2341075862068966
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.13
+              ]
+            },
+            {
+              "id": "turn-socket-rh",
+              "partId": "body.structure.rear_lamp_turn_socket_rh",
+              "position": [
+                0.604774982,
+                0.879000008,
+                -3.291525364
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.2
+              ]
+            },
+            {
+              "id": "turn-bulb-rh",
+              "partId": "body.structure.rear_lamp_turn_bulb",
+              "position": [
+                0.604775,
+                0.879,
+                -3.3155799999999997
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.13
+              ]
+            },
+            {
+              "id": "reverse-socket-rh",
+              "partId": "body.structure.rear_lamp_reverse_socket_rh",
+              "position": [
+                0.631392419,
+                0.747999996,
+                -3.363866568
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.2
+              ]
+            },
+            {
+              "id": "reverse-bulb-rh",
+              "partId": "body.structure.rear_lamp_reverse_bulb",
+              "position": [
+                0.6313924242424243,
+                0.748,
+                -3.3879532240437156
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.13
+              ]
+            },
+            {
+              "id": "support-rh",
+              "partId": "body.structure.rear_lamp_support_rh",
+              "position": [
+                0.595571965,
+                0.895000011,
+                -3.265520811
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0,
+                0.2
+              ]
+            },
+            {
+              "id": "stud-1-rh",
+              "partId": "body.structure.rear_lamp_stud_1_rh",
+              "position": [
+                0.651622713,
+                0.819000006,
+                -3.318645358
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.21
+              ]
+            },
+            {
+              "id": "nut-1-rh",
+              "partId": "body.structure.rear_lamp_nut_1_rh",
+              "position": [
+                0.651622742,
+                0.819000006,
+                -3.315743685
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.26
+              ]
+            },
+            {
+              "id": "stud-2-rh",
+              "partId": "body.structure.rear_lamp_stud_2_rh",
+              "position": [
+                0.621224999,
+                0.957000017,
+                -3.240869999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.21
+              ]
+            },
+            {
+              "id": "nut-2-rh",
+              "partId": "body.structure.rear_lamp_nut_2_rh",
+              "position": [
+                0.621224999,
+                0.956999987,
+                -3.237972617
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.26
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh",
+          "title": "Левый задний фонарь: корпус, оптика, патроны и лампы",
+          "instances": [
+            {
+              "id": "case-lh",
+              "partId": "body.structure.rear_lamp_case_lh",
+              "position": [
+                -0.8022421,
+                0.895000011,
+                -3.314287424
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.09
+              ]
+            },
+            {
+              "id": "bezel-lh",
+              "partId": "body.structure.rear_lamp_bezel_lh",
+              "position": [
+                -0.8022421,
+                0.895000011,
+                -3.339987278
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.075
+              ]
+            },
+            {
+              "id": "gasket-lh",
+              "partId": "body.structure.rear_lamp_gasket_lh",
+              "position": [
+                -0.802309871,
+                0.895000011,
+                -3.288576245
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.14
+              ]
+            },
+            {
+              "id": "reverse-lens-lh",
+              "partId": "body.structure.rear_lamp_reverse_lens_lh",
+              "position": [
+                -0.83829242,
+                0.747999996,
+                -3.421906829
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                0,
+                -0.18
+              ]
+            },
+            {
+              "id": "reverse-reflector-lh",
+              "partId": "body.structure.rear_lamp_reverse_reflector_lh",
+              "position": [
+                -0.83829242,
+                0.747999996,
+                -3.403710008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                -0.12
+              ]
+            },
+            {
+              "id": "turn-lens-lh",
+              "partId": "body.structure.rear_lamp_turn_lens_lh",
+              "position": [
+                -0.811675012,
+                0.879000008,
+                -3.349493742
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                0,
+                -0.18
+              ]
+            },
+            {
+              "id": "turn-reflector-lh",
+              "partId": "body.structure.rear_lamp_turn_reflector_lh",
+              "position": [
+                -0.811674982,
+                0.879000008,
+                -3.332137465
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                -0.12
+              ]
+            },
+            {
+              "id": "stop-lens-lh",
+              "partId": "body.structure.rear_lamp_stop_lens_lh",
+              "position": [
+                -0.77732119,
+                1.022999972,
+                -3.269307256
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                0,
+                -0.18
+              ]
+            },
+            {
+              "id": "stop-reflector-lh",
+              "partId": "body.structure.rear_lamp_stop_reflector_lh",
+              "position": [
+                -0.777328461,
+                1.023000032,
+                -3.256627679
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                -0.12
+              ]
+            },
+            {
+              "id": "stop-socket-lh",
+              "partId": "body.structure.rear_lamp_stop_socket_lh",
+              "position": [
+                -0.777550012,
+                1.023000002,
+                -3.21013999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.2
+              ]
+            },
+            {
+              "id": "stop-bulb-lh",
+              "partId": "body.structure.rear_lamp_stop_bulb",
+              "position": [
+                -0.7775500000000001,
+                1.023,
+                -3.2341075862068966
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.13
+              ]
+            },
+            {
+              "id": "turn-socket-lh",
+              "partId": "body.structure.rear_lamp_turn_socket_lh",
+              "position": [
+                -0.811674982,
+                0.879000008,
+                -3.291525364
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.2
+              ]
+            },
+            {
+              "id": "turn-bulb-lh",
+              "partId": "body.structure.rear_lamp_turn_bulb",
+              "position": [
+                -0.811675,
+                0.879,
+                -3.3155799999999997
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.13
+              ]
+            },
+            {
+              "id": "reverse-socket-lh",
+              "partId": "body.structure.rear_lamp_reverse_socket_lh",
+              "position": [
+                -0.83829242,
+                0.747999996,
+                -3.363866568
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.2
+              ]
+            },
+            {
+              "id": "reverse-bulb-lh",
+              "partId": "body.structure.rear_lamp_reverse_bulb",
+              "position": [
+                -0.8382924242424243,
+                0.748,
+                -3.3879532240437156
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.13
+              ]
+            },
+            {
+              "id": "support-lh",
+              "partId": "body.structure.rear_lamp_support_lh",
+              "position": [
+                -0.802471966,
+                0.895000011,
+                -3.265520811
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0,
+                0.2
+              ]
+            },
+            {
+              "id": "stud-1-lh",
+              "partId": "body.structure.rear_lamp_stud_1_lh",
+              "position": [
+                -0.858522713,
+                0.819000006,
+                -3.318645358
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.21
+              ]
+            },
+            {
+              "id": "nut-1-lh",
+              "partId": "body.structure.rear_lamp_nut_1_lh",
+              "position": [
+                -0.858522743,
+                0.819000006,
+                -3.315743685
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.26
+              ]
+            },
+            {
+              "id": "stud-2-lh",
+              "partId": "body.structure.rear_lamp_stud_2_lh",
+              "position": [
+                -0.828125,
+                0.957000017,
+                -3.240869999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.21
+              ]
+            },
+            {
+              "id": "nut-2-lh",
+              "partId": "body.structure.rear_lamp_nut_2_lh",
+              "position": [
+                -0.828125,
+                0.956999987,
+                -3.237972617
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.26
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Правая существующая боковина и форточка",
+          "instances": [
+            {
+              "id": "rh-context-0",
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.26,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "rh-context-1",
+              "partId": "body.structure.quarter_glass_rh",
+              "position": [
+                0.648714304,
+                0.872499973,
+                -2.991688371
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0.14,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Левая существующая боковина и форточка",
+          "instances": [
+            {
+              "id": "lh-context-0",
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.26,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "lh-context-1",
+              "partId": "body.structure.quarter_glass_lh",
+              "position": [
+                -0.855955631,
+                0.872499973,
+                -2.991688371
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0.14,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-context",
+          "title": "Существующая задняя дверь и стекло",
+          "instances": [
+            {
+              "id": "body-context-0",
+              "partId": "body.structure.back_door_outer_panel",
+              "position": [
+                -0.10345,
+                0.796500012,
+                -3.281939626
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.28
+              ]
+            },
+            {
+              "id": "body-context-1",
+              "partId": "body.structure.back_glazing_pane",
+              "position": [
+                -0.10345,
+                0.895999998,
+                -3.288892031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                -0.24
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "case-rh",
+        "bezel-rh",
+        "gasket-rh",
+        "reverse-lens-rh",
+        "reverse-reflector-rh",
+        "turn-lens-rh",
+        "turn-reflector-rh",
+        "stop-lens-rh",
+        "stop-reflector-rh",
+        "stop-bulb-rh",
+        "turn-bulb-rh",
+        "reverse-bulb-rh",
+        "support-rh",
+        "case-lh",
+        "bezel-lh",
+        "gasket-lh",
+        "reverse-lens-lh",
+        "reverse-reflector-lh",
+        "turn-lens-lh",
+        "turn-reflector-lh",
+        "stop-lens-lh",
+        "stop-reflector-lh",
+        "stop-bulb-lh",
+        "turn-bulb-lh",
+        "reverse-bulb-lh",
+        "support-lh"
+      ]
+    },
+    {
+      "id": "body_rear_lamp_rh",
+      "title": "Правый задний фонарь Toyota Raum EXZ10",
+      "subtitle": "Красный стоп/габарит · бесцветные поворот и задний ход · T20",
+      "group": "electrical",
+      "description": "Оригинальная учебная реконструкция задних фонарей Toyota Raum EXZ10 рестайлинг 1999–2003 по EPC, каталогу Stanley и фото 2000 года: красный стоп/габарит, прозрачный поворот с янтарной T20, прозрачный задний ход. Точные размеры, оптические поверхности, геометрия корпуса, крепёж, патроны и проводка оценочные; не заводская CAD и не расчёт света. Сверять с VIN/номером кузова и руководством.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-combination-lamp-05-1997-9705",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.picknbuy24.com/detail/?refno=0120109877",
+        "https://commons.wikimedia.org/wiki/File:1999-2003_Toyota_Raum_rear.jpg",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=167"
+      ],
+      "direction": [
+        0,
+        0.35,
+        -1.5
+      ],
+      "groups": [
+        {
+          "id": "rh",
+          "title": "Правый задний фонарь: корпус, оптика, патроны и лампы",
+          "instances": [
+            {
+              "id": "case-rh",
+              "partId": "body.structure.rear_lamp_case_rh",
+              "position": [
+                0.5953421,
+                0.895000011,
+                -3.314287424
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.09
+              ]
+            },
+            {
+              "id": "bezel-rh",
+              "partId": "body.structure.rear_lamp_bezel_rh",
+              "position": [
+                0.5953421,
+                0.895000011,
+                -3.339987278
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.075
+              ]
+            },
+            {
+              "id": "gasket-rh",
+              "partId": "body.structure.rear_lamp_gasket_rh",
+              "position": [
+                0.59540987,
+                0.895000011,
+                -3.288576245
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.14
+              ]
+            },
+            {
+              "id": "reverse-lens-rh",
+              "partId": "body.structure.rear_lamp_reverse_lens_rh",
+              "position": [
+                0.631392419,
+                0.747999996,
+                -3.421906829
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                0,
+                -0.18
+              ]
+            },
+            {
+              "id": "reverse-reflector-rh",
+              "partId": "body.structure.rear_lamp_reverse_reflector_rh",
+              "position": [
+                0.631392419,
+                0.747999996,
+                -3.403710008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                -0.12
+              ]
+            },
+            {
+              "id": "turn-lens-rh",
+              "partId": "body.structure.rear_lamp_turn_lens_rh",
+              "position": [
+                0.604775012,
+                0.879000008,
+                -3.349493742
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                0,
+                -0.18
+              ]
+            },
+            {
+              "id": "turn-reflector-rh",
+              "partId": "body.structure.rear_lamp_turn_reflector_rh",
+              "position": [
+                0.604774982,
+                0.879000008,
+                -3.332137465
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                -0.12
+              ]
+            },
+            {
+              "id": "stop-lens-rh",
+              "partId": "body.structure.rear_lamp_stop_lens_rh",
+              "position": [
+                0.570421189,
+                1.022999972,
+                -3.269307256
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                0,
+                -0.18
+              ]
+            },
+            {
+              "id": "stop-reflector-rh",
+              "partId": "body.structure.rear_lamp_stop_reflector_rh",
+              "position": [
+                0.570428461,
+                1.023000032,
+                -3.256627679
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                -0.12
+              ]
+            },
+            {
+              "id": "stop-socket-rh",
+              "partId": "body.structure.rear_lamp_stop_socket_rh",
+              "position": [
+                0.570650011,
+                1.023000002,
+                -3.21013999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.2
+              ]
+            },
+            {
+              "id": "stop-bulb-rh",
+              "partId": "body.structure.rear_lamp_stop_bulb",
+              "position": [
+                0.57065,
+                1.023,
+                -3.2341075862068966
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.13
+              ]
+            },
+            {
+              "id": "turn-socket-rh",
+              "partId": "body.structure.rear_lamp_turn_socket_rh",
+              "position": [
+                0.604774982,
+                0.879000008,
+                -3.291525364
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.2
+              ]
+            },
+            {
+              "id": "turn-bulb-rh",
+              "partId": "body.structure.rear_lamp_turn_bulb",
+              "position": [
+                0.604775,
+                0.879,
+                -3.3155799999999997
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.13
+              ]
+            },
+            {
+              "id": "reverse-socket-rh",
+              "partId": "body.structure.rear_lamp_reverse_socket_rh",
+              "position": [
+                0.631392419,
+                0.747999996,
+                -3.363866568
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.2
+              ]
+            },
+            {
+              "id": "reverse-bulb-rh",
+              "partId": "body.structure.rear_lamp_reverse_bulb",
+              "position": [
+                0.6313924242424243,
+                0.748,
+                -3.3879532240437156
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.13
+              ]
+            },
+            {
+              "id": "support-rh",
+              "partId": "body.structure.rear_lamp_support_rh",
+              "position": [
+                0.595571965,
+                0.895000011,
+                -3.265520811
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0,
+                0.2
+              ]
+            },
+            {
+              "id": "stud-1-rh",
+              "partId": "body.structure.rear_lamp_stud_1_rh",
+              "position": [
+                0.651622713,
+                0.819000006,
+                -3.318645358
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.21
+              ]
+            },
+            {
+              "id": "nut-1-rh",
+              "partId": "body.structure.rear_lamp_nut_1_rh",
+              "position": [
+                0.651622742,
+                0.819000006,
+                -3.315743685
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.26
+              ]
+            },
+            {
+              "id": "stud-2-rh",
+              "partId": "body.structure.rear_lamp_stud_2_rh",
+              "position": [
+                0.621224999,
+                0.957000017,
+                -3.240869999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.21
+              ]
+            },
+            {
+              "id": "nut-2-rh",
+              "partId": "body.structure.rear_lamp_nut_2_rh",
+              "position": [
+                0.621224999,
+                0.956999987,
+                -3.237972617
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0,
+                0.26
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Правая существующая боковина и форточка",
+          "instances": [
+            {
+              "id": "rh-context-0",
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.26,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "rh-context-1",
+              "partId": "body.structure.quarter_glass_rh",
+              "position": [
+                0.648714304,
+                0.872499973,
+                -2.991688371
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0.14,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "case-rh",
+        "bezel-rh",
+        "gasket-rh",
+        "reverse-lens-rh",
+        "reverse-reflector-rh",
+        "turn-lens-rh",
+        "turn-reflector-rh",
+        "stop-lens-rh",
+        "stop-reflector-rh",
+        "stop-bulb-rh",
+        "turn-bulb-rh",
+        "reverse-bulb-rh",
+        "support-rh"
+      ]
+    },
+    {
+      "id": "body_rear_lamp_lh",
+      "title": "Левый задний фонарь Toyota Raum EXZ10",
+      "subtitle": "Красный стоп/габарит · бесцветные поворот и задний ход · T20",
+      "group": "electrical",
+      "description": "Оригинальная учебная реконструкция задних фонарей Toyota Raum EXZ10 рестайлинг 1999–2003 по EPC, каталогу Stanley и фото 2000 года: красный стоп/габарит, прозрачный поворот с янтарной T20, прозрачный задний ход. Точные размеры, оптические поверхности, геометрия корпуса, крепёж, патроны и проводка оценочные; не заводская CAD и не расчёт света. Сверять с VIN/номером кузова и руководством.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-combination-lamp-05-1997-9705",
+        "https://www.stanley-electric.com/en/products/search-by-car/toyota/t0622.html",
+        "https://www.picknbuy24.com/detail/?refno=0120109877",
+        "https://commons.wikimedia.org/wiki/File:1999-2003_Toyota_Raum_rear.jpg",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=167"
+      ],
+      "direction": [
+        0,
+        0.35,
+        -1.5
+      ],
+      "groups": [
+        {
+          "id": "lh",
+          "title": "Левый задний фонарь: корпус, оптика, патроны и лампы",
+          "instances": [
+            {
+              "id": "case-lh",
+              "partId": "body.structure.rear_lamp_case_lh",
+              "position": [
+                -0.8022421,
+                0.895000011,
+                -3.314287424
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.09
+              ]
+            },
+            {
+              "id": "bezel-lh",
+              "partId": "body.structure.rear_lamp_bezel_lh",
+              "position": [
+                -0.8022421,
+                0.895000011,
+                -3.339987278
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.075
+              ]
+            },
+            {
+              "id": "gasket-lh",
+              "partId": "body.structure.rear_lamp_gasket_lh",
+              "position": [
+                -0.802309871,
+                0.895000011,
+                -3.288576245
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.14
+              ]
+            },
+            {
+              "id": "reverse-lens-lh",
+              "partId": "body.structure.rear_lamp_reverse_lens_lh",
+              "position": [
+                -0.83829242,
+                0.747999996,
+                -3.421906829
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                0,
+                -0.18
+              ]
+            },
+            {
+              "id": "reverse-reflector-lh",
+              "partId": "body.structure.rear_lamp_reverse_reflector_lh",
+              "position": [
+                -0.83829242,
+                0.747999996,
+                -3.403710008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                -0.12
+              ]
+            },
+            {
+              "id": "turn-lens-lh",
+              "partId": "body.structure.rear_lamp_turn_lens_lh",
+              "position": [
+                -0.811675012,
+                0.879000008,
+                -3.349493742
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                0,
+                -0.18
+              ]
+            },
+            {
+              "id": "turn-reflector-lh",
+              "partId": "body.structure.rear_lamp_turn_reflector_lh",
+              "position": [
+                -0.811674982,
+                0.879000008,
+                -3.332137465
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                -0.12
+              ]
+            },
+            {
+              "id": "stop-lens-lh",
+              "partId": "body.structure.rear_lamp_stop_lens_lh",
+              "position": [
+                -0.77732119,
+                1.022999972,
+                -3.269307256
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                0,
+                -0.18
+              ]
+            },
+            {
+              "id": "stop-reflector-lh",
+              "partId": "body.structure.rear_lamp_stop_reflector_lh",
+              "position": [
+                -0.777328461,
+                1.023000032,
+                -3.256627679
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                -0.12
+              ]
+            },
+            {
+              "id": "stop-socket-lh",
+              "partId": "body.structure.rear_lamp_stop_socket_lh",
+              "position": [
+                -0.777550012,
+                1.023000002,
+                -3.21013999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.2
+              ]
+            },
+            {
+              "id": "stop-bulb-lh",
+              "partId": "body.structure.rear_lamp_stop_bulb",
+              "position": [
+                -0.7775500000000001,
+                1.023,
+                -3.2341075862068966
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.13
+              ]
+            },
+            {
+              "id": "turn-socket-lh",
+              "partId": "body.structure.rear_lamp_turn_socket_lh",
+              "position": [
+                -0.811674982,
+                0.879000008,
+                -3.291525364
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.2
+              ]
+            },
+            {
+              "id": "turn-bulb-lh",
+              "partId": "body.structure.rear_lamp_turn_bulb",
+              "position": [
+                -0.811675,
+                0.879,
+                -3.3155799999999997
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.13
+              ]
+            },
+            {
+              "id": "reverse-socket-lh",
+              "partId": "body.structure.rear_lamp_reverse_socket_lh",
+              "position": [
+                -0.83829242,
+                0.747999996,
+                -3.363866568
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.2
+              ]
+            },
+            {
+              "id": "reverse-bulb-lh",
+              "partId": "body.structure.rear_lamp_reverse_bulb",
+              "position": [
+                -0.8382924242424243,
+                0.748,
+                -3.3879532240437156
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.13
+              ]
+            },
+            {
+              "id": "support-lh",
+              "partId": "body.structure.rear_lamp_support_lh",
+              "position": [
+                -0.802471966,
+                0.895000011,
+                -3.265520811
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0,
+                0.2
+              ]
+            },
+            {
+              "id": "stud-1-lh",
+              "partId": "body.structure.rear_lamp_stud_1_lh",
+              "position": [
+                -0.858522713,
+                0.819000006,
+                -3.318645358
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.21
+              ]
+            },
+            {
+              "id": "nut-1-lh",
+              "partId": "body.structure.rear_lamp_nut_1_lh",
+              "position": [
+                -0.858522743,
+                0.819000006,
+                -3.315743685
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.26
+              ]
+            },
+            {
+              "id": "stud-2-lh",
+              "partId": "body.structure.rear_lamp_stud_2_lh",
+              "position": [
+                -0.828125,
+                0.957000017,
+                -3.240869999
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.21
+              ]
+            },
+            {
+              "id": "nut-2-lh",
+              "partId": "body.structure.rear_lamp_nut_2_lh",
+              "position": [
+                -0.828125,
+                0.956999987,
+                -3.237972617
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0,
+                0.26
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Левая существующая боковина и форточка",
+          "instances": [
+            {
+              "id": "lh-context-0",
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.26,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "lh-context-1",
+              "partId": "body.structure.quarter_glass_lh",
+              "position": [
+                -0.855955631,
+                0.872499973,
+                -2.991688371
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0.14,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "case-lh",
+        "bezel-lh",
+        "gasket-lh",
+        "reverse-lens-lh",
+        "reverse-reflector-lh",
+        "turn-lens-lh",
+        "turn-reflector-lh",
+        "stop-lens-lh",
+        "stop-reflector-lh",
+        "stop-bulb-lh",
+        "turn-bulb-lh",
+        "reverse-bulb-lh",
+        "support-lh"
+      ]
     }
   ]
 }

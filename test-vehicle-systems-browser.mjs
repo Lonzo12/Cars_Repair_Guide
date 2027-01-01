@@ -127,6 +127,8 @@ try{
  await p.locator('[data-isolate-section="body-back-washer"]').click();await ready(23);
  await p.locator('[data-isolate-section="body-washer-supply"]').click();await ready(27);
  await p.locator('[data-isolate-section="body-washer-rear-line"]').click();await ready(47);
+ await p.locator('[data-isolate-section="body-rear-lamp-rh"]').click();await ready(24);
+ await p.locator('[data-isolate-section="body-rear-lamp-lh"]').click();await ready(24);
  await p.locator('#assembly-show-all').click();await ready(GLOBAL_COUNTS.physical);console.log(`all vehicle systems ${GLOBAL_COUNTS.physical} loaded`);
  await p.locator('#assembly-overview').click();await ready(GLOBAL_COUNTS.overview);
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot('vehicle-system-mobile');
