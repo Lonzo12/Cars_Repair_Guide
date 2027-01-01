@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,getAssembly,validateAssembly,filterParts,getVehicle,assemblyInstances} from './vehicle-registry.js';
-const expected={fuel_long_lines:56,underbody_fuel_exhaust:272,vehicle_systems:5781};
+const expected={fuel_long_lines:56,underbody_fuel_exhaust:272,vehicle_systems:5787};
 for(const [id,n] of Object.entries(expected))assert.equal(validateAssembly(vid,getAssembly(vid,id)),n);
-assert.equal(filterParts(getVehicle(vid)).length,2590);
+assert.equal(filterParts(getVehicle(vid)).length,2596);
 const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:['--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});
 const root=process.env.TEST_URL||'http://127.0.0.1:4173';
 try{
@@ -19,11 +19,11 @@ try{
  for(const [id,n] of [['exhaust_system',55],['fuel_tank',118],['fuel_long_lines',56],['evap_purge_system',28],['rear_axle_beam',15]]){
   await p.locator('[data-isolate-section="'+id+'"]').click();await ready(n);
  }
- await route('vehicle_systems',2997);
+ await route('vehicle_systems',3003);
  const whole=getAssembly(vid,'vehicle_systems');const mechanical=assemblyInstances(whole).filter(i=>whole.initialVisible.includes(i.id)&&!i.partId.startsWith('body.structure.')&&!i.partId.startsWith('electric.headlamp.')).length;
  await p.locator('#assembly-mechanical').click();await ready(mechanical);
  assert.equal(await p.locator('[data-instance-check="body-hood/panel"]').isChecked(),false);
- await p.locator('#assembly-overview').click();await ready(2997);
+ await p.locator('#assembly-overview').click();await ready(3003);
  assert.equal(await p.locator('[data-instance-check="body-hood/panel"]').isChecked(),true);
  console.log('MECHANICAL_PRESET_PASS',mechanical);
  const canvas=p.locator('.part-model-canvas');
@@ -108,12 +108,13 @@ try{
  await p.locator('[data-isolate-section="body-slide-trim-rh"]').click();await ready(30);await p.locator('[data-isolate-section="body-slide-trim-lh"]').click();await ready(30);
  await p.locator('[data-isolate-section="body-slide-switch-rh"]').click();await ready(27);await p.locator('[data-isolate-section="body-slide-switch-lh"]').click();await ready(27);
  await p.locator('[data-isolate-section="body-slide-protect-rh"]').click();await ready(13);await p.locator('[data-isolate-section="body-slide-protect-lh"]').click();await ready(13);
- await p.locator('#assembly-show-all').click();await ready(5781);console.log('all vehicle systems 5781 loaded');
- await p.locator('#assembly-overview').click();await ready(2997);
+ await p.locator('[data-isolate-section="body-aperture-seal-rh"]').click();await ready(8);await p.locator('[data-isolate-section="body-aperture-seal-lh"]').click();await ready(8);
+ await p.locator('#assembly-show-all').click();await ready(5787);console.log('all vehicle systems 5787 loaded');
+ await p.locator('#assembly-overview').click();await ready(3003);
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot('vehicle-system-mobile');
- await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await route('vehicle_systems',2997);await p.context().setOffline(false);
+ await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await route('vehicle_systems',3003);await p.context().setOffline(false);
  await p.goto(root+'/#engine');await p.waitForSelector('.motor-system-link');assert.equal(await p.locator('.motor-system-link').getAttribute('href'),assemblyHref(vid,'vehicle_systems'));assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot('vehicle-system-engine-link-mobile');
- await p.locator('.motor-system-link').click();await ready(2997);
+ await p.locator('.motor-system-link').click();await ready(3003);
  assert.deepEqual(errors,[]);
- console.log('VEHICLE_SYSTEMS_BROWSER_PASS: long lines, underbody, shared vehicle systems 5781, 2997 overview, 10 canonical exhaust aliases, mobile/offline and new original engine link');
+ console.log('VEHICLE_SYSTEMS_BROWSER_PASS: long lines, underbody, shared vehicle systems 5787, 3003 overview, 10 canonical exhaust aliases, mobile/offline and new original engine link');
 }finally{await b.close()}
