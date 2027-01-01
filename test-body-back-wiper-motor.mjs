@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_back_wiper_motor');
-for(const [x,n,vis,u] of [[a,60,29,40],[car,6080,3105,2673]]){
+for(const [x,n,vis,u] of [[a,60,29,40],[car,6098,3116,2689]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,vis);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2785);const np=parts.filter(p=>p.id.startsWith('body.structure.back_wiper_'));assert.equal(np.length,37);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2801);const np=parts.filter(p=>p.id.startsWith('body.structure.back_wiper_'));assert.equal(np.length,37);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),ids=new Map(whole.map(i=>[i.id,i]));
 for(const i of assemblyInstances(a)){const key='body-back-wiper/'+i.id,w=ids.get(car.physicalAliases[key]||key);assert(w,i.id);assert.equal(w.partId,i.partId);assert.deepEqual(w.position,i.position);assert.deepEqual(w.rotation,i.rotation)}
 assert.equal(car.sections.find(s=>s.id==='body-back-wiper').sharedInstanceIds.length,3);
@@ -39,5 +39,5 @@ try{
   await p.goto(root+'/'+partHref(vid,'body.structure.back_wiper_'+k));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');await shot(k)
  }
  assert.deepEqual(errors,[]);
- console.log('BODY_BACK_WIPER_MOTOR_BROWSER_PASS: 2785 catalogue models; 37 new models, 57 physical instances; three-point motor support, hollow reducer and cup, spindle, relay, educational internal gear and motor, canonical context, explode, mobile/offline');
+ console.log('BODY_BACK_WIPER_MOTOR_BROWSER_PASS: 2801 catalogue models; 37 new models, 57 physical instances; three-point motor support, hollow reducer and cup, spindle, relay, educational internal gear and motor, canonical context, explode, mobile/offline');
 }finally{await browser.close()}

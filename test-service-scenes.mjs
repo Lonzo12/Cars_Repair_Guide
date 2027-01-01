@@ -6,6 +6,7 @@ import {
   airScenes,
   batteryScenes,
   wiperScenes,
+  rearWiperScenes,
   lampScenes,
   washerScenes,
   ignitionScenes,
@@ -24,11 +25,13 @@ assert.equal(
   wiperScenes.length,
   guides.find((g) => g[0] === "wiper")[6].length,
 );
+assert.equal(rearWiperScenes.length, guides.find(g=>g[0]==="rear-wiper")[6].length);
 for (const spec of [
   ...oilScenes,
   ...airScenes,
   ...batteryScenes,
   ...wiperScenes,
+  ...rearWiperScenes,
   ...lampScenes,
   ...washerScenes,
   ...ignitionScenes,

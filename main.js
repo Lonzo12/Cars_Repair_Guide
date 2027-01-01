@@ -176,16 +176,16 @@ async function repair(g) {
       spec.info +
       "</p>" +
       '<button class="stage-open active" type="button">Показать этот шаг в 3D</button>' +
-      (["filter", "ignition"].includes(id)
+      (["filter", "ignition", "rear-wiper"].includes(id)
         ? '<a class="stage-assembly-link" href="' +
           assemblyHref(
             DEFAULT_VEHICLE_ID,
-            id === "filter" ? "air_cleaner_with_iat" : "ignition_on_head",
+            id === "filter" ? "air_cleaner_with_iat" : id === "rear-wiper" ? "body_back_wiper_arm" : "ignition_on_head",
           ) +
           '">' +
           (id === "filter"
             ? "Открыть полную разборную сборку впуска "
-            : "Открыть разборную систему зажигания ") +
+            : id === "rear-wiper" ? "Открыть разборную сборку заднего дворника " : "Открыть разборную систему зажигания ") +
           icon(Box) +
           "</a>"
         : "") +

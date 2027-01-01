@@ -131,11 +131,16 @@ finish('cover-screw',screw('rear_wiper.reducer_cover_screw',1.8,7.0,3.1,2.2),ref
 for j,(xx,yy) in enumerate(screwxy):reuse('cover-screw-'+str(j+1),'cover-screw',(xx,yy,-3382.05),'reducer',((j-1.5)*.04,.06,.10))
 # Output spindle, separate sleeve and molded outer weather boot visible on
 # the actual assembly. Shaft model uses illustrative surface serrations.
-shaft=[az('rear_wiper.output_spindle',4.45,70.4,(x,y,oz0+.2),br)]
+# The rear arm nut now has a narrower visible tip; retain the previous
+# canonical spindle centre/origin and main through-axis. Dimensions illustrative.
+shaft=[az('rear_wiper.output_spindle',4.45,59.2,(x,y,oz0+5.8),br),az('rear_wiper.smaller_external_threaded_tip',2.9,11.2,(x,y,oz0-29.4),br)]
 N=32;poly=[(x+(4.48 if k%2 else 4.95)*cos(2*pi*k/(N*2)),y+(4.48 if k%2 else 4.95)*sin(2*pi*k/(N*2))) for k in range(N*2)]
-serr=prism('rear_wiper.external_serrated_end_estimate',poly,br,oz0-32.5,oz0-22.0)
+serr=prism('rear_wiper.external_serrated_end_estimate',poly,br,oz0-24.1,oz0-16.1)
 shaft.append(serr)
-finish('output-spindle',shaft,ref+' (в составе)','Выходной вал заднего стеклоочистителя','Rear wiper output spindle','reducer',ex=(-.04,0,-.13))
+# Existing output-spindle origin came from the old bbox; preserve it.
+old_spindle=json.loads((P/'body_back_wiper_motor_positions.json').read_text())
+old_origin=next(i['p'] for i in old_spindle['instances'] if i['id']=='output-spindle')
+finish('output-spindle',shaft,ref+' (в составе)','Выходной вал заднего стеклоочистителя','Rear wiper output spindle','reducer',origin=tuple(v*1000 for v in old_origin),ex=(-.04,0,-.13))
 bush=ringz('rear_wiper.spindle_bronze_sleeve',4.65,6.15,18.0,(x,y,-3412.8),bronze)
 finish('spindle-bushing',[bush],ref+' (в составе; условная втулка)','Бронзовая направляющая втулка выходного вала','Rear wiper output spindle sleeve','reducer',ex=(-.06,.04,-.08))
 boot=lathe('rear_wiper.moulded_weather_boot',[(4.7,-12),(7.0,-12),(10.2,-7.5),(15,-4.8),(15,-2.2),(10.75,-1.7),(10.75,4.2),(7.2,5.6),(5.1,5.6)],(x,y,oz0),rub)

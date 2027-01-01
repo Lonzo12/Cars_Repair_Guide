@@ -206416,6 +206416,510 @@
         "relay-connector",
         "pigtail"
       ]
+    },
+    {
+      "id": "body_back_wiper_arm",
+      "title": "Поводок и щётка заднего стеклоочистителя Toyota Raum EXZ10",
+      "subtitle": "Каркасная щётка 400 мм · резиновая лента · поводок · шарнир",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция заднего поводка 85241-46010 и каркасной щётки 85242-60050 EXZ10 по EPC 8502, фото деталей и автомобиля 1999–2003, размер 400 мм по каталогу применяемости. Положение покоя влево от оси, раздельные каркас, балансиры, оси, резиновая лента и две пружинные пластины, условный U-адаптер, поводок с шарниром, пружиной, гайкой и крышкой. Геометрия, размеры (кроме номинала щётки), крепление, сечения, материалы и посадка оценочные; профиль конкретного заводского адаптера и рабочее движение не подтверждены. Не заводская CAD и не инструкция регулировки или ремонта. Сверять с VIN, руководством и реальными деталями.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-wiper-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/503/503fda3b270b23d352e2f9a802e3a3f6.png",
+        "https://www.asia-nsk.ru/parts/3903960/",
+        "https://www.toyotapartsdeal.com/oem/toyota~blade~assy~rear~wiper~85242-60050.html",
+        "https://commons.wikimedia.org/wiki/File:1999-2003_Toyota_Raum_rear.jpg",
+        "https://wiper.jp/TOYOTA/RAUM.html",
+        "https://masuma.parts/find-car-parts/toyota-raum-15l-5e-fe-exz10-1598/wiper-blades-13/?fromCMF=1"
+      ],
+      "direction": [
+        0.35,
+        0.27,
+        -1.3
+      ],
+      "groups": [
+        {
+          "id": "arm",
+          "title": "Поводок, шарнир, пружина, гайка",
+          "instances": [
+            {
+              "id": "arm-base",
+              "partId": "body.structure.back_blade_arm_base",
+              "position": [
+                -0.028777481,
+                0.621070027,
+                -3.453753471
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                -0.02,
+                -0.095
+              ]
+            },
+            {
+              "id": "arm-nut",
+              "partId": "body.structure.back_blade_arm_nut",
+              "position": [
+                -0.02045,
+                0.61500001,
+                -3.458953142
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.02,
+                -0.14
+              ]
+            },
+            {
+              "id": "arm-cover",
+              "partId": "body.structure.back_blade_arm_cover",
+              "position": [
+                -0.022365882,
+                0.616425604,
+                -3.457603335
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.07,
+                -0.16
+              ]
+            },
+            {
+              "id": "arm-shank",
+              "partId": "body.structure.back_blade_arm_shank",
+              "position": [
+                -0.140601797,
+                0.670701653,
+                -3.443540215
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                -0.1
+              ]
+            },
+            {
+              "id": "arm-hinge-pin",
+              "partId": "body.structure.back_blade_arm_hinge_pin",
+              "position": [
+                -0.040450001,
+                0.629999995,
+                -3.455603361
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.055,
+                0.065,
+                -0.06
+              ]
+            },
+            {
+              "id": "arm-spring",
+              "partId": "body.structure.back_blade_arm_spring",
+              "position": [
+                -0.074233495,
+                0.655307055,
+                -3.445275307
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "hook",
+              "partId": "body.structure.back_blade_hook",
+              "position": [
+                -0.266050011,
+                0.711999983,
+                -3.425959468
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.075,
+                -0.11
+              ]
+            }
+          ]
+        },
+        {
+          "id": "adapter",
+          "title": "U-адаптер и ось",
+          "instances": [
+            {
+              "id": "adapter-pin",
+              "partId": "body.structure.back_blade_adapter_pin",
+              "position": [
+                -0.27545,
+                0.712,
+                -3.425959531
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                0.045,
+                0.1
+              ]
+            },
+            {
+              "id": "adapter",
+              "partId": "body.structure.back_blade_adapter",
+              "position": [
+                -0.269649982,
+                0.712000012,
+                -3.425959587
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.075,
+                -0.075
+              ]
+            },
+            {
+              "id": "release-tab",
+              "partId": "body.structure.back_blade_release_tab",
+              "position": [
+                -0.256150007,
+                0.712000012,
+                -3.422459602
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.05,
+                0.065
+              ]
+            }
+          ]
+        },
+        {
+          "id": "blade",
+          "title": "Каркасная щётка 400 мм",
+          "instances": [
+            {
+              "id": "rubber",
+              "partId": "body.structure.back_blade_rubber",
+              "position": [
+                -0.275450006,
+                0.711999983,
+                -3.403791785
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.065,
+                -0.045
+              ]
+            },
+            {
+              "id": "backing-rail-1",
+              "partId": "body.structure.back_blade_backing_rail",
+              "position": [
+                -0.27545,
+                0.7089,
+                -3.395359531
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02,
+                -0.0403,
+                -0.035
+              ]
+            },
+            {
+              "id": "backing-rail-2",
+              "partId": "body.structure.back_blade_backing_rail",
+              "position": [
+                -0.27545,
+                0.7151,
+                -3.395359531
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.02,
+                0.0403,
+                -0.035
+              ]
+            },
+            {
+              "id": "main-yoke",
+              "partId": "body.structure.back_blade_main_yoke",
+              "position": [
+                -0.275450006,
+                0.711999983,
+                -3.422026396
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.055,
+                0.07
+              ]
+            },
+            {
+              "id": "secondary-lh",
+              "partId": "body.structure.back_blade_secondary_lh",
+              "position": [
+                -0.380449995,
+                0.711999983,
+                -3.408564925
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.075,
+                0.045
+              ]
+            },
+            {
+              "id": "secondary-rh",
+              "partId": "body.structure.back_blade_secondary_rh",
+              "position": [
+                -0.170450006,
+                0.711999983,
+                -3.412337303
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.075,
+                0.045
+              ]
+            },
+            {
+              "id": "rocker-pin-1",
+              "partId": "body.structure.back_blade_rocker_pin",
+              "position": [
+                -0.37945,
+                0.712,
+                -3.414338897
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.045,
+                0.1
+              ]
+            },
+            {
+              "id": "rocker-pin-2",
+              "partId": "body.structure.back_blade_rocker_pin",
+              "position": [
+                -0.17145,
+                0.712,
+                -3.417442014
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.045,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-context",
+          "title": "Существующая дверь, стекло и выходной вал",
+          "instances": [
+            {
+              "id": "existing-0",
+              "partId": "body.structure.back_door_outer_panel",
+              "position": [
+                -0.10345,
+                0.796500012,
+                -3.281939626
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.28
+              ]
+            },
+            {
+              "id": "existing-1",
+              "partId": "body.structure.back_glazing_pane",
+              "position": [
+                -0.10345,
+                0.895999998,
+                -3.288892031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                -0.24
+              ]
+            },
+            {
+              "id": "existing-2",
+              "partId": "body.structure.back_wiper_output_spindle",
+              "position": [
+                -0.02045,
+                0.61500001,
+                -3.430403233
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0,
+                -0.13
+              ]
+            },
+            {
+              "id": "existing-3",
+              "partId": "body.structure.back_wiper_spindle_boot",
+              "position": [
+                -0.02045,
+                0.61500001,
+                -3.43380332
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.02,
+                -0.14
+              ]
+            },
+            {
+              "id": "existing-4",
+              "partId": "body.structure.back_wiper_pivot_washer",
+              "position": [
+                -0.02045,
+                0.61500001,
+                -3.445803165
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.035,
+                -0.12
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "arm-base",
+        "arm-nut",
+        "arm-cover",
+        "arm-shank",
+        "arm-hinge-pin",
+        "arm-spring",
+        "hook",
+        "adapter-pin",
+        "adapter",
+        "release-tab",
+        "rubber",
+        "backing-rail-1",
+        "backing-rail-2",
+        "main-yoke",
+        "secondary-lh",
+        "secondary-rh",
+        "rocker-pin-1",
+        "rocker-pin-2"
+      ]
     }
   ]
 }

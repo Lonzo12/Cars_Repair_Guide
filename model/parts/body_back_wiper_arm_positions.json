@@ -1,0 +1,496 @@
+{
+  "assets": {
+    "rubber": {
+      "ref": "85214-10100",
+      "ru": "Резиновая лента задней щётки 400 мм",
+      "en": "400 mm rear wiper rubber refill with rail grooves"
+    },
+    "backing-rail": {
+      "ref": "85224-10200",
+      "ru": "Пружинная пластина резиновой ленты заднего дворника",
+      "en": "Rear wiper blade spring steel backing rail"
+    },
+    "main-yoke": {
+      "ref": "85242-60050 (в составе)",
+      "ru": "Основной штампованный каркас задней щётки",
+      "en": "Rear blade main stamped bridge and adapter clevis"
+    },
+    "secondary-lh": {
+      "ref": "85242-60050 (в составе)",
+      "ru": "Вторичный балансир щётки левый",
+      "en": "Rear blade secondary rocker lh"
+    },
+    "secondary-rh": {
+      "ref": "85242-60050 (в составе)",
+      "ru": "Вторичный балансир щётки правый",
+      "en": "Rear blade secondary rocker rh"
+    },
+    "rocker-pin": {
+      "ref": "85242-60050 (в составе)",
+      "ru": "Заклёпка оси балансира щётки",
+      "en": "Rear blade rocker pivot rivet"
+    },
+    "adapter-pin": {
+      "ref": "85242-60050 (в составе)",
+      "ru": "Поперечная ось адаптера щётки",
+      "en": "Rear blade adapter pivot pin"
+    },
+    "adapter": {
+      "ref": "85242-60050 (условный U-адаптер)",
+      "ru": "Адаптер U-образного крючка задней щётки",
+      "en": "Illustrative rear wiper U-hook adapter"
+    },
+    "release-tab": {
+      "ref": "85242-60050 (условный фиксатор)",
+      "ru": "Язычок фиксатора адаптера задней щётки",
+      "en": "Illustrative adapter release tab"
+    },
+    "arm-base": {
+      "ref": "85241-46010 (в составе)",
+      "ru": "Шлицевая головка и неподвижная вилка поводка",
+      "en": "Rear arm splined mounting head and pivot clevis"
+    },
+    "arm-nut": {
+      "ref": "90179-06158",
+      "ru": "Гайка крепления заднего поводка",
+      "en": "Rear wiper arm flange nut"
+    },
+    "arm-cover": {
+      "ref": "85292-44020",
+      "ru": "Защитная крышка головки заднего поводка",
+      "en": "Rear wiper arm hollow head cap"
+    },
+    "arm-shank": {
+      "ref": "85241-46010 (в составе)",
+      "ru": "Подвижный штампованный поводок заднего стеклоочистителя",
+      "en": "Rear wiper tapered hinged pressed arm"
+    },
+    "arm-hinge-pin": {
+      "ref": "85241-46010 (в составе)",
+      "ru": "Ось шарнира поводка",
+      "en": "Rear wiper arm hinge pivot shaft"
+    },
+    "arm-spring": {
+      "ref": "85241-46010 (в составе; пружина условна)",
+      "ru": "Витая пружина прижима поводка",
+      "en": "Illustrative rear wiper arm extension spring"
+    },
+    "hook": {
+      "ref": "85241-46010 (в составе; пример U 9x3)",
+      "ru": "U-образный крючок заднего поводка",
+      "en": "Illustrative 9x3 open J hook"
+    }
+  },
+  "instances": [
+    {
+      "id": "rubber",
+      "asset": "rubber",
+      "p": [
+        -0.275450006,
+        0.711999983,
+        -3.403791785
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        -0.065,
+        -0.045
+      ],
+      "group": "blade",
+      "visible": true
+    },
+    {
+      "id": "backing-rail-1",
+      "asset": "backing-rail",
+      "p": [
+        -0.27545,
+        0.7089,
+        -3.395359531
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.02,
+        -0.0403,
+        -0.035
+      ],
+      "group": "blade",
+      "visible": true
+    },
+    {
+      "id": "backing-rail-2",
+      "asset": "backing-rail",
+      "p": [
+        -0.27545,
+        0.7151,
+        -3.395359531
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.02,
+        0.0403,
+        -0.035
+      ],
+      "group": "blade",
+      "visible": true
+    },
+    {
+      "id": "main-yoke",
+      "asset": "main-yoke",
+      "p": [
+        -0.275450006,
+        0.711999983,
+        -3.422026396
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        0.055,
+        0.07
+      ],
+      "group": "blade",
+      "visible": true
+    },
+    {
+      "id": "secondary-lh",
+      "asset": "secondary-lh",
+      "p": [
+        -0.380449995,
+        0.711999983,
+        -3.408564925
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.085,
+        0.075,
+        0.045
+      ],
+      "group": "blade",
+      "visible": true
+    },
+    {
+      "id": "secondary-rh",
+      "asset": "secondary-rh",
+      "p": [
+        -0.170450006,
+        0.711999983,
+        -3.412337303
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.085,
+        0.075,
+        0.045
+      ],
+      "group": "blade",
+      "visible": true
+    },
+    {
+      "id": "rocker-pin-1",
+      "asset": "rocker-pin",
+      "p": [
+        -0.37945,
+        0.712,
+        -3.414338897
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.06,
+        0.045,
+        0.1
+      ],
+      "group": "blade",
+      "visible": true
+    },
+    {
+      "id": "rocker-pin-2",
+      "asset": "rocker-pin",
+      "p": [
+        -0.17145,
+        0.712,
+        -3.417442014
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.06,
+        0.045,
+        0.1
+      ],
+      "group": "blade",
+      "visible": true
+    },
+    {
+      "id": "adapter-pin",
+      "asset": "adapter-pin",
+      "p": [
+        -0.27545,
+        0.712,
+        -3.425959531
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.015,
+        0.045,
+        0.1
+      ],
+      "group": "adapter",
+      "visible": true
+    },
+    {
+      "id": "adapter",
+      "asset": "adapter",
+      "p": [
+        -0.269649982,
+        0.712000012,
+        -3.425959587
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.03,
+        0.075,
+        -0.075
+      ],
+      "group": "adapter",
+      "visible": true
+    },
+    {
+      "id": "release-tab",
+      "asset": "release-tab",
+      "p": [
+        -0.256150007,
+        0.712000012,
+        -3.422459602
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.065,
+        0.05,
+        0.065
+      ],
+      "group": "adapter",
+      "visible": true
+    },
+    {
+      "id": "arm-base",
+      "asset": "arm-base",
+      "p": [
+        -0.028777481,
+        0.621070027,
+        -3.453753471
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.05,
+        -0.02,
+        -0.095
+      ],
+      "group": "arm",
+      "visible": true
+    },
+    {
+      "id": "arm-nut",
+      "asset": "arm-nut",
+      "p": [
+        -0.02045,
+        0.61500001,
+        -3.458953142
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.065,
+        -0.02,
+        -0.14
+      ],
+      "group": "arm",
+      "visible": true
+    },
+    {
+      "id": "arm-cover",
+      "asset": "arm-cover",
+      "p": [
+        -0.022365882,
+        0.616425604,
+        -3.457603335
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.085,
+        0.07,
+        -0.16
+      ],
+      "group": "arm",
+      "visible": true
+    },
+    {
+      "id": "arm-shank",
+      "asset": "arm-shank",
+      "p": [
+        -0.140601797,
+        0.670701653,
+        -3.443540215
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        0.1,
+        -0.1
+      ],
+      "group": "arm",
+      "visible": true
+    },
+    {
+      "id": "arm-hinge-pin",
+      "asset": "arm-hinge-pin",
+      "p": [
+        -0.040450001,
+        0.629999995,
+        -3.455603361
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.055,
+        0.065,
+        -0.06
+      ],
+      "group": "arm",
+      "visible": true
+    },
+    {
+      "id": "arm-spring",
+      "asset": "arm-spring",
+      "p": [
+        -0.074233495,
+        0.655307055,
+        -3.445275307
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        -0.09,
+        0.06
+      ],
+      "group": "arm",
+      "visible": true
+    },
+    {
+      "id": "hook",
+      "asset": "hook",
+      "p": [
+        -0.266050011,
+        0.711999983,
+        -3.425959468
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.04,
+        0.075,
+        -0.11
+      ],
+      "group": "arm",
+      "visible": true
+    }
+  ],
+  "datum": {
+    "pivot": [
+      -20.450000000000003,
+      615,
+      -3430.6032845091613
+    ],
+    "bladeCenter": [
+      -275.45,
+      712,
+      -3395.3595310159926
+    ],
+    "bladeLength": 400.0,
+    "rockerPivots": [
+      -104,
+      104
+    ],
+    "hinge": [
+      -40.45000076293945,
+      630.0,
+      -3455.603271484375
+    ],
+    "hingeAxis": [
+      -0.6000000238418579,
+      -0.800000011920929,
+      0.0
+    ],
+    "adapter": [
+      -275.45,
+      712,
+      -3425.9595310159925
+    ]
+  }
+}

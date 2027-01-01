@@ -1,3 +1,4 @@
+import { Vector3, Quaternion, Euler } from "three";
 import {
   DEFAULT_VEHICLE_ID,
   getAssembly,
@@ -1582,6 +1583,62 @@ export const ignitionScenes = [
   },
 ];
 
+// Rear wiper replacement: original catalogue models and physical poses,
+// separately from the front-only tutorial. The illustrated angle and
+// separation show general operation, not factory movement or a tested latch.
+const rearArm = getAssembly(DEFAULT_VEHICLE_ID, "body_back_wiper_arm");
+const rearPhysical = assemblyInstances(rearArm);
+const rearPart = (name) => "body.structure.back_blade_" + name;
+const rearBladeMoved = new Set(["rubber","backing_rail","main_yoke","secondary_lh","secondary_rh","rocker_pin","adapter_pin","adapter","release_tab"].map(rearPart));
+const rearMoving = new Set([...rearBladeMoved, rearPart("arm_shank"), rearPart("hook")]);
+const rearHinge = new Vector3(...rearPhysical.find((i) => i.id === "arm-hinge-pin").position);
+// Use the model's approximate common-frame hinge axis; do not force a
+// specific real service angle or claim spring deformation.
+const rearRaise = new Quaternion().setFromAxisAngle(new Vector3(-.6,-.8,0), .38);
+const rearOffset = (v) => new Vector3(...v).applyQuaternion(rearRaise).toArray();
+const rearSlide = rearOffset([.031,0,0]), rearClear = rearOffset([0,0,-.065]), rearRelease = rearOffset([0,0,-.004]);
+function rearPoses({raised=false, detail=false, removed=false}={}) {
+  const out = {};
+  for (const i of rearPhysical) {
+    const part=getPart(DEFAULT_VEHICLE_ID,i.partId);
+    if (detail && !rearMoving.has(i.partId)) continue;
+    if (raised && i.partId === rearPart("arm_spring")) continue;
+    if (!serviceParts[part.id]) serviceParts[part.id]={title:part.nameRu,file:part.asset.split("/").at(-1)};
+    const p=new Vector3(...i.position), r=new Quaternion().setFromEuler(new Euler(...i.rotation,"XYZ"));
+    if (raised && rearMoving.has(i.partId)) {
+      p.sub(rearHinge).applyQuaternion(rearRaise).add(rearHinge);
+      r.premultiply(rearRaise);
+    }
+    if (removed && rearBladeMoved.has(i.partId)) {
+      p.add(new Vector3(...rearSlide)).add(new Vector3(...rearClear));
+      if (i.partId===rearPart("release_tab")) p.add(new Vector3(...rearRelease));
+    }
+    (out[i.partId]??=[]).push({position:p.toArray(),rotation:new Euler().setFromQuaternion(r,"XYZ").toArray().slice(0,3)});
+  }
+  return out;
+}
+function rearScene(opts,props) {
+  const instances=rearPoses(opts);
+  return {mode:5,ids:Object.keys(instances),instances,direction:[.35,.27,-1.3],fitScale:1.22,displayMirrorX:true,...props};
+}
+const rearRemovalMotion={},rearInstallMotion={};
+for(const id of rearBladeMoved) {
+  const release=id===rearPart("release_tab");
+  rearRemovalMotion[id]={segments:[
+    ...(release?[{offset:rearRelease,to:.2}]:[]),
+    {offset:rearSlide,from:.2,to:.56},{offset:rearClear,from:.56,to:1}
+  ]};
+  rearInstallMotion[id]={segments:[
+    {offset:rearClear.map(x=>-x),to:.45},{offset:rearSlide.map(x=>-x),from:.45,to:.82},
+    ...(release?[{offset:rearRelease.map(x=>-x),from:.82}]:[])
+  ]};
+}
+export const rearWiperScenes=[
+  rearScene({}, {title:"Задняя щётка 400 мм в положении покоя",info:"EPC EXZ10: поводок 85241-46010, щётка 85242-60050. Номинал 400 мм по таблице применяемости для 2000 года. Сверяйте фактический замок и длину, выключите зажигание."}),
+  rearScene({raised:true},{title:"Придерживайте отведённый поводок",info:"Учебная статическая поза: пружина не моделирует деформацию. Не принимайте показанный угол за реальный допустимый ход. Положите полотенце и удерживайте поводок, не оставляйте его без щётки поднятым."}),
+  rearScene({raised:true,detail:true},{title:"Освобождение задней щётки",info:"На условном U-крючке показано разнесение щётки и адаптера после освобождения фиксатора. Не точная кинематическая симуляция: сверяйте фактический замок и инструкцию изготовителя. Удерживайте поводок.",motion:{title:"Учебное снятие щётки",labelStart:"Зафиксирована",labelEnd:"Снята",items:rearRemovalMotion}}),
+  rearScene({raised:true,detail:true,removed:true},{title:"Возврат щётки к крючку и проверка фиксации",info:"Условный обратный ход модели. Фактический адаптер фиксируйте по его инструкции; проверьте закрепление лёгким движением, опускайте рычаг плавно и проверяйте только на мокром стекле.",motion:{title:"Учебная установка щётки",labelStart:"Снята",labelEnd:"Зафиксирована",items:rearInstallMotion}})
+];
 const scenesByGuide = {
   ignition: ignitionScenes,
   washer: washerScenes,
@@ -1590,6 +1647,7 @@ const scenesByGuide = {
   filter: airScenes,
   battery: batteryScenes,
   wiper: wiperScenes,
+  "rear-wiper": rearWiperScenes,
 };
 export function getStepScene(guideId, n) {
   return scenesByGuide[guideId]?.[n] || null;
