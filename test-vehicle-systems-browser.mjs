@@ -146,6 +146,7 @@ try{
  await p.locator('[data-isolate-section="body-seat-cushions-lh"]').click();await ready(15);
  await p.locator('[data-isolate-section="body-seat-backs-rh"]').click();await ready(16);
  await p.locator('[data-isolate-section="body-seat-backs-lh"]').click();await ready(16);
+ await p.locator('[data-isolate-section="body-rear-seat-cushion"]').click();await ready(16);
  await p.locator('[data-isolate-section="body-seat-trim-rh"]').click();await ready(8);
  await p.locator('[data-isolate-section="body-seat-trim-lh"]').click();await ready(8);
  await p.locator('[data-isolate-section="body-headrests-rh"]').click();await ready(6);

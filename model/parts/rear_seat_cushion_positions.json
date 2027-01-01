@@ -1,0 +1,411 @@
+{
+  "assets": {
+    "frame": {
+      "ru": "Проволочный каркас сплошной подушки заднего сиденья (реконструкция)",
+      "en": "Continuous rear cushion welded perimeter frame",
+      "ref": "Внутренняя часть 71460-46140-B0; форма и материал оценочные",
+      "origin": [
+        0,
+        238,
+        0
+      ]
+    },
+    "spring": {
+      "ru": "Опорная зигзагообразная проволока задней подушки (схема)",
+      "en": "Illustrative rear cushion suspension wire",
+      "ref": "Внутренняя часть 71460-46140-B0; число и форма не подтверждены",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "frame-loop": {
+      "ru": "П-образная скоба каркаса задней подушки (реконструкция)",
+      "en": "Rear bench frame retaining loop",
+      "ref": "Внутренняя часть 71460-46140-B0; условная геометрия",
+      "origin": [
+        0,
+        209,
+        0
+      ]
+    },
+    "lock-hook": {
+      "ru": "Фиксатор подушки заднего сиденья",
+      "en": "Rear seat cushion lock hook",
+      "ref": "72693-20040",
+      "origin": [
+        0,
+        190,
+        0
+      ]
+    },
+    "pad": {
+      "ru": "Сплошная формованная подушка заднего сиденья SEPA",
+      "en": "Continuous rear seat cushion foam pad SEPA",
+      "ref": "71503-46011",
+      "origin": [
+        0,
+        313,
+        0
+      ]
+    },
+    "cover": {
+      "ru": "Тканевый чехол сплошной задней подушки (серый тип F)",
+      "en": "Continuous Type F rear cushion fabric cover",
+      "ref": "71075-46140-B0",
+      "origin": [
+        0,
+        313,
+        0
+      ]
+    }
+  },
+  "instances": [
+    {
+      "id": "frame",
+      "asset": "frame",
+      "p": [
+        -0.10345,
+        0.238,
+        -2.128
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "center",
+      "group": "frame",
+      "ex": [
+        0,
+        -0.18,
+        0
+      ]
+    },
+    {
+      "id": "spring-0",
+      "asset": "spring",
+      "p": [
+        -0.50345,
+        0.238,
+        -2.128
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "center",
+      "group": "support",
+      "ex": [
+        -0.2,
+        0.09,
+        0
+      ]
+    },
+    {
+      "id": "spring-1",
+      "asset": "spring",
+      "p": [
+        -0.40345,
+        0.238,
+        -2.128
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "center",
+      "group": "support",
+      "ex": [
+        -0.15,
+        0.09,
+        0
+      ]
+    },
+    {
+      "id": "spring-2",
+      "asset": "spring",
+      "p": [
+        -0.30345,
+        0.238,
+        -2.128
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "center",
+      "group": "support",
+      "ex": [
+        -0.1,
+        0.09,
+        0
+      ]
+    },
+    {
+      "id": "spring-3",
+      "asset": "spring",
+      "p": [
+        -0.20345,
+        0.238,
+        -2.128
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "center",
+      "group": "support",
+      "ex": [
+        -0.05,
+        0.09,
+        0
+      ]
+    },
+    {
+      "id": "spring-4",
+      "asset": "spring",
+      "p": [
+        -0.10345,
+        0.238,
+        -2.128
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "center",
+      "group": "support",
+      "ex": [
+        0.0,
+        0.09,
+        0
+      ]
+    },
+    {
+      "id": "spring-5",
+      "asset": "spring",
+      "p": [
+        -0.00345,
+        0.238,
+        -2.128
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "center",
+      "group": "support",
+      "ex": [
+        0.05,
+        0.09,
+        0
+      ]
+    },
+    {
+      "id": "spring-6",
+      "asset": "spring",
+      "p": [
+        0.09655,
+        0.238,
+        -2.128
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "center",
+      "group": "support",
+      "ex": [
+        0.1,
+        0.09,
+        0
+      ]
+    },
+    {
+      "id": "spring-7",
+      "asset": "spring",
+      "p": [
+        0.19655,
+        0.238,
+        -2.128
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "center",
+      "group": "support",
+      "ex": [
+        0.15,
+        0.09,
+        0
+      ]
+    },
+    {
+      "id": "spring-8",
+      "asset": "spring",
+      "p": [
+        0.29655,
+        0.238,
+        -2.128
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "center",
+      "group": "support",
+      "ex": [
+        0.2,
+        0.09,
+        0
+      ]
+    },
+    {
+      "id": "frame-loop-lh",
+      "asset": "frame-loop",
+      "p": [
+        -0.42345,
+        0.209,
+        -1.935
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "loops",
+      "ex": [
+        -0.08959999999999999,
+        -0.15,
+        0
+      ]
+    },
+    {
+      "id": "lock-hook-lh",
+      "asset": "lock-hook",
+      "p": [
+        -0.42345,
+        0.19,
+        -1.935
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "hooks",
+      "ex": [
+        -0.1056,
+        -0.25,
+        0
+      ]
+    },
+    {
+      "id": "frame-loop-rh",
+      "asset": "frame-loop",
+      "p": [
+        0.21655,
+        0.209,
+        -1.935
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "loops",
+      "ex": [
+        0.08959999999999999,
+        -0.15,
+        0
+      ]
+    },
+    {
+      "id": "lock-hook-rh",
+      "asset": "lock-hook",
+      "p": [
+        0.21655,
+        0.19,
+        -1.935
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "hooks",
+      "ex": [
+        0.1056,
+        -0.25,
+        0
+      ]
+    },
+    {
+      "id": "pad",
+      "asset": "pad",
+      "p": [
+        -0.10345,
+        0.313,
+        -2.128
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "center",
+      "group": "pad",
+      "ex": [
+        0,
+        0.18,
+        0
+      ]
+    },
+    {
+      "id": "cover",
+      "asset": "cover",
+      "p": [
+        -0.10345,
+        0.313,
+        -2.128
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "center",
+      "group": "cover",
+      "ex": [
+        0,
+        0.36,
+        0
+      ]
+    }
+  ],
+  "datum": {
+    "cushionCenterZ": -2128,
+    "hookCentersX": [
+      -320,
+      320
+    ],
+    "hookZ": -1935,
+    "frameY": 238
+  }
+}

@@ -208087,9 +208087,9 @@
               "id": "rear-sill",
               "partId": "body.washer.rear_line_rear_sill",
               "position": [
-                -0.679457545,
-                0.249902464,
-                -1.890509486
+                -0.679457575,
+                0.217496663,
+                -1.88995409
               ],
               "rotation": [
                 0,
@@ -208106,9 +208106,9 @@
               "id": "left-quarter",
               "partId": "body.washer.rear_line_left_quarter",
               "position": [
-                -0.675170779,
-                0.400224999,
-                -2.723749757
+                -0.675544053,
+                0.356440797,
+                -2.725034237
               ],
               "rotation": [
                 0,
@@ -208208,13 +208208,13 @@
               "partId": "body.washer.rear_line_straight_joint",
               "position": [
                 -0.615,
-                0.29,
+                0.215,
                 -2.25
               ],
               "rotation": [
-                -1.1723046701014357,
-                0.0018690203255019092,
-                1.57000943927781
+                -1.5554229657750431,
+                1.2992416487033462e-05,
+                1.5716413853096425
               ],
               "explode": [
                 0,
@@ -208371,14 +208371,14 @@
               "id": "clip-4",
               "partId": "body.washer.rear_line_route_clip",
               "position": [
-                -0.732910645,
-                0.221734039,
-                -1.776254761
+                -0.733230408,
+                0.221780945,
+                -1.77022522
               ],
               "rotation": [
-                -1.5788177364250686,
-                0.0004270148767941246,
-                1.5176132793169526
+                -1.5783651260286202,
+                0.0004035858546980081,
+                1.5175254845969466
               ],
               "explode": [
                 0,
@@ -208390,14 +208390,14 @@
               "id": "clip-5",
               "partId": "body.washer.rear_line_route_clip",
               "position": [
-                -0.630332214,
-                0.227802628,
-                -2.067698975
+                -0.63179187,
+                0.213114212,
+                -2.061525146
               ],
               "rotation": [
-                -1.235759734374607,
-                -0.07381853261895022,
-                1.3620511792457002
+                -1.5602315298219827,
+                -0.002635008445120719,
+                1.3263782790233534
               ],
               "explode": [
                 0,
@@ -208409,13 +208409,13 @@
               "id": "clip-6",
               "partId": "body.washer.rear_line_route_clip",
               "position": [
-                -0.675382324,
-                0.424665222,
-                -2.532030518
+                -0.653349365,
+                0.397198761,
+                -2.469858398
               ],
               "rotation": [
-                -2.867834763517419,
-                1.2651084524445322,
+                -2.346873483291593,
+                1.3285354448662796,
                 -3.141592653589793
               ],
               "explode": [
@@ -208428,14 +208428,14 @@
               "id": "clip-7",
               "partId": "body.washer.rear_line_route_clip",
               "position": [
-                -0.73618335,
-                0.501217133,
-                -2.883057861
+                -0.735,
+                0.505,
+                -2.85
               ],
               "rotation": [
-                2.9926800804887486,
-                1.5427989647853861,
-                -3.1415926369556417
+                3.070416787361304,
+                1.5272659645399795,
+                -3.141592653589793
               ],
               "explode": [
                 0,
@@ -254839,6 +254839,1203 @@
         "protector-lh-inner-front",
         "lower-lh-inner",
         "upper-lh-inner"
+      ]
+    },
+    {
+      "id": "body_rear_seat_cushion",
+      "title": "Сплошная подушка заднего сиденья SEPA",
+      "subtitle": "Сплошная подушка · чехол · каркас · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная 3D-реконструкция сплошной нижней подушки заднего сиденья X/SEPA Type F EXZ10 (07.1999–04.2002). EPC 710579P: сборка 71460-46140-B0, чехол 71075-46140-B0, подушка 71503-46011, два фиксатора 72693-20040. Не PB или FD. Каркас, опорные проволоки и П-образные скобы выделены как отдельные условные внутренние элементы; точное количество опорных проволок и конструкция креплений не подтверждены. Серый тканый материал, контуры и размеры оценочные. Крепления подогнаны к существующей учебной компоновке пола, не к измеренному кузову. Не заводская CAD, не спецификация прочности или инструкция по ремонту. Проверить модификацию и крепления по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/rear-seat-seat-track?model_dir=146110",
+        "https://xparts.kbsr.co.jp/catalog/M/f70/f7028958657e5f4d02a99ec92ca39557.png",
+        "https://autoparts.toyota.com/products/product/hook-rr-seat-cushio-7269320040",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/"
+      ],
+      "direction": [
+        1.2,
+        1.15,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "frame",
+          "title": "Проволочный каркас",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-frame",
+              "partId": "body.structure.rear_seat_cushion_frame",
+              "position": [
+                -0.10345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "support",
+          "title": "Опорные проволоки",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-spring-0",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.50345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-1",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.40345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-2",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.30345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-3",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.20345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-4",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.10345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-5",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.00345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-6",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                0.09655,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-7",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                0.19655,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-8",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                0.29655,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.09,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "loops",
+          "title": "П-образные скобы каркаса",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-frame-loop-lh",
+              "partId": "body.structure.rear_seat_cushion_frame_loop",
+              "position": [
+                -0.42345,
+                0.209,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08959999999999999,
+                -0.15,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-frame-loop-rh",
+              "partId": "body.structure.rear_seat_cushion_frame_loop",
+              "position": [
+                0.21655,
+                0.209,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08959999999999999,
+                -0.15,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hooks",
+          "title": "Два фиксатора в поперечине пола",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-lock-hook-lh",
+              "partId": "body.structure.rear_seat_cushion_lock_hook",
+              "position": [
+                -0.42345,
+                0.19,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1056,
+                -0.25,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-lock-hook-rh",
+              "partId": "body.structure.rear_seat_cushion_lock_hook",
+              "position": [
+                0.21655,
+                0.19,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1056,
+                -0.25,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pad",
+          "title": "Формованная сплошная подушка",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-pad",
+              "partId": "body.structure.rear_seat_cushion_pad",
+              "position": [
+                -0.10345,
+                0.313,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cover",
+          "title": "Серый тканевый чехол",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-cover",
+              "partId": "body.structure.rear_seat_cushion_cover",
+              "position": [
+                -0.10345,
+                0.313,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.36,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-seat-cushion-cover",
+        "rear-seat-cushion-lock-hook-lh",
+        "rear-seat-cushion-lock-hook-rh"
+      ]
+    },
+    {
+      "id": "body_rear_seat_cushion_frame",
+      "title": "Каркас и фиксаторы задней подушки",
+      "subtitle": "Сплошная подушка · чехол · каркас · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная 3D-реконструкция сплошной нижней подушки заднего сиденья X/SEPA Type F EXZ10 (07.1999–04.2002). EPC 710579P: сборка 71460-46140-B0, чехол 71075-46140-B0, подушка 71503-46011, два фиксатора 72693-20040. Не PB или FD. Каркас, опорные проволоки и П-образные скобы выделены как отдельные условные внутренние элементы; точное количество опорных проволок и конструкция креплений не подтверждены. Серый тканый материал, контуры и размеры оценочные. Крепления подогнаны к существующей учебной компоновке пола, не к измеренному кузову. Не заводская CAD, не спецификация прочности или инструкция по ремонту. Проверить модификацию и крепления по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/rear-seat-seat-track?model_dir=146110",
+        "https://xparts.kbsr.co.jp/catalog/M/f70/f7028958657e5f4d02a99ec92ca39557.png",
+        "https://autoparts.toyota.com/products/product/hook-rr-seat-cushio-7269320040",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/"
+      ],
+      "direction": [
+        1.2,
+        1.15,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "frame",
+          "title": "Проволочный каркас",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-frame",
+              "partId": "body.structure.rear_seat_cushion_frame",
+              "position": [
+                -0.10345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "support",
+          "title": "Опорные проволоки",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-spring-0",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.50345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-1",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.40345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-2",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.30345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-3",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.20345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-4",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.10345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-5",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.00345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-6",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                0.09655,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-7",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                0.19655,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-8",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                0.29655,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.09,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "loops",
+          "title": "П-образные скобы каркаса",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-frame-loop-lh",
+              "partId": "body.structure.rear_seat_cushion_frame_loop",
+              "position": [
+                -0.42345,
+                0.209,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08959999999999999,
+                -0.15,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-frame-loop-rh",
+              "partId": "body.structure.rear_seat_cushion_frame_loop",
+              "position": [
+                0.21655,
+                0.209,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08959999999999999,
+                -0.15,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hooks",
+          "title": "Два фиксатора в поперечине пола",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-lock-hook-lh",
+              "partId": "body.structure.rear_seat_cushion_lock_hook",
+              "position": [
+                -0.42345,
+                0.19,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1056,
+                -0.25,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-lock-hook-rh",
+              "partId": "body.structure.rear_seat_cushion_lock_hook",
+              "position": [
+                0.21655,
+                0.19,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1056,
+                -0.25,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-seat-cushion-frame",
+        "rear-seat-cushion-spring-0",
+        "rear-seat-cushion-spring-1",
+        "rear-seat-cushion-spring-2",
+        "rear-seat-cushion-spring-3",
+        "rear-seat-cushion-spring-4",
+        "rear-seat-cushion-spring-5",
+        "rear-seat-cushion-spring-6",
+        "rear-seat-cushion-spring-7",
+        "rear-seat-cushion-spring-8",
+        "rear-seat-cushion-frame-loop-lh",
+        "rear-seat-cushion-frame-loop-rh",
+        "rear-seat-cushion-lock-hook-lh",
+        "rear-seat-cushion-lock-hook-rh"
+      ]
+    },
+    {
+      "id": "body_rear_seat_cushion_mounted",
+      "title": "Подушка заднего сиденья на полу кузова",
+      "subtitle": "Сплошная подушка · чехол · каркас · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная 3D-реконструкция сплошной нижней подушки заднего сиденья X/SEPA Type F EXZ10 (07.1999–04.2002). EPC 710579P: сборка 71460-46140-B0, чехол 71075-46140-B0, подушка 71503-46011, два фиксатора 72693-20040. Не PB или FD. Каркас, опорные проволоки и П-образные скобы выделены как отдельные условные внутренние элементы; точное количество опорных проволок и конструкция креплений не подтверждены. Серый тканый материал, контуры и размеры оценочные. Крепления подогнаны к существующей учебной компоновке пола, не к измеренному кузову. Не заводская CAD, не спецификация прочности или инструкция по ремонту. Проверить модификацию и крепления по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/rear-seat-seat-track?model_dir=146110",
+        "https://xparts.kbsr.co.jp/catalog/M/f70/f7028958657e5f4d02a99ec92ca39557.png",
+        "https://autoparts.toyota.com/products/product/hook-rr-seat-cushio-7269320040",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/"
+      ],
+      "direction": [
+        1.2,
+        1.15,
+        1.5
+      ],
+      "groups": [
+        {
+          "id": "frame",
+          "title": "Проволочный каркас",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-frame",
+              "partId": "body.structure.rear_seat_cushion_frame",
+              "position": [
+                -0.10345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "support",
+          "title": "Опорные проволоки",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-spring-0",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.50345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-1",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.40345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-2",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.30345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-3",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.20345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-4",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.10345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-5",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.00345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-6",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                0.09655,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-7",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                0.19655,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-8",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                0.29655,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.09,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "loops",
+          "title": "П-образные скобы каркаса",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-frame-loop-lh",
+              "partId": "body.structure.rear_seat_cushion_frame_loop",
+              "position": [
+                -0.42345,
+                0.209,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08959999999999999,
+                -0.15,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-frame-loop-rh",
+              "partId": "body.structure.rear_seat_cushion_frame_loop",
+              "position": [
+                0.21655,
+                0.209,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08959999999999999,
+                -0.15,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hooks",
+          "title": "Два фиксатора в поперечине пола",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-lock-hook-lh",
+              "partId": "body.structure.rear_seat_cushion_lock_hook",
+              "position": [
+                -0.42345,
+                0.19,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1056,
+                -0.25,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-lock-hook-rh",
+              "partId": "body.structure.rear_seat_cushion_lock_hook",
+              "position": [
+                0.21655,
+                0.19,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1056,
+                -0.25,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pad",
+          "title": "Формованная сплошная подушка",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-pad",
+              "partId": "body.structure.rear_seat_cushion_pad",
+              "position": [
+                -0.10345,
+                0.313,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cover",
+          "title": "Серый тканевый чехол",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-cover",
+              "partId": "body.structure.rear_seat_cushion_cover",
+              "position": [
+                -0.10345,
+                0.313,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.36,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "floor",
+          "title": "Поперечины и крепления пола кузова",
+          "instances": [
+            {
+              "id": "body-floor/center-pan",
+              "partId": "body.structure.floor_center_pan",
+              "position": [
+                -0.10345,
+                0.11675,
+                -2.0779
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.42,
+                0
+              ],
+              "sourceAssembly": "body_floor_structure",
+              "sourceInstanceId": "center-pan",
+              "sectionExplode": [
+                0,
+                0.23,
+                0
+              ]
+            },
+            {
+              "id": "body-floor/rear-cross-front",
+              "partId": "body.structure.floor_rear_cross_front",
+              "position": [
+                -0.10345,
+                0.177774,
+                -2.15
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.42,
+                0
+              ],
+              "sourceAssembly": "body_floor_structure",
+              "sourceInstanceId": "rear-cross-front",
+              "sectionExplode": [
+                0,
+                0.23,
+                0
+              ]
+            },
+            {
+              "id": "body-floor/rear-seat-mount-reinforcement",
+              "partId": "body.structure.floor_rear_seat_mount_reinforcement",
+              "position": [
+                -0.10345,
+                0.163195,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.42,
+                0
+              ],
+              "sourceAssembly": "body_floor_structure",
+              "sourceInstanceId": "rear-seat-mount-reinforcement",
+              "sectionExplode": [
+                0,
+                0.23,
+                0
+              ]
+            },
+            {
+              "id": "body-floor/rear-seat-hinge-bracket-one",
+              "partId": "body.structure.floor_rear_seat_hinge_bracket_one",
+              "position": [
+                -0.23345,
+                0.1653,
+                -1.855
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.42,
+                0
+              ],
+              "sourceAssembly": "body_floor_structure",
+              "sourceInstanceId": "rear-seat-hinge-bracket-one",
+              "sectionExplode": [
+                0,
+                0.23,
+                0
+              ]
+            },
+            {
+              "id": "body-floor/rear-seat-hinge-bracket-two",
+              "partId": "body.structure.floor_rear_seat_hinge_bracket_two",
+              "position": [
+                0.02655,
+                0.1653,
+                -1.855
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.42,
+                0
+              ],
+              "sourceAssembly": "body_floor_structure",
+              "sourceInstanceId": "rear-seat-hinge-bracket-two",
+              "sectionExplode": [
+                0,
+                0.23,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-seat-cushion-cover",
+        "rear-seat-cushion-lock-hook-lh",
+        "rear-seat-cushion-lock-hook-rh",
+        "body-floor/center-pan",
+        "body-floor/rear-seat-mount-reinforcement",
+        "body-floor/rear-cross-front",
+        "body-floor/rear-seat-hinge-bracket-one",
+        "body-floor/rear-seat-hinge-bracket-two"
       ]
     }
   ]
