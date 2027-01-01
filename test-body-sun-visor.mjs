@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_sun_visors_and_grips'),v=getAssembly(vid,'body_sun_visors'),h=getAssembly(vid,'body_assist_grips');
-for(const [x,n,vis,u] of [[a,42,37,25],[v,25,22,20],[h,18,15,6],[car,6098,3116,2689]]){
+for(const [x,n,vis,u] of [[a,42,37,25],[v,25,22,20],[h,18,15,6],[car,6115,3126,2706]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,vis);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2801);const np=parts.filter(p=>p.id.startsWith('body.structure.sun_visor_'));assert.equal(np.length,20);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2818);const np=parts.filter(p=>p.id.startsWith('body.structure.sun_visor_'));assert.equal(np.length,20);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),ids=new Map(whole.map(i=>[i.id,i]));
 for(const x of [a,v,h])for(const i of assemblyInstances(x)){const key='body-sun-visor/'+i.id,w=ids.get(car.physicalAliases[key]||key);assert(w,i.id);assert.equal(w.partId,i.partId);assert.deepEqual(w.position,i.position);assert.deepEqual(w.rotation,i.rotation)}
 for(const [key,n] of [['grip',3],['grip_cover',6],['grip_screw',6],['visor_screw',6]])assert.equal(whole.filter(i=>i.partId==='body.structure.sun_visor_'+key).length,n);
@@ -35,5 +35,5 @@ try{
   await p.goto(root+'/'+partHref(vid,'body.structure.sun_visor_'+k));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');await shot(k)
  }
  assert.deepEqual(errors,[]);
- console.log('BODY_SUN_VISOR_BROWSER_PASS: 2801 catalogue models; 20 new models, 37 physical instances; both visors, three passenger grips, canonical context, explode, mobile/offline');
+ console.log('BODY_SUN_VISOR_BROWSER_PASS: 2818 catalogue models; 20 new models, 37 physical instances; both visors, three passenger grips, canonical context, explode, mobile/offline');
 }finally{await browser.close()}

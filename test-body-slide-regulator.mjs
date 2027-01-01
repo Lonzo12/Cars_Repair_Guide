@@ -3,10 +3,10 @@ import fs from 'node:fs';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_slide_regulator'),r=getAssembly(vid,'body_slide_regulator_rh'),l=getAssembly(vid,'body_slide_regulator_lh');
-for(const [x,n,v,u] of [[a,214,116,103],[r,107,58,68],[l,107,58,68],[car,6098,3116,2689]]){
+for(const [x,n,v,u] of [[a,214,116,103],[r,107,58,68],[l,107,58,68],[car,6115,3126,2706]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2801);
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2818);
 const np=parts.filter(p=>p.id.startsWith('body.structure.slide_regulator_'));assert.equal(np.length,89);
 for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(a);
@@ -34,5 +34,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(58);await p.context().setOffline(false);
  await p.goto(root+'/'+partHref(vid,'body.structure.slide_regulator_guide_rh'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert.deepEqual(errors,[]);
- console.log('BODY_SLIDE_REGULATOR_BROWSER_PASS: 2801 catalog models, 89 models including 22 new; 198 physical instances and 16 canonical door contexts; single bowed rails, distinct carriages, cable drum, sheaves, hollow sheaths, cables, hardware and angled hollow motor can and separately selectable internals; local assemblies, explode, mobile and offline');
+ console.log('BODY_SLIDE_REGULATOR_BROWSER_PASS: 2818 catalog models, 89 models including 22 new; 198 physical instances and 16 canonical door contexts; single bowed rails, distinct carriages, cable drum, sheaves, hollow sheaths, cables, hardware and angled hollow motor can and separately selectable internals; local assemblies, explode, mobile and offline');
 }finally{await browser.close()}

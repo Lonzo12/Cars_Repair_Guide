@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_headlining');
-for(const [x,n,v,u] of [[a,41,25,26],[car,6098,3116,2689]]){
+for(const [x,n,v,u] of [[a,41,25,26],[car,6115,3126,2706]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2801);const np=parts.filter(p=>p.id.startsWith('body.structure.headlining_'));assert.equal(np.length,10);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2818);const np=parts.filter(p=>p.id.startsWith('body.structure.headlining_'));assert.equal(np.length,10);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(a),ids=new Map(whole.map(i=>[i.id,i]));
 for(const i of all){const key='body-headlining/'+i.id,v=ids.get(car.physicalAliases[key]||key);assert(v,i.id);assert.equal(v.partId,i.partId);assert.deepEqual(v.position,i.position);assert.deepEqual(v.rotation,i.rotation)}
 assert.equal(all.filter(i=>i.id.startsWith('existing-')).length,16);assert.equal(car.sections.find(i=>i.id==='body-headlining').sharedInstanceIds.length,16);
@@ -26,5 +26,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(25);await p.context().setOffline(false);
  await p.goto(root+'/'+partHref(vid,'body.structure.headlining_spacer_front_rh'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');await p.setViewportSize({width:1440,height:1024});await shot('spacer');assert.deepEqual(errors,[]);
- console.log('BODY_HEADLINING_BROWSER_PASS: 2801 catalogue models; 10 new models, 25 physical instances, 16 canonical reused context parts; RHD, explode, mobile/offline');
+ console.log('BODY_HEADLINING_BROWSER_PASS: 2818 catalogue models; 10 new models, 25 physical instances, 16 canonical reused context parts; RHD, explode, mobile/offline');
 }finally{await browser.close()}

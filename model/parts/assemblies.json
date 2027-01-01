@@ -206920,6 +206920,513 @@
         "rocker-pin-1",
         "rocker-pin-2"
       ]
+    },
+    {
+      "id": "body_back_washer",
+      "title": "Омыватель стекла задней двери Toyota Raum EXZ10",
+      "subtitle": "Верхняя форсунка · внутренние шланги · соединители · клапан · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция заднего омывателя EXZ10 по каталогу 850244-F и фото Toyota Raum 2000. Центральная верхняя форсунка 85395-46010, шланг вдоль левой рамки и нижней части распашной двери к правому краю, соединители, корпус клапана, клипсы и защитные обкладки. Сечения и длины, точные места клипс, форма жиклёра и уплотнения оценочные; не заводская CAD, не проверенные параметры струи, давления, гидравлики или схема установки. Путь от бачка до двери будет добавлен отдельно; сверять детали и маршруты с VIN и руководством.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-washer-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/122/122eeb92558af41c51bb8ba8d234f210.png",
+        "https://www.picknbuy24.com/detail/?refno=0120109877",
+        "https://www.beforward.jp/toyota/raum/bf19777/id/13229/",
+        "https://www.toyotapartsdeal.com/oem/toyota~nozzle~rr~washer~a~85395-46010.html"
+      ],
+      "direction": [
+        0.35,
+        0.27,
+        1.3
+      ],
+      "groups": [
+        {
+          "id": "nozzle",
+          "title": "Форсунка, уплотнение и концевой шланг",
+          "instances": [
+            {
+              "id": "nozzle",
+              "partId": "body.structure.back_washer_nozzle",
+              "position": [
+                -0.10345,
+                1.139999986,
+                -3.147121429
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.05,
+                -0.06
+              ]
+            },
+            {
+              "id": "nozzle-seal",
+              "partId": "body.structure.back_washer_nozzle_seal",
+              "position": [
+                -0.103449997,
+                1.139999986,
+                -3.14898026
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0.025,
+                -0.045
+              ]
+            },
+            {
+              "id": "nozzle-hose",
+              "partId": "body.structure.back_washer_nozzle_hose",
+              "position": [
+                -0.157750282,
+                1.140000045,
+                -3.128183484
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                0.075
+              ]
+            },
+            {
+              "id": "upper-joint",
+              "partId": "body.structure.back_washer_upper_joint",
+              "position": [
+                -0.22445,
+                1.140000045,
+                -3.123121381
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.09
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nozzle-detail",
+          "title": "Жиклёр форсунки (условное устройство)",
+          "instances": [
+            {
+              "id": "jet-insert",
+              "partId": "body.structure.back_washer_jet_insert",
+              "position": [
+                -0.103449997,
+                1.138249576,
+                -3.156912804
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.03,
+                -0.045
+              ]
+            }
+          ]
+        },
+        {
+          "id": "route",
+          "title": "Ветви шлангов задней двери и соединения",
+          "instances": [
+            {
+              "id": "upper-door-hose",
+              "partId": "body.structure.back_washer_upper_door_hose",
+              "position": [
+                -0.503511459,
+                0.879591346,
+                -3.258103132
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                0.11
+              ]
+            },
+            {
+              "id": "left-joint",
+              "partId": "body.structure.back_washer_left_joint",
+              "position": [
+                -0.636544436,
+                0.617726862,
+                -3.394280314
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.09
+              ]
+            },
+            {
+              "id": "lower-door-hose",
+              "partId": "body.structure.back_washer_lower_door_hose",
+              "position": [
+                -0.076860279,
+                0.542452469,
+                -3.367714643
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.07,
+                0.13
+              ]
+            },
+            {
+              "id": "check-valve",
+              "partId": "body.structure.back_washer_check_valve",
+              "position": [
+                0.480631068,
+                0.517424375,
+                -3.344133973
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.04,
+                0.1
+              ]
+            },
+            {
+              "id": "hinge-hose",
+              "partId": "body.structure.back_washer_hinge_hose",
+              "position": [
+                0.518897399,
+                0.579423368,
+                -3.333946943
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.03,
+                0.13
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mounts",
+          "title": "Защитные обкладки и клипсы",
+          "instances": [
+            {
+              "id": "upper-packing",
+              "partId": "body.structure.back_washer_upper_packing",
+              "position": [
+                -0.687138706,
+                1.06813395,
+                -3.156814337
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.1
+              ]
+            },
+            {
+              "id": "lower-packing",
+              "partId": "body.structure.back_washer_lower_packing",
+              "position": [
+                -0.177262276,
+                0.469569832,
+                -3.354980111
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.1
+              ]
+            },
+            {
+              "id": "clip-1",
+              "partId": "body.structure.back_washer_clip_1",
+              "position": [
+                -0.628706515,
+                1.134044826,
+                -3.134951472
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.12
+              ]
+            },
+            {
+              "id": "clip-2",
+              "partId": "body.structure.back_washer_clip_2",
+              "position": [
+                -0.69338423,
+                1.050983727,
+                -3.170307398
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.12
+              ]
+            },
+            {
+              "id": "clip-3",
+              "partId": "body.structure.back_washer_clip_3",
+              "position": [
+                -0.546262503,
+                0.524562478,
+                -3.349861264
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.12
+              ]
+            },
+            {
+              "id": "clip-4",
+              "partId": "body.structure.back_washer_clip_4",
+              "position": [
+                0.18281886,
+                0.469923183,
+                -3.356929302
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.12
+              ]
+            },
+            {
+              "id": "clip-5",
+              "partId": "body.structure.back_washer_clip_5",
+              "position": [
+                0.52191484,
+                0.565947413,
+                -3.34136343
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-context",
+          "title": "Существующая задняя дверь и стекло",
+          "instances": [
+            {
+              "id": "existing-0",
+              "partId": "body.structure.back_door_outer_panel",
+              "position": [
+                -0.10345,
+                0.796500012,
+                -3.281939626
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.28
+              ]
+            },
+            {
+              "id": "existing-1",
+              "partId": "body.structure.back_door_inner_panel",
+              "position": [
+                -0.10345,
+                0.796499997,
+                -3.260500908
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.06,
+                0.24
+              ]
+            },
+            {
+              "id": "existing-2",
+              "partId": "body.structure.back_door_upper_reinforcement",
+              "position": [
+                -0.10345,
+                1.138000011,
+                -3.13988328
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.23,
+                0.17
+              ]
+            },
+            {
+              "id": "existing-3",
+              "partId": "body.structure.back_glazing_pane",
+              "position": [
+                -0.10345,
+                0.895999998,
+                -3.288892031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                -0.24
+              ]
+            },
+            {
+              "id": "existing-4",
+              "partId": "body.structure.back_hinges_door_leaf_lower",
+              "position": [
+                0.574925005,
+                0.504999995,
+                -3.39102757
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.055,
+                0,
+                -0.055
+              ]
+            },
+            {
+              "id": "existing-5",
+              "partId": "body.structure.back_glazing_upper_moulding",
+              "position": [
+                -0.103450015,
+                1.120545208,
+                -3.156625748
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                -0.12
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "nozzle",
+        "nozzle-seal",
+        "nozzle-hose",
+        "upper-joint",
+        "jet-insert",
+        "upper-door-hose",
+        "left-joint",
+        "lower-door-hose",
+        "check-valve",
+        "hinge-hose",
+        "upper-packing",
+        "lower-packing",
+        "clip-1",
+        "clip-2",
+        "clip-3",
+        "clip-4",
+        "clip-5"
+      ]
     }
   ]
 }

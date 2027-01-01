@@ -189,7 +189,11 @@ def cross_hat(n,y0,w,L,zoff,rise,mat):
 # above the rounded bottom hem. Real bolt/clip apertures in beams.
 header=cross_hat('back-door.upper_header_formed_channel',1138,490,10,12,8,rein)
 triang(header)
-# Garnish slots remain in the inner stamping; this formed rail is solid.
+# Real central passage for rear washer inlet/terminal hose.
+c=zhole('_rear_washer_hose_through_header',CX,1140,5.2,depth=48)
+bpy.context.view_layer.objects.active=header
+mod=header.modifiers.new('Pierced rear washer passage','BOOLEAN');mod.object=c;mod.operation='DIFFERENCE';mod.solver='FAST';mod.use_self=True
+bpy.ops.object.modifier_apply(modifier=mod.name);bpy.data.objects.remove(c,do_unlink=True)
 finish('upper-reinforcement',[header],ref,'Внутренняя поперечина верхней рамки задней двери','Formed upper window header reinforcement','reinforcement',ex=(0,.23,.17))
 bottomrail=cross_hat('back-door.lower_formed_channel',465,594,16,11,14,rein)
 triang(bottomrail)
