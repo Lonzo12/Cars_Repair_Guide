@@ -189282,6 +189282,170 @@
               ]
             }
           ]
+        },
+        {
+          "id": "rh-switch-context",
+          "title": "Каноническая задняя кнопка стеклоподъёмника правой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-switch-bezel-rh",
+              "partId": "body.structure.slide_switch_bezel",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.038,
+                0.036,
+                0
+              ]
+            },
+            {
+              "id": "existing-switch-rocker-rh",
+              "partId": "body.structure.slide_switch_rocker",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.058,
+                0.087,
+                0.01
+              ]
+            },
+            {
+              "id": "existing-switch-case-rh",
+              "partId": "body.structure.slide_switch_case",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.004,
+                -0.018,
+                0
+              ]
+            },
+            {
+              "id": "existing-switch-carrier-rh",
+              "partId": "body.structure.slide_switch_carrier",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02,
+                0.006,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-switch-context",
+          "title": "Каноническая задняя кнопка стеклоподъёмника левой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-switch-bezel-lh",
+              "partId": "body.structure.slide_switch_bezel",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.038,
+                0.036,
+                0
+              ]
+            },
+            {
+              "id": "existing-switch-rocker-lh",
+              "partId": "body.structure.slide_switch_rocker",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.058,
+                0.087,
+                -0.01
+              ]
+            },
+            {
+              "id": "existing-switch-case-lh",
+              "partId": "body.structure.slide_switch_case",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.004,
+                -0.018,
+                0
+              ]
+            },
+            {
+              "id": "existing-switch-carrier-lh",
+              "partId": "body.structure.slide_switch_carrier",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.02,
+                0.006,
+                0
+              ]
+            }
+          ]
         }
       ],
       "initialVisible": [
@@ -189332,7 +189496,15 @@
         "existing-end-cap-lh",
         "existing-lever-lh",
         "existing-anti-rattle-lh",
-        "existing-escutcheon-lh"
+        "existing-escutcheon-lh",
+        "existing-switch-bezel-rh",
+        "existing-switch-rocker-rh",
+        "existing-switch-case-rh",
+        "existing-switch-carrier-rh",
+        "existing-switch-bezel-lh",
+        "existing-switch-rocker-lh",
+        "existing-switch-case-lh",
+        "existing-switch-carrier-lh"
       ]
     },
     {
@@ -189876,6 +190048,88 @@
               ]
             }
           ]
+        },
+        {
+          "id": "rh-switch-context",
+          "title": "Каноническая задняя кнопка стеклоподъёмника правой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-switch-bezel-rh",
+              "partId": "body.structure.slide_switch_bezel",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.038,
+                0.036,
+                0
+              ]
+            },
+            {
+              "id": "existing-switch-rocker-rh",
+              "partId": "body.structure.slide_switch_rocker",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.058,
+                0.087,
+                0.01
+              ]
+            },
+            {
+              "id": "existing-switch-case-rh",
+              "partId": "body.structure.slide_switch_case",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.004,
+                -0.018,
+                0
+              ]
+            },
+            {
+              "id": "existing-switch-carrier-rh",
+              "partId": "body.structure.slide_switch_carrier",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02,
+                0.006,
+                0
+              ]
+            }
+          ]
         }
       ],
       "initialVisible": [
@@ -189902,7 +190156,11 @@
         "existing-end-cap-rh",
         "existing-lever-rh",
         "existing-anti-rattle-rh",
-        "existing-escutcheon-rh"
+        "existing-escutcheon-rh",
+        "existing-switch-bezel-rh",
+        "existing-switch-rocker-rh",
+        "existing-switch-case-rh",
+        "existing-switch-carrier-rh"
       ]
     },
     {
@@ -190446,6 +190704,88 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lh-switch-context",
+          "title": "Каноническая задняя кнопка стеклоподъёмника левой сдвижной двери",
+          "instances": [
+            {
+              "id": "existing-switch-bezel-lh",
+              "partId": "body.structure.slide_switch_bezel",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.038,
+                0.036,
+                0
+              ]
+            },
+            {
+              "id": "existing-switch-rocker-lh",
+              "partId": "body.structure.slide_switch_rocker",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.058,
+                0.087,
+                -0.01
+              ]
+            },
+            {
+              "id": "existing-switch-case-lh",
+              "partId": "body.structure.slide_switch_case",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.004,
+                -0.018,
+                0
+              ]
+            },
+            {
+              "id": "existing-switch-carrier-lh",
+              "partId": "body.structure.slide_switch_carrier",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.02,
+                0.006,
+                0
+              ]
+            }
+          ]
         }
       ],
       "initialVisible": [
@@ -190472,7 +190812,2306 @@
         "existing-end-cap-lh",
         "existing-lever-lh",
         "existing-anti-rattle-lh",
-        "existing-escutcheon-lh"
+        "existing-escutcheon-lh",
+        "existing-switch-bezel-lh",
+        "existing-switch-rocker-lh",
+        "existing-switch-case-lh",
+        "existing-switch-carrier-lh"
+      ]
+    },
+    {
+      "id": "body_slide_switches",
+      "title": "Кнопки стеклоподъёмников задних сдвижных дверей Toyota Raum EXZ10",
+      "subtitle": "Утопленная клавиша · рамка · корпус · фиксаторы · условные контакты",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция отдельной задней кнопки EXZ10: каталог подтверждает блок 84810-10020-B7, фотографии снятой кнопки семейства B4 показывают полукруглый тёмно-серый ободок, утопленную качающуюся клавишу, светлый корпус, пружинные металлические фиксаторы и боковой разъём. Внутренние контакты, штифт, пружины и размеры оценочные, для визуального изучения; пять условных контактов без заводской распиновки, схемы, номиналов или воспроизведения работы. Не заводская CAD и не руководство по ремонту.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/switch-relay-computer-05-1997-front-rear-door-roof-9705",
+        "https://autoparts.sparkstoyota.com/products/product/switch-assy-power-window-regulator-8481010020b7",
+        "https://www.farpost.ru/vladivostok/zapchasti/blok-upravlenija-steklopodjemnikami-toyota-raum-8481010020b4-exz10-zadnij-levyj-g18055320584.html"
+      ],
+      "direction": [
+        1.4,
+        0.55,
+        0.9
+      ],
+      "groups": [
+        {
+          "id": "rh-outer",
+          "title": "Рамка, качающаяся клавиша и ось правой двери",
+          "instances": [
+            {
+              "id": "bezel-rh",
+              "partId": "body.structure.slide_switch_bezel",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.038,
+                0.036,
+                0
+              ]
+            },
+            {
+              "id": "rocker-rh",
+              "partId": "body.structure.slide_switch_rocker",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.058,
+                0.087,
+                0.01
+              ]
+            },
+            {
+              "id": "pivot-rh",
+              "partId": "body.structure.slide_switch_pivot",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.043,
+                0.073,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-housing",
+          "title": "Корпус, основание и штампованные пружинные фиксаторы правой двери",
+          "instances": [
+            {
+              "id": "case-rh",
+              "partId": "body.structure.slide_switch_case",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.004,
+                -0.018,
+                0
+              ]
+            },
+            {
+              "id": "clip-a-rh",
+              "partId": "body.structure.slide_switch_spring_clip",
+              "position": [
+                0.659512247,
+                0.5641,
+                -1.808
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.021,
+                0.036,
+                0.021
+              ]
+            },
+            {
+              "id": "clip-b-rh",
+              "partId": "body.structure.slide_switch_spring_clip",
+              "position": [
+                0.659512247,
+                0.5399,
+                -1.808
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.021,
+                -0.036,
+                -0.021
+              ]
+            },
+            {
+              "id": "base-rh",
+              "partId": "body.structure.slide_switch_base",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.044,
+                -0.046,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-mechanism",
+          "title": "Направляющая, толкатели и возвратные пружины правой двери",
+          "instances": [
+            {
+              "id": "carrier-rh",
+              "partId": "body.structure.slide_switch_carrier",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02,
+                0.006,
+                0
+              ]
+            },
+            {
+              "id": "plunger-0-rh",
+              "partId": "body.structure.slide_switch_plunger",
+              "position": [
+                0.664362247,
+                0.552,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.033,
+                0.02,
+                -0.016
+              ]
+            },
+            {
+              "id": "spring-0-rh",
+              "partId": "body.structure.slide_switch_return_spring",
+              "position": [
+                0.665262247,
+                0.552,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.015,
+                0.012,
+                -0.0224
+              ]
+            },
+            {
+              "id": "plunger-1-rh",
+              "partId": "body.structure.slide_switch_plunger",
+              "position": [
+                0.664362247,
+                0.552,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.033,
+                0.02,
+                0.016
+              ]
+            },
+            {
+              "id": "spring-1-rh",
+              "partId": "body.structure.slide_switch_return_spring",
+              "position": [
+                0.665262247,
+                0.552,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.015,
+                0.012,
+                0.0224
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-contacts",
+          "title": "Условные раздельные контакты правой двери",
+          "instances": [
+            {
+              "id": "bridge-0-rh",
+              "partId": "body.structure.slide_switch_contact_bridge",
+              "position": [
+                0.668662247,
+                0.552,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                -0.008,
+                -0.028
+              ]
+            },
+            {
+              "id": "fixed-0-0-rh",
+              "partId": "body.structure.slide_switch_fixed_contact",
+              "position": [
+                0.670092247,
+                0.5487,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                -0.0412,
+                -0.028
+              ]
+            },
+            {
+              "id": "fixed-0-1-rh",
+              "partId": "body.structure.slide_switch_fixed_contact",
+              "position": [
+                0.670092247,
+                0.5553,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                -0.0148,
+                -0.028
+              ]
+            },
+            {
+              "id": "bridge-1-rh",
+              "partId": "body.structure.slide_switch_contact_bridge",
+              "position": [
+                0.668662247,
+                0.552,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                -0.008,
+                0.028
+              ]
+            },
+            {
+              "id": "fixed-1-0-rh",
+              "partId": "body.structure.slide_switch_fixed_contact",
+              "position": [
+                0.670092247,
+                0.5487,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                -0.0412,
+                0.028
+              ]
+            },
+            {
+              "id": "fixed-1-1-rh",
+              "partId": "body.structure.slide_switch_fixed_contact",
+              "position": [
+                0.670092247,
+                0.5553,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                -0.0148,
+                0.028
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-connector",
+          "title": "Боковой корпус, клеммы и ответная колодка правой двери",
+          "instances": [
+            {
+              "id": "connector-rh",
+              "partId": "body.structure.slide_switch_connector",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.008,
+                0.004,
+                0.055
+              ]
+            },
+            {
+              "id": "plug-rh",
+              "partId": "body.structure.slide_switch_plug",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                0.005,
+                0.087
+              ]
+            },
+            {
+              "id": "terminal-0-rh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                0.667512247,
+                0.5476,
+                -1.7848
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.012,
+                -0.013200000000000002,
+                0.069
+              ]
+            },
+            {
+              "id": "terminal-1-rh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                0.667512247,
+                0.5498,
+                -1.7848
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.012,
+                -0.006600000000000001,
+                0.069
+              ]
+            },
+            {
+              "id": "terminal-2-rh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                0.667512247,
+                0.552,
+                -1.7848
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.012,
+                0.0,
+                0.069
+              ]
+            },
+            {
+              "id": "terminal-3-rh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                0.667512247,
+                0.5542,
+                -1.7848
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.012,
+                0.006600000000000001,
+                0.069
+              ]
+            },
+            {
+              "id": "terminal-4-rh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                0.667512247,
+                0.5564,
+                -1.7848
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.012,
+                0.013200000000000002,
+                0.069
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-outer",
+          "title": "Рамка, качающаяся клавиша и ось левой двери",
+          "instances": [
+            {
+              "id": "bezel-lh",
+              "partId": "body.structure.slide_switch_bezel",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.038,
+                0.036,
+                0
+              ]
+            },
+            {
+              "id": "rocker-lh",
+              "partId": "body.structure.slide_switch_rocker",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.058,
+                0.087,
+                -0.01
+              ]
+            },
+            {
+              "id": "pivot-lh",
+              "partId": "body.structure.slide_switch_pivot",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.043,
+                0.073,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-housing",
+          "title": "Корпус, основание и штампованные пружинные фиксаторы левой двери",
+          "instances": [
+            {
+              "id": "case-lh",
+              "partId": "body.structure.slide_switch_case",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.004,
+                -0.018,
+                0
+              ]
+            },
+            {
+              "id": "clip-a-lh",
+              "partId": "body.structure.slide_switch_spring_clip",
+              "position": [
+                -0.866412247,
+                0.5641,
+                -1.808
+              ],
+              "rotation": [
+                1.5707963267948966,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.021,
+                0.036,
+                -0.021
+              ]
+            },
+            {
+              "id": "clip-b-lh",
+              "partId": "body.structure.slide_switch_spring_clip",
+              "position": [
+                -0.866412247,
+                0.5399,
+                -1.808
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.021,
+                -0.036,
+                0.021
+              ]
+            },
+            {
+              "id": "base-lh",
+              "partId": "body.structure.slide_switch_base",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.044,
+                -0.046,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-mechanism",
+          "title": "Направляющая, толкатели и возвратные пружины левой двери",
+          "instances": [
+            {
+              "id": "carrier-lh",
+              "partId": "body.structure.slide_switch_carrier",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.02,
+                0.006,
+                0
+              ]
+            },
+            {
+              "id": "plunger-0-lh",
+              "partId": "body.structure.slide_switch_plunger",
+              "position": [
+                -0.871262247,
+                0.552,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.033,
+                0.02,
+                0.016
+              ]
+            },
+            {
+              "id": "spring-0-lh",
+              "partId": "body.structure.slide_switch_return_spring",
+              "position": [
+                -0.872162247,
+                0.552,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.015,
+                0.012,
+                0.0224
+              ]
+            },
+            {
+              "id": "plunger-1-lh",
+              "partId": "body.structure.slide_switch_plunger",
+              "position": [
+                -0.871262247,
+                0.552,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.033,
+                0.02,
+                -0.016
+              ]
+            },
+            {
+              "id": "spring-1-lh",
+              "partId": "body.structure.slide_switch_return_spring",
+              "position": [
+                -0.872162247,
+                0.552,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.015,
+                0.012,
+                -0.0224
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-contacts",
+          "title": "Условные раздельные контакты левой двери",
+          "instances": [
+            {
+              "id": "bridge-0-lh",
+              "partId": "body.structure.slide_switch_contact_bridge",
+              "position": [
+                -0.875562247,
+                0.552,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.015,
+                -0.008,
+                0.028
+              ]
+            },
+            {
+              "id": "fixed-0-0-lh",
+              "partId": "body.structure.slide_switch_fixed_contact",
+              "position": [
+                -0.876992247,
+                0.5487,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.032,
+                -0.0412,
+                0.028
+              ]
+            },
+            {
+              "id": "fixed-0-1-lh",
+              "partId": "body.structure.slide_switch_fixed_contact",
+              "position": [
+                -0.876992247,
+                0.5553,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.032,
+                -0.0148,
+                0.028
+              ]
+            },
+            {
+              "id": "bridge-1-lh",
+              "partId": "body.structure.slide_switch_contact_bridge",
+              "position": [
+                -0.875562247,
+                0.552,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.015,
+                -0.008,
+                -0.028
+              ]
+            },
+            {
+              "id": "fixed-1-0-lh",
+              "partId": "body.structure.slide_switch_fixed_contact",
+              "position": [
+                -0.876992247,
+                0.5487,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.032,
+                -0.0412,
+                -0.028
+              ]
+            },
+            {
+              "id": "fixed-1-1-lh",
+              "partId": "body.structure.slide_switch_fixed_contact",
+              "position": [
+                -0.876992247,
+                0.5553,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.032,
+                -0.0148,
+                -0.028
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-connector",
+          "title": "Боковой корпус, клеммы и ответная колодка левой двери",
+          "instances": [
+            {
+              "id": "connector-lh",
+              "partId": "body.structure.slide_switch_connector",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.008,
+                0.004,
+                -0.055
+              ]
+            },
+            {
+              "id": "plug-lh",
+              "partId": "body.structure.slide_switch_plug",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.015,
+                0.005,
+                -0.087
+              ]
+            },
+            {
+              "id": "terminal-0-lh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                -0.874412247,
+                0.5476,
+                -1.8312
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.012,
+                -0.013200000000000002,
+                -0.069
+              ]
+            },
+            {
+              "id": "terminal-1-lh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                -0.874412247,
+                0.5498,
+                -1.8312
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.012,
+                -0.006600000000000001,
+                -0.069
+              ]
+            },
+            {
+              "id": "terminal-2-lh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                -0.874412247,
+                0.552,
+                -1.8312
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.012,
+                0.0,
+                -0.069
+              ]
+            },
+            {
+              "id": "terminal-3-lh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                -0.874412247,
+                0.5542,
+                -1.8312
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.012,
+                0.006600000000000001,
+                -0.069
+              ]
+            },
+            {
+              "id": "terminal-4-lh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                -0.874412247,
+                0.5564,
+                -1.8312
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.012,
+                0.013200000000000002,
+                -0.069
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующая карта и внутренняя панель правой двери",
+          "instances": [
+            {
+              "id": "existing-card-rh",
+              "partId": "body.structure.slide_trim_card_rh",
+              "position": [
+                0.634013206,
+                0.438950002,
+                -2.021215141
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.rear_slide_door_inner_rh",
+              "position": [
+                0.674680203,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующая карта и внутренняя панель левой двери",
+          "instances": [
+            {
+              "id": "existing-card-lh",
+              "partId": "body.structure.slide_trim_card_lh",
+              "position": [
+                -0.840913206,
+                0.438950002,
+                -2.021215141
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.rear_slide_door_inner_lh",
+              "position": [
+                -0.882022679,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "bezel-rh",
+        "rocker-rh",
+        "case-rh",
+        "clip-a-rh",
+        "clip-b-rh",
+        "base-rh",
+        "carrier-rh",
+        "connector-rh",
+        "plug-rh",
+        "bezel-lh",
+        "rocker-lh",
+        "case-lh",
+        "clip-a-lh",
+        "clip-b-lh",
+        "base-lh",
+        "carrier-lh",
+        "connector-lh",
+        "plug-lh"
+      ]
+    },
+    {
+      "id": "body_slide_switch_rh",
+      "title": "Кнопка стеклоподъёмника правой сдвижной двери",
+      "subtitle": "Утопленная клавиша · рамка · корпус · фиксаторы · условные контакты",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция отдельной задней кнопки EXZ10: каталог подтверждает блок 84810-10020-B7, фотографии снятой кнопки семейства B4 показывают полукруглый тёмно-серый ободок, утопленную качающуюся клавишу, светлый корпус, пружинные металлические фиксаторы и боковой разъём. Внутренние контакты, штифт, пружины и размеры оценочные, для визуального изучения; пять условных контактов без заводской распиновки, схемы, номиналов или воспроизведения работы. Не заводская CAD и не руководство по ремонту.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/switch-relay-computer-05-1997-front-rear-door-roof-9705",
+        "https://autoparts.sparkstoyota.com/products/product/switch-assy-power-window-regulator-8481010020b7",
+        "https://www.farpost.ru/vladivostok/zapchasti/blok-upravlenija-steklopodjemnikami-toyota-raum-8481010020b4-exz10-zadnij-levyj-g18055320584.html"
+      ],
+      "direction": [
+        -1.4,
+        0.55,
+        0.9
+      ],
+      "groups": [
+        {
+          "id": "rh-outer",
+          "title": "Рамка, качающаяся клавиша и ось правой двери",
+          "instances": [
+            {
+              "id": "bezel-rh",
+              "partId": "body.structure.slide_switch_bezel",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.038,
+                0.036,
+                0
+              ]
+            },
+            {
+              "id": "rocker-rh",
+              "partId": "body.structure.slide_switch_rocker",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.058,
+                0.087,
+                0.01
+              ]
+            },
+            {
+              "id": "pivot-rh",
+              "partId": "body.structure.slide_switch_pivot",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.043,
+                0.073,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-housing",
+          "title": "Корпус, основание и штампованные пружинные фиксаторы правой двери",
+          "instances": [
+            {
+              "id": "case-rh",
+              "partId": "body.structure.slide_switch_case",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.004,
+                -0.018,
+                0
+              ]
+            },
+            {
+              "id": "clip-a-rh",
+              "partId": "body.structure.slide_switch_spring_clip",
+              "position": [
+                0.659512247,
+                0.5641,
+                -1.808
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.021,
+                0.036,
+                0.021
+              ]
+            },
+            {
+              "id": "clip-b-rh",
+              "partId": "body.structure.slide_switch_spring_clip",
+              "position": [
+                0.659512247,
+                0.5399,
+                -1.808
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0.021,
+                -0.036,
+                -0.021
+              ]
+            },
+            {
+              "id": "base-rh",
+              "partId": "body.structure.slide_switch_base",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.044,
+                -0.046,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-mechanism",
+          "title": "Направляющая, толкатели и возвратные пружины правой двери",
+          "instances": [
+            {
+              "id": "carrier-rh",
+              "partId": "body.structure.slide_switch_carrier",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02,
+                0.006,
+                0
+              ]
+            },
+            {
+              "id": "plunger-0-rh",
+              "partId": "body.structure.slide_switch_plunger",
+              "position": [
+                0.664362247,
+                0.552,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.033,
+                0.02,
+                -0.016
+              ]
+            },
+            {
+              "id": "spring-0-rh",
+              "partId": "body.structure.slide_switch_return_spring",
+              "position": [
+                0.665262247,
+                0.552,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.015,
+                0.012,
+                -0.0224
+              ]
+            },
+            {
+              "id": "plunger-1-rh",
+              "partId": "body.structure.slide_switch_plunger",
+              "position": [
+                0.664362247,
+                0.552,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.033,
+                0.02,
+                0.016
+              ]
+            },
+            {
+              "id": "spring-1-rh",
+              "partId": "body.structure.slide_switch_return_spring",
+              "position": [
+                0.665262247,
+                0.552,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.015,
+                0.012,
+                0.0224
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-contacts",
+          "title": "Условные раздельные контакты правой двери",
+          "instances": [
+            {
+              "id": "bridge-0-rh",
+              "partId": "body.structure.slide_switch_contact_bridge",
+              "position": [
+                0.668662247,
+                0.552,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                -0.008,
+                -0.028
+              ]
+            },
+            {
+              "id": "fixed-0-0-rh",
+              "partId": "body.structure.slide_switch_fixed_contact",
+              "position": [
+                0.670092247,
+                0.5487,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                -0.0412,
+                -0.028
+              ]
+            },
+            {
+              "id": "fixed-0-1-rh",
+              "partId": "body.structure.slide_switch_fixed_contact",
+              "position": [
+                0.670092247,
+                0.5553,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                -0.0148,
+                -0.028
+              ]
+            },
+            {
+              "id": "bridge-1-rh",
+              "partId": "body.structure.slide_switch_contact_bridge",
+              "position": [
+                0.668662247,
+                0.552,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                -0.008,
+                0.028
+              ]
+            },
+            {
+              "id": "fixed-1-0-rh",
+              "partId": "body.structure.slide_switch_fixed_contact",
+              "position": [
+                0.670092247,
+                0.5487,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                -0.0412,
+                0.028
+              ]
+            },
+            {
+              "id": "fixed-1-1-rh",
+              "partId": "body.structure.slide_switch_fixed_contact",
+              "position": [
+                0.670092247,
+                0.5553,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                -0.0148,
+                0.028
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-connector",
+          "title": "Боковой корпус, клеммы и ответная колодка правой двери",
+          "instances": [
+            {
+              "id": "connector-rh",
+              "partId": "body.structure.slide_switch_connector",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.008,
+                0.004,
+                0.055
+              ]
+            },
+            {
+              "id": "plug-rh",
+              "partId": "body.structure.slide_switch_plug",
+              "position": [
+                0.659512247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.015,
+                0.005,
+                0.087
+              ]
+            },
+            {
+              "id": "terminal-0-rh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                0.667512247,
+                0.5476,
+                -1.7848
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.012,
+                -0.013200000000000002,
+                0.069
+              ]
+            },
+            {
+              "id": "terminal-1-rh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                0.667512247,
+                0.5498,
+                -1.7848
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.012,
+                -0.006600000000000001,
+                0.069
+              ]
+            },
+            {
+              "id": "terminal-2-rh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                0.667512247,
+                0.552,
+                -1.7848
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.012,
+                0.0,
+                0.069
+              ]
+            },
+            {
+              "id": "terminal-3-rh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                0.667512247,
+                0.5542,
+                -1.7848
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.012,
+                0.006600000000000001,
+                0.069
+              ]
+            },
+            {
+              "id": "terminal-4-rh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                0.667512247,
+                0.5564,
+                -1.7848
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.012,
+                0.013200000000000002,
+                0.069
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующая карта и внутренняя панель правой двери",
+          "instances": [
+            {
+              "id": "existing-card-rh",
+              "partId": "body.structure.slide_trim_card_rh",
+              "position": [
+                0.634013206,
+                0.438950002,
+                -2.021215141
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.rear_slide_door_inner_rh",
+              "position": [
+                0.674680203,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "bezel-rh",
+        "rocker-rh",
+        "case-rh",
+        "clip-a-rh",
+        "clip-b-rh",
+        "base-rh",
+        "carrier-rh",
+        "connector-rh",
+        "plug-rh"
+      ]
+    },
+    {
+      "id": "body_slide_switch_lh",
+      "title": "Кнопка стеклоподъёмника левой сдвижной двери",
+      "subtitle": "Утопленная клавиша · рамка · корпус · фиксаторы · условные контакты",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция отдельной задней кнопки EXZ10: каталог подтверждает блок 84810-10020-B7, фотографии снятой кнопки семейства B4 показывают полукруглый тёмно-серый ободок, утопленную качающуюся клавишу, светлый корпус, пружинные металлические фиксаторы и боковой разъём. Внутренние контакты, штифт, пружины и размеры оценочные, для визуального изучения; пять условных контактов без заводской распиновки, схемы, номиналов или воспроизведения работы. Не заводская CAD и не руководство по ремонту.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/switch-relay-computer-05-1997-front-rear-door-roof-9705",
+        "https://autoparts.sparkstoyota.com/products/product/switch-assy-power-window-regulator-8481010020b7",
+        "https://www.farpost.ru/vladivostok/zapchasti/blok-upravlenija-steklopodjemnikami-toyota-raum-8481010020b4-exz10-zadnij-levyj-g18055320584.html"
+      ],
+      "direction": [
+        1.4,
+        0.55,
+        0.9
+      ],
+      "groups": [
+        {
+          "id": "lh-outer",
+          "title": "Рамка, качающаяся клавиша и ось левой двери",
+          "instances": [
+            {
+              "id": "bezel-lh",
+              "partId": "body.structure.slide_switch_bezel",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.038,
+                0.036,
+                0
+              ]
+            },
+            {
+              "id": "rocker-lh",
+              "partId": "body.structure.slide_switch_rocker",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.058,
+                0.087,
+                -0.01
+              ]
+            },
+            {
+              "id": "pivot-lh",
+              "partId": "body.structure.slide_switch_pivot",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.043,
+                0.073,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-housing",
+          "title": "Корпус, основание и штампованные пружинные фиксаторы левой двери",
+          "instances": [
+            {
+              "id": "case-lh",
+              "partId": "body.structure.slide_switch_case",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.004,
+                -0.018,
+                0
+              ]
+            },
+            {
+              "id": "clip-a-lh",
+              "partId": "body.structure.slide_switch_spring_clip",
+              "position": [
+                -0.866412247,
+                0.5641,
+                -1.808
+              ],
+              "rotation": [
+                1.5707963267948966,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.021,
+                0.036,
+                -0.021
+              ]
+            },
+            {
+              "id": "clip-b-lh",
+              "partId": "body.structure.slide_switch_spring_clip",
+              "position": [
+                -0.866412247,
+                0.5399,
+                -1.808
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.021,
+                -0.036,
+                0.021
+              ]
+            },
+            {
+              "id": "base-lh",
+              "partId": "body.structure.slide_switch_base",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.044,
+                -0.046,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-mechanism",
+          "title": "Направляющая, толкатели и возвратные пружины левой двери",
+          "instances": [
+            {
+              "id": "carrier-lh",
+              "partId": "body.structure.slide_switch_carrier",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.02,
+                0.006,
+                0
+              ]
+            },
+            {
+              "id": "plunger-0-lh",
+              "partId": "body.structure.slide_switch_plunger",
+              "position": [
+                -0.871262247,
+                0.552,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.033,
+                0.02,
+                0.016
+              ]
+            },
+            {
+              "id": "spring-0-lh",
+              "partId": "body.structure.slide_switch_return_spring",
+              "position": [
+                -0.872162247,
+                0.552,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.015,
+                0.012,
+                0.0224
+              ]
+            },
+            {
+              "id": "plunger-1-lh",
+              "partId": "body.structure.slide_switch_plunger",
+              "position": [
+                -0.871262247,
+                0.552,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.033,
+                0.02,
+                -0.016
+              ]
+            },
+            {
+              "id": "spring-1-lh",
+              "partId": "body.structure.slide_switch_return_spring",
+              "position": [
+                -0.872162247,
+                0.552,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.015,
+                0.012,
+                -0.0224
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-contacts",
+          "title": "Условные раздельные контакты левой двери",
+          "instances": [
+            {
+              "id": "bridge-0-lh",
+              "partId": "body.structure.slide_switch_contact_bridge",
+              "position": [
+                -0.875562247,
+                0.552,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.015,
+                -0.008,
+                0.028
+              ]
+            },
+            {
+              "id": "fixed-0-0-lh",
+              "partId": "body.structure.slide_switch_fixed_contact",
+              "position": [
+                -0.876992247,
+                0.5487,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.032,
+                -0.0412,
+                0.028
+              ]
+            },
+            {
+              "id": "fixed-0-1-lh",
+              "partId": "body.structure.slide_switch_fixed_contact",
+              "position": [
+                -0.876992247,
+                0.5553,
+                -1.8
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.032,
+                -0.0148,
+                0.028
+              ]
+            },
+            {
+              "id": "bridge-1-lh",
+              "partId": "body.structure.slide_switch_contact_bridge",
+              "position": [
+                -0.875562247,
+                0.552,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.015,
+                -0.008,
+                -0.028
+              ]
+            },
+            {
+              "id": "fixed-1-0-lh",
+              "partId": "body.structure.slide_switch_fixed_contact",
+              "position": [
+                -0.876992247,
+                0.5487,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.032,
+                -0.0412,
+                -0.028
+              ]
+            },
+            {
+              "id": "fixed-1-1-lh",
+              "partId": "body.structure.slide_switch_fixed_contact",
+              "position": [
+                -0.876992247,
+                0.5553,
+                -1.816
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.032,
+                -0.0148,
+                -0.028
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-connector",
+          "title": "Боковой корпус, клеммы и ответная колодка левой двери",
+          "instances": [
+            {
+              "id": "connector-lh",
+              "partId": "body.structure.slide_switch_connector",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.008,
+                0.004,
+                -0.055
+              ]
+            },
+            {
+              "id": "plug-lh",
+              "partId": "body.structure.slide_switch_plug",
+              "position": [
+                -0.866412247,
+                0.552,
+                -1.808
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.015,
+                0.005,
+                -0.087
+              ]
+            },
+            {
+              "id": "terminal-0-lh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                -0.874412247,
+                0.5476,
+                -1.8312
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.012,
+                -0.013200000000000002,
+                -0.069
+              ]
+            },
+            {
+              "id": "terminal-1-lh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                -0.874412247,
+                0.5498,
+                -1.8312
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.012,
+                -0.006600000000000001,
+                -0.069
+              ]
+            },
+            {
+              "id": "terminal-2-lh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                -0.874412247,
+                0.552,
+                -1.8312
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.012,
+                0.0,
+                -0.069
+              ]
+            },
+            {
+              "id": "terminal-3-lh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                -0.874412247,
+                0.5542,
+                -1.8312
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.012,
+                0.006600000000000001,
+                -0.069
+              ]
+            },
+            {
+              "id": "terminal-4-lh",
+              "partId": "body.structure.slide_switch_terminal",
+              "position": [
+                -0.874412247,
+                0.5564,
+                -1.8312
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.012,
+                0.013200000000000002,
+                -0.069
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующая карта и внутренняя панель левой двери",
+          "instances": [
+            {
+              "id": "existing-card-lh",
+              "partId": "body.structure.slide_trim_card_lh",
+              "position": [
+                -0.840913206,
+                0.438950002,
+                -2.021215141
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.rear_slide_door_inner_lh",
+              "position": [
+                -0.882022679,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "bezel-lh",
+        "rocker-lh",
+        "case-lh",
+        "clip-a-lh",
+        "clip-b-lh",
+        "base-lh",
+        "carrier-lh",
+        "connector-lh",
+        "plug-lh"
       ]
     }
   ]

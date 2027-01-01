@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
 const mod=getAssembly(vid,'abs_modulator'),l=getAssembly(vid,'front_abs_lh'),r=getAssembly(vid,'front_abs_rh'),pair=getAssembly(vid,'front_abs_wheel_sensors'),bay=getAssembly(vid,'engine_bay'),car=getAssembly(vid,'vehicle_systems');
-for(const [a,n,v,u] of [[mod,76,26,33],[l,7,7,6],[r,7,7,6],[pair,14,14,8],[bay,1422,655,566],[car,5713,2983,2453]]){assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u)}
-assert.equal(filterParts(getVehicle(vid)).length,2565);
+for(const [a,n,v,u] of [[mod,76,26,33],[l,7,7,6],[r,7,7,6],[pair,14,14,8],[bay,1422,655,566],[car,5763,2991,2467]]){assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u)}
+assert.equal(filterParts(getVehicle(vid)).length,2579);
 const m=assemblyInstances(mod),whole=assemblyInstances(car),fork=assemblyInstances(bay);
 for(const i of m){
  const c=whole.find(x=>x.id==='bay-abs-modulator/'+i.id),b=fork.find(x=>x.id==='abs-modulator/'+i.id);

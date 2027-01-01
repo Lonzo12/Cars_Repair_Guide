@@ -4,7 +4,7 @@ import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInst
 const counts={fuel_pump_carrier:61,fuel_filler:30,fuel_tank:118};
 for(const [id,n] of Object.entries(counts))assert.equal(validateAssembly(vid,getAssembly(vid,id)),n);
 const tank=getAssembly(vid,'fuel_tank'),module=getAssembly(vid,'fuel_pump_carrier'),pump=getAssembly(vid,'fuel_pump');
-assert.equal(filterParts(getVehicle(vid)).length,2565);
+assert.equal(filterParts(getVehicle(vid)).length,2579);
 assert.equal(new Set(assemblyInstances(tank).map(i=>i.partId)).size,75);
 const pumpIds=assemblyInstances(pump).map(x=>x.partId).sort();
 assert.deepEqual(assemblyInstances(tank).filter(x=>x.id.startsWith('module/pump/')).map(x=>x.partId).sort(),pumpIds);
