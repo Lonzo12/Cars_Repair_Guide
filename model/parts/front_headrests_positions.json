@@ -1,0 +1,335 @@
+{
+  "assets": {
+    "guide-lock": {
+      "ru": "Направляющая подголовника с фиксатором (сине-серая)",
+      "en": "Locking headrest support guide, blue gray",
+      "ref": "71930-46010-B1",
+      "origin": [
+        0,
+        600,
+        0
+      ]
+    },
+    "guide-plain": {
+      "ru": "Направляющая подголовника без фиксатора (сине-серая)",
+      "en": "Non-locking headrest support guide, blue gray",
+      "ref": "71931-12040-P6",
+      "origin": [
+        0,
+        600,
+        0
+      ]
+    },
+    "button": {
+      "ru": "Кнопка освобождения подголовника (часть направляющей)",
+      "en": "Headrest release button, illustrative guide subcomponent",
+      "ref": "71930-46010-B1 (часть направляющей; внутреннее устройство условное)",
+      "origin": [
+        0,
+        600,
+        0
+      ]
+    },
+    "stay": {
+      "ru": "П-образная металлическая опора подголовника со стержнями",
+      "en": "Headrest U-shaped support stay and two posts",
+      "ref": "71910-46010-B4 (внутренняя часть; насечки условные)",
+      "origin": [
+        0,
+        600,
+        0
+      ]
+    },
+    "pad": {
+      "ru": "Формованный пеноматериал подголовника с каналом опоры",
+      "en": "Molded headrest foam with actual stay channel",
+      "ref": "71910-46010-B4 (пеноматериал узла; схема)",
+      "origin": [
+        0,
+        600,
+        0
+      ]
+    },
+    "cover": {
+      "ru": "Полый тканевый чехол подголовника (серый тип F)",
+      "en": "Hollow medium-grey type-F headrest cover",
+      "ref": "71910-46010-B4 (чехол узла; схема)",
+      "origin": [
+        0,
+        600,
+        0
+      ]
+    }
+  },
+  "instances": [
+    {
+      "id": "guide-lock-rh",
+      "asset": "guide-lock",
+      "p": [
+        0.21155,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "guides",
+      "ex": [
+        -0.085,
+        0.05,
+        0
+      ]
+    },
+    {
+      "id": "guide-plain-rh",
+      "asset": "guide-plain",
+      "p": [
+        0.35155,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "guides",
+      "ex": [
+        0.085,
+        0.05,
+        0
+      ]
+    },
+    {
+      "id": "button-rh",
+      "asset": "button",
+      "p": [
+        0.21155,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "control",
+      "ex": [
+        -0.15,
+        0.065,
+        0
+      ]
+    },
+    {
+      "id": "stay-rh",
+      "asset": "stay",
+      "p": [
+        0.28155,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "stay",
+      "ex": [
+        0,
+        0.1,
+        -0.16
+      ]
+    },
+    {
+      "id": "pad-rh",
+      "asset": "pad",
+      "p": [
+        0.28155,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "pad",
+      "ex": [
+        0,
+        0.12,
+        0.1
+      ]
+    },
+    {
+      "id": "cover-rh",
+      "asset": "cover",
+      "p": [
+        0.28155,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "cover",
+      "ex": [
+        0,
+        0.24,
+        0.15
+      ]
+    },
+    {
+      "id": "guide-lock-lh",
+      "asset": "guide-lock",
+      "p": [
+        -0.55845,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "guides",
+      "ex": [
+        -0.085,
+        0.05,
+        0
+      ]
+    },
+    {
+      "id": "guide-plain-lh",
+      "asset": "guide-plain",
+      "p": [
+        -0.41845,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "guides",
+      "ex": [
+        0.085,
+        0.05,
+        0
+      ]
+    },
+    {
+      "id": "button-lh",
+      "asset": "button",
+      "p": [
+        -0.55845,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "control",
+      "ex": [
+        -0.15,
+        0.065,
+        0
+      ]
+    },
+    {
+      "id": "stay-lh",
+      "asset": "stay",
+      "p": [
+        -0.48845,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "stay",
+      "ex": [
+        0,
+        0.1,
+        -0.16
+      ]
+    },
+    {
+      "id": "pad-lh",
+      "asset": "pad",
+      "p": [
+        -0.48845,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "pad",
+      "ex": [
+        0,
+        0.12,
+        0.1
+      ]
+    },
+    {
+      "id": "cover-lh",
+      "asset": "cover",
+      "p": [
+        -0.48845,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "cover",
+      "ex": [
+        0,
+        0.24,
+        0.15
+      ]
+    }
+  ],
+  "datum": {
+    "seatCentersX": [
+      -385,
+      385
+    ],
+    "baseY": 346,
+    "baseZ": -1505,
+    "reclineDegrees": 12,
+    "rodCentersX": [
+      -70,
+      70
+    ],
+    "rodPlaneD": -31.5,
+    "guideTopS": 544.25,
+    "rodBottomS": 480,
+    "headrestCenterS": 632
+  }
+}

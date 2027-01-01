@@ -55622,6 +55622,132 @@
       "geometryCertainty": "Оригинальная учебная 3D-реконструкция спинок раздельных передних сидений Toyota Raum EXZ10 2000, вариант X/SEPA, серый тип F 07.1999–04.2002. Одинаковые каталожные позиции сторон по EPC 710577K: каркас 71013-46010 без подлокотника, пеноматериал 71551-46010, тканевый чехол 71073-46120-B1. Две физические спинки используют общие модели. Форма по фото Toyota: боковые валики, верхняя и нижняя центральные вставки, оригинальное плетение ткани; полый чехол с открытым нижним швом, выемка под каркас, пустые трубки под будущие направляющие подголовника. Положение и размеры, внутренние проволоки, опорные пластины и пальцы шарнира оценочные; точные устройство, число деталей и кинематика механизма наклона не подтверждены. Это не заводская CAD, не проверка прочности или инструкция по регулировке и ремонту сиденья. Проверять комплектность по VIN.",
       "category": "structure",
       "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.front_headrest_guide_lock",
+      "nameRu": "Направляющая подголовника с фиксатором (сине-серая)",
+      "nameEn": "Locking headrest support guide, blue gray",
+      "asset": "public/parts/raum-5efe/body-headrest-guide-lock.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 X/SEPA Type F blue gray; учебная реконструкция",
+      "oemReference": "71930-46010-B1",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local datum; common body datum",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://autoparts.toyota.com/products/product/support-fr-seat-hea-7193112040p6",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-seat-seat-track-05-1997-9705",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg"
+      ],
+      "geometryCertainty": "Оригинальная учебная 3D-реконструкция переднего подголовника Toyota Raum EXZ10 2000, раздельные сиденья X/SEPA, серый тип F. EPC подтверждает общий подголовник 71910-46010-B4 и две направляющие цвета BLUE GRAY: с фиксатором 71930-46010-B1, без фиксатора 71931-12040-P6. Две физические сборки используют одни и те же модели. Форма мягкого подголовника по фото Toyota: скруглённая тканевая подушка, раздельные пеноматериал и полый тканевый чехол, П-образная металлическая опора с двумя стержнями и условными насечками, настоящие каналы в пене и отверстия ткани, полые направляющие и отдельная условная кнопка. Габариты, глубина установки, конструкция внутренних деталей и расположение кнопки оценочные; точные ход, тип замка, насечки, прочность и функционирование фиксатора не подтверждены. Это не заводская CAD, не руководство по ремонту или обеспечению безопасности подголовника; проверять по VIN и руководству Toyota.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.front_headrest_guide_plain",
+      "nameRu": "Направляющая подголовника без фиксатора (сине-серая)",
+      "nameEn": "Non-locking headrest support guide, blue gray",
+      "asset": "public/parts/raum-5efe/body-headrest-guide-plain.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 X/SEPA Type F blue gray; учебная реконструкция",
+      "oemReference": "71931-12040-P6",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local datum; common body datum",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://autoparts.toyota.com/products/product/support-fr-seat-hea-7193112040p6",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-seat-seat-track-05-1997-9705",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg"
+      ],
+      "geometryCertainty": "Оригинальная учебная 3D-реконструкция переднего подголовника Toyota Raum EXZ10 2000, раздельные сиденья X/SEPA, серый тип F. EPC подтверждает общий подголовник 71910-46010-B4 и две направляющие цвета BLUE GRAY: с фиксатором 71930-46010-B1, без фиксатора 71931-12040-P6. Две физические сборки используют одни и те же модели. Форма мягкого подголовника по фото Toyota: скруглённая тканевая подушка, раздельные пеноматериал и полый тканевый чехол, П-образная металлическая опора с двумя стержнями и условными насечками, настоящие каналы в пене и отверстия ткани, полые направляющие и отдельная условная кнопка. Габариты, глубина установки, конструкция внутренних деталей и расположение кнопки оценочные; точные ход, тип замка, насечки, прочность и функционирование фиксатора не подтверждены. Это не заводская CAD, не руководство по ремонту или обеспечению безопасности подголовника; проверять по VIN и руководству Toyota.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.front_headrest_button",
+      "nameRu": "Кнопка освобождения подголовника (часть направляющей)",
+      "nameEn": "Headrest release button, illustrative guide subcomponent",
+      "asset": "public/parts/raum-5efe/body-headrest-button.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 X/SEPA Type F blue gray; учебная реконструкция",
+      "oemReference": "71930-46010-B1 (часть направляющей; внутреннее устройство условное)",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local datum; common body datum",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://autoparts.toyota.com/products/product/support-fr-seat-hea-7193112040p6",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-seat-seat-track-05-1997-9705",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg"
+      ],
+      "geometryCertainty": "Оригинальная учебная 3D-реконструкция переднего подголовника Toyota Raum EXZ10 2000, раздельные сиденья X/SEPA, серый тип F. EPC подтверждает общий подголовник 71910-46010-B4 и две направляющие цвета BLUE GRAY: с фиксатором 71930-46010-B1, без фиксатора 71931-12040-P6. Две физические сборки используют одни и те же модели. Форма мягкого подголовника по фото Toyota: скруглённая тканевая подушка, раздельные пеноматериал и полый тканевый чехол, П-образная металлическая опора с двумя стержнями и условными насечками, настоящие каналы в пене и отверстия ткани, полые направляющие и отдельная условная кнопка. Габариты, глубина установки, конструкция внутренних деталей и расположение кнопки оценочные; точные ход, тип замка, насечки, прочность и функционирование фиксатора не подтверждены. Это не заводская CAD, не руководство по ремонту или обеспечению безопасности подголовника; проверять по VIN и руководству Toyota.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.front_headrest_stay",
+      "nameRu": "П-образная металлическая опора подголовника со стержнями",
+      "nameEn": "Headrest U-shaped support stay and two posts",
+      "asset": "public/parts/raum-5efe/body-headrest-stay.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 X/SEPA Type F blue gray; учебная реконструкция",
+      "oemReference": "71910-46010-B4 (внутренняя часть; насечки условные)",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local datum; common body datum",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://autoparts.toyota.com/products/product/support-fr-seat-hea-7193112040p6",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-seat-seat-track-05-1997-9705",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg"
+      ],
+      "geometryCertainty": "Оригинальная учебная 3D-реконструкция переднего подголовника Toyota Raum EXZ10 2000, раздельные сиденья X/SEPA, серый тип F. EPC подтверждает общий подголовник 71910-46010-B4 и две направляющие цвета BLUE GRAY: с фиксатором 71930-46010-B1, без фиксатора 71931-12040-P6. Две физические сборки используют одни и те же модели. Форма мягкого подголовника по фото Toyota: скруглённая тканевая подушка, раздельные пеноматериал и полый тканевый чехол, П-образная металлическая опора с двумя стержнями и условными насечками, настоящие каналы в пене и отверстия ткани, полые направляющие и отдельная условная кнопка. Габариты, глубина установки, конструкция внутренних деталей и расположение кнопки оценочные; точные ход, тип замка, насечки, прочность и функционирование фиксатора не подтверждены. Это не заводская CAD, не руководство по ремонту или обеспечению безопасности подголовника; проверять по VIN и руководству Toyota.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.front_headrest_pad",
+      "nameRu": "Формованный пеноматериал подголовника с каналом опоры",
+      "nameEn": "Molded headrest foam with actual stay channel",
+      "asset": "public/parts/raum-5efe/body-headrest-pad.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 X/SEPA Type F blue gray; учебная реконструкция",
+      "oemReference": "71910-46010-B4 (пеноматериал узла; схема)",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local datum; common body datum",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://autoparts.toyota.com/products/product/support-fr-seat-hea-7193112040p6",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-seat-seat-track-05-1997-9705",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg"
+      ],
+      "geometryCertainty": "Оригинальная учебная 3D-реконструкция переднего подголовника Toyota Raum EXZ10 2000, раздельные сиденья X/SEPA, серый тип F. EPC подтверждает общий подголовник 71910-46010-B4 и две направляющие цвета BLUE GRAY: с фиксатором 71930-46010-B1, без фиксатора 71931-12040-P6. Две физические сборки используют одни и те же модели. Форма мягкого подголовника по фото Toyota: скруглённая тканевая подушка, раздельные пеноматериал и полый тканевый чехол, П-образная металлическая опора с двумя стержнями и условными насечками, настоящие каналы в пене и отверстия ткани, полые направляющие и отдельная условная кнопка. Габариты, глубина установки, конструкция внутренних деталей и расположение кнопки оценочные; точные ход, тип замка, насечки, прочность и функционирование фиксатора не подтверждены. Это не заводская CAD, не руководство по ремонту или обеспечению безопасности подголовника; проверять по VIN и руководству Toyota.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.front_headrest_cover",
+      "nameRu": "Полый тканевый чехол подголовника (серый тип F)",
+      "nameEn": "Hollow medium-grey type-F headrest cover",
+      "asset": "public/parts/raum-5efe/body-headrest-cover.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 X/SEPA Type F blue gray; учебная реконструкция",
+      "oemReference": "71910-46010-B4 (чехол узла; схема)",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local datum; common body datum",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/front-seat-seat-track?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710577K.webp",
+        "https://autoparts.toyota.com/products/product/support-fr-seat-hea-7193112040p6",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/front-seat-seat-track-05-1997-9705",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006110/",
+        "https://gazoo.com/catalog/car_img/10102028/10102028_199908op.jpg"
+      ],
+      "geometryCertainty": "Оригинальная учебная 3D-реконструкция переднего подголовника Toyota Raum EXZ10 2000, раздельные сиденья X/SEPA, серый тип F. EPC подтверждает общий подголовник 71910-46010-B4 и две направляющие цвета BLUE GRAY: с фиксатором 71930-46010-B1, без фиксатора 71931-12040-P6. Две физические сборки используют одни и те же модели. Форма мягкого подголовника по фото Toyota: скруглённая тканевая подушка, раздельные пеноматериал и полый тканевый чехол, П-образная металлическая опора с двумя стержнями и условными насечками, настоящие каналы в пене и отверстия ткани, полые направляющие и отдельная условная кнопка. Габариты, глубина установки, конструкция внутренних деталей и расположение кнопки оценочные; точные ход, тип замка, насечки, прочность и функционирование фиксатора не подтверждены. Это не заводская CAD, не руководство по ремонту или обеспечению безопасности подголовника; проверять по VIN и руководству Toyota.",
+      "category": "structure",
+      "minimumTriangles": 24
     }
   ],
   "integration": {
