@@ -38512,7 +38512,7 @@
       "nameEn": "Door trim molded panel clip",
       "asset": "public/parts/raum-5efe/body-door-trim-retainer-clip.glb",
       "variant": "Toyota Raum EXZ10 1999–2002 2WD; учебная реконструкция",
-      "oemReference": "67771-16170 / 90467-10161 (варианты; оценочно)",
+      "oemReference": "67771-16170 (условная геометрия дверной клипсы)",
       "dimensionsMm": null,
       "origin": "glTF metres, local centre; common body datum",
       "sources": [
@@ -38520,7 +38520,7 @@
         "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=139",
         "https://auto.drom.ru/novosibirsk/toyota/raum/345248957.html"
       ],
-      "geometryCertainty": "Оригинальная учебная реконструкция облицовки передних дверей EXZ10 по каталогу, руководству и фотографии салона Toyota Raum 2000. Форма и размеры контуров, креплений и фактуры оценочные, не заводская CAD. Узор ткани создан самостоятельно. Отдельные слои и элементы показаны для изучения; в заводском каталоге часть из них относится к единой карте двери. Подлокотники, органы управления и динамики добавляются отдельно. Цвет/комплектацию уточнять по номеру кузова.",
+      "geometryCertainty": "Оригинальная учебная реконструкция облицовки передних дверей EXZ10 по каталогу, руководству и фотографии салона Toyota Raum 2000. Форма и размеры контуров, креплений и фактуры оценочные, не заводская CAD. Узор ткани создан самостоятельно. Отдельные слои и элементы показаны для изучения; в заводском каталоге часть из них относится к единой карте двери. Подлокотники, органы управления и динамики добавляются отдельно. Цвет/комплектацию уточнять по номеру кузова. Фото 90467-10161 показывает отдельный двухфланцевый фиксатор с продольными рёбрами; он реконструирован отдельно в сборке облицовки стоек.",
       "minimumTriangles": 24
     },
     {
@@ -46958,6 +46958,213 @@
         "https://baza.drom.ru/kemerovo/sell_spare_parts/nakladka-na-porog-toyota-raum-1999-pravaja-zadnjaja-g10183343949.html"
       ],
       "geometryCertainty": "Оригинальная учебная реконструкция по EPC 640244-E и фотографиям снятых накладок EXZ10. Передние наружная и внутренняя накладки различны; цельная задняя накладка имеет расширенный фигурный конец и круглое отверстие. Полый литьевой профиль, нижние рёбра, форма, размеры, цвет B1, зазоры и количество/форма фиксирующих элементов оценочные. Не заводская CAD, реальную посадку и применимость не подтверждали; уточнять по VIN.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.pillar_trim_clip",
+      "nameRu": "Двухфланцевая клипса облицовки стойки с продольными рёбрами",
+      "nameEn": "Ribbed double-flange pillar trim clip",
+      "asset": "public/parts/raum-5efe/body-pillar-trim-clip.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD; учебная реконструкция",
+      "oemReference": "90467-10161",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local centre; common body datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/inside-trim-board-door-opening-trim-moulding-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/980/980946e8e8832304fd98ded9faa3558f.png",
+        "https://static.baza.farpost.ru/v/1770200329527_block",
+        "https://static.baza.farpost.ru/v/1773268358263_block",
+        "https://static.baza.farpost.ru/v/1798703635888_block",
+        "https://static.baza.farpost.ru/v/1619537104915_block",
+        "https://static.baza.farpost.ru/v/1738730802736_block",
+        "https://www.toyotapartsdeal.com/oem/toyota~clip~for~rear~floor~finish~plate~90467-10161.html",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6401/illustration/640244F"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 640244-E и фотографиям снятой облицовки EXZ10: светлые верхние облицовки передних и средних стоек, тёмные нижние облицовки средних стоек и боковины в ногах, реальный прямоугольный проём в верхней средней стойке и круглые отверстия, открытая обратная сторона и рёбра. Форма, размеры, посадка, цвет, число и расположение отверстий и фиксаторов оценочные. Варианты 62210/62220-46020-B1 для некоторых комплектаций отличаются; не заводская CAD, не инструкция по ремонту ремней безопасности, применимость уточнять по VIN.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.pillar_trim_a_rh",
+      "nameRu": "Облицовка передней стойки (правая)",
+      "nameEn": "Front pillar garnish RH",
+      "asset": "public/parts/raum-5efe/body-pillar-trim-a-rh.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD; учебная реконструкция",
+      "oemReference": "62210-46010-B1",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local centre; common body datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/inside-trim-board-door-opening-trim-moulding-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/980/980946e8e8832304fd98ded9faa3558f.png",
+        "https://static.baza.farpost.ru/v/1770200329527_block",
+        "https://static.baza.farpost.ru/v/1773268358263_block",
+        "https://static.baza.farpost.ru/v/1798703635888_block",
+        "https://static.baza.farpost.ru/v/1619537104915_block",
+        "https://static.baza.farpost.ru/v/1738730802736_block",
+        "https://www.toyotapartsdeal.com/oem/toyota~clip~for~rear~floor~finish~plate~90467-10161.html",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6401/illustration/640244F"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 640244-E и фотографиям снятой облицовки EXZ10: светлые верхние облицовки передних и средних стоек, тёмные нижние облицовки средних стоек и боковины в ногах, реальный прямоугольный проём в верхней средней стойке и круглые отверстия, открытая обратная сторона и рёбра. Форма, размеры, посадка, цвет, число и расположение отверстий и фиксаторов оценочные. Варианты 62210/62220-46020-B1 для некоторых комплектаций отличаются; не заводская CAD, не инструкция по ремонту ремней безопасности, применимость уточнять по VIN.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.pillar_trim_b_upper_rh",
+      "nameRu": "Верхняя облицовка средней стойки с проёмом (правая)",
+      "nameEn": "Upper center pillar garnish RH",
+      "asset": "public/parts/raum-5efe/body-pillar-trim-b-upper-rh.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD; учебная реконструкция",
+      "oemReference": "62410-46010-B1",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local centre; common body datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/inside-trim-board-door-opening-trim-moulding-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/980/980946e8e8832304fd98ded9faa3558f.png",
+        "https://static.baza.farpost.ru/v/1770200329527_block",
+        "https://static.baza.farpost.ru/v/1773268358263_block",
+        "https://static.baza.farpost.ru/v/1798703635888_block",
+        "https://static.baza.farpost.ru/v/1619537104915_block",
+        "https://static.baza.farpost.ru/v/1738730802736_block",
+        "https://www.toyotapartsdeal.com/oem/toyota~clip~for~rear~floor~finish~plate~90467-10161.html",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6401/illustration/640244F"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 640244-E и фотографиям снятой облицовки EXZ10: светлые верхние облицовки передних и средних стоек, тёмные нижние облицовки средних стоек и боковины в ногах, реальный прямоугольный проём в верхней средней стойке и круглые отверстия, открытая обратная сторона и рёбра. Форма, размеры, посадка, цвет, число и расположение отверстий и фиксаторов оценочные. Варианты 62210/62220-46020-B1 для некоторых комплектаций отличаются; не заводская CAD, не инструкция по ремонту ремней безопасности, применимость уточнять по VIN.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.pillar_trim_b_lower_rh",
+      "nameRu": "Нижняя облицовка средней стойки (правая)",
+      "nameEn": "Lower center pillar garnish RH",
+      "asset": "public/parts/raum-5efe/body-pillar-trim-b-lower-rh.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD; учебная реконструкция",
+      "oemReference": "62413-46010-B1",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local centre; common body datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/inside-trim-board-door-opening-trim-moulding-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/980/980946e8e8832304fd98ded9faa3558f.png",
+        "https://static.baza.farpost.ru/v/1770200329527_block",
+        "https://static.baza.farpost.ru/v/1773268358263_block",
+        "https://static.baza.farpost.ru/v/1798703635888_block",
+        "https://static.baza.farpost.ru/v/1619537104915_block",
+        "https://static.baza.farpost.ru/v/1738730802736_block",
+        "https://www.toyotapartsdeal.com/oem/toyota~clip~for~rear~floor~finish~plate~90467-10161.html",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6401/illustration/640244F"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 640244-E и фотографиям снятой облицовки EXZ10: светлые верхние облицовки передних и средних стоек, тёмные нижние облицовки средних стоек и боковины в ногах, реальный прямоугольный проём в верхней средней стойке и круглые отверстия, открытая обратная сторона и рёбра. Форма, размеры, посадка, цвет, число и расположение отверстий и фиксаторов оценочные. Варианты 62210/62220-46020-B1 для некоторых комплектаций отличаются; не заводская CAD, не инструкция по ремонту ремней безопасности, применимость уточнять по VIN.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.pillar_trim_cowl_rh",
+      "nameRu": "Боковая облицовка передней части салона (правая)",
+      "nameEn": "Cowl side trim board RH",
+      "asset": "public/parts/raum-5efe/body-pillar-trim-cowl-rh.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD; учебная реконструкция",
+      "oemReference": "62111-46010-B1",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local centre; common body datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/inside-trim-board-door-opening-trim-moulding-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/980/980946e8e8832304fd98ded9faa3558f.png",
+        "https://static.baza.farpost.ru/v/1770200329527_block",
+        "https://static.baza.farpost.ru/v/1773268358263_block",
+        "https://static.baza.farpost.ru/v/1798703635888_block",
+        "https://static.baza.farpost.ru/v/1619537104915_block",
+        "https://static.baza.farpost.ru/v/1738730802736_block",
+        "https://www.toyotapartsdeal.com/oem/toyota~clip~for~rear~floor~finish~plate~90467-10161.html",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6401/illustration/640244F"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 640244-E и фотографиям снятой облицовки EXZ10: светлые верхние облицовки передних и средних стоек, тёмные нижние облицовки средних стоек и боковины в ногах, реальный прямоугольный проём в верхней средней стойке и круглые отверстия, открытая обратная сторона и рёбра. Форма, размеры, посадка, цвет, число и расположение отверстий и фиксаторов оценочные. Варианты 62210/62220-46020-B1 для некоторых комплектаций отличаются; не заводская CAD, не инструкция по ремонту ремней безопасности, применимость уточнять по VIN.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.pillar_trim_a_lh",
+      "nameRu": "Облицовка передней стойки (левая)",
+      "nameEn": "Front pillar garnish LH",
+      "asset": "public/parts/raum-5efe/body-pillar-trim-a-lh.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD; учебная реконструкция",
+      "oemReference": "62220-46010-B1",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local centre; common body datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/inside-trim-board-door-opening-trim-moulding-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/980/980946e8e8832304fd98ded9faa3558f.png",
+        "https://static.baza.farpost.ru/v/1770200329527_block",
+        "https://static.baza.farpost.ru/v/1773268358263_block",
+        "https://static.baza.farpost.ru/v/1798703635888_block",
+        "https://static.baza.farpost.ru/v/1619537104915_block",
+        "https://static.baza.farpost.ru/v/1738730802736_block",
+        "https://www.toyotapartsdeal.com/oem/toyota~clip~for~rear~floor~finish~plate~90467-10161.html",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6401/illustration/640244F"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 640244-E и фотографиям снятой облицовки EXZ10: светлые верхние облицовки передних и средних стоек, тёмные нижние облицовки средних стоек и боковины в ногах, реальный прямоугольный проём в верхней средней стойке и круглые отверстия, открытая обратная сторона и рёбра. Форма, размеры, посадка, цвет, число и расположение отверстий и фиксаторов оценочные. Варианты 62210/62220-46020-B1 для некоторых комплектаций отличаются; не заводская CAD, не инструкция по ремонту ремней безопасности, применимость уточнять по VIN.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.pillar_trim_b_upper_lh",
+      "nameRu": "Верхняя облицовка средней стойки с проёмом (левая)",
+      "nameEn": "Upper center pillar garnish LH",
+      "asset": "public/parts/raum-5efe/body-pillar-trim-b-upper-lh.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD; учебная реконструкция",
+      "oemReference": "62420-46010-B1",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local centre; common body datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/inside-trim-board-door-opening-trim-moulding-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/980/980946e8e8832304fd98ded9faa3558f.png",
+        "https://static.baza.farpost.ru/v/1770200329527_block",
+        "https://static.baza.farpost.ru/v/1773268358263_block",
+        "https://static.baza.farpost.ru/v/1798703635888_block",
+        "https://static.baza.farpost.ru/v/1619537104915_block",
+        "https://static.baza.farpost.ru/v/1738730802736_block",
+        "https://www.toyotapartsdeal.com/oem/toyota~clip~for~rear~floor~finish~plate~90467-10161.html",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6401/illustration/640244F"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 640244-E и фотографиям снятой облицовки EXZ10: светлые верхние облицовки передних и средних стоек, тёмные нижние облицовки средних стоек и боковины в ногах, реальный прямоугольный проём в верхней средней стойке и круглые отверстия, открытая обратная сторона и рёбра. Форма, размеры, посадка, цвет, число и расположение отверстий и фиксаторов оценочные. Варианты 62210/62220-46020-B1 для некоторых комплектаций отличаются; не заводская CAD, не инструкция по ремонту ремней безопасности, применимость уточнять по VIN.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.pillar_trim_b_lower_lh",
+      "nameRu": "Нижняя облицовка средней стойки (левая)",
+      "nameEn": "Lower center pillar garnish LH",
+      "asset": "public/parts/raum-5efe/body-pillar-trim-b-lower-lh.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD; учебная реконструкция",
+      "oemReference": "62414-46010-B1",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local centre; common body datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/inside-trim-board-door-opening-trim-moulding-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/980/980946e8e8832304fd98ded9faa3558f.png",
+        "https://static.baza.farpost.ru/v/1770200329527_block",
+        "https://static.baza.farpost.ru/v/1773268358263_block",
+        "https://static.baza.farpost.ru/v/1798703635888_block",
+        "https://static.baza.farpost.ru/v/1619537104915_block",
+        "https://static.baza.farpost.ru/v/1738730802736_block",
+        "https://www.toyotapartsdeal.com/oem/toyota~clip~for~rear~floor~finish~plate~90467-10161.html",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6401/illustration/640244F"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 640244-E и фотографиям снятой облицовки EXZ10: светлые верхние облицовки передних и средних стоек, тёмные нижние облицовки средних стоек и боковины в ногах, реальный прямоугольный проём в верхней средней стойке и круглые отверстия, открытая обратная сторона и рёбра. Форма, размеры, посадка, цвет, число и расположение отверстий и фиксаторов оценочные. Варианты 62210/62220-46020-B1 для некоторых комплектаций отличаются; не заводская CAD, не инструкция по ремонту ремней безопасности, применимость уточнять по VIN.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.pillar_trim_cowl_lh",
+      "nameRu": "Боковая облицовка передней части салона (левая)",
+      "nameEn": "Cowl side trim board LH",
+      "asset": "public/parts/raum-5efe/body-pillar-trim-cowl-lh.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD; учебная реконструкция",
+      "oemReference": "62112-46010-B1",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local centre; common body datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/inside-trim-board-door-opening-trim-moulding-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/980/980946e8e8832304fd98ded9faa3558f.png",
+        "https://static.baza.farpost.ru/v/1770200329527_block",
+        "https://static.baza.farpost.ru/v/1773268358263_block",
+        "https://static.baza.farpost.ru/v/1798703635888_block",
+        "https://static.baza.farpost.ru/v/1619537104915_block",
+        "https://static.baza.farpost.ru/v/1738730802736_block",
+        "https://www.toyotapartsdeal.com/oem/toyota~clip~for~rear~floor~finish~plate~90467-10161.html",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6401/illustration/640244F"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 640244-E и фотографиям снятой облицовки EXZ10: светлые верхние облицовки передних и средних стоек, тёмные нижние облицовки средних стоек и боковины в ногах, реальный прямоугольный проём в верхней средней стойке и круглые отверстия, открытая обратная сторона и рёбра. Форма, размеры, посадка, цвет, число и расположение отверстий и фиксаторов оценочные. Варианты 62210/62220-46020-B1 для некоторых комплектаций отличаются; не заводская CAD, не инструкция по ремонту ремней безопасности, применимость уточнять по VIN.",
       "minimumTriangles": 24
     }
   ],
