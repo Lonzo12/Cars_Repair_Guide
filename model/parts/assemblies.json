@@ -213879,6 +213879,296 @@
         "window-side-lh",
         "window-upper"
       ]
+    },
+    {
+      "id": "body_back_seal",
+      "title": "Уплотнение проёма задней двери Toyota Raum EXZ10",
+      "subtitle": "Замкнутый уплотнитель · полая камера · водосточные желоба",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция контура уплотнения задней распашной двери Toyota Raum EXZ10 и отдельных правого/левого водосточных желобов. Замкнутый EPDM-профиль с полой камерой и открытым П-образным захватом, два штампованных желоба с настоящим открытым каналом. Геометрия согласована с существующим учебным кузовом; контур, сечения, зазоры и размеры оценочные, не заводская CAD и не подтверждённая герметичность или инструкция натурного монтажа. Сверять с VIN и руководством.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/back-door-panel-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/part/67881-46010",
+        "https://yoshiparts.com/parts/toyota-6162146010",
+        "https://yoshiparts.com/parts/toyota-6162246010"
+      ],
+      "direction": [
+        0.32,
+        0.25,
+        -1.5
+      ],
+      "groups": [
+        {
+          "id": "seal",
+          "title": "Замкнутый резиновый уплотнитель",
+          "instances": [
+            {
+              "id": "weatherstrip",
+              "partId": "body.structure.back_seal_weatherstrip",
+              "position": [
+                -0.103441924,
+                0.752853498,
+                -3.223555565
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.05,
+                -0.16
+              ]
+            }
+          ]
+        },
+        {
+          "id": "troughs",
+          "title": "Левый и правый водосточные желоба",
+          "instances": [
+            {
+              "id": "trough-rh",
+              "partId": "body.structure.back_seal_trough_rh",
+              "position": [
+                0.475745693,
+                0.74366723,
+                -3.185130477
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.02,
+                0.09
+              ]
+            },
+            {
+              "id": "trough-lh",
+              "partId": "body.structure.back_seal_trough_lh",
+              "position": [
+                -0.682322562,
+                0.743666857,
+                -3.185079694
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.02,
+                0.09
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-context",
+          "title": "Существующие элементы кузова и задней двери",
+          "instances": [
+            {
+              "id": "existing-0",
+              "partId": "body.structure.back_door_inner_panel",
+              "position": [
+                -0.10345,
+                0.796499997,
+                -3.260500908
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.06,
+                0.24
+              ]
+            },
+            {
+              "id": "existing-1",
+              "partId": "body.structure.back_door_outer_panel",
+              "position": [
+                -0.10345,
+                0.796500012,
+                -3.281939626
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.28
+              ]
+            },
+            {
+              "id": "existing-2",
+              "partId": "body.structure.back_glazing_pane",
+              "position": [
+                -0.10345,
+                0.895999998,
+                -3.288892031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                -0.24
+              ]
+            },
+            {
+              "id": "existing-3",
+              "partId": "body.structure.roof_back_opening_header",
+              "position": [
+                -0.10345,
+                1.140501022,
+                -3.066077948
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.12,
+                0
+              ]
+            },
+            {
+              "id": "existing-4",
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.26,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "existing-5",
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.26,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "existing-6",
+              "partId": "body.structure.floor_lower_back_panel",
+              "position": [
+                -0.10345,
+                0.335,
+                -3.400314
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.16,
+                -0.45
+              ]
+            },
+            {
+              "id": "existing-7",
+              "partId": "body.structure.back_hinges_jamb_upper",
+              "position": [
+                0.620499998,
+                0.766939193,
+                -3.305603385
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0,
+                0.075
+              ]
+            },
+            {
+              "id": "existing-8",
+              "partId": "body.structure.back_hinges_jamb_lower",
+              "position": [
+                0.611499995,
+                0.496939182,
+                -3.38160336
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0,
+                0.075
+              ]
+            },
+            {
+              "id": "existing-9",
+              "partId": "body.structure.back_latch_striker_land",
+              "position": [
+                -0.767450005,
+                0.550999999,
+                -3.321550012
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.035,
+                0.04
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "weatherstrip",
+        "trough-rh",
+        "trough-lh"
+      ]
     }
   ]
 }
