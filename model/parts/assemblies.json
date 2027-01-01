@@ -193113,6 +193113,1171 @@
         "connector-lh",
         "plug-lh"
       ]
+    },
+    {
+      "id": "body_slide_protection",
+      "title": "Защита сдвижных дверей Toyota Raum EXZ10",
+      "subtitle": "Крышка сервисных отверстий · уплотнительная лента · нижняя защита · фиксаторы",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция защиты сдвижных дверей EXZ10 по иллюстрации EPC 670673-G: цельная защитная крышка сервисных отверстий 67841/67842-46010, отдельно нижний уплотнитель 67871/67872-46010, длинная защитная накладка 58743/58744-46010 и узкий дополнительный вертикальный уплотнитель. Форма, материалы, отверстия, уплотнительная лента, места и число креплений оценочные. Иллюстрация относит 67871/67872 к нижней полосе, а не к полому общему контуру; существующий условный контур сохранён отдельно. Не заводская CAD, герметичность и реальную посадку не подтверждали; вариант уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-panel-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/98d/98d3a3da9b688c34a73038e477271da3.png",
+        "https://xparts.kbsr.co.jp/part/67841-46010",
+        "https://xparts.kbsr.co.jp/part/67871-46010",
+        "https://xparts.kbsr.co.jp/part/58743-46010"
+      ],
+      "direction": [
+        1.3,
+        0.45,
+        0.75
+      ],
+      "groups": [
+        {
+          "id": "rh-barrier",
+          "title": "Влагозащитная крышка сервисных отверстий и лента правой двери",
+          "instances": [
+            {
+              "id": "cover-rh",
+              "partId": "body.structure.slide_protect_cover_rh",
+              "position": [
+                0.675253779,
+                0.423999533,
+                -2.015835881
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.19,
+                0.12,
+                0
+              ]
+            },
+            {
+              "id": "bead-rh",
+              "partId": "body.structure.slide_protect_bead_rh",
+              "position": [
+                0.677204579,
+                0.429150566,
+                -2.015835643
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.22,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower",
+          "title": "Нижние защитные накладки, уплотнители и фиксаторы правой двери",
+          "instances": [
+            {
+              "id": "strip-clip-0-rh",
+              "partId": "body.structure.slide_protect_clip",
+              "position": [
+                0.701621644,
+                0.249472984,
+                -1.72
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                -0.365,
+                0.015
+              ]
+            },
+            {
+              "id": "strip-clip-1-rh",
+              "partId": "body.structure.slide_protect_clip",
+              "position": [
+                0.707746307,
+                0.255451442,
+                -1.905
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                -0.365,
+                0.015
+              ]
+            },
+            {
+              "id": "strip-clip-2-rh",
+              "partId": "body.structure.slide_protect_clip",
+              "position": [
+                0.712858705,
+                0.263176678,
+                -2.09
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                -0.365,
+                0.015
+              ]
+            },
+            {
+              "id": "strip-clip-3-rh",
+              "partId": "body.structure.slide_protect_clip",
+              "position": [
+                0.716585563,
+                0.269881625,
+                -2.275
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                -0.365,
+                0.015
+              ]
+            },
+            {
+              "id": "lower-seal-rh",
+              "partId": "body.structure.slide_protect_lower_seal_rh",
+              "position": [
+                0.711503655,
+                0.257986702,
+                -2.002499998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.3,
+                0
+              ]
+            },
+            {
+              "id": "panel-protector-rh",
+              "partId": "body.structure.slide_protect_panel_protector_rh",
+              "position": [
+                0.73114413,
+                0.258586898,
+                -2.032999933
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.4,
+                0
+              ]
+            },
+            {
+              "id": "secondary-seal-rh",
+              "partId": "body.structure.slide_protect_secondary_seal_rh",
+              "position": [
+                0.648089588,
+                0.835500002,
+                -1.599692762
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0.055,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-barrier",
+          "title": "Влагозащитная крышка сервисных отверстий и лента левой двери",
+          "instances": [
+            {
+              "id": "cover-lh",
+              "partId": "body.structure.slide_protect_cover_lh",
+              "position": [
+                -0.882153779,
+                0.423999533,
+                -2.015835881
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.19,
+                0.12,
+                0
+              ]
+            },
+            {
+              "id": "bead-lh",
+              "partId": "body.structure.slide_protect_bead_lh",
+              "position": [
+                -0.88410458,
+                0.429150566,
+                -2.015835643
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.22,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower",
+          "title": "Нижние защитные накладки, уплотнители и фиксаторы левой двери",
+          "instances": [
+            {
+              "id": "strip-clip-0-lh",
+              "partId": "body.structure.slide_protect_clip",
+              "position": [
+                -0.908521644,
+                0.249472984,
+                -1.72
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.032,
+                -0.365,
+                0.015
+              ]
+            },
+            {
+              "id": "strip-clip-1-lh",
+              "partId": "body.structure.slide_protect_clip",
+              "position": [
+                -0.914646307,
+                0.255451442,
+                -1.905
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.032,
+                -0.365,
+                0.015
+              ]
+            },
+            {
+              "id": "strip-clip-2-lh",
+              "partId": "body.structure.slide_protect_clip",
+              "position": [
+                -0.919758705,
+                0.263176678,
+                -2.09
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.032,
+                -0.365,
+                0.015
+              ]
+            },
+            {
+              "id": "strip-clip-3-lh",
+              "partId": "body.structure.slide_protect_clip",
+              "position": [
+                -0.923485563,
+                0.269881625,
+                -2.275
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.032,
+                -0.365,
+                0.015
+              ]
+            },
+            {
+              "id": "lower-seal-lh",
+              "partId": "body.structure.slide_protect_lower_seal_lh",
+              "position": [
+                -0.918403655,
+                0.257986702,
+                -2.002499998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.3,
+                0
+              ]
+            },
+            {
+              "id": "panel-protector-lh",
+              "partId": "body.structure.slide_protect_panel_protector_lh",
+              "position": [
+                -0.938044131,
+                0.258586898,
+                -2.032999933
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.4,
+                0
+              ]
+            },
+            {
+              "id": "secondary-seal-lh",
+              "partId": "body.structure.slide_protect_secondary_seal_lh",
+              "position": [
+                -0.854989588,
+                0.835500002,
+                -1.599692762
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                0.055,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующие панели, оконная рамка и контурный уплотнитель правой двери",
+          "instances": [
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.rear_slide_door_inner_rh",
+              "position": [
+                0.674680203,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-outer-rh",
+              "partId": "body.structure.rear_slide_door_outer_rh",
+              "position": [
+                0.715002865,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-perimeter-rh",
+              "partId": "body.structure.slide_glazing_door_seal_rh",
+              "position": [
+                0.642708629,
+                0.665760882,
+                -2.059780777
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                -0.055,
+                0
+              ]
+            },
+            {
+              "id": "existing-window-frame-rh",
+              "partId": "body.structure.rear_slide_door_window_frame_rh",
+              "position": [
+                0.646763235,
+                0.846999973,
+                -2.062607169
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующие панели, оконная рамка и контурный уплотнитель левой двери",
+          "instances": [
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.rear_slide_door_inner_lh",
+              "position": [
+                -0.882022679,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-outer-lh",
+              "partId": "body.structure.rear_slide_door_outer_lh",
+              "position": [
+                -0.922879726,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-perimeter-lh",
+              "partId": "body.structure.slide_glazing_door_seal_lh",
+              "position": [
+                -0.84960869,
+                0.665760882,
+                -2.059780777
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.055,
+                0
+              ]
+            },
+            {
+              "id": "existing-window-frame-lh",
+              "partId": "body.structure.rear_slide_door_window_frame_lh",
+              "position": [
+                -0.853663236,
+                0.846999973,
+                -2.062607169
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.18,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "cover-rh",
+        "bead-rh",
+        "strip-clip-0-rh",
+        "strip-clip-1-rh",
+        "strip-clip-2-rh",
+        "strip-clip-3-rh",
+        "lower-seal-rh",
+        "panel-protector-rh",
+        "secondary-seal-rh",
+        "cover-lh",
+        "bead-lh",
+        "strip-clip-0-lh",
+        "strip-clip-1-lh",
+        "strip-clip-2-lh",
+        "strip-clip-3-lh",
+        "lower-seal-lh",
+        "panel-protector-lh",
+        "secondary-seal-lh"
+      ]
+    },
+    {
+      "id": "body_slide_protection_rh",
+      "title": "Защита правой сдвижной двери",
+      "subtitle": "Крышка сервисных отверстий · уплотнительная лента · нижняя защита · фиксаторы",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция защиты сдвижных дверей EXZ10 по иллюстрации EPC 670673-G: цельная защитная крышка сервисных отверстий 67841/67842-46010, отдельно нижний уплотнитель 67871/67872-46010, длинная защитная накладка 58743/58744-46010 и узкий дополнительный вертикальный уплотнитель. Форма, материалы, отверстия, уплотнительная лента, места и число креплений оценочные. Иллюстрация относит 67871/67872 к нижней полосе, а не к полому общему контуру; существующий условный контур сохранён отдельно. Не заводская CAD, герметичность и реальную посадку не подтверждали; вариант уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-panel-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/98d/98d3a3da9b688c34a73038e477271da3.png",
+        "https://xparts.kbsr.co.jp/part/67841-46010",
+        "https://xparts.kbsr.co.jp/part/67871-46010",
+        "https://xparts.kbsr.co.jp/part/58743-46010"
+      ],
+      "direction": [
+        -1.4,
+        0.35,
+        0.65
+      ],
+      "groups": [
+        {
+          "id": "rh-barrier",
+          "title": "Влагозащитная крышка сервисных отверстий и лента правой двери",
+          "instances": [
+            {
+              "id": "cover-rh",
+              "partId": "body.structure.slide_protect_cover_rh",
+              "position": [
+                0.675253779,
+                0.423999533,
+                -2.015835881
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.19,
+                0.12,
+                0
+              ]
+            },
+            {
+              "id": "bead-rh",
+              "partId": "body.structure.slide_protect_bead_rh",
+              "position": [
+                0.677204579,
+                0.429150566,
+                -2.015835643
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.22,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower",
+          "title": "Нижние защитные накладки, уплотнители и фиксаторы правой двери",
+          "instances": [
+            {
+              "id": "strip-clip-0-rh",
+              "partId": "body.structure.slide_protect_clip",
+              "position": [
+                0.701621644,
+                0.249472984,
+                -1.72
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                -0.365,
+                0.015
+              ]
+            },
+            {
+              "id": "strip-clip-1-rh",
+              "partId": "body.structure.slide_protect_clip",
+              "position": [
+                0.707746307,
+                0.255451442,
+                -1.905
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                -0.365,
+                0.015
+              ]
+            },
+            {
+              "id": "strip-clip-2-rh",
+              "partId": "body.structure.slide_protect_clip",
+              "position": [
+                0.712858705,
+                0.263176678,
+                -2.09
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                -0.365,
+                0.015
+              ]
+            },
+            {
+              "id": "strip-clip-3-rh",
+              "partId": "body.structure.slide_protect_clip",
+              "position": [
+                0.716585563,
+                0.269881625,
+                -2.275
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.032,
+                -0.365,
+                0.015
+              ]
+            },
+            {
+              "id": "lower-seal-rh",
+              "partId": "body.structure.slide_protect_lower_seal_rh",
+              "position": [
+                0.711503655,
+                0.257986702,
+                -2.002499998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.3,
+                0
+              ]
+            },
+            {
+              "id": "panel-protector-rh",
+              "partId": "body.structure.slide_protect_panel_protector_rh",
+              "position": [
+                0.73114413,
+                0.258586898,
+                -2.032999933
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.4,
+                0
+              ]
+            },
+            {
+              "id": "secondary-seal-rh",
+              "partId": "body.structure.slide_protect_secondary_seal_rh",
+              "position": [
+                0.648089588,
+                0.835500002,
+                -1.599692762
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.045,
+                0.055,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующие панели, оконная рамка и контурный уплотнитель правой двери",
+          "instances": [
+            {
+              "id": "existing-inner-rh",
+              "partId": "body.structure.rear_slide_door_inner_rh",
+              "position": [
+                0.674680203,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.145,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-outer-rh",
+              "partId": "body.structure.rear_slide_door_outer_rh",
+              "position": [
+                0.715002865,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-perimeter-rh",
+              "partId": "body.structure.slide_glazing_door_seal_rh",
+              "position": [
+                0.642708629,
+                0.665760882,
+                -2.059780777
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                -0.055,
+                0
+              ]
+            },
+            {
+              "id": "existing-window-frame-rh",
+              "partId": "body.structure.rear_slide_door_window_frame_rh",
+              "position": [
+                0.646763235,
+                0.846999973,
+                -2.062607169
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.18,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "cover-rh",
+        "bead-rh",
+        "strip-clip-0-rh",
+        "strip-clip-1-rh",
+        "strip-clip-2-rh",
+        "strip-clip-3-rh",
+        "lower-seal-rh",
+        "panel-protector-rh",
+        "secondary-seal-rh"
+      ]
+    },
+    {
+      "id": "body_slide_protection_lh",
+      "title": "Защита левой сдвижной двери",
+      "subtitle": "Крышка сервисных отверстий · уплотнительная лента · нижняя защита · фиксаторы",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция защиты сдвижных дверей EXZ10 по иллюстрации EPC 670673-G: цельная защитная крышка сервисных отверстий 67841/67842-46010, отдельно нижний уплотнитель 67871/67872-46010, длинная защитная накладка 58743/58744-46010 и узкий дополнительный вертикальный уплотнитель. Форма, материалы, отверстия, уплотнительная лента, места и число креплений оценочные. Иллюстрация относит 67871/67872 к нижней полосе, а не к полому общему контуру; существующий условный контур сохранён отдельно. Не заводская CAD, герметичность и реальную посадку не подтверждали; вариант уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-door-panel-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/98d/98d3a3da9b688c34a73038e477271da3.png",
+        "https://xparts.kbsr.co.jp/part/67841-46010",
+        "https://xparts.kbsr.co.jp/part/67871-46010",
+        "https://xparts.kbsr.co.jp/part/58743-46010"
+      ],
+      "direction": [
+        1.4,
+        0.35,
+        0.65
+      ],
+      "groups": [
+        {
+          "id": "lh-barrier",
+          "title": "Влагозащитная крышка сервисных отверстий и лента левой двери",
+          "instances": [
+            {
+              "id": "cover-lh",
+              "partId": "body.structure.slide_protect_cover_lh",
+              "position": [
+                -0.882153779,
+                0.423999533,
+                -2.015835881
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.19,
+                0.12,
+                0
+              ]
+            },
+            {
+              "id": "bead-lh",
+              "partId": "body.structure.slide_protect_bead_lh",
+              "position": [
+                -0.88410458,
+                0.429150566,
+                -2.015835643
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.22,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower",
+          "title": "Нижние защитные накладки, уплотнители и фиксаторы левой двери",
+          "instances": [
+            {
+              "id": "strip-clip-0-lh",
+              "partId": "body.structure.slide_protect_clip",
+              "position": [
+                -0.908521644,
+                0.249472984,
+                -1.72
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.032,
+                -0.365,
+                0.015
+              ]
+            },
+            {
+              "id": "strip-clip-1-lh",
+              "partId": "body.structure.slide_protect_clip",
+              "position": [
+                -0.914646307,
+                0.255451442,
+                -1.905
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.032,
+                -0.365,
+                0.015
+              ]
+            },
+            {
+              "id": "strip-clip-2-lh",
+              "partId": "body.structure.slide_protect_clip",
+              "position": [
+                -0.919758705,
+                0.263176678,
+                -2.09
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.032,
+                -0.365,
+                0.015
+              ]
+            },
+            {
+              "id": "strip-clip-3-lh",
+              "partId": "body.structure.slide_protect_clip",
+              "position": [
+                -0.923485563,
+                0.269881625,
+                -2.275
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.032,
+                -0.365,
+                0.015
+              ]
+            },
+            {
+              "id": "lower-seal-lh",
+              "partId": "body.structure.slide_protect_lower_seal_lh",
+              "position": [
+                -0.918403655,
+                0.257986702,
+                -2.002499998
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.3,
+                0
+              ]
+            },
+            {
+              "id": "panel-protector-lh",
+              "partId": "body.structure.slide_protect_panel_protector_lh",
+              "position": [
+                -0.938044131,
+                0.258586898,
+                -2.032999933
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.065,
+                -0.4,
+                0
+              ]
+            },
+            {
+              "id": "secondary-seal-lh",
+              "partId": "body.structure.slide_protect_secondary_seal_lh",
+              "position": [
+                -0.854989588,
+                0.835500002,
+                -1.599692762
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                0.055,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующие панели, оконная рамка и контурный уплотнитель левой двери",
+          "instances": [
+            {
+              "id": "existing-inner-lh",
+              "partId": "body.structure.rear_slide_door_inner_lh",
+              "position": [
+                -0.882022679,
+                0.427500002,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.145,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-outer-lh",
+              "partId": "body.structure.rear_slide_door_outer_lh",
+              "position": [
+                -0.922879726,
+                0.432000011,
+                -2.020500004
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-perimeter-lh",
+              "partId": "body.structure.slide_glazing_door_seal_lh",
+              "position": [
+                -0.84960869,
+                0.665760882,
+                -2.059780777
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.055,
+                0
+              ]
+            },
+            {
+              "id": "existing-window-frame-lh",
+              "partId": "body.structure.rear_slide_door_window_frame_lh",
+              "position": [
+                -0.853663236,
+                0.846999973,
+                -2.062607169
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.18,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "cover-lh",
+        "bead-lh",
+        "strip-clip-0-lh",
+        "strip-clip-1-lh",
+        "strip-clip-2-lh",
+        "strip-clip-3-lh",
+        "lower-seal-lh",
+        "panel-protector-lh",
+        "secondary-seal-lh"
+      ]
     }
   ]
 }

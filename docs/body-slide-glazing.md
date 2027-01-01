@@ -45,3 +45,5 @@ vehicle, catalogue, mobile, offline and the old guides.
 
 Next: rear sliding door motor internals, exterior handles,
 interior trim, tailgate and remaining cabin/body systems.
+
+B103 catalogue correction: the old full-perimeter hollow seal is a generic visual contour, not confirmed to be 67871/67872-46010. The [EXZ10 EPC illustration 670673-G](https://xparts.kbsr.co.jp/catalog/M/98d/98d3a3da9b688c34a73038e477271da3.png) shows those part numbers as distinct lower horizontal weatherstrips. The old GLBs are unchanged; the distinct lower strips and their retainers now appear in the protection assembly.
