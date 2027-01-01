@@ -2,9 +2,9 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),four=getAssembly(vid,'road_wheels');
-const expected=[['road_wheel_steel',11,5,8],['road_wheel_six',11,9,8],['road_wheel_mesh',11,9,8],['road_wheel_spare',10,4,7],['road_wheels',44,20,8],['vehicle_systems',5932,3060,2580]];
+const expected=[['road_wheel_steel',11,5,8],['road_wheel_six',11,9,8],['road_wheel_mesh',11,9,8],['road_wheel_spare',10,4,7],['road_wheels',44,20,8],['vehicle_systems',5944,3067,2590]];
 for(const [id,n,v,u] of expected){let a=getAssembly(vid,id);assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u)}
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2692);
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2702);
 const newParts=parts.filter(p=>p.id.startsWith('engine.suspension.road_wheel_'));assert.equal(newParts.length,13);
 for(const p of newParts){assert.equal(partGroup(p).id,'suspension');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(four);

@@ -202851,6 +202851,357 @@
         "hinge-reinforcement-lower",
         "latch-reinforcement"
       ]
+    },
+    {
+      "id": "body_back_glazing",
+      "title": "Заднее стекло Toyota Raum EXZ10",
+      "subtitle": "Гнутое стекло · обогрев · клеммы · молдинги",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция заднего стекла EXZ10 по EPC 6708, каталогу молдингов и фотографии снятой двери. Стекло, керамический край, 11 горизонтальных дорожек с шинами и нижняя волнистая дорожка показаны как независимые учебные слои; печать физически относится к стеклу. Функция нижней дорожки, электрические параметры, распиновка не подтверждены. Форма, размеры, толщина 4 мм, места клемм и проставок оценочные, подогнаны к существующей учебной двери, не заводская CAD. Размеры aftermarket 1204 × 510 мм отличаются от текущей реконструкции; для реальной установки использовать размеры конкретного стекла и VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/back-door-panel-glass-05-1997-9705",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/back-door-lock-handle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/42b/42b014b48c6031325f8fab22705845c3.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=142",
+        "https://img5.lalafo.com/i/posters/original/68/0f/d8/ac10af51ba5e7707838736f709.jpeg",
+        "https://static.baza.drom.ru/drom/1739797924529_bulletin",
+        "https://static.baza.drom.ru/drom/1739797925692_bulletin",
+        "https://static.baza.drom.ru/drom/1739797928010_bulletin",
+        "https://static.baza.drom.ru/drom/1739797929165_bulletin",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/rear-moulding-05-1997-9705",
+        "https://static.baza.drom.ru/drom/1739797923200_bulletin",
+        "https://bona-parts.ru/product/5750-steklo-zadnee-s-obogrevom-toyota-raum-1997-2003-exz10-brend-bsg"
+      ],
+      "direction": [
+        0.65,
+        0.4,
+        -1.65
+      ],
+      "groups": [
+        {
+          "id": "glass",
+          "title": "Гнутое стекло и печатные слои",
+          "instances": [
+            {
+              "id": "pane",
+              "partId": "body.structure.back_glazing_pane",
+              "position": [
+                -0.10345,
+                0.895999998,
+                -3.288892031
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.045,
+                -0.24
+              ]
+            },
+            {
+              "id": "frit",
+              "partId": "body.structure.back_glazing_frit",
+              "position": [
+                -0.10344997,
+                0.895999998,
+                -3.286366582
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                -0.15
+              ]
+            },
+            {
+              "id": "defogger",
+              "partId": "body.structure.back_glazing_defogger",
+              "position": [
+                -0.10345003,
+                0.89199999,
+                -3.285246491
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                -0.07
+              ]
+            },
+            {
+              "id": "lower-track",
+              "partId": "body.structure.back_glazing_lower_track",
+              "position": [
+                -0.10345003,
+                0.694999993,
+                -3.398804665
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.09,
+                -0.065
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mount",
+          "title": "Клеммы, клеевой контур и проставки",
+          "instances": [
+            {
+              "id": "terminal-lh",
+              "partId": "body.structure.back_glazing_terminal",
+              "position": [
+                -0.658440991,
+                0.898,
+                -3.274064524
+              ],
+              "rotation": [
+                0.5104883219167758,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0,
+                0.17
+              ]
+            },
+            {
+              "id": "terminal-rh",
+              "partId": "body.structure.back_glazing_terminal",
+              "position": [
+                0.451540991,
+                0.898,
+                -3.274064524
+              ],
+              "rotation": [
+                0.5104883219167758,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0,
+                0.17
+              ]
+            },
+            {
+              "id": "adhesive",
+              "partId": "body.structure.back_glazing_adhesive",
+              "position": [
+                -0.10345,
+                0.895999998,
+                -3.282089591
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                0.16
+              ]
+            },
+            {
+              "id": "spacer-lh",
+              "partId": "body.structure.back_glazing_spacer",
+              "position": [
+                -0.45845,
+                0.691,
+                -3.397682399
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                -0.06,
+                0.13
+              ]
+            },
+            {
+              "id": "spacer-rh",
+              "partId": "body.structure.back_glazing_spacer",
+              "position": [
+                0.25155,
+                0.691,
+                -3.397682399
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                -0.06,
+                0.13
+              ]
+            }
+          ]
+        },
+        {
+          "id": "trim",
+          "title": "Наружные молдинги",
+          "instances": [
+            {
+              "id": "moulding",
+              "partId": "body.structure.back_glazing_moulding",
+              "position": [
+                -0.10345003,
+                0.895999998,
+                -3.288297772
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.15,
+                -0.13
+              ]
+            },
+            {
+              "id": "upper-moulding",
+              "partId": "body.structure.back_glazing_upper_moulding",
+              "position": [
+                -0.103450015,
+                1.120545208,
+                -3.156625748
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                -0.12
+              ]
+            },
+            {
+              "id": "lower-moulding",
+              "partId": "body.structure.back_glazing_lower_moulding",
+              "position": [
+                -0.10345003,
+                0.671454787,
+                -3.41367662
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.18,
+                -0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-context",
+          "title": "Существующие панели и фланец двери",
+          "instances": [
+            {
+              "id": "existing-0",
+              "partId": "body.structure.back_door_outer_panel",
+              "position": [
+                -0.10345,
+                0.796500012,
+                -3.281939626
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.28
+              ]
+            },
+            {
+              "id": "existing-1",
+              "partId": "body.structure.back_door_inner_panel",
+              "position": [
+                -0.10345,
+                0.796499997,
+                -3.260500908
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.06,
+                0.24
+              ]
+            },
+            {
+              "id": "existing-2",
+              "partId": "body.structure.back_door_window_seat",
+              "position": [
+                -0.10345003,
+                0.896499991,
+                -3.269490242
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                0.13
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "pane",
+        "frit",
+        "defogger",
+        "lower-track",
+        "terminal-lh",
+        "terminal-rh",
+        "adhesive",
+        "spacer-lh",
+        "spacer-rh",
+        "moulding",
+        "upper-moulding",
+        "lower-moulding"
+      ]
     }
   ]
 }
