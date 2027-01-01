@@ -31985,11 +31985,11 @@
     },
     {
       "id": "body.structure.floor_spare_clamp_screw",
-      "nameRu": "Прижимной винт запасного колеса с рукояткой (условная форма)",
-      "nameEn": "Spare wheel clamp screw",
+      "nameRu": "Прижимной винт временного запасного колеса со ступицей и верхней резьбой",
+      "nameEn": "Temporary spare wheel carrier assembly",
       "asset": "public/parts/raum-5efe/body-floor-spare-clamp-screw.glb",
       "variant": "Toyota Raum EXZ10 2000 2WD; учебная реконструкция",
-      "oemReference": null,
+      "oemReference": "51900-18010",
       "dimensionsMm": null,
       "origin": "glTF metres, natural part centre, common vehicle datum",
       "sources": [
@@ -31998,9 +31998,12 @@
         "https://xparts.kbsr.co.jp/chassis/EXZ10/floor-side-member-05-1997-9705-exz10",
         "https://xparts.kbsr.co.jp/catalog/M/b1c/b1c0612bb98c83eb5cdfb545fb0c4ab1.png",
         "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012598/index.html",
-        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2"
+        "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60012598/news/60012598.pdf#page=2",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/spare-wheel-carrier-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/6f6/6f64fede53da50d2643c1cada6095a19.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5104/illustration/510121"
       ],
-      "geometryCertainty": "Оригинальная учебная реконструкция штампованных панелей пола GF-EXZ10 2000 2WD по EPC и общей колёсной базе 2520 мм. Геометрия профилей, швов, рёбер, отверстий, толщины листа, крепления и координаты оценочные; точный вариант комплектации неизвестен. Сварные панели условно разделены для изучения; это не руководство по кузовному ремонту или данные о прочности. Ниша запасного колеса и сервисный доступ бака согласованы с визуальным датумом, не заводские CAD.",
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 510121: отдельный прижим крышки 64777-32030 с двумя округлыми выступами и открытой металлической гайкой и прижим докатки 51900-18010 с штампованной чашкой, крыльями и верхней шпилькой. Форма фиксатора по фото, размеры, профиль резьбы и посадка оценочные. Геометрия верхней шпильки адаптирована к существующему учебному отсеку; не заводская CAD, не чертёж для изготовления и не инструкция по моменту затяжки. Сверять VIN и заводское руководство.",
       "minimumTriangles": 48
     },
     {
@@ -54434,6 +54437,27 @@
         "https://www.monotaro.com/g/03165032/"
       ],
       "geometryCertainty": "Оригинальная учебная реконструкция по EPC 640238-A, вариант с временным запасным колесом EXZ10 PB/SEPA 1998-08+: съёмная крышка 64770-46011 с круглым отверстием для пальца и выемкой, четыре одинаковых протектора 64778-16030. Форма, цвет, материал, толщина, нижние опорные рёбра и положение протекторов оценочные, под существующую учебную компоновку пола и временной запаски. Не заводская CAD; не подменять этой крышкой вариант под штатную запаску 64770-46020. Применимость проверять по VIN.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.spare_deck_cover_clamp",
+      "nameRu": "Штатный круглый фиксатор крышки запасного колеса",
+      "nameEn": "Spare wheel cover clamp with captured nut",
+      "asset": "public/parts/raum-5efe/body-floor-spare-cover-clamp.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD; временная запаска; учебная реконструкция",
+      "oemReference": "64777-32030",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local datum; common body datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/spare-wheel-carrier-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/6f6/6f64fede53da50d2643c1cada6095a19.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5104/illustration/510121",
+        "https://www.toyotapartsnow.com/oem/toyota~clamp-spare-wheel-cover~64777-32030",
+        "https://www.toyotapartsnow.com/resources/encry/actual-picture/tpn/large/eb9b8a6e6f667412f6f1aecbdbd2a869/e687589980f259be164d4a035d08aef4.jpg",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=16"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 510121: отдельный прижим крышки 64777-32030 с двумя округлыми выступами и открытой металлической гайкой и прижим докатки 51900-18010 с штампованной чашкой, крыльями и верхней шпилькой. Форма фиксатора по фото, размеры, профиль резьбы и посадка оценочные. Геометрия верхней шпильки адаптирована к существующему учебному отсеку; не заводская CAD, не чертёж для изготовления и не инструкция по моменту затяжки. Сверять VIN и заводское руководство.",
       "category": "structure",
       "minimumTriangles": 24
     },

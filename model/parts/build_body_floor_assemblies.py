@@ -53,7 +53,7 @@ for n,ru,en,oem in [
  ('hole-plug-16','Заглушка отверстия пола, около 16 мм','Floor aperture plug, approx. 16 mm',None)]:
  row(n,ru,en,oem,'plugs')
 row('spare-clamp-anchor','Штампованная опора фиксатора запасного колеса','Spare wheel clamp mounting bracket','58305-10011','spare')
-row('spare-clamp-screw','Прижимной винт запасного колеса с рукояткой (условная форма)','Spare wheel clamp screw',None,'spare')
+row('spare-clamp-screw','Прижимной винт временного запасного колеса со ступицей и верхней резьбой','Temporary spare wheel carrier assembly','51900-18010','spare')
 def pid(n):return 'body.structure.floor_'+n.replace('-','_')
 positions=json.loads((P/'body_floor_positions.json').read_text())
 assert set(positions)=={n for n,*_ in rows},(positions.keys()-{n for n,*_ in rows},{n for n,*_ in rows}-positions.keys())
@@ -64,6 +64,9 @@ for n,ru,en,oem,g in rows:
  if n=='lower-back-panel':
   local_src=src+['https://xparts.kbsr.co.jp/chassis/EXZ10/deck-board-deck-trim-cover-05-1997-9705','https://xparts.kbsr.co.jp/catalog/M/861/8617384708f0722565c9ed0b7cc377fe.png','https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6404/illustration/640245B','https://www.farpost.ru/vladivostok/zapchasti/nakladka-zamka-bagazhnika-toyota-raum-2000-6471646010b1-exz10-5e-fe-g12484737175.html']
   local_cert+=' Дополнена условная верхняя внутренняя полка с пятью настоящими отверстиями для клипс задней облицовки; исходная штамповка и её положение сохранены.'
+ if n=='spare-clamp-screw':
+  local_src=src+['https://xparts.kbsr.co.jp/chassis/EXZ10/spare-wheel-carrier-05-1997-9705','https://xparts.kbsr.co.jp/catalog/M/6f6/6f64fede53da50d2643c1cada6095a19.png','https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5104/illustration/510121']
+  local_cert+=' Уточнена геометрия оригинального фиксатора 51900-18010 для докатки: нижняя и верхняя винтовые поверхности, штампованная чашка и крылья. Верхняя шпилька условно удлинена под уже реконструированный отсек; точные размеры, профиль резьбы и совместимость не подтверждены. Не чертёж для изготовления и не руководство по затяжке.'
  new.append(dict(id=pid(n),nameRu=ru,nameEn=en,asset=asset,variant='Toyota Raum EXZ10 2000 2WD; учебная реконструкция',oemReference=oem,dimensionsMm=None,origin='glTF metres, natural part centre, common vehicle datum',sources=local_src,geometryCertainty=local_cert,minimumTriangles=48))
 reg['parts']=[x for x in reg['parts'] if not x['id'].startswith('body.structure.floor_')]+new;rp.write_text(json.dumps(reg,ensure_ascii=False,indent=2)+'\n')
 titles={'pan':'Панели пола, боковины и нижняя задняя панель','rails':'Продольные балки и нижние усилители','cross':'Поперечины пола','brackets':'Опоры и усилители сидений, ремней, пола','plugs':'Сервисные и дренажные заглушки','spare':'Крепление и запасное колесо'}

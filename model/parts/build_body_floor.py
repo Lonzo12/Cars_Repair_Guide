@@ -280,11 +280,12 @@ save('drain-plug-30',plug('floor_drain_plug_30',15),(0,0,0))
 save('drain-plug-24',plug('floor_drain_plug_24',12),(0,0,0))
 save('hole-plug-18',plug('floor_hole_plug_18',9),(0,0,0))
 save('hole-plug-16',plug('floor_hole_plug_16',8),(0,0,0))
-# Separate spare-wheel clamp anchor. Clamp screw deliberately generic/inert;
+# Separate spare-wheel clamp anchor and catalog-informed carrier;
 # geometry not an OEM prescription or service instruction.
 a=box('spare_wheel_anchor.integral_mount_plate',(0,80,-3075),(64,4,54),rein,4)
 cut(a,cyl('_anchor_through_bore',6.4,20,(0,80,-3075)))
 save('spare-clamp-anchor',[a,ring('spare_anchor.integral_threaded_boss',5.5,10,10,(0,87,-3075),rein)])
-save('spare-clamp-screw',[cyl('spare_clamp.integral_shank',5,135,(0,155,-3075),zinc),cyl('spare_clamp.integral_washer',28,4,(0,224,-3075),zinc),box('spare_clamp.integral_hand_grip',(0,230,-3075),(72,10,20),rub,3)])
+exec((P/'spare_carrier_geometry.py').read_text())
+save('spare-clamp-screw',spare_carrier_objects(),origin=(0,161.25,-3075))
 (P/'body_floor_positions.json').write_text(json.dumps(positions,ensure_ascii=False,indent=2)+'\n')
 print('BODY_FLOOR_ASSETS',len(positions))

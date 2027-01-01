@@ -217032,13 +217032,19 @@
       "title": "Отсек временного запасного колеса Toyota Raum EXZ10",
       "subtitle": "Крышка · протекторы · временная запаска · винт · пол",
       "group": "structure",
-      "description": "Оригинальная учебная реконструкция по EPC 640238-A, вариант с временным запасным колесом EXZ10 PB/SEPA 1998-08+: съёмная крышка 64770-46011 с круглым отверстием для пальца и выемкой, четыре одинаковых протектора 64778-16030. Форма, цвет, материал, толщина, нижние опорные рёбра и положение протекторов оценочные, под существующую учебную компоновку пола и временной запаски. Не заводская CAD; не подменять этой крышкой вариант под штатную запаску 64770-46020. Применимость проверять по VIN.",
+      "description": "Оригинальная учебная реконструкция по EPC 640238-A, вариант с временным запасным колесом EXZ10 PB/SEPA 1998-08+: съёмная крышка 64770-46011 с круглым отверстием для пальца и выемкой, четыре одинаковых протектора 64778-16030. Форма, цвет, материал, толщина, нижние опорные рёбра и положение протекторов оценочные, под существующую учебную компоновку пола и временной запаски. Не заводская CAD; не подменять этой крышкой вариант под штатную запаску 64770-46020. Применимость проверять по VIN. Оригинальная учебная реконструкция по EPC 510121: отдельный прижим крышки 64777-32030 с двумя округлыми выступами и открытой металлической гайкой и прижим докатки 51900-18010 с штампованной чашкой, крыльями и верхней шпилькой. Форма фиксатора по фото, размеры, профиль резьбы и посадка оценочные. Геометрия верхней шпильки адаптирована к существующему учебному отсеку; не заводская CAD, не чертёж для изготовления и не инструкция по моменту затяжки. Сверять VIN и заводское руководство.",
       "sources": [
         "https://xparts.kbsr.co.jp/chassis/EXZ10/package-tray-panel-luggage-compartment-mat-05-1997-9705-exz10",
         "https://xparts.kbsr.co.jp/catalog/M/edb/edb73c22adbc273ec4218427c279f02a.png",
         "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6403/illustration/640238A",
         "https://www.monotaro.com/g/02353827/",
-        "https://www.monotaro.com/g/03165032/"
+        "https://www.monotaro.com/g/03165032/",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/spare-wheel-carrier-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/6f6/6f64fede53da50d2643c1cada6095a19.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5104/illustration/510121",
+        "https://www.toyotapartsnow.com/oem/toyota~clamp-spare-wheel-cover~64777-32030",
+        "https://www.toyotapartsnow.com/resources/encry/actual-picture/tpn/large/eb9b8a6e6f667412f6f1aecbdbd2a869/e687589980f259be164d4a035d08aef4.jpg",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=16"
       ],
       "direction": [
         1.4,
@@ -217066,6 +217072,31 @@
               "explode": [
                 0,
                 0.95,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retainer",
+          "title": "Отдельный фиксатор крышки",
+          "instances": [
+            {
+              "id": "cover_clamp",
+              "partId": "body.structure.spare_deck_cover_clamp",
+              "position": [
+                -0.10345,
+                0.28645,
+                -3.075
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                1.12,
                 0
               ]
             }
@@ -217345,6 +217376,7 @@
       ],
       "initialVisible": [
         "cover",
+        "cover_clamp",
         "protector-1",
         "protector-2",
         "protector-3",

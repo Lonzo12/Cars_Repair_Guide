@@ -1707,6 +1707,62 @@ export const plateLightScenes=[
  plateScene(rightLight.filter(i=>i.id.includes("socket")||i.id.includes("terminal")||i.id.includes("lead")||i.id.includes("bulb")),{title:"Вынуть и сравнить лампу T10 12 В 5 Вт",info:"Использована та же зарегистрированная модель T10, что и в переднем габарите, артикулы 99132-12050 / 90080-81053. Условное осевое снятие лампы, без моделирования защёлки и электрических контактов в работе.",fitScale:1.42},rightLight.filter(i=>i.id.includes("bulb")),[0,0,-.034]),
  plateScene([...plateOuter,...garnishFasteners,...bothLights.filter(i=>i.id.includes("/lamp-lens-")||i.id.includes("/lamp-housing-")||i.id.includes("/lamp-bulb-"))],{title:"Собранные фонари и наружная накладка",info:"Установите оба фонаря, колодки, центр крепления и клипсы в обратном порядке. Верните внутреннюю обшивку; проверьте свет обеих ламп при включённых габаритах. Модель учебная, без фотометрического расчёта.",direction:[.3,.18,-1.6]})
 ];
+
+// Temporary-spare access uses the registered canonical physical hardware,
+// not copies with separate part numbers. Motion deliberately separates
+// the visible components; it is not a force, clearance or torque model.
+const spareWhole=assemblyInstances(getAssembly(DEFAULT_VEHICLE_ID,"vehicle_systems"));
+const spareFind=id=>{const i=spareWhole.find(p=>p.id===id);if(!i)throw Error("Missing spare guide part "+id);return i;};
+const sparePan=spareFind("body-floor/rear-pan");
+const spareCross=spareFind("body-floor/rear-cross-two");
+const spareCover=spareFind("body-spare-deck/cover");
+const spareTopClamp=spareFind("body-spare-deck/cover_clamp");
+const spareCarrier=spareFind("body-floor/spare-clamp-screw");
+const spareAnchor=spareFind("body-floor/spare-clamp-anchor");
+const sparePads=spareWhole.filter(i=>i.id.startsWith("body-spare-deck/protector-"));
+const spareWheel=spareWhole.filter(i=>i.id.startsWith("body-floor/spare-wheel/"));
+const spareTools=spareWhole.filter(i=>i.id.startsWith("body-standard-tools/"));
+const spareJack=spareWhole.filter(i=>i.id.startsWith("body-standard-jack/"));
+const spareFloor=[sparePan,spareCross,spareAnchor,...sparePads];
+const spareAll=[...spareFloor,...spareWheel,spareCarrier,spareCover,spareTopClamp];
+
+const spareAction=(rows,segments)=>Object.fromEntries(rows.map(i=>[i.id,{segments}]));
+function spareScene(rows, props, actions={}, initial={}) {
+ const instances={}, counts={}, items={};
+ for(const i of rows) counts[i.partId]=(counts[i.partId]||0)+1;
+ for(const i of rows) {
+  const p=getPart(DEFAULT_VEHICLE_ID,i.partId);
+  if(!serviceParts[p.id]) serviceParts[p.id]={title:p.nameRu,file:p.asset.split("/").at(-1)};
+  const arr=instances[i.partId]??=[],off=initial[i.id]||[0,0,0];
+  arr.push({position:i.position.map((q,k)=>q+off[k]),rotation:[...i.rotation]});
+  if(actions[i.id]) items[counts[i.partId]>1?i.partId+"#"+arr.length:i.partId]=actions[i.id];
+ }
+ const motion=Object.keys(items).length?{title:"Учебное движение деталей",labelStart:"Начало",labelEnd:"Завершение",items}:undefined;
+ return {mode:5,ids:Object.keys(instances),instances,direction:[1.15,1.1,-1.35],fitScale:1.08,displayMirrorX:true,...(motion?{motion}:{}),...props};
+}
+const raiseSpare=[0,.28,0],raiseCover=[0,.38,0],raiseCarrier=[0,.27,0],raiseKnob=[0,.12,0];
+const toolOverview=[...spareAll,...spareTools,...spareJack];
+export const spareAccessScenes=[
+ spareScene(toolOverview,{title:"Отсек докатки и штатные инструменты (тип 1)",info:"Показано закрытое отделение и условная укладка инструмента. Выключите двигатель, поставьте АКПП в P, затяните стояночный тормоз. Нижняя иллюстрация на стр. 16 руководства показывает вариант с крышкой. Фактическое положение сумки различается.",fitScale:1.02},spareAction(spareTools,[{offset:[0,.25,0]}])),
+ spareScene([sparePan,spareCover,spareTopClamp],{title:"Отдельный круглый фиксатор крышки 64777-32030",info:"По EPC 510121 и руководству стр. 16 снимается отдельно от винта докатки. Вращение и подъём условные, не величина хода резьбы.",direction:[.85,.85,-1.25],localFocus:{part:spareTopClamp.partId,node:"integral_round_disk",padding:.03,exclude:[sparePan.partId,spareCover.partId]},fitScale:1.12},spareAction([spareTopClamp],[{rotation:[0,-Math.PI*2,0],offset:[0,.022,0],to:.55},{offset:[0,.098,0],from:.55}])),
+ spareScene([...spareFloor,...spareWheel,spareCarrier,spareCover],{title:"Крышка отделена от фиксатора",info:"Крышка 64770-46011 показана отдельно; вертикальное разнесение иллюстративное, фактический наклон и траектория зависят от обшивки."},spareAction([spareCover],[{offset:raiseCover}])),
+ spareScene([...spareFloor,...spareWheel,spareCarrier],{title:"Центральный прижим самого колеса 51900-18010",info:"Прижим докатки имеет штампованную чашку, крылья и верхнюю шпильку под отдельный фиксатор крышки. Резьба и длины учебные, не точные заводские размеры.",localFocus:{part:spareCarrier.partId,node:"integral_two_threaded_ends_and_shank",padding:.04,exclude:[...spareFloor,...spareWheel].map(i=>i.partId)},fitScale:1.1},spareAction([spareCarrier],[{rotation:[0,-Math.PI*2,0],offset:[0,.025,0],to:.35},{offset:[0,.245,0],from:.35}])),
+ spareScene([...spareFloor,...spareWheel],{title:"Временное колесо извлекается из ниши",info:"Колесо поднимается целиком после удаления центрального прижима. Видны четыре опоры 64778-16030 и место крепления. Не поднимайте сам автомобиль."},spareAction(spareWheel,[{offset:raiseSpare}])),
+ spareScene(spareWheel,{title:"Осмотрите временное запасное колесо и вентиль",info:"Докатка T115/70D14 и диск показаны отдельно. Проверьте состояние реальной шины; холодное давление и ограничения эксплуатации уточняются на табличке и в руководстве именно вашего автомобиля.",fitScale:1.33}),
+ spareScene([...spareTools.filter(i=>!i.id.endsWith("/bag")),...spareJack],{title:"Штатный домкрат, рукоятка, ключи и противооткатный упор",info:"Показано содержимое инструментов отдельно от сумки, с условной укладкой. Сверьте реальный набор; домкрат здесь только для узнавания, не используется для подъёма.",direction:[1.15,1.5,-1.35],fitScale:1.13}),
+ spareScene(spareAll,{title:"Восстановите штатное крепление в правильной последовательности",info:"Сначала колесо и прижим, затем крышка и её фиксатор. Перед поездкой проверьте, что всё закреплено в штатных местах по руководству. Разнесение условное."},{
+  ...spareAction(spareWheel,[{offset:[0,-.28,0],to:.28}]),
+  ...spareAction([spareCarrier],[{offset:[-.36,0,0],from:.28,to:.39},{offset:[0,-.245,0],from:.39,to:.52},{offset:[0,-.025,0],rotation:[0,Math.PI*2,0],from:.52,to:.58}]),
+  ...spareAction([spareCover],[{offset:[0,-.38,0],from:.58,to:.84}]),
+  ...spareAction([spareTopClamp],[{offset:[-.18,0,0],from:.84,to:.91},{offset:[0,-.438,0],from:.91,to:.96},{offset:[0,-.022,0],rotation:[0,Math.PI*2,0],from:.96,to:1}])
+ },{
+  ...Object.fromEntries(spareWheel.map(i=>[i.id,raiseSpare])),
+  [spareCarrier.id]:[.36,.27,0],
+  [spareCover.id]:raiseCover,
+  [spareTopClamp.id]:[.18,.46,0]
+ })
+];
+
 const scenesByGuide = {
   ignition: ignitionScenes,
   washer: washerScenes,
@@ -1717,6 +1773,7 @@ const scenesByGuide = {
   wiper: wiperScenes,
   "rear-wiper": rearWiperScenes,
   "plate-light": plateLightScenes,
+  "spare-access": spareAccessScenes,
 };
 export function getStepScene(guideId, n) {
   return scenesByGuide[guideId]?.[n] || null;
