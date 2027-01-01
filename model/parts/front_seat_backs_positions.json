@@ -1,0 +1,765 @@
+{
+  "assets": {
+    "frame": {
+      "ru": "Каркас спинки переднего сиденья без подлокотника",
+      "en": "Front seatback tubular frame, separate seat",
+      "ref": "71013-46010",
+      "origin": [
+        0,
+        600,
+        0
+      ]
+    },
+    "receiver": {
+      "ru": "Полая трубка опоры подголовника (деталь каркаса)",
+      "en": "Headrest receiver tube, frame subcomponent",
+      "ref": "71013-46010 (элемент каркаса; размеры условные)",
+      "origin": [
+        0,
+        600,
+        0
+      ]
+    },
+    "spring": {
+      "ru": "Поперечная упругая проволока спинки (схема)",
+      "en": "Representative sinuous seatback support wire",
+      "ref": "Внутренняя деталь каркаса; тип и число условные",
+      "origin": [
+        0,
+        346,
+        0
+      ]
+    },
+    "hinge-bracket": {
+      "ru": "Опорная пластина нижнего шарнира спинки (схема)",
+      "en": "Illustrative lower seatback hinge support bracket",
+      "ref": "72011/72012/72021/72022 — часть узла; геометрия условная",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "hinge-pin": {
+      "ru": "Палец нижнего шарнира спинки (условный)",
+      "en": "Representative seatback pivot pin with collars",
+      "ref": "Внутренняя деталь механизма; точные размеры не подтверждены",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "pad": {
+      "ru": "Формованная спинка из пеноматериала с выемкой под каркас",
+      "en": "Molded separate seatback foam pad",
+      "ref": "71551-46010",
+      "origin": [
+        0,
+        600,
+        0
+      ]
+    },
+    "cover": {
+      "ru": "Полый тканевый чехол спинки переднего сиденья (серый тип F)",
+      "en": "Separate seatback medium grey type F cover",
+      "ref": "71073-46120-B1",
+      "origin": [
+        0,
+        600,
+        0
+      ]
+    }
+  },
+  "instances": [
+    {
+      "id": "frame-rh",
+      "asset": "frame",
+      "p": [
+        0.28155,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "frame",
+      "ex": [
+        0,
+        0,
+        -0.17
+      ]
+    },
+    {
+      "id": "pad-rh",
+      "asset": "pad",
+      "p": [
+        0.28155,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "pad",
+      "ex": [
+        0,
+        0.035,
+        0.14
+      ]
+    },
+    {
+      "id": "cover-rh",
+      "asset": "cover",
+      "p": [
+        0.28155,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "cover",
+      "ex": [
+        0,
+        0.16,
+        0.3
+      ]
+    },
+    {
+      "id": "receiver-rh--1",
+      "asset": "receiver",
+      "p": [
+        0.21155,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "receivers",
+      "ex": [
+        -0.045,
+        0.14,
+        -0.03
+      ]
+    },
+    {
+      "id": "receiver-rh-1",
+      "asset": "receiver",
+      "p": [
+        0.35155,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "receivers",
+      "ex": [
+        0.045,
+        0.14,
+        -0.03
+      ]
+    },
+    {
+      "id": "spring-rh-0",
+      "asset": "spring",
+      "p": [
+        0.28155,
+        0.4878314,
+        -1.5351472
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "support",
+      "ex": [
+        0,
+        0.025,
+        0.11
+      ]
+    },
+    {
+      "id": "spring-rh-1",
+      "asset": "spring",
+      "p": [
+        0.28155,
+        0.61009985,
+        -1.56113616
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "support",
+      "ex": [
+        0,
+        0.025,
+        0.11
+      ]
+    },
+    {
+      "id": "spring-rh-2",
+      "asset": "spring",
+      "p": [
+        0.28155,
+        0.72747756,
+        -1.58608556
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "support",
+      "ex": [
+        0,
+        0.025,
+        0.11
+      ]
+    },
+    {
+      "id": "hinge-bracket-rh--1",
+      "asset": "hinge-bracket",
+      "p": [
+        0.0897,
+        0.0,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "hinges",
+      "ex": [
+        -0.105,
+        -0.12,
+        0
+      ]
+    },
+    {
+      "id": "hinge-pin-rh--1",
+      "asset": "hinge-pin",
+      "p": [
+        0.0876,
+        0.278,
+        -1.502
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "hinges",
+      "ex": [
+        -0.17,
+        -0.1,
+        0
+      ]
+    },
+    {
+      "id": "hinge-frame-bolt-rh--1",
+      "existing": "body.structure.front_seat_cushion_frame_bolt",
+      "p": [
+        0.08813,
+        0.268,
+        -1.412
+      ],
+      "r": [
+        0,
+        0,
+        1.5707963267948966
+      ],
+      "side": "rh",
+      "group": "hardware",
+      "ex": [
+        -0.18,
+        -0.1,
+        0
+      ]
+    },
+    {
+      "id": "hinge-frame-nut-rh--1",
+      "existing": "body.structure.front_seat_cushion_frame_nut",
+      "p": [
+        0.09412,
+        0.268,
+        -1.412
+      ],
+      "r": [
+        0,
+        0,
+        1.5707963267948966
+      ],
+      "side": "rh",
+      "group": "hardware",
+      "ex": [
+        -0.18,
+        -0.1,
+        0
+      ]
+    },
+    {
+      "id": "hinge-bracket-rh-1",
+      "asset": "hinge-bracket",
+      "p": [
+        0.4734,
+        0.0,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "hinges",
+      "ex": [
+        0.105,
+        -0.12,
+        0
+      ]
+    },
+    {
+      "id": "hinge-pin-rh-1",
+      "asset": "hinge-pin",
+      "p": [
+        0.4755,
+        0.278,
+        -1.502
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "hinges",
+      "ex": [
+        0.17,
+        -0.1,
+        0
+      ]
+    },
+    {
+      "id": "hinge-frame-bolt-rh-1",
+      "existing": "body.structure.front_seat_cushion_frame_bolt",
+      "p": [
+        0.47497,
+        0.268,
+        -1.412
+      ],
+      "r": [
+        0,
+        0,
+        -1.5707963267948966
+      ],
+      "side": "rh",
+      "group": "hardware",
+      "ex": [
+        0.18,
+        -0.1,
+        0
+      ]
+    },
+    {
+      "id": "hinge-frame-nut-rh-1",
+      "existing": "body.structure.front_seat_cushion_frame_nut",
+      "p": [
+        0.46898,
+        0.268,
+        -1.412
+      ],
+      "r": [
+        0,
+        0,
+        -1.5707963267948966
+      ],
+      "side": "rh",
+      "group": "hardware",
+      "ex": [
+        0.18,
+        -0.1,
+        0
+      ]
+    },
+    {
+      "id": "frame-lh",
+      "asset": "frame",
+      "p": [
+        -0.48845,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "frame",
+      "ex": [
+        0,
+        0,
+        -0.17
+      ]
+    },
+    {
+      "id": "pad-lh",
+      "asset": "pad",
+      "p": [
+        -0.48845,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "pad",
+      "ex": [
+        0,
+        0.035,
+        0.14
+      ]
+    },
+    {
+      "id": "cover-lh",
+      "asset": "cover",
+      "p": [
+        -0.48845,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "cover",
+      "ex": [
+        0,
+        0.16,
+        0.3
+      ]
+    },
+    {
+      "id": "receiver-lh--1",
+      "asset": "receiver",
+      "p": [
+        -0.55845,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "receivers",
+      "ex": [
+        -0.045,
+        0.14,
+        -0.03
+      ]
+    },
+    {
+      "id": "receiver-lh-1",
+      "asset": "receiver",
+      "p": [
+        -0.41845,
+        0.6,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "receivers",
+      "ex": [
+        0.045,
+        0.14,
+        -0.03
+      ]
+    },
+    {
+      "id": "spring-lh-0",
+      "asset": "spring",
+      "p": [
+        -0.48845,
+        0.4878314,
+        -1.5351472
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "support",
+      "ex": [
+        0,
+        0.025,
+        0.11
+      ]
+    },
+    {
+      "id": "spring-lh-1",
+      "asset": "spring",
+      "p": [
+        -0.48845,
+        0.61009985,
+        -1.56113616
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "support",
+      "ex": [
+        0,
+        0.025,
+        0.11
+      ]
+    },
+    {
+      "id": "spring-lh-2",
+      "asset": "spring",
+      "p": [
+        -0.48845,
+        0.72747756,
+        -1.58608556
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "support",
+      "ex": [
+        0,
+        0.025,
+        0.11
+      ]
+    },
+    {
+      "id": "hinge-bracket-lh--1",
+      "asset": "hinge-bracket",
+      "p": [
+        -0.6803,
+        0.0,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "hinges",
+      "ex": [
+        -0.105,
+        -0.12,
+        0
+      ]
+    },
+    {
+      "id": "hinge-pin-lh--1",
+      "asset": "hinge-pin",
+      "p": [
+        -0.6824,
+        0.278,
+        -1.502
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "hinges",
+      "ex": [
+        -0.17,
+        -0.1,
+        0
+      ]
+    },
+    {
+      "id": "hinge-frame-bolt-lh--1",
+      "existing": "body.structure.front_seat_cushion_frame_bolt",
+      "p": [
+        -0.68187,
+        0.268,
+        -1.412
+      ],
+      "r": [
+        0,
+        0,
+        1.5707963267948966
+      ],
+      "side": "lh",
+      "group": "hardware",
+      "ex": [
+        -0.18,
+        -0.1,
+        0
+      ]
+    },
+    {
+      "id": "hinge-frame-nut-lh--1",
+      "existing": "body.structure.front_seat_cushion_frame_nut",
+      "p": [
+        -0.67588,
+        0.268,
+        -1.412
+      ],
+      "r": [
+        0,
+        0,
+        1.5707963267948966
+      ],
+      "side": "lh",
+      "group": "hardware",
+      "ex": [
+        -0.18,
+        -0.1,
+        0
+      ]
+    },
+    {
+      "id": "hinge-bracket-lh-1",
+      "asset": "hinge-bracket",
+      "p": [
+        -0.2966,
+        0.0,
+        -1.505
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "hinges",
+      "ex": [
+        0.105,
+        -0.12,
+        0
+      ]
+    },
+    {
+      "id": "hinge-pin-lh-1",
+      "asset": "hinge-pin",
+      "p": [
+        -0.2945,
+        0.278,
+        -1.502
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "hinges",
+      "ex": [
+        0.17,
+        -0.1,
+        0
+      ]
+    },
+    {
+      "id": "hinge-frame-bolt-lh-1",
+      "existing": "body.structure.front_seat_cushion_frame_bolt",
+      "p": [
+        -0.29503,
+        0.268,
+        -1.412
+      ],
+      "r": [
+        0,
+        0,
+        -1.5707963267948966
+      ],
+      "side": "lh",
+      "group": "hardware",
+      "ex": [
+        0.18,
+        -0.1,
+        0
+      ]
+    },
+    {
+      "id": "hinge-frame-nut-lh-1",
+      "existing": "body.structure.front_seat_cushion_frame_nut",
+      "p": [
+        -0.30102,
+        0.268,
+        -1.412
+      ],
+      "r": [
+        0,
+        0,
+        -1.5707963267948966
+      ],
+      "side": "lh",
+      "group": "hardware",
+      "ex": [
+        0.18,
+        -0.1,
+        0
+      ]
+    }
+  ],
+  "datum": {
+    "seatCentersX": [
+      -385,
+      385
+    ],
+    "baseY": 346,
+    "baseZ": -1505,
+    "reclineDegrees": 12,
+    "headrestReceiverX": [
+      -70,
+      70
+    ],
+    "receiverD": -31.5,
+    "receiverTopS": 523,
+    "pivotY": 278,
+    "pivotZ": -1502
+  }
+}

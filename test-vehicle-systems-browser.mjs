@@ -144,6 +144,8 @@ try{
  await p.locator('[data-isolate-section="body-seat-tracks-lh"]').click();await ready(42);
  await p.locator('[data-isolate-section="body-seat-cushions-rh"]').click();await ready(15);
  await p.locator('[data-isolate-section="body-seat-cushions-lh"]').click();await ready(15);
+ await p.locator('[data-isolate-section="body-seat-backs-rh"]').click();await ready(16);
+ await p.locator('[data-isolate-section="body-seat-backs-lh"]').click();await ready(16);
  await p.locator('#assembly-show-all').click();await ready(GLOBAL_COUNTS.physical);console.log(`all vehicle systems ${GLOBAL_COUNTS.physical} loaded`);
  await p.locator('#assembly-overview').click();await ready(GLOBAL_COUNTS.overview);
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot('vehicle-system-mobile');
