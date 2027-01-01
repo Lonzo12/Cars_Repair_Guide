@@ -442,9 +442,9 @@ function detailPage(main, vehicle, part) {
       console.error(err);
     }
   }
-  for (const b of main.querySelectorAll('[data-vehicle-view]')) b.onclick = () => {
+  for (const b of main.querySelectorAll('button[data-vehicle-view]')) b.onclick = () => {
     disposeViewer?.setVehicleView?.(b.dataset.vehicleView);
-    for (const k of main.querySelectorAll('[data-vehicle-view]')) k.setAttribute('aria-pressed', String(k === b));
+    for (const k of main.querySelectorAll('button[data-vehicle-view]')) k.setAttribute('aria-pressed', String(k === b));
   };
   main.querySelector("#part-retry").onclick = launch;
   launch();
@@ -738,7 +738,7 @@ function assemblyPage(main, vehicle, assembly) {
           if (disposed || ticket !== token) return;
           ready = true;
           for (const c of controls) c.disabled = false;
-          for (const b of main.querySelectorAll('[data-vehicle-view]')) b.disabled = false;
+          for (const b of main.querySelectorAll('button[data-vehicle-view]')) b.disabled = false;
           update(!progressive);
           changeExplode(slider.value);
         },
@@ -751,9 +751,9 @@ function assemblyPage(main, vehicle, assembly) {
       }
     }
   }
-  for (const b of main.querySelectorAll('[data-vehicle-view]')) b.onclick = () => {
+  for (const b of main.querySelectorAll('button[data-vehicle-view]')) b.onclick = () => {
     disposeViewer?.setVehicleView?.(b.dataset.vehicleView);
-    for (const k of main.querySelectorAll('[data-vehicle-view]')) k.setAttribute('aria-pressed', String(k === b));
+    for (const k of main.querySelectorAll('button[data-vehicle-view]')) k.setAttribute('aria-pressed', String(k === b));
   };
   main.querySelector("#part-retry").onclick = launch;
   update(false);

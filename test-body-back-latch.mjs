@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_back_latch');
-for(const [x,n,vis,u] of [[a,27,23,21],[car,6006,3088,2624]]){
+for(const [x,n,vis,u] of [[a,27,23,21],[car,6023,3094,2636]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,vis);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2736);const np=parts.filter(p=>p.id.startsWith('body.structure.back_latch_'));assert.equal(np.length,14);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2748);const np=parts.filter(p=>p.id.startsWith('body.structure.back_latch_'));assert.equal(np.length,14);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),ids=new Map(whole.map(i=>[i.id,i]));
 for(const i of assemblyInstances(a)){const key='body-back-latch/'+i.id,w=ids.get(car.physicalAliases[key]||key);assert(w,i.id);assert.equal(w.partId,i.partId);assert.deepEqual(w.position,i.position);assert.deepEqual(w.rotation,i.rotation)}
 assert.equal(car.sections.find(s=>s.id==='body-back-latch').sharedInstanceIds.length,4);
@@ -20,7 +20,7 @@ try{
  await p.goto(root+'/'+assemblyHref(vid,a.id));await ready(23);assert.equal(await p.locator('.part-model-canvas').getAttribute('data-vehicle-frame'),'rh-negative-x');await shot('overview');
  await p.locator('#assembly-show-all').click();await ready(27);await shot('installed');
  await p.locator('[data-group-check="body-context"]').uncheck();await ready(23);
- await p.locator('[data-vehicle-view="front"]').click();await shot('inside');
+ await p.locator('button[data-vehicle-view="front"]').click();await shot('inside');
  await p.locator('#assembly-overview').click();await ready(23);
  await p.locator('#assembly-disassemble').click();await p.waitForSelector('.part-model-canvas[data-explode="1"]');await shot('exploded');
  await p.locator('#assembly-overview').click();await ready(23);
@@ -33,5 +33,5 @@ try{
   await p.goto(root+'/'+partHref(vid,'body.structure.back_latch_'+k));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');await shot(k)
  }
  assert.deepEqual(errors,[]);
- console.log('BODY_BACK_LATCH_BROWSER_PASS: 2736 catalogue models; 14 new models, 23 physical instances; LH rear latch, canonical reused striker, stops and screws, canonical context, explode, mobile/offline');
+ console.log('BODY_BACK_LATCH_BROWSER_PASS: 2748 catalogue models; 14 new models, 23 physical instances; LH rear latch, canonical reused striker, stops and screws, canonical context, explode, mobile/offline');
 }finally{await browser.close()}

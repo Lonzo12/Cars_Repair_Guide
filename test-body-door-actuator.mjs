@@ -3,10 +3,10 @@ import fs from 'node:fs';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_front_lock_actuators'),r=getAssembly(vid,'body_front_lock_actuator_rh'),l=getAssembly(vid,'body_front_lock_actuator_lh');
-for(const [x,n,v,u] of [[a,68,64,36],[r,34,32,23],[l,34,32,23],[car,6006,3088,2624]]){
+for(const [x,n,v,u] of [[a,68,64,36],[r,34,32,23],[l,34,32,23],[car,6023,3094,2636]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2736);
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2748);
 const np=parts.filter(p=>p.id.startsWith('body.structure.door_actuator_'));assert.equal(np.length,32);
 for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(a);
@@ -29,5 +29,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(32);await p.context().setOffline(false);
  await p.goto(root+'/'+partHref(vid,'body.structure.door_actuator_connector_shell_rh'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert.deepEqual(errors,[]);
- console.log('BODY_DOOR_ACTUATOR_BROWSER_PASS: 2736 catalog models, 32 new models; 64 instances, 4 canonical mounting contexts; opaque housing and cover, bracket, harness, generic connector and fasteners, local assemblies, explode, mobile and offline');
+ console.log('BODY_DOOR_ACTUATOR_BROWSER_PASS: 2748 catalog models, 32 new models; 64 instances, 4 canonical mounting contexts; opaque housing and cover, bracket, harness, generic connector and fasteners, local assemblies, explode, mobile and offline');
 }finally{await browser.close()}

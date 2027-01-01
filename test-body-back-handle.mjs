@@ -1,0 +1,39 @@
+import assert from 'node:assert/strict';
+import {chromium} from 'playwright';
+import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
+const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_back_handle');
+for(const [x,n,vis,u] of [[a,21,17,17],[car,6023,3094,2636]]){
+ assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,vis);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
+}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2748);const np=parts.filter(p=>p.id.startsWith('body.structure.back_handle_'));assert.equal(np.length,12);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
+const whole=assemblyInstances(car),ids=new Map(whole.map(i=>[i.id,i]));
+for(const i of assemblyInstances(a)){const key='body-back-handle/'+i.id,w=ids.get(car.physicalAliases[key]||key);assert(w,i.id);assert.equal(w.partId,i.partId);assert.deepEqual(w.position,i.position);assert.deepEqual(w.rotation,i.rotation)}
+assert.equal(car.sections.find(s=>s.id==='body-back-handle').sharedInstanceIds.length,4);
+assert(ids.get('body-back-handle/paddle').position[0]<0&&ids.get('body-back-handle/bezel').position[0]<0);
+assert.equal(ids.get('body-back-handle/rod-clip').partId,'body.structure.door_handle_rod_clip');
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:['--no-sandbox','--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});
+const root=process.env.TEST_URL||'http://127.0.0.1:4173';
+try{
+ const p=await browser.newPage({viewport:{width:1440,height:1024}});p.setDefaultTimeout(180000);const errors=[];p.on('pageerror',e=>errors.push(e.message));
+ const ready=async n=>p.waitForFunction(n=>{const e=document.querySelector('.part-model-canvas');return e?.dataset.selectionState==='ready'&&+e.dataset.visibleInstances===n},n);
+ const shot=async n=>{if(process.env.DOCS==='1'){await p.evaluate(()=>scrollTo(0,0));await p.screenshot({path:'docs/body-back-handle-'+n+'.png'})}};
+ await p.goto(root+'/'+assemblyHref(vid,a.id));await ready(17);assert.equal(await p.locator('.part-model-canvas').getAttribute('data-vehicle-frame'),'rh-negative-x');await shot('overview');
+ await p.locator('#assembly-show-all').click();await ready(21);await shot('installed');
+ await p.locator('button[data-vehicle-view="front"]').click();await shot('installed-inside');
+ await p.locator('[data-group-check="body-context"]').uncheck();await ready(17);
+ await p.locator('button[data-vehicle-view="rear"]').click();assert.equal(await p.locator('.part-model-canvas').getAttribute('data-vehicle-view'),'rear');
+ await p.locator('button[data-vehicle-view="front"]').click();assert.equal(await p.locator('.part-model-canvas').getAttribute('data-vehicle-view'),'front');await shot('inside');
+ await p.locator('#assembly-overview').click();await ready(17);
+ await p.locator('#assembly-disassemble').click();await p.waitForSelector('.part-model-canvas[data-explode="1"]');await shot('exploded');
+ await p.locator('#assembly-overview').click();await ready(17);
+ await p.locator('[data-isolate-group="inner"]').click();await ready(11);await shot('inner');
+ await p.locator('#assembly-overview').click();await ready(17);
+ await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(17);await p.context().setOffline(false);
+ await p.setViewportSize({width:1440,height:1024});
+ for(const k of ['bezel','paddle','carrier','return_spring','pivot_pin','cylinder','support_plate']){
+  await p.goto(root+'/'+partHref(vid,'body.structure.back_handle_'+k));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');await shot(k)
+ }
+ assert.deepEqual(errors,[]);
+ console.log('BODY_BACK_HANDLE_BROWSER_PASS: 2748 catalogue models; 12 new models, 17 physical instances; exterior handle, coaxial shaft, spring, seals, reused clip and mount fasteners, canonical context, explode, mobile/offline');
+}finally{await browser.close()}

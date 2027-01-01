@@ -31,7 +31,7 @@ const bay=getAssembly(vid,'engine_bay'), filter=getAssembly(vid,'fuel_filter'), 
 assert.equal(validateAssembly(vid,filter),14);
 assert.equal(validateAssembly(vid,feed),23);assert.equal(new Set(assemblyInstances(feed).map(i=>i.partId)).size,18);
 assert.equal(validateAssembly(vid,pump),32);assert.equal(new Set(assemblyInstances(pump).map(i=>i.partId)).size,25);
-assert.equal(validateAssembly(vid,ret),4);assert.equal(filterParts(getVehicle(vid)).length,2736);
+assert.equal(validateAssembly(vid,ret),4);assert.equal(filterParts(getVehicle(vid)).length,2748);
 assert.equal(validateAssembly(vid,bay),1422);assert.equal(bay.initialVisible.length,655);assert.equal(bay.sections.length,28);
 const all=assemblyInstances(bay),own=all.filter(i=>i.id.startsWith('fuel_filter_supply/')),other=all.filter(i=>!i.id.startsWith('fuel_filter_supply/')&&!i.id.startsWith('cooling_hose_set/'));
 assert.equal(own.length,20);assert.equal(bay.sections.find(s=>s.id==='fuel_filter_supply').sharedInstanceIds.length,3);

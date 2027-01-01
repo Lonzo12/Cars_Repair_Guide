@@ -4,10 +4,10 @@ import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),lamp=getAssembly(vid,'body_front_headlamps');
 const rh=getAssembly(vid,'body_headlamp_rh'),lh=getAssembly(vid,'body_headlamp_lh');
-for(const [a,n,u] of [[lamp,42,23],[rh,21,17],[lh,21,17],[car,6006,2624]]){
- assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,a===car?3088:n);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u);assert(assemblyPresentation(a).mirrorX);
+for(const [a,n,u] of [[lamp,42,23],[rh,21,17],[lh,21,17],[car,6023,2636]]){
+ assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,a===car?3094:n);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u);assert(assemblyPresentation(a).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2736);
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2748);
 const lp=parts.filter(p=>p.id.startsWith('electric.headlamp.'));assert.equal(lp.length,21);
 for(const p of lp){assert.equal(partGroup(p).id,'electrical')}
 const whole=assemblyInstances(car),all=assemblyInstances(lamp);
@@ -25,8 +25,8 @@ try{
  const shot=async n=>{if(process.env.DOCS==='1'){await p.evaluate(()=>scrollTo(0,0));await p.screenshot({path:'docs/body-headlamp-'+n+'.png'})}};
  for(const [a,n,name] of [[lamp,42,'pair'],[rh,21,'right'],[lh,21,'left']]){
   await p.goto(root+'/'+assemblyHref(vid,a.id));await ready(n);assert.equal(await p.locator('.part-model-canvas').getAttribute('data-vehicle-frame'),'rh-negative-x');await shot(name+'-overview');
-  await p.locator('[data-vehicle-view="rear"]').click();await shot(name+'-rear');
-  await p.locator('[data-vehicle-view="front"]').click();
+  await p.locator('button[data-vehicle-view="rear"]').click();await shot(name+'-rear');
+  await p.locator('button[data-vehicle-view="front"]').click();
   await p.locator('#assembly-disassemble').click();await p.waitForSelector('.part-model-canvas[data-explode="1"]');await shot(name+'-exploded');
   await p.locator('#assembly-overview').click();await ready(n);
  }

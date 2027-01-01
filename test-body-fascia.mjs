@@ -3,10 +3,10 @@ import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),fascia=getAssembly(vid,'body_front_fascia');
 const grille=getAssembly(vid,'body_front_grille'),bumper=getAssembly(vid,'body_front_bumper'),reinforcement=getAssembly(vid,'body_front_bumper_reinforcement');
-for(const [a,n,v,u] of [[fascia,51,44,31],[grille,13,13,9],[bumper,38,31,22],[reinforcement,24,24,14],[car,6006,3088,2624]]){
+for(const [a,n,v,u] of [[fascia,51,44,31],[grille,13,13,9],[bumper,38,31,22],[reinforcement,24,24,14],[car,6023,3094,2636]]){
  assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u);assert(assemblyPresentation(a).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2736);
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2748);
 const np=parts.filter(p=>p.id.startsWith('body.structure.fascia_'));assert.equal(np.length,24);
 for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(fascia);
@@ -23,8 +23,8 @@ try{
  const shot=async n=>{if(process.env.DOCS==='1'){await p.evaluate(()=>scrollTo(0,0));await p.screenshot({path:'docs/body-fascia-'+n+'.png'})}};
  for(const [a,n,allN,name] of [[fascia,44,51,'whole'],[grille,13,13,'grille'],[bumper,31,38,'bumper'],[reinforcement,24,24,'reinforcement']]){
   await p.goto(root+'/'+assemblyHref(vid,a.id));await ready(n);assert.equal(await p.locator('.part-model-canvas').getAttribute('data-vehicle-frame'),'rh-negative-x');await shot(name+'-overview');
-  await p.locator('[data-vehicle-view="rear"]').click();await shot(name+'-rear');
-  await p.locator('[data-vehicle-view="front"]').click();await p.locator('#assembly-show-all').click();await ready(allN);
+  await p.locator('button[data-vehicle-view="rear"]').click();await shot(name+'-rear');
+  await p.locator('button[data-vehicle-view="front"]').click();await p.locator('#assembly-show-all').click();await ready(allN);
   await p.locator('#assembly-disassemble').click();await p.waitForSelector('.part-model-canvas[data-explode="1"]');await shot(name+'-exploded');
   await p.locator('#assembly-overview').click();await ready(n);
  }

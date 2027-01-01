@@ -10,7 +10,7 @@ function unpack(bytes){
  return [JSON.parse(bytes.subarray(20,start).toString()),bytes.subarray(start+8)];
 }
 function rawView(data,v){return data.subarray(v.byteOffset||0,(v.byteOffset||0)+v.byteLength);}
-let n=0,saved=0,verified=0,sourceTotal=0,distTotal=0;
+let n=0,saved=0,verified=0,sourceTotal=0,distTotal=0,medium=0,mediumSaved=0;
 for(const path of listedPartPaths){
  const input=readFileSync("public/"+path),packed=readFileSync("dist/"+path);
  sourceTotal+=input.length;distTotal+=packed.length;
@@ -18,6 +18,7 @@ for(const path of listedPartPaths){
  assert(!corePartPaths.has(path),path);
  assert(packed.length<input.length,path);
  n++;saved+=input.length-packed.length;
+ if(input.length>=32*1024&&input.length<128*1024){medium++;mediumSaved+=input.length-packed.length;}
  const [a,ab]=unpack(input),[b,bb]=unpack(packed);
  assert(b.extensionsRequired.includes(EXT),path);
  for(const key of Object.keys(a))if(!["buffers","bufferViews","extensionsUsed","extensionsRequired"].includes(key))assert.deepEqual(b[key],a[key],path+" "+key);
@@ -30,4 +31,6 @@ for(const path of listedPartPaths){
  }
 }
 assert(n>0&&saved>20*1024*1024);
-console.log("PACKED_GEOMETRY_PASS",{models:n,verifiedBufferViews:verified,saved,sourceTotal,distTotal,core:corePartPaths.size});
+assert(medium>500&&mediumSaved>20*1024*1024,"medium GLB packing regression");
+assert(readFileSync("public/5e-fe.glb").equals(readFileSync("dist/5e-fe.glb")),"original engine changed");
+console.log("PACKED_GEOMETRY_PASS",{models:n,medium,mediumSaved,verifiedBufferViews:verified,saved,sourceTotal,distTotal,core:corePartPaths.size});

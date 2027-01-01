@@ -204715,6 +204715,470 @@
         "male-screw-2",
         "locator-land"
       ]
+    },
+    {
+      "id": "body_back_handle",
+      "title": "Наружная ручка задней двери Toyota Raum EXZ10",
+      "subtitle": "Рукоятка · окантовка · ось · пружина · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция наружной ручки задней распашной двери EXZ10 по EPC 6709 и двум фото снятой детали 69090-46010: вытянутый чёрный корпус, отдельная подъёмная рукоятка, неподвижный каркас с проушинами, ось и витая пружина, крепёж, непрозрачная круглая крышка цилиндра, прокладки и видимая штампованная пластина. Клипса 69293-12050 переиспользована как физический экземпляр. Размеры, материалы, контуры, посадка и расположение оценочные; окрашенные варианты 46020 не подтверждены для конкретного VIN. Не воспроизведены внутренние механизмы запирания, ключевой профиль, рабочая кинематика и регулировки; модель не заводская CAD и не руководство по ремонту.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/back-door-lock-handle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/42b/42b014b48c6031325f8fab22705845c3.png",
+        "https://baza.drom.ru/g16365777315.html",
+        "https://static.baza.drom.ru/drom/1785433774543_bulletin",
+        "https://static.baza.drom.ru/drom/1785433774553_bulletin",
+        "https://baza.drom.ru/oem/6909046010/"
+      ],
+      "direction": [
+        0.25,
+        0.15,
+        -1.4
+      ],
+      "groups": [
+        {
+          "id": "outer",
+          "title": "Наружная рукоятка и прокладка",
+          "instances": [
+            {
+              "id": "gasket",
+              "partId": "body.structure.back_handle_gasket",
+              "position": [
+                -0.626450002,
+                0.601999998,
+                -3.421667099
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.035,
+                -0.035
+              ]
+            },
+            {
+              "id": "bezel",
+              "partId": "body.structure.back_handle_bezel",
+              "position": [
+                -0.626450002,
+                0.601999998,
+                -3.4261657
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.055,
+                -0.075
+              ]
+            },
+            {
+              "id": "paddle",
+              "partId": "body.structure.back_handle_paddle",
+              "position": [
+                -0.640450001,
+                0.602025002,
+                -3.419867396
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                -0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "inner",
+          "title": "Каркас, ось и пружина",
+          "instances": [
+            {
+              "id": "carrier",
+              "partId": "body.structure.back_handle_carrier",
+              "position": [
+                -0.626450002,
+                0.603500009,
+                -3.412774444
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.06,
+                0.095
+              ]
+            },
+            {
+              "id": "pivot-pin",
+              "partId": "body.structure.back_handle_pivot_pin",
+              "position": [
+                -0.63945,
+                0.609,
+                -3.407413843
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.105,
+                0.03,
+                0.04
+              ]
+            },
+            {
+              "id": "washer-1-1",
+              "partId": "body.structure.back_handle_thrust_washer",
+              "position": [
+                -0.6742,
+                0.609,
+                -3.407413843
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0.035,
+                0.04
+              ]
+            },
+            {
+              "id": "washer-1-2",
+              "partId": "body.structure.back_handle_thrust_washer",
+              "position": [
+                -0.6667,
+                0.609,
+                -3.407413843
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0.053000000000000005,
+                0.04
+              ]
+            },
+            {
+              "id": "washer-2-1",
+              "partId": "body.structure.back_handle_thrust_washer",
+              "position": [
+                -0.6122,
+                0.609,
+                -3.407413843
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.035,
+                0.04
+              ]
+            },
+            {
+              "id": "washer-2-2",
+              "partId": "body.structure.back_handle_thrust_washer",
+              "position": [
+                -0.6047,
+                0.609,
+                -3.407413843
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                0.053000000000000005,
+                0.04
+              ]
+            },
+            {
+              "id": "return-spring",
+              "partId": "body.structure.back_handle_return_spring",
+              "position": [
+                -0.637950033,
+                0.609235197,
+                -3.40741384
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.035,
+                -0.055,
+                0.07
+              ]
+            },
+            {
+              "id": "support-plate",
+              "partId": "body.structure.back_handle_support_plate",
+              "position": [
+                -0.573113769,
+                0.583916426,
+                -3.397288799
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.025,
+                -0.07,
+                0.1
+              ]
+            },
+            {
+              "id": "rod-clip",
+              "partId": "body.structure.door_handle_rod_clip",
+              "position": [
+                -0.57545,
+                0.579,
+                -3.389338839
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.09,
+                0.06
+              ]
+            },
+            {
+              "id": "mount-bolt-1",
+              "partId": "body.structure.back_handle_mount_bolt",
+              "position": [
+                -0.70145,
+                0.602,
+                -3.410470682
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                -0.04,
+                0.09
+              ]
+            },
+            {
+              "id": "mount-bolt-2",
+              "partId": "body.structure.back_handle_mount_bolt",
+              "position": [
+                -0.55145,
+                0.602,
+                -3.417203686
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                -0.04,
+                0.09
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cylinder",
+          "title": "Наружная крышка цилиндра и опора",
+          "instances": [
+            {
+              "id": "cylinder",
+              "partId": "body.structure.back_handle_cylinder",
+              "position": [
+                -0.568449974,
+                0.601999998,
+                -3.422837734
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                0.025,
+                -0.09
+              ]
+            },
+            {
+              "id": "cylinder-seal",
+              "partId": "body.structure.back_handle_cylinder_seal",
+              "position": [
+                -0.568449974,
+                0.601999998,
+                -3.428662777
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.045,
+                -0.035,
+                -0.045
+              ]
+            },
+            {
+              "id": "cylinder-support",
+              "partId": "body.structure.back_handle_cylinder_support",
+              "position": [
+                -0.568450034,
+                0.601999998,
+                -3.41521275
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.04,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-context",
+          "title": "Существующие кузовные панели и корпус замка",
+          "instances": [
+            {
+              "id": "existing-0",
+              "partId": "body.structure.back_door_outer_panel",
+              "position": [
+                -0.10345,
+                0.796500012,
+                -3.281939626
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.28
+              ]
+            },
+            {
+              "id": "existing-1",
+              "partId": "body.structure.back_door_inner_panel",
+              "position": [
+                -0.10345,
+                0.796499997,
+                -3.260500908
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.06,
+                0.24
+              ]
+            },
+            {
+              "id": "existing-2",
+              "partId": "body.structure.back_latch_case",
+              "position": [
+                -0.695306927,
+                0.551631153,
+                -3.338249922
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.075,
+                0.03
+              ]
+            },
+            {
+              "id": "existing-3",
+              "partId": "body.structure.back_latch_mounting_face",
+              "position": [
+                -0.767449975,
+                0.550999999,
+                -3.371024609
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.03,
+                -0.04
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "gasket",
+        "bezel",
+        "paddle",
+        "carrier",
+        "pivot-pin",
+        "washer-1-1",
+        "washer-1-2",
+        "washer-2-1",
+        "washer-2-2",
+        "return-spring",
+        "support-plate",
+        "rod-clip",
+        "mount-bolt-1",
+        "mount-bolt-2",
+        "cylinder",
+        "cylinder-seal",
+        "cylinder-support"
+      ]
     }
   ]
 }

@@ -14,7 +14,7 @@ export default defineConfig(async ({ command }) => {
     const source = readFileSync(new URL("./public/" + path, import.meta.url));
     // Keep core guide assets byte-exact, and preserve source models for
     // authoring, download and independent geometry checks.
-    const bytes = command === "build" && !corePartPaths.has(path) && source.length >= 131072
+    const bytes = command === "build" && !corePartPaths.has(path) && source.length >= 32 * 1024
       ? packGeometry(source) : source;
     if (bytes !== source) {
       packed.set(path, bytes);
