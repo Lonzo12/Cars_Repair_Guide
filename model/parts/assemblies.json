@@ -195006,6 +195006,1167 @@
         "rear-lh",
         "roof-lh"
       ]
+    },
+    {
+      "id": "body_scuff_plates",
+      "title": "Накладки порогов Toyota Raum EXZ10",
+      "subtitle": "Передние наружные и внутренние накладки · задние накладки · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 640244-E и фотографиям снятых накладок EXZ10. Передние наружная и внутренняя накладки различны; цельная задняя накладка имеет расширенный фигурный конец и круглое отверстие. Полый литьевой профиль, нижние рёбра, форма, размеры, цвет B1, зазоры и количество/форма фиксирующих элементов оценочные. Не заводская CAD, реальную посадку и применимость не подтверждали; уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/inside-trim-board-door-opening-trim-moulding-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/980/980946e8e8832304fd98ded9faa3558f.png",
+        "https://baza.drom.ru/kemerovo/sell_spare_parts/nakladka-na-porog-toyota-raum-1999-pravaja-perednjaja-g10183343948.html",
+        "https://baza.drom.ru/kemerovo/sell_spare_parts/nakladka-na-porog-toyota-raum-1999-levaja-perednjaja-g10183343950.html",
+        "https://baza.drom.ru/kemerovo/sell_spare_parts/nakladka-na-porog-toyota-raum-1999-pravaja-zadnjaja-g10183343949.html"
+      ],
+      "direction": [
+        1.3,
+        0.75,
+        0.75
+      ],
+      "groups": [
+        {
+          "id": "rh-plates",
+          "title": "Передние и задняя накладки порогов, RH",
+          "instances": [
+            {
+              "id": "front-outer-rh",
+              "partId": "body.structure.scuff_front_outer_rh",
+              "position": [
+                0.683526844,
+                0.225752853,
+                -1.075999975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.21,
+                0.1,
+                0.03
+              ]
+            },
+            {
+              "id": "front-inner-rh",
+              "partId": "body.structure.scuff_front_inner_rh",
+              "position": [
+                0.601123244,
+                0.211999997,
+                -1.077999979
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                0.03
+              ]
+            },
+            {
+              "id": "rear-rh",
+              "partId": "body.structure.scuff_rear_rh",
+              "position": [
+                0.537981257,
+                0.256999999,
+                -2.017499983
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0.1,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-hardware",
+          "title": "Пистоны и фиксаторы, RH",
+          "instances": [
+            {
+              "id": "clamp-one-rh-1",
+              "partId": "body.structure.scuff_clamp_one",
+              "position": [
+                0.67755,
+                0.22352948717948717,
+                -0.91168
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.08,
+                0.02
+              ]
+            },
+            {
+              "id": "clamp-one-rh-2",
+              "partId": "body.structure.scuff_clamp_one",
+              "position": [
+                0.67755,
+                0.2241448717948718,
+                -1.21504
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.08,
+                -0.02
+              ]
+            },
+            {
+              "id": "clamp-two-rh-1",
+              "partId": "body.structure.scuff_clamp_two",
+              "position": [
+                0.6033735294117647,
+                0.21035,
+                -0.90536
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.08,
+                0.02
+              ]
+            },
+            {
+              "id": "clamp-two-rh-2",
+              "partId": "body.structure.scuff_clamp_two",
+              "position": [
+                0.6026676470588235,
+                0.21035,
+                -1.22408
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.08,
+                -0.02
+              ]
+            },
+            {
+              "id": "clip-rh",
+              "partId": "body.structure.scuff_clip",
+              "position": [
+                0.5291125,
+                0.265625,
+                -2.3195
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.09,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующие пороги, уплотнители, нижняя направляющая, RH",
+          "instances": [
+            {
+              "id": "existing-rocker-rh",
+              "partId": "body.structure.side_rocker_rh",
+              "position": [
+                0.697650015,
+                0.170036912,
+                -1.550888002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.22,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-rocker-rh",
+              "partId": "body.structure.floor_inner_side_member_rh",
+              "position": [
+                0.63155,
+                0.15724,
+                -1.355
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.35,
+                -0.22,
+                0
+              ]
+            },
+            {
+              "id": "existing-front-seal-rh",
+              "partId": "body.structure.aperture_seal_front_rh",
+              "position": [
+                0.594244868,
+                0.663979158,
+                -1.027244627
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.17,
+                0,
+                0.06
+              ]
+            },
+            {
+              "id": "existing-rear-seal-rh",
+              "partId": "body.structure.aperture_seal_rear_rh",
+              "position": [
+                0.559115082,
+                0.669722594,
+                -2.053408504
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.24,
+                0,
+                -0.06
+              ]
+            },
+            {
+              "id": "existing-rear-guide-rh",
+              "partId": "body.structure.slide_ul_lower_rail_rh",
+              "position": [
+                0.646800011,
+                0.247500002,
+                -2.004499972
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-plates",
+          "title": "Передние и задняя накладки порогов, LH",
+          "instances": [
+            {
+              "id": "front-outer-lh",
+              "partId": "body.structure.scuff_front_outer_lh",
+              "position": [
+                -0.890426844,
+                0.225752853,
+                -1.075999975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.21,
+                0.1,
+                0.03
+              ]
+            },
+            {
+              "id": "front-inner-lh",
+              "partId": "body.structure.scuff_front_inner_lh",
+              "position": [
+                -0.808023244,
+                0.218354948,
+                -1.077999979
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.1,
+                0.03
+              ]
+            },
+            {
+              "id": "rear-lh",
+              "partId": "body.structure.scuff_rear_lh",
+              "position": [
+                -0.688482493,
+                0.256999999,
+                -2.017499983
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.1,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-hardware",
+          "title": "Пистоны и фиксаторы, LH",
+          "instances": [
+            {
+              "id": "clamp-one-lh-1",
+              "partId": "body.structure.scuff_clamp_one",
+              "position": [
+                -0.8844500000000001,
+                0.22352948717948717,
+                -0.91168
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.08,
+                0.02
+              ]
+            },
+            {
+              "id": "clamp-one-lh-2",
+              "partId": "body.structure.scuff_clamp_one",
+              "position": [
+                -0.8844500000000001,
+                0.2241448717948718,
+                -1.21504
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.08,
+                -0.02
+              ]
+            },
+            {
+              "id": "clamp-two-lh-1",
+              "partId": "body.structure.scuff_clamp_two",
+              "position": [
+                -0.8102735294117648,
+                0.21035000000000006,
+                -0.90536
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.08,
+                0.02
+              ]
+            },
+            {
+              "id": "clamp-two-lh-2",
+              "partId": "body.structure.scuff_clamp_two",
+              "position": [
+                -0.8095676470588236,
+                0.21035,
+                -1.22408
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.08,
+                -0.02
+              ]
+            },
+            {
+              "id": "clip-lh",
+              "partId": "body.structure.scuff_clip",
+              "position": [
+                -0.6310143742988963,
+                0.265625,
+                -2.3195
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.09,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующие пороги, уплотнители, нижняя направляющая, LH",
+          "instances": [
+            {
+              "id": "existing-rocker-lh",
+              "partId": "body.structure.side_rocker_lh",
+              "position": [
+                -0.904550016,
+                0.170036912,
+                -1.550888002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.22,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-rocker-lh",
+              "partId": "body.structure.floor_inner_side_member_lh",
+              "position": [
+                -0.83845,
+                0.183647,
+                -1.355
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.35,
+                -0.22,
+                0
+              ]
+            },
+            {
+              "id": "existing-front-seal-lh",
+              "partId": "body.structure.aperture_seal_front_lh",
+              "position": [
+                -0.801144898,
+                0.663979158,
+                -1.027236044
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0,
+                0.06
+              ]
+            },
+            {
+              "id": "existing-rear-seal-lh",
+              "partId": "body.structure.aperture_seal_rear_lh",
+              "position": [
+                -0.756892055,
+                0.669723198,
+                -2.053408504
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.24,
+                0,
+                -0.06
+              ]
+            },
+            {
+              "id": "existing-rear-guide-lh",
+              "partId": "body.structure.slide_ul_lower_rail_lh",
+              "position": [
+                -0.853700012,
+                0.247500002,
+                -2.004499972
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.1,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-outer-rh",
+        "front-inner-rh",
+        "rear-rh",
+        "clamp-one-rh-1",
+        "clamp-one-rh-2",
+        "clamp-two-rh-1",
+        "clamp-two-rh-2",
+        "clip-rh",
+        "front-outer-lh",
+        "front-inner-lh",
+        "rear-lh",
+        "clamp-one-lh-1",
+        "clamp-one-lh-2",
+        "clamp-two-lh-1",
+        "clamp-two-lh-2",
+        "clip-lh"
+      ]
+    },
+    {
+      "id": "body_scuff_plates_rh",
+      "title": "Накладки правых порогов",
+      "subtitle": "Передние наружные и внутренние накладки · задние накладки · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 640244-E и фотографиям снятых накладок EXZ10. Передние наружная и внутренняя накладки различны; цельная задняя накладка имеет расширенный фигурный конец и круглое отверстие. Полый литьевой профиль, нижние рёбра, форма, размеры, цвет B1, зазоры и количество/форма фиксирующих элементов оценочные. Не заводская CAD, реальную посадку и применимость не подтверждали; уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/inside-trim-board-door-opening-trim-moulding-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/980/980946e8e8832304fd98ded9faa3558f.png",
+        "https://baza.drom.ru/kemerovo/sell_spare_parts/nakladka-na-porog-toyota-raum-1999-pravaja-perednjaja-g10183343948.html",
+        "https://baza.drom.ru/kemerovo/sell_spare_parts/nakladka-na-porog-toyota-raum-1999-levaja-perednjaja-g10183343950.html",
+        "https://baza.drom.ru/kemerovo/sell_spare_parts/nakladka-na-porog-toyota-raum-1999-pravaja-zadnjaja-g10183343949.html"
+      ],
+      "direction": [
+        -1.4,
+        0.75,
+        0.65
+      ],
+      "groups": [
+        {
+          "id": "rh-plates",
+          "title": "Передние и задняя накладки порогов, RH",
+          "instances": [
+            {
+              "id": "front-outer-rh",
+              "partId": "body.structure.scuff_front_outer_rh",
+              "position": [
+                0.683526844,
+                0.225752853,
+                -1.075999975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.21,
+                0.1,
+                0.03
+              ]
+            },
+            {
+              "id": "front-inner-rh",
+              "partId": "body.structure.scuff_front_inner_rh",
+              "position": [
+                0.601123244,
+                0.211999997,
+                -1.077999979
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                0.03
+              ]
+            },
+            {
+              "id": "rear-rh",
+              "partId": "body.structure.scuff_rear_rh",
+              "position": [
+                0.537981257,
+                0.256999999,
+                -2.017499983
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0.1,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-hardware",
+          "title": "Пистоны и фиксаторы, RH",
+          "instances": [
+            {
+              "id": "clamp-one-rh-1",
+              "partId": "body.structure.scuff_clamp_one",
+              "position": [
+                0.67755,
+                0.22352948717948717,
+                -0.91168
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.08,
+                0.02
+              ]
+            },
+            {
+              "id": "clamp-one-rh-2",
+              "partId": "body.structure.scuff_clamp_one",
+              "position": [
+                0.67755,
+                0.2241448717948718,
+                -1.21504
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.08,
+                -0.02
+              ]
+            },
+            {
+              "id": "clamp-two-rh-1",
+              "partId": "body.structure.scuff_clamp_two",
+              "position": [
+                0.6033735294117647,
+                0.21035,
+                -0.90536
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.08,
+                0.02
+              ]
+            },
+            {
+              "id": "clamp-two-rh-2",
+              "partId": "body.structure.scuff_clamp_two",
+              "position": [
+                0.6026676470588235,
+                0.21035,
+                -1.22408
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.08,
+                -0.02
+              ]
+            },
+            {
+              "id": "clip-rh",
+              "partId": "body.structure.scuff_clip",
+              "position": [
+                0.5291125,
+                0.265625,
+                -2.3195
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.09,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующие пороги, уплотнители, нижняя направляющая, RH",
+          "instances": [
+            {
+              "id": "existing-rocker-rh",
+              "partId": "body.structure.side_rocker_rh",
+              "position": [
+                0.697650015,
+                0.170036912,
+                -1.550888002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.22,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-rocker-rh",
+              "partId": "body.structure.floor_inner_side_member_rh",
+              "position": [
+                0.63155,
+                0.15724,
+                -1.355
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.35,
+                -0.22,
+                0
+              ]
+            },
+            {
+              "id": "existing-front-seal-rh",
+              "partId": "body.structure.aperture_seal_front_rh",
+              "position": [
+                0.594244868,
+                0.663979158,
+                -1.027244627
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.17,
+                0,
+                0.06
+              ]
+            },
+            {
+              "id": "existing-rear-seal-rh",
+              "partId": "body.structure.aperture_seal_rear_rh",
+              "position": [
+                0.559115082,
+                0.669722594,
+                -2.053408504
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.24,
+                0,
+                -0.06
+              ]
+            },
+            {
+              "id": "existing-rear-guide-rh",
+              "partId": "body.structure.slide_ul_lower_rail_rh",
+              "position": [
+                0.646800011,
+                0.247500002,
+                -2.004499972
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.1,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-outer-rh",
+        "front-inner-rh",
+        "rear-rh",
+        "clamp-one-rh-1",
+        "clamp-one-rh-2",
+        "clamp-two-rh-1",
+        "clamp-two-rh-2",
+        "clip-rh"
+      ]
+    },
+    {
+      "id": "body_scuff_plates_lh",
+      "title": "Накладки левых порогов",
+      "subtitle": "Передние наружные и внутренние накладки · задние накладки · крепления",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 640244-E и фотографиям снятых накладок EXZ10. Передние наружная и внутренняя накладки различны; цельная задняя накладка имеет расширенный фигурный конец и круглое отверстие. Полый литьевой профиль, нижние рёбра, форма, размеры, цвет B1, зазоры и количество/форма фиксирующих элементов оценочные. Не заводская CAD, реальную посадку и применимость не подтверждали; уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/inside-trim-board-door-opening-trim-moulding-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/980/980946e8e8832304fd98ded9faa3558f.png",
+        "https://baza.drom.ru/kemerovo/sell_spare_parts/nakladka-na-porog-toyota-raum-1999-pravaja-perednjaja-g10183343948.html",
+        "https://baza.drom.ru/kemerovo/sell_spare_parts/nakladka-na-porog-toyota-raum-1999-levaja-perednjaja-g10183343950.html",
+        "https://baza.drom.ru/kemerovo/sell_spare_parts/nakladka-na-porog-toyota-raum-1999-pravaja-zadnjaja-g10183343949.html"
+      ],
+      "direction": [
+        1.4,
+        0.75,
+        0.65
+      ],
+      "groups": [
+        {
+          "id": "lh-plates",
+          "title": "Передние и задняя накладки порогов, LH",
+          "instances": [
+            {
+              "id": "front-outer-lh",
+              "partId": "body.structure.scuff_front_outer_lh",
+              "position": [
+                -0.890426844,
+                0.225752853,
+                -1.075999975
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.21,
+                0.1,
+                0.03
+              ]
+            },
+            {
+              "id": "front-inner-lh",
+              "partId": "body.structure.scuff_front_inner_lh",
+              "position": [
+                -0.808023244,
+                0.218354948,
+                -1.077999979
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.1,
+                0.03
+              ]
+            },
+            {
+              "id": "rear-lh",
+              "partId": "body.structure.scuff_rear_lh",
+              "position": [
+                -0.688482493,
+                0.256999999,
+                -2.017499983
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.1,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-hardware",
+          "title": "Пистоны и фиксаторы, LH",
+          "instances": [
+            {
+              "id": "clamp-one-lh-1",
+              "partId": "body.structure.scuff_clamp_one",
+              "position": [
+                -0.8844500000000001,
+                0.22352948717948717,
+                -0.91168
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.08,
+                0.02
+              ]
+            },
+            {
+              "id": "clamp-one-lh-2",
+              "partId": "body.structure.scuff_clamp_one",
+              "position": [
+                -0.8844500000000001,
+                0.2241448717948718,
+                -1.21504
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.08,
+                -0.02
+              ]
+            },
+            {
+              "id": "clamp-two-lh-1",
+              "partId": "body.structure.scuff_clamp_two",
+              "position": [
+                -0.8102735294117648,
+                0.21035000000000006,
+                -0.90536
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.08,
+                0.02
+              ]
+            },
+            {
+              "id": "clamp-two-lh-2",
+              "partId": "body.structure.scuff_clamp_two",
+              "position": [
+                -0.8095676470588236,
+                0.21035,
+                -1.22408
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.08,
+                -0.02
+              ]
+            },
+            {
+              "id": "clip-lh",
+              "partId": "body.structure.scuff_clip",
+              "position": [
+                -0.6310143742988963,
+                0.265625,
+                -2.3195
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.09,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующие пороги, уплотнители, нижняя направляющая, LH",
+          "instances": [
+            {
+              "id": "existing-rocker-lh",
+              "partId": "body.structure.side_rocker_lh",
+              "position": [
+                -0.904550016,
+                0.170036912,
+                -1.550888002
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.22,
+                -0.09,
+                0
+              ]
+            },
+            {
+              "id": "existing-inner-rocker-lh",
+              "partId": "body.structure.floor_inner_side_member_lh",
+              "position": [
+                -0.83845,
+                0.183647,
+                -1.355
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.35,
+                -0.22,
+                0
+              ]
+            },
+            {
+              "id": "existing-front-seal-lh",
+              "partId": "body.structure.aperture_seal_front_lh",
+              "position": [
+                -0.801144898,
+                0.663979158,
+                -1.027236044
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0,
+                0.06
+              ]
+            },
+            {
+              "id": "existing-rear-seal-lh",
+              "partId": "body.structure.aperture_seal_rear_lh",
+              "position": [
+                -0.756892055,
+                0.669723198,
+                -2.053408504
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.24,
+                0,
+                -0.06
+              ]
+            },
+            {
+              "id": "existing-rear-guide-lh",
+              "partId": "body.structure.slide_ul_lower_rail_lh",
+              "position": [
+                -0.853700012,
+                0.247500002,
+                -2.004499972
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                -0.1,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-outer-lh",
+        "front-inner-lh",
+        "rear-lh",
+        "clamp-one-lh-1",
+        "clamp-one-lh-2",
+        "clamp-two-lh-1",
+        "clamp-two-lh-2",
+        "clip-lh"
+      ]
     }
   ]
 }

@@ -3,10 +3,10 @@ import fs from 'node:fs';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_front_door_trims'),r=getAssembly(vid,'body_front_door_trim_rh'),l=getAssembly(vid,'body_front_door_trim_lh');
-for(const [x,n,v,u] of [[a,56,54,23],[r,28,27,13],[l,28,27,13],[car,5787,3003,2484]]){
+for(const [x,n,v,u] of [[a,56,54,23],[r,28,27,13],[l,28,27,13],[car,5803,3011,2493]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2596);
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2605);
 const np=parts.filter(p=>p.id.startsWith('body.structure.door_trim_'));assert.equal(np.length,14);
 for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(a);
@@ -29,5 +29,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(27);await p.context().setOffline(false);
  await p.goto(root+'/'+partHref(vid,'body.structure.door_trim_grille_rh'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert.deepEqual(errors,[]);
- console.log('BODY_DOOR_TRIM_BROWSER_PASS: 2596 catalog models, 14 new models; 44 instances, 12 canonical mounting and handle contexts; original fabric pattern, pocket, real grille perforations, trim and clips, local assemblies, explode, mobile and offline');
+ console.log('BODY_DOOR_TRIM_BROWSER_PASS: 2605 catalog models, 14 new models; 44 instances, 12 canonical mounting and handle contexts; original fabric pattern, pocket, real grille perforations, trim and clips, local assemblies, explode, mobile and offline');
 }finally{await browser.close()}
