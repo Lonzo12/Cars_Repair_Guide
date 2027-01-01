@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_slide_inside_handles'),r=getAssembly(vid,'body_slide_inside_rh'),l=getAssembly(vid,'body_slide_inside_lh');
-for(const [x,n,v,u] of [[a,20,18,13],[r,10,9,10],[l,10,9,10],[car,5873,3032,2539]]){
+for(const [x,n,v,u] of [[a,20,18,13],[r,10,9,10],[l,10,9,10],[car,5910,3051,2559]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2651);const np=parts.filter(p=>p.id.startsWith('body.structure.slide_inside_'));assert.equal(np.length,11);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2671);const np=parts.filter(p=>p.id.startsWith('body.structure.slide_inside_'));assert.equal(np.length,11);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(a);
 for(const x of [a,r,l])for(const i of assemblyInstances(x)){const key='body-slide-inside/'+i.id,v=whole.find(x=>x.id===(car.physicalAliases[key]||key));assert(v,i.id);assert.equal(v.partId,i.partId);assert.deepEqual(v.position,i.position);assert.deepEqual(v.rotation,i.rotation)}
 assert.equal(all.filter(i=>i.id.startsWith('existing-')).length,2);
@@ -26,5 +26,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(9);await p.context().setOffline(false);
  await p.goto(root+'/'+partHref(vid,'body.structure.slide_inside_lever_rh'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');await p.setViewportSize({width:1440,height:1024});await shot('lever-underside');assert.deepEqual(errors,[]);
- console.log('BODY_SLIDE_INSIDE_BROWSER_PASS: 2651 catalogue models, 11 new; 18 physical instances, 2 canonical door contexts; both handed assemblies, explode, mobile/offline');
+ console.log('BODY_SLIDE_INSIDE_BROWSER_PASS: 2671 catalogue models, 11 new; 18 physical instances, 2 canonical door contexts; both handed assemblies, explode, mobile/offline');
 }finally{await browser.close()}

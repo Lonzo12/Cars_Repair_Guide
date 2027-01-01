@@ -1,0 +1,993 @@
+{
+  "assets": {
+    "visor-rh-panel": {
+      "ref": "74310-46012-B1 (панель в составе)",
+      "ru": "Панель правого солнцезащитного козырька",
+      "en": "RH padded sun visor panel"
+    },
+    "visor-rh-mirror-frame": {
+      "ref": "в составе 74310-46012-B1",
+      "ru": "Рамка зеркала правого козырька",
+      "en": "RH vanity mirror frame"
+    },
+    "visor-rh-mirror-glass": {
+      "ref": "в составе 74310-46012-B1",
+      "ru": "Зеркало правого козырька",
+      "en": "RH vanity mirror glass"
+    },
+    "visor-rh-mirror-cover": {
+      "ref": "в составе 74310-46012-B1",
+      "ru": "Крышка зеркала правого козырька",
+      "en": "RH vanity mirror cover"
+    },
+    "visor-rh-retaining-pin": {
+      "ref": "в составе 74310-46012-B1",
+      "ru": "Ось фиксации правого козырька",
+      "en": "RH visor keeper pin"
+    },
+    "visor-rh-pivot-mount": {
+      "ref": "в составе 74310-46012-B1",
+      "ru": "Кронштейн оси правого козырька",
+      "en": "RH visor pivot mount"
+    },
+    "visor-rh-pivot-shaft": {
+      "ref": "в составе 74310-46012-B1",
+      "ru": "Поворотная ось правого козырька",
+      "en": "RH bent visor pivot shaft"
+    },
+    "visor-rh-holder": {
+      "ref": "74348-33030-B1",
+      "ru": "Держатель правого козырька",
+      "en": "RH slotted visor holder"
+    },
+    "visor-lh-panel": {
+      "ref": "74320-46012-B1 (панель в составе)",
+      "ru": "Панель левого солнцезащитного козырька",
+      "en": "LH padded sun visor panel"
+    },
+    "visor-lh-mirror-frame": {
+      "ref": "в составе 74320-46012-B1",
+      "ru": "Рамка зеркала левого козырька",
+      "en": "LH vanity mirror frame"
+    },
+    "visor-lh-mirror-glass": {
+      "ref": "в составе 74320-46012-B1",
+      "ru": "Зеркало левого козырька",
+      "en": "LH vanity mirror glass"
+    },
+    "visor-lh-mirror-cover": {
+      "ref": "в составе 74320-46012-B1",
+      "ru": "Крышка зеркала левого козырька",
+      "en": "LH vanity mirror cover"
+    },
+    "visor-lh-retaining-pin": {
+      "ref": "в составе 74320-46012-B1",
+      "ru": "Ось фиксации левого козырька",
+      "en": "LH visor keeper pin"
+    },
+    "visor-lh-pivot-mount": {
+      "ref": "в составе 74320-46012-B1",
+      "ru": "Кронштейн оси левого козырька",
+      "en": "LH visor pivot mount"
+    },
+    "visor-lh-pivot-shaft": {
+      "ref": "в составе 74320-46012-B1",
+      "ru": "Поворотная ось левого козырька",
+      "en": "LH bent visor pivot shaft"
+    },
+    "visor-lh-holder": {
+      "ref": "74348-33030-B1",
+      "ru": "Держатель левого козырька",
+      "en": "LH slotted visor holder"
+    },
+    "visor-screw": {
+      "ref": "90162-50022",
+      "ru": "Крестовой винт крепления козырька",
+      "en": "Visor mounting screw"
+    },
+    "grip-screw": {
+      "ref": "90159-60319",
+      "ru": "Крестовой винт потолочной ручки",
+      "en": "Assist grip mounting screw"
+    },
+    "grip": {
+      "ref": "74611-20030-B8 (корпус в составе)",
+      "ru": "Потолочная ручка с открытым хватом",
+      "en": "Fixed assist grip with mounting bores"
+    },
+    "grip-cover": {
+      "ref": "в составе 74611-20030-B8",
+      "ru": "Крышка винта потолочной ручки",
+      "en": "Assist grip screw cover"
+    }
+  },
+  "instances": [
+    {
+      "id": "visor-rh-panel",
+      "asset": "visor-rh-panel",
+      "p": [
+        0.216049999,
+        1.077292621,
+        -1.223499954
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.11,
+        -0.19,
+        0.01
+      ],
+      "group": "visors",
+      "visible": true
+    },
+    {
+      "id": "visor-rh-mirror-frame",
+      "asset": "visor-rh-mirror-frame",
+      "p": [
+        0.261550009,
+        1.071936131,
+        -1.233999968
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.07,
+        -0.14,
+        -0.03
+      ],
+      "group": "visors",
+      "visible": true
+    },
+    {
+      "id": "visor-rh-mirror-glass",
+      "asset": "visor-rh-mirror-glass",
+      "p": [
+        0.261550009,
+        1.075336099,
+        -1.233999968
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.05,
+        -0.1,
+        -0.07
+      ],
+      "group": "visors",
+      "visible": true
+    },
+    {
+      "id": "visor-rh-mirror-cover",
+      "asset": "visor-rh-mirror-cover",
+      "p": [
+        0.261550017,
+        1.06863606,
+        -1.233999968
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.05,
+        -0.24,
+        -0.13
+      ],
+      "group": "visors",
+      "visible": true
+    },
+    {
+      "id": "visor-rh-retaining-pin",
+      "asset": "visor-rh-retaining-pin",
+      "p": [
+        0.101049989,
+        1.082337618,
+        -1.164999962
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.06,
+        -0.1,
+        0.04
+      ],
+      "group": "visors",
+      "visible": true
+    },
+    {
+      "id": "visor-rh-pivot-mount",
+      "asset": "visor-rh-pivot-mount",
+      "p": [
+        0.39655,
+        1.083981097,
+        -1.154999971
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.1,
+        -0.06,
+        0.08
+      ],
+      "group": "visors",
+      "visible": true
+    },
+    {
+      "id": "visor-rh-pivot-shaft",
+      "asset": "visor-rh-pivot-shaft",
+      "p": [
+        0.377916217,
+        1.077170312,
+        -1.162
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.1,
+        -0.11,
+        0.12
+      ],
+      "group": "visors",
+      "visible": true
+    },
+    {
+      "id": "visor-rh-holder",
+      "asset": "visor-rh-holder",
+      "p": [
+        0.101549998,
+        1.094117582,
+        -1.157000005
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.04,
+        -0.08,
+        0.15
+      ],
+      "group": "visors",
+      "visible": true
+    },
+    {
+      "id": "visor-rh-pivot-screw-1",
+      "asset": "visor-screw",
+      "p": [
+        0.39655,
+        1.084681083,
+        -1.167
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.08,
+        -0.12,
+        0.15
+      ],
+      "group": "visors",
+      "visible": false
+    },
+    {
+      "id": "visor-rh-pivot-screw-2",
+      "asset": "visor-screw",
+      "p": [
+        0.39655,
+        1.084681083,
+        -1.143
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.08,
+        -0.12,
+        0.15
+      ],
+      "group": "visors",
+      "visible": false
+    },
+    {
+      "id": "visor-rh-holder-screw",
+      "asset": "visor-screw",
+      "p": [
+        0.10155,
+        1.107467189,
+        -1.155
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.06,
+        -0.13,
+        0.15
+      ],
+      "group": "visors",
+      "visible": false
+    },
+    {
+      "id": "visor-lh-panel",
+      "asset": "visor-lh-panel",
+      "p": [
+        -0.42295,
+        1.077292621,
+        -1.223499954
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.11,
+        -0.19,
+        0.01
+      ],
+      "group": "visors",
+      "visible": true
+    },
+    {
+      "id": "visor-lh-mirror-frame",
+      "asset": "visor-lh-mirror-frame",
+      "p": [
+        -0.468449995,
+        1.071936131,
+        -1.233999968
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.07,
+        -0.14,
+        -0.03
+      ],
+      "group": "visors",
+      "visible": true
+    },
+    {
+      "id": "visor-lh-mirror-glass",
+      "asset": "visor-lh-mirror-glass",
+      "p": [
+        -0.46845001,
+        1.075336099,
+        -1.233999968
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.05,
+        -0.1,
+        -0.07
+      ],
+      "group": "visors",
+      "visible": true
+    },
+    {
+      "id": "visor-lh-mirror-cover",
+      "asset": "visor-lh-mirror-cover",
+      "p": [
+        -0.46845001,
+        1.06863606,
+        -1.233999968
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.05,
+        -0.24,
+        -0.13
+      ],
+      "group": "visors",
+      "visible": true
+    },
+    {
+      "id": "visor-lh-retaining-pin",
+      "asset": "visor-lh-retaining-pin",
+      "p": [
+        -0.30794999,
+        1.082337618,
+        -1.164999962
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.06,
+        -0.1,
+        0.04
+      ],
+      "group": "visors",
+      "visible": true
+    },
+    {
+      "id": "visor-lh-pivot-mount",
+      "asset": "visor-lh-pivot-mount",
+      "p": [
+        -0.60345,
+        1.083981097,
+        -1.154999971
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.1,
+        -0.06,
+        0.08
+      ],
+      "group": "visors",
+      "visible": true
+    },
+    {
+      "id": "visor-lh-pivot-shaft",
+      "asset": "visor-lh-pivot-shaft",
+      "p": [
+        -0.584816247,
+        1.077170312,
+        -1.162
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.1,
+        -0.11,
+        0.12
+      ],
+      "group": "visors",
+      "visible": true
+    },
+    {
+      "id": "visor-lh-holder",
+      "asset": "visor-lh-holder",
+      "p": [
+        -0.308450013,
+        1.094117582,
+        -1.157000005
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.04,
+        -0.08,
+        0.15
+      ],
+      "group": "visors",
+      "visible": true
+    },
+    {
+      "id": "visor-lh-pivot-screw-1",
+      "asset": "visor-screw",
+      "p": [
+        -0.60345,
+        1.084681083,
+        -1.167
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.08,
+        -0.12,
+        0.15
+      ],
+      "group": "visors",
+      "visible": false
+    },
+    {
+      "id": "visor-lh-pivot-screw-2",
+      "asset": "visor-screw",
+      "p": [
+        -0.60345,
+        1.084681083,
+        -1.143
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.08,
+        -0.12,
+        0.15
+      ],
+      "group": "visors",
+      "visible": false
+    },
+    {
+      "id": "visor-lh-holder-screw",
+      "asset": "visor-screw",
+      "p": [
+        -0.30845,
+        1.107467189,
+        -1.155
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.06,
+        -0.13,
+        0.15
+      ],
+      "group": "visors",
+      "visible": false
+    },
+    {
+      "id": "grip-front-lh",
+      "asset": "grip",
+      "p": [
+        -0.65545,
+        1.086578194,
+        -1.51
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.08,
+        -0.12,
+        0
+      ],
+      "group": "grips",
+      "visible": true
+    },
+    {
+      "id": "grip-cover-front-lh-1",
+      "asset": "grip-cover",
+      "p": [
+        -0.65545,
+        1.086578194,
+        -1.59
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.04,
+        -0.19,
+        -0.03
+      ],
+      "group": "grips",
+      "visible": true
+    },
+    {
+      "id": "grip-screw-front-lh-1",
+      "asset": "grip-screw",
+      "p": [
+        -0.65545,
+        1.080128194,
+        -1.59
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.04,
+        -0.15,
+        -0.03
+      ],
+      "group": "grips",
+      "visible": false
+    },
+    {
+      "id": "grip-cover-front-lh-2",
+      "asset": "grip-cover",
+      "p": [
+        -0.65545,
+        1.086578194,
+        -1.43
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.04,
+        -0.19,
+        0.03
+      ],
+      "group": "grips",
+      "visible": true
+    },
+    {
+      "id": "grip-screw-front-lh-2",
+      "asset": "grip-screw",
+      "p": [
+        -0.65545,
+        1.080128194,
+        -1.43
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.04,
+        -0.15,
+        0.03
+      ],
+      "group": "grips",
+      "visible": false
+    },
+    {
+      "id": "grip-rear-lh",
+      "asset": "grip",
+      "p": [
+        -0.65545,
+        1.085094477,
+        -2.39
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.08,
+        -0.12,
+        0
+      ],
+      "group": "grips",
+      "visible": true
+    },
+    {
+      "id": "grip-cover-rear-lh-1",
+      "asset": "grip-cover",
+      "p": [
+        -0.65545,
+        1.085094477,
+        -2.47
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.04,
+        -0.19,
+        -0.03
+      ],
+      "group": "grips",
+      "visible": true
+    },
+    {
+      "id": "grip-screw-rear-lh-1",
+      "asset": "grip-screw",
+      "p": [
+        -0.65545,
+        1.078644477,
+        -2.47
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.04,
+        -0.15,
+        -0.03
+      ],
+      "group": "grips",
+      "visible": false
+    },
+    {
+      "id": "grip-cover-rear-lh-2",
+      "asset": "grip-cover",
+      "p": [
+        -0.65545,
+        1.085094477,
+        -2.31
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.04,
+        -0.19,
+        0.03
+      ],
+      "group": "grips",
+      "visible": true
+    },
+    {
+      "id": "grip-screw-rear-lh-2",
+      "asset": "grip-screw",
+      "p": [
+        -0.65545,
+        1.078644477,
+        -2.31
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.04,
+        -0.15,
+        0.03
+      ],
+      "group": "grips",
+      "visible": false
+    },
+    {
+      "id": "grip-rear-rh",
+      "asset": "grip",
+      "p": [
+        0.44855,
+        1.085094477,
+        -2.39
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.08,
+        -0.12,
+        0
+      ],
+      "group": "grips",
+      "visible": true
+    },
+    {
+      "id": "grip-cover-rear-rh-1",
+      "asset": "grip-cover",
+      "p": [
+        0.44855,
+        1.085094477,
+        -2.47
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.04,
+        -0.19,
+        -0.03
+      ],
+      "group": "grips",
+      "visible": true
+    },
+    {
+      "id": "grip-screw-rear-rh-1",
+      "asset": "grip-screw",
+      "p": [
+        0.44855,
+        1.078644477,
+        -2.47
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.04,
+        -0.15,
+        -0.03
+      ],
+      "group": "grips",
+      "visible": false
+    },
+    {
+      "id": "grip-cover-rear-rh-2",
+      "asset": "grip-cover",
+      "p": [
+        0.44855,
+        1.085094477,
+        -2.31
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.04,
+        -0.19,
+        0.03
+      ],
+      "group": "grips",
+      "visible": true
+    },
+    {
+      "id": "grip-screw-rear-rh-2",
+      "asset": "grip-screw",
+      "p": [
+        0.44855,
+        1.078644477,
+        -2.31
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.04,
+        -0.15,
+        0.03
+      ],
+      "group": "grips",
+      "visible": false
+    }
+  ],
+  "probes": [
+    {
+      "kind": "pivot",
+      "name": "visor-rh-pivot-mount",
+      "p": [
+        396.55,
+        1087.3310832671352,
+        -1167
+      ]
+    },
+    {
+      "kind": "pivot",
+      "name": "visor-rh-pivot-mount",
+      "p": [
+        396.55,
+        1087.3310832671352,
+        -1143
+      ]
+    },
+    {
+      "kind": "holder",
+      "name": "visor-rh-holder",
+      "p": [
+        101.55000000000001,
+        1110.1171885644937,
+        -1155
+      ]
+    },
+    {
+      "kind": "pivot",
+      "name": "visor-lh-pivot-mount",
+      "p": [
+        -603.45,
+        1087.3310832671352,
+        -1167
+      ]
+    },
+    {
+      "kind": "pivot",
+      "name": "visor-lh-pivot-mount",
+      "p": [
+        -603.45,
+        1087.3310832671352,
+        -1143
+      ]
+    },
+    {
+      "kind": "holder",
+      "name": "visor-lh-holder",
+      "p": [
+        -308.45000000000005,
+        1110.1171885644937,
+        -1155
+      ]
+    },
+    {
+      "kind": "grip",
+      "name": "grip-front-lh",
+      "p": [
+        -655.45,
+        1086.5781937389972,
+        -1590
+      ]
+    },
+    {
+      "kind": "grip",
+      "name": "grip-front-lh",
+      "p": [
+        -655.45,
+        1086.5781937389972,
+        -1430
+      ]
+    },
+    {
+      "kind": "grip",
+      "name": "grip-rear-lh",
+      "p": [
+        -655.45,
+        1085.0944771950885,
+        -2470
+      ]
+    },
+    {
+      "kind": "grip",
+      "name": "grip-rear-lh",
+      "p": [
+        -655.45,
+        1085.0944771950885,
+        -2310
+      ]
+    },
+    {
+      "kind": "grip",
+      "name": "grip-rear-rh",
+      "p": [
+        448.55,
+        1085.0944771950885,
+        -2470
+      ]
+    },
+    {
+      "kind": "grip",
+      "name": "grip-rear-rh",
+      "p": [
+        448.55,
+        1085.0944771950885,
+        -2310
+      ]
+    }
+  ]
+}

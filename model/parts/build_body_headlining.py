@@ -42,7 +42,7 @@ clips=[(CX-340,-1390),(CX+340,-1390),(CX,-2030),(CX-335,-2890),(CX+335,-2890)]
 for j,(x,z) in enumerate(clips):
  cut(q,cyl('_clip_hole',3.25,80,(x,inner_y(x,z),z),clipmat,N=40));holes.append(dict(type='clip',x=x,z=z,r=3.25))
 for s in (-1,1):
- for x,z,r in [(CX+s*390,-1155,4.2),(CX+s*225,-1155,3.4),(CX+s*552,-1430,3.5),(CX+s*552,-1590,3.5),(CX+s*552,-2310,3.5),(CX+s*552,-2465,3.5)]:
+ for x,z,r in [(CX+s*500,-1167,3.5),(CX+s*500,-1143,3.5),(CX+s*205,-1155,3.5),(CX+s*552,-2310,3.5),(CX+s*552,-2470,3.5)]+([(CX+s*552,-1430,3.5),(CX+s*552,-1590,3.5)] if s==-1 else []):
   cut(q,cyl('_actual_accessory_mount',r,80,(x,inner_y(x,z),z),clipmat,N=40));holes.append(dict(type='accessory',x=x,z=z,r=r))
 save_trim('shell',[q])
 # Separate transverse insulating mats (diagram position 63341 and 63342),
