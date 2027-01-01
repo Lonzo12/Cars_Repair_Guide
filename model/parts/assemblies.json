@@ -217026,6 +217026,339 @@
         "rivet-2-lh",
         "rivet-3-lh"
       ]
+    },
+    {
+      "id": "body_spare_deck_cover",
+      "title": "Отсек временного запасного колеса Toyota Raum EXZ10",
+      "subtitle": "Крышка · протекторы · временная запаска · винт · пол",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 640238-A, вариант с временным запасным колесом EXZ10 PB/SEPA 1998-08+: съёмная крышка 64770-46011 с круглым отверстием для пальца и выемкой, четыре одинаковых протектора 64778-16030. Форма, цвет, материал, толщина, нижние опорные рёбра и положение протекторов оценочные, под существующую учебную компоновку пола и временной запаски. Не заводская CAD; не подменять этой крышкой вариант под штатную запаску 64770-46020. Применимость проверять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/package-tray-panel-luggage-compartment-mat-05-1997-9705-exz10",
+        "https://xparts.kbsr.co.jp/catalog/M/edb/edb73c22adbc273ec4218427c279f02a.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6403/illustration/640238A",
+        "https://www.monotaro.com/g/02353827/",
+        "https://www.monotaro.com/g/03165032/"
+      ],
+      "direction": [
+        1.4,
+        1.2,
+        -1.3
+      ],
+      "groups": [
+        {
+          "id": "cover",
+          "title": "Съёмная крышка",
+          "instances": [
+            {
+              "id": "cover",
+              "partId": "body.structure.spare_deck_cover",
+              "position": [
+                -0.103449993,
+                0.258924998,
+                -3.055999994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.95,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "protectors",
+          "title": "Четыре защитные опоры",
+          "instances": [
+            {
+              "id": "protector-1",
+              "partId": "body.structure.spare_deck_protector",
+              "position": [
+                0.11455,
+                0,
+                -3.075
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.25,
+                -0.0
+              ]
+            },
+            {
+              "id": "protector-2",
+              "partId": "body.structure.spare_deck_protector",
+              "position": [
+                -0.10345,
+                0,
+                -3.293
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                7.347880794884118e-18,
+                0.25,
+                -0.12
+              ]
+            },
+            {
+              "id": "protector-3",
+              "partId": "body.structure.spare_deck_protector",
+              "position": [
+                -0.32145,
+                0,
+                -3.075
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.25,
+                -1.4695761589768237e-17
+              ]
+            },
+            {
+              "id": "protector-4",
+              "partId": "body.structure.spare_deck_protector",
+              "position": [
+                -0.10345,
+                0,
+                -2.857
+              ],
+              "rotation": [
+                0,
+                4.71238898038469,
+                0
+              ],
+              "explode": [
+                -2.2043642384652355e-17,
+                0.25,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "floor-context",
+          "title": "Существующий пол и поперечина",
+          "instances": [
+            {
+              "id": "existing-rear-pan",
+              "partId": "body.structure.floor_rear_pan",
+              "position": [
+                -0.10345,
+                0.15525,
+                -2.9854
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.19,
+                -0.25
+              ]
+            },
+            {
+              "id": "existing-rear-cross-two",
+              "partId": "body.structure.floor_rear_cross_two",
+              "position": [
+                -0.10345,
+                0.257773,
+                -3.347
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.38,
+                -0.30981000000000003
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wheel-context",
+          "title": "Существующее временное запасное колесо",
+          "instances": [
+            {
+              "id": "existing-spare-wheel-tyre",
+              "partId": "engine.suspension.road_wheel_spare_tyre_t115_70d14",
+              "position": [
+                -0.10345,
+                0.165,
+                -3.075
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0,
+                0.48,
+                0
+              ]
+            },
+            {
+              "id": "existing-spare-wheel-rim",
+              "partId": "engine.suspension.road_wheel_spare_steel_wheel_14x4",
+              "position": [
+                -0.10345,
+                0.204,
+                -3.075
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0,
+                0.6,
+                0
+              ]
+            },
+            {
+              "id": "existing-spare-wheel-valve",
+              "partId": "engine.suspension.road_wheel_valve_stem",
+              "position": [
+                -0.10345,
+                0.19473782,
+                -3.246
+              ],
+              "rotation": [
+                0.523598776,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0,
+                0.73,
+                0
+              ]
+            },
+            {
+              "id": "existing-spare-wheel-core",
+              "partId": "engine.suspension.road_wheel_valve_core",
+              "position": [
+                -0.10345,
+                0.20513013,
+                -3.24
+              ],
+              "rotation": [
+                0.523598776,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0,
+                0.73,
+                0
+              ]
+            },
+            {
+              "id": "existing-spare-wheel-cap",
+              "partId": "engine.suspension.road_wheel_valve_cap",
+              "position": [
+                -0.10345,
+                0.21292436,
+                -3.2355
+              ],
+              "rotation": [
+                0.523598776,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0,
+                0.73,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "clamp-context",
+          "title": "Существующий винт и опора крепления",
+          "instances": [
+            {
+              "id": "existing-spare-clamp-anchor",
+              "partId": "body.structure.floor_spare_clamp_anchor",
+              "position": [
+                -0.10345,
+                0.085,
+                -3.075
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.36,
+                0
+              ]
+            },
+            {
+              "id": "existing-spare-clamp-screw",
+              "partId": "body.structure.floor_spare_clamp_screw",
+              "position": [
+                -0.10345,
+                0.16125,
+                -3.075
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.62,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "cover",
+        "protector-1",
+        "protector-2",
+        "protector-3",
+        "protector-4",
+        "existing-rear-pan",
+        "existing-rear-cross-two",
+        "existing-spare-wheel-tyre",
+        "existing-spare-wheel-rim",
+        "existing-spare-wheel-valve",
+        "existing-spare-wheel-core",
+        "existing-spare-wheel-cap",
+        "existing-spare-clamp-anchor",
+        "existing-spare-clamp-screw"
+      ]
     }
   ]
 }
