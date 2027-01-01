@@ -3,6 +3,7 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { validateModelBytes, MODEL_CACHE } from "./model-assets.js";
+import { acquireRenderer } from "./renderer-pool.js";
 
 // Standalone part viewer. It never creates the full body or engine model.
 export function partViewer(host, url, options = {}) {
@@ -11,6 +12,7 @@ export function partViewer(host, url, options = {}) {
     box,
     homeDistance,
     renderer,
+    rendererLease,
     controls,
     observer,
     loading;
@@ -22,6 +24,13 @@ export function partViewer(host, url, options = {}) {
     selectAssembly;
   const isAssembly = Array.isArray(options.instances);
   const progressive = isAssembly && Array.isArray(options.initialVisible);
+  // A complete vehicle contains thousands of distinct meshes and may
+  // exceed ten million triangles. Rendering hundreds of intermediate
+  // selections during decoding floods a software or low-end GPU with
+  // redundant commands. Keep progress/visibility reporting live and submit
+  // a single complete frame once each large selection has settled.
+  const heavyAssembly = progressive && options.instances.length >= 1000;
+  let settlingHeavySelection = false;
   const mirrorX = isAssembly && options.mirrorX === true;
   let homeDirection = options.direction || [1, .72, 1.45];
   const orientAssembly = (root) => { if (mirrorX) root.scale.x = -1; };
@@ -161,7 +170,7 @@ export function partViewer(host, url, options = {}) {
   }
   let scheduledFrame = 0;
   const render = () => {
-    if (dead) return;
+    if (dead || settlingHeavySelection) return;
     if (!progressive) {
       renderer?.render(scene, camera);
       return;
@@ -171,7 +180,7 @@ export function partViewer(host, url, options = {}) {
     if (scheduledFrame) return;
     scheduledFrame = requestAnimationFrame(() => {
       scheduledFrame = 0;
-      if (!dead && renderer) {
+      if (!dead && renderer && !settlingHeavySelection) {
         syncBatches();
         renderer.render(scene, camera);
         host.dataset.renderCalls = String(renderer.info.render.calls);
@@ -233,13 +242,8 @@ export function partViewer(host, url, options = {}) {
     render();
   }
   try {
-    renderer = new T.WebGLRenderer({ antialias: true, alpha: true });
-    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
-    renderer.domElement.setAttribute(
-      "aria-label",
-      options.label || "Интерактивная 3D-модель",
-    );
-    host.append(renderer.domElement);
+    rendererLease = acquireRenderer(host, options.label);
+    renderer = rendererLease.renderer;
     controls = new OrbitControls(camera, renderer.domElement);
     controls.enablePan = true;
     controls.addEventListener("change", render);
@@ -401,6 +405,11 @@ export function partViewer(host, url, options = {}) {
         }
         const urls = [...byUrl.keys()];
         let failed = 0;
+        settlingHeavySelection = heavyAssembly && urls.length > 0;
+        if (settlingHeavySelection && scheduledFrame) {
+          cancelAnimationFrame(scheduledFrame);
+          scheduledFrame = 0;
+        }
         report(urls.length ? "loading" : "ready");
         if (urls.length && !first) {
           status.hidden = false;
@@ -445,10 +454,13 @@ export function partViewer(host, url, options = {}) {
             }
           }
           report("loading", failed);
-          if (added && !homeDistance) reframe();
-          else if (added && (j % 16 === 0 || j + 4 >= urls.length)) render();
+          if (!settlingHeavySelection) {
+            if (added && !homeDistance) reframe();
+            else if (added && (j % 16 === 0 || j + 4 >= urls.length)) render();
+          }
         }
         if (dead || version !== selectionVersion) return;
+        settlingHeavySelection = false;
         report(failed ? "partial" : "ready", failed);
         if (first) {
           first = false;
@@ -464,6 +476,7 @@ export function partViewer(host, url, options = {}) {
       };
       loading = selectAssembly(options.initialVisible).catch((error) => {
         if (dead || error.name === "AbortError") return;
+        settlingHeavySelection = false;
         console.error("Progressive assembly:", error);
         setStatus("error", "Не удалось открыть сборку. Попробуйте ещё раз.");
       });
@@ -551,9 +564,9 @@ export function partViewer(host, url, options = {}) {
     model?.clear();
     scene.clear();
     texture.dispose();
-    renderer?.dispose();
-    renderer?.forceContextLoss();
-    renderer?.domElement.remove();
+    rendererLease?.release();
+    rendererLease = null;
+    renderer = null;
   };
   function reframe() {
     if (!model || dead) return;
@@ -607,6 +620,7 @@ export function partViewer(host, url, options = {}) {
     if (progressive) {
       return selectAssembly?.(visibleIds).catch((error) => {
         if (!dead && error.name !== "AbortError") {
+          settlingHeavySelection = false;
           console.error("Progressive selection:", error);
           status.textContent =
             "Не удалось загрузить выбранные детали. Повторите выбор.";

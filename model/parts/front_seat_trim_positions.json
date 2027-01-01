@@ -1,0 +1,435 @@
+{
+  "assets": {
+    "clip": {
+      "ru": "Клипса боковой накладки переднего сиденья (серый полимер)",
+      "en": "Seat side shield clip, illustrative profile",
+      "ref": "90467-07161-B2",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "outer-rh": {
+      "ru": "Наружная накладка подушки правого сиденья",
+      "en": "Outer front seat side shield RH",
+      "ref": "71811-20300 (цветовой суффикс уточнять)",
+      "origin": [
+        0,
+        270,
+        0
+      ]
+    },
+    "inner-rh": {
+      "ru": "Внутренняя накладка подушки правого сиденья",
+      "en": "Inner front seat side shield RH",
+      "ref": "71861-46020 (цветовой суффикс уточнять)",
+      "origin": [
+        0,
+        270,
+        0
+      ]
+    },
+    "recline-rh": {
+      "ru": "Рычаг освобождения наклона спинки правого сиденья",
+      "en": "Reclining adjuster release lever RH",
+      "ref": "72525-16010 (цветовой суффикс уточнять)",
+      "origin": [
+        0,
+        270,
+        0
+      ]
+    },
+    "outer-lh": {
+      "ru": "Наружная накладка подушки левого сиденья",
+      "en": "Outer front seat side shield LH",
+      "ref": "71812-20270 (цветовой суффикс уточнять)",
+      "origin": [
+        0,
+        270,
+        0
+      ]
+    },
+    "inner-lh": {
+      "ru": "Внутренняя накладка подушки левого сиденья",
+      "en": "Inner front seat side shield LH",
+      "ref": "71862-46020 (цветовой суффикс уточнять)",
+      "origin": [
+        0,
+        270,
+        0
+      ]
+    },
+    "recline-lh": {
+      "ru": "Рычаг освобождения наклона спинки левого сиденья",
+      "en": "Reclining adjuster release lever LH",
+      "ref": "72526-16010 (цветовой суффикс уточнять)",
+      "origin": [
+        0,
+        270,
+        0
+      ]
+    },
+    "slide-handle": {
+      "ru": "П-образная ручка продольной регулировки переднего сиденья",
+      "en": "U-shaped seat track release handle",
+      "ref": "72201-46010",
+      "origin": [
+        0,
+        240,
+        -1100
+      ]
+    }
+  },
+  "instances": [
+    {
+      "id": "outer-rh",
+      "asset": "outer-rh",
+      "p": [
+        0.28155,
+        0.27,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "shields",
+      "ex": [
+        0.15,
+        -0.02,
+        0
+      ]
+    },
+    {
+      "id": "clip-rh-outer-rear",
+      "asset": "clip",
+      "p": [
+        0.28155,
+        0.268,
+        -1.325
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "clips",
+      "ex": [
+        0.19,
+        -0.025,
+        0
+      ]
+    },
+    {
+      "id": "clip-rh-outer-front",
+      "asset": "clip",
+      "p": [
+        0.28155,
+        0.268,
+        -1.158
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "clips",
+      "ex": [
+        0.19,
+        -0.025,
+        0
+      ]
+    },
+    {
+      "id": "inner-rh",
+      "asset": "inner-rh",
+      "p": [
+        0.28155,
+        0.27,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "shields",
+      "ex": [
+        -0.15,
+        -0.02,
+        0
+      ]
+    },
+    {
+      "id": "clip-rh-inner-rear",
+      "asset": "clip",
+      "p": [
+        0.28155,
+        0.268,
+        -1.325
+      ],
+      "r": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "side": "rh",
+      "group": "clips",
+      "ex": [
+        -0.19,
+        -0.025,
+        0
+      ]
+    },
+    {
+      "id": "clip-rh-inner-front",
+      "asset": "clip",
+      "p": [
+        0.28155,
+        0.268,
+        -1.158
+      ],
+      "r": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "side": "rh",
+      "group": "clips",
+      "ex": [
+        -0.19,
+        -0.025,
+        0
+      ]
+    },
+    {
+      "id": "recline-rh",
+      "asset": "recline-rh",
+      "p": [
+        0.28155,
+        0.27,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "recline",
+      "ex": [
+        0.24,
+        0,
+        0.04
+      ]
+    },
+    {
+      "id": "outer-lh",
+      "asset": "outer-lh",
+      "p": [
+        -0.48845,
+        0.27,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "shields",
+      "ex": [
+        -0.15,
+        -0.02,
+        0
+      ]
+    },
+    {
+      "id": "clip-lh-outer-rear",
+      "asset": "clip",
+      "p": [
+        -0.48845,
+        0.268,
+        -1.325
+      ],
+      "r": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "side": "lh",
+      "group": "clips",
+      "ex": [
+        -0.19,
+        -0.025,
+        0
+      ]
+    },
+    {
+      "id": "clip-lh-outer-front",
+      "asset": "clip",
+      "p": [
+        -0.48845,
+        0.268,
+        -1.158
+      ],
+      "r": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "side": "lh",
+      "group": "clips",
+      "ex": [
+        -0.19,
+        -0.025,
+        0
+      ]
+    },
+    {
+      "id": "inner-lh",
+      "asset": "inner-lh",
+      "p": [
+        -0.48845,
+        0.27,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "shields",
+      "ex": [
+        0.15,
+        -0.02,
+        0
+      ]
+    },
+    {
+      "id": "clip-lh-inner-rear",
+      "asset": "clip",
+      "p": [
+        -0.48845,
+        0.268,
+        -1.325
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "clips",
+      "ex": [
+        0.19,
+        -0.025,
+        0
+      ]
+    },
+    {
+      "id": "clip-lh-inner-front",
+      "asset": "clip",
+      "p": [
+        -0.48845,
+        0.268,
+        -1.158
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "clips",
+      "ex": [
+        0.19,
+        -0.025,
+        0
+      ]
+    },
+    {
+      "id": "recline-lh",
+      "asset": "recline-lh",
+      "p": [
+        -0.48845,
+        0.27,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "recline",
+      "ex": [
+        -0.24,
+        0,
+        0.04
+      ]
+    },
+    {
+      "id": "slide-handle-rh",
+      "asset": "slide-handle",
+      "p": [
+        0.28155,
+        0.24,
+        -1.1
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "slide",
+      "ex": [
+        0,
+        -0.1,
+        0.12
+      ]
+    },
+    {
+      "id": "slide-handle-lh",
+      "asset": "slide-handle",
+      "p": [
+        -0.48845,
+        0.24,
+        -1.1
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "slide",
+      "ex": [
+        0,
+        -0.1,
+        0.12
+      ]
+    }
+  ],
+  "datum": {
+    "seatCentersX": [
+      -385,
+      385
+    ],
+    "clipHolesY": 268,
+    "clipHolesZ": [
+      -1325,
+      -1158
+    ],
+    "reclinePivotY": 278,
+    "reclinePivotZ": -1502
+  }
+}

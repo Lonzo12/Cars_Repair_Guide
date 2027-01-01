@@ -6,13 +6,13 @@ import { DEFAULT_VEHICLE_ID } from "./vehicle-registry.js";
 import { modelUrl } from "./model-assets.js";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { raum } from "./raum.js";
+import { acquireRenderer } from "./renderer-pool.js";
 
 export function viewer(host, id) {
   const scene = new T.Scene(),
     camera = new T.PerspectiveCamera(36, 1, 0.02, 60);
-  const renderer = new T.WebGLRenderer({ alpha: true, antialias: true });
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
-  host.append(renderer.domElement);
+  const rendererLease = acquireRenderer(host, "3D-инструкция");
+  const renderer = rendererLease.renderer;
   const controls = new OrbitControls(camera, renderer.domElement);
   controls.enablePan = false;
   // Studio softboxes reflected in the glazing and curved panels.
@@ -294,7 +294,7 @@ export function viewer(host, id) {
         "Не удалось загрузить 3D-детали. Выберите шаг повторно.";
     }
   }
-  const draw = () => renderer.render(scene, camera);
+  const draw = () => { if (!dead) renderer.render(scene, camera); };
   controls.addEventListener("change", draw);
   const tabs = host.parentNode.querySelector(".modes");
   function reset() {
@@ -427,6 +427,7 @@ export function viewer(host, id) {
   minus.onclick = () => zoom(1.25);
   home.onclick = reset;
   const observer = new ResizeObserver(() => {
+    if (dead) return;
     const w = host.clientWidth,
       h = host.clientHeight;
     renderer.setSize(w, h);
@@ -455,8 +456,7 @@ export function viewer(host, id) {
     });
     light.shadow.dispose();
     scene.environment.dispose();
-    renderer.dispose();
-    renderer.forceContextLoss();
+    rendererLease.release();
   };
   dispose.setStep = (spec, chosen = "all") => {
     if (dead) return;

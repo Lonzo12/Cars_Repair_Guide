@@ -2,6 +2,7 @@ import * as T from "three";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { acquireRenderer } from "./renderer-pool.js";
 
 // A neutral photographic sweep with broad overhead and narrow side reflectors.
 // Keep radiance above one so rough cast metal and machined surfaces read differently.
@@ -101,15 +102,14 @@ function release(group) {
 export function showEngine(root) {
   const host = root.querySelector(".motor-canvas"),
     notice = host.querySelector("span");
-  const renderer = new T.WebGLRenderer({ alpha: true, antialias: true });
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  const rendererLease = acquireRenderer(host, "Двигатель 5E-FE");
+  const renderer = rendererLease.renderer;
   renderer.toneMapping = T.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.04;
   const camera = new T.PerspectiveCamera(30, 1, 0.015, 14),
     scene = new T.Scene();
   scene.environment = studio();
   scene.environmentIntensity = 0.88;
-  host.appendChild(renderer.domElement);
   const ctrl = new OrbitControls(camera, renderer.domElement);
   ctrl.screenSpacePanning = true;
   ctrl.zoomToCursor = true;
@@ -154,6 +154,7 @@ export function showEngine(root) {
     for (const b of buttons.children) b.setAttribute("aria-pressed", "false");
   });
   const resize = new ResizeObserver(() => {
+    if (dead) return;
     const w = host.clientWidth,
       h = host.clientHeight;
     if (!w || !h) return;
@@ -200,7 +201,6 @@ export function showEngine(root) {
     ctrl.dispose();
     release(scene);
     scene.environment.dispose();
-    renderer.dispose();
-    renderer.forceContextLoss();
+    rendererLease.release();
   };
 }
