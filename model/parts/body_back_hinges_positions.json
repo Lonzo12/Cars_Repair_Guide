@@ -1,0 +1,1006 @@
+{
+  "assets": {
+    "door-bolt": {
+      "ref": "90105-08115",
+      "ru": "Болт М8 петли со стороны двери",
+      "en": "M8 rear hinge door flange bolt"
+    },
+    "body-bolt": {
+      "ref": "90105-08115 / 08187",
+      "ru": "Болт М8 петли со стороны кузова",
+      "en": "M8 rear hinge body flange bolt"
+    },
+    "pin": {
+      "ref": "в составе петли 68801 / 68803",
+      "ru": "Ось шарнира задней двери",
+      "en": "Back door hinge pin"
+    },
+    "fork-bush": {
+      "ref": "в составе петли 68801 / 68803",
+      "ru": "Втулка наружной проушины петли",
+      "en": "Outer hinge fork sleeve"
+    },
+    "centre-bush": {
+      "ref": "в составе петли 68801 / 68803",
+      "ru": "Втулка центральной проушины петли",
+      "en": "Centre hinge sleeve"
+    },
+    "thrust-washer": {
+      "ref": "в составе петли; условная деталь",
+      "ru": "Упорное кольцо петли",
+      "en": "Hinge thrust washer"
+    },
+    "door-leaf-upper": {
+      "ref": "68801-46020 (в составе)",
+      "ru": "Подвижная часть верхней правой петли",
+      "en": "Door side upper RH hinge leaf"
+    },
+    "body-leaf-upper": {
+      "ref": "68801-46020 (в составе)",
+      "ru": "Неподвижная часть верхней правой петли",
+      "en": "Body side upper RH hinge leaf"
+    },
+    "jamb-upper": {
+      "ref": "в составе кузова; условный усилитель",
+      "ru": "Правая кузовная опора верхней петли",
+      "en": "Rear right upper hinge body mounting land"
+    },
+    "shim-upper": {
+      "ref": "68875-46010 / 46020",
+      "ru": "Регулировочная проставка верхней петли",
+      "en": "Rear upper hinge adjustment spacer"
+    },
+    "door-leaf-lower": {
+      "ref": "68803-46020 (в составе)",
+      "ru": "Подвижная часть нижней правой петли",
+      "en": "Door side lower RH hinge leaf"
+    },
+    "body-leaf-lower": {
+      "ref": "68803-46020 (в составе)",
+      "ru": "Неподвижная часть нижней правой петли",
+      "en": "Body side lower RH hinge leaf"
+    },
+    "jamb-lower": {
+      "ref": "в составе кузова; условный усилитель",
+      "ru": "Правая кузовная опора нижней петли",
+      "en": "Rear right lower hinge body mounting land"
+    },
+    "shim-lower": {
+      "ref": "68875-46010 / 46020",
+      "ru": "Регулировочная проставка нижней петли",
+      "en": "Rear lower hinge adjustment spacer"
+    },
+    "check-housing": {
+      "ref": "68650-46011 (в составе)",
+      "ru": "Корпус ограничителя задней двери",
+      "en": "Rear swing door check housing"
+    },
+    "check-link": {
+      "ref": "68650-46011 (в составе)",
+      "ru": "Тяга ограничителя распашной двери",
+      "en": "Rear swing door check strap"
+    },
+    "check-bracket": {
+      "ref": "68650-46011 (в составе)",
+      "ru": "Кузовной кронштейн ограничителя",
+      "en": "Rear swing door check body bracket"
+    },
+    "check-pin": {
+      "ref": "68650-46011 (в составе)",
+      "ru": "Ось тяги ограничителя",
+      "en": "Rear check strap pivot pin"
+    },
+    "check-bolt": {
+      "ref": "90109-06261 / 06305 (пример крепежа)",
+      "ru": "Болт крепления ограничителя",
+      "en": "Rear check mounting bolt"
+    },
+    "check-support": {
+      "ref": "в составе кузова; условная опора",
+      "ru": "Правая кузовная опора ограничителя",
+      "en": "Rear check body mounting land"
+    }
+  },
+  "instances": [
+    {
+      "id": "door-leaf-upper",
+      "asset": "door-leaf-upper",
+      "p": [
+        0.568924993,
+        0.775000006,
+        -3.309126019
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.055,
+        0,
+        -0.055
+      ],
+      "group": "upper",
+      "visible": true
+    },
+    {
+      "id": "body-leaf-upper",
+      "asset": "body-leaf-upper",
+      "p": [
+        0.611610383,
+        0.769290447,
+        -3.329523802
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.07,
+        0.035,
+        0.05
+      ],
+      "group": "upper",
+      "visible": true
+    },
+    {
+      "id": "jamb-upper",
+      "asset": "jamb-upper",
+      "p": [
+        0.620499998,
+        0.766939193,
+        -3.305603385
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.12,
+        0,
+        0.075
+      ],
+      "group": "upper",
+      "visible": true
+    },
+    {
+      "id": "shim-upper",
+      "asset": "shim-upper",
+      "p": [
+        0.61836037,
+        0.767684281,
+        -3.31201005
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.065,
+        0.075,
+        0.065
+      ],
+      "group": "upper",
+      "visible": true
+    },
+    {
+      "id": "pin-upper",
+      "asset": "pin",
+      "p": [
+        0.6,
+        0.775,
+        -3.338
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        0.085,
+        0.023
+      ],
+      "group": "upper",
+      "visible": true
+    },
+    {
+      "id": "fork-bush-upper-1",
+      "asset": "fork-bush",
+      "p": [
+        0.6,
+        0.759598511,
+        -3.342335205
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        -0.064,
+        -0.016
+      ],
+      "group": "upper",
+      "visible": true
+    },
+    {
+      "id": "fork-bush-upper-2",
+      "asset": "fork-bush",
+      "p": [
+        0.6,
+        0.790401489,
+        -3.333664795
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        0.064,
+        0.016
+      ],
+      "group": "upper",
+      "visible": true
+    },
+    {
+      "id": "centre-bush-upper",
+      "asset": "centre-bush",
+      "p": [
+        0.6,
+        0.775,
+        -3.338
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.02,
+        0.045,
+        0
+      ],
+      "group": "upper",
+      "visible": true
+    },
+    {
+      "id": "thrust-washer-upper-1",
+      "asset": "thrust-washer",
+      "p": [
+        0.6,
+        0.765855347,
+        -3.340573975
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        -0.0665,
+        -0.019
+      ],
+      "group": "upper",
+      "visible": true
+    },
+    {
+      "id": "thrust-washer-upper-2",
+      "asset": "thrust-washer",
+      "p": [
+        0.6,
+        0.784144653,
+        -3.335426025
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        0.0665,
+        0.019
+      ],
+      "group": "upper",
+      "visible": true
+    },
+    {
+      "id": "door-bolt-upper-1",
+      "asset": "door-bolt",
+      "p": [
+        0.53855,
+        0.758,
+        -3.287601926
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.025,
+        -0.0425,
+        -0.09
+      ],
+      "group": "upper",
+      "visible": true
+    },
+    {
+      "id": "door-bolt-upper-2",
+      "asset": "door-bolt",
+      "p": [
+        0.53855,
+        0.792,
+        -3.272129117
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.025,
+        0.0425,
+        -0.09
+      ],
+      "group": "upper",
+      "visible": true
+    },
+    {
+      "id": "body-bolt-upper-1",
+      "asset": "body-bolt",
+      "p": [
+        0.615,
+        0.751766602,
+        -3.321892578
+      ],
+      "r": [
+        3.4159746049206623,
+        0,
+        0
+      ],
+      "ex": [
+        0.04,
+        -0.036000000000000004,
+        -0.075
+      ],
+      "group": "upper",
+      "visible": true
+    },
+    {
+      "id": "body-bolt-upper-2",
+      "asset": "body-bolt",
+      "p": [
+        0.615,
+        0.786419922,
+        -3.312138184
+      ],
+      "r": [
+        3.4159746049206623,
+        0,
+        0
+      ],
+      "ex": [
+        0.04,
+        0.036000000000000004,
+        -0.075
+      ],
+      "group": "upper",
+      "visible": true
+    },
+    {
+      "id": "body-bolt-upper-3",
+      "asset": "body-bolt",
+      "p": [
+        0.624,
+        0.769093262,
+        -3.317015381
+      ],
+      "r": [
+        3.4159746049206623,
+        0,
+        0
+      ],
+      "ex": [
+        0.04,
+        0.0,
+        -0.075
+      ],
+      "group": "upper",
+      "visible": true
+    },
+    {
+      "id": "door-leaf-lower",
+      "asset": "door-leaf-lower",
+      "p": [
+        0.574925005,
+        0.504999995,
+        -3.39102757
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.055,
+        0,
+        -0.055
+      ],
+      "group": "lower",
+      "visible": true
+    },
+    {
+      "id": "body-leaf-lower",
+      "asset": "body-leaf-lower",
+      "p": [
+        0.607110381,
+        0.499290407,
+        -3.405523777
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.07,
+        0.035,
+        0.05
+      ],
+      "group": "lower",
+      "visible": true
+    },
+    {
+      "id": "jamb-lower",
+      "asset": "jamb-lower",
+      "p": [
+        0.611499995,
+        0.496939182,
+        -3.38160336
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.12,
+        0,
+        0.075
+      ],
+      "group": "lower",
+      "visible": true
+    },
+    {
+      "id": "shim-lower",
+      "asset": "shim-lower",
+      "p": [
+        0.609360367,
+        0.497684285,
+        -3.388010025
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.065,
+        0.075,
+        0.065
+      ],
+      "group": "lower",
+      "visible": true
+    },
+    {
+      "id": "pin-lower",
+      "asset": "pin",
+      "p": [
+        0.6,
+        0.505,
+        -3.414
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        0.085,
+        0.023
+      ],
+      "group": "lower",
+      "visible": true
+    },
+    {
+      "id": "fork-bush-lower-1",
+      "asset": "fork-bush",
+      "p": [
+        0.6,
+        0.489598511,
+        -3.418335205
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        -0.064,
+        -0.016
+      ],
+      "group": "lower",
+      "visible": true
+    },
+    {
+      "id": "fork-bush-lower-2",
+      "asset": "fork-bush",
+      "p": [
+        0.6,
+        0.520401489,
+        -3.409664795
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        0.064,
+        0.016
+      ],
+      "group": "lower",
+      "visible": true
+    },
+    {
+      "id": "centre-bush-lower",
+      "asset": "centre-bush",
+      "p": [
+        0.6,
+        0.505,
+        -3.414
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.02,
+        0.045,
+        0
+      ],
+      "group": "lower",
+      "visible": true
+    },
+    {
+      "id": "thrust-washer-lower-1",
+      "asset": "thrust-washer",
+      "p": [
+        0.6,
+        0.495855377,
+        -3.416573975
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        -0.0665,
+        -0.019
+      ],
+      "group": "lower",
+      "visible": true
+    },
+    {
+      "id": "thrust-washer-lower-2",
+      "asset": "thrust-washer",
+      "p": [
+        0.6,
+        0.514144653,
+        -3.411426025
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        0.0665,
+        0.019
+      ],
+      "group": "lower",
+      "visible": true
+    },
+    {
+      "id": "door-bolt-lower-1",
+      "asset": "door-bolt",
+      "p": [
+        0.55055,
+        0.488,
+        -3.359125962
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.025,
+        -0.0425,
+        -0.09
+      ],
+      "group": "lower",
+      "visible": true
+    },
+    {
+      "id": "door-bolt-lower-2",
+      "asset": "door-bolt",
+      "p": [
+        0.55055,
+        0.522,
+        -3.355808298
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.025,
+        0.0425,
+        -0.09
+      ],
+      "group": "lower",
+      "visible": true
+    },
+    {
+      "id": "body-bolt-lower-1",
+      "asset": "body-bolt",
+      "p": [
+        0.606,
+        0.481766571,
+        -3.397892578
+      ],
+      "r": [
+        3.4159746049206623,
+        0,
+        0
+      ],
+      "ex": [
+        0.04,
+        -0.036000000000000004,
+        -0.075
+      ],
+      "group": "lower",
+      "visible": true
+    },
+    {
+      "id": "body-bolt-lower-2",
+      "asset": "body-bolt",
+      "p": [
+        0.606,
+        0.516419922,
+        -3.388138184
+      ],
+      "r": [
+        3.4159746049206623,
+        0,
+        0
+      ],
+      "ex": [
+        0.04,
+        0.036000000000000004,
+        -0.075
+      ],
+      "group": "lower",
+      "visible": true
+    },
+    {
+      "id": "body-bolt-lower-3",
+      "asset": "body-bolt",
+      "p": [
+        0.615,
+        0.499093231,
+        -3.393015381
+      ],
+      "r": [
+        3.4159746049206623,
+        0,
+        0
+      ],
+      "ex": [
+        0.04,
+        0.0,
+        -0.075
+      ],
+      "group": "lower",
+      "visible": true
+    },
+    {
+      "id": "check-housing",
+      "asset": "check-housing",
+      "p": [
+        0.542549998,
+        0.610000014,
+        -3.366832614
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.07,
+        0,
+        -0.09
+      ],
+      "group": "check",
+      "visible": true
+    },
+    {
+      "id": "check-link",
+      "asset": "check-link",
+      "p": [
+        0.566344708,
+        0.610000014,
+        -3.364336014
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        -0.065,
+        -0.085
+      ],
+      "group": "check",
+      "visible": true
+    },
+    {
+      "id": "check-bracket",
+      "asset": "check-bracket",
+      "p": [
+        0.603930354,
+        0.610000014,
+        -3.341053367
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.06,
+        0.05,
+        0.08
+      ],
+      "group": "check",
+      "visible": true
+    },
+    {
+      "id": "check-pin",
+      "asset": "check-pin",
+      "p": [
+        0.589,
+        0.61,
+        -3.345
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        0.07,
+        0
+      ],
+      "group": "check",
+      "visible": true
+    },
+    {
+      "id": "check-door-bolt-1",
+      "asset": "check-bolt",
+      "p": [
+        0.54255,
+        0.591,
+        -3.352246757
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.025,
+        -0.038,
+        -0.07
+      ],
+      "group": "check",
+      "visible": true
+    },
+    {
+      "id": "check-door-bolt-2",
+      "asset": "check-bolt",
+      "p": [
+        0.54255,
+        0.629,
+        -3.343823525
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.025,
+        0.038,
+        -0.07
+      ],
+      "group": "check",
+      "visible": true
+    },
+    {
+      "id": "check-body-bolt-1",
+      "asset": "check-bolt",
+      "p": [
+        0.603,
+        0.61,
+        -3.33175
+      ],
+      "r": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "ex": [
+        0.04,
+        0.04,
+        -0.05
+      ],
+      "group": "check",
+      "visible": true
+    },
+    {
+      "id": "check-body-bolt-2",
+      "asset": "check-bolt",
+      "p": [
+        0.619,
+        0.61,
+        -3.33175
+      ],
+      "r": [
+        3.141592653589793,
+        0,
+        0
+      ],
+      "ex": [
+        0.04,
+        0.04,
+        -0.05
+      ],
+      "group": "check",
+      "visible": true
+    },
+    {
+      "id": "check-support",
+      "asset": "check-support",
+      "p": [
+        0.610000014,
+        0.610000014,
+        -3.326299906
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.1,
+        0,
+        0.12
+      ],
+      "group": "check",
+      "visible": true
+    }
+  ],
+  "axes": [
+    {
+      "level": "upper",
+      "p": [
+        600.0,
+        775.0,
+        -3338.0
+      ],
+      "axis": [
+        0.0,
+        0.9625928401947021,
+        0.270952045917511
+      ],
+      "door": [
+        538.55,
+        775
+      ],
+      "bodyHoles": [
+        [
+          615.0,
+          751.1704711914062,
+          -3319.77490234375
+        ],
+        [
+          615.0,
+          785.8237915039062,
+          -3310.0205078125
+        ],
+        [
+          624.0,
+          768.4971313476562,
+          -3314.897705078125
+        ]
+      ]
+    },
+    {
+      "level": "lower",
+      "p": [
+        600.0,
+        505.0,
+        -3414.0
+      ],
+      "axis": [
+        0.0,
+        0.9625928401947021,
+        0.270952045917511
+      ],
+      "door": [
+        550.55,
+        505
+      ],
+      "bodyHoles": [
+        [
+          606.0,
+          481.1705017089844,
+          -3395.77490234375
+        ],
+        [
+          606.0,
+          515.8237915039062,
+          -3386.0205078125
+        ],
+        [
+          615.0,
+          498.4971618652344,
+          -3390.897705078125
+        ]
+      ]
+    }
+  ],
+  "check": {
+    "door": [
+      542.55,
+      610
+    ],
+    "pivot": [
+      589.0,
+      610.0,
+      -3345.0
+    ]
+  }
+}

@@ -56,7 +56,9 @@ export default defineConfig(async ({ command }) => {
     VitePWA({
       registerType: "autoUpdate",
       workbox: {
-        maximumFileSizeToCacheInBytes: 4000000,
+        // Parts metadata exceeded the old 4 MB cap in B114. Reserve
+        // enough space for the growing catalogue while GLBs stay runtime-cached.
+        maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
         // Keep the shell and the original root engine model, and explicitly
         // precache only catalogue assets referenced by existing guides.
         globPatterns: ["**/*.{js,css,html,woff2,webp,png}", "*.glb"],

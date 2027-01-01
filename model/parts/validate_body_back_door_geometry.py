@@ -49,7 +49,9 @@ for p in data['probes']:
 # The bridge between central slots is not a missing panel.
 assert ray(inner,cx,568),'central bridge missing'
 for x,y in data['datum']['hinges']:
- for dy in (-17,0,17):assert not ray(inner,x,y+dy),('RH bolt hole blocked',x,y+dy)
+ for dy in (-17,17):assert not ray(inner,x,y+dy),('RH bolt hole blocked',x,y+dy)
+assert not ray(inner,cx+646,610),'blocked check strap passage'
+for dy in (-19,19):assert not ray(inner,cx+646,610+dy),'blocked check mount'
 for n in ('hinge-reinforcement-upper','hinge-reinforcement-lower','latch-reinforcement','upper-reinforcement','lower-reinforcement','window-seat'):assert load(n)
 seat=load('window-seat');assert not ray(seat,cx,900) and ray(seat,cx,1119),'window flange not open'
 print('BODY_BACK_DOOR_GEOMETRY_PASS: curved skins, open window, real licence pocket, handle/wiper/lamp and service apertures, right hinge bores and window support; educational reconstruction')

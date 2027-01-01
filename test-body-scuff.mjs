@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_scuff_plates'),r=getAssembly(vid,'body_scuff_plates_rh'),l=getAssembly(vid,'body_scuff_plates_lh');
-for(const [x,n,v,u] of [[a,26,16,19],[r,13,8,11],[l,13,8,11],[car,5944,3067,2590]]){
+for(const [x,n,v,u] of [[a,26,16,19],[r,13,8,11],[l,13,8,11],[car,5983,3076,2610]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2702);const np=parts.filter(p=>p.id.startsWith('body.structure.scuff_'));assert.equal(np.length,9);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2722);const np=parts.filter(p=>p.id.startsWith('body.structure.scuff_'));assert.equal(np.length,9);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 for(const [key,rh,lh] of [['front_outer','67911','67912'],['front_inner','67913','67914'],['rear','67917','67918']])for(const [side,ref] of [['rh',rh],['lh',lh]]){
  const p=parts.find(p=>p.id==='body.structure.scuff_'+key+'_'+side);assert.equal(p.oemReference,ref+'-46010-B1');
 }
@@ -27,5 +27,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(8);await p.context().setOffline(false);
  await p.goto(root+'/'+partHref(vid,'body.structure.scuff_front_inner_rh'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert.deepEqual(errors,[]);
- console.log('BODY_SCUFF_BROWSER_PASS: 2702 catalogue models; 9 new models, 16 physical instances, 10 canonical reused context parts; handed layout, explode, mobile/offline');
+ console.log('BODY_SCUFF_BROWSER_PASS: 2722 catalogue models; 9 new models, 16 physical instances, 10 canonical reused context parts; handed layout, explode, mobile/offline');
 }finally{await browser.close()}

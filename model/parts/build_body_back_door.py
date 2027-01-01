@@ -147,9 +147,11 @@ for s in (-1,1):
 # screw holes based on EPC placement (not exact factory distances).
 hinge_sites=[(CX+642,775),(CX+654,505)]
 for x,y in hinge_sites:
- for dy in (-17,0,17):
+ for dy in (-17,17):
   cut(inn,zhole('_right_hinge_mount_bore',x,y+dy,4.6))
 for dy in (-15,15):cut(inn,zhole('_left_latch_mount_bore',CX-664,551+dy,4))
+rr_cut(inn,'_rear_check_strap_passage',CX+646,610,34,15,4)
+for dy in (-19,19):cut(inn,zhole('_rear_check_mount_bore',CX+646,610+dy,3.8))
 finish('inner-panel',[inn],ref,'Внутренняя штампованная панель задней двери с технологическими проёмами','Back door inner pressing with real service openings','shell',ex=(0,.06,.24))
 # Window flange ring between sheets; stays within frame, with actual
 # hollow opening. Face aligned for later adhesive bonded window.
@@ -200,7 +202,7 @@ def reinforce_plate(n,x,y,w,h,holes,mat):
  for dx,dy,r in holes:cut(q,zhole('_actual_mount_bore',x+dx,y+dy,r))
  return q
 for n,(x,y) in zip(('upper','lower'),hinge_sites):
- q=reinforce_plate('back-door.right_'+n+'_hinge_internal_doubler',x,y,24 if n=='lower' else 36,65,[(0,-17,4.6),(0,0,4.6),(0,17,4.6)],rein)
+ q=reinforce_plate('back-door.right_'+n+'_hinge_internal_doubler',x,y,24 if n=='lower' else 36,65,[(0,-17,4.6),(0,17,4.6)],rein)
  finish('hinge-reinforcement-'+n,[q],ref,'Усилительная пластина '+('верхней' if n=='upper' else 'нижней')+' правой петли','RH '+n+' hinge internal reinforcement plate','reinforcement',ex=(.16,.05,.12))
 q=reinforce_plate('back-door.left_latch_internal_doubler',CX-664,551,35,67,[(0,-15,4.0),(0,15,4.0)],rein)
 finish('latch-reinforcement',[q],ref,'Внутреннее усиление левого края под замок','LH latch internal reinforcement plate','reinforcement',ex=(-.16,.04,.14))
