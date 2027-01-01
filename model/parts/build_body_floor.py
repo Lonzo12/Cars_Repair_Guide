@@ -183,20 +183,75 @@ for side,sg in [('lh',-1),('rh',1)]:
  a=sweep('rear_floor.'+side+'.rear_rail_closing_plate',[(sg*398,188,-2750),(sg*398,188,-3000),(sg*398,188,-3330)],hat(35,8,1.5,6,False),rein)
  save('rear-member-rear-'+side,[a])
 # Crossmembers, real open channel, apertures at representative mounting locations.
-def cross(n,x0,x1,z,y,W,H,drill=()):
+def cross(n,x0,x1,z,y,W,H,drill=(),seat_shelves=()):
  def top(x,zz):
   if zz>=-1490:return front_base(x,zz)
   if zz>=-1575:return 108+32*((-zz-1490)/85)+38*exp(-(x/130)**8)
   if zz>=-2580:return center_base(x,zz)
   return rear_base(x,zz)
  stations=[]
- for j in range(141):
-  x=x0+(x1-x0)*j/140;yy=max(top(x+dx,z+t) for dx in (-4,0,4) for t in (-W/2-9,-W/2,-W/4,0,W/4,W/2,W/2+9))+1.2;stations.append((x,yy,z))
- ob=cross_sweep(n+'.pressed_open_hat',stations,hat(W,H,2,9,True),e_coat)
- for x in drill:cut(ob,cyl('_crossmember_aperture',6.6,200,(x,y+H/2+28,z)))
+ xx=[x0+(x1-x0)*j/140 for j in range(141)]
+ if seat_shelves:
+  # Direct closed, pierced sweep. Keep a dedicated interval around
+  # every bore so the top and inner faces share exact boundary vertices.
+  # This avoids boolean artefacts on the warped variable-height sheet.
+  half=8.8
+  xx=sorted(set([x for x in xx if all(abs(x-u)>half for u in drill)]+[u+d for u in drill for d in (-half,half)]))
+ for x in xx:
+  yy=max(top(x+dx,z+t) for dx in (-4,0,4) for t in (-W/2-9,-W/2,-W/4,0,W/4,W/2,W/2+9))+1.2;stations.append((x,yy,z))
+ if seat_shelves:
+  from mathutils.geometry import delaunay_2d_cdt
+  V=[];F=[]
+  for x,yy,zz in stations:
+   target=yy+H
+   for sx,sy in seat_shelves:
+    a=max(0,min(1,(40-abs(x-sx))/20));a=a*a*(3-2*a)
+    target+=(sy-target)*a
+   # Non-self-crossing folded profile: inner underside follows
+   # lower flange into the wall, outer surface follows upper flange.
+   w=W/2;h=target-yy;T=2;F0=9
+   profile=[(-w-F0,0),(-w+2,0),(-w+6,h-T),(w-6,h-T),(w-2,0),(w+F0,0),(w+F0,T),(w,T),(w-4,h),(-w+4,h),(-w,T),(-w-F0,T)]
+   V.extend((x,yy+dy,zz+dz) for dz,dy in profile)
+  N=len(profile);F=[tuple(reversed(range(N))),tuple(range((len(stations)-1)*N,len(stations)*N))]
+  for j in range(len(stations)-1):
+   xa,ya,za=stations[j];xb,yb,zb=stations[j+1]
+   u=next((u for u in drill if abs(xa-(u-half))<1e-6 and abs(xb-(u+half))<1e-6),None)
+   for k in range(N):
+    if u is not None and k in (2,8):continue
+    l=(k+1)%N;F.append((j*N+k,j*N+l,(j+1)*N+l,(j+1)*N+k))
+   if u is None:continue
+   ring=[(u+6.6*cos(2*pi*i/64),z+6.6*sin(2*pi*i/64)) for i in range(64)]
+   rings=[]
+   for k in (2,8):
+    l=k+1;ids=[j*N+k,(j+1)*N+k,(j+1)*N+l,j*N+l]
+    rect=[(V[i][0],V[i][2]) for i in ids]
+    pts=rect+ring;edges=[(i,(i+1)%4) for i in range(4)]+[(4+i,4+(i+1)%64) for i in range(64)]
+    ff=[list(range(4)),list(range(4,68))]
+    for f in ff:
+     if sum(pts[a][0]*pts[b][1]-pts[b][0]*pts[a][1] for a,b in zip(f,f[1:]+f[:1]))<0:f.reverse()
+    pv,pe,pf,_,_,orig=delaunay_2d_cdt([Vector(p) for p in pts],edges,ff,1,.00001,True)
+    pf=[tuple(f) for f,o in zip(pf,orig) if len(f)==3 and 0 in o and len(o)==1]
+    used=sorted(set(i for f in pf for i in f));mp={}
+    for h in used:
+     x,qz=map(float,pv[h])
+     match=next((ids[i] for i,(a,b) in enumerate(rect) if (x-a)**2+(qz-b)**2<1e-6),None)
+     if match is None:
+      vv=V[ids[0]][1]+(V[ids[1]][1]-V[ids[0]][1])*(x-xa)/(xb-xa)
+      match=len(V);V.append((x,vv,qz))
+     mp[h]=match
+    F.extend(tuple(mp[i] for i in f) for f in pf)
+    rings.append([mp[min(used,key=lambda h:(pv[h].x-x)**2+(pv[h].y-qz)**2)] for x,qz in ring])
+   for k in range(64):
+    l=(k+1)%64;F.append((rings[0][k],rings[0][l],rings[1][l],rings[1][k]))
+  ob=mesh(n+'.pressed_open_hat',V,F,e_coat)
+  bpy.context.view_layer.objects.active=ob
+  tr=ob.modifiers.new('Triangulated closed beam with real pierced holes','TRIANGULATE');bpy.ops.object.modifier_apply(modifier=tr.name)
+ else:
+  ob=cross_sweep(n+'.pressed_open_hat',stations,hat(W,H,2,9,True),e_coat)
+  for x in drill:cut(ob,cyl('_crossmember_aperture',6.6,200,(x,y+H/2+28,z)))
  return ob
-save('front-cross-one',[cross('front_floor_cross_no1',-550,550,-1130,115,85,35,(-360,360))])
-save('front-cross-two',[cross('front_floor_cross_no2',-550,550,-1435,115,77,42,(-380,380))])
+save('front-cross-one',[cross('front_floor_cross_no1',-550,550,-1130,115,85,35,(-510,-360,-235,235,360,510),((-235,151.8),(235,151.8)))],origin=(0.0, 145.7, -1130.0))
+save('front-cross-two',[cross('front_floor_cross_no2',-550,550,-1435,115,77,42,(-380,-235,235,380),((-235,158.8),(235,158.8)))],origin=(0.0, 149.2, -1435.0))
 save('front-cross-three',[cross('front_floor_cross_no3',-550,550,-1570,156,66,24,(-370,370))])
 save('rear-cross-front',[cross('rear_floor_cross_front',-505,505,-2150,177,74,44,(-360,360))])
 save('rear-cross-one',[cross('rear_floor_cross_no1',-425,425,-2630,242,79,34,(-310,310))])

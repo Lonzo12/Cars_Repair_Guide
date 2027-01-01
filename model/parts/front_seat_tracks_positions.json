@@ -1,0 +1,1912 @@
+{
+  "assets": {
+    "lower-rh-outer": {
+      "ru": "Наружная нижняя салазка правого переднего сиденья",
+      "en": "Lower seat track, RH outer",
+      "ref": "72011-46010 / 72011-46030 (часть узла; вариант уточнять)"
+    },
+    "lower-rh-inner": {
+      "ru": "Внутренняя нижняя салазка правого переднего сиденья",
+      "en": "Lower seat track, RH inner",
+      "ref": "72021-46010 / 72021-46030 (часть узла; вариант уточнять)"
+    },
+    "lower-lh-outer": {
+      "ru": "Наружная нижняя салазка левого переднего сиденья",
+      "en": "Lower seat track, LH outer",
+      "ref": "72012-46010 (часть узла; вариант уточнять)"
+    },
+    "lower-lh-inner": {
+      "ru": "Внутренняя нижняя салазка левого переднего сиденья",
+      "en": "Lower seat track, LH inner",
+      "ref": "72022-46010 (часть узла; вариант уточнять)"
+    },
+    "upper": {
+      "ru": "Верхняя подвижная направляющая салазок (внутренняя деталь)",
+      "en": "Upper sliding nested channel",
+      "ref": "72011/72012/72021/72022, внутреннее устройство условное"
+    },
+    "roller": {
+      "ru": "Стальной ролик салазки с шейками (схема)",
+      "en": "Representative seat-track roller and journals",
+      "ref": "Внутренняя деталь узла; точный тип и количество не подтверждены"
+    },
+    "cage": {
+      "ru": "Двухоконная обойма роликов салазки (схема)",
+      "en": "Illustrative pierced two-roller cage",
+      "ref": "Внутренняя деталь узла, не отдельный OEM"
+    },
+    "upper-cover": {
+      "ru": "Задняя крышка верхней салазки",
+      "en": "Seat track upper rear cover",
+      "ref": "72125-16020"
+    },
+    "protector": {
+      "ru": "Защитный наконечник нижней салазки",
+      "en": "Seat track lower rail protector",
+      "ref": "72129-16020"
+    },
+    "bolt": {
+      "ru": "Фланцевый болт крепления салазок (условный размер)",
+      "en": "Representative flanged seat-track fixing bolt",
+      "ref": "Крепёж группы 7101; конкретный номер и размер уточнять по VIN"
+    },
+    "nut": {
+      "ru": "Закладная гайка опоры салазок (схема)",
+      "en": "Representative captive floor nut",
+      "ref": "Внутренний крепёж опоры; точная конструкция не подтверждена"
+    }
+  },
+  "instances": [
+    {
+      "id": "lower-rh-outer",
+      "asset": "lower-rh-outer",
+      "p": [
+        0.43155,
+        0.206,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "outer",
+      "ex": [
+        0,
+        -0.09,
+        0
+      ]
+    },
+    {
+      "id": "upper-rh-outer",
+      "asset": "upper",
+      "p": [
+        0.43155,
+        0.206,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "outer",
+      "ex": [
+        0,
+        0.17,
+        0
+      ]
+    },
+    {
+      "id": "cage-rh-outer-0--1",
+      "asset": "cage",
+      "p": [
+        0.4214,
+        0.21275,
+        -1.38
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        -0.075,
+        0.065,
+        0
+      ]
+    },
+    {
+      "id": "roller-rh-outer-0--1--1",
+      "asset": "roller",
+      "p": [
+        0.41755,
+        0.21275,
+        -1.398
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        -0.105,
+        0.075,
+        -0.018
+      ]
+    },
+    {
+      "id": "roller-rh-outer-0--1-1",
+      "asset": "roller",
+      "p": [
+        0.41755,
+        0.21275,
+        -1.362
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        -0.105,
+        0.075,
+        0.018
+      ]
+    },
+    {
+      "id": "cage-rh-outer-0-1",
+      "asset": "cage",
+      "p": [
+        0.4417,
+        0.21275,
+        -1.38
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        0.075,
+        0.065,
+        0
+      ]
+    },
+    {
+      "id": "roller-rh-outer-0-1--1",
+      "asset": "roller",
+      "p": [
+        0.44555,
+        0.21275,
+        -1.398
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        0.105,
+        0.075,
+        -0.018
+      ]
+    },
+    {
+      "id": "roller-rh-outer-0-1-1",
+      "asset": "roller",
+      "p": [
+        0.44555,
+        0.21275,
+        -1.362
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        0.105,
+        0.075,
+        0.018
+      ]
+    },
+    {
+      "id": "cage-rh-outer-1--1",
+      "asset": "cage",
+      "p": [
+        0.4214,
+        0.21275,
+        -1.178
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        -0.075,
+        0.065,
+        0
+      ]
+    },
+    {
+      "id": "roller-rh-outer-1--1--1",
+      "asset": "roller",
+      "p": [
+        0.41755,
+        0.21275,
+        -1.196
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        -0.105,
+        0.075,
+        -0.018
+      ]
+    },
+    {
+      "id": "roller-rh-outer-1--1-1",
+      "asset": "roller",
+      "p": [
+        0.41755,
+        0.21275,
+        -1.16
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        -0.105,
+        0.075,
+        0.018
+      ]
+    },
+    {
+      "id": "cage-rh-outer-1-1",
+      "asset": "cage",
+      "p": [
+        0.4417,
+        0.21275,
+        -1.178
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        0.075,
+        0.065,
+        0
+      ]
+    },
+    {
+      "id": "roller-rh-outer-1-1--1",
+      "asset": "roller",
+      "p": [
+        0.44555,
+        0.21275,
+        -1.196
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        0.105,
+        0.075,
+        -0.018
+      ]
+    },
+    {
+      "id": "roller-rh-outer-1-1-1",
+      "asset": "roller",
+      "p": [
+        0.44555,
+        0.21275,
+        -1.16
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        0.105,
+        0.075,
+        0.018
+      ]
+    },
+    {
+      "id": "upper-cover-rh-outer",
+      "asset": "upper-cover",
+      "p": [
+        0.43155,
+        0.206,
+        -1.45
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "covers",
+      "ex": [
+        0,
+        0.11,
+        -0.085
+      ]
+    },
+    {
+      "id": "protector-rh-outer-rear",
+      "asset": "protector",
+      "p": [
+        0.43155,
+        0.206,
+        -1.49
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "covers",
+      "ex": [
+        0,
+        0.04,
+        -0.11
+      ]
+    },
+    {
+      "id": "protector-rh-outer-front",
+      "asset": "protector",
+      "p": [
+        0.43155,
+        0.206,
+        -1.08
+      ],
+      "r": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "side": "rh",
+      "group": "covers",
+      "ex": [
+        0,
+        0.04,
+        0.11
+      ]
+    },
+    {
+      "id": "bolt-rh-outer-front",
+      "asset": "bolt",
+      "p": [
+        0.40655,
+        0.14805,
+        -1.13
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "nut-rh-outer-front",
+      "asset": "nut",
+      "p": [
+        0.40655,
+        0.14182,
+        -1.13
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        -0.12,
+        0
+      ]
+    },
+    {
+      "id": "bolt-rh-outer-rear",
+      "asset": "bolt",
+      "p": [
+        0.48655,
+        0.14825,
+        -1.41552
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "nut-rh-outer-rear",
+      "asset": "nut",
+      "p": [
+        0.48655,
+        0.14122,
+        -1.41552
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        -0.12,
+        0
+      ]
+    },
+    {
+      "id": "lower-rh-inner",
+      "asset": "lower-rh-inner",
+      "p": [
+        0.13155,
+        0.206,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "inner",
+      "ex": [
+        0,
+        -0.09,
+        0
+      ]
+    },
+    {
+      "id": "upper-rh-inner",
+      "asset": "upper",
+      "p": [
+        0.13155,
+        0.206,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "inner",
+      "ex": [
+        0,
+        0.17,
+        0
+      ]
+    },
+    {
+      "id": "cage-rh-inner-0--1",
+      "asset": "cage",
+      "p": [
+        0.1214,
+        0.21275,
+        -1.38
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        -0.075,
+        0.065,
+        0
+      ]
+    },
+    {
+      "id": "roller-rh-inner-0--1--1",
+      "asset": "roller",
+      "p": [
+        0.11755,
+        0.21275,
+        -1.398
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        -0.105,
+        0.075,
+        -0.018
+      ]
+    },
+    {
+      "id": "roller-rh-inner-0--1-1",
+      "asset": "roller",
+      "p": [
+        0.11755,
+        0.21275,
+        -1.362
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        -0.105,
+        0.075,
+        0.018
+      ]
+    },
+    {
+      "id": "cage-rh-inner-0-1",
+      "asset": "cage",
+      "p": [
+        0.1417,
+        0.21275,
+        -1.38
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        0.075,
+        0.065,
+        0
+      ]
+    },
+    {
+      "id": "roller-rh-inner-0-1--1",
+      "asset": "roller",
+      "p": [
+        0.14555,
+        0.21275,
+        -1.398
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        0.105,
+        0.075,
+        -0.018
+      ]
+    },
+    {
+      "id": "roller-rh-inner-0-1-1",
+      "asset": "roller",
+      "p": [
+        0.14555,
+        0.21275,
+        -1.362
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        0.105,
+        0.075,
+        0.018
+      ]
+    },
+    {
+      "id": "cage-rh-inner-1--1",
+      "asset": "cage",
+      "p": [
+        0.1214,
+        0.21275,
+        -1.178
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        -0.075,
+        0.065,
+        0
+      ]
+    },
+    {
+      "id": "roller-rh-inner-1--1--1",
+      "asset": "roller",
+      "p": [
+        0.11755,
+        0.21275,
+        -1.196
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        -0.105,
+        0.075,
+        -0.018
+      ]
+    },
+    {
+      "id": "roller-rh-inner-1--1-1",
+      "asset": "roller",
+      "p": [
+        0.11755,
+        0.21275,
+        -1.16
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        -0.105,
+        0.075,
+        0.018
+      ]
+    },
+    {
+      "id": "cage-rh-inner-1-1",
+      "asset": "cage",
+      "p": [
+        0.1417,
+        0.21275,
+        -1.178
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        0.075,
+        0.065,
+        0
+      ]
+    },
+    {
+      "id": "roller-rh-inner-1-1--1",
+      "asset": "roller",
+      "p": [
+        0.14555,
+        0.21275,
+        -1.196
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        0.105,
+        0.075,
+        -0.018
+      ]
+    },
+    {
+      "id": "roller-rh-inner-1-1-1",
+      "asset": "roller",
+      "p": [
+        0.14555,
+        0.21275,
+        -1.16
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rolling",
+      "ex": [
+        0.105,
+        0.075,
+        0.018
+      ]
+    },
+    {
+      "id": "upper-cover-rh-inner",
+      "asset": "upper-cover",
+      "p": [
+        0.13155,
+        0.206,
+        -1.45
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "covers",
+      "ex": [
+        0,
+        0.11,
+        -0.085
+      ]
+    },
+    {
+      "id": "protector-rh-inner-rear",
+      "asset": "protector",
+      "p": [
+        0.13155,
+        0.206,
+        -1.49
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "covers",
+      "ex": [
+        0,
+        0.04,
+        -0.11
+      ]
+    },
+    {
+      "id": "protector-rh-inner-front",
+      "asset": "protector",
+      "p": [
+        0.13155,
+        0.206,
+        -1.08
+      ],
+      "r": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "side": "rh",
+      "group": "covers",
+      "ex": [
+        0,
+        0.04,
+        0.11
+      ]
+    },
+    {
+      "id": "bolt-rh-inner-front",
+      "asset": "bolt",
+      "p": [
+        0.13155,
+        0.15565,
+        -1.13
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "nut-rh-inner-front",
+      "asset": "nut",
+      "p": [
+        0.13155,
+        0.14942,
+        -1.13
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        -0.12,
+        0
+      ]
+    },
+    {
+      "id": "bolt-rh-inner-rear",
+      "asset": "bolt",
+      "p": [
+        0.13155,
+        0.16265,
+        -1.435
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "nut-rh-inner-rear",
+      "asset": "nut",
+      "p": [
+        0.13155,
+        0.15642,
+        -1.435
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        -0.12,
+        0
+      ]
+    },
+    {
+      "id": "lower-lh-outer",
+      "asset": "lower-lh-outer",
+      "p": [
+        -0.63845,
+        0.206,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "outer",
+      "ex": [
+        0,
+        -0.09,
+        0
+      ]
+    },
+    {
+      "id": "upper-lh-outer",
+      "asset": "upper",
+      "p": [
+        -0.63845,
+        0.206,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "outer",
+      "ex": [
+        0,
+        0.17,
+        0
+      ]
+    },
+    {
+      "id": "cage-lh-outer-0--1",
+      "asset": "cage",
+      "p": [
+        -0.6486,
+        0.21275,
+        -1.38
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        -0.075,
+        0.065,
+        0
+      ]
+    },
+    {
+      "id": "roller-lh-outer-0--1--1",
+      "asset": "roller",
+      "p": [
+        -0.65245,
+        0.21275,
+        -1.398
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        -0.105,
+        0.075,
+        -0.018
+      ]
+    },
+    {
+      "id": "roller-lh-outer-0--1-1",
+      "asset": "roller",
+      "p": [
+        -0.65245,
+        0.21275,
+        -1.362
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        -0.105,
+        0.075,
+        0.018
+      ]
+    },
+    {
+      "id": "cage-lh-outer-0-1",
+      "asset": "cage",
+      "p": [
+        -0.6283,
+        0.21275,
+        -1.38
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        0.075,
+        0.065,
+        0
+      ]
+    },
+    {
+      "id": "roller-lh-outer-0-1--1",
+      "asset": "roller",
+      "p": [
+        -0.62445,
+        0.21275,
+        -1.398
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        0.105,
+        0.075,
+        -0.018
+      ]
+    },
+    {
+      "id": "roller-lh-outer-0-1-1",
+      "asset": "roller",
+      "p": [
+        -0.62445,
+        0.21275,
+        -1.362
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        0.105,
+        0.075,
+        0.018
+      ]
+    },
+    {
+      "id": "cage-lh-outer-1--1",
+      "asset": "cage",
+      "p": [
+        -0.6486,
+        0.21275,
+        -1.178
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        -0.075,
+        0.065,
+        0
+      ]
+    },
+    {
+      "id": "roller-lh-outer-1--1--1",
+      "asset": "roller",
+      "p": [
+        -0.65245,
+        0.21275,
+        -1.196
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        -0.105,
+        0.075,
+        -0.018
+      ]
+    },
+    {
+      "id": "roller-lh-outer-1--1-1",
+      "asset": "roller",
+      "p": [
+        -0.65245,
+        0.21275,
+        -1.16
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        -0.105,
+        0.075,
+        0.018
+      ]
+    },
+    {
+      "id": "cage-lh-outer-1-1",
+      "asset": "cage",
+      "p": [
+        -0.6283,
+        0.21275,
+        -1.178
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        0.075,
+        0.065,
+        0
+      ]
+    },
+    {
+      "id": "roller-lh-outer-1-1--1",
+      "asset": "roller",
+      "p": [
+        -0.62445,
+        0.21275,
+        -1.196
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        0.105,
+        0.075,
+        -0.018
+      ]
+    },
+    {
+      "id": "roller-lh-outer-1-1-1",
+      "asset": "roller",
+      "p": [
+        -0.62445,
+        0.21275,
+        -1.16
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        0.105,
+        0.075,
+        0.018
+      ]
+    },
+    {
+      "id": "upper-cover-lh-outer",
+      "asset": "upper-cover",
+      "p": [
+        -0.63845,
+        0.206,
+        -1.45
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "covers",
+      "ex": [
+        0,
+        0.11,
+        -0.085
+      ]
+    },
+    {
+      "id": "protector-lh-outer-rear",
+      "asset": "protector",
+      "p": [
+        -0.63845,
+        0.206,
+        -1.49
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "covers",
+      "ex": [
+        0,
+        0.04,
+        -0.11
+      ]
+    },
+    {
+      "id": "protector-lh-outer-front",
+      "asset": "protector",
+      "p": [
+        -0.63845,
+        0.206,
+        -1.08
+      ],
+      "r": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "side": "lh",
+      "group": "covers",
+      "ex": [
+        0,
+        0.04,
+        0.11
+      ]
+    },
+    {
+      "id": "bolt-lh-outer-front",
+      "asset": "bolt",
+      "p": [
+        -0.61345,
+        0.14805,
+        -1.13
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "nut-lh-outer-front",
+      "asset": "nut",
+      "p": [
+        -0.61345,
+        0.14182,
+        -1.13
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        -0.12,
+        0
+      ]
+    },
+    {
+      "id": "bolt-lh-outer-rear",
+      "asset": "bolt",
+      "p": [
+        -0.69345,
+        0.14825,
+        -1.41552
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "nut-lh-outer-rear",
+      "asset": "nut",
+      "p": [
+        -0.69345,
+        0.14122,
+        -1.41552
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        -0.12,
+        0
+      ]
+    },
+    {
+      "id": "lower-lh-inner",
+      "asset": "lower-lh-inner",
+      "p": [
+        -0.33845,
+        0.206,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "inner",
+      "ex": [
+        0,
+        -0.09,
+        0
+      ]
+    },
+    {
+      "id": "upper-lh-inner",
+      "asset": "upper",
+      "p": [
+        -0.33845,
+        0.206,
+        -1.285
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "inner",
+      "ex": [
+        0,
+        0.17,
+        0
+      ]
+    },
+    {
+      "id": "cage-lh-inner-0--1",
+      "asset": "cage",
+      "p": [
+        -0.3486,
+        0.21275,
+        -1.38
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        -0.075,
+        0.065,
+        0
+      ]
+    },
+    {
+      "id": "roller-lh-inner-0--1--1",
+      "asset": "roller",
+      "p": [
+        -0.35245,
+        0.21275,
+        -1.398
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        -0.105,
+        0.075,
+        -0.018
+      ]
+    },
+    {
+      "id": "roller-lh-inner-0--1-1",
+      "asset": "roller",
+      "p": [
+        -0.35245,
+        0.21275,
+        -1.362
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        -0.105,
+        0.075,
+        0.018
+      ]
+    },
+    {
+      "id": "cage-lh-inner-0-1",
+      "asset": "cage",
+      "p": [
+        -0.3283,
+        0.21275,
+        -1.38
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        0.075,
+        0.065,
+        0
+      ]
+    },
+    {
+      "id": "roller-lh-inner-0-1--1",
+      "asset": "roller",
+      "p": [
+        -0.32445,
+        0.21275,
+        -1.398
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        0.105,
+        0.075,
+        -0.018
+      ]
+    },
+    {
+      "id": "roller-lh-inner-0-1-1",
+      "asset": "roller",
+      "p": [
+        -0.32445,
+        0.21275,
+        -1.362
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        0.105,
+        0.075,
+        0.018
+      ]
+    },
+    {
+      "id": "cage-lh-inner-1--1",
+      "asset": "cage",
+      "p": [
+        -0.3486,
+        0.21275,
+        -1.178
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        -0.075,
+        0.065,
+        0
+      ]
+    },
+    {
+      "id": "roller-lh-inner-1--1--1",
+      "asset": "roller",
+      "p": [
+        -0.35245,
+        0.21275,
+        -1.196
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        -0.105,
+        0.075,
+        -0.018
+      ]
+    },
+    {
+      "id": "roller-lh-inner-1--1-1",
+      "asset": "roller",
+      "p": [
+        -0.35245,
+        0.21275,
+        -1.16
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        -0.105,
+        0.075,
+        0.018
+      ]
+    },
+    {
+      "id": "cage-lh-inner-1-1",
+      "asset": "cage",
+      "p": [
+        -0.3283,
+        0.21275,
+        -1.178
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        0.075,
+        0.065,
+        0
+      ]
+    },
+    {
+      "id": "roller-lh-inner-1-1--1",
+      "asset": "roller",
+      "p": [
+        -0.32445,
+        0.21275,
+        -1.196
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        0.105,
+        0.075,
+        -0.018
+      ]
+    },
+    {
+      "id": "roller-lh-inner-1-1-1",
+      "asset": "roller",
+      "p": [
+        -0.32445,
+        0.21275,
+        -1.16
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "rolling",
+      "ex": [
+        0.105,
+        0.075,
+        0.018
+      ]
+    },
+    {
+      "id": "upper-cover-lh-inner",
+      "asset": "upper-cover",
+      "p": [
+        -0.33845,
+        0.206,
+        -1.45
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "covers",
+      "ex": [
+        0,
+        0.11,
+        -0.085
+      ]
+    },
+    {
+      "id": "protector-lh-inner-rear",
+      "asset": "protector",
+      "p": [
+        -0.33845,
+        0.206,
+        -1.49
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "covers",
+      "ex": [
+        0,
+        0.04,
+        -0.11
+      ]
+    },
+    {
+      "id": "protector-lh-inner-front",
+      "asset": "protector",
+      "p": [
+        -0.33845,
+        0.206,
+        -1.08
+      ],
+      "r": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "side": "lh",
+      "group": "covers",
+      "ex": [
+        0,
+        0.04,
+        0.11
+      ]
+    },
+    {
+      "id": "bolt-lh-inner-front",
+      "asset": "bolt",
+      "p": [
+        -0.33845,
+        0.15565,
+        -1.13
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "nut-lh-inner-front",
+      "asset": "nut",
+      "p": [
+        -0.33845,
+        0.14942,
+        -1.13
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        -0.12,
+        0
+      ]
+    },
+    {
+      "id": "bolt-lh-inner-rear",
+      "asset": "bolt",
+      "p": [
+        -0.33845,
+        0.16265,
+        -1.435
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        0.14,
+        0
+      ]
+    },
+    {
+      "id": "nut-lh-inner-rear",
+      "asset": "nut",
+      "p": [
+        -0.33845,
+        0.15642,
+        -1.435
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "fasteners",
+      "ex": [
+        0,
+        -0.12,
+        0
+      ]
+    }
+  ],
+  "mounts": [
+    {
+      "side": "rh",
+      "kind": "outer",
+      "end": "front",
+      "x": 510,
+      "y": 144.2,
+      "z": -1130,
+      "thickness": 2
+    },
+    {
+      "side": "rh",
+      "kind": "outer",
+      "end": "rear",
+      "x": 590,
+      "y": 144.4,
+      "z": -1415.52,
+      "thickness": 2.8
+    },
+    {
+      "side": "rh",
+      "kind": "inner",
+      "end": "front",
+      "x": 235,
+      "y": 151.8,
+      "z": -1130,
+      "thickness": 2
+    },
+    {
+      "side": "rh",
+      "kind": "inner",
+      "end": "rear",
+      "x": 235,
+      "y": 158.8,
+      "z": -1435,
+      "thickness": 2
+    },
+    {
+      "side": "lh",
+      "kind": "outer",
+      "end": "front",
+      "x": -510,
+      "y": 144.2,
+      "z": -1130,
+      "thickness": 2
+    },
+    {
+      "side": "lh",
+      "kind": "outer",
+      "end": "rear",
+      "x": -590,
+      "y": 144.4,
+      "z": -1415.52,
+      "thickness": 2.8
+    },
+    {
+      "side": "lh",
+      "kind": "inner",
+      "end": "front",
+      "x": -235,
+      "y": 151.8,
+      "z": -1130,
+      "thickness": 2
+    },
+    {
+      "side": "lh",
+      "kind": "inner",
+      "end": "rear",
+      "x": -235,
+      "y": 158.8,
+      "z": -1435,
+      "thickness": 2
+    }
+  ],
+  "datum": {
+    "railY": 206,
+    "railCenters": [
+      -535,
+      -235,
+      235,
+      535
+    ],
+    "railEnds": [
+      -1490,
+      -1080
+    ]
+  }
+}
