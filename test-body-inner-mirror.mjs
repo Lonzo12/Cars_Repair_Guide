@@ -1,11 +1,12 @@
+import { GLOBAL_COUNTS } from "./test-vehicle-counts.mjs";
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_inner_mirror');
-for(const [x,n,vis,u] of [[a,17,14,16],[car,6115,3126,2706]]){
+for(const [x,n,vis,u] of [[a,17,14,16],[car,GLOBAL_COUNTS.physical,GLOBAL_COUNTS.overview,GLOBAL_COUNTS.unique]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,vis);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2818);const np=parts.filter(p=>p.id.startsWith('body.structure.inner_mirror_'));assert.equal(np.length,13);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,GLOBAL_COUNTS.catalog);const np=parts.filter(p=>p.id.startsWith('body.structure.inner_mirror_'));assert.equal(np.length,13);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),ids=new Map(whole.map(i=>[i.id,i]));
 for(const i of assemblyInstances(a)){const key='body-inner-mirror/'+i.id,w=ids.get(car.physicalAliases[key]||key);assert(w,i.id);assert.equal(w.partId,i.partId);assert.deepEqual(w.position,i.position);assert.deepEqual(w.rotation,i.rotation)}
 assert.equal(car.sections.find(s=>s.id==='body-inner-mirror').sharedInstanceIds.length,3);
@@ -33,5 +34,5 @@ try{
   await p.goto(root+'/'+partHref(vid,'body.structure.inner_mirror_'+k));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');await shot(k)
  }
  assert.deepEqual(errors,[]);
- console.log('BODY_INNER_MIRROR_BROWSER_PASS: 2818 catalogue models; 13 new models, 14 physical instances; mirror, ball socket, lever and mount, canonical context, explode, mobile/offline');
+ console.log(`BODY_INNER_MIRROR_BROWSER_PASS: ${GLOBAL_COUNTS.catalog} catalogue models; 13 new models, 14 physical instances; mirror, ball socket, lever and mount, canonical context, explode, mobile/offline`);
 }finally{await browser.close()}

@@ -637,7 +637,7 @@ function assemblyPage(main, vehicle, assembly) {
       selected.clear();
       for (const id of assembly.initialVisible) {
         const part = instancesById.get(id);
-        if (part && !part.partId.startsWith("body.structure.") && !part.partId.startsWith("electric.headlamp.")) selected.add(id);
+        if (part && !part.partId.startsWith("body.structure.") && !part.partId.startsWith("body.washer.") && !part.partId.startsWith("electric.headlamp.")) selected.add(id);
       }
       slider.value = "0";
       chooseMode(hierarchical ? "sections" : "parts");

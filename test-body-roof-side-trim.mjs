@@ -1,11 +1,12 @@
+import { GLOBAL_COUNTS } from "./test-vehicle-counts.mjs";
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_roof_side_trim'),r=getAssembly(vid,'body_roof_side_trim_rh'),l=getAssembly(vid,'body_roof_side_trim_lh');
-for(const [x,n,v,u] of [[a,18,8,15],[r,9,4,8],[l,9,4,8],[car,6115,3126,2706]]){
+for(const [x,n,v,u] of [[a,18,8,15],[r,9,4,8],[l,9,4,8],[car,GLOBAL_COUNTS.physical,GLOBAL_COUNTS.overview,GLOBAL_COUNTS.unique]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2818);const np=parts.filter(p=>p.id.startsWith('body.structure.roof_side_trim_'));assert.equal(np.length,4);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,GLOBAL_COUNTS.catalog);const np=parts.filter(p=>p.id.startsWith('body.structure.roof_side_trim_'));assert.equal(np.length,4);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 for(const [key,rh,lh] of [['garnish','62471','62472'],['cover','62476','62477']])for(const [side,ref] of [['rh',rh],['lh',lh]]){
  const p=parts.find(p=>p.id==='body.structure.roof_side_trim_'+key+'_'+side);assert.equal(p.oemReference,ref+'-46010-B1');
 }
@@ -27,5 +28,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(4);await p.context().setOffline(false);
  await p.goto(root+'/'+partHref(vid,'body.structure.roof_side_trim_garnish_rh'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert.deepEqual(errors,[]);
- console.log('BODY_ROOF_SIDE_TRIM_BROWSER_PASS: 2818 catalogue models; 4 new models, 8 physical instances, 10 canonical reused context parts; handed layout, explode, mobile/offline');
+ console.log(`BODY_ROOF_SIDE_TRIM_BROWSER_PASS: ${GLOBAL_COUNTS.catalog} catalogue models; 4 new models, 8 physical instances, 10 canonical reused context parts; handed layout, explode, mobile/offline`);
 }finally{await browser.close()}

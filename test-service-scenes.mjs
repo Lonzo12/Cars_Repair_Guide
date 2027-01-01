@@ -728,7 +728,7 @@ try {
         await page.locator(".scene").getAttribute("data-stage-instances"),
         "1",
       );
-      if (key === "body.washer.pump_front") await shot("washer-pump");
+      if (key === "body.washer.pump_dual") await shot("washer-pump");
     }
     await page.locator("#next").click();
     await ready(washerScenes[2].ids);

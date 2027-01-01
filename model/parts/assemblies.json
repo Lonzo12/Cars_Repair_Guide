@@ -207427,6 +207427,600 @@
         "clip-4",
         "clip-5"
       ]
+    },
+    {
+      "id": "body_washer_supply",
+      "title": "Общий бачок и насос омывателей Toyota Raum EXZ10",
+      "subtitle": "Один бачок · два выхода насоса · передняя магистраль · задний вывод",
+      "group": "washer",
+      "description": "Оригинальная учебная реконструкция EXZ10 с задним стеклоочистителем на основе руководства стр. 168, 171, EPC 850498/850244-F и фотографий. Один общий бачок 85315-46010 под левой фарой, один насос 85330-10290 с двумя противоположными выходами и тремя контактами, крепёж, передняя магистраль с двумя форсунками на капоте и начальный шланг задней магистрали до передней перегородки. Геометрия насосного корпуса, длины, размеры, трассы, посадки, точки крепления оценочные; истинная гидравлика, распайка и кинематика капота не моделируются. Не заводская CAD и не инструкция монтажа. Длинный задний шланг от передней перегородки к задней двери будет добавлен отдельно.",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=168",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=171",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png",
+        "https://baza.drom.ru/novosibirsk/sell_spare_parts/bachok-omyvatelja-toyota-raum-2001-8531546010-exz10-5e-fe-g18313516650.html",
+        "https://www.origine-pieces-auto.com/en/windshield-washer-pump/6352-toyota-washer-pump.html",
+        "https://xparts.kbsr.co.jp/catalog/M/122/122eeb92558af41c51bb8ba8d234f210.png"
+      ],
+      "direction": [
+        -0.7,
+        0.75,
+        1.35
+      ],
+      "groups": [
+        {
+          "id": "tank",
+          "title": "Общий бачок, крышка, втулка и насос",
+          "instances": [
+            {
+              "id": "reservoir",
+              "partId": "body.washer.reservoir",
+              "position": [
+                -0.78,
+                0.11,
+                0.42
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.07,
+                0.03
+              ]
+            },
+            {
+              "id": "cap",
+              "partId": "body.washer.cap",
+              "position": [
+                -0.787,
+                0.343,
+                0.345
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.035,
+                0.12,
+                0.02
+              ]
+            },
+            {
+              "id": "grommet",
+              "partId": "body.washer.grommet",
+              "position": [
+                -0.732,
+                0.137,
+                0.42
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.08,
+                -0.04,
+                0.04
+              ]
+            },
+            {
+              "id": "pump",
+              "partId": "body.washer.pump_dual",
+              "position": [
+                -0.73,
+                0.137,
+                0.42
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.015,
+                0.045
+              ]
+            }
+          ]
+        },
+        {
+          "id": "front-route",
+          "title": "Передний шланг и разветвитель",
+          "instances": [
+            {
+              "id": "tee",
+              "partId": "body.washer.tee",
+              "position": [
+                -0.10345,
+                0.52,
+                0.155
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.055,
+                0.07
+              ]
+            },
+            {
+              "id": "front-feed",
+              "partId": "body.washer.supply_front_feed",
+              "position": [
+                -0.421899367,
+                0.332585067,
+                0.159494728
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02,
+                -0.05,
+                0.06
+              ]
+            },
+            {
+              "id": "front-branch-lh",
+              "partId": "body.washer.supply_front_branch_lh",
+              "position": [
+                -0.247337408,
+                0.551432073,
+                0.107328368
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                -0.055,
+                0.06
+              ]
+            },
+            {
+              "id": "front-branch-rh",
+              "partId": "body.washer.supply_front_branch_rh",
+              "position": [
+                0.097153526,
+                0.549363106,
+                0.107108042
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.04,
+                -0.055,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "front-nozzles",
+          "title": "Две форсунки капота",
+          "instances": [
+            {
+              "id": "front-nozzle-lh",
+              "partId": "body.washer.nozzle",
+              "position": [
+                -0.37793866,
+                0.583243103,
+                0.059656158
+              ],
+              "rotation": [
+                -2.8341225057176374,
+                -0.015324402612007763,
+                3.0933722357101585
+              ],
+              "explode": [
+                -0.03,
+                0.08,
+                0.04
+              ]
+            },
+            {
+              "id": "front-nozzle-rh",
+              "partId": "body.washer.nozzle",
+              "position": [
+                0.204995163,
+                0.581523621,
+                0.059656162
+              ],
+              "rotation": [
+                -2.834122985961715,
+                0.015324545121094733,
+                -3.093371714714588
+              ],
+              "explode": [
+                0.03,
+                0.08,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rear-route",
+          "title": "Начальный шланг заднего омывателя",
+          "instances": [
+            {
+              "id": "rear-feed",
+              "partId": "body.washer.supply_rear_feed",
+              "position": [
+                -0.734393418,
+                0.313318491,
+                0.023937568
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.015,
+                0.06
+              ]
+            },
+            {
+              "id": "rear-front-joint",
+              "partId": "body.washer.inline_joint",
+              "position": [
+                -0.79005365,
+                0.442193909,
+                -0.440997986
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.05,
+                0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fasteners",
+          "title": "Три болта бачка и клипсы",
+          "instances": [
+            {
+              "id": "tank-bolt-1",
+              "partId": "body.washer.tank_mount_bolt",
+              "position": [
+                -0.819,
+                0.11995,
+                0.53
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.05,
+                0.08
+              ]
+            },
+            {
+              "id": "tank-bolt-2",
+              "partId": "body.washer.tank_mount_bolt",
+              "position": [
+                -0.814,
+                0.12495,
+                0.31
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.05,
+                0.08
+              ]
+            },
+            {
+              "id": "tank-bolt-3",
+              "partId": "body.washer.tank_mount_bolt",
+              "position": [
+                -0.847,
+                0.21595,
+                0.475
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.04,
+                0.05,
+                0.08
+              ]
+            },
+            {
+              "id": "clip-1",
+              "partId": "body.washer.supply_clip_1",
+              "position": [
+                -0.741977423,
+                0.402408704,
+                0.128533445
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.05,
+                0.08
+              ]
+            },
+            {
+              "id": "clip-2",
+              "partId": "body.washer.supply_clip_2",
+              "position": [
+                -0.243393831,
+                0.509249896,
+                0.205988571
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.05,
+                0.08
+              ]
+            },
+            {
+              "id": "clip-3",
+              "partId": "body.washer.supply_clip_3",
+              "position": [
+                -0.701338261,
+                0.475534379,
+                0.080017865
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.05,
+                0.08
+              ]
+            },
+            {
+              "id": "clip-4",
+              "partId": "body.washer.supply_clip_4",
+              "position": [
+                -0.28828536,
+                0.529562503,
+                0.123714257
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.05,
+                0.08
+              ]
+            },
+            {
+              "id": "clip-5",
+              "partId": "body.washer.supply_clip_5",
+              "position": [
+                0.278377175,
+                0.552681983,
+                0.080230776
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.05,
+                0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-context",
+          "title": "Существующий капот, левая фара, крыло и панель кузова",
+          "instances": [
+            {
+              "id": "existing-0",
+              "partId": "body.structure.hood_panel",
+              "position": [
+                -0.10345,
+                0.519844204,
+                0.191500008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0.04
+              ]
+            },
+            {
+              "id": "existing-1",
+              "partId": "electric.headlamp.case_lh",
+              "position": [
+                -0.70345,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.1
+              ]
+            },
+            {
+              "id": "existing-2",
+              "partId": "electric.headlamp.lens_lh",
+              "position": [
+                -0.70345,
+                0.335,
+                0.5
+              ],
+              "rotation": [
+                1.570796327,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.21
+              ]
+            },
+            {
+              "id": "existing-3",
+              "partId": "body.structure.hood_fender_lh",
+              "position": [
+                -0.796207309,
+                0.352781907,
+                -0.055000007
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.06,
+                0.0
+              ]
+            },
+            {
+              "id": "existing-4",
+              "partId": "body.structure.fascia_lower_cover",
+              "position": [
+                -0.10345,
+                -0.013899997,
+                0.417885378
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                0.17
+              ]
+            },
+            {
+              "id": "existing-5",
+              "partId": "body.structure.front_apron_front_lh",
+              "position": [
+                -0.5788,
+                0.235,
+                0.314
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.34,
+                0.23,
+                0.18
+              ]
+            },
+            {
+              "id": "existing-6",
+              "partId": "body.structure.dash_panel",
+              "position": [
+                -0.10345,
+                0.387874998,
+                -0.510392547
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.12
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "reservoir",
+        "cap",
+        "grommet",
+        "pump",
+        "tee",
+        "front-feed",
+        "front-branch-lh",
+        "front-branch-rh",
+        "front-nozzle-lh",
+        "front-nozzle-rh",
+        "rear-feed",
+        "rear-front-joint",
+        "tank-bolt-1",
+        "tank-bolt-2",
+        "tank-bolt-3",
+        "clip-1",
+        "clip-2",
+        "clip-3",
+        "clip-4",
+        "clip-5"
+      ]
     }
   ]
 }

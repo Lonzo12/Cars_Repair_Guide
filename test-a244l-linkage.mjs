@@ -1,9 +1,10 @@
+import { GLOBAL_COUNTS } from "./test-vehicle-counts.mjs";
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,getPart} from './vehicle-registry.js';
 const counts={a244l_parking_linkage:25,a244l_throttle_cable:7,a244l_atf_cooling:29};
 for(const [id,n] of Object.entries(counts))assert.equal(validateAssembly(vid,getAssembly(vid,id)),n);
-assert.equal(filterParts(getVehicle(vid)).length,2818);
+assert.equal(filterParts(getVehicle(vid)).length,GLOBAL_COUNTS.catalog);
 const cool=assemblyInstances(getAssembly(vid,'a244l_atf_cooling'));
 const rad=assemblyInstances(getAssembly(vid,'radiator_module')).filter(x=>x.partId.startsWith('engine.cooling.radiator_at_'));
 const shared=cool.filter(x=>x.id.startsWith('radiator/'));assert.equal(rad.length,9);assert.equal(shared.length,9);

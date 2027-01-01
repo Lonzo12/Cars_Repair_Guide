@@ -89,6 +89,9 @@ def hoodpt(t,v):
  return x,y,z
 def hood(u,v):return hoodpt(2*u-1,v)
 q=sheet('hood.painted_crowned_outer_skin',hood,64,72,(0,-1.4,0),skin)
+# Two real washer nozzle seats, based on repair manual p.168; positions are illustrative.
+for t in (-.44,.44):
+ x,y,z=hoodpt(t,.72);cut(q,box('_front_washer_nozzle_snap_aperture',(x,y,z),(10.5,40,13.4),zinc,1.1))
 # Stamped underside is part of the hood assembly, not a duplicated service
 # part. Individual open channels leave useful clearance above the existing
 # engine, with genuine pierced holes and diagonal structure.

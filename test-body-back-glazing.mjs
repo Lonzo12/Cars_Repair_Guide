@@ -1,11 +1,12 @@
+import { GLOBAL_COUNTS } from "./test-vehicle-counts.mjs";
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_back_glazing');
-for(const [x,n,vis,u] of [[a,15,12,13],[car,6115,3126,2706]]){
+for(const [x,n,vis,u] of [[a,15,12,13],[car,GLOBAL_COUNTS.physical,GLOBAL_COUNTS.overview,GLOBAL_COUNTS.unique]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,vis);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2818);const np=parts.filter(p=>p.id.startsWith('body.structure.back_glazing_'));assert.equal(np.length,10);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,GLOBAL_COUNTS.catalog);const np=parts.filter(p=>p.id.startsWith('body.structure.back_glazing_'));assert.equal(np.length,10);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),ids=new Map(whole.map(i=>[i.id,i]));
 for(const i of assemblyInstances(a)){const key='body-back-glazing/'+i.id,w=ids.get(car.physicalAliases[key]||key);assert(w,i.id);assert.equal(w.partId,i.partId);assert.deepEqual(w.position,i.position);assert.deepEqual(w.rotation,i.rotation)}
 assert.equal(car.sections.find(s=>s.id==='body-back-glazing').sharedInstanceIds.length,3);
@@ -32,5 +33,5 @@ try{
   await p.goto(root+'/'+partHref(vid,'body.structure.back_glazing_'+k));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');await shot(k)
  }
  assert.deepEqual(errors,[]);
- console.log('BODY_BACK_GLAZING_BROWSER_PASS: 2818 catalogue models; 10 new models, 12 instances; curved glass, printed layers, contacts and moulding, canonical context, explode, mobile/offline');
+ console.log(`BODY_BACK_GLAZING_BROWSER_PASS: ${GLOBAL_COUNTS.catalog} catalogue models; 10 new models, 12 instances; curved glass, printed layers, contacts and moulding, canonical context, explode, mobile/offline`);
 }finally{await browser.close()}

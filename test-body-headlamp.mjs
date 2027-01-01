@@ -1,13 +1,14 @@
+import { GLOBAL_COUNTS } from "./test-vehicle-counts.mjs";
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),lamp=getAssembly(vid,'body_front_headlamps');
 const rh=getAssembly(vid,'body_headlamp_rh'),lh=getAssembly(vid,'body_headlamp_lh');
-for(const [a,n,u] of [[lamp,42,23],[rh,21,17],[lh,21,17],[car,6115,2706]]){
- assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,a===car?3126:n);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u);assert(assemblyPresentation(a).mirrorX);
+for(const [a,n,u] of [[lamp,42,23],[rh,21,17],[lh,21,17],[car,GLOBAL_COUNTS.physical,GLOBAL_COUNTS.unique]]){
+ assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,a===car?GLOBAL_COUNTS.overview:n);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u);assert(assemblyPresentation(a).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2818);
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,GLOBAL_COUNTS.catalog);
 const lp=parts.filter(p=>p.id.startsWith('electric.headlamp.'));assert.equal(lp.length,21);
 for(const p of lp){assert.equal(partGroup(p).id,'electrical')}
 const whole=assemblyInstances(car),all=assemblyInstances(lamp);

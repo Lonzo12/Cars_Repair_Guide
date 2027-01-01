@@ -183,15 +183,19 @@ tankobjs=[tank,neck,neckrim,path('washer_tank.visible_mould_seam',seam,1.05,seam
 for z,rad,x in [(177,16.8,70.5),(209,16.6,74)]:
  tankobjs.append(lathe('washer_tank.moulded_neck_rib',[(rad-1.5,z-1.2),(rad+0.8,z-1.2),(rad+1.2,z),(rad+.8,z+1.2),(rad-1.5,z+1.2)],seammat,centre=(x,7,0)))
 # Three molded mounting ears with fastener holes (approximate placement).
-for i,(x,y,z) in enumerate([(-96,39,7),(96,34,12),(-60,35,103)]):
- ear=block('washer_tank.mounting_ear',(x,y,z),(26,21,5.5),seammat,3);cut(ear,cylinder('_mount_hole',4.2,18,(x,y,z),poly,verts=48));tankobjs.append(ear)
+for i,(x,y,z) in enumerate([(-110,39,7),(110,34,12),(-55,67,103)]):
+ # Extend each molded land inward to join the reservoir, while keeping
+ # the genuine bolt bore outside the hollow liquid chamber.
+ centre=(x-(6 if x>0 else -6),y,z) if i<2 else (x,y-7,z)
+ size=(40,21,5.5) if i<2 else (26,35,5.5)
+ ear=block('washer_tank.mounting_ear',centre,size,seammat,3);cut(ear,cylinder('_mount_hole',4.2,18,(x,y,z),poly,verts=48));tankobjs.append(ear)
 # Boss around front port retains separate rubber bush.
 tankobjs.append(lathe('washer_tank.open_pump_port_boss',[(9.3,-3),(14,-3),(14.4,0),(13.4,3),(9.3,3)],seammat,centre=(0,-48,27),axis='Y'))
 tankroot=group('raum_washer_reservoir_8531546010',tankobjs,'washer-reservoir.glb')
 # Black snap-on cap with real hollow lower lip and molded washer icon. Local
 # datum at mouth, same axis as filler neck.
-cap=lathe('washer_cap.hollow_snap_cover',[(16.8,-4),(19.9,-4),(20.9,-2),(21.3,1),(20.4,3.5),(15.5,4),(.1,4),(.1,1.6),(15.4,1.6),(16.8,.1)],poly)
-capobjs=[cap,cylinder('washer_cap.closed_center',.5,2.4,(0,0,2.8),poly,verts=32),block('washer_cap.pull_tab',(20,0,.8),(9,12,3),poly,1.2)]
+cap=lathe('washer_cap.hollow_snap_cover',[(19.05,-4),(20.2,-4),(20.9,-2),(21.3,1),(20.4,3.5),(15.5,4),(.1,4),(.1,1.6),(18.7,1.6),(19.65,.6),(19.65,-2.8),(19.05,-3.35)],poly)
+capobjs=[cap,cylinder('washer_cap.closed_center',.5,2.4,(0,0,2.8),poly,verts=32),block('washer_cap.pull_tab',(22.5,0,.8),(7,12,3),poly,1.2)]
 capobjs.append(path('washer_cap.windshield_symbol',[(-10,-5,4.1),(-7,6,4.1),(7,6,4.1),(10,-5,4.1),(-10,-5,4.1)],.42,symbol))
 for xx in [-5,0,5]:
  capobjs.append(path('washer_cap.spray_relief',[(xx,-3,4.15),(xx*.5,0,4.15),(xx,3.2,4.15)],.39,symbol))

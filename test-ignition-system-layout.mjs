@@ -1,3 +1,4 @@
+import { GLOBAL_COUNTS } from "./test-vehicle-counts.mjs";
 /** Verify the illustrative placement and physical alias identities, not real fit. */
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -59,7 +60,7 @@ const bay = getAssembly(vid, "engine_bay"),
 assert.equal(validateAssembly(vid, ign), 26);
 assert.equal(validateAssembly(vid, head), 27);
 assert.equal(new Set(assemblyInstances(ign).map((i) => i.partId)).size, 16);
-assert.equal(filterParts(getVehicle(vid)).length, 2818);
+assert.equal(filterParts(getVehicle(vid)).length, GLOBAL_COUNTS.catalog);
 assert.equal(validateAssembly(vid, bay), 1422);
 assert.equal(bay.initialVisible.length, 655);
 assert.equal(bay.sections.length, 28);

@@ -763,10 +763,10 @@
     },
     {
       "id": "body.washer.pump_front",
-      "nameRu": "Передний насос",
+      "nameRu": "Одновыходной насос омывателя (вариант без задней щётки)",
       "nameEn": "Front washer pump",
       "asset": "public/parts/raum-5efe/washer-front-pump.glb",
-      "variant": "Cylindrical motor & pump with suction bore, delivery barb and socket",
+      "variant": "Front-only variant without rear wiper; not the pump installed in the depicted rear-wiper-equipped car",
       "oemReference": "85330-10280",
       "dimensionsMm": null,
       "origin": "Suction insertion tip at origin",
@@ -774,7 +774,9 @@
         "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
         "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png",
         "https://autoparts.toyota.com/products/product/motor-pump-assy-fr-washer-8533010280",
-        "https://www.toyotapartsdeal.com/oem/toyota~motor~and~pump~assy~windshield~washer~85330-10280.html"
+        "https://www.toyotapartsdeal.com/oem/toyota~motor~and~pump~assy~windshield~washer~85330-10280.html",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=168",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=171"
       ],
       "geometryCertainty": "Photo-based outer shape and service ports; no internal pump or electrical simulation"
     },
@@ -51598,6 +51600,237 @@
         "https://www.toyotapartsdeal.com/oem/toyota~nozzle~rr~washer~a~85395-46010.html"
       ],
       "geometryCertainty": "Оригинальная учебная реконструкция заднего омывателя EXZ10 по каталогу 850244-F и фото Toyota Raum 2000. Центральная верхняя форсунка 85395-46010, шланг вдоль левой рамки и нижней части распашной двери к правому краю, соединители, корпус клапана, клипсы и защитные обкладки. Сечения и длины, точные места клипс, форма жиклёра и уплотнения оценочные; не заводская CAD, не проверенные параметры струи, давления, гидравлики или схема установки. Путь от бачка до двери будет добавлен отдельно; сверять детали и маршруты с VIN и руководством.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.washer.pump_dual",
+      "nameRu": "Общий двухвыходной насос переднего и заднего омывателей",
+      "nameEn": "Dual-output shared washer pump",
+      "asset": "public/parts/raum-5efe/washer-dual-pump.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD с задним стеклоочистителем; учебная реконструкция",
+      "oemReference": "85330-10290",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local origin; common vehicle datum via assembly",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=168",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=171",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png",
+        "https://baza.drom.ru/novosibirsk/sell_spare_parts/bachok-omyvatelja-toyota-raum-2001-8531546010-exz10-5e-fe-g18313516650.html",
+        "https://www.origine-pieces-auto.com/en/windshield-washer-pump/6352-toyota-washer-pump.html",
+        "https://xparts.kbsr.co.jp/catalog/M/122/122eeb92558af41c51bb8ba8d234f210.png"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 с задним стеклоочистителем на основе руководства стр. 168, 171, EPC 850498/850244-F и фотографий. Один общий бачок 85315-46010 под левой фарой, один насос 85330-10290 с двумя противоположными выходами и тремя контактами, крепёж, передняя магистраль с двумя форсунками на капоте и начальный шланг задней магистрали до передней перегородки. Геометрия насосного корпуса, длины, размеры, трассы, посадки, точки крепления оценочные; истинная гидравлика, распайка и кинематика капота не моделируются. Не заводская CAD и не инструкция монтажа. Длинный задний шланг от передней перегородки к задней двери будет добавлен отдельно.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.washer.tank_mount_bolt",
+      "nameRu": "Болт крепления бачка омывателя",
+      "nameEn": "Washer reservoir mounting flange bolt",
+      "asset": "public/parts/raum-5efe/washer-tank-mount-bolt.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD с задним стеклоочистителем; учебная реконструкция",
+      "oemReference": "90119-06419",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local origin; common vehicle datum via assembly",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=168",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=171",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png",
+        "https://baza.drom.ru/novosibirsk/sell_spare_parts/bachok-omyvatelja-toyota-raum-2001-8531546010-exz10-5e-fe-g18313516650.html",
+        "https://www.origine-pieces-auto.com/en/windshield-washer-pump/6352-toyota-washer-pump.html",
+        "https://xparts.kbsr.co.jp/catalog/M/122/122eeb92558af41c51bb8ba8d234f210.png"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 с задним стеклоочистителем на основе руководства стр. 168, 171, EPC 850498/850244-F и фотографий. Один общий бачок 85315-46010 под левой фарой, один насос 85330-10290 с двумя противоположными выходами и тремя контактами, крепёж, передняя магистраль с двумя форсунками на капоте и начальный шланг задней магистрали до передней перегородки. Геометрия насосного корпуса, длины, размеры, трассы, посадки, точки крепления оценочные; истинная гидравлика, распайка и кинематика капота не моделируются. Не заводская CAD и не инструкция монтажа. Длинный задний шланг от передней перегородки к задней двери будет добавлен отдельно.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.washer.supply_front_feed",
+      "nameRu": "Шланг переднего омывателя от общего насоса",
+      "nameEn": "Front washer feed from shared pump",
+      "asset": "public/parts/raum-5efe/body-washer-supply-front-feed.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD с задним стеклоочистителем; учебная реконструкция",
+      "oemReference": "90099-33906 / 85371",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local origin; common vehicle datum via assembly",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=168",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=171",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png",
+        "https://baza.drom.ru/novosibirsk/sell_spare_parts/bachok-omyvatelja-toyota-raum-2001-8531546010-exz10-5e-fe-g18313516650.html",
+        "https://www.origine-pieces-auto.com/en/windshield-washer-pump/6352-toyota-washer-pump.html",
+        "https://xparts.kbsr.co.jp/catalog/M/122/122eeb92558af41c51bb8ba8d234f210.png"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 с задним стеклоочистителем на основе руководства стр. 168, 171, EPC 850498/850244-F и фотографий. Один общий бачок 85315-46010 под левой фарой, один насос 85330-10290 с двумя противоположными выходами и тремя контактами, крепёж, передняя магистраль с двумя форсунками на капоте и начальный шланг задней магистрали до передней перегородки. Геометрия насосного корпуса, длины, размеры, трассы, посадки, точки крепления оценочные; истинная гидравлика, распайка и кинематика капота не моделируются. Не заводская CAD и не инструкция монтажа. Длинный задний шланг от передней перегородки к задней двери будет добавлен отдельно.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.washer.supply_front_branch_lh",
+      "nameRu": "Шланг левой форсунки лобового стекла",
+      "nameEn": "LH front nozzle hose",
+      "asset": "public/parts/raum-5efe/body-washer-supply-front-branch-lh.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD с задним стеклоочистителем; учебная реконструкция",
+      "oemReference": "85372H / 90446-07001",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local origin; common vehicle datum via assembly",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=168",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=171",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png",
+        "https://baza.drom.ru/novosibirsk/sell_spare_parts/bachok-omyvatelja-toyota-raum-2001-8531546010-exz10-5e-fe-g18313516650.html",
+        "https://www.origine-pieces-auto.com/en/windshield-washer-pump/6352-toyota-washer-pump.html",
+        "https://xparts.kbsr.co.jp/catalog/M/122/122eeb92558af41c51bb8ba8d234f210.png"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 с задним стеклоочистителем на основе руководства стр. 168, 171, EPC 850498/850244-F и фотографий. Один общий бачок 85315-46010 под левой фарой, один насос 85330-10290 с двумя противоположными выходами и тремя контактами, крепёж, передняя магистраль с двумя форсунками на капоте и начальный шланг задней магистрали до передней перегородки. Геометрия насосного корпуса, длины, размеры, трассы, посадки, точки крепления оценочные; истинная гидравлика, распайка и кинематика капота не моделируются. Не заводская CAD и не инструкция монтажа. Длинный задний шланг от передней перегородки к задней двери будет добавлен отдельно.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.washer.supply_front_branch_rh",
+      "nameRu": "Шланг правой форсунки лобового стекла",
+      "nameEn": "RH front nozzle hose",
+      "asset": "public/parts/raum-5efe/body-washer-supply-front-branch-rh.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD с задним стеклоочистителем; учебная реконструкция",
+      "oemReference": "85372J / 90099-33080",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local origin; common vehicle datum via assembly",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=168",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=171",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png",
+        "https://baza.drom.ru/novosibirsk/sell_spare_parts/bachok-omyvatelja-toyota-raum-2001-8531546010-exz10-5e-fe-g18313516650.html",
+        "https://www.origine-pieces-auto.com/en/windshield-washer-pump/6352-toyota-washer-pump.html",
+        "https://xparts.kbsr.co.jp/catalog/M/122/122eeb92558af41c51bb8ba8d234f210.png"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 с задним стеклоочистителем на основе руководства стр. 168, 171, EPC 850498/850244-F и фотографий. Один общий бачок 85315-46010 под левой фарой, один насос 85330-10290 с двумя противоположными выходами и тремя контактами, крепёж, передняя магистраль с двумя форсунками на капоте и начальный шланг задней магистрали до передней перегородки. Геометрия насосного корпуса, длины, размеры, трассы, посадки, точки крепления оценочные; истинная гидравлика, распайка и кинематика капота не моделируются. Не заводская CAD и не инструкция монтажа. Длинный задний шланг от передней перегородки к задней двери будет добавлен отдельно.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.washer.supply_rear_feed",
+      "nameRu": "Шланг от заднего выхода насоса к передней перегородке",
+      "nameEn": "Rear washer pump feed toward firewall",
+      "asset": "public/parts/raum-5efe/body-washer-supply-rear-feed.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD с задним стеклоочистителем; учебная реконструкция",
+      "oemReference": "85371R / 90446-07001",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local origin; common vehicle datum via assembly",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=168",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=171",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png",
+        "https://baza.drom.ru/novosibirsk/sell_spare_parts/bachok-omyvatelja-toyota-raum-2001-8531546010-exz10-5e-fe-g18313516650.html",
+        "https://www.origine-pieces-auto.com/en/windshield-washer-pump/6352-toyota-washer-pump.html",
+        "https://xparts.kbsr.co.jp/catalog/M/122/122eeb92558af41c51bb8ba8d234f210.png"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 с задним стеклоочистителем на основе руководства стр. 168, 171, EPC 850498/850244-F и фотографий. Один общий бачок 85315-46010 под левой фарой, один насос 85330-10290 с двумя противоположными выходами и тремя контактами, крепёж, передняя магистраль с двумя форсунками на капоте и начальный шланг задней магистрали до передней перегородки. Геометрия насосного корпуса, длины, размеры, трассы, посадки, точки крепления оценочные; истинная гидравлика, распайка и кинематика капота не моделируются. Не заводская CAD и не инструкция монтажа. Длинный задний шланг от передней перегородки к задней двери будет добавлен отдельно.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.washer.supply_clip_1",
+      "nameRu": "Клипса магистрали омывателя 1",
+      "nameEn": "Washer hose clip 1",
+      "asset": "public/parts/raum-5efe/body-washer-supply-clip-1.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD с задним стеклоочистителем; учебная реконструкция",
+      "oemReference": "16581-11030 / 90469-09006 (типы EPC)",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local origin; common vehicle datum via assembly",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=168",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=171",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png",
+        "https://baza.drom.ru/novosibirsk/sell_spare_parts/bachok-omyvatelja-toyota-raum-2001-8531546010-exz10-5e-fe-g18313516650.html",
+        "https://www.origine-pieces-auto.com/en/windshield-washer-pump/6352-toyota-washer-pump.html",
+        "https://xparts.kbsr.co.jp/catalog/M/122/122eeb92558af41c51bb8ba8d234f210.png"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 с задним стеклоочистителем на основе руководства стр. 168, 171, EPC 850498/850244-F и фотографий. Один общий бачок 85315-46010 под левой фарой, один насос 85330-10290 с двумя противоположными выходами и тремя контактами, крепёж, передняя магистраль с двумя форсунками на капоте и начальный шланг задней магистрали до передней перегородки. Геометрия насосного корпуса, длины, размеры, трассы, посадки, точки крепления оценочные; истинная гидравлика, распайка и кинематика капота не моделируются. Не заводская CAD и не инструкция монтажа. Длинный задний шланг от передней перегородки к задней двери будет добавлен отдельно.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.washer.supply_clip_2",
+      "nameRu": "Клипса магистрали омывателя 2",
+      "nameEn": "Washer hose clip 2",
+      "asset": "public/parts/raum-5efe/body-washer-supply-clip-2.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD с задним стеклоочистителем; учебная реконструкция",
+      "oemReference": "16581-11030 / 90469-09006 (типы EPC)",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local origin; common vehicle datum via assembly",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=168",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=171",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png",
+        "https://baza.drom.ru/novosibirsk/sell_spare_parts/bachok-omyvatelja-toyota-raum-2001-8531546010-exz10-5e-fe-g18313516650.html",
+        "https://www.origine-pieces-auto.com/en/windshield-washer-pump/6352-toyota-washer-pump.html",
+        "https://xparts.kbsr.co.jp/catalog/M/122/122eeb92558af41c51bb8ba8d234f210.png"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 с задним стеклоочистителем на основе руководства стр. 168, 171, EPC 850498/850244-F и фотографий. Один общий бачок 85315-46010 под левой фарой, один насос 85330-10290 с двумя противоположными выходами и тремя контактами, крепёж, передняя магистраль с двумя форсунками на капоте и начальный шланг задней магистрали до передней перегородки. Геометрия насосного корпуса, длины, размеры, трассы, посадки, точки крепления оценочные; истинная гидравлика, распайка и кинематика капота не моделируются. Не заводская CAD и не инструкция монтажа. Длинный задний шланг от передней перегородки к задней двери будет добавлен отдельно.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.washer.supply_clip_3",
+      "nameRu": "Клипса магистрали омывателя 3",
+      "nameEn": "Washer hose clip 3",
+      "asset": "public/parts/raum-5efe/body-washer-supply-clip-3.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD с задним стеклоочистителем; учебная реконструкция",
+      "oemReference": "16581-11030 / 90469-09006 (типы EPC)",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local origin; common vehicle datum via assembly",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=168",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=171",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png",
+        "https://baza.drom.ru/novosibirsk/sell_spare_parts/bachok-omyvatelja-toyota-raum-2001-8531546010-exz10-5e-fe-g18313516650.html",
+        "https://www.origine-pieces-auto.com/en/windshield-washer-pump/6352-toyota-washer-pump.html",
+        "https://xparts.kbsr.co.jp/catalog/M/122/122eeb92558af41c51bb8ba8d234f210.png"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 с задним стеклоочистителем на основе руководства стр. 168, 171, EPC 850498/850244-F и фотографий. Один общий бачок 85315-46010 под левой фарой, один насос 85330-10290 с двумя противоположными выходами и тремя контактами, крепёж, передняя магистраль с двумя форсунками на капоте и начальный шланг задней магистрали до передней перегородки. Геометрия насосного корпуса, длины, размеры, трассы, посадки, точки крепления оценочные; истинная гидравлика, распайка и кинематика капота не моделируются. Не заводская CAD и не инструкция монтажа. Длинный задний шланг от передней перегородки к задней двери будет добавлен отдельно.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.washer.supply_clip_4",
+      "nameRu": "Клипса магистрали омывателя 4",
+      "nameEn": "Washer hose clip 4",
+      "asset": "public/parts/raum-5efe/body-washer-supply-clip-4.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD с задним стеклоочистителем; учебная реконструкция",
+      "oemReference": "16581-11030 / 90469-09006 (типы EPC)",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local origin; common vehicle datum via assembly",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=168",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=171",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png",
+        "https://baza.drom.ru/novosibirsk/sell_spare_parts/bachok-omyvatelja-toyota-raum-2001-8531546010-exz10-5e-fe-g18313516650.html",
+        "https://www.origine-pieces-auto.com/en/windshield-washer-pump/6352-toyota-washer-pump.html",
+        "https://xparts.kbsr.co.jp/catalog/M/122/122eeb92558af41c51bb8ba8d234f210.png"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 с задним стеклоочистителем на основе руководства стр. 168, 171, EPC 850498/850244-F и фотографий. Один общий бачок 85315-46010 под левой фарой, один насос 85330-10290 с двумя противоположными выходами и тремя контактами, крепёж, передняя магистраль с двумя форсунками на капоте и начальный шланг задней магистрали до передней перегородки. Геометрия насосного корпуса, длины, размеры, трассы, посадки, точки крепления оценочные; истинная гидравлика, распайка и кинематика капота не моделируются. Не заводская CAD и не инструкция монтажа. Длинный задний шланг от передней перегородки к задней двери будет добавлен отдельно.",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.washer.supply_clip_5",
+      "nameRu": "Клипса магистрали омывателя 5",
+      "nameEn": "Washer hose clip 5",
+      "asset": "public/parts/raum-5efe/body-washer-supply-clip-5.glb",
+      "variant": "Toyota Raum EXZ10 1999–2002 2WD с задним стеклоочистителем; учебная реконструкция",
+      "oemReference": "16581-11030 / 90469-09006 (типы EPC)",
+      "dimensionsMm": null,
+      "origin": "glTF metres, local origin; common vehicle datum via assembly",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=168",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=171",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/windshield-washer-03-1998-9803",
+        "https://xparts.kbsr.co.jp/catalog/M/c10/c103478cdad05f472be8d03ab4bed5ff.png",
+        "https://baza.drom.ru/novosibirsk/sell_spare_parts/bachok-omyvatelja-toyota-raum-2001-8531546010-exz10-5e-fe-g18313516650.html",
+        "https://www.origine-pieces-auto.com/en/windshield-washer-pump/6352-toyota-washer-pump.html",
+        "https://xparts.kbsr.co.jp/catalog/M/122/122eeb92558af41c51bb8ba8d234f210.png"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция EXZ10 с задним стеклоочистителем на основе руководства стр. 168, 171, EPC 850498/850244-F и фотографий. Один общий бачок 85315-46010 под левой фарой, один насос 85330-10290 с двумя противоположными выходами и тремя контактами, крепёж, передняя магистраль с двумя форсунками на капоте и начальный шланг задней магистрали до передней перегородки. Геометрия насосного корпуса, длины, размеры, трассы, посадки, точки крепления оценочные; истинная гидравлика, распайка и кинематика капота не моделируются. Не заводская CAD и не инструкция монтажа. Длинный задний шланг от передней перегородки к задней двери будет добавлен отдельно.",
       "minimumTriangles": 24
     }
   ],

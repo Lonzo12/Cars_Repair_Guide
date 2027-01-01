@@ -1,9 +1,10 @@
+import { GLOBAL_COUNTS } from "./test-vehicle-counts.mjs";
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup} from './vehicle-registry.js';
 const brake=getAssembly(vid,'brake_pedal'),park=getAssembly(vid,'parking_brake_pedal'),acc=getAssembly(vid,'accelerator_pedal'),unit=getAssembly(vid,'pedal_controls'),car=getAssembly(vid,'vehicle_systems');
-for(const [a,n,v,u] of [[brake,24,21,21],[park,20,18,16],[acc,7,7,6],[unit,51,46,42],[car,6115,3126,2706]]){assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u)}
-assert.equal(filterParts(getVehicle(vid)).length,2818);
+for(const [a,n,v,u] of [[brake,24,21,21],[park,20,18,16],[acc,7,7,6],[unit,51,46,42],[car,GLOBAL_COUNTS.physical,GLOBAL_COUNTS.overview,GLOBAL_COUNTS.unique]]){assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u)}
+assert.equal(filterParts(getVehicle(vid)).length,GLOBAL_COUNTS.catalog);
 const all=assemblyInstances(unit),whole=assemblyInstances(car);
 for(const i of all){
  const c=whole.find(x=>x.id==='pedals/'+i.id);

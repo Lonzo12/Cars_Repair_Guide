@@ -1,12 +1,13 @@
+import { GLOBAL_COUNTS } from "./test-vehicle-counts.mjs";
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_front_door_switches'),r=getAssembly(vid,'body_front_door_switch_rh'),l=getAssembly(vid,'body_front_door_switch_lh');
-for(const [x,n,v,u] of [[a,88,84,31],[r,63,61,21],[l,25,23,18],[car,6115,3126,2706]]){
+for(const [x,n,v,u] of [[a,88,84,31],[r,63,61,21],[l,25,23,18],[car,GLOBAL_COUNTS.physical,GLOBAL_COUNTS.overview,GLOBAL_COUNTS.unique]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2818);
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,GLOBAL_COUNTS.catalog);
 const np=parts.filter(p=>p.id.startsWith('body.structure.door_switch_'));assert.equal(np.length,25);
 for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(a);
@@ -29,5 +30,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(23);await p.context().setOffline(false);
  await p.goto(root+'/'+partHref(vid,'body.structure.door_switch_auto_rocker'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert.deepEqual(errors,[]);
- console.log('BODY_DOOR_SWITCH_BROWSER_PASS: 2818 catalog models, 25 new models; 82 physical instances, 6 canonical armrest contexts; 7 keys, 5 pivots, 19 illustrative connector terminals, actual openings, local assemblies, explode, mobile and offline');
+ console.log(`BODY_DOOR_SWITCH_BROWSER_PASS: ${GLOBAL_COUNTS.catalog} catalog models, 25 new models; 82 physical instances, 6 canonical armrest contexts; 7 keys, 5 pivots, 19 illustrative connector terminals, actual openings, local assemblies, explode, mobile and offline`);
 }finally{await browser.close()}

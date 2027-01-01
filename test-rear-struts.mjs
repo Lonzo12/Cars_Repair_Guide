@@ -1,9 +1,10 @@
+import { GLOBAL_COUNTS } from "./test-vehicle-counts.mjs";
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts} from './vehicle-registry.js';
 const one=getAssembly(vid,'rear_strut'),pair=getAssembly(vid,'rear_struts'),car=getAssembly(vid,'vehicle_systems');
-assert.equal(validateAssembly(vid,one),31);assert.equal(validateAssembly(vid,pair),63);assert.equal(validateAssembly(vid,car),6115);
-assert.equal(filterParts(getVehicle(vid)).length,2818);
+assert.equal(validateAssembly(vid,one),31);assert.equal(validateAssembly(vid,pair),63);assert.equal(validateAssembly(vid,car),GLOBAL_COUNTS.physical);
+assert.equal(filterParts(getVehicle(vid)).length,GLOBAL_COUNTS.catalog);
 assert.equal(one.initialVisible.length,15);assert.equal(pair.initialVisible.length,31);
 const all=assemblyInstances(pair),whole=assemblyInstances(car);assert.equal(new Set(all.map(i=>i.partId)).size,27);
 assert.equal(car.physicalAliases['rearstruts/axle'],'rear_axle_beam/axle');

@@ -1,11 +1,12 @@
+import { GLOBAL_COUNTS } from "./test-vehicle-counts.mjs";
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_back_latch');
-for(const [x,n,vis,u] of [[a,27,23,21],[car,6115,3126,2706]]){
+for(const [x,n,vis,u] of [[a,27,23,21],[car,GLOBAL_COUNTS.physical,GLOBAL_COUNTS.overview,GLOBAL_COUNTS.unique]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,vis);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2818);const np=parts.filter(p=>p.id.startsWith('body.structure.back_latch_'));assert.equal(np.length,14);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,GLOBAL_COUNTS.catalog);const np=parts.filter(p=>p.id.startsWith('body.structure.back_latch_'));assert.equal(np.length,14);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),ids=new Map(whole.map(i=>[i.id,i]));
 for(const i of assemblyInstances(a)){const key='body-back-latch/'+i.id,w=ids.get(car.physicalAliases[key]||key);assert(w,i.id);assert.equal(w.partId,i.partId);assert.deepEqual(w.position,i.position);assert.deepEqual(w.rotation,i.rotation)}
 assert.equal(car.sections.find(s=>s.id==='body-back-latch').sharedInstanceIds.length,4);
@@ -33,5 +34,5 @@ try{
   await p.goto(root+'/'+partHref(vid,'body.structure.back_latch_'+k));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');await shot(k)
  }
  assert.deepEqual(errors,[]);
- console.log('BODY_BACK_LATCH_BROWSER_PASS: 2818 catalogue models; 14 new models, 23 physical instances; LH rear latch, canonical reused striker, stops and screws, canonical context, explode, mobile/offline');
+ console.log(`BODY_BACK_LATCH_BROWSER_PASS: ${GLOBAL_COUNTS.catalog} catalogue models; 14 new models, 23 physical instances; LH rear latch, canonical reused striker, stops and screws, canonical context, explode, mobile/offline`);
 }finally{await browser.close()}

@@ -1,9 +1,10 @@
+import { GLOBAL_COUNTS } from "./test-vehicle-counts.mjs";
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),roof=getAssembly(vid,'body_roof_frame');
-for(const [a,n,v,u] of [[roof,26,26,17],[car,6115,3126,2706]]){assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u)}
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2818);const roofIds=new Set(assemblyInstances(roof).filter(i=>!i.id.startsWith('existing-')).map(i=>i.partId));const newParts=parts.filter(p=>roofIds.has(p.id)&&p.id.startsWith('body.structure.roof_'));assert.equal(newParts.length,11);
+for(const [a,n,v,u] of [[roof,26,26,17],[car,GLOBAL_COUNTS.physical,GLOBAL_COUNTS.overview,GLOBAL_COUNTS.unique]]){assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u)}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,GLOBAL_COUNTS.catalog);const roofIds=new Set(assemblyInstances(roof).filter(i=>!i.id.startsWith('existing-')).map(i=>i.partId));const newParts=parts.filter(p=>roofIds.has(p.id)&&p.id.startsWith('body.structure.roof_'));assert.equal(newParts.length,11);
 for(const p of newParts){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(roof);
 for(const i of all){let id='body-roof/'+i.id;let v=whole.find(x=>x.id===(car.physicalAliases[id]||id));assert(v,i.id);assert.equal(v.partId,i.partId);assert.deepEqual(v.position,i.position);assert.deepEqual(v.rotation,i.rotation)}

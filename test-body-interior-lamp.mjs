@@ -1,11 +1,12 @@
+import { GLOBAL_COUNTS } from "./test-vehicle-counts.mjs";
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_interior_lamps'),m=getAssembly(vid,'body_map_lamp'),r=getAssembly(vid,'body_room_lamp');
-for(const [x,n,v,u] of [[a,28,25,26],[m,16,14,14],[r,13,11,13],[car,6115,3126,2706]]){
+for(const [x,n,v,u] of [[a,28,25,26],[m,16,14,14],[r,13,11,13],[car,GLOBAL_COUNTS.physical,GLOBAL_COUNTS.overview,GLOBAL_COUNTS.unique]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2818);const np=parts.filter(p=>p.id.startsWith('body.structure.interior_lamp_'));assert.equal(np.length,23);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,GLOBAL_COUNTS.catalog);const np=parts.filter(p=>p.id.startsWith('body.structure.interior_lamp_'));assert.equal(np.length,23);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),ids=new Map(whole.map(i=>[i.id,i]));
 for(const x of [a,m,r])for(const i of assemblyInstances(x)){const key='body-interior-lamp/'+i.id,v=ids.get(car.physicalAliases[key]||key);assert(v,i.id);assert.equal(v.partId,i.partId);assert.deepEqual(v.position,i.position);assert.deepEqual(v.rotation,i.rotation)}
 for(const [kind,ref,bulb,lens,sec] of [['map','81260-46010-B2','90981-14004','81261-46010',16],['room','81240-46010-B2','90981-14011','81241-46010',13]]){
@@ -35,5 +36,5 @@ try{
   await p.goto(root+'/'+partHref(vid,'body.structure.interior_lamp_'+k));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');await shot(k)
  }
  assert.deepEqual(errors,[]);
- console.log('BODY_INTERIOR_LAMP_BROWSER_PASS: 2818 catalogue models; 23 new models, 25 physical instances; original map/room lamp, canonical context, explode, mobile/offline');
+ console.log(`BODY_INTERIOR_LAMP_BROWSER_PASS: ${GLOBAL_COUNTS.catalog} catalogue models; 23 new models, 25 physical instances; original map/room lamp, canonical context, explode, mobile/offline`);
 }finally{await browser.close()}
