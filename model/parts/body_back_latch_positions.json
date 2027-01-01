@@ -1,0 +1,590 @@
+{
+  "assets": {
+    "mounting-face": {
+      "ref": "69110-46010 (в составе)",
+      "ru": "Штампованная лицевая пластина замка задней двери",
+      "en": "Rear door latch three-bolt mounting face"
+    },
+    "gasket": {
+      "ref": "69110-46010 (условная прокладка)",
+      "ru": "Прокладка корпуса замка",
+      "en": "Rear latch backing gasket"
+    },
+    "carrier": {
+      "ref": "69110-46010 (в составе)",
+      "ru": "Изогнутый стальной кронштейн корпуса замка",
+      "en": "Curved exterior latch carrier"
+    },
+    "case": {
+      "ref": "69110-46010 (в составе)",
+      "ru": "Непрозрачный чёрный корпус замка",
+      "en": "Opaque black rear latch case"
+    },
+    "cover": {
+      "ref": "69110-46010 (в составе)",
+      "ru": "Наружная крышка корпуса замка",
+      "en": "Rear latch protective cover"
+    },
+    "connector": {
+      "ref": "69110-46010 (в составе)",
+      "ru": "Корпус разъёма замка",
+      "en": "Recessed latch connector housing"
+    },
+    "latch-screw": {
+      "ref": "90148-60022 / A0005",
+      "ru": "Винт крепления замка задней двери",
+      "en": "Rear latch mounting screw"
+    },
+    "striker-screw": {
+      "ref": "90148-80035 / 80040",
+      "ru": "Винт ответной планки задней двери",
+      "en": "Rear back-door striker screw"
+    },
+    "striker-land": {
+      "ref": "в составе кузова; условная опора",
+      "ru": "Кузовная опорная площадка ответной планки",
+      "en": "Back door striker body mounting land"
+    },
+    "lower-stop": {
+      "ref": "67282-46010",
+      "ru": "Нижний резиновый упор задней двери",
+      "en": "Rear door lower rubber stopper"
+    },
+    "female-stop": {
+      "ref": "69403-46010 / 46011",
+      "ru": "Левая ответная направляющая задней двери",
+      "en": "LH back door female side locator"
+    },
+    "male-stop": {
+      "ref": "69461-46010",
+      "ru": "Левый направляющий упор задней двери",
+      "en": "LH back door male side locator"
+    },
+    "locator-screw": {
+      "ref": "90109-06261 / 06305",
+      "ru": "Винт крепления направляющей",
+      "en": "Rear side locator mounting screw"
+    },
+    "locator-land": {
+      "ref": "в составе кузова; условная опора",
+      "ru": "Кузовная опора направляющего упора",
+      "en": "Rear side locator body mounting support"
+    }
+  },
+  "instances": [
+    {
+      "id": "mounting-face",
+      "asset": "mounting-face",
+      "p": [
+        -0.767449975,
+        0.550999999,
+        -3.371024609
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.04,
+        0.03,
+        -0.04
+      ],
+      "group": "latch",
+      "visible": true
+    },
+    {
+      "id": "gasket",
+      "asset": "gasket",
+      "p": [
+        -0.767449975,
+        0.550999999,
+        -3.373882651
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.02,
+        -0.04,
+        -0.07
+      ],
+      "group": "latch",
+      "visible": true
+    },
+    {
+      "id": "carrier",
+      "asset": "carrier",
+      "p": [
+        -0.713806719,
+        0.549912274,
+        -3.349850059
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.08,
+        0.015,
+        0
+      ],
+      "group": "latch",
+      "visible": true
+    },
+    {
+      "id": "case",
+      "asset": "case",
+      "p": [
+        -0.695306927,
+        0.551631153,
+        -3.338249922
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.06,
+        0.075,
+        0.03
+      ],
+      "group": "latch",
+      "visible": true
+    },
+    {
+      "id": "cover",
+      "asset": "cover",
+      "p": [
+        -0.697806925,
+        0.551160485,
+        -3.331349969
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.095,
+        0.1,
+        0.08
+      ],
+      "group": "latch",
+      "visible": true
+    },
+    {
+      "id": "connector",
+      "asset": "connector",
+      "p": [
+        -0.651450008,
+        0.553000003,
+        -3.332999945
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.14,
+        0,
+        0.03
+      ],
+      "group": "latch",
+      "visible": true
+    },
+    {
+      "id": "latch-screw-1",
+      "asset": "latch-screw",
+      "p": [
+        -0.75945,
+        0.533,
+        -3.353711403
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.06,
+        -0.05,
+        0.05
+      ],
+      "group": "latch",
+      "visible": true
+    },
+    {
+      "id": "latch-screw-2",
+      "asset": "latch-screw",
+      "p": [
+        -0.77445,
+        0.551,
+        -3.362376095
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.06,
+        0.0,
+        0.05
+      ],
+      "group": "latch",
+      "visible": true
+    },
+    {
+      "id": "latch-screw-3",
+      "asset": "latch-screw",
+      "p": [
+        -0.75945,
+        0.569,
+        -3.351884237
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.06,
+        0.05,
+        0.05
+      ],
+      "group": "latch",
+      "visible": true
+    },
+    {
+      "id": "striker-plate",
+      "asset": "reuse:striker-plate-lh",
+      "p": [
+        -0.767450012,
+        0.551,
+        -3.326
+      ],
+      "r": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "ex": [
+        -0.055,
+        0.01,
+        -0.065
+      ],
+      "group": "striker",
+      "visible": true
+    },
+    {
+      "id": "striker-bar",
+      "asset": "reuse:striker-bar",
+      "p": [
+        -0.767450012,
+        0.551,
+        -3.333550293
+      ],
+      "r": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "ex": [
+        -0.055,
+        0.01,
+        -0.065
+      ],
+      "group": "striker",
+      "visible": true
+    },
+    {
+      "id": "striker-shim",
+      "asset": "reuse:striker-shim-lh",
+      "p": [
+        -0.767450012,
+        0.551,
+        -3.324050293
+      ],
+      "r": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "ex": [
+        -0.055,
+        0.01,
+        -0.065
+      ],
+      "group": "striker",
+      "visible": true
+    },
+    {
+      "id": "striker-land",
+      "asset": "striker-land",
+      "p": [
+        -0.767450005,
+        0.550999999,
+        -3.321550012
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.08,
+        0.035,
+        0.04
+      ],
+      "group": "striker",
+      "visible": true
+    },
+    {
+      "id": "striker-screw-1",
+      "asset": "striker-screw",
+      "p": [
+        -0.76745,
+        0.531,
+        -3.33047
+      ],
+      "r": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "ex": [
+        -0.07,
+        -0.0375,
+        -0.075
+      ],
+      "group": "striker",
+      "visible": true
+    },
+    {
+      "id": "striker-screw-2",
+      "asset": "striker-screw",
+      "p": [
+        -0.76745,
+        0.571,
+        -3.32763
+      ],
+      "r": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "ex": [
+        -0.07,
+        0.0375,
+        -0.075
+      ],
+      "group": "striker",
+      "visible": true
+    },
+    {
+      "id": "lower-stop",
+      "asset": "lower-stop",
+      "p": [
+        -0.671449989,
+        0.488000005,
+        -3.359345794
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0,
+        -0.075,
+        0.07
+      ],
+      "group": "stops",
+      "visible": true
+    },
+    {
+      "id": "female-stop",
+      "asset": "female-stop",
+      "p": [
+        -0.739449978,
+        0.494000003,
+        -3.359168649
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.035,
+        -0.06,
+        -0.05
+      ],
+      "group": "stops",
+      "visible": true
+    },
+    {
+      "id": "male-stop",
+      "asset": "male-stop",
+      "p": [
+        -0.739450008,
+        0.494000018,
+        -3.343462825
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.065,
+        -0.06,
+        0.07
+      ],
+      "group": "stops",
+      "visible": true
+    },
+    {
+      "id": "female-screw-1",
+      "asset": "locator-screw",
+      "p": [
+        -0.75245,
+        0.494,
+        -3.359331162
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.035,
+        -0.035,
+        0.07
+      ],
+      "group": "stops",
+      "visible": true
+    },
+    {
+      "id": "female-screw-2",
+      "asset": "locator-screw",
+      "p": [
+        -0.72645,
+        0.494,
+        -3.359034819
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        -0.035,
+        -0.035,
+        0.07
+      ],
+      "group": "stops",
+      "visible": true
+    },
+    {
+      "id": "male-screw-1",
+      "asset": "locator-screw",
+      "p": [
+        -0.75095,
+        0.494,
+        -3.339262799
+      ],
+      "r": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "ex": [
+        0.035,
+        -0.035,
+        -0.07
+      ],
+      "group": "stops",
+      "visible": true
+    },
+    {
+      "id": "male-screw-2",
+      "asset": "locator-screw",
+      "p": [
+        -0.72795,
+        0.494,
+        -3.339262799
+      ],
+      "r": [
+        0,
+        3.141592653589793,
+        0
+      ],
+      "ex": [
+        0.035,
+        -0.035,
+        -0.07
+      ],
+      "group": "stops",
+      "visible": true
+    },
+    {
+      "id": "locator-land",
+      "asset": "locator-land",
+      "p": [
+        -0.739450008,
+        0.494000003,
+        -3.333712816
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "ex": [
+        0.075,
+        -0.06,
+        0.07
+      ],
+      "group": "stops",
+      "visible": true
+    }
+  ],
+  "datum": {
+    "mounts": [
+      [
+        -759.45,
+        533
+      ],
+      [
+        -774.45,
+        551
+      ],
+      [
+        -759.45,
+        569
+      ]
+    ],
+    "striker": [
+      -767.4500122070312,
+      551.0,
+      -3326.0
+    ],
+    "locator": [
+      -739.45,
+      494,
+      -3359.9627990815306
+    ],
+    "lower": [
+      -671.45,
+      488,
+      -3360.7958497736113
+    ]
+  }
+}

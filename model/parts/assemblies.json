@@ -204130,6 +204130,591 @@
         "check-body-bolt-2",
         "check-support"
       ]
+    },
+    {
+      "id": "body_back_latch",
+      "title": "Замок и упоры задней двери Toyota Raum EXZ10",
+      "subtitle": "Левый замок · корпус · ответная планка · упоры",
+      "group": "structure",
+      "description": "Оригинальная учебная визуальная реконструкция замка и упоров левой стороны задней распашной двери EXZ10 по EPC 6709 и фото снятого замка 69110-46010: три отверстия наружной монтажной пластины, штампованный кронштейн, непрозрачный корпус, крышка, корпус разъёма, два винта ответной планки. Планка и скоба 69410-20070 повторно используются как новый физический экземпляр существующей модели. Отдельные направляющие и нижний упор по каталогу; форма, размеры, позиции и посадка оценочные. Никаких внутренних запирающих механизмов, схем контактов или имитации срабатывания. Не заводская CAD и не инструкция по ремонту; сверять с VIN и руководством.",
+      "sources": [
+        "https://www.toyotapartsdeal.com/oem/toyota~stopper~back~door~lower~67282-46010.html",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/back-door-lock-handle-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/42b/42b014b48c6031325f8fab22705845c3.png",
+        "https://www.farpost.ru/barnaul/zapchasti/zamok-bagazhnika-toyota-raum-1998-6911046010-exz10-5e-fe-g18586130511.html",
+        "https://static.baza.farpost.ru/v/1792666797759_bulletin",
+        "https://static.baza.farpost.ru/v/1792666797787_bulletin",
+        "https://static.baza.farpost.ru/v/1792666797761_bulletin"
+      ],
+      "direction": [
+        -1.2,
+        0.2,
+        0.8
+      ],
+      "groups": [
+        {
+          "id": "latch",
+          "title": "Левый замок задней двери",
+          "instances": [
+            {
+              "id": "mounting-face",
+              "partId": "body.structure.back_latch_mounting_face",
+              "position": [
+                -0.767449975,
+                0.550999999,
+                -3.371024609
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.04,
+                0.03,
+                -0.04
+              ]
+            },
+            {
+              "id": "gasket",
+              "partId": "body.structure.back_latch_gasket",
+              "position": [
+                -0.767449975,
+                0.550999999,
+                -3.373882651
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.02,
+                -0.04,
+                -0.07
+              ]
+            },
+            {
+              "id": "carrier",
+              "partId": "body.structure.back_latch_carrier",
+              "position": [
+                -0.713806719,
+                0.549912274,
+                -3.349850059
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.015,
+                0
+              ]
+            },
+            {
+              "id": "case",
+              "partId": "body.structure.back_latch_case",
+              "position": [
+                -0.695306927,
+                0.551631153,
+                -3.338249922
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.075,
+                0.03
+              ]
+            },
+            {
+              "id": "cover",
+              "partId": "body.structure.back_latch_cover",
+              "position": [
+                -0.697806925,
+                0.551160485,
+                -3.331349969
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.095,
+                0.1,
+                0.08
+              ]
+            },
+            {
+              "id": "connector",
+              "partId": "body.structure.back_latch_connector",
+              "position": [
+                -0.651450008,
+                0.553000003,
+                -3.332999945
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0,
+                0.03
+              ]
+            },
+            {
+              "id": "latch-screw-1",
+              "partId": "body.structure.back_latch_latch_screw",
+              "position": [
+                -0.75945,
+                0.533,
+                -3.353711403
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.05,
+                0.05
+              ]
+            },
+            {
+              "id": "latch-screw-2",
+              "partId": "body.structure.back_latch_latch_screw",
+              "position": [
+                -0.77445,
+                0.551,
+                -3.362376095
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.0,
+                0.05
+              ]
+            },
+            {
+              "id": "latch-screw-3",
+              "partId": "body.structure.back_latch_latch_screw",
+              "position": [
+                -0.75945,
+                0.569,
+                -3.351884237
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.05,
+                0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "striker",
+          "title": "Ответная планка на кузове",
+          "instances": [
+            {
+              "id": "striker-plate",
+              "partId": "body.structure.door_latch_striker_plate_lh",
+              "position": [
+                -0.767450012,
+                0.551,
+                -3.326
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.055,
+                0.01,
+                -0.065
+              ]
+            },
+            {
+              "id": "striker-bar",
+              "partId": "body.structure.door_latch_striker_bar",
+              "position": [
+                -0.767450012,
+                0.551,
+                -3.333550293
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.055,
+                0.01,
+                -0.065
+              ]
+            },
+            {
+              "id": "striker-shim",
+              "partId": "body.structure.door_latch_striker_shim_lh",
+              "position": [
+                -0.767450012,
+                0.551,
+                -3.324050293
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.055,
+                0.01,
+                -0.065
+              ]
+            },
+            {
+              "id": "striker-land",
+              "partId": "body.structure.back_latch_striker_land",
+              "position": [
+                -0.767450005,
+                0.550999999,
+                -3.321550012
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.035,
+                0.04
+              ]
+            },
+            {
+              "id": "striker-screw-1",
+              "partId": "body.structure.back_latch_striker_screw",
+              "position": [
+                -0.76745,
+                0.531,
+                -3.33047
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.07,
+                -0.0375,
+                -0.075
+              ]
+            },
+            {
+              "id": "striker-screw-2",
+              "partId": "body.structure.back_latch_striker_screw",
+              "position": [
+                -0.76745,
+                0.571,
+                -3.32763
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0.0375,
+                -0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stops",
+          "title": "Направляющие и резиновый упор",
+          "instances": [
+            {
+              "id": "lower-stop",
+              "partId": "body.structure.back_latch_lower_stop",
+              "position": [
+                -0.671449989,
+                0.488000005,
+                -3.359345794
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0.07
+              ]
+            },
+            {
+              "id": "female-stop",
+              "partId": "body.structure.back_latch_female_stop",
+              "position": [
+                -0.739449978,
+                0.494000003,
+                -3.359168649
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                -0.06,
+                -0.05
+              ]
+            },
+            {
+              "id": "male-stop",
+              "partId": "body.structure.back_latch_male_stop",
+              "position": [
+                -0.739450008,
+                0.494000018,
+                -3.343462825
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.065,
+                -0.06,
+                0.07
+              ]
+            },
+            {
+              "id": "female-screw-1",
+              "partId": "body.structure.back_latch_locator_screw",
+              "position": [
+                -0.75245,
+                0.494,
+                -3.359331162
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                -0.035,
+                0.07
+              ]
+            },
+            {
+              "id": "female-screw-2",
+              "partId": "body.structure.back_latch_locator_screw",
+              "position": [
+                -0.72645,
+                0.494,
+                -3.359034819
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.035,
+                -0.035,
+                0.07
+              ]
+            },
+            {
+              "id": "male-screw-1",
+              "partId": "body.structure.back_latch_locator_screw",
+              "position": [
+                -0.75095,
+                0.494,
+                -3.339262799
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.035,
+                -0.035,
+                -0.07
+              ]
+            },
+            {
+              "id": "male-screw-2",
+              "partId": "body.structure.back_latch_locator_screw",
+              "position": [
+                -0.72795,
+                0.494,
+                -3.339262799
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.035,
+                -0.035,
+                -0.07
+              ]
+            },
+            {
+              "id": "locator-land",
+              "partId": "body.structure.back_latch_locator_land",
+              "position": [
+                -0.739450008,
+                0.494000003,
+                -3.333712816
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                -0.06,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-context",
+          "title": "Существующие кузовные панели и усилители",
+          "instances": [
+            {
+              "id": "existing-0",
+              "partId": "body.structure.back_door_outer_panel",
+              "position": [
+                -0.10345,
+                0.796500012,
+                -3.281939626
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.28
+              ]
+            },
+            {
+              "id": "existing-1",
+              "partId": "body.structure.back_door_inner_panel",
+              "position": [
+                -0.10345,
+                0.796499997,
+                -3.260500908
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.06,
+                0.24
+              ]
+            },
+            {
+              "id": "existing-2",
+              "partId": "body.structure.back_door_latch_reinforcement",
+              "position": [
+                -0.767450005,
+                0.550999999,
+                -3.402451754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.04,
+                0.14
+              ]
+            },
+            {
+              "id": "existing-3",
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.26,
+                0.02,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "mounting-face",
+        "gasket",
+        "carrier",
+        "case",
+        "cover",
+        "connector",
+        "latch-screw-1",
+        "latch-screw-2",
+        "latch-screw-3",
+        "striker-plate",
+        "striker-bar",
+        "striker-shim",
+        "striker-land",
+        "striker-screw-1",
+        "striker-screw-2",
+        "lower-stop",
+        "female-stop",
+        "male-stop",
+        "female-screw-1",
+        "female-screw-2",
+        "male-screw-1",
+        "male-screw-2",
+        "locator-land"
+      ]
     }
   ]
 }

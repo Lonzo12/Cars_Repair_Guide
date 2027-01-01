@@ -50,6 +50,7 @@ for p in data['probes']:
 assert ray(inner,cx,568),'central bridge missing'
 for x,y in data['datum']['hinges']:
  for dy in (-17,17):assert not ray(inner,x,y+dy),('RH bolt hole blocked',x,y+dy)
+for dx,dy in [(8,-18),(-7,0),(8,18)]:assert not ray(inner,cx-664+dx,551+dy),'blocked latch mounting bore'
 assert not ray(inner,cx+646,610),'blocked check strap passage'
 for dy in (-19,19):assert not ray(inner,cx+646,610+dy),'blocked check mount'
 for n in ('hinge-reinforcement-upper','hinge-reinforcement-lower','latch-reinforcement','upper-reinforcement','lower-reinforcement','window-seat'):assert load(n)

@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const column=getAssembly(vid,'steering_column'),upper=getAssembly(vid,'steering_column_upper'),wheel=getAssembly(vid,'steering_wheel'),car=getAssembly(vid,'vehicle_systems');
-for(const [a,n,v,u] of [[column,88,73,48],[upper,43,34,30],[wheel,6,2,5],[car,5983,3076,2610]]){assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u)}
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2722);const newParts=parts.filter(p=>p.id.startsWith('engine.steering.column_'));assert.equal(newParts.length,46);
+for(const [a,n,v,u] of [[column,88,73,48],[upper,43,34,30],[wheel,6,2,5],[car,6006,3088,2624]]){assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u)}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2736);const newParts=parts.filter(p=>p.id.startsWith('engine.steering.column_'));assert.equal(newParts.length,46);
 for(const p of newParts){assert.equal(partGroup(p).id,'steering');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(column);
 for(const i of all){const v=whole.find(x=>x.id==='steering-column/'+i.id);assert(v,i.id);assert.equal(v.partId,i.partId);assert.deepEqual(v.position,i.position);assert.deepEqual(v.rotation,i.rotation)}

@@ -3,10 +3,10 @@ import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),fascia=getAssembly(vid,'body_front_fascia');
 const grille=getAssembly(vid,'body_front_grille'),bumper=getAssembly(vid,'body_front_bumper'),reinforcement=getAssembly(vid,'body_front_bumper_reinforcement');
-for(const [a,n,v,u] of [[fascia,51,44,31],[grille,13,13,9],[bumper,38,31,22],[reinforcement,24,24,14],[car,5983,3076,2610]]){
+for(const [a,n,v,u] of [[fascia,51,44,31],[grille,13,13,9],[bumper,38,31,22],[reinforcement,24,24,14],[car,6006,3088,2624]]){
  assert.equal(validateAssembly(vid,a),n);assert.equal(a.initialVisible.length,v);assert.equal(new Set(assemblyInstances(a).map(i=>i.partId)).size,u);assert(assemblyPresentation(a).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2722);
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2736);
 const np=parts.filter(p=>p.id.startsWith('body.structure.fascia_'));assert.equal(np.length,24);
 for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(fascia);

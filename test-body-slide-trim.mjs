@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
 const car=getAssembly(vid,'vehicle_systems'),a=getAssembly(vid,'body_slide_trims'),r=getAssembly(vid,'body_slide_trim_rh'),l=getAssembly(vid,'body_slide_trim_lh');
-for(const [x,n,v,u] of [[a,60,56,27],[r,30,28,20],[l,30,28,20],[car,5983,3076,2610]]){
+for(const [x,n,v,u] of [[a,60,56,27],[r,30,28,20],[l,30,28,20],[car,6006,3088,2624]]){
  assert.equal(validateAssembly(vid,x),n);assert.equal(x.initialVisible.length,v);assert.equal(new Set(assemblyInstances(x).map(i=>i.partId)).size,u);assert(assemblyPresentation(x).mirrorX);
 }
-const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2722);const np=parts.filter(p=>p.id.startsWith('body.structure.slide_trim_'));assert.equal(np.length,8);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
+const parts=filterParts(getVehicle(vid));assert.equal(parts.length,2736);const np=parts.filter(p=>p.id.startsWith('body.structure.slide_trim_'));assert.equal(np.length,8);for(const p of np){assert.equal(partGroup(p).id,'structure');assert(p.geometryCertainty.includes('оценочные'))}
 const whole=assemblyInstances(car),all=assemblyInstances(a);
 for(const x of [a,r,l])for(const i of assemblyInstances(x)){const key='body-slide-trim/'+i.id,v=whole.find(x=>x.id===(car.physicalAliases[key]||key));assert(v,i.id);assert.equal(v.partId,i.partId);assert.deepEqual(v.position,i.position);assert.deepEqual(v.rotation,i.rotation)}
 assert.equal(all.filter(i=>i.id.startsWith('existing-')).length,30);
@@ -26,5 +26,5 @@ try{
  await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(28);await p.context().setOffline(false);
  await p.goto(root+'/'+partHref(vid,'body.structure.slide_trim_cloth_rh'));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');assert.deepEqual(errors,[]);
- console.log('BODY_SLIDE_TRIM_BROWSER_PASS: 2722 catalogue models, 8 new; 30 physical and 30 canonical contexts; real handle/switch openings, separate upholstery, handed assembly and explode, mobile/offline');
+ console.log('BODY_SLIDE_TRIM_BROWSER_PASS: 2736 catalogue models, 8 new; 30 physical and 30 canonical contexts; real handle/switch openings, separate upholstery, handed assembly and explode, mobile/offline');
 }finally{await browser.close()}

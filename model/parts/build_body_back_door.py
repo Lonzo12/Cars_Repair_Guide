@@ -149,7 +149,10 @@ hinge_sites=[(CX+642,775),(CX+654,505)]
 for x,y in hinge_sites:
  for dy in (-17,17):
   cut(inn,zhole('_right_hinge_mount_bore',x,y+dy,4.6))
-for dy in (-15,15):cut(inn,zhole('_left_latch_mount_bore',CX-664,551+dy,4))
+latch_mounts=[(8,-18),(-7,0),(8,18)]
+for dx,dy in latch_mounts:cut(inn,zhole('_left_latch_mount_bore',CX-664+dx,551+dy,3.7))
+cut(inn,zhole('_lower_buffer_stem_bore',CX-568,488,5.5))
+for xx in (CX-636-13,CX-636+13):cut(inn,zhole('_rear_locator_mount',xx,494,3.7))
 rr_cut(inn,'_rear_check_strap_passage',CX+646,610,34,15,4)
 for dy in (-19,19):cut(inn,zhole('_rear_check_mount_bore',CX+646,610+dy,3.8))
 finish('inner-panel',[inn],ref,'Внутренняя штампованная панель задней двери с технологическими проёмами','Back door inner pressing with real service openings','shell',ex=(0,.06,.24))
@@ -204,7 +207,7 @@ def reinforce_plate(n,x,y,w,h,holes,mat):
 for n,(x,y) in zip(('upper','lower'),hinge_sites):
  q=reinforce_plate('back-door.right_'+n+'_hinge_internal_doubler',x,y,24 if n=='lower' else 36,65,[(0,-17,4.6),(0,17,4.6)],rein)
  finish('hinge-reinforcement-'+n,[q],ref,'Усилительная пластина '+('верхней' if n=='upper' else 'нижней')+' правой петли','RH '+n+' hinge internal reinforcement plate','reinforcement',ex=(.16,.05,.12))
-q=reinforce_plate('back-door.left_latch_internal_doubler',CX-664,551,35,67,[(0,-15,4.0),(0,15,4.0)],rein)
+q=reinforce_plate('back-door.left_latch_internal_doubler',CX-664,551,35,67,[(8,-18,3.7),(-7,0,3.7),(8,18,3.7)],rein)
 finish('latch-reinforcement',[q],ref,'Внутреннее усиление левого края под замок','LH latch internal reinforcement plate','reinforcement',ex=(-.16,.04,.14))
 (P/'body_back_door_positions.json').write_text(json.dumps(dict(assets=assets,instances=instances,probes=probes,window=window,innerWindow=inner_window,datum=dict(cx=CX,hinges=hinge_sites,latch=[CX-664,551],outerHandle=[CX-523,602],wiper=[CX+83,615],licence=[CX,515])),ensure_ascii=False,indent=2)+'\n')
 print('BODY_BACK_DOOR_ASSETS',len(assets),'PHYSICAL',len(instances))
