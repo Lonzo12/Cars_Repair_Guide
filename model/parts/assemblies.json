@@ -197256,6 +197256,847 @@
         "clip-1-lh",
         "clip-2-lh"
       ]
+    },
+    {
+      "id": "body_roof_side_trim",
+      "title": "Задняя верхняя отделка салона Toyota Raum EXZ10",
+      "subtitle": "Окантовки боковых стёкол · съёмные крышки · фиксаторы",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция EXZ10 по EPC и фото снятых правой и левой облицовок: широкий контур бокового стекла, полая обратная сторона, узкий проход и отдельная крышка, крепёжные гнёзда. Размеры, цвет, форма отверстий, число и посадка фиксаторов оценочные, не заводская CAD; механизм ремня не реконструирован. Варианты крышек 46020-B1 применимы не ко всем комплектациям; уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/inside-trim-board-door-opening-trim-moulding-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/980/980946e8e8832304fd98ded9faa3558f.png",
+        "https://static.baza.farpost.ru/v/1715725278700_block",
+        "https://static.baza.farpost.ru/v/1761334666812_block",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6401/illustration/640244F"
+      ],
+      "direction": [
+        1.3,
+        0.5,
+        0.85
+      ],
+      "groups": [
+        {
+          "id": "rh-panels",
+          "title": "Окантовки и крышки, RH",
+          "instances": [
+            {
+              "id": "garnish-rh",
+              "partId": "body.structure.roof_side_trim_garnish_rh",
+              "position": [
+                0.608702898,
+                0.865500033,
+                -2.942645669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "cover-rh",
+              "partId": "body.structure.roof_side_trim_cover_rh",
+              "position": [
+                0.624650389,
+                0.824000001,
+                -3.253999949
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.24,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-hardware",
+          "title": "Фиксаторы облицовки, RH",
+          "instances": [
+            {
+              "id": "clip-1-rh",
+              "partId": "body.structure.pillar_trim_clip",
+              "position": [
+                0.652224197951839,
+                0.757,
+                -2.6
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "clip-2-rh",
+              "partId": "body.structure.pillar_trim_clip",
+              "position": [
+                0.6287233502342496,
+                0.7000000000000001,
+                -3.323
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующие боковина, стекло и боковая балка крыши, RH",
+          "instances": [
+            {
+              "id": "existing-quarter-rh",
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.26,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "existing-glass-rh",
+              "partId": "body.structure.quarter_glass_rh",
+              "position": [
+                0.648714304,
+                0.872499973,
+                -2.991688371
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "existing-dam-rh",
+              "partId": "body.structure.quarter_glass_dam_rh",
+              "position": [
+                0.644874334,
+                0.872500002,
+                -2.992020011
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "existing-roof-rail-rh",
+              "partId": "body.structure.side_roof_rail_rh",
+              "position": [
+                0.581649989,
+                1.142500818,
+                -2.107479095
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.18,
+                0
+              ]
+            },
+            {
+              "id": "existing-rear-seal-rh",
+              "partId": "body.structure.aperture_seal_rear_rh",
+              "position": [
+                0.559115082,
+                0.669722594,
+                -2.053408504
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.24,
+                0,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-panels",
+          "title": "Окантовки и крышки, LH",
+          "instances": [
+            {
+              "id": "garnish-lh",
+              "partId": "body.structure.roof_side_trim_garnish_lh",
+              "position": [
+                -0.816530257,
+                0.865500033,
+                -2.942645669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "cover-lh",
+              "partId": "body.structure.roof_side_trim_cover_lh",
+              "position": [
+                -0.83155039,
+                0.824000001,
+                -3.253999949
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.24,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-hardware",
+          "title": "Фиксаторы облицовки, LH",
+          "instances": [
+            {
+              "id": "clip-1-lh",
+              "partId": "body.structure.pillar_trim_clip",
+              "position": [
+                -0.859124197951839,
+                0.757,
+                -2.6
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "clip-2-lh",
+              "partId": "body.structure.pillar_trim_clip",
+              "position": [
+                -0.8356233502342498,
+                0.7000000000000001,
+                -3.323
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующие боковина, стекло и боковая балка крыши, LH",
+          "instances": [
+            {
+              "id": "existing-quarter-lh",
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.26,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "existing-glass-lh",
+              "partId": "body.structure.quarter_glass_lh",
+              "position": [
+                -0.855955631,
+                0.872499973,
+                -2.991688371
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "existing-dam-lh",
+              "partId": "body.structure.quarter_glass_dam_lh",
+              "position": [
+                -0.852157444,
+                0.872500002,
+                -2.992015481
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "existing-roof-rail-lh",
+              "partId": "body.structure.side_roof_rail_lh",
+              "position": [
+                -0.788550019,
+                1.142500818,
+                -2.107479095
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.18,
+                0
+              ]
+            },
+            {
+              "id": "existing-rear-seal-lh",
+              "partId": "body.structure.aperture_seal_rear_lh",
+              "position": [
+                -0.756892055,
+                0.669723198,
+                -2.053408504
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.24,
+                0,
+                -0.06
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "garnish-rh",
+        "cover-rh",
+        "clip-1-rh",
+        "clip-2-rh",
+        "garnish-lh",
+        "cover-lh",
+        "clip-1-lh",
+        "clip-2-lh"
+      ]
+    },
+    {
+      "id": "body_roof_side_trim_rh",
+      "title": "Правая окантовка заднего бокового окна",
+      "subtitle": "Окантовки боковых стёкол · съёмные крышки · фиксаторы",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция EXZ10 по EPC и фото снятых правой и левой облицовок: широкий контур бокового стекла, полая обратная сторона, узкий проход и отдельная крышка, крепёжные гнёзда. Размеры, цвет, форма отверстий, число и посадка фиксаторов оценочные, не заводская CAD; механизм ремня не реконструирован. Варианты крышек 46020-B1 применимы не ко всем комплектациям; уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/inside-trim-board-door-opening-trim-moulding-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/980/980946e8e8832304fd98ded9faa3558f.png",
+        "https://static.baza.farpost.ru/v/1715725278700_block",
+        "https://static.baza.farpost.ru/v/1761334666812_block",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6401/illustration/640244F"
+      ],
+      "direction": [
+        1.3,
+        0.4,
+        0.65
+      ],
+      "groups": [
+        {
+          "id": "rh-panels",
+          "title": "Окантовки и крышки, RH",
+          "instances": [
+            {
+              "id": "garnish-rh",
+              "partId": "body.structure.roof_side_trim_garnish_rh",
+              "position": [
+                0.608702898,
+                0.865500033,
+                -2.942645669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "cover-rh",
+              "partId": "body.structure.roof_side_trim_cover_rh",
+              "position": [
+                0.624650389,
+                0.824000001,
+                -3.253999949
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.24,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-hardware",
+          "title": "Фиксаторы облицовки, RH",
+          "instances": [
+            {
+              "id": "clip-1-rh",
+              "partId": "body.structure.pillar_trim_clip",
+              "position": [
+                0.652224197951839,
+                0.757,
+                -2.6
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "clip-2-rh",
+              "partId": "body.structure.pillar_trim_clip",
+              "position": [
+                0.6287233502342496,
+                0.7000000000000001,
+                -3.323
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Существующие боковина, стекло и боковая балка крыши, RH",
+          "instances": [
+            {
+              "id": "existing-quarter-rh",
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.26,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "existing-glass-rh",
+              "partId": "body.structure.quarter_glass_rh",
+              "position": [
+                0.648714304,
+                0.872499973,
+                -2.991688371
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "existing-dam-rh",
+              "partId": "body.structure.quarter_glass_dam_rh",
+              "position": [
+                0.644874334,
+                0.872500002,
+                -2.992020011
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "existing-roof-rail-rh",
+              "partId": "body.structure.side_roof_rail_rh",
+              "position": [
+                0.581649989,
+                1.142500818,
+                -2.107479095
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.18,
+                0
+              ]
+            },
+            {
+              "id": "existing-rear-seal-rh",
+              "partId": "body.structure.aperture_seal_rear_rh",
+              "position": [
+                0.559115082,
+                0.669722594,
+                -2.053408504
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.24,
+                0,
+                -0.06
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "garnish-rh",
+        "cover-rh",
+        "clip-1-rh",
+        "clip-2-rh"
+      ]
+    },
+    {
+      "id": "body_roof_side_trim_lh",
+      "title": "Левая окантовка заднего бокового окна",
+      "subtitle": "Окантовки боковых стёкол · съёмные крышки · фиксаторы",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция EXZ10 по EPC и фото снятых правой и левой облицовок: широкий контур бокового стекла, полая обратная сторона, узкий проход и отдельная крышка, крепёжные гнёзда. Размеры, цвет, форма отверстий, число и посадка фиксаторов оценочные, не заводская CAD; механизм ремня не реконструирован. Варианты крышек 46020-B1 применимы не ко всем комплектациям; уточнять по VIN.",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/inside-trim-board-door-opening-trim-moulding-05-1997-9705",
+        "https://xparts.kbsr.co.jp/catalog/M/980/980946e8e8832304fd98ded9faa3558f.png",
+        "https://static.baza.farpost.ru/v/1715725278700_block",
+        "https://static.baza.farpost.ru/v/1761334666812_block",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6401/illustration/640244F"
+      ],
+      "direction": [
+        -1.3,
+        0.4,
+        0.65
+      ],
+      "groups": [
+        {
+          "id": "lh-panels",
+          "title": "Окантовки и крышки, LH",
+          "instances": [
+            {
+              "id": "garnish-lh",
+              "partId": "body.structure.roof_side_trim_garnish_lh",
+              "position": [
+                -0.816530257,
+                0.865500033,
+                -2.942645669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.06,
+                0
+              ]
+            },
+            {
+              "id": "cover-lh",
+              "partId": "body.structure.roof_side_trim_cover_lh",
+              "position": [
+                -0.83155039,
+                0.824000001,
+                -3.253999949
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.24,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-hardware",
+          "title": "Фиксаторы облицовки, LH",
+          "instances": [
+            {
+              "id": "clip-1-lh",
+              "partId": "body.structure.pillar_trim_clip",
+              "position": [
+                -0.859124197951839,
+                0.757,
+                -2.6
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "clip-2-lh",
+              "partId": "body.structure.pillar_trim_clip",
+              "position": [
+                -0.8356233502342498,
+                0.7000000000000001,
+                -3.323
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Существующие боковина, стекло и боковая балка крыши, LH",
+          "instances": [
+            {
+              "id": "existing-quarter-lh",
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.26,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "existing-glass-lh",
+              "partId": "body.structure.quarter_glass_lh",
+              "position": [
+                -0.855955631,
+                0.872499973,
+                -2.991688371
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0.14,
+                0
+              ]
+            },
+            {
+              "id": "existing-dam-lh",
+              "partId": "body.structure.quarter_glass_dam_lh",
+              "position": [
+                -0.852157444,
+                0.872500002,
+                -2.992015481
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "existing-roof-rail-lh",
+              "partId": "body.structure.side_roof_rail_lh",
+              "position": [
+                -0.788550019,
+                1.142500818,
+                -2.107479095
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.18,
+                0
+              ]
+            },
+            {
+              "id": "existing-rear-seal-lh",
+              "partId": "body.structure.aperture_seal_rear_lh",
+              "position": [
+                -0.756892055,
+                0.669723198,
+                -2.053408504
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.24,
+                0,
+                -0.06
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "garnish-lh",
+        "cover-lh",
+        "clip-1-lh",
+        "clip-2-lh"
+      ]
     }
   ]
 }

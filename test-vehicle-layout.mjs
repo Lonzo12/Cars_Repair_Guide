@@ -4,10 +4,10 @@ function box(i){let b=memo.get(i.partId);if(!b){let f=fs.readFileSync(parts.get(
 
 const a=getAssembly(vid,'vehicle_systems'),all=assemblyInstances(a),visible=all.filter(i=>a.initialVisible.includes(i.id));
 const under=getAssembly(vid,'underbody_fuel_exhaust'),linesAssembly=getAssembly(vid,'fuel_long_lines');
-assert.equal(validateAssembly(vid,a),5815);assert.equal(new Set(all.map(i=>i.partId)).size,2502);
-assert.equal(a.initialVisible.length,3019);assert.equal(a.sections.length,150);assert.equal(Object.keys(a.physicalAliases).length,381);
+assert.equal(validateAssembly(vid,a),5823);assert.equal(new Set(all.map(i=>i.partId)).size,2506);
+assert.equal(a.initialVisible.length,3023);assert.equal(a.sections.length,152);assert.equal(Object.keys(a.physicalAliases).length,391);
 assert.equal(validateAssembly(vid,under),272);assert.equal(under.initialVisible.length,203);assert.equal(under.sections.length,5);
-assert.equal(validateAssembly(vid,linesAssembly),56);assert.equal(filterParts(getVehicle(vid)).length,2614);
+assert.equal(validateAssembly(vid,linesAssembly),56);assert.equal(filterParts(getVehicle(vid)).length,2618);
 assert.equal(all.filter(i=>i.partId==='engine.exhaust.manifold_exhaust_casting').length,1);
 for(const [alias,canon] of Object.entries(a.physicalAliases)){assert(!all.find(i=>i.id===alias));assert(all.find(i=>i.id===canon))}
 assert.equal(a.sections.find(q=>q.id==='exhaust_system').sharedInstanceIds.length,10);
@@ -21,4 +21,4 @@ const overlaps=[];for(const i of tank)for(const j of exhaust){const b=box(i).int
 const evap=visible.filter(i=>i.id.startsWith('evap_purge_system/')),bay=visible.filter(i=>i.id.startsWith('bay/'));const ev=[];for(const i of evap)for(const j of bay){const b=box(i).intersect(box(j));if(!b.isEmpty()&&Math.min(...b.getSize(new T.Vector3()).toArray())>.002)ev.push([i.id,j.id]);}
 for(let n=0;n<lines.length;n++)for(let m=n+1;m<lines.length;m++){const i=lines[n],j=lines[m];if(box(i).intersectsBox(box(j)))routePairs.push([i.id,j.id]);}
 const guards=visible.filter(i=>i.id.startsWith('fuel_long_lines/protector-')&&i.id.split('/').at(-1).split('-').length===2);for(const i of lines)for(const j of guards)if(box(i).intersectsBox(box(j)))guardPairs.push([i.id,j.id]);
-if(process.argv.includes('--json'))console.log(JSON.stringify({lines:results,tankExhaust:overlaps,evapBay:ev,routePairs,guardPairs},null,2));else console.log('VEHICLE_LAYOUT_PASS: 5815/2502 systems, 3019 overview, 150 sections, 381 canonical aliases, tank/exhaust and line placement candidates; illustrative flap coordinates');
+if(process.argv.includes('--json'))console.log(JSON.stringify({lines:results,tankExhaust:overlaps,evapBay:ev,routePairs,guardPairs},null,2));else console.log('VEHICLE_LAYOUT_PASS: 5823/2506 systems, 3023 overview, 152 sections, 391 canonical aliases, tank/exhaust and line placement candidates; illustrative flap coordinates');
