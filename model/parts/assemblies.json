@@ -302391,6 +302391,1540 @@
         "front-belt-retractor-lh-stud",
         "front-belt-retractor-lh-nut"
       ]
+    },
+    {
+      "id": "body_rear_belt_retractors",
+      "title": "Катушки задних ремней безопасности Toyota Raum",
+      "subtitle": "Каркасы · лента катушки · наружные кожухи · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция наружного вида задних катушек Toyota Raum EXZ10. Каталожные и контрактные предложения подтверждают задние наружные трёхточечные сборки 73360-46020-C0 и 73370-46020-C0, более ранние номера 73360-46010/73370-46010; точный период и цвет по VIN не подтверждены. Руководство, стр. 149, показывает задний ремень у переднего края боковой отделки багажника. Каркасы, видимая намотанная лента, непрозрачные кожухи, условные крепления, их внешние формы и положение за облицовкой оценочные; точные конструкции и отдельные номера компонентов не подтверждены. Внутренние механизмы, рабочие характеристики, усилия и обслуживание не моделировались. Не заводская CAD и не инструкция по ремонту.",
+      "sources": [
+        "https://yoshiparts.com/parts/toyota-7337046010B0",
+        "https://www.farpost.ru/zapchasti/%2B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%2B%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8/model/toyota%2Braum/engine/5efe/",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=149"
+      ],
+      "direction": [
+        1.4,
+        0.4,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-frame",
+          "title": "Правая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-frame",
+              "partId": "body.structure.rear_belt_retractor_frame_rh",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-reel",
+          "title": "Правая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-reel",
+              "partId": "body.structure.rear_belt_retractor_reel",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guards",
+          "title": "Правая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-guard-dark",
+              "partId": "body.structure.rear_belt_retractor_guard_dark",
+              "position": [
+                0.64455,
+                0.385,
+                -2.736
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                -0.075
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-rh-guard-light",
+              "partId": "body.structure.rear_belt_retractor_guard_light",
+              "position": [
+                0.64455,
+                0.385,
+                -2.68
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Правая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-support",
+              "partId": "body.structure.rear_belt_retractor_support_rh",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-rh-bolt",
+              "partId": "body.structure.rear_belt_retractor_bolt",
+              "position": [
+                0.67024,
+                0.434,
+                -2.704
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-frame",
+          "title": "Левая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-frame",
+              "partId": "body.structure.rear_belt_retractor_frame_lh",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-reel",
+          "title": "Левая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-reel",
+              "partId": "body.structure.rear_belt_retractor_reel",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guards",
+          "title": "Левая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-guard-dark",
+              "partId": "body.structure.rear_belt_retractor_guard_dark",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.68
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-lh-guard-light",
+              "partId": "body.structure.rear_belt_retractor_guard_light",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.736
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                -0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Левая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-support",
+              "partId": "body.structure.rear_belt_retractor_support_lh",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-lh-bolt",
+              "partId": "body.structure.rear_belt_retractor_bolt",
+              "position": [
+                -0.87714,
+                0.434,
+                -2.704
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-belt-retractor-rh-frame",
+        "rear-belt-retractor-rh-reel",
+        "rear-belt-retractor-rh-guard-dark",
+        "rear-belt-retractor-rh-guard-light",
+        "rear-belt-retractor-rh-support",
+        "rear-belt-retractor-rh-bolt",
+        "rear-belt-retractor-lh-frame",
+        "rear-belt-retractor-lh-reel",
+        "rear-belt-retractor-lh-guard-dark",
+        "rear-belt-retractor-lh-guard-light",
+        "rear-belt-retractor-lh-support",
+        "rear-belt-retractor-lh-bolt"
+      ]
+    },
+    {
+      "id": "body_rear_belt_retractor_rh",
+      "title": "Правая сторона: катушка заднего ремня",
+      "subtitle": "Каркасы · лента катушки · наружные кожухи · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция наружного вида задних катушек Toyota Raum EXZ10. Каталожные и контрактные предложения подтверждают задние наружные трёхточечные сборки 73360-46020-C0 и 73370-46020-C0, более ранние номера 73360-46010/73370-46010; точный период и цвет по VIN не подтверждены. Руководство, стр. 149, показывает задний ремень у переднего края боковой отделки багажника. Каркасы, видимая намотанная лента, непрозрачные кожухи, условные крепления, их внешние формы и положение за облицовкой оценочные; точные конструкции и отдельные номера компонентов не подтверждены. Внутренние механизмы, рабочие характеристики, усилия и обслуживание не моделировались. Не заводская CAD и не инструкция по ремонту.",
+      "sources": [
+        "https://yoshiparts.com/parts/toyota-7337046010B0",
+        "https://www.farpost.ru/zapchasti/%2B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%2B%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8/model/toyota%2Braum/engine/5efe/",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=149"
+      ],
+      "direction": [
+        -1.4,
+        0.45,
+        1.15
+      ],
+      "groups": [
+        {
+          "id": "rh-frame",
+          "title": "Правая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-frame",
+              "partId": "body.structure.rear_belt_retractor_frame_rh",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-reel",
+          "title": "Правая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-reel",
+              "partId": "body.structure.rear_belt_retractor_reel",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guards",
+          "title": "Правая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-guard-dark",
+              "partId": "body.structure.rear_belt_retractor_guard_dark",
+              "position": [
+                0.64455,
+                0.385,
+                -2.736
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                -0.075
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-rh-guard-light",
+              "partId": "body.structure.rear_belt_retractor_guard_light",
+              "position": [
+                0.64455,
+                0.385,
+                -2.68
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Правая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-support",
+              "partId": "body.structure.rear_belt_retractor_support_rh",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-rh-bolt",
+              "partId": "body.structure.rear_belt_retractor_bolt",
+              "position": [
+                0.67024,
+                0.434,
+                -2.704
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-belt-retractor-rh-frame",
+        "rear-belt-retractor-rh-reel",
+        "rear-belt-retractor-rh-guard-dark",
+        "rear-belt-retractor-rh-guard-light",
+        "rear-belt-retractor-rh-support",
+        "rear-belt-retractor-rh-bolt"
+      ]
+    },
+    {
+      "id": "body_rear_belt_retractor_mounted_rh",
+      "title": "Правая сторона: катушка в задней четверти кузова",
+      "subtitle": "Каркасы · лента катушки · наружные кожухи · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция наружного вида задних катушек Toyota Raum EXZ10. Каталожные и контрактные предложения подтверждают задние наружные трёхточечные сборки 73360-46020-C0 и 73370-46020-C0, более ранние номера 73360-46010/73370-46010; точный период и цвет по VIN не подтверждены. Руководство, стр. 149, показывает задний ремень у переднего края боковой отделки багажника. Каркасы, видимая намотанная лента, непрозрачные кожухи, условные крепления, их внешние формы и положение за облицовкой оценочные; точные конструкции и отдельные номера компонентов не подтверждены. Внутренние механизмы, рабочие характеристики, усилия и обслуживание не моделировались. Не заводская CAD и не инструкция по ремонту.",
+      "sources": [
+        "https://yoshiparts.com/parts/toyota-7337046010B0",
+        "https://www.farpost.ru/zapchasti/%2B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%2B%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8/model/toyota%2Braum/engine/5efe/",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=149"
+      ],
+      "direction": [
+        -1.4,
+        0.3,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-frame",
+          "title": "Правая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-frame",
+              "partId": "body.structure.rear_belt_retractor_frame_rh",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-reel",
+          "title": "Правая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-reel",
+              "partId": "body.structure.rear_belt_retractor_reel",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guards",
+          "title": "Правая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-guard-dark",
+              "partId": "body.structure.rear_belt_retractor_guard_dark",
+              "position": [
+                0.64455,
+                0.385,
+                -2.736
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                -0.075
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-rh-guard-light",
+              "partId": "body.structure.rear_belt_retractor_guard_light",
+              "position": [
+                0.64455,
+                0.385,
+                -2.68
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Правая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-support",
+              "partId": "body.structure.rear_belt_retractor_support_rh",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-rh-bolt",
+              "partId": "body.structure.rear_belt_retractor_bolt",
+              "position": [
+                0.67024,
+                0.434,
+                -2.704
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Правая сторона: задняя четверть и облицовка",
+          "instances": [
+            {
+              "id": "existing-quarter-rh",
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-trim-rh",
+              "partId": "body.structure.deck_side_board_rh",
+              "position": [
+                0.389804095,
+                0.451999992,
+                -2.912500024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-garnish-rh",
+              "partId": "body.structure.roof_side_trim_garnish_rh",
+              "position": [
+                0.608702898,
+                0.865500033,
+                -2.942645669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-belt-retractor-rh-frame",
+        "rear-belt-retractor-rh-reel",
+        "rear-belt-retractor-rh-guard-dark",
+        "rear-belt-retractor-rh-guard-light",
+        "rear-belt-retractor-rh-support",
+        "rear-belt-retractor-rh-bolt",
+        "existing-quarter-rh"
+      ]
+    },
+    {
+      "id": "body_rear_belt_retractor_lh",
+      "title": "Левая сторона: катушка заднего ремня",
+      "subtitle": "Каркасы · лента катушки · наружные кожухи · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция наружного вида задних катушек Toyota Raum EXZ10. Каталожные и контрактные предложения подтверждают задние наружные трёхточечные сборки 73360-46020-C0 и 73370-46020-C0, более ранние номера 73360-46010/73370-46010; точный период и цвет по VIN не подтверждены. Руководство, стр. 149, показывает задний ремень у переднего края боковой отделки багажника. Каркасы, видимая намотанная лента, непрозрачные кожухи, условные крепления, их внешние формы и положение за облицовкой оценочные; точные конструкции и отдельные номера компонентов не подтверждены. Внутренние механизмы, рабочие характеристики, усилия и обслуживание не моделировались. Не заводская CAD и не инструкция по ремонту.",
+      "sources": [
+        "https://yoshiparts.com/parts/toyota-7337046010B0",
+        "https://www.farpost.ru/zapchasti/%2B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%2B%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8/model/toyota%2Braum/engine/5efe/",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=149"
+      ],
+      "direction": [
+        1.4,
+        0.45,
+        1.15
+      ],
+      "groups": [
+        {
+          "id": "lh-frame",
+          "title": "Левая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-frame",
+              "partId": "body.structure.rear_belt_retractor_frame_lh",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-reel",
+          "title": "Левая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-reel",
+              "partId": "body.structure.rear_belt_retractor_reel",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guards",
+          "title": "Левая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-guard-dark",
+              "partId": "body.structure.rear_belt_retractor_guard_dark",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.68
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-lh-guard-light",
+              "partId": "body.structure.rear_belt_retractor_guard_light",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.736
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                -0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Левая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-support",
+              "partId": "body.structure.rear_belt_retractor_support_lh",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-lh-bolt",
+              "partId": "body.structure.rear_belt_retractor_bolt",
+              "position": [
+                -0.87714,
+                0.434,
+                -2.704
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-belt-retractor-lh-frame",
+        "rear-belt-retractor-lh-reel",
+        "rear-belt-retractor-lh-guard-dark",
+        "rear-belt-retractor-lh-guard-light",
+        "rear-belt-retractor-lh-support",
+        "rear-belt-retractor-lh-bolt"
+      ]
+    },
+    {
+      "id": "body_rear_belt_retractor_mounted_lh",
+      "title": "Левая сторона: катушка в задней четверти кузова",
+      "subtitle": "Каркасы · лента катушки · наружные кожухи · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция наружного вида задних катушек Toyota Raum EXZ10. Каталожные и контрактные предложения подтверждают задние наружные трёхточечные сборки 73360-46020-C0 и 73370-46020-C0, более ранние номера 73360-46010/73370-46010; точный период и цвет по VIN не подтверждены. Руководство, стр. 149, показывает задний ремень у переднего края боковой отделки багажника. Каркасы, видимая намотанная лента, непрозрачные кожухи, условные крепления, их внешние формы и положение за облицовкой оценочные; точные конструкции и отдельные номера компонентов не подтверждены. Внутренние механизмы, рабочие характеристики, усилия и обслуживание не моделировались. Не заводская CAD и не инструкция по ремонту.",
+      "sources": [
+        "https://yoshiparts.com/parts/toyota-7337046010B0",
+        "https://www.farpost.ru/zapchasti/%2B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%2B%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8/model/toyota%2Braum/engine/5efe/",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=149"
+      ],
+      "direction": [
+        1.4,
+        0.3,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "lh-frame",
+          "title": "Левая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-frame",
+              "partId": "body.structure.rear_belt_retractor_frame_lh",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-reel",
+          "title": "Левая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-reel",
+              "partId": "body.structure.rear_belt_retractor_reel",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guards",
+          "title": "Левая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-guard-dark",
+              "partId": "body.structure.rear_belt_retractor_guard_dark",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.68
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-lh-guard-light",
+              "partId": "body.structure.rear_belt_retractor_guard_light",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.736
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                -0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Левая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-support",
+              "partId": "body.structure.rear_belt_retractor_support_lh",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-lh-bolt",
+              "partId": "body.structure.rear_belt_retractor_bolt",
+              "position": [
+                -0.87714,
+                0.434,
+                -2.704
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Левая сторона: задняя четверть и облицовка",
+          "instances": [
+            {
+              "id": "existing-quarter-lh",
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-trim-lh",
+              "partId": "body.structure.deck_side_board_lh",
+              "position": [
+                -0.596704096,
+                0.451999992,
+                -2.912500024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-garnish-lh",
+              "partId": "body.structure.roof_side_trim_garnish_lh",
+              "position": [
+                -0.816530257,
+                0.865500033,
+                -2.942645669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-belt-retractor-lh-frame",
+        "rear-belt-retractor-lh-reel",
+        "rear-belt-retractor-lh-guard-dark",
+        "rear-belt-retractor-lh-guard-light",
+        "rear-belt-retractor-lh-support",
+        "rear-belt-retractor-lh-bolt",
+        "existing-quarter-lh"
+      ]
+    },
+    {
+      "id": "body_rear_belt_retractors_mounted",
+      "title": "Две катушки задних ремней в задних четвертях кузова",
+      "subtitle": "Каркасы · лента катушки · наружные кожухи · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция наружного вида задних катушек Toyota Raum EXZ10. Каталожные и контрактные предложения подтверждают задние наружные трёхточечные сборки 73360-46020-C0 и 73370-46020-C0, более ранние номера 73360-46010/73370-46010; точный период и цвет по VIN не подтверждены. Руководство, стр. 149, показывает задний ремень у переднего края боковой отделки багажника. Каркасы, видимая намотанная лента, непрозрачные кожухи, условные крепления, их внешние формы и положение за облицовкой оценочные; точные конструкции и отдельные номера компонентов не подтверждены. Внутренние механизмы, рабочие характеристики, усилия и обслуживание не моделировались. Не заводская CAD и не инструкция по ремонту.",
+      "sources": [
+        "https://yoshiparts.com/parts/toyota-7337046010B0",
+        "https://www.farpost.ru/zapchasti/%2B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%2B%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8/model/toyota%2Braum/engine/5efe/",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=149"
+      ],
+      "direction": [
+        1.4,
+        0.4,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-frame",
+          "title": "Правая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-frame",
+              "partId": "body.structure.rear_belt_retractor_frame_rh",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-reel",
+          "title": "Правая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-reel",
+              "partId": "body.structure.rear_belt_retractor_reel",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guards",
+          "title": "Правая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-guard-dark",
+              "partId": "body.structure.rear_belt_retractor_guard_dark",
+              "position": [
+                0.64455,
+                0.385,
+                -2.736
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                -0.075
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-rh-guard-light",
+              "partId": "body.structure.rear_belt_retractor_guard_light",
+              "position": [
+                0.64455,
+                0.385,
+                -2.68
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Правая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-support",
+              "partId": "body.structure.rear_belt_retractor_support_rh",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-rh-bolt",
+              "partId": "body.structure.rear_belt_retractor_bolt",
+              "position": [
+                0.67024,
+                0.434,
+                -2.704
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Правая сторона: задняя четверть и облицовка",
+          "instances": [
+            {
+              "id": "existing-quarter-rh",
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-trim-rh",
+              "partId": "body.structure.deck_side_board_rh",
+              "position": [
+                0.389804095,
+                0.451999992,
+                -2.912500024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-garnish-rh",
+              "partId": "body.structure.roof_side_trim_garnish_rh",
+              "position": [
+                0.608702898,
+                0.865500033,
+                -2.942645669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-frame",
+          "title": "Левая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-frame",
+              "partId": "body.structure.rear_belt_retractor_frame_lh",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-reel",
+          "title": "Левая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-reel",
+              "partId": "body.structure.rear_belt_retractor_reel",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guards",
+          "title": "Левая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-guard-dark",
+              "partId": "body.structure.rear_belt_retractor_guard_dark",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.68
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-lh-guard-light",
+              "partId": "body.structure.rear_belt_retractor_guard_light",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.736
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                -0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Левая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-support",
+              "partId": "body.structure.rear_belt_retractor_support_lh",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-lh-bolt",
+              "partId": "body.structure.rear_belt_retractor_bolt",
+              "position": [
+                -0.87714,
+                0.434,
+                -2.704
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Левая сторона: задняя четверть и облицовка",
+          "instances": [
+            {
+              "id": "existing-quarter-lh",
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-trim-lh",
+              "partId": "body.structure.deck_side_board_lh",
+              "position": [
+                -0.596704096,
+                0.451999992,
+                -2.912500024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-garnish-lh",
+              "partId": "body.structure.roof_side_trim_garnish_lh",
+              "position": [
+                -0.816530257,
+                0.865500033,
+                -2.942645669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-belt-retractor-rh-frame",
+        "rear-belt-retractor-rh-reel",
+        "rear-belt-retractor-rh-guard-dark",
+        "rear-belt-retractor-rh-guard-light",
+        "rear-belt-retractor-rh-support",
+        "rear-belt-retractor-rh-bolt",
+        "existing-quarter-rh",
+        "rear-belt-retractor-lh-frame",
+        "rear-belt-retractor-lh-reel",
+        "rear-belt-retractor-lh-guard-dark",
+        "rear-belt-retractor-lh-guard-light",
+        "rear-belt-retractor-lh-support",
+        "rear-belt-retractor-lh-bolt",
+        "existing-quarter-lh"
+      ]
     }
   ]
 }
