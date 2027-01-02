@@ -115,6 +115,7 @@ try{
  await p.locator('[data-isolate-section="body-front-belt-webbing-lh"]').click();await ready(28);
  await p.locator('[data-isolate-section="body-front-floor-carpet"]').click();await ready(23);
  await p.locator('[data-isolate-section="body-parking-cable-cover"]').click();await ready(10);
+ await p.locator('[data-isolate-section="body-rear-floor-carpet"]').click();await ready(45);
  await p.locator('[data-isolate-section="body-rear-center-lap"]').click();await ready(16);
  await p.locator('[data-isolate-section="body-rear-belt-buckles-rh"]').click();await ready(11);
  await p.locator('[data-isolate-section="body-rear-belt-buckles-lh"]').click();await ready(11);
