@@ -2,11 +2,11 @@
 // Update these deliberately when a batch changes the canonical assembly.
 // This fixture is independent of the registry implementation under test.
 export const GLOBAL_COUNTS = Object.freeze({
-  catalog: 3131,
-  physical: 6786,
-  overview: 3482,
-  unique: 3025,
-  sections: 220,
-  aliases: 677,
+  catalog: 3134,
+  physical: 6789,
+  overview: 3485,
+  unique: 3028,
+  sections: 221,
+  aliases: 684,
   mechanical: 1534,
 });

@@ -57912,6 +57912,66 @@
       "geometryCertainty": "Оригинальная учебная реконструкция переднего формованного ковра кузова Toyota Raum EXZ10 SEPA. EPC 5804, рисунок 580379A, подтверждает сборку 58510-46011-B1 для EXZ10 PB/SEPA с 07.1999, отделка F/H/J, тёмно-серая (существует вариант 58510-46021-B1 для холодного климата). Точная комплектация, размеры, форма отверстий, слои и материал не измерены; фото снятого оригинального ковра с указанным артикулом показывает сине-серые волокнистые зоны на изнанке. Три условные зоны подслоя выделены для раздельного просмотра; точные границы и состав не подтверждены, это не отдельные подтверждённые OEM-позиции. Ковёр повторяет оценочный рельеф уже созданного пола с проёмами под крепления и трос, свободными краями возле педалей и кронштейнов. Не заводская CAD, не раскрой или руководство по установке. Подтверждать вариант по VIN.",
       "category": "structure",
       "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.parking_cable_cover_shell",
+      "nameRu": "Кожух троса стояночного тормоза",
+      "nameEn": "Parking brake cable cover",
+      "asset": "public/parts/raum-5efe/body-parking-cable-cover-shell.glb",
+      "variant": "Toyota Raum EXZ10 SEPA 07.1999–2002 тип F; учебная реконструкция",
+      "oemReference": "58269-46010-B2 (замена 58269-46020-B1)",
+      "dimensionsMm": null,
+      "origin": "glTF metres, original vehicle body datum",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/mat-carpet-17761778",
+        "https://storage.megazip.ru/catalog/M/f7b/f7b120d01edca5857568c0141f95b859.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/mat-carpet-05-1997-9705-pb-sepa",
+        "https://yoshiparts.com/parts/toyota-5894146010B2",
+        "https://www.monotaro.com/g/03147224/"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция кожуха троса стояночного тормоза Toyota Raum EXZ10 SEPA. EPC 5804, рисунок 580379A подтверждает три отдельные позиции: тёмно-серый кожух 58269-46010-B2 после 07.1999, съёмную крышку 58941-46010-B2 и клипсу 90467-08144; точный цвет клипсы и применяемость уточнить по VIN. Форма, размеры, положение, профиль клипсы и крепление оценочны по каталожной схеме и виртуальному полу; съёмная крышка и отверстие клипсы смоделированы отдельно. Кожух накрывает условный проём над пластиной; передний проход троса оставлен свободным. Не заводская CAD, не руководство по установке или ремонту тормозов.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.parking_cable_cover_cap",
+      "nameRu": "Заглушка сервисного отверстия кожуха",
+      "nameEn": "Parking brake hole cover",
+      "asset": "public/parts/raum-5efe/body-parking-cable-cover-cap.glb",
+      "variant": "Toyota Raum EXZ10 SEPA 07.1999–2002 тип F; учебная реконструкция",
+      "oemReference": "58941-46010-B2",
+      "dimensionsMm": null,
+      "origin": "glTF metres, original vehicle body datum",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/mat-carpet-17761778",
+        "https://storage.megazip.ru/catalog/M/f7b/f7b120d01edca5857568c0141f95b859.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/mat-carpet-05-1997-9705-pb-sepa",
+        "https://yoshiparts.com/parts/toyota-5894146010B2",
+        "https://www.monotaro.com/g/03147224/"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция кожуха троса стояночного тормоза Toyota Raum EXZ10 SEPA. EPC 5804, рисунок 580379A подтверждает три отдельные позиции: тёмно-серый кожух 58269-46010-B2 после 07.1999, съёмную крышку 58941-46010-B2 и клипсу 90467-08144; точный цвет клипсы и применяемость уточнить по VIN. Форма, размеры, положение, профиль клипсы и крепление оценочны по каталожной схеме и виртуальному полу; съёмная крышка и отверстие клипсы смоделированы отдельно. Кожух накрывает условный проём над пластиной; передний проход троса оставлен свободным. Не заводская CAD, не руководство по установке или ремонту тормозов.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.parking_cable_cover_clip",
+      "nameRu": "Клипса кожуха троса стояночного тормоза",
+      "nameEn": "Parking brake cable cover clip",
+      "asset": "public/parts/raum-5efe/body-parking-cable-cover-clip.glb",
+      "variant": "Toyota Raum EXZ10 SEPA 07.1999–2002 тип F; учебная реконструкция",
+      "oemReference": "90467-08144-B3 · вариант отделки, уточнить по VIN",
+      "dimensionsMm": null,
+      "origin": "glTF metres, original vehicle body datum",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/mat-carpet-17761778",
+        "https://storage.megazip.ru/catalog/M/f7b/f7b120d01edca5857568c0141f95b859.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/mat-carpet-05-1997-9705-pb-sepa",
+        "https://yoshiparts.com/parts/toyota-5894146010B2",
+        "https://www.monotaro.com/g/03147224/"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция кожуха троса стояночного тормоза Toyota Raum EXZ10 SEPA. EPC 5804, рисунок 580379A подтверждает три отдельные позиции: тёмно-серый кожух 58269-46010-B2 после 07.1999, съёмную крышку 58941-46010-B2 и клипсу 90467-08144; точный цвет клипсы и применяемость уточнить по VIN. Форма, размеры, положение, профиль клипсы и крепление оценочны по каталожной схеме и виртуальному полу; съёмная крышка и отверстие клипсы смоделированы отдельно. Кожух накрывает условный проём над пластиной; передний проход троса оставлен свободным. Не заводская CAD, не руководство по установке или ремонту тормозов.",
+      "category": "structure",
+      "minimumTriangles": 24
     }
   ],
   "integration": {
