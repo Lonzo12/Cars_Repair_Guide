@@ -3,6 +3,9 @@ Original handed frames, contoured foam and woven covers; no exact adjuster mecha
 Vehicle datum X positive RH, Y up, Z forward; dimensions educational.
 """
 from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from rear_seat_retainer_stations import stations
 from mathutils.geometry import convex_hull_2d
 P=Path(__file__).resolve().parent
 src=(P/'build_front_seat_cushions.py').read_text().split('# Actual through-apertures')[0]
@@ -172,6 +175,16 @@ for SIDE,LABEL,CXSEAT,W,GUIDE_X,PADREF,COVREF in sides:
   # Additional thin center rear stiffener on the wide frame, behind
   # the seatback transverse springs (not a separate part in the EPC).
   obs.append(hollow_tube('lh.rear_backrest.integral_center_stiffener',[T(0,101,-30.0),T(0,472,-30.0)],4.7,3.1,frame,normal=(1,0,0),N=32))
+ # Illustrative folded tab supports for the catalogued separate rear trim
+ # clips. Real circular holes, no solid placeholders in the stem path.
+ for station,x,s,kind,r in stations(SIDE,W):
+  obs.append(pierced(SIDE+'.trim_clip_pierced_tab_'+station,rr(x,s,18,17,3),[circle(x,s,r,48)],lambda x,s,h:T(x,s,-33.8+h),2.0,frame))
+  dx=8.95 if x>=0 else -8.95
+  if station=='top':
+   q=box(SIDE+'.trim_clip_fold_'+station,T(x,s+8.55,-23.7),(14,1.5,19.6),frame,0)
+  else:
+   q=box(SIDE+'.trim_clip_fold_'+station,T(x+dx,s,-23.7),(1.5,14,19.6),frame,0)
+  q.rotation_euler.x=-TH;obs.append(q)
  finish('frame-'+SIDE,obs,'Каркас '+LABEL+' спинки заднего сиденья (учебная реконструкция)','Original rear seatback frame '+SIDE.upper(),'71017-46010' if SIDE=='rh' else '71018-46020',(0,600,0))
  place('frame-'+SIDE,'frame-'+SIDE,CXSEAT,BZ,SIDE,'frame',[0,0,-.20])
  points=[T(-fw+8.2+(2*fw-16.4)*j/180,7.2*sin(2*pi*j/(21 if SIDE=='lh' else 30))*min(1,j/12,(180-j)/12),-15) for j in range(181)]
@@ -208,6 +221,34 @@ for SIDE,LABEL,CXSEAT,W,GUIDE_X,PADREF,COVREF in sides:
   c=q.data.vertices[loop.vertex_index].co;uvl.data[loop.index].uv=(c.x/.052,c.z/.052)
  guide_openings(q,9.15)
  adjuster_openings(q,fw)
+ # Record the actual rear surface depth around each cap and pierce the
+ # textile. No implication that the unmeasured clip stations are OEM CAD.
+ for station,x,ss,kind,r in stations(SIDE,W):
+  bpy.context.view_layer.update()
+  inv=q.matrix_world.inverted()
+  direction=inv.to_3x3()@Vector(B((0,SN,CS)))
+  depths=[]
+  for j in range(24):
+   a=2*pi*j/24;xx=x+7.7*cos(a);s0=ss+7.7*sin(a)
+   origin=inv@Vector(B(T(xx,s0,-65)))
+   hit,loc,normal,index=q.ray_cast(origin,direction, distance=.045)
+   assert hit,(SIDE,station,j)
+   v=q.matrix_world@loc
+   d=local(v.z*1000,-v.y*1000)[1];depths.append(d)
+  baseD=min(depths)-.25
+  datum[-1].setdefault('retainers',[]).append(dict(name=station,x=x,s=ss,d=baseD,kind=kind,radius=r))
+  # Cylinder with axis along the backrest normal, through both cloth skins.
+  c=cyl('_rear_cover_retainer_hole',r,35,T(x,ss,-46),foam,axis='Z',N=64)
+  c.rotation_euler.x=pi/2-TH
+  cut(q,c)
+ # Remove residual numerical slivers after the additional cloth booleans.
+ bm=bmesh.new();bm.from_mesh(q.data);bmesh.ops.remove_doubles(bm,verts=list(bm.verts),dist=1.5e-6);bmesh.ops.dissolve_degenerate(bm,edges=list(bm.edges),dist=1.5e-6);bmesh.ops.triangulate(bm,faces=list(bm.faces))
+ for j in range(100):
+  bad=next((f for f in bm.faces if f.calc_area()<1e-14),None)
+  if bad is None:break
+  ed=min(bad.edges,key=lambda e:e.calc_length());assert ed.calc_length()<.008
+  bmesh.ops.collapse(bm,edges=[ed],uvs=True)
+ bmesh.ops.triangulate(bm,faces=list(bm.faces));bmesh.ops.recalc_face_normals(bm,faces=list(bm.faces));bm.to_mesh(q.data);bm.free()
  finish('cover-'+SIDE,[q],'Тканевый чехол '+LABEL+' спинки заднего сиденья (серый тип F)','Rear seatback medium grey Type F cover '+SIDE.upper(),COVREF,(0,600,0))
  place('cover-'+SIDE,'cover-'+SIDE,CXSEAT,BZ,SIDE,'cover',[0,.17,.33])
 (P/'rear_seat_backs_positions.json').write_text(json.dumps(dict(assets=assets,instances=instances,datum={'backs':datum,'baseY':BY,'baseZ':BZ,'reclineDegrees':12,'receiverD':-31.5,'receiverTopS':523}),ensure_ascii=False,indent=2)+'\n')

@@ -146,6 +146,8 @@ try{
  await p.locator('[data-isolate-section="body-seat-cushions-lh"]').click();await ready(15);
  await p.locator('[data-isolate-section="body-seat-backs-rh"]').click();await ready(16);
  await p.locator('[data-isolate-section="body-seat-backs-lh"]').click();await ready(16);
+ await p.locator('[data-isolate-section="body-rear-seat-retainers-rh"]').click();await ready(7);
+ await p.locator('[data-isolate-section="body-rear-seat-retainers-lh"]').click();await ready(9);
  await p.locator('[data-isolate-section="body-rear-seat-controls-rh"]').click();await ready(9);
  await p.locator('[data-isolate-section="body-rear-seat-controls-lh"]').click();await ready(5);
  for(const s of ["rh-inner","rh-outer","lh-inner","lh-outer"]){await p.locator('[data-isolate-section="body-rear-seat-adjusters-'+s+'"]').click();await ready(7);}
