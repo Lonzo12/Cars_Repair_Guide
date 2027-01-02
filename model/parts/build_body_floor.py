@@ -182,6 +182,9 @@ for side,sg in [('lh',-1),('rh',1)]:
   return max(f(x) for x in (692,696,700))+4.5
  a=sweep('main_floor.'+side+'.open_inner_rocker_member',[(sg*735,rocker_top(z),z) for z in range(-660,-2051,-10)],hat(66,38,2.2,10,True),e_coat)
  for z in (-1000,-1600,-1950):cut(a,cyl('_rocker_drain',7,160,(sg*727,150,z)))
+ # Educational visual bore for the reconstructed lower front belt anchor.
+ # This is not a measured or approved restraint anchorage location.
+ cut(a,cyl('_front_belt_visual_anchor_bore',6.0,160,(sg*735,150,-1470)))
  save('inner-side-member-'+side,[a])
  a=sweep('front_floor.'+side+'.underfloor_hat_reinforcement',[(sg*530,(front_base(sg*530,z) if z>=-1490 else 108+32*((-z-1490)/85)) -4.2,z) for z in range(-780,-1531,-15)],hat(53,29,2.2,9,False),rein)
  save('front-under-reinforcement-'+side,[a])

@@ -283944,6 +283944,5621 @@
         "front-belt-retractor-lh-nut",
         "existing-pillar-lh"
       ]
+    },
+    {
+      "id": "body_front_belt_webbing",
+      "title": "Ленты и проушины передних ремней Toyota Raum",
+      "subtitle": "Лента · верхняя направляющая · язычок · нижняя проушина",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция наружных передних ремней Toyota Raum EXZ10 SEPA раннего 2000 года. EPC 710567: правая сборка 73210-46020-C0, левая 73220-46030-C0, нижний болт 90901-19040; после 08.2000 применялись 73210-46030-C0 и 73220-46040-C0. В учебной модели показаны отдельные металлические проушины, полимерные накладки, язычки, непрерывная текстильная лента, открытые отверстия и условное положение нижнего крепления. Профиль, размеры, положение и трасса ленты оценочные, фактическое удержание, блокировка, регулировка, прочность и реальные ремонтные операции не моделировались. Не заводская CAD и не инструкция по ремонту или прокладке ремней; применимость по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp",
+        "https://static.baza.drom.ru/drom/1797837644971_bulletin",
+        "https://static.baza.drom.ru/drom/1797837645019_bulletin",
+        "https://static.baza.drom.ru/drom/1792740972432_bulletin"
+      ],
+      "direction": [
+        1.4,
+        0.4,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-ribbon",
+          "title": "Правая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-ribbon",
+              "partId": "body.structure.front_belt_webbing_ribbon_rh",
+              "position": [
+                0.59655,
+                0.55,
+                -1.52
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guide",
+          "title": "Правая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-guide",
+              "partId": "body.structure.front_belt_webbing_guide",
+              "position": [
+                0.57905,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-rh-guide-surround",
+              "partId": "body.structure.front_belt_webbing_guide_surround",
+              "position": [
+                0.57905,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-tongue",
+          "title": "Правая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-tongue",
+              "partId": "body.structure.front_belt_webbing_tongue",
+              "position": [
+                0.583389539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-rh-tongue-surround",
+              "partId": "body.structure.front_belt_webbing_tongue_surround",
+              "position": [
+                0.583389539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower",
+          "title": "Правая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-lower-anchor",
+              "partId": "body.structure.front_belt_webbing_lower_anchor",
+              "position": [
+                0.63155,
+                0.173,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-rh-lower-bolt",
+              "partId": "body.structure.front_belt_webbing_lower_bolt",
+              "position": [
+                0.63155,
+                0.17535,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-ribbon",
+          "title": "Левая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-ribbon",
+              "partId": "body.structure.front_belt_webbing_ribbon_lh",
+              "position": [
+                -0.80345,
+                0.55,
+                -1.52
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guide",
+          "title": "Левая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-guide",
+              "partId": "body.structure.front_belt_webbing_guide",
+              "position": [
+                -0.78595,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-lh-guide-surround",
+              "partId": "body.structure.front_belt_webbing_guide_surround",
+              "position": [
+                -0.78595,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-tongue",
+          "title": "Левая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-tongue",
+              "partId": "body.structure.front_belt_webbing_tongue",
+              "position": [
+                -0.790289539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-lh-tongue-surround",
+              "partId": "body.structure.front_belt_webbing_tongue_surround",
+              "position": [
+                -0.790289539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower",
+          "title": "Левая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-lower-anchor",
+              "partId": "body.structure.front_belt_webbing_lower_anchor",
+              "position": [
+                -0.83845,
+                0.173,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-lh-lower-bolt",
+              "partId": "body.structure.front_belt_webbing_lower_bolt",
+              "position": [
+                -0.83845,
+                0.17535,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-webbing-rh-ribbon",
+        "front-belt-webbing-rh-guide",
+        "front-belt-webbing-rh-guide-surround",
+        "front-belt-webbing-rh-tongue",
+        "front-belt-webbing-rh-tongue-surround",
+        "front-belt-webbing-rh-lower-anchor",
+        "front-belt-webbing-rh-lower-bolt",
+        "front-belt-webbing-lh-ribbon",
+        "front-belt-webbing-lh-guide",
+        "front-belt-webbing-lh-guide-surround",
+        "front-belt-webbing-lh-tongue",
+        "front-belt-webbing-lh-tongue-surround",
+        "front-belt-webbing-lh-lower-anchor",
+        "front-belt-webbing-lh-lower-bolt"
+      ]
+    },
+    {
+      "id": "body_front_belt_webbing_rh",
+      "title": "Правая сторона: лента, язычок и нижняя проушина",
+      "subtitle": "Лента · верхняя направляющая · язычок · нижняя проушина",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция наружных передних ремней Toyota Raum EXZ10 SEPA раннего 2000 года. EPC 710567: правая сборка 73210-46020-C0, левая 73220-46030-C0, нижний болт 90901-19040; после 08.2000 применялись 73210-46030-C0 и 73220-46040-C0. В учебной модели показаны отдельные металлические проушины, полимерные накладки, язычки, непрерывная текстильная лента, открытые отверстия и условное положение нижнего крепления. Профиль, размеры, положение и трасса ленты оценочные, фактическое удержание, блокировка, регулировка, прочность и реальные ремонтные операции не моделировались. Не заводская CAD и не инструкция по ремонту или прокладке ремней; применимость по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp",
+        "https://static.baza.drom.ru/drom/1797837644971_bulletin",
+        "https://static.baza.drom.ru/drom/1797837645019_bulletin",
+        "https://static.baza.drom.ru/drom/1792740972432_bulletin"
+      ],
+      "direction": [
+        -1.4,
+        0.45,
+        1.15
+      ],
+      "groups": [
+        {
+          "id": "rh-ribbon",
+          "title": "Правая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-ribbon",
+              "partId": "body.structure.front_belt_webbing_ribbon_rh",
+              "position": [
+                0.59655,
+                0.55,
+                -1.52
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guide",
+          "title": "Правая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-guide",
+              "partId": "body.structure.front_belt_webbing_guide",
+              "position": [
+                0.57905,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-rh-guide-surround",
+              "partId": "body.structure.front_belt_webbing_guide_surround",
+              "position": [
+                0.57905,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-tongue",
+          "title": "Правая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-tongue",
+              "partId": "body.structure.front_belt_webbing_tongue",
+              "position": [
+                0.583389539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-rh-tongue-surround",
+              "partId": "body.structure.front_belt_webbing_tongue_surround",
+              "position": [
+                0.583389539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower",
+          "title": "Правая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-lower-anchor",
+              "partId": "body.structure.front_belt_webbing_lower_anchor",
+              "position": [
+                0.63155,
+                0.173,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-rh-lower-bolt",
+              "partId": "body.structure.front_belt_webbing_lower_bolt",
+              "position": [
+                0.63155,
+                0.17535,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-webbing-rh-ribbon",
+        "front-belt-webbing-rh-guide",
+        "front-belt-webbing-rh-guide-surround",
+        "front-belt-webbing-rh-tongue",
+        "front-belt-webbing-rh-tongue-surround",
+        "front-belt-webbing-rh-lower-anchor",
+        "front-belt-webbing-rh-lower-bolt"
+      ]
+    },
+    {
+      "id": "body_front_belt_outer_rh",
+      "title": "Правая сторона: наружный передний ремень в сборе",
+      "subtitle": "Лента · верхняя направляющая · язычок · нижняя проушина",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция наружных передних ремней Toyota Raum EXZ10 SEPA раннего 2000 года. EPC 710567: правая сборка 73210-46020-C0, левая 73220-46030-C0, нижний болт 90901-19040; после 08.2000 применялись 73210-46030-C0 и 73220-46040-C0. В учебной модели показаны отдельные металлические проушины, полимерные накладки, язычки, непрерывная текстильная лента, открытые отверстия и условное положение нижнего крепления. Профиль, размеры, положение и трасса ленты оценочные, фактическое удержание, блокировка, регулировка, прочность и реальные ремонтные операции не моделировались. Не заводская CAD и не инструкция по ремонту или прокладке ремней; применимость по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp",
+        "https://static.baza.drom.ru/drom/1797837644971_bulletin",
+        "https://static.baza.drom.ru/drom/1797837645019_bulletin",
+        "https://static.baza.drom.ru/drom/1792740972432_bulletin"
+      ],
+      "direction": [
+        -1.4,
+        0.35,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-ribbon",
+          "title": "Правая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-ribbon",
+              "partId": "body.structure.front_belt_webbing_ribbon_rh",
+              "position": [
+                0.59655,
+                0.55,
+                -1.52
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guide",
+          "title": "Правая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-guide",
+              "partId": "body.structure.front_belt_webbing_guide",
+              "position": [
+                0.57905,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-rh-guide-surround",
+              "partId": "body.structure.front_belt_webbing_guide_surround",
+              "position": [
+                0.57905,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-tongue",
+          "title": "Правая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-tongue",
+              "partId": "body.structure.front_belt_webbing_tongue",
+              "position": [
+                0.583389539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-rh-tongue-surround",
+              "partId": "body.structure.front_belt_webbing_tongue_surround",
+              "position": [
+                0.583389539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower",
+          "title": "Правая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-lower-anchor",
+              "partId": "body.structure.front_belt_webbing_lower_anchor",
+              "position": [
+                0.63155,
+                0.173,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-rh-lower-bolt",
+              "partId": "body.structure.front_belt_webbing_lower_bolt",
+              "position": [
+                0.63155,
+                0.17535,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-rh-rail",
+          "title": "Правая сторона · Перфорированная направляющая",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-rail",
+              "partId": "body.structure.front_belt_height_rail",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-rh-carrier",
+          "title": "Правая сторона · Каретка и втулка",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-carrier",
+              "partId": "body.structure.front_belt_height_carrier",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-sleeve",
+              "partId": "body.structure.front_belt_height_sleeve",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.115,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-rh-trim",
+          "title": "Правая сторона · Накладка, ползунок и колпачок",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-cover",
+              "partId": "body.structure.front_belt_height_cover",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-slider",
+              "partId": "body.structure.front_belt_height_slider",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.21,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-cap",
+              "partId": "body.structure.front_belt_height_cap",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.28,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-rh-fasteners",
+          "title": "Правая сторона · Крепёж",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-rail-bolt-1",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                0.646190541,
+                0.83,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0.23
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-rail-bolt-2",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                0.611104545,
+                0.98,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0.23
+              ],
+              "explode": [
+                -0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-anchor-bolt",
+              "partId": "body.structure.front_belt_height_anchor_bolt",
+              "position": [
+                0.56705,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.24,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-frame",
+          "title": "Правая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-frame",
+              "partId": "body.structure.front_belt_retractor_frame_rh",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-reel",
+          "title": "Правая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-reel",
+              "partId": "body.structure.front_belt_retractor_reel",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-guards",
+          "title": "Правая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-guard-1",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.53405
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                -0.075
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-guard-2",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.47695
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-module",
+          "title": "Правая сторона · Закрытый внешний корпус и разъём",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-sealed-module",
+              "partId": "body.structure.front_belt_retractor_sealed_module",
+              "position": [
+                0.67805,
+                0.3135,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-connector",
+              "partId": "body.structure.front_belt_retractor_connector",
+              "position": [
+                0.67005,
+                0.3135,
+                -1.4645
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                -0.06,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-fasteners",
+          "title": "Правая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-stud",
+              "partId": "body.structure.front_belt_retractor_stud",
+              "position": [
+                0.70155,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-nut",
+              "partId": "body.structure.front_belt_retractor_nut",
+              "position": [
+                0.69635,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.075,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-webbing-rh-ribbon",
+        "front-belt-webbing-rh-guide",
+        "front-belt-webbing-rh-guide-surround",
+        "front-belt-webbing-rh-tongue",
+        "front-belt-webbing-rh-tongue-surround",
+        "front-belt-webbing-rh-lower-anchor",
+        "front-belt-webbing-rh-lower-bolt",
+        "front-belt-height-rh-rail",
+        "front-belt-height-rh-carrier",
+        "front-belt-height-rh-sleeve",
+        "front-belt-height-rh-cover",
+        "front-belt-height-rh-slider",
+        "front-belt-height-rh-cap",
+        "front-belt-height-rh-rail-bolt-1",
+        "front-belt-height-rh-rail-bolt-2",
+        "front-belt-height-rh-anchor-bolt",
+        "front-belt-retractor-rh-frame",
+        "front-belt-retractor-rh-reel",
+        "front-belt-retractor-rh-guard-1",
+        "front-belt-retractor-rh-guard-2",
+        "front-belt-retractor-rh-sealed-module",
+        "front-belt-retractor-rh-connector",
+        "front-belt-retractor-rh-stud",
+        "front-belt-retractor-rh-nut"
+      ]
+    },
+    {
+      "id": "body_front_belt_outer_mounted_rh",
+      "title": "Правая сторона: наружный ремень в кузове",
+      "subtitle": "Лента · верхняя направляющая · язычок · нижняя проушина",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция наружных передних ремней Toyota Raum EXZ10 SEPA раннего 2000 года. EPC 710567: правая сборка 73210-46020-C0, левая 73220-46030-C0, нижний болт 90901-19040; после 08.2000 применялись 73210-46030-C0 и 73220-46040-C0. В учебной модели показаны отдельные металлические проушины, полимерные накладки, язычки, непрерывная текстильная лента, открытые отверстия и условное положение нижнего крепления. Профиль, размеры, положение и трасса ленты оценочные, фактическое удержание, блокировка, регулировка, прочность и реальные ремонтные операции не моделировались. Не заводская CAD и не инструкция по ремонту или прокладке ремней; применимость по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp",
+        "https://static.baza.drom.ru/drom/1797837644971_bulletin",
+        "https://static.baza.drom.ru/drom/1797837645019_bulletin",
+        "https://static.baza.drom.ru/drom/1792740972432_bulletin"
+      ],
+      "direction": [
+        -1.4,
+        0.25,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-ribbon",
+          "title": "Правая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-ribbon",
+              "partId": "body.structure.front_belt_webbing_ribbon_rh",
+              "position": [
+                0.59655,
+                0.55,
+                -1.52
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guide",
+          "title": "Правая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-guide",
+              "partId": "body.structure.front_belt_webbing_guide",
+              "position": [
+                0.57905,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-rh-guide-surround",
+              "partId": "body.structure.front_belt_webbing_guide_surround",
+              "position": [
+                0.57905,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-tongue",
+          "title": "Правая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-tongue",
+              "partId": "body.structure.front_belt_webbing_tongue",
+              "position": [
+                0.583389539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-rh-tongue-surround",
+              "partId": "body.structure.front_belt_webbing_tongue_surround",
+              "position": [
+                0.583389539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower",
+          "title": "Правая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-lower-anchor",
+              "partId": "body.structure.front_belt_webbing_lower_anchor",
+              "position": [
+                0.63155,
+                0.173,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-rh-lower-bolt",
+              "partId": "body.structure.front_belt_webbing_lower_bolt",
+              "position": [
+                0.63155,
+                0.17535,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-rh-rail",
+          "title": "Правая сторона · Перфорированная направляющая",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-rail",
+              "partId": "body.structure.front_belt_height_rail",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-rh-carrier",
+          "title": "Правая сторона · Каретка и втулка",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-carrier",
+              "partId": "body.structure.front_belt_height_carrier",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-sleeve",
+              "partId": "body.structure.front_belt_height_sleeve",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.115,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-rh-trim",
+          "title": "Правая сторона · Накладка, ползунок и колпачок",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-cover",
+              "partId": "body.structure.front_belt_height_cover",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-slider",
+              "partId": "body.structure.front_belt_height_slider",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.21,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-cap",
+              "partId": "body.structure.front_belt_height_cap",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.28,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-rh-fasteners",
+          "title": "Правая сторона · Крепёж",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-rail-bolt-1",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                0.646190541,
+                0.83,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0.23
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-rail-bolt-2",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                0.611104545,
+                0.98,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0.23
+              ],
+              "explode": [
+                -0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-anchor-bolt",
+              "partId": "body.structure.front_belt_height_anchor_bolt",
+              "position": [
+                0.56705,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.24,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-frame",
+          "title": "Правая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-frame",
+              "partId": "body.structure.front_belt_retractor_frame_rh",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-reel",
+          "title": "Правая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-reel",
+              "partId": "body.structure.front_belt_retractor_reel",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-guards",
+          "title": "Правая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-guard-1",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.53405
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                -0.075
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-guard-2",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.47695
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-module",
+          "title": "Правая сторона · Закрытый внешний корпус и разъём",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-sealed-module",
+              "partId": "body.structure.front_belt_retractor_sealed_module",
+              "position": [
+                0.67805,
+                0.3135,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-connector",
+              "partId": "body.structure.front_belt_retractor_connector",
+              "position": [
+                0.67005,
+                0.3135,
+                -1.4645
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                -0.06,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-fasteners",
+          "title": "Правая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-stud",
+              "partId": "body.structure.front_belt_retractor_stud",
+              "position": [
+                0.70155,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-nut",
+              "partId": "body.structure.front_belt_retractor_nut",
+              "position": [
+                0.69635,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Правая сторона: средняя стойка, облицовки и внутренний порог",
+          "instances": [
+            {
+              "id": "existing-pillar-rh",
+              "partId": "body.structure.side_b_pillar_rh",
+              "position": [
+                0.639149994,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-upper-trim-rh",
+              "partId": "body.structure.pillar_trim_b_upper_rh",
+              "position": [
+                0.590050012,
+                0.864030957,
+                -1.537355959
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-lower-trim-rh",
+              "partId": "body.structure.pillar_trim_b_lower_rh",
+              "position": [
+                0.643522412,
+                0.418673374,
+                -1.505149901
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-sill-rh",
+              "partId": "body.structure.floor_inner_side_member_rh",
+              "position": [
+                0.63155,
+                0.15724,
+                -1.355
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-webbing-rh-ribbon",
+        "front-belt-webbing-rh-guide",
+        "front-belt-webbing-rh-guide-surround",
+        "front-belt-webbing-rh-tongue",
+        "front-belt-webbing-rh-tongue-surround",
+        "front-belt-webbing-rh-lower-anchor",
+        "front-belt-webbing-rh-lower-bolt",
+        "front-belt-height-rh-cover",
+        "front-belt-height-rh-slider",
+        "front-belt-height-rh-cap",
+        "existing-pillar-rh",
+        "existing-upper-trim-rh",
+        "existing-lower-trim-rh",
+        "existing-sill-rh"
+      ]
+    },
+    {
+      "id": "body_front_belt_webbing_lh",
+      "title": "Левая сторона: лента, язычок и нижняя проушина",
+      "subtitle": "Лента · верхняя направляющая · язычок · нижняя проушина",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция наружных передних ремней Toyota Raum EXZ10 SEPA раннего 2000 года. EPC 710567: правая сборка 73210-46020-C0, левая 73220-46030-C0, нижний болт 90901-19040; после 08.2000 применялись 73210-46030-C0 и 73220-46040-C0. В учебной модели показаны отдельные металлические проушины, полимерные накладки, язычки, непрерывная текстильная лента, открытые отверстия и условное положение нижнего крепления. Профиль, размеры, положение и трасса ленты оценочные, фактическое удержание, блокировка, регулировка, прочность и реальные ремонтные операции не моделировались. Не заводская CAD и не инструкция по ремонту или прокладке ремней; применимость по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp",
+        "https://static.baza.drom.ru/drom/1797837644971_bulletin",
+        "https://static.baza.drom.ru/drom/1797837645019_bulletin",
+        "https://static.baza.drom.ru/drom/1792740972432_bulletin"
+      ],
+      "direction": [
+        1.4,
+        0.45,
+        1.15
+      ],
+      "groups": [
+        {
+          "id": "lh-ribbon",
+          "title": "Левая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-ribbon",
+              "partId": "body.structure.front_belt_webbing_ribbon_lh",
+              "position": [
+                -0.80345,
+                0.55,
+                -1.52
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guide",
+          "title": "Левая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-guide",
+              "partId": "body.structure.front_belt_webbing_guide",
+              "position": [
+                -0.78595,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-lh-guide-surround",
+              "partId": "body.structure.front_belt_webbing_guide_surround",
+              "position": [
+                -0.78595,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-tongue",
+          "title": "Левая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-tongue",
+              "partId": "body.structure.front_belt_webbing_tongue",
+              "position": [
+                -0.790289539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-lh-tongue-surround",
+              "partId": "body.structure.front_belt_webbing_tongue_surround",
+              "position": [
+                -0.790289539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower",
+          "title": "Левая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-lower-anchor",
+              "partId": "body.structure.front_belt_webbing_lower_anchor",
+              "position": [
+                -0.83845,
+                0.173,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-lh-lower-bolt",
+              "partId": "body.structure.front_belt_webbing_lower_bolt",
+              "position": [
+                -0.83845,
+                0.17535,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-webbing-lh-ribbon",
+        "front-belt-webbing-lh-guide",
+        "front-belt-webbing-lh-guide-surround",
+        "front-belt-webbing-lh-tongue",
+        "front-belt-webbing-lh-tongue-surround",
+        "front-belt-webbing-lh-lower-anchor",
+        "front-belt-webbing-lh-lower-bolt"
+      ]
+    },
+    {
+      "id": "body_front_belt_outer_lh",
+      "title": "Левая сторона: наружный передний ремень в сборе",
+      "subtitle": "Лента · верхняя направляющая · язычок · нижняя проушина",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция наружных передних ремней Toyota Raum EXZ10 SEPA раннего 2000 года. EPC 710567: правая сборка 73210-46020-C0, левая 73220-46030-C0, нижний болт 90901-19040; после 08.2000 применялись 73210-46030-C0 и 73220-46040-C0. В учебной модели показаны отдельные металлические проушины, полимерные накладки, язычки, непрерывная текстильная лента, открытые отверстия и условное положение нижнего крепления. Профиль, размеры, положение и трасса ленты оценочные, фактическое удержание, блокировка, регулировка, прочность и реальные ремонтные операции не моделировались. Не заводская CAD и не инструкция по ремонту или прокладке ремней; применимость по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp",
+        "https://static.baza.drom.ru/drom/1797837644971_bulletin",
+        "https://static.baza.drom.ru/drom/1797837645019_bulletin",
+        "https://static.baza.drom.ru/drom/1792740972432_bulletin"
+      ],
+      "direction": [
+        1.4,
+        0.35,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "lh-ribbon",
+          "title": "Левая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-ribbon",
+              "partId": "body.structure.front_belt_webbing_ribbon_lh",
+              "position": [
+                -0.80345,
+                0.55,
+                -1.52
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guide",
+          "title": "Левая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-guide",
+              "partId": "body.structure.front_belt_webbing_guide",
+              "position": [
+                -0.78595,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-lh-guide-surround",
+              "partId": "body.structure.front_belt_webbing_guide_surround",
+              "position": [
+                -0.78595,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-tongue",
+          "title": "Левая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-tongue",
+              "partId": "body.structure.front_belt_webbing_tongue",
+              "position": [
+                -0.790289539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-lh-tongue-surround",
+              "partId": "body.structure.front_belt_webbing_tongue_surround",
+              "position": [
+                -0.790289539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower",
+          "title": "Левая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-lower-anchor",
+              "partId": "body.structure.front_belt_webbing_lower_anchor",
+              "position": [
+                -0.83845,
+                0.173,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-lh-lower-bolt",
+              "partId": "body.structure.front_belt_webbing_lower_bolt",
+              "position": [
+                -0.83845,
+                0.17535,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-lh-rail",
+          "title": "Левая сторона · Перфорированная направляющая",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-rail",
+              "partId": "body.structure.front_belt_height_rail",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-lh-carrier",
+          "title": "Левая сторона · Каретка и втулка",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-carrier",
+              "partId": "body.structure.front_belt_height_carrier",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-sleeve",
+              "partId": "body.structure.front_belt_height_sleeve",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.115,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-lh-trim",
+          "title": "Левая сторона · Накладка, ползунок и колпачок",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-cover",
+              "partId": "body.structure.front_belt_height_cover",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.17,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-slider",
+              "partId": "body.structure.front_belt_height_slider",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.21,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-cap",
+              "partId": "body.structure.front_belt_height_cap",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.28,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-lh-fasteners",
+          "title": "Левая сторона · Крепёж",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-rail-bolt-1",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                -0.853090541,
+                0.83,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0.23
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-rail-bolt-2",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                -0.818004545,
+                0.98,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0.23
+              ],
+              "explode": [
+                0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-anchor-bolt",
+              "partId": "body.structure.front_belt_height_anchor_bolt",
+              "position": [
+                -0.77395,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.24,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-frame",
+          "title": "Левая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-frame",
+              "partId": "body.structure.front_belt_retractor_frame_lh",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-reel",
+          "title": "Левая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-reel",
+              "partId": "body.structure.front_belt_retractor_reel",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-guards",
+          "title": "Левая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-guard-1",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.47695
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-guard-2",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.53405
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                -0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-module",
+          "title": "Левая сторона · Закрытый внешний корпус и разъём",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-sealed-module",
+              "partId": "body.structure.front_belt_retractor_sealed_module",
+              "position": [
+                -0.88495,
+                0.3135,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-connector",
+              "partId": "body.structure.front_belt_retractor_connector",
+              "position": [
+                -0.87695,
+                0.3135,
+                -1.5465
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.16,
+                -0.06,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-fasteners",
+          "title": "Левая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-stud",
+              "partId": "body.structure.front_belt_retractor_stud",
+              "position": [
+                -0.90845,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-nut",
+              "partId": "body.structure.front_belt_retractor_nut",
+              "position": [
+                -0.90325,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.075,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-webbing-lh-ribbon",
+        "front-belt-webbing-lh-guide",
+        "front-belt-webbing-lh-guide-surround",
+        "front-belt-webbing-lh-tongue",
+        "front-belt-webbing-lh-tongue-surround",
+        "front-belt-webbing-lh-lower-anchor",
+        "front-belt-webbing-lh-lower-bolt",
+        "front-belt-height-lh-rail",
+        "front-belt-height-lh-carrier",
+        "front-belt-height-lh-sleeve",
+        "front-belt-height-lh-cover",
+        "front-belt-height-lh-slider",
+        "front-belt-height-lh-cap",
+        "front-belt-height-lh-rail-bolt-1",
+        "front-belt-height-lh-rail-bolt-2",
+        "front-belt-height-lh-anchor-bolt",
+        "front-belt-retractor-lh-frame",
+        "front-belt-retractor-lh-reel",
+        "front-belt-retractor-lh-guard-1",
+        "front-belt-retractor-lh-guard-2",
+        "front-belt-retractor-lh-sealed-module",
+        "front-belt-retractor-lh-connector",
+        "front-belt-retractor-lh-stud",
+        "front-belt-retractor-lh-nut"
+      ]
+    },
+    {
+      "id": "body_front_belt_outer_mounted_lh",
+      "title": "Левая сторона: наружный ремень в кузове",
+      "subtitle": "Лента · верхняя направляющая · язычок · нижняя проушина",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция наружных передних ремней Toyota Raum EXZ10 SEPA раннего 2000 года. EPC 710567: правая сборка 73210-46020-C0, левая 73220-46030-C0, нижний болт 90901-19040; после 08.2000 применялись 73210-46030-C0 и 73220-46040-C0. В учебной модели показаны отдельные металлические проушины, полимерные накладки, язычки, непрерывная текстильная лента, открытые отверстия и условное положение нижнего крепления. Профиль, размеры, положение и трасса ленты оценочные, фактическое удержание, блокировка, регулировка, прочность и реальные ремонтные операции не моделировались. Не заводская CAD и не инструкция по ремонту или прокладке ремней; применимость по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp",
+        "https://static.baza.drom.ru/drom/1797837644971_bulletin",
+        "https://static.baza.drom.ru/drom/1797837645019_bulletin",
+        "https://static.baza.drom.ru/drom/1792740972432_bulletin"
+      ],
+      "direction": [
+        1.4,
+        0.25,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "lh-ribbon",
+          "title": "Левая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-ribbon",
+              "partId": "body.structure.front_belt_webbing_ribbon_lh",
+              "position": [
+                -0.80345,
+                0.55,
+                -1.52
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guide",
+          "title": "Левая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-guide",
+              "partId": "body.structure.front_belt_webbing_guide",
+              "position": [
+                -0.78595,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-lh-guide-surround",
+              "partId": "body.structure.front_belt_webbing_guide_surround",
+              "position": [
+                -0.78595,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-tongue",
+          "title": "Левая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-tongue",
+              "partId": "body.structure.front_belt_webbing_tongue",
+              "position": [
+                -0.790289539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-lh-tongue-surround",
+              "partId": "body.structure.front_belt_webbing_tongue_surround",
+              "position": [
+                -0.790289539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower",
+          "title": "Левая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-lower-anchor",
+              "partId": "body.structure.front_belt_webbing_lower_anchor",
+              "position": [
+                -0.83845,
+                0.173,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-lh-lower-bolt",
+              "partId": "body.structure.front_belt_webbing_lower_bolt",
+              "position": [
+                -0.83845,
+                0.17535,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-lh-rail",
+          "title": "Левая сторона · Перфорированная направляющая",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-rail",
+              "partId": "body.structure.front_belt_height_rail",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-lh-carrier",
+          "title": "Левая сторона · Каретка и втулка",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-carrier",
+              "partId": "body.structure.front_belt_height_carrier",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-sleeve",
+              "partId": "body.structure.front_belt_height_sleeve",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.115,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-lh-trim",
+          "title": "Левая сторона · Накладка, ползунок и колпачок",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-cover",
+              "partId": "body.structure.front_belt_height_cover",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.17,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-slider",
+              "partId": "body.structure.front_belt_height_slider",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.21,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-cap",
+              "partId": "body.structure.front_belt_height_cap",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.28,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-lh-fasteners",
+          "title": "Левая сторона · Крепёж",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-rail-bolt-1",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                -0.853090541,
+                0.83,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0.23
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-rail-bolt-2",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                -0.818004545,
+                0.98,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0.23
+              ],
+              "explode": [
+                0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-anchor-bolt",
+              "partId": "body.structure.front_belt_height_anchor_bolt",
+              "position": [
+                -0.77395,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.24,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-frame",
+          "title": "Левая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-frame",
+              "partId": "body.structure.front_belt_retractor_frame_lh",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-reel",
+          "title": "Левая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-reel",
+              "partId": "body.structure.front_belt_retractor_reel",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-guards",
+          "title": "Левая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-guard-1",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.47695
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-guard-2",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.53405
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                -0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-module",
+          "title": "Левая сторона · Закрытый внешний корпус и разъём",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-sealed-module",
+              "partId": "body.structure.front_belt_retractor_sealed_module",
+              "position": [
+                -0.88495,
+                0.3135,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-connector",
+              "partId": "body.structure.front_belt_retractor_connector",
+              "position": [
+                -0.87695,
+                0.3135,
+                -1.5465
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.16,
+                -0.06,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-fasteners",
+          "title": "Левая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-stud",
+              "partId": "body.structure.front_belt_retractor_stud",
+              "position": [
+                -0.90845,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-nut",
+              "partId": "body.structure.front_belt_retractor_nut",
+              "position": [
+                -0.90325,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Левая сторона: средняя стойка, облицовки и внутренний порог",
+          "instances": [
+            {
+              "id": "existing-pillar-lh",
+              "partId": "body.structure.side_b_pillar_lh",
+              "position": [
+                -0.846050024,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-upper-trim-lh",
+              "partId": "body.structure.pillar_trim_b_upper_lh",
+              "position": [
+                -0.796950012,
+                0.864030957,
+                -1.537355959
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-lower-trim-lh",
+              "partId": "body.structure.pillar_trim_b_lower_lh",
+              "position": [
+                -0.850422353,
+                0.418673374,
+                -1.505149901
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-sill-lh",
+              "partId": "body.structure.floor_inner_side_member_lh",
+              "position": [
+                -0.83845,
+                0.183647,
+                -1.355
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-webbing-lh-ribbon",
+        "front-belt-webbing-lh-guide",
+        "front-belt-webbing-lh-guide-surround",
+        "front-belt-webbing-lh-tongue",
+        "front-belt-webbing-lh-tongue-surround",
+        "front-belt-webbing-lh-lower-anchor",
+        "front-belt-webbing-lh-lower-bolt",
+        "front-belt-height-lh-cover",
+        "front-belt-height-lh-slider",
+        "front-belt-height-lh-cap",
+        "existing-pillar-lh",
+        "existing-upper-trim-lh",
+        "existing-lower-trim-lh",
+        "existing-sill-lh"
+      ]
+    },
+    {
+      "id": "body_front_belts_outer",
+      "title": "Наружные передние ремни в сборе",
+      "subtitle": "Лента · верхняя направляющая · язычок · нижняя проушина",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция наружных передних ремней Toyota Raum EXZ10 SEPA раннего 2000 года. EPC 710567: правая сборка 73210-46020-C0, левая 73220-46030-C0, нижний болт 90901-19040; после 08.2000 применялись 73210-46030-C0 и 73220-46040-C0. В учебной модели показаны отдельные металлические проушины, полимерные накладки, язычки, непрерывная текстильная лента, открытые отверстия и условное положение нижнего крепления. Профиль, размеры, положение и трасса ленты оценочные, фактическое удержание, блокировка, регулировка, прочность и реальные ремонтные операции не моделировались. Не заводская CAD и не инструкция по ремонту или прокладке ремней; применимость по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp",
+        "https://static.baza.drom.ru/drom/1797837644971_bulletin",
+        "https://static.baza.drom.ru/drom/1797837645019_bulletin",
+        "https://static.baza.drom.ru/drom/1792740972432_bulletin"
+      ],
+      "direction": [
+        1.4,
+        0.4,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-ribbon",
+          "title": "Правая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-ribbon",
+              "partId": "body.structure.front_belt_webbing_ribbon_rh",
+              "position": [
+                0.59655,
+                0.55,
+                -1.52
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guide",
+          "title": "Правая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-guide",
+              "partId": "body.structure.front_belt_webbing_guide",
+              "position": [
+                0.57905,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-rh-guide-surround",
+              "partId": "body.structure.front_belt_webbing_guide_surround",
+              "position": [
+                0.57905,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-tongue",
+          "title": "Правая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-tongue",
+              "partId": "body.structure.front_belt_webbing_tongue",
+              "position": [
+                0.583389539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-rh-tongue-surround",
+              "partId": "body.structure.front_belt_webbing_tongue_surround",
+              "position": [
+                0.583389539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower",
+          "title": "Правая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-lower-anchor",
+              "partId": "body.structure.front_belt_webbing_lower_anchor",
+              "position": [
+                0.63155,
+                0.173,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-rh-lower-bolt",
+              "partId": "body.structure.front_belt_webbing_lower_bolt",
+              "position": [
+                0.63155,
+                0.17535,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-rh-rail",
+          "title": "Правая сторона · Перфорированная направляющая",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-rail",
+              "partId": "body.structure.front_belt_height_rail",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-rh-carrier",
+          "title": "Правая сторона · Каретка и втулка",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-carrier",
+              "partId": "body.structure.front_belt_height_carrier",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-sleeve",
+              "partId": "body.structure.front_belt_height_sleeve",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.115,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-rh-trim",
+          "title": "Правая сторона · Накладка, ползунок и колпачок",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-cover",
+              "partId": "body.structure.front_belt_height_cover",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-slider",
+              "partId": "body.structure.front_belt_height_slider",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.21,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-cap",
+              "partId": "body.structure.front_belt_height_cap",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.28,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-rh-fasteners",
+          "title": "Правая сторона · Крепёж",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-rail-bolt-1",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                0.646190541,
+                0.83,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0.23
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-rail-bolt-2",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                0.611104545,
+                0.98,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0.23
+              ],
+              "explode": [
+                -0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-anchor-bolt",
+              "partId": "body.structure.front_belt_height_anchor_bolt",
+              "position": [
+                0.56705,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.24,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-frame",
+          "title": "Правая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-frame",
+              "partId": "body.structure.front_belt_retractor_frame_rh",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-reel",
+          "title": "Правая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-reel",
+              "partId": "body.structure.front_belt_retractor_reel",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-guards",
+          "title": "Правая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-guard-1",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.53405
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                -0.075
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-guard-2",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.47695
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-module",
+          "title": "Правая сторона · Закрытый внешний корпус и разъём",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-sealed-module",
+              "partId": "body.structure.front_belt_retractor_sealed_module",
+              "position": [
+                0.67805,
+                0.3135,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-connector",
+              "partId": "body.structure.front_belt_retractor_connector",
+              "position": [
+                0.67005,
+                0.3135,
+                -1.4645
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                -0.06,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-fasteners",
+          "title": "Правая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-stud",
+              "partId": "body.structure.front_belt_retractor_stud",
+              "position": [
+                0.70155,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-nut",
+              "partId": "body.structure.front_belt_retractor_nut",
+              "position": [
+                0.69635,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-ribbon",
+          "title": "Левая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-ribbon",
+              "partId": "body.structure.front_belt_webbing_ribbon_lh",
+              "position": [
+                -0.80345,
+                0.55,
+                -1.52
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guide",
+          "title": "Левая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-guide",
+              "partId": "body.structure.front_belt_webbing_guide",
+              "position": [
+                -0.78595,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-lh-guide-surround",
+              "partId": "body.structure.front_belt_webbing_guide_surround",
+              "position": [
+                -0.78595,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-tongue",
+          "title": "Левая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-tongue",
+              "partId": "body.structure.front_belt_webbing_tongue",
+              "position": [
+                -0.790289539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-lh-tongue-surround",
+              "partId": "body.structure.front_belt_webbing_tongue_surround",
+              "position": [
+                -0.790289539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower",
+          "title": "Левая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-lower-anchor",
+              "partId": "body.structure.front_belt_webbing_lower_anchor",
+              "position": [
+                -0.83845,
+                0.173,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-lh-lower-bolt",
+              "partId": "body.structure.front_belt_webbing_lower_bolt",
+              "position": [
+                -0.83845,
+                0.17535,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-lh-rail",
+          "title": "Левая сторона · Перфорированная направляющая",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-rail",
+              "partId": "body.structure.front_belt_height_rail",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-lh-carrier",
+          "title": "Левая сторона · Каретка и втулка",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-carrier",
+              "partId": "body.structure.front_belt_height_carrier",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-sleeve",
+              "partId": "body.structure.front_belt_height_sleeve",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.115,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-lh-trim",
+          "title": "Левая сторона · Накладка, ползунок и колпачок",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-cover",
+              "partId": "body.structure.front_belt_height_cover",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.17,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-slider",
+              "partId": "body.structure.front_belt_height_slider",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.21,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-cap",
+              "partId": "body.structure.front_belt_height_cap",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.28,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-lh-fasteners",
+          "title": "Левая сторона · Крепёж",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-rail-bolt-1",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                -0.853090541,
+                0.83,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0.23
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-rail-bolt-2",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                -0.818004545,
+                0.98,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0.23
+              ],
+              "explode": [
+                0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-anchor-bolt",
+              "partId": "body.structure.front_belt_height_anchor_bolt",
+              "position": [
+                -0.77395,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.24,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-frame",
+          "title": "Левая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-frame",
+              "partId": "body.structure.front_belt_retractor_frame_lh",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-reel",
+          "title": "Левая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-reel",
+              "partId": "body.structure.front_belt_retractor_reel",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-guards",
+          "title": "Левая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-guard-1",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.47695
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-guard-2",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.53405
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                -0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-module",
+          "title": "Левая сторона · Закрытый внешний корпус и разъём",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-sealed-module",
+              "partId": "body.structure.front_belt_retractor_sealed_module",
+              "position": [
+                -0.88495,
+                0.3135,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-connector",
+              "partId": "body.structure.front_belt_retractor_connector",
+              "position": [
+                -0.87695,
+                0.3135,
+                -1.5465
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.16,
+                -0.06,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-fasteners",
+          "title": "Левая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-stud",
+              "partId": "body.structure.front_belt_retractor_stud",
+              "position": [
+                -0.90845,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-nut",
+              "partId": "body.structure.front_belt_retractor_nut",
+              "position": [
+                -0.90325,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.075,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-webbing-rh-ribbon",
+        "front-belt-webbing-rh-guide",
+        "front-belt-webbing-rh-guide-surround",
+        "front-belt-webbing-rh-tongue",
+        "front-belt-webbing-rh-tongue-surround",
+        "front-belt-webbing-rh-lower-anchor",
+        "front-belt-webbing-rh-lower-bolt",
+        "front-belt-height-rh-rail",
+        "front-belt-height-rh-carrier",
+        "front-belt-height-rh-sleeve",
+        "front-belt-height-rh-cover",
+        "front-belt-height-rh-slider",
+        "front-belt-height-rh-cap",
+        "front-belt-height-rh-rail-bolt-1",
+        "front-belt-height-rh-rail-bolt-2",
+        "front-belt-height-rh-anchor-bolt",
+        "front-belt-retractor-rh-frame",
+        "front-belt-retractor-rh-reel",
+        "front-belt-retractor-rh-guard-1",
+        "front-belt-retractor-rh-guard-2",
+        "front-belt-retractor-rh-sealed-module",
+        "front-belt-retractor-rh-connector",
+        "front-belt-retractor-rh-stud",
+        "front-belt-retractor-rh-nut",
+        "front-belt-webbing-lh-ribbon",
+        "front-belt-webbing-lh-guide",
+        "front-belt-webbing-lh-guide-surround",
+        "front-belt-webbing-lh-tongue",
+        "front-belt-webbing-lh-tongue-surround",
+        "front-belt-webbing-lh-lower-anchor",
+        "front-belt-webbing-lh-lower-bolt",
+        "front-belt-height-lh-rail",
+        "front-belt-height-lh-carrier",
+        "front-belt-height-lh-sleeve",
+        "front-belt-height-lh-cover",
+        "front-belt-height-lh-slider",
+        "front-belt-height-lh-cap",
+        "front-belt-height-lh-rail-bolt-1",
+        "front-belt-height-lh-rail-bolt-2",
+        "front-belt-height-lh-anchor-bolt",
+        "front-belt-retractor-lh-frame",
+        "front-belt-retractor-lh-reel",
+        "front-belt-retractor-lh-guard-1",
+        "front-belt-retractor-lh-guard-2",
+        "front-belt-retractor-lh-sealed-module",
+        "front-belt-retractor-lh-connector",
+        "front-belt-retractor-lh-stud",
+        "front-belt-retractor-lh-nut"
+      ]
+    },
+    {
+      "id": "body_front_belts_outer_mounted",
+      "title": "Два наружных передних ремня в кузове",
+      "subtitle": "Лента · верхняя направляющая · язычок · нижняя проушина",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция наружных передних ремней Toyota Raum EXZ10 SEPA раннего 2000 года. EPC 710567: правая сборка 73210-46020-C0, левая 73220-46030-C0, нижний болт 90901-19040; после 08.2000 применялись 73210-46030-C0 и 73220-46040-C0. В учебной модели показаны отдельные металлические проушины, полимерные накладки, язычки, непрерывная текстильная лента, открытые отверстия и условное положение нижнего крепления. Профиль, размеры, положение и трасса ленты оценочные, фактическое удержание, блокировка, регулировка, прочность и реальные ремонтные операции не моделировались. Не заводская CAD и не инструкция по ремонту или прокладке ремней; применимость по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp",
+        "https://static.baza.drom.ru/drom/1797837644971_bulletin",
+        "https://static.baza.drom.ru/drom/1797837645019_bulletin",
+        "https://static.baza.drom.ru/drom/1792740972432_bulletin"
+      ],
+      "direction": [
+        1.4,
+        0.4,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-ribbon",
+          "title": "Правая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-ribbon",
+              "partId": "body.structure.front_belt_webbing_ribbon_rh",
+              "position": [
+                0.59655,
+                0.55,
+                -1.52
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guide",
+          "title": "Правая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-guide",
+              "partId": "body.structure.front_belt_webbing_guide",
+              "position": [
+                0.57905,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-rh-guide-surround",
+              "partId": "body.structure.front_belt_webbing_guide_surround",
+              "position": [
+                0.57905,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-tongue",
+          "title": "Правая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-tongue",
+              "partId": "body.structure.front_belt_webbing_tongue",
+              "position": [
+                0.583389539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-rh-tongue-surround",
+              "partId": "body.structure.front_belt_webbing_tongue_surround",
+              "position": [
+                0.583389539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower",
+          "title": "Правая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "front-belt-webbing-rh-lower-anchor",
+              "partId": "body.structure.front_belt_webbing_lower_anchor",
+              "position": [
+                0.63155,
+                0.173,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-rh-lower-bolt",
+              "partId": "body.structure.front_belt_webbing_lower_bolt",
+              "position": [
+                0.63155,
+                0.17535,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-rh-rail",
+          "title": "Правая сторона · Перфорированная направляющая",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-rail",
+              "partId": "body.structure.front_belt_height_rail",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-rh-carrier",
+          "title": "Правая сторона · Каретка и втулка",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-carrier",
+              "partId": "body.structure.front_belt_height_carrier",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-sleeve",
+              "partId": "body.structure.front_belt_height_sleeve",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.115,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-rh-trim",
+          "title": "Правая сторона · Накладка, ползунок и колпачок",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-cover",
+              "partId": "body.structure.front_belt_height_cover",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-slider",
+              "partId": "body.structure.front_belt_height_slider",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.21,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-cap",
+              "partId": "body.structure.front_belt_height_cap",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.28,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-rh-fasteners",
+          "title": "Правая сторона · Крепёж",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-rail-bolt-1",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                0.646190541,
+                0.83,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0.23
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-rail-bolt-2",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                0.611104545,
+                0.98,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0.23
+              ],
+              "explode": [
+                -0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-anchor-bolt",
+              "partId": "body.structure.front_belt_height_anchor_bolt",
+              "position": [
+                0.56705,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.24,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-frame",
+          "title": "Правая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-frame",
+              "partId": "body.structure.front_belt_retractor_frame_rh",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-reel",
+          "title": "Правая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-reel",
+              "partId": "body.structure.front_belt_retractor_reel",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-guards",
+          "title": "Правая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-guard-1",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.53405
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                -0.075
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-guard-2",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.47695
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-module",
+          "title": "Правая сторона · Закрытый внешний корпус и разъём",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-sealed-module",
+              "partId": "body.structure.front_belt_retractor_sealed_module",
+              "position": [
+                0.67805,
+                0.3135,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-connector",
+              "partId": "body.structure.front_belt_retractor_connector",
+              "position": [
+                0.67005,
+                0.3135,
+                -1.4645
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                -0.06,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-rh-fasteners",
+          "title": "Правая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-stud",
+              "partId": "body.structure.front_belt_retractor_stud",
+              "position": [
+                0.70155,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-nut",
+              "partId": "body.structure.front_belt_retractor_nut",
+              "position": [
+                0.69635,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Правая сторона: средняя стойка, облицовки и внутренний порог",
+          "instances": [
+            {
+              "id": "existing-pillar-rh",
+              "partId": "body.structure.side_b_pillar_rh",
+              "position": [
+                0.639149994,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-upper-trim-rh",
+              "partId": "body.structure.pillar_trim_b_upper_rh",
+              "position": [
+                0.590050012,
+                0.864030957,
+                -1.537355959
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-lower-trim-rh",
+              "partId": "body.structure.pillar_trim_b_lower_rh",
+              "position": [
+                0.643522412,
+                0.418673374,
+                -1.505149901
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-sill-rh",
+              "partId": "body.structure.floor_inner_side_member_rh",
+              "position": [
+                0.63155,
+                0.15724,
+                -1.355
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-ribbon",
+          "title": "Левая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-ribbon",
+              "partId": "body.structure.front_belt_webbing_ribbon_lh",
+              "position": [
+                -0.80345,
+                0.55,
+                -1.52
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guide",
+          "title": "Левая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-guide",
+              "partId": "body.structure.front_belt_webbing_guide",
+              "position": [
+                -0.78595,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-lh-guide-surround",
+              "partId": "body.structure.front_belt_webbing_guide_surround",
+              "position": [
+                -0.78595,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.055,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-tongue",
+          "title": "Левая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-tongue",
+              "partId": "body.structure.front_belt_webbing_tongue",
+              "position": [
+                -0.790289539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-lh-tongue-surround",
+              "partId": "body.structure.front_belt_webbing_tongue_surround",
+              "position": [
+                -0.790289539,
+                0.549986511,
+                -1.524952759
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower",
+          "title": "Левая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "front-belt-webbing-lh-lower-anchor",
+              "partId": "body.structure.front_belt_webbing_lower_anchor",
+              "position": [
+                -0.83845,
+                0.173,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-webbing-lh-lower-bolt",
+              "partId": "body.structure.front_belt_webbing_lower_bolt",
+              "position": [
+                -0.83845,
+                0.17535,
+                -1.47
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-lh-rail",
+          "title": "Левая сторона · Перфорированная направляющая",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-rail",
+              "partId": "body.structure.front_belt_height_rail",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-lh-carrier",
+          "title": "Левая сторона · Каретка и втулка",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-carrier",
+              "partId": "body.structure.front_belt_height_carrier",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-sleeve",
+              "partId": "body.structure.front_belt_height_sleeve",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.115,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-lh-trim",
+          "title": "Левая сторона · Накладка, ползунок и колпачок",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-cover",
+              "partId": "body.structure.front_belt_height_cover",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.17,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-slider",
+              "partId": "body.structure.front_belt_height_slider",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.21,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-cap",
+              "partId": "body.structure.front_belt_height_cap",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.28,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-height-lh-fasteners",
+          "title": "Левая сторона · Крепёж",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-rail-bolt-1",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                -0.853090541,
+                0.83,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0.23
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-rail-bolt-2",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                -0.818004545,
+                0.98,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0.23
+              ],
+              "explode": [
+                0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-anchor-bolt",
+              "partId": "body.structure.front_belt_height_anchor_bolt",
+              "position": [
+                -0.77395,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.24,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-frame",
+          "title": "Левая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-frame",
+              "partId": "body.structure.front_belt_retractor_frame_lh",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-reel",
+          "title": "Левая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-reel",
+              "partId": "body.structure.front_belt_retractor_reel",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-guards",
+          "title": "Левая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-guard-1",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.47695
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-guard-2",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.53405
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                -0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-module",
+          "title": "Левая сторона · Закрытый внешний корпус и разъём",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-sealed-module",
+              "partId": "body.structure.front_belt_retractor_sealed_module",
+              "position": [
+                -0.88495,
+                0.3135,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-connector",
+              "partId": "body.structure.front_belt_retractor_connector",
+              "position": [
+                -0.87695,
+                0.3135,
+                -1.5465
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.16,
+                -0.06,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-front-belt-retractors-lh-fasteners",
+          "title": "Левая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-stud",
+              "partId": "body.structure.front_belt_retractor_stud",
+              "position": [
+                -0.90845,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-nut",
+              "partId": "body.structure.front_belt_retractor_nut",
+              "position": [
+                -0.90325,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Левая сторона: средняя стойка, облицовки и внутренний порог",
+          "instances": [
+            {
+              "id": "existing-pillar-lh",
+              "partId": "body.structure.side_b_pillar_lh",
+              "position": [
+                -0.846050024,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-upper-trim-lh",
+              "partId": "body.structure.pillar_trim_b_upper_lh",
+              "position": [
+                -0.796950012,
+                0.864030957,
+                -1.537355959
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-lower-trim-lh",
+              "partId": "body.structure.pillar_trim_b_lower_lh",
+              "position": [
+                -0.850422353,
+                0.418673374,
+                -1.505149901
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-sill-lh",
+              "partId": "body.structure.floor_inner_side_member_lh",
+              "position": [
+                -0.83845,
+                0.183647,
+                -1.355
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-webbing-rh-ribbon",
+        "front-belt-webbing-rh-guide",
+        "front-belt-webbing-rh-guide-surround",
+        "front-belt-webbing-rh-tongue",
+        "front-belt-webbing-rh-tongue-surround",
+        "front-belt-webbing-rh-lower-anchor",
+        "front-belt-webbing-rh-lower-bolt",
+        "front-belt-height-rh-cover",
+        "front-belt-height-rh-slider",
+        "front-belt-height-rh-cap",
+        "existing-pillar-rh",
+        "existing-upper-trim-rh",
+        "existing-lower-trim-rh",
+        "existing-sill-rh",
+        "front-belt-webbing-lh-ribbon",
+        "front-belt-webbing-lh-guide",
+        "front-belt-webbing-lh-guide-surround",
+        "front-belt-webbing-lh-tongue",
+        "front-belt-webbing-lh-tongue-surround",
+        "front-belt-webbing-lh-lower-anchor",
+        "front-belt-webbing-lh-lower-bolt",
+        "front-belt-height-lh-cover",
+        "front-belt-height-lh-slider",
+        "front-belt-height-lh-cap",
+        "existing-pillar-lh",
+        "existing-upper-trim-lh",
+        "existing-lower-trim-lh",
+        "existing-sill-lh"
+      ]
     }
   ]
 }

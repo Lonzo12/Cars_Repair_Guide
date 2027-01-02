@@ -120,7 +120,7 @@ for side,sg in [('rh',1),('lh',-1)]:
  H=[circle(-28.5,z,3.25,40) for z in (-13,13)]
  obs.append(pierced(side+'.lower_front_pierced_bridge',L,H,lambda y,z,d:(-24.9+d,y,z),1.9,gold))
  # Small upper guide edge with a genuine elongated clearance slot.
- obs.append(pierced(side+'.upper_bridge_open_slot',rr(0,0,12,50,2.2),[rr(0,0,5,42,2)],lambda x,z,d:(x,24.6+d,z),1.8,bright))
+ obs.append(pierced(side+'.upper_bridge_open_slot',rr(0,0,12,50,2.2),[rr(0,0,5,46.5,2)],lambda x,z,d:(x,24.6+d,z),1.8,bright))
  finish('frame-'+side,obs,'Штампованный каркас катушки '+('правого' if sg>0 else 'левого')+' переднего ремня','Stamped open front retractor frame '+side.upper(),('73210-46020-C0' if sg>0 else '73220-46030-C0')+' · часть сборки',(0,0,0))
 # A sealed exterior envelope of the visible module. Only a generic
 # smooth outer canister and its label band are represented; no internals,

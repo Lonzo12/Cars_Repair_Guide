@@ -111,6 +111,8 @@ try{
  await p.locator('[data-isolate-section="body-slide-protect-rh"]').click();await ready(13);await p.locator('[data-isolate-section="body-slide-protect-lh"]').click();await ready(13);
  await p.locator('[data-isolate-section="body-aperture-seal-rh"]').click();await ready(8);await p.locator('[data-isolate-section="body-aperture-seal-lh"]').click();await ready(8);
  await p.locator('[data-isolate-section="body-scuff-rh"]').click();await ready(13);await p.locator('[data-isolate-section="body-scuff-lh"]').click();await ready(13);
+ await p.locator('[data-isolate-section="body-front-belt-webbing-rh"]').click();await ready(28);
+ await p.locator('[data-isolate-section="body-front-belt-webbing-lh"]').click();await ready(28);
  await p.locator('[data-isolate-section="body-front-belt-retractors-rh"]').click();await ready(10);
  await p.locator('[data-isolate-section="body-front-belt-retractors-lh"]').click();await ready(10);
  await p.locator('[data-isolate-section="body-front-belt-height-rh"]').click();await ready(11);
