@@ -65,6 +65,8 @@ for sg in (-1,1):
 add(408,-848,66,77,10,'parking brake cable passage')
 # Actual opening at parking cable/mount plate; top cover follows in B155.
 add(360,-1020,90,118,12,'parking brake mount relief')
+# Local visual aperture for catalogued carpet clip 90467-06016-C0. Exact position not measured.
+add(45,-1935,8.0,8.0,3.9,'illustrative rear carpet clip aperture')
 # Narrow peripheral underside edges and open holes are true geometry.
 def ccw(loop):
  return loop if sum(a*d-b*c for (a,b),(c,d) in zip(loop,loop[1:]+loop[:1]))>0 else loop[::-1]

@@ -1,0 +1,126 @@
+{
+  "assets": {
+    "pad-rh": {
+      "ref": "58676-46010",
+      "ru": "Правая шумоизоляционная накладка заднего пола (штатная запаска)",
+      "en": "Right rear floor silencer pad (standard spare)",
+      "variant": "standard-spare"
+    },
+    "pad-lh": {
+      "ref": "58676-46020",
+      "ru": "Левая шумоизоляционная накладка заднего пола (штатная запаска)",
+      "en": "Left rear floor silencer pad (standard spare)",
+      "variant": "standard-spare"
+    },
+    "standard-cover": {
+      "ref": "64770-46020",
+      "ru": "Крышка ниши полноразмерной запаски (альтернативная)",
+      "en": "Standard-size spare wheel deck cover",
+      "variant": "standard-spare"
+    },
+    "carpet-clip": {
+      "ref": "90467-06016-C0",
+      "ru": "Пистон крепления переднего ковра",
+      "en": "Front floor carpet / deck board clip",
+      "variant": "carpet-clip"
+    }
+  },
+  "instances": [
+    {
+      "id": "pad-rh",
+      "asset": "pad-rh",
+      "p": [
+        0.25655,
+        0.274,
+        -3.075
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "group": "pads-rh",
+      "ex": [
+        0.19,
+        0.08,
+        0
+      ]
+    },
+    {
+      "id": "pad-lh",
+      "asset": "pad-lh",
+      "p": [
+        -0.46345,
+        0.274,
+        -3.075
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "group": "pads-lh",
+      "ex": [
+        -0.19,
+        0.08,
+        0
+      ]
+    },
+    {
+      "id": "standard-cover",
+      "asset": "standard-cover",
+      "p": [
+        -0.10345,
+        0.288,
+        -3.075
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "group": "cover",
+      "ex": [
+        0,
+        0.33,
+        0
+      ]
+    },
+    {
+      "id": "carpet-clip",
+      "asset": "carpet-clip",
+      "p": [
+        -0.10345,
+        0.0,
+        0.0
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "group": "clip",
+      "ex": [
+        0,
+        0.045,
+        0
+      ]
+    }
+  ],
+  "datum": {
+    "clipRawCenter": [
+      45,
+      -1935
+    ],
+    "clipHeadUndersideY": 189.3,
+    "clipHeadRadius": 12.1,
+    "clipStemMaxRadius": 3.42,
+    "clipTip": -12.04,
+    "standardCoverHoleRadius": 15.5,
+    "standardCoverCenter": [
+      0,
+      -3075
+    ],
+    "padTopMax": 282.8
+  }
+}

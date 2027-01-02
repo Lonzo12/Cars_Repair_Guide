@@ -58070,6 +58070,80 @@
       "geometryCertainty": "Оригинальная учебная реконструкция двух боковых коробок заднего пола Toyota Raum EXZ10 SEPA. EPC 5804, рисунок 580379A: правая 59317-46010, левая 59318-46010 для временной запаски с 08.1998. На схеме справа продолговатая полость, слева несколько отдельных карманов. Форма, размеры, материал, положение и точное назначение ячеек не измерены. Учебные асимметричные объёмные лотки под ранее созданными панелями. Совмещение с деталями круглой крышки типа 1 показывает пространство каталога, но не подтверждает их совместное наличие на реальной машине. Руководство Raum, стр. 16–17, различает тип 1 с круглой крышкой и тип 2 с двумя панелями и съёмным ящиком. Сквозные проходы в стенках учитывают ранее смоделированную условную магистраль заднего омывателя, это не подтверждённая заводская трасса. Не заводская CAD и не руководство по укреплению/установке. Подтверждать вариант по VIN.",
       "category": "structure",
       "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.rear_floor_silencer_pad_rh",
+      "nameRu": "Правая шумоизоляционная накладка заднего пола (штатная запаска)",
+      "nameEn": "Right rear floor silencer pad (standard spare)",
+      "asset": "public/parts/raum-5efe/body-rear-floor-silencer-pad-rh.glb",
+      "variant": "Toyota Raum EXZ10 PB/SEPA, штатная запаска; альтернативный вариант, не установлен",
+      "oemReference": "58676-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, original educational body datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/package-tray-panel-luggage-compartment-mat-05-1997-9705-exz10",
+        "https://storage.megazip.ru/catalog/M/edb/edb73c22adbc273ec4218427c279f02a.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6403/illustration/640238A"
+      ],
+      "geometryCertainty": "Оригинальные учебные модели по EPC 640238-A. Нижняя иллюстрация с маркировкой штатной полноразмерной запаски показывает две несимметричные шумоизоляционные накладки 58676C и отдельную крышку 64770. 58676-46010 (правая), 58676-46020 (левая), крышка 64770-46020 относятся к этому альтернативному варианту EXZ10 PB/SEPA. Верхняя иллюстрация временной запаски показывает другие детали: 64770-46011 и четыре 64778-16030. Поэтому эти три альтернативные детали не устанавливаются в общую компоновку с докаткой. Точные форма, размеры, состав, цвет, высота, положение и опоры не измерены. Пол в контексте служит только пространственной ориентацией, не подтверждает монтаж штатной запаски в прежнюю нишу. Не заводская CAD, не раскрой и не руководство по установке. Сверять вариант по VIN.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.rear_floor_silencer_pad_lh",
+      "nameRu": "Левая шумоизоляционная накладка заднего пола (штатная запаска)",
+      "nameEn": "Left rear floor silencer pad (standard spare)",
+      "asset": "public/parts/raum-5efe/body-rear-floor-silencer-pad-lh.glb",
+      "variant": "Toyota Raum EXZ10 PB/SEPA, штатная запаска; альтернативный вариант, не установлен",
+      "oemReference": "58676-46020",
+      "dimensionsMm": null,
+      "origin": "glTF metres, original educational body datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/package-tray-panel-luggage-compartment-mat-05-1997-9705-exz10",
+        "https://storage.megazip.ru/catalog/M/edb/edb73c22adbc273ec4218427c279f02a.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6403/illustration/640238A"
+      ],
+      "geometryCertainty": "Оригинальные учебные модели по EPC 640238-A. Нижняя иллюстрация с маркировкой штатной полноразмерной запаски показывает две несимметричные шумоизоляционные накладки 58676C и отдельную крышку 64770. 58676-46010 (правая), 58676-46020 (левая), крышка 64770-46020 относятся к этому альтернативному варианту EXZ10 PB/SEPA. Верхняя иллюстрация временной запаски показывает другие детали: 64770-46011 и четыре 64778-16030. Поэтому эти три альтернативные детали не устанавливаются в общую компоновку с докаткой. Точные форма, размеры, состав, цвет, высота, положение и опоры не измерены. Пол в контексте служит только пространственной ориентацией, не подтверждает монтаж штатной запаски в прежнюю нишу. Не заводская CAD, не раскрой и не руководство по установке. Сверять вариант по VIN.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.rear_floor_silencer_standard_cover",
+      "nameRu": "Крышка ниши полноразмерной запаски (альтернативная)",
+      "nameEn": "Standard-size spare wheel deck cover",
+      "asset": "public/parts/raum-5efe/body-rear-floor-silencer-standard-cover.glb",
+      "variant": "Toyota Raum EXZ10 PB/SEPA, штатная запаска; альтернативный вариант, не установлен",
+      "oemReference": "64770-46020",
+      "dimensionsMm": null,
+      "origin": "glTF metres, original educational body datum",
+      "sources": [
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/package-tray-panel-luggage-compartment-mat-05-1997-9705-exz10",
+        "https://storage.megazip.ru/catalog/M/edb/edb73c22adbc273ec4218427c279f02a.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/6403/illustration/640238A"
+      ],
+      "geometryCertainty": "Оригинальные учебные модели по EPC 640238-A. Нижняя иллюстрация с маркировкой штатной полноразмерной запаски показывает две несимметричные шумоизоляционные накладки 58676C и отдельную крышку 64770. 58676-46010 (правая), 58676-46020 (левая), крышка 64770-46020 относятся к этому альтернативному варианту EXZ10 PB/SEPA. Верхняя иллюстрация временной запаски показывает другие детали: 64770-46011 и четыре 64778-16030. Поэтому эти три альтернативные детали не устанавливаются в общую компоновку с докаткой. Точные форма, размеры, состав, цвет, высота, положение и опоры не измерены. Пол в контексте служит только пространственной ориентацией, не подтверждает монтаж штатной запаски в прежнюю нишу. Не заводская CAD, не раскрой и не руководство по установке. Сверять вариант по VIN.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.front_carpet_retaining_clip",
+      "nameRu": "Пистон крепления переднего ковра",
+      "nameEn": "Front floor carpet / deck board clip",
+      "asset": "public/parts/raum-5efe/body-rear-floor-silencer-carpet-clip.glb",
+      "variant": "Toyota Raum EXZ10 PB/SEPA, крепёж ковра; учебная реконструкция",
+      "oemReference": "90467-06016-C0",
+      "dimensionsMm": null,
+      "origin": "glTF metres, original educational body datum",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/mat-carpet-17761778",
+        "https://storage.megazip.ru/catalog/M/f7b/f7b120d01edca5857568c0141f95b859.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/mat-carpet-05-1997-9705-pb-sepa",
+        "https://www.toyotapartsdeal.com/oem/toyota~clip~deck~board~90467-06016-c0.html",
+        "https://www.toyotapartsdeal.com/resources/encry/actual-picture/tpd/large/4bb70a3058d7e6a1d25904f6f91b3b29/c65e169c92fb5ee0424698e05387fbd7.jpg"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция пистона 90467-06016-C0 по EPC 580379-A (одна каталожная позиция у задней части переднего ковра) и фото оригинальной детали: широкая округлая чёрная головка, тонкий зазубренный конический стержень. Приблизительные диаметр головки 24,2 мм, длина стержня 12 мм, максимальный диаметр зубца 6,84 мм — визуальные оценки, не заводские размеры. Для наглядности выполнено одно отверстие в ранее созданном ковре. Точная координата, посадочное отверстие под ковром, глубина и количество пистонов не подтверждены; не утверждается фиксация в металлическом основании. Не заводская CAD; проверять комплектацию по VIN.",
+      "category": "structure",
+      "minimumTriangles": 24
     }
   ],
   "integration": {
