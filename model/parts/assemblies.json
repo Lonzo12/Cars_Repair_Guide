@@ -326701,6 +326701,3394 @@
         "existing-body-lower-instrument-trim-lighter-bezel",
         "existing-body-lower-instrument-trim-cup-holder"
       ]
+    },
+    {
+      "id": "body_dash_vents",
+      "title": "Дефлекторы панели приборов Toyota Raum EXZ10",
+      "subtitle": "Дефлекторы воздуха · полые каналы · отдельные ламели · ручки и крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 550247-A и 871273-D и фотографиям снятых дефлекторов EXZ10. Вариант с 07.1999 DK.GRAY, 55650-46010-B1 (правый), 55660-46010-B1 (центральный), 55670-46010-B1 (левый); 8 винтов 93568-15014 по рисунку (4 центр, по 2 боковые). Номера узлов присвоены неповторяющимся корпусам; отдельные внутренние ламели/ручки/колёсики условные, заводских номеров для них не заявлено. Центральная рамка имеет два сквозных воздушных канала и два проёма для переключателей (добавятся отдельно); задние полые патрубки оставлены для отдельных воздуховодов 55835/55843/55844/55845. Размеры и асимметрия боковых отверстий следуют условному существующему торпедо и не являются заводской геометрией. Число, форма и положение ламелей, рычагов и крепежа приблизительные. Механика полного хода, зацепление, герметичность и реальная установка не проверены. Не заводская CAD, сверять по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761773",
+        "https://storage.megazip.ru/catalog/M/b60/b600c04f137af7d679fc21d3e3d5fcf4.png",
+        "https://static.baza.drom.ru/drom/1786824481574_bulletin",
+        "https://static.baza.farpost.ru/v/1778521292499_block",
+        "https://static.baza.farpost.ru/v/1784454814887_block",
+        "https://static.baza.farpost.ru/v/1695037833034_block",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/heating-air-conditioning-control-air-duct-17761886",
+        "https://storage.megazip.ru/catalog/M/dd0/dd0f54840f906060b11716881b94f09b.png"
+      ],
+      "direction": [
+        0.7,
+        1.3,
+        -2.3
+      ],
+      "groups": [
+        {
+          "id": "housing",
+          "title": "Три корпуса с открытыми тыльными патрубками",
+          "instances": [
+            {
+              "id": "center-shell",
+              "partId": "body.structure.dash_vent_center_shell",
+              "position": [
+                -0.10345,
+                0.65682343,
+                -0.91075476
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.12
+              ]
+            },
+            {
+              "id": "lh-shell",
+              "partId": "body.structure.dash_vent_lh_shell",
+              "position": [
+                -0.70845,
+                0.69224963,
+                -0.87390338
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "rh-shell",
+              "partId": "body.structure.dash_vent_rh_shell",
+              "position": [
+                0.54555,
+                0.67920013,
+                -0.87167145
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "slats",
+          "title": "Передние и задние ламели",
+          "instances": [
+            {
+              "id": "center-lh-h-1",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.17314742,
+                0.64855151,
+                -0.90084882
+              ],
+              "rotation": [
+                -0.09865010529756546,
+                0.03602983057498932,
+                -0.02952529303729534
+              ],
+              "explode": [
+                0,
+                -0.052,
+                -0.107
+              ]
+            },
+            {
+              "id": "center-lh-h-2",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.17315715,
+                0.65354565,
+                -0.90129382
+              ],
+              "rotation": [
+                -0.07920804619789124,
+                0.03487039729952812,
+                -0.022928887978196144
+              ],
+              "explode": [
+                0,
+                -0.026,
+                -0.119
+              ]
+            },
+            {
+              "id": "center-lh-h-3",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.17316226,
+                0.65839093,
+                -0.90162579
+              ],
+              "rotation": [
+                -0.05721393600106239,
+                0.03426133841276169,
+                -0.01667204685509205
+              ],
+              "explode": [
+                0,
+                0.0,
+                -0.131
+              ]
+            },
+            {
+              "id": "center-lh-h-4",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.17316699,
+                0.66313837,
+                -0.90184698
+              ],
+              "rotation": [
+                -0.03973989933729172,
+                0.03369850292801857,
+                -0.010564657859504223
+              ],
+              "explode": [
+                0,
+                0.026,
+                -0.14300000000000002
+              ]
+            },
+            {
+              "id": "center-lh-h-5",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.17316937,
+                0.66790625,
+                -0.90202124
+              ],
+              "rotation": [
+                -0.03289875388145447,
+                0.03341491147875786,
+                -0.004393624607473612
+              ],
+              "explode": [
+                0,
+                0.052,
+                -0.155
+              ]
+            },
+            {
+              "id": "center-lh-v-1",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.20751316,
+                0.65956659,
+                -0.88506171
+              ],
+              "rotation": [
+                -0.06043686717748642,
+                0.08431030064821243,
+                0.01301585603505373
+              ],
+              "explode": [
+                -0.052500000000000005,
+                0.1,
+                0.08
+              ]
+            },
+            {
+              "id": "center-lh-v-2",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.18433407,
+                0.65943707,
+                -0.88658899
+              ],
+              "rotation": [
+                -0.058022383600473404,
+                0.04853783920407295,
+                -0.010005392134189606
+              ],
+              "explode": [
+                -0.0175,
+                0.112,
+                0.08
+              ]
+            },
+            {
+              "id": "center-lh-v-3",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.16093253,
+                0.6589726,
+                -0.88737439
+              ],
+              "rotation": [
+                -0.056695155799388885,
+                0.022500431165099144,
+                -0.019501008093357086
+              ],
+              "explode": [
+                0.0175,
+                0.124,
+                0.08
+              ]
+            },
+            {
+              "id": "center-lh-v-4",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.13726029,
+                0.65848206,
+                -0.88769165
+              ],
+              "rotation": [
+                -0.0557653047144413,
+                0.008248289115726948,
+                -0.016348587349057198
+              ],
+              "explode": [
+                0.052500000000000005,
+                0.136,
+                0.08
+              ]
+            },
+            {
+              "id": "center-rh-h-1",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.0336994,
+                0.64630981,
+                -0.90084436
+              ],
+              "rotation": [
+                -0.09528109431266785,
+                -0.029694627970457077,
+                -0.03561107814311981
+              ],
+              "explode": [
+                0,
+                -0.052,
+                -0.107
+              ]
+            },
+            {
+              "id": "center-rh-h-2",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.0337038,
+                0.65149316,
+                -0.90129077
+              ],
+              "rotation": [
+                -0.07647785544395447,
+                -0.030219146981835365,
+                -0.036869242787361145
+              ],
+              "explode": [
+                0,
+                -0.026,
+                -0.119
+              ]
+            },
+            {
+              "id": "center-rh-h-3",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.03371217,
+                0.65652496,
+                -0.90162402
+              ],
+              "rotation": [
+                -0.055232901126146317,
+                -0.03121579810976982,
+                -0.037756383419036865
+              ],
+              "explode": [
+                0,
+                0.0,
+                -0.131
+              ]
+            },
+            {
+              "id": "center-rh-h-4",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.03371699,
+                0.66145312,
+                -0.90184601
+              ],
+              "rotation": [
+                -0.038353949785232544,
+                -0.03179014474153519,
+                -0.03874611109495163
+              ],
+              "explode": [
+                0,
+                0.026,
+                -0.14300000000000002
+              ]
+            },
+            {
+              "id": "center-rh-h-5",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.03371879,
+                0.66639417,
+                -0.90202051
+              ],
+              "rotation": [
+                -0.031795524060726166,
+                -0.03200480341911316,
+                -0.039754468947649
+              ],
+              "explode": [
+                0,
+                0.052,
+                -0.155
+              ]
+            },
+            {
+              "id": "center-rh-v-1",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.06961122,
+                0.65795831,
+                -0.88769073
+              ],
+              "rotation": [
+                -0.05521877855062485,
+                -0.00700987596064806,
+                -0.005888897459954023
+              ],
+              "explode": [
+                -0.052500000000000005,
+                0.1,
+                0.08
+              ]
+            },
+            {
+              "id": "center-rh-v-2",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.04591331,
+                0.65767322,
+                -0.88737152
+              ],
+              "rotation": [
+                -0.055358294397592545,
+                -0.02014518901705742,
+                -0.022503536194562912
+              ],
+              "explode": [
+                -0.0175,
+                0.112,
+                0.08
+              ]
+            },
+            {
+              "id": "center-rh-v-3",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.02247921,
+                0.65678619,
+                -0.8865813
+              ],
+              "rotation": [
+                -0.05520031601190567,
+                -0.04476283863186836,
+                -0.0576750747859478
+              ],
+              "explode": [
+                0.0175,
+                0.124,
+                0.08
+              ]
+            },
+            {
+              "id": "center-rh-v-4",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                0.00072825,
+                0.65491766,
+                -0.88504541
+              ],
+              "rotation": [
+                -0.05522740259766579,
+                -0.07928984612226486,
+                -0.10454276204109192
+              ],
+              "explode": [
+                0.052500000000000005,
+                0.136,
+                0.08
+              ]
+            },
+            {
+              "id": "lh-h-1",
+              "partId": "body.structure.dash_vent_lh_horizontal_blade",
+              "position": [
+                -0.70076525,
+                0.68257617,
+                -0.86721515
+              ],
+              "rotation": [
+                0.08482535183429718,
+                0.08161244541406631,
+                0.03945823386311531
+              ],
+              "explode": [
+                0,
+                -0.052,
+                -0.107
+              ]
+            },
+            {
+              "id": "lh-h-2",
+              "partId": "body.structure.dash_vent_lh_horizontal_blade",
+              "position": [
+                -0.70075969,
+                0.68688147,
+                -0.86677649
+              ],
+              "rotation": [
+                0.11824877560138702,
+                0.08227378129959106,
+                0.031584348529577255
+              ],
+              "explode": [
+                0,
+                -0.026,
+                -0.119
+              ]
+            },
+            {
+              "id": "lh-h-3",
+              "partId": "body.structure.dash_vent_lh_horizontal_blade",
+              "position": [
+                -0.7007553,
+                0.69122736,
+                -0.86618158
+              ],
+              "rotation": [
+                0.1542709767818451,
+                0.08279559761285782,
+                0.02500111609697342
+              ],
+              "explode": [
+                0,
+                0.0,
+                -0.131
+              ]
+            },
+            {
+              "id": "lh-h-4",
+              "partId": "body.structure.dash_vent_lh_horizontal_blade",
+              "position": [
+                -0.70075194,
+                0.69563568,
+                -0.86541302
+              ],
+              "rotation": [
+                0.19113051891326904,
+                0.0831972137093544,
+                0.01954924501478672
+              ],
+              "explode": [
+                0,
+                0.026,
+                -0.14300000000000002
+              ]
+            },
+            {
+              "id": "lh-h-5",
+              "partId": "body.structure.dash_vent_lh_horizontal_blade",
+              "position": [
+                -0.70074724,
+                0.70010297,
+                -0.86445776
+              ],
+              "rotation": [
+                0.23016269505023956,
+                0.08375611901283264,
+                0.01569967530667782
+              ],
+              "explode": [
+                0,
+                0.052,
+                -0.155
+              ]
+            },
+            {
+              "id": "lh-v-1",
+              "partId": "body.structure.dash_vent_lh_vertical_blade",
+              "position": [
+                -0.72480938,
+                0.68807916,
+                -0.84978058
+              ],
+              "rotation": [
+                0.15164072811603546,
+                0.08592862635850906,
+                0.026246799156069756
+              ],
+              "explode": [
+                -0.035,
+                0.1,
+                0.08
+              ]
+            },
+            {
+              "id": "lh-v-2",
+              "partId": "body.structure.dash_vent_lh_vertical_blade",
+              "position": [
+                -0.6995479,
+                0.68899158,
+                -0.85180438
+              ],
+              "rotation": [
+                0.1542709767818451,
+                0.08279559761285782,
+                0.02500111609697342
+              ],
+              "explode": [
+                0.0,
+                0.112,
+                0.08
+              ]
+            },
+            {
+              "id": "lh-v-3",
+              "partId": "body.structure.dash_vent_lh_vertical_blade",
+              "position": [
+                -0.67429918,
+                0.68985419,
+                -0.85374207
+              ],
+              "rotation": [
+                0.15644125640392303,
+                0.07910516113042831,
+                0.022639740258455276
+              ],
+              "explode": [
+                0.035,
+                0.124,
+                0.08
+              ]
+            },
+            {
+              "id": "rh-h-1",
+              "partId": "body.structure.dash_vent_rh_horizontal_blade",
+              "position": [
+                0.5393423,
+                0.66810681,
+                -0.86404279
+              ],
+              "rotation": [
+                0.0075612920336425304,
+                -0.08435244113206863,
+                -0.07979914546012878
+              ],
+              "explode": [
+                0,
+                -0.052,
+                -0.107
+              ]
+            },
+            {
+              "id": "rh-h-2",
+              "partId": "body.structure.dash_vent_rh_horizontal_blade",
+              "position": [
+                0.5393249,
+                0.67382642,
+                -0.86395667
+              ],
+              "rotation": [
+                0.023034527897834778,
+                -0.0864294245839119,
+                -0.10229486227035522
+              ],
+              "explode": [
+                0,
+                -0.026,
+                -0.119
+              ]
+            },
+            {
+              "id": "rh-h-3",
+              "partId": "body.structure.dash_vent_rh_horizontal_blade",
+              "position": [
+                0.53930098,
+                0.67958069,
+                -0.863776
+              ],
+              "rotation": [
+                0.04054759442806244,
+                -0.08928727358579636,
+                -0.1271437555551529
+              ],
+              "explode": [
+                0,
+                0.0,
+                -0.131
+              ]
+            },
+            {
+              "id": "rh-h-4",
+              "partId": "body.structure.dash_vent_rh_horizontal_blade",
+              "position": [
+                0.53926844,
+                0.68532678,
+                -0.86349042
+              ],
+              "rotation": [
+                0.06015707179903984,
+                -0.0931745171546936,
+                -0.15333794057369232
+              ],
+              "explode": [
+                0,
+                0.026,
+                -0.14300000000000002
+              ]
+            },
+            {
+              "id": "rh-h-5",
+              "partId": "body.structure.dash_vent_rh_horizontal_blade",
+              "position": [
+                0.5392201,
+                0.69101117,
+                -0.86309027
+              ],
+              "rotation": [
+                0.08238764852285385,
+                -0.09895969182252884,
+                -0.17946960031986237
+              ],
+              "explode": [
+                0,
+                0.052,
+                -0.155
+              ]
+            },
+            {
+              "id": "rh-v-1",
+              "partId": "body.structure.dash_vent_rh_vertical_blade",
+              "position": [
+                0.53036494,
+                0.68003625,
+                -0.84988251
+              ],
+              "rotation": [
+                0.03913123905658722,
+                -0.08786962181329727,
+                -0.12729212641716003
+              ],
+              "explode": [
+                -0.035,
+                0.1,
+                0.08
+              ]
+            },
+            {
+              "id": "rh-v-2",
+              "partId": "body.structure.dash_vent_rh_vertical_blade",
+              "position": [
+                0.5379991,
+                0.67899121,
+                -0.84924615
+              ],
+              "rotation": [
+                0.04054759442806244,
+                -0.08928727358579636,
+                -0.1271437555551529
+              ],
+              "explode": [
+                0.0,
+                0.112,
+                0.08
+              ]
+            },
+            {
+              "id": "rh-v-3",
+              "partId": "body.structure.dash_vent_rh_vertical_blade",
+              "position": [
+                0.54564479,
+                0.67795831,
+                -0.84860126
+              ],
+              "rotation": [
+                0.0420432910323143,
+                -0.09020508080720901,
+                -0.12333894520998001
+              ],
+              "explode": [
+                0.035,
+                0.124,
+                0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "controls",
+          "title": "Рукоятки направления потока и колёсики",
+          "instances": [
+            {
+              "id": "center-lh-grip",
+              "partId": "body.structure.dash_vent_grip",
+              "position": [
+                -0.17342602,
+                0.65795087,
+                -0.90930872
+              ],
+              "rotation": [
+                -0.05721393600106239,
+                0.03426133841276169,
+                -0.01667204685509205
+              ],
+              "explode": [
+                0,
+                -0.085,
+                -0.145
+              ]
+            },
+            {
+              "id": "center-rh-grip",
+              "partId": "body.structure.dash_vent_grip",
+              "position": [
+                -0.03347185,
+                0.6561001,
+                -0.90930853
+              ],
+              "rotation": [
+                -0.055232901126146317,
+                -0.03121579810976982,
+                -0.037756383419036865
+              ],
+              "explode": [
+                0,
+                -0.085,
+                -0.145
+              ]
+            },
+            {
+              "id": "lh-grip",
+              "partId": "body.structure.dash_vent_grip",
+              "position": [
+                -0.70139214,
+                0.69240649,
+                -0.87376404
+              ],
+              "rotation": [
+                0.1542709767818451,
+                0.08279559761285782,
+                0.02500111609697342
+              ],
+              "explode": [
+                0,
+                -0.085,
+                -0.145
+              ]
+            },
+            {
+              "id": "rh-grip",
+              "partId": "body.structure.dash_vent_grip",
+              "position": [
+                0.53998756,
+                0.6798916,
+                -0.87143903
+              ],
+              "rotation": [
+                0.04054759442806244,
+                -0.08928727358579636,
+                -0.1271437555551529
+              ],
+              "explode": [
+                0,
+                -0.085,
+                -0.145
+              ]
+            },
+            {
+              "id": "lh-thumbwheel",
+              "partId": "body.structure.dash_vent_thumbwheel",
+              "position": [
+                -0.75395671,
+                0.6896369,
+                -0.86471283
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.07,
+                0,
+                -0.06
+              ]
+            },
+            {
+              "id": "rh-thumbwheel",
+              "partId": "body.structure.dash_vent_thumbwheel",
+              "position": [
+                0.56454585,
+                0.67661865,
+                -0.86452246
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0.07,
+                0,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fasteners",
+          "title": "Восемь винтов крепления",
+          "instances": [
+            {
+              "id": "center-1-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                -0.2135474,
+                0.68128522,
+                -0.89851593
+              ],
+              "rotation": [
+                -1.5738225451001044,
+                0,
+                0.09318565037325134
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "center-2-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                0.00664859,
+                0.67860468,
+                -0.89851587
+              ],
+              "rotation": [
+                -1.5735689631442105,
+                0,
+                -0.0930625175453918
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "center-3-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                -0.21348039,
+                0.63446558,
+                -0.89502368
+              ],
+              "rotation": [
+                -1.7306911059478314,
+                0,
+                0.10012758596580787
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "center-4-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                0.00679479,
+                0.62665778,
+                -0.89498285
+              ],
+              "rotation": [
+                -1.7157596087193465,
+                0,
+                -0.07793532273107456
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "lh-1-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                -0.70061791,
+                0.70983032,
+                -0.86037701
+              ],
+              "rotation": [
+                -1.249554553740214,
+                0,
+                0.08588553494508983
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "lh-2-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                -0.70068199,
+                0.67308264,
+                -0.86640802
+              ],
+              "rotation": [
+                -1.5499756436918501,
+                0,
+                0.0792571952154224
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "rh-1-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                0.53886744,
+                0.70440021,
+                -0.86025549
+              ],
+              "rotation": [
+                -1.4164630283152921,
+                0,
+                -0.12221885725261451
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "rh-2-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                0.53924434,
+                0.65417212,
+                -0.86262225
+              ],
+              "rotation": [
+                -1.5947969785146807,
+                0,
+                -0.0831535707559376
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "center-shell",
+        "lh-shell",
+        "rh-shell",
+        "center-lh-h-1",
+        "center-lh-h-2",
+        "center-lh-h-3",
+        "center-lh-h-4",
+        "center-lh-h-5",
+        "center-lh-v-1",
+        "center-lh-v-2",
+        "center-lh-v-3",
+        "center-lh-v-4",
+        "center-rh-h-1",
+        "center-rh-h-2",
+        "center-rh-h-3",
+        "center-rh-h-4",
+        "center-rh-h-5",
+        "center-rh-v-1",
+        "center-rh-v-2",
+        "center-rh-v-3",
+        "center-rh-v-4",
+        "lh-h-1",
+        "lh-h-2",
+        "lh-h-3",
+        "lh-h-4",
+        "lh-h-5",
+        "lh-v-1",
+        "lh-v-2",
+        "lh-v-3",
+        "rh-h-1",
+        "rh-h-2",
+        "rh-h-3",
+        "rh-h-4",
+        "rh-h-5",
+        "rh-v-1",
+        "rh-v-2",
+        "rh-v-3",
+        "center-lh-grip",
+        "center-rh-grip",
+        "lh-grip",
+        "rh-grip",
+        "lh-thumbwheel",
+        "rh-thumbwheel",
+        "center-1-screw",
+        "center-2-screw",
+        "center-3-screw",
+        "center-4-screw",
+        "lh-1-screw",
+        "lh-2-screw",
+        "rh-1-screw",
+        "rh-2-screw"
+      ]
+    },
+    {
+      "id": "body_dash_vents_mounted",
+      "title": "Дефлекторы в панели приборов с правым рулём",
+      "subtitle": "Дефлекторы воздуха · полые каналы · отдельные ламели · ручки и крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 550247-A и 871273-D и фотографиям снятых дефлекторов EXZ10. Вариант с 07.1999 DK.GRAY, 55650-46010-B1 (правый), 55660-46010-B1 (центральный), 55670-46010-B1 (левый); 8 винтов 93568-15014 по рисунку (4 центр, по 2 боковые). Номера узлов присвоены неповторяющимся корпусам; отдельные внутренние ламели/ручки/колёсики условные, заводских номеров для них не заявлено. Центральная рамка имеет два сквозных воздушных канала и два проёма для переключателей (добавятся отдельно); задние полые патрубки оставлены для отдельных воздуховодов 55835/55843/55844/55845. Размеры и асимметрия боковых отверстий следуют условному существующему торпедо и не являются заводской геометрией. Число, форма и положение ламелей, рычагов и крепежа приблизительные. Механика полного хода, зацепление, герметичность и реальная установка не проверены. Не заводская CAD, сверять по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761773",
+        "https://storage.megazip.ru/catalog/M/b60/b600c04f137af7d679fc21d3e3d5fcf4.png",
+        "https://static.baza.drom.ru/drom/1786824481574_bulletin",
+        "https://static.baza.farpost.ru/v/1778521292499_block",
+        "https://static.baza.farpost.ru/v/1784454814887_block",
+        "https://static.baza.farpost.ru/v/1695037833034_block",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/heating-air-conditioning-control-air-duct-17761886",
+        "https://storage.megazip.ru/catalog/M/dd0/dd0f54840f906060b11716881b94f09b.png"
+      ],
+      "direction": [
+        0.7,
+        1.3,
+        -2.3
+      ],
+      "groups": [
+        {
+          "id": "housing",
+          "title": "Три корпуса с открытыми тыльными патрубками",
+          "instances": [
+            {
+              "id": "center-shell",
+              "partId": "body.structure.dash_vent_center_shell",
+              "position": [
+                -0.10345,
+                0.65682343,
+                -0.91075476
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.12
+              ]
+            },
+            {
+              "id": "lh-shell",
+              "partId": "body.structure.dash_vent_lh_shell",
+              "position": [
+                -0.70845,
+                0.69224963,
+                -0.87390338
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "rh-shell",
+              "partId": "body.structure.dash_vent_rh_shell",
+              "position": [
+                0.54555,
+                0.67920013,
+                -0.87167145
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "slats",
+          "title": "Передние и задние ламели",
+          "instances": [
+            {
+              "id": "center-lh-h-1",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.17314742,
+                0.64855151,
+                -0.90084882
+              ],
+              "rotation": [
+                -0.09865010529756546,
+                0.03602983057498932,
+                -0.02952529303729534
+              ],
+              "explode": [
+                0,
+                -0.052,
+                -0.107
+              ]
+            },
+            {
+              "id": "center-lh-h-2",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.17315715,
+                0.65354565,
+                -0.90129382
+              ],
+              "rotation": [
+                -0.07920804619789124,
+                0.03487039729952812,
+                -0.022928887978196144
+              ],
+              "explode": [
+                0,
+                -0.026,
+                -0.119
+              ]
+            },
+            {
+              "id": "center-lh-h-3",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.17316226,
+                0.65839093,
+                -0.90162579
+              ],
+              "rotation": [
+                -0.05721393600106239,
+                0.03426133841276169,
+                -0.01667204685509205
+              ],
+              "explode": [
+                0,
+                0.0,
+                -0.131
+              ]
+            },
+            {
+              "id": "center-lh-h-4",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.17316699,
+                0.66313837,
+                -0.90184698
+              ],
+              "rotation": [
+                -0.03973989933729172,
+                0.03369850292801857,
+                -0.010564657859504223
+              ],
+              "explode": [
+                0,
+                0.026,
+                -0.14300000000000002
+              ]
+            },
+            {
+              "id": "center-lh-h-5",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.17316937,
+                0.66790625,
+                -0.90202124
+              ],
+              "rotation": [
+                -0.03289875388145447,
+                0.03341491147875786,
+                -0.004393624607473612
+              ],
+              "explode": [
+                0,
+                0.052,
+                -0.155
+              ]
+            },
+            {
+              "id": "center-lh-v-1",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.20751316,
+                0.65956659,
+                -0.88506171
+              ],
+              "rotation": [
+                -0.06043686717748642,
+                0.08431030064821243,
+                0.01301585603505373
+              ],
+              "explode": [
+                -0.052500000000000005,
+                0.1,
+                0.08
+              ]
+            },
+            {
+              "id": "center-lh-v-2",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.18433407,
+                0.65943707,
+                -0.88658899
+              ],
+              "rotation": [
+                -0.058022383600473404,
+                0.04853783920407295,
+                -0.010005392134189606
+              ],
+              "explode": [
+                -0.0175,
+                0.112,
+                0.08
+              ]
+            },
+            {
+              "id": "center-lh-v-3",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.16093253,
+                0.6589726,
+                -0.88737439
+              ],
+              "rotation": [
+                -0.056695155799388885,
+                0.022500431165099144,
+                -0.019501008093357086
+              ],
+              "explode": [
+                0.0175,
+                0.124,
+                0.08
+              ]
+            },
+            {
+              "id": "center-lh-v-4",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.13726029,
+                0.65848206,
+                -0.88769165
+              ],
+              "rotation": [
+                -0.0557653047144413,
+                0.008248289115726948,
+                -0.016348587349057198
+              ],
+              "explode": [
+                0.052500000000000005,
+                0.136,
+                0.08
+              ]
+            },
+            {
+              "id": "center-rh-h-1",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.0336994,
+                0.64630981,
+                -0.90084436
+              ],
+              "rotation": [
+                -0.09528109431266785,
+                -0.029694627970457077,
+                -0.03561107814311981
+              ],
+              "explode": [
+                0,
+                -0.052,
+                -0.107
+              ]
+            },
+            {
+              "id": "center-rh-h-2",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.0337038,
+                0.65149316,
+                -0.90129077
+              ],
+              "rotation": [
+                -0.07647785544395447,
+                -0.030219146981835365,
+                -0.036869242787361145
+              ],
+              "explode": [
+                0,
+                -0.026,
+                -0.119
+              ]
+            },
+            {
+              "id": "center-rh-h-3",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.03371217,
+                0.65652496,
+                -0.90162402
+              ],
+              "rotation": [
+                -0.055232901126146317,
+                -0.03121579810976982,
+                -0.037756383419036865
+              ],
+              "explode": [
+                0,
+                0.0,
+                -0.131
+              ]
+            },
+            {
+              "id": "center-rh-h-4",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.03371699,
+                0.66145312,
+                -0.90184601
+              ],
+              "rotation": [
+                -0.038353949785232544,
+                -0.03179014474153519,
+                -0.03874611109495163
+              ],
+              "explode": [
+                0,
+                0.026,
+                -0.14300000000000002
+              ]
+            },
+            {
+              "id": "center-rh-h-5",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.03371879,
+                0.66639417,
+                -0.90202051
+              ],
+              "rotation": [
+                -0.031795524060726166,
+                -0.03200480341911316,
+                -0.039754468947649
+              ],
+              "explode": [
+                0,
+                0.052,
+                -0.155
+              ]
+            },
+            {
+              "id": "center-rh-v-1",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.06961122,
+                0.65795831,
+                -0.88769073
+              ],
+              "rotation": [
+                -0.05521877855062485,
+                -0.00700987596064806,
+                -0.005888897459954023
+              ],
+              "explode": [
+                -0.052500000000000005,
+                0.1,
+                0.08
+              ]
+            },
+            {
+              "id": "center-rh-v-2",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.04591331,
+                0.65767322,
+                -0.88737152
+              ],
+              "rotation": [
+                -0.055358294397592545,
+                -0.02014518901705742,
+                -0.022503536194562912
+              ],
+              "explode": [
+                -0.0175,
+                0.112,
+                0.08
+              ]
+            },
+            {
+              "id": "center-rh-v-3",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.02247921,
+                0.65678619,
+                -0.8865813
+              ],
+              "rotation": [
+                -0.05520031601190567,
+                -0.04476283863186836,
+                -0.0576750747859478
+              ],
+              "explode": [
+                0.0175,
+                0.124,
+                0.08
+              ]
+            },
+            {
+              "id": "center-rh-v-4",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                0.00072825,
+                0.65491766,
+                -0.88504541
+              ],
+              "rotation": [
+                -0.05522740259766579,
+                -0.07928984612226486,
+                -0.10454276204109192
+              ],
+              "explode": [
+                0.052500000000000005,
+                0.136,
+                0.08
+              ]
+            },
+            {
+              "id": "lh-h-1",
+              "partId": "body.structure.dash_vent_lh_horizontal_blade",
+              "position": [
+                -0.70076525,
+                0.68257617,
+                -0.86721515
+              ],
+              "rotation": [
+                0.08482535183429718,
+                0.08161244541406631,
+                0.03945823386311531
+              ],
+              "explode": [
+                0,
+                -0.052,
+                -0.107
+              ]
+            },
+            {
+              "id": "lh-h-2",
+              "partId": "body.structure.dash_vent_lh_horizontal_blade",
+              "position": [
+                -0.70075969,
+                0.68688147,
+                -0.86677649
+              ],
+              "rotation": [
+                0.11824877560138702,
+                0.08227378129959106,
+                0.031584348529577255
+              ],
+              "explode": [
+                0,
+                -0.026,
+                -0.119
+              ]
+            },
+            {
+              "id": "lh-h-3",
+              "partId": "body.structure.dash_vent_lh_horizontal_blade",
+              "position": [
+                -0.7007553,
+                0.69122736,
+                -0.86618158
+              ],
+              "rotation": [
+                0.1542709767818451,
+                0.08279559761285782,
+                0.02500111609697342
+              ],
+              "explode": [
+                0,
+                0.0,
+                -0.131
+              ]
+            },
+            {
+              "id": "lh-h-4",
+              "partId": "body.structure.dash_vent_lh_horizontal_blade",
+              "position": [
+                -0.70075194,
+                0.69563568,
+                -0.86541302
+              ],
+              "rotation": [
+                0.19113051891326904,
+                0.0831972137093544,
+                0.01954924501478672
+              ],
+              "explode": [
+                0,
+                0.026,
+                -0.14300000000000002
+              ]
+            },
+            {
+              "id": "lh-h-5",
+              "partId": "body.structure.dash_vent_lh_horizontal_blade",
+              "position": [
+                -0.70074724,
+                0.70010297,
+                -0.86445776
+              ],
+              "rotation": [
+                0.23016269505023956,
+                0.08375611901283264,
+                0.01569967530667782
+              ],
+              "explode": [
+                0,
+                0.052,
+                -0.155
+              ]
+            },
+            {
+              "id": "lh-v-1",
+              "partId": "body.structure.dash_vent_lh_vertical_blade",
+              "position": [
+                -0.72480938,
+                0.68807916,
+                -0.84978058
+              ],
+              "rotation": [
+                0.15164072811603546,
+                0.08592862635850906,
+                0.026246799156069756
+              ],
+              "explode": [
+                -0.035,
+                0.1,
+                0.08
+              ]
+            },
+            {
+              "id": "lh-v-2",
+              "partId": "body.structure.dash_vent_lh_vertical_blade",
+              "position": [
+                -0.6995479,
+                0.68899158,
+                -0.85180438
+              ],
+              "rotation": [
+                0.1542709767818451,
+                0.08279559761285782,
+                0.02500111609697342
+              ],
+              "explode": [
+                0.0,
+                0.112,
+                0.08
+              ]
+            },
+            {
+              "id": "lh-v-3",
+              "partId": "body.structure.dash_vent_lh_vertical_blade",
+              "position": [
+                -0.67429918,
+                0.68985419,
+                -0.85374207
+              ],
+              "rotation": [
+                0.15644125640392303,
+                0.07910516113042831,
+                0.022639740258455276
+              ],
+              "explode": [
+                0.035,
+                0.124,
+                0.08
+              ]
+            },
+            {
+              "id": "rh-h-1",
+              "partId": "body.structure.dash_vent_rh_horizontal_blade",
+              "position": [
+                0.5393423,
+                0.66810681,
+                -0.86404279
+              ],
+              "rotation": [
+                0.0075612920336425304,
+                -0.08435244113206863,
+                -0.07979914546012878
+              ],
+              "explode": [
+                0,
+                -0.052,
+                -0.107
+              ]
+            },
+            {
+              "id": "rh-h-2",
+              "partId": "body.structure.dash_vent_rh_horizontal_blade",
+              "position": [
+                0.5393249,
+                0.67382642,
+                -0.86395667
+              ],
+              "rotation": [
+                0.023034527897834778,
+                -0.0864294245839119,
+                -0.10229486227035522
+              ],
+              "explode": [
+                0,
+                -0.026,
+                -0.119
+              ]
+            },
+            {
+              "id": "rh-h-3",
+              "partId": "body.structure.dash_vent_rh_horizontal_blade",
+              "position": [
+                0.53930098,
+                0.67958069,
+                -0.863776
+              ],
+              "rotation": [
+                0.04054759442806244,
+                -0.08928727358579636,
+                -0.1271437555551529
+              ],
+              "explode": [
+                0,
+                0.0,
+                -0.131
+              ]
+            },
+            {
+              "id": "rh-h-4",
+              "partId": "body.structure.dash_vent_rh_horizontal_blade",
+              "position": [
+                0.53926844,
+                0.68532678,
+                -0.86349042
+              ],
+              "rotation": [
+                0.06015707179903984,
+                -0.0931745171546936,
+                -0.15333794057369232
+              ],
+              "explode": [
+                0,
+                0.026,
+                -0.14300000000000002
+              ]
+            },
+            {
+              "id": "rh-h-5",
+              "partId": "body.structure.dash_vent_rh_horizontal_blade",
+              "position": [
+                0.5392201,
+                0.69101117,
+                -0.86309027
+              ],
+              "rotation": [
+                0.08238764852285385,
+                -0.09895969182252884,
+                -0.17946960031986237
+              ],
+              "explode": [
+                0,
+                0.052,
+                -0.155
+              ]
+            },
+            {
+              "id": "rh-v-1",
+              "partId": "body.structure.dash_vent_rh_vertical_blade",
+              "position": [
+                0.53036494,
+                0.68003625,
+                -0.84988251
+              ],
+              "rotation": [
+                0.03913123905658722,
+                -0.08786962181329727,
+                -0.12729212641716003
+              ],
+              "explode": [
+                -0.035,
+                0.1,
+                0.08
+              ]
+            },
+            {
+              "id": "rh-v-2",
+              "partId": "body.structure.dash_vent_rh_vertical_blade",
+              "position": [
+                0.5379991,
+                0.67899121,
+                -0.84924615
+              ],
+              "rotation": [
+                0.04054759442806244,
+                -0.08928727358579636,
+                -0.1271437555551529
+              ],
+              "explode": [
+                0.0,
+                0.112,
+                0.08
+              ]
+            },
+            {
+              "id": "rh-v-3",
+              "partId": "body.structure.dash_vent_rh_vertical_blade",
+              "position": [
+                0.54564479,
+                0.67795831,
+                -0.84860126
+              ],
+              "rotation": [
+                0.0420432910323143,
+                -0.09020508080720901,
+                -0.12333894520998001
+              ],
+              "explode": [
+                0.035,
+                0.124,
+                0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "controls",
+          "title": "Рукоятки направления потока и колёсики",
+          "instances": [
+            {
+              "id": "center-lh-grip",
+              "partId": "body.structure.dash_vent_grip",
+              "position": [
+                -0.17342602,
+                0.65795087,
+                -0.90930872
+              ],
+              "rotation": [
+                -0.05721393600106239,
+                0.03426133841276169,
+                -0.01667204685509205
+              ],
+              "explode": [
+                0,
+                -0.085,
+                -0.145
+              ]
+            },
+            {
+              "id": "center-rh-grip",
+              "partId": "body.structure.dash_vent_grip",
+              "position": [
+                -0.03347185,
+                0.6561001,
+                -0.90930853
+              ],
+              "rotation": [
+                -0.055232901126146317,
+                -0.03121579810976982,
+                -0.037756383419036865
+              ],
+              "explode": [
+                0,
+                -0.085,
+                -0.145
+              ]
+            },
+            {
+              "id": "lh-grip",
+              "partId": "body.structure.dash_vent_grip",
+              "position": [
+                -0.70139214,
+                0.69240649,
+                -0.87376404
+              ],
+              "rotation": [
+                0.1542709767818451,
+                0.08279559761285782,
+                0.02500111609697342
+              ],
+              "explode": [
+                0,
+                -0.085,
+                -0.145
+              ]
+            },
+            {
+              "id": "rh-grip",
+              "partId": "body.structure.dash_vent_grip",
+              "position": [
+                0.53998756,
+                0.6798916,
+                -0.87143903
+              ],
+              "rotation": [
+                0.04054759442806244,
+                -0.08928727358579636,
+                -0.1271437555551529
+              ],
+              "explode": [
+                0,
+                -0.085,
+                -0.145
+              ]
+            },
+            {
+              "id": "lh-thumbwheel",
+              "partId": "body.structure.dash_vent_thumbwheel",
+              "position": [
+                -0.75395671,
+                0.6896369,
+                -0.86471283
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.07,
+                0,
+                -0.06
+              ]
+            },
+            {
+              "id": "rh-thumbwheel",
+              "partId": "body.structure.dash_vent_thumbwheel",
+              "position": [
+                0.56454585,
+                0.67661865,
+                -0.86452246
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0.07,
+                0,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fasteners",
+          "title": "Восемь винтов крепления",
+          "instances": [
+            {
+              "id": "center-1-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                -0.2135474,
+                0.68128522,
+                -0.89851593
+              ],
+              "rotation": [
+                -1.5738225451001044,
+                0,
+                0.09318565037325134
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "center-2-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                0.00664859,
+                0.67860468,
+                -0.89851587
+              ],
+              "rotation": [
+                -1.5735689631442105,
+                0,
+                -0.0930625175453918
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "center-3-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                -0.21348039,
+                0.63446558,
+                -0.89502368
+              ],
+              "rotation": [
+                -1.7306911059478314,
+                0,
+                0.10012758596580787
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "center-4-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                0.00679479,
+                0.62665778,
+                -0.89498285
+              ],
+              "rotation": [
+                -1.7157596087193465,
+                0,
+                -0.07793532273107456
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "lh-1-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                -0.70061791,
+                0.70983032,
+                -0.86037701
+              ],
+              "rotation": [
+                -1.249554553740214,
+                0,
+                0.08588553494508983
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "lh-2-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                -0.70068199,
+                0.67308264,
+                -0.86640802
+              ],
+              "rotation": [
+                -1.5499756436918501,
+                0,
+                0.0792571952154224
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "rh-1-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                0.53886744,
+                0.70440021,
+                -0.86025549
+              ],
+              "rotation": [
+                -1.4164630283152921,
+                0,
+                -0.12221885725261451
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "rh-2-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                0.53924434,
+                0.65417212,
+                -0.86262225
+              ],
+              "rotation": [
+                -1.5947969785146807,
+                0,
+                -0.0831535707559376
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dash",
+          "title": "Прежняя панель и рамки",
+          "instances": [
+            {
+              "id": "existing-body-instrument-panel-main",
+              "partId": "body.structure.instrument_panel_main",
+              "position": [
+                -0.10345,
+                0.705,
+                -0.72
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.23,
+                0.14
+              ]
+            },
+            {
+              "id": "existing-body-instrument-panel-meter-bezel",
+              "partId": "body.structure.instrument_panel_meter_bezel",
+              "position": [
+                0.38755,
+                0.73,
+                -0.87
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.23,
+                0.14
+              ]
+            },
+            {
+              "id": "existing-body-instrument-panel-radio-bezel",
+              "partId": "body.structure.instrument_panel_radio_bezel",
+              "position": [
+                -0.10345,
+                0.735,
+                -0.89
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.23,
+                0.14
+              ]
+            },
+            {
+              "id": "existing-body-lower-instrument-trim-panel",
+              "partId": "body.structure.lower_instrument_trim_panel",
+              "position": [
+                0.11655,
+                0.493,
+                -0.894
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.23,
+                0.14
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "center-shell",
+        "lh-shell",
+        "rh-shell",
+        "center-lh-h-1",
+        "center-lh-h-2",
+        "center-lh-h-3",
+        "center-lh-h-4",
+        "center-lh-h-5",
+        "center-lh-v-1",
+        "center-lh-v-2",
+        "center-lh-v-3",
+        "center-lh-v-4",
+        "center-rh-h-1",
+        "center-rh-h-2",
+        "center-rh-h-3",
+        "center-rh-h-4",
+        "center-rh-h-5",
+        "center-rh-v-1",
+        "center-rh-v-2",
+        "center-rh-v-3",
+        "center-rh-v-4",
+        "lh-h-1",
+        "lh-h-2",
+        "lh-h-3",
+        "lh-h-4",
+        "lh-h-5",
+        "lh-v-1",
+        "lh-v-2",
+        "lh-v-3",
+        "rh-h-1",
+        "rh-h-2",
+        "rh-h-3",
+        "rh-h-4",
+        "rh-h-5",
+        "rh-v-1",
+        "rh-v-2",
+        "rh-v-3",
+        "center-lh-grip",
+        "center-rh-grip",
+        "lh-grip",
+        "rh-grip",
+        "lh-thumbwheel",
+        "rh-thumbwheel",
+        "existing-body-instrument-panel-main",
+        "existing-body-instrument-panel-meter-bezel",
+        "existing-body-instrument-panel-radio-bezel",
+        "existing-body-lower-instrument-trim-panel"
+      ]
+    },
+    {
+      "id": "body_dash_vent_center",
+      "title": "Центральный двойной дефлектор",
+      "subtitle": "Дефлекторы воздуха · полые каналы · отдельные ламели · ручки и крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 550247-A и 871273-D и фотографиям снятых дефлекторов EXZ10. Вариант с 07.1999 DK.GRAY, 55650-46010-B1 (правый), 55660-46010-B1 (центральный), 55670-46010-B1 (левый); 8 винтов 93568-15014 по рисунку (4 центр, по 2 боковые). Номера узлов присвоены неповторяющимся корпусам; отдельные внутренние ламели/ручки/колёсики условные, заводских номеров для них не заявлено. Центральная рамка имеет два сквозных воздушных канала и два проёма для переключателей (добавятся отдельно); задние полые патрубки оставлены для отдельных воздуховодов 55835/55843/55844/55845. Размеры и асимметрия боковых отверстий следуют условному существующему торпедо и не являются заводской геометрией. Число, форма и положение ламелей, рычагов и крепежа приблизительные. Механика полного хода, зацепление, герметичность и реальная установка не проверены. Не заводская CAD, сверять по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761773",
+        "https://storage.megazip.ru/catalog/M/b60/b600c04f137af7d679fc21d3e3d5fcf4.png",
+        "https://static.baza.drom.ru/drom/1786824481574_bulletin",
+        "https://static.baza.farpost.ru/v/1778521292499_block",
+        "https://static.baza.farpost.ru/v/1784454814887_block",
+        "https://static.baza.farpost.ru/v/1695037833034_block",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/heating-air-conditioning-control-air-duct-17761886",
+        "https://storage.megazip.ru/catalog/M/dd0/dd0f54840f906060b11716881b94f09b.png"
+      ],
+      "direction": [
+        0.65,
+        1.4,
+        -2.1
+      ],
+      "groups": [
+        {
+          "id": "housing",
+          "title": "Открытый корпус дефлектора",
+          "instances": [
+            {
+              "id": "center-shell",
+              "partId": "body.structure.dash_vent_center_shell",
+              "position": [
+                -0.10345,
+                0.65682343,
+                -0.91075476
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "slats",
+          "title": "Передние и задние ламели",
+          "instances": [
+            {
+              "id": "center-lh-h-1",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.17314742,
+                0.64855151,
+                -0.90084882
+              ],
+              "rotation": [
+                -0.09865010529756546,
+                0.03602983057498932,
+                -0.02952529303729534
+              ],
+              "explode": [
+                0,
+                -0.052,
+                -0.107
+              ]
+            },
+            {
+              "id": "center-lh-h-2",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.17315715,
+                0.65354565,
+                -0.90129382
+              ],
+              "rotation": [
+                -0.07920804619789124,
+                0.03487039729952812,
+                -0.022928887978196144
+              ],
+              "explode": [
+                0,
+                -0.026,
+                -0.119
+              ]
+            },
+            {
+              "id": "center-lh-h-3",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.17316226,
+                0.65839093,
+                -0.90162579
+              ],
+              "rotation": [
+                -0.05721393600106239,
+                0.03426133841276169,
+                -0.01667204685509205
+              ],
+              "explode": [
+                0,
+                0.0,
+                -0.131
+              ]
+            },
+            {
+              "id": "center-lh-h-4",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.17316699,
+                0.66313837,
+                -0.90184698
+              ],
+              "rotation": [
+                -0.03973989933729172,
+                0.03369850292801857,
+                -0.010564657859504223
+              ],
+              "explode": [
+                0,
+                0.026,
+                -0.14300000000000002
+              ]
+            },
+            {
+              "id": "center-lh-h-5",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.17316937,
+                0.66790625,
+                -0.90202124
+              ],
+              "rotation": [
+                -0.03289875388145447,
+                0.03341491147875786,
+                -0.004393624607473612
+              ],
+              "explode": [
+                0,
+                0.052,
+                -0.155
+              ]
+            },
+            {
+              "id": "center-lh-v-1",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.20751316,
+                0.65956659,
+                -0.88506171
+              ],
+              "rotation": [
+                -0.06043686717748642,
+                0.08431030064821243,
+                0.01301585603505373
+              ],
+              "explode": [
+                -0.052500000000000005,
+                0.1,
+                0.08
+              ]
+            },
+            {
+              "id": "center-lh-v-2",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.18433407,
+                0.65943707,
+                -0.88658899
+              ],
+              "rotation": [
+                -0.058022383600473404,
+                0.04853783920407295,
+                -0.010005392134189606
+              ],
+              "explode": [
+                -0.0175,
+                0.112,
+                0.08
+              ]
+            },
+            {
+              "id": "center-lh-v-3",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.16093253,
+                0.6589726,
+                -0.88737439
+              ],
+              "rotation": [
+                -0.056695155799388885,
+                0.022500431165099144,
+                -0.019501008093357086
+              ],
+              "explode": [
+                0.0175,
+                0.124,
+                0.08
+              ]
+            },
+            {
+              "id": "center-lh-v-4",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.13726029,
+                0.65848206,
+                -0.88769165
+              ],
+              "rotation": [
+                -0.0557653047144413,
+                0.008248289115726948,
+                -0.016348587349057198
+              ],
+              "explode": [
+                0.052500000000000005,
+                0.136,
+                0.08
+              ]
+            },
+            {
+              "id": "center-rh-h-1",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.0336994,
+                0.64630981,
+                -0.90084436
+              ],
+              "rotation": [
+                -0.09528109431266785,
+                -0.029694627970457077,
+                -0.03561107814311981
+              ],
+              "explode": [
+                0,
+                -0.052,
+                -0.107
+              ]
+            },
+            {
+              "id": "center-rh-h-2",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.0337038,
+                0.65149316,
+                -0.90129077
+              ],
+              "rotation": [
+                -0.07647785544395447,
+                -0.030219146981835365,
+                -0.036869242787361145
+              ],
+              "explode": [
+                0,
+                -0.026,
+                -0.119
+              ]
+            },
+            {
+              "id": "center-rh-h-3",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.03371217,
+                0.65652496,
+                -0.90162402
+              ],
+              "rotation": [
+                -0.055232901126146317,
+                -0.03121579810976982,
+                -0.037756383419036865
+              ],
+              "explode": [
+                0,
+                0.0,
+                -0.131
+              ]
+            },
+            {
+              "id": "center-rh-h-4",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.03371699,
+                0.66145312,
+                -0.90184601
+              ],
+              "rotation": [
+                -0.038353949785232544,
+                -0.03179014474153519,
+                -0.03874611109495163
+              ],
+              "explode": [
+                0,
+                0.026,
+                -0.14300000000000002
+              ]
+            },
+            {
+              "id": "center-rh-h-5",
+              "partId": "body.structure.dash_vent_center_horizontal_blade",
+              "position": [
+                -0.03371879,
+                0.66639417,
+                -0.90202051
+              ],
+              "rotation": [
+                -0.031795524060726166,
+                -0.03200480341911316,
+                -0.039754468947649
+              ],
+              "explode": [
+                0,
+                0.052,
+                -0.155
+              ]
+            },
+            {
+              "id": "center-rh-v-1",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.06961122,
+                0.65795831,
+                -0.88769073
+              ],
+              "rotation": [
+                -0.05521877855062485,
+                -0.00700987596064806,
+                -0.005888897459954023
+              ],
+              "explode": [
+                -0.052500000000000005,
+                0.1,
+                0.08
+              ]
+            },
+            {
+              "id": "center-rh-v-2",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.04591331,
+                0.65767322,
+                -0.88737152
+              ],
+              "rotation": [
+                -0.055358294397592545,
+                -0.02014518901705742,
+                -0.022503536194562912
+              ],
+              "explode": [
+                -0.0175,
+                0.112,
+                0.08
+              ]
+            },
+            {
+              "id": "center-rh-v-3",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                -0.02247921,
+                0.65678619,
+                -0.8865813
+              ],
+              "rotation": [
+                -0.05520031601190567,
+                -0.04476283863186836,
+                -0.0576750747859478
+              ],
+              "explode": [
+                0.0175,
+                0.124,
+                0.08
+              ]
+            },
+            {
+              "id": "center-rh-v-4",
+              "partId": "body.structure.dash_vent_center_vertical_blade",
+              "position": [
+                0.00072825,
+                0.65491766,
+                -0.88504541
+              ],
+              "rotation": [
+                -0.05522740259766579,
+                -0.07928984612226486,
+                -0.10454276204109192
+              ],
+              "explode": [
+                0.052500000000000005,
+                0.136,
+                0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "controls",
+          "title": "Рукоятки направления потока",
+          "instances": [
+            {
+              "id": "center-lh-grip",
+              "partId": "body.structure.dash_vent_grip",
+              "position": [
+                -0.17342602,
+                0.65795087,
+                -0.90930872
+              ],
+              "rotation": [
+                -0.05721393600106239,
+                0.03426133841276169,
+                -0.01667204685509205
+              ],
+              "explode": [
+                0,
+                -0.085,
+                -0.145
+              ]
+            },
+            {
+              "id": "center-rh-grip",
+              "partId": "body.structure.dash_vent_grip",
+              "position": [
+                -0.03347185,
+                0.6561001,
+                -0.90930853
+              ],
+              "rotation": [
+                -0.055232901126146317,
+                -0.03121579810976982,
+                -0.037756383419036865
+              ],
+              "explode": [
+                0,
+                -0.085,
+                -0.145
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fasteners",
+          "title": "Винты крепления",
+          "instances": [
+            {
+              "id": "center-1-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                -0.2135474,
+                0.68128522,
+                -0.89851593
+              ],
+              "rotation": [
+                -1.5738225451001044,
+                0,
+                0.09318565037325134
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "center-2-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                0.00664859,
+                0.67860468,
+                -0.89851587
+              ],
+              "rotation": [
+                -1.5735689631442105,
+                0,
+                -0.0930625175453918
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "center-3-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                -0.21348039,
+                0.63446558,
+                -0.89502368
+              ],
+              "rotation": [
+                -1.7306911059478314,
+                0,
+                0.10012758596580787
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "center-4-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                0.00679479,
+                0.62665778,
+                -0.89498285
+              ],
+              "rotation": [
+                -1.7157596087193465,
+                0,
+                -0.07793532273107456
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "center-shell",
+        "center-lh-h-1",
+        "center-lh-h-2",
+        "center-lh-h-3",
+        "center-lh-h-4",
+        "center-lh-h-5",
+        "center-lh-v-1",
+        "center-lh-v-2",
+        "center-lh-v-3",
+        "center-lh-v-4",
+        "center-rh-h-1",
+        "center-rh-h-2",
+        "center-rh-h-3",
+        "center-rh-h-4",
+        "center-rh-h-5",
+        "center-rh-v-1",
+        "center-rh-v-2",
+        "center-rh-v-3",
+        "center-rh-v-4",
+        "center-lh-grip",
+        "center-rh-grip",
+        "center-1-screw",
+        "center-2-screw",
+        "center-3-screw",
+        "center-4-screw"
+      ]
+    },
+    {
+      "id": "body_dash_vent_lh",
+      "title": "Левый пассажирский дефлектор",
+      "subtitle": "Дефлекторы воздуха · полые каналы · отдельные ламели · ручки и крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 550247-A и 871273-D и фотографиям снятых дефлекторов EXZ10. Вариант с 07.1999 DK.GRAY, 55650-46010-B1 (правый), 55660-46010-B1 (центральный), 55670-46010-B1 (левый); 8 винтов 93568-15014 по рисунку (4 центр, по 2 боковые). Номера узлов присвоены неповторяющимся корпусам; отдельные внутренние ламели/ручки/колёсики условные, заводских номеров для них не заявлено. Центральная рамка имеет два сквозных воздушных канала и два проёма для переключателей (добавятся отдельно); задние полые патрубки оставлены для отдельных воздуховодов 55835/55843/55844/55845. Размеры и асимметрия боковых отверстий следуют условному существующему торпедо и не являются заводской геометрией. Число, форма и положение ламелей, рычагов и крепежа приблизительные. Механика полного хода, зацепление, герметичность и реальная установка не проверены. Не заводская CAD, сверять по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761773",
+        "https://storage.megazip.ru/catalog/M/b60/b600c04f137af7d679fc21d3e3d5fcf4.png",
+        "https://static.baza.drom.ru/drom/1786824481574_bulletin",
+        "https://static.baza.farpost.ru/v/1778521292499_block",
+        "https://static.baza.farpost.ru/v/1784454814887_block",
+        "https://static.baza.farpost.ru/v/1695037833034_block",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/heating-air-conditioning-control-air-duct-17761886",
+        "https://storage.megazip.ru/catalog/M/dd0/dd0f54840f906060b11716881b94f09b.png"
+      ],
+      "direction": [
+        0.65,
+        1.4,
+        -2.1
+      ],
+      "groups": [
+        {
+          "id": "housing",
+          "title": "Открытый корпус дефлектора",
+          "instances": [
+            {
+              "id": "lh-shell",
+              "partId": "body.structure.dash_vent_lh_shell",
+              "position": [
+                -0.70845,
+                0.69224963,
+                -0.87390338
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "slats",
+          "title": "Передние и задние ламели",
+          "instances": [
+            {
+              "id": "lh-h-1",
+              "partId": "body.structure.dash_vent_lh_horizontal_blade",
+              "position": [
+                -0.70076525,
+                0.68257617,
+                -0.86721515
+              ],
+              "rotation": [
+                0.08482535183429718,
+                0.08161244541406631,
+                0.03945823386311531
+              ],
+              "explode": [
+                0,
+                -0.052,
+                -0.107
+              ]
+            },
+            {
+              "id": "lh-h-2",
+              "partId": "body.structure.dash_vent_lh_horizontal_blade",
+              "position": [
+                -0.70075969,
+                0.68688147,
+                -0.86677649
+              ],
+              "rotation": [
+                0.11824877560138702,
+                0.08227378129959106,
+                0.031584348529577255
+              ],
+              "explode": [
+                0,
+                -0.026,
+                -0.119
+              ]
+            },
+            {
+              "id": "lh-h-3",
+              "partId": "body.structure.dash_vent_lh_horizontal_blade",
+              "position": [
+                -0.7007553,
+                0.69122736,
+                -0.86618158
+              ],
+              "rotation": [
+                0.1542709767818451,
+                0.08279559761285782,
+                0.02500111609697342
+              ],
+              "explode": [
+                0,
+                0.0,
+                -0.131
+              ]
+            },
+            {
+              "id": "lh-h-4",
+              "partId": "body.structure.dash_vent_lh_horizontal_blade",
+              "position": [
+                -0.70075194,
+                0.69563568,
+                -0.86541302
+              ],
+              "rotation": [
+                0.19113051891326904,
+                0.0831972137093544,
+                0.01954924501478672
+              ],
+              "explode": [
+                0,
+                0.026,
+                -0.14300000000000002
+              ]
+            },
+            {
+              "id": "lh-h-5",
+              "partId": "body.structure.dash_vent_lh_horizontal_blade",
+              "position": [
+                -0.70074724,
+                0.70010297,
+                -0.86445776
+              ],
+              "rotation": [
+                0.23016269505023956,
+                0.08375611901283264,
+                0.01569967530667782
+              ],
+              "explode": [
+                0,
+                0.052,
+                -0.155
+              ]
+            },
+            {
+              "id": "lh-v-1",
+              "partId": "body.structure.dash_vent_lh_vertical_blade",
+              "position": [
+                -0.72480938,
+                0.68807916,
+                -0.84978058
+              ],
+              "rotation": [
+                0.15164072811603546,
+                0.08592862635850906,
+                0.026246799156069756
+              ],
+              "explode": [
+                -0.035,
+                0.1,
+                0.08
+              ]
+            },
+            {
+              "id": "lh-v-2",
+              "partId": "body.structure.dash_vent_lh_vertical_blade",
+              "position": [
+                -0.6995479,
+                0.68899158,
+                -0.85180438
+              ],
+              "rotation": [
+                0.1542709767818451,
+                0.08279559761285782,
+                0.02500111609697342
+              ],
+              "explode": [
+                0.0,
+                0.112,
+                0.08
+              ]
+            },
+            {
+              "id": "lh-v-3",
+              "partId": "body.structure.dash_vent_lh_vertical_blade",
+              "position": [
+                -0.67429918,
+                0.68985419,
+                -0.85374207
+              ],
+              "rotation": [
+                0.15644125640392303,
+                0.07910516113042831,
+                0.022639740258455276
+              ],
+              "explode": [
+                0.035,
+                0.124,
+                0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "controls",
+          "title": "Рукоятка и колёсико",
+          "instances": [
+            {
+              "id": "lh-grip",
+              "partId": "body.structure.dash_vent_grip",
+              "position": [
+                -0.70139214,
+                0.69240649,
+                -0.87376404
+              ],
+              "rotation": [
+                0.1542709767818451,
+                0.08279559761285782,
+                0.02500111609697342
+              ],
+              "explode": [
+                0,
+                -0.085,
+                -0.145
+              ]
+            },
+            {
+              "id": "lh-thumbwheel",
+              "partId": "body.structure.dash_vent_thumbwheel",
+              "position": [
+                -0.75395671,
+                0.6896369,
+                -0.86471283
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.07,
+                0,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fasteners",
+          "title": "Винты крепления",
+          "instances": [
+            {
+              "id": "lh-1-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                -0.70061791,
+                0.70983032,
+                -0.86037701
+              ],
+              "rotation": [
+                -1.249554553740214,
+                0,
+                0.08588553494508983
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "lh-2-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                -0.70068199,
+                0.67308264,
+                -0.86640802
+              ],
+              "rotation": [
+                -1.5499756436918501,
+                0,
+                0.0792571952154224
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "lh-shell",
+        "lh-h-1",
+        "lh-h-2",
+        "lh-h-3",
+        "lh-h-4",
+        "lh-h-5",
+        "lh-v-1",
+        "lh-v-2",
+        "lh-v-3",
+        "lh-grip",
+        "lh-thumbwheel",
+        "lh-1-screw",
+        "lh-2-screw"
+      ]
+    },
+    {
+      "id": "body_dash_vent_rh",
+      "title": "Правый водительский дефлектор",
+      "subtitle": "Дефлекторы воздуха · полые каналы · отдельные ламели · ручки и крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 550247-A и 871273-D и фотографиям снятых дефлекторов EXZ10. Вариант с 07.1999 DK.GRAY, 55650-46010-B1 (правый), 55660-46010-B1 (центральный), 55670-46010-B1 (левый); 8 винтов 93568-15014 по рисунку (4 центр, по 2 боковые). Номера узлов присвоены неповторяющимся корпусам; отдельные внутренние ламели/ручки/колёсики условные, заводских номеров для них не заявлено. Центральная рамка имеет два сквозных воздушных канала и два проёма для переключателей (добавятся отдельно); задние полые патрубки оставлены для отдельных воздуховодов 55835/55843/55844/55845. Размеры и асимметрия боковых отверстий следуют условному существующему торпедо и не являются заводской геометрией. Число, форма и положение ламелей, рычагов и крепежа приблизительные. Механика полного хода, зацепление, герметичность и реальная установка не проверены. Не заводская CAD, сверять по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761773",
+        "https://storage.megazip.ru/catalog/M/b60/b600c04f137af7d679fc21d3e3d5fcf4.png",
+        "https://static.baza.drom.ru/drom/1786824481574_bulletin",
+        "https://static.baza.farpost.ru/v/1778521292499_block",
+        "https://static.baza.farpost.ru/v/1784454814887_block",
+        "https://static.baza.farpost.ru/v/1695037833034_block",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/heating-air-conditioning-control-air-duct-17761886",
+        "https://storage.megazip.ru/catalog/M/dd0/dd0f54840f906060b11716881b94f09b.png"
+      ],
+      "direction": [
+        0.65,
+        1.4,
+        -2.1
+      ],
+      "groups": [
+        {
+          "id": "housing",
+          "title": "Открытый корпус дефлектора",
+          "instances": [
+            {
+              "id": "rh-shell",
+              "partId": "body.structure.dash_vent_rh_shell",
+              "position": [
+                0.54555,
+                0.67920013,
+                -0.87167145
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "slats",
+          "title": "Передние и задние ламели",
+          "instances": [
+            {
+              "id": "rh-h-1",
+              "partId": "body.structure.dash_vent_rh_horizontal_blade",
+              "position": [
+                0.5393423,
+                0.66810681,
+                -0.86404279
+              ],
+              "rotation": [
+                0.0075612920336425304,
+                -0.08435244113206863,
+                -0.07979914546012878
+              ],
+              "explode": [
+                0,
+                -0.052,
+                -0.107
+              ]
+            },
+            {
+              "id": "rh-h-2",
+              "partId": "body.structure.dash_vent_rh_horizontal_blade",
+              "position": [
+                0.5393249,
+                0.67382642,
+                -0.86395667
+              ],
+              "rotation": [
+                0.023034527897834778,
+                -0.0864294245839119,
+                -0.10229486227035522
+              ],
+              "explode": [
+                0,
+                -0.026,
+                -0.119
+              ]
+            },
+            {
+              "id": "rh-h-3",
+              "partId": "body.structure.dash_vent_rh_horizontal_blade",
+              "position": [
+                0.53930098,
+                0.67958069,
+                -0.863776
+              ],
+              "rotation": [
+                0.04054759442806244,
+                -0.08928727358579636,
+                -0.1271437555551529
+              ],
+              "explode": [
+                0,
+                0.0,
+                -0.131
+              ]
+            },
+            {
+              "id": "rh-h-4",
+              "partId": "body.structure.dash_vent_rh_horizontal_blade",
+              "position": [
+                0.53926844,
+                0.68532678,
+                -0.86349042
+              ],
+              "rotation": [
+                0.06015707179903984,
+                -0.0931745171546936,
+                -0.15333794057369232
+              ],
+              "explode": [
+                0,
+                0.026,
+                -0.14300000000000002
+              ]
+            },
+            {
+              "id": "rh-h-5",
+              "partId": "body.structure.dash_vent_rh_horizontal_blade",
+              "position": [
+                0.5392201,
+                0.69101117,
+                -0.86309027
+              ],
+              "rotation": [
+                0.08238764852285385,
+                -0.09895969182252884,
+                -0.17946960031986237
+              ],
+              "explode": [
+                0,
+                0.052,
+                -0.155
+              ]
+            },
+            {
+              "id": "rh-v-1",
+              "partId": "body.structure.dash_vent_rh_vertical_blade",
+              "position": [
+                0.53036494,
+                0.68003625,
+                -0.84988251
+              ],
+              "rotation": [
+                0.03913123905658722,
+                -0.08786962181329727,
+                -0.12729212641716003
+              ],
+              "explode": [
+                -0.035,
+                0.1,
+                0.08
+              ]
+            },
+            {
+              "id": "rh-v-2",
+              "partId": "body.structure.dash_vent_rh_vertical_blade",
+              "position": [
+                0.5379991,
+                0.67899121,
+                -0.84924615
+              ],
+              "rotation": [
+                0.04054759442806244,
+                -0.08928727358579636,
+                -0.1271437555551529
+              ],
+              "explode": [
+                0.0,
+                0.112,
+                0.08
+              ]
+            },
+            {
+              "id": "rh-v-3",
+              "partId": "body.structure.dash_vent_rh_vertical_blade",
+              "position": [
+                0.54564479,
+                0.67795831,
+                -0.84860126
+              ],
+              "rotation": [
+                0.0420432910323143,
+                -0.09020508080720901,
+                -0.12333894520998001
+              ],
+              "explode": [
+                0.035,
+                0.124,
+                0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "controls",
+          "title": "Рукоятка и колёсико",
+          "instances": [
+            {
+              "id": "rh-grip",
+              "partId": "body.structure.dash_vent_grip",
+              "position": [
+                0.53998756,
+                0.6798916,
+                -0.87143903
+              ],
+              "rotation": [
+                0.04054759442806244,
+                -0.08928727358579636,
+                -0.1271437555551529
+              ],
+              "explode": [
+                0,
+                -0.085,
+                -0.145
+              ]
+            },
+            {
+              "id": "rh-thumbwheel",
+              "partId": "body.structure.dash_vent_thumbwheel",
+              "position": [
+                0.56454585,
+                0.67661865,
+                -0.86452246
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                0.07,
+                0,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fasteners",
+          "title": "Винты крепления",
+          "instances": [
+            {
+              "id": "rh-1-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                0.53886744,
+                0.70440021,
+                -0.86025549
+              ],
+              "rotation": [
+                -1.4164630283152921,
+                0,
+                -0.12221885725261451
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            },
+            {
+              "id": "rh-2-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                0.53924434,
+                0.65417212,
+                -0.86262225
+              ],
+              "rotation": [
+                -1.5947969785146807,
+                0,
+                -0.0831535707559376
+              ],
+              "explode": [
+                0,
+                0.08,
+                0.08
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rh-shell",
+        "rh-h-1",
+        "rh-h-2",
+        "rh-h-3",
+        "rh-h-4",
+        "rh-h-5",
+        "rh-v-1",
+        "rh-v-2",
+        "rh-v-3",
+        "rh-grip",
+        "rh-thumbwheel",
+        "rh-1-screw",
+        "rh-2-screw"
+      ]
     }
   ]
 }

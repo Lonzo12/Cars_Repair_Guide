@@ -1,0 +1,26 @@
+import assert from 'node:assert/strict';
+import {chromium} from 'playwright';
+import {GLOBAL_COUNTS} from './test-vehicle-counts.mjs';
+import {DEFAULT_VEHICLE_ID as vid,assemblyHref,partHref,getAssembly,assemblyInstances,validateAssembly,getVehicle,filterParts,partGroup,assemblyPresentation} from './vehicle-registry.js';
+const car=getAssembly(vid,'vehicle_systems'),whole=assemblyInstances(car),v=getVehicle(vid),a=getAssembly(vid,'body_dash_vents'),b=getAssembly(vid,'body_dash_vents_mounted'),c=getAssembly(vid,'body_dash_vent_center'),l=getAssembly(vid,'body_dash_vent_lh'),r=getAssembly(vid,'body_dash_vent_rh');
+for(const [s,n,initial] of [[a,51,51],[b,55,47],[c,25,25],[l,13,13],[r,13,13]]){assert.equal(validateAssembly(vid,s),n);assert.equal(s.initialVisible.length,initial);assert(assemblyPresentation(s).mirrorX)}
+const names=['center_shell','lh_shell','rh_shell','center_horizontal_blade','center_vertical_blade','lh_horizontal_blade','lh_vertical_blade','rh_horizontal_blade','rh_vertical_blade','grip','thumbwheel','mount_screw'],counts=[1,1,1,10,8,5,3,5,3,4,2,8],refs=['55660-46010-B1','55670-46010-B1','55650-46010-B1',null,null,null,null,null,null,null,null,'93568-15014'],ids=names.map(n=>'body.structure.dash_vent_'+n);
+for(const [i,id] of ids.entries()){const p=v.parts.find(p=>p.id===id);assert(p&&partGroup(p).id==='structure');assert.equal(p.oemReference,refs[i]);const j=whole.filter(j=>j.partId===id);assert.equal(j.length,counts[i]);assert(j.every(x=>car.initialVisible.includes(x.id)===(!names[i].includes('vertical')&&i!==11)));assert.deepEqual(j.map(q=>q.position),assemblyInstances(a).filter(q=>q.partId===id).map(q=>q.position))}
+assert.equal(whole.length,GLOBAL_COUNTS.physical);assert.equal(filterParts(v).length,GLOBAL_COUNTS.catalog);
+const sec=car.sections.find(s=>s.id==='body-dash-vents');assert.equal(sec.sharedInstanceIds.length,4);
+for(const i of assemblyInstances(b).filter(i=>i.id.startsWith('existing-'))){const p=whole.find(x=>x.id===car.physicalAliases['body-dash-vents/'+i.id]);assert(p);assert.equal(p.partId,i.partId);assert.deepEqual(p.position,i.position);assert.deepEqual(p.rotation,i.rotation)}
+assert(assemblyInstances(r).find(i=>i.id==='rh-shell').position[0]>0);assert(assemblyInstances(l).find(i=>i.id==='lh-shell').position[0]<0);
+const root=process.env.TEST_URL||'http://127.0.0.1:4173';
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:['--no-sandbox','--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader']});
+try{
+ const p=await browser.newPage({viewport:{width:1440,height:1024}});p.setDefaultTimeout(180000);const errors=[];p.on('pageerror',e=>errors.push(e.message));
+ const ready=n=>p.waitForFunction(n=>{const e=document.querySelector('.part-model-canvas');return e?.dataset.selectionState==='ready'&&+e.dataset.visibleInstances===n&&+e.dataset.renderTriangles>0},n);
+ const shot=async n=>{if(process.env.DOCS==='1'){await p.evaluate(()=>scrollTo(0,0));await p.screenshot({path:'docs/dash-vent-'+n+'.png'})}};
+ const route=async(a,n)=>{await p.goto(root+'/'+assemblyHref(vid,a.id));await ready(n);assert.equal(await p.locator('.part-model-canvas').getAttribute('data-vehicle-frame'),'rh-negative-x')};
+ await route(a,51);await shot('all');await p.locator('[data-group-check="fasteners"]').uncheck();await ready(43);await p.locator('[data-group-check="slats"]').uncheck();await ready(9);await p.locator('[data-group-check="controls"]').uncheck();await ready(3);await shot('housings');await p.locator('#assembly-show-all').click();await ready(51);
+ await route(c,25);await shot('center');await p.locator('[data-group-check="fasteners"]').uncheck();await ready(21);await p.locator('#assembly-disassemble').click();await p.waitForSelector('.part-model-canvas[data-explode="1"]');await shot('center-exploded');await p.getByRole('button',{name:'Спереди',exact:true}).click();await p.waitForSelector('.part-model-canvas[data-vehicle-view="front"]');await shot('center-rear-exploded');await p.locator('#assembly-assemble').click();await p.waitForSelector('.part-model-canvas[data-explode="0"]');await shot('center-rear-sockets');
+ await route(l,13);await shot('lh');await route(r,13);await shot('rh');await route(b,47);await shot('mounted');await p.getByRole('button',{name:'Сзади (как у водителя)',exact:true}).click();await p.waitForSelector('.part-model-canvas[data-vehicle-view="rear"]');await shot('driver-side');await p.locator('#assembly-show-all').click();await ready(55);await shot('mounted-hardware');
+ await route(c,25);await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await shot('mobile');await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>navigator.serviceWorker.controller!==null);await p.context().setOffline(true);await p.reload();await ready(25);await p.context().setOffline(false);
+ await p.setViewportSize({width:1440,height:1024});for(const [i,id] of ids.entries()){await p.goto(root+'/'+partHref(vid,id));await p.waitForSelector('.part-model-canvas[data-part-state="ready"]');await shot(names[i].replaceAll('_','-'))}
+ assert.deepEqual(errors,[]);console.log('DASH_VENT_BROWSER_PASS 12 original models, 51 instances, 4 aliases, RHD, center and two sides, mobile and offline');
+}finally{await browser.close()}
