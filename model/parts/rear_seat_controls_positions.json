@@ -1,0 +1,434 @@
+{
+  "assets": {
+    "lever": {
+      "ru": "Ручка рычага освобождения задней спинки (серый тип F)",
+      "en": "Rear reclining release handle, medium gray Type F",
+      "ref": "72507-28011-B5 (пластиковая часть)",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "shaft": {
+      "ru": "Ось рукоятки освобождения задней спинки (схема)",
+      "en": "Rear reclining release handle shaft",
+      "ref": "72507-28011-B5 (внутренняя часть, размеры оценочные)",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "nut": {
+      "ru": "Гайка крепления рукоятки регулятора",
+      "en": "Rear reclining handle retaining nut",
+      "ref": "90179-06299 (геометрия оценочная)",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "screw": {
+      "ru": "Винт крепления пластикового кожуха задней спинки",
+      "en": "Rear reclining plastic cover screw",
+      "ref": "90167-40044 (геометрия оценочная)",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "rh-inner-cover": {
+      "ru": "Правый внутренний пластиковый кожух регулятора задней спинки",
+      "en": "rh-inner rear seat reclining protection cover",
+      "ref": "72551-46010-B3",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "rh-outer-cover": {
+      "ru": "Правый наружный пластиковый кожух регулятора задней спинки",
+      "en": "rh-outer rear seat reclining protection cover",
+      "ref": "71833-46010-B5",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lh-outer-cover": {
+      "ru": "Левый наружный пластиковый кожух регулятора задней спинки",
+      "en": "lh-outer rear seat reclining protection cover",
+      "ref": "71834-46010-B3",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    "pipe-rh": {
+      "ru": "Соединительная трубка правого регулятора задней спинки",
+      "en": "RH rear reclining connecting pipe",
+      "ref": "72345-46010 (SEPA; размеры оценочные)",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "instances": [
+    {
+      "id": "rh-inner-cover",
+      "asset": "rh-inner-cover",
+      "p": [
+        0.08555,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-inner-cover",
+      "ex": [
+        -0.12,
+        0.035,
+        0
+      ]
+    },
+    {
+      "id": "rh-inner-screw-0",
+      "asset": "screw",
+      "p": [
+        0.08555,
+        0.33790086,
+        -2.4125151
+      ],
+      "r": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "side": "rh",
+      "group": "rh-inner-fasteners",
+      "ex": [
+        -0.16,
+        0.02,
+        0
+      ]
+    },
+    {
+      "id": "rh-inner-screw-1",
+      "asset": "screw",
+      "p": [
+        0.08555,
+        0.36190086,
+        -2.3905151
+      ],
+      "r": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "side": "rh",
+      "group": "rh-inner-fasteners",
+      "ex": [
+        -0.16,
+        0.02,
+        0
+      ]
+    },
+    {
+      "id": "rh-outer-cover",
+      "asset": "rh-outer-cover",
+      "p": [
+        0.37355,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-outer-cover",
+      "ex": [
+        0.12,
+        0.035,
+        0
+      ]
+    },
+    {
+      "id": "rh-outer-screw-0",
+      "asset": "screw",
+      "p": [
+        0.37355,
+        0.33590086,
+        -2.4125151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-outer-fasteners",
+      "ex": [
+        0.16,
+        0.02,
+        0
+      ]
+    },
+    {
+      "id": "rh-outer-lever",
+      "asset": "lever",
+      "p": [
+        0.37355,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-outer-controls",
+      "ex": [
+        0.19,
+        0.035,
+        0.045
+      ]
+    },
+    {
+      "id": "rh-outer-shaft",
+      "asset": "shaft",
+      "p": [
+        0.37355,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-outer-controls",
+      "ex": [
+        0.11,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "rh-outer-nut",
+      "asset": "nut",
+      "p": [
+        0.37355,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-outer-controls",
+      "ex": [
+        0.23,
+        0,
+        0.015
+      ]
+    },
+    {
+      "id": "lh-outer-cover",
+      "asset": "lh-outer-cover",
+      "p": [
+        -0.58245,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "lh",
+      "group": "lh-outer-cover",
+      "ex": [
+        -0.12,
+        0.035,
+        0
+      ]
+    },
+    {
+      "id": "lh-outer-screw-0",
+      "asset": "screw",
+      "p": [
+        -0.58245,
+        0.33590086,
+        -2.4125151
+      ],
+      "r": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "side": "lh",
+      "group": "lh-outer-fasteners",
+      "ex": [
+        -0.16,
+        0.02,
+        0
+      ]
+    },
+    {
+      "id": "lh-outer-lever",
+      "asset": "lever",
+      "p": [
+        -0.58245,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "side": "lh",
+      "group": "lh-outer-controls",
+      "ex": [
+        -0.19,
+        0.035,
+        0.045
+      ]
+    },
+    {
+      "id": "lh-outer-shaft",
+      "asset": "shaft",
+      "p": [
+        -0.58245,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "side": "lh",
+      "group": "lh-outer-controls",
+      "ex": [
+        -0.11,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "lh-outer-nut",
+      "asset": "nut",
+      "p": [
+        -0.58245,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        3.141592653589793
+      ],
+      "side": "lh",
+      "group": "lh-outer-controls",
+      "ex": [
+        -0.23,
+        0,
+        0.015
+      ]
+    },
+    {
+      "id": "pipe-rh",
+      "asset": "pipe-rh",
+      "p": [
+        0.09615,
+        0.34990086,
+        -2.4015151
+      ],
+      "r": [
+        0,
+        0,
+        0
+      ],
+      "side": "rh",
+      "group": "rh-pipe",
+      "ex": [
+        0,
+        -0.08,
+        0.12
+      ]
+    }
+  ],
+  "datum": [
+    {
+      "name": "rh-inner",
+      "x": 189,
+      "y": 349.9008574240428,
+      "z": -2401.5151008717003,
+      "out": -1,
+      "holes": [
+        [
+          -12,
+          -11
+        ],
+        [
+          12,
+          11
+        ]
+      ],
+      "capped": true
+    },
+    {
+      "name": "rh-outer",
+      "x": 477,
+      "y": 349.9008574240428,
+      "z": -2401.5151008717003,
+      "out": 1,
+      "holes": [
+        [
+          -14,
+          -11
+        ]
+      ],
+      "capped": false
+    },
+    {
+      "name": "lh-outer",
+      "x": -479,
+      "y": 349.9008574240428,
+      "z": -2401.5151008717003,
+      "out": -1,
+      "holes": [
+        [
+          -14,
+          -11
+        ]
+      ],
+      "capped": false
+    }
+  ],
+  "pipe": [
+    199.6,
+    466.4,
+    349.9008574240428,
+    -2401.5151008717003
+  ]
+}

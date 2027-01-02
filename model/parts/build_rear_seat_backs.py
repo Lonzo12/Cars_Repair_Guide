@@ -100,13 +100,34 @@ def surface(cover=False):
  used=sorted(set(k for f in F for k in f));remap={k:i for i,k in enumerate(used)};V=[V[k] for k in used];F=[tuple(remap[k] for k in f) for f in F]
  F,M=tri(F,M);return V,F,M
 def adjuster_openings(q,fw):
- # Real lower-edge reliefs for the EPC adjuster plates and pin. The
- # dimensions are illustrative, shared by foam and separate cloth shell.
+ # Shape true lower reliefs for the four adjusters and three moulded
+ # hinge covers. The right connecting tube also has a genuine channel.
+ if SIDE=='rh':
+  c=box('_open_lower_reclining_pipe_channel',T(0,-7.7,-35.2),(2*fw+18.7,44.8,57.8),foam,0)
+  c.rotation_euler.x=-TH;cut(q,c)
  for sg in (-1,1):
-  c=box('_recliner_lower_edge_relief',T(sg*(fw-14),39,-24),(31.3,132.7,75.3),foam,0)
-  c.rotation_euler.x=-TH
-  cut(q,c)
- bpy.context.view_layer.objects.active=q;tr=q.modifiers.new('Triangulated adjuster relief','TRIANGULATE');bpy.ops.object.modifier_apply(modifier=tr.name)
+  # LH inner has no catalogue cover for this selected vehicle.
+  has_cover=(SIDE=='rh' or sg<0)
+  cx=sg*(fw+.75) if has_cover else sg*(fw-14)
+  width=61.3 if has_cover else 31.3
+  c=box('_recliner_lower_edge_relief',T(cx,39,-24),(width,132.7,75.3),foam,0)
+  c.rotation_euler.x=-TH;cut(q,c)
+  # The shared handle points forward from both outer pivot stations.
+  if (SIDE=='rh' and sg>0) or (SIDE=='lh' and sg<0):
+   c=box('_outer_recliner_lever_clearance',T(sg*(fw+31.4),6,3),(25.7,39.3,91.7),foam,0)
+   c.rotation_euler.x=-TH;cut(q,c)
+ # Collapse sub-micrometre Boolean microedges before final triangulation.
+ bm=bmesh.new();bm.from_mesh(q.data);bmesh.ops.remove_doubles(bm,verts=list(bm.verts),dist=1.5e-6);bmesh.ops.dissolve_degenerate(bm,edges=list(bm.edges),dist=1.5e-6);bmesh.ops.triangulate(bm,faces=list(bm.faces))
+ # Boolean may leave an exactly collinear triangle on a flat relief
+ # seam. Collapse its shortest straight edge (never the rest of the
+ # rendered surface); validate the resulting closed shell independently.
+ for j in range(100):
+  bad=next((f for f in bm.faces if f.calc_area()<1e-14),None)
+  if bad is None:break
+  ed=min(bad.edges,key=lambda e:e.calc_length())
+  assert ed.calc_length()<.008,('unexpected large collinear face',ed.calc_length())
+  bmesh.ops.collapse(bm,edges=[ed],uvs=True)
+ bmesh.ops.triangulate(bm,faces=list(bm.faces));bmesh.ops.recalc_face_normals(bm,faces=list(bm.faces));bm.to_mesh(q.data);bm.free()
 def guide_openings(q,r):
  # Real apertures for future plastic guide inserts; a chamfer/collar is
  # not added until its own model is created. Through bore in the cover
