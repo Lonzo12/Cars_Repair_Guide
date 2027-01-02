@@ -55,7 +55,8 @@ def trim(n,key,s,mat):
 def x_cyl(n,r,h,p,mat):
  o=cyl(n,r,h,p,mat,N=48);o.rotation_euler.y=pi/2;return o
 def save_trim(n,obs,origin=None):
- save(n,obs,origin);(OUT/('body-side-'+n+'.glb')).rename(OUT/('body-pillar-trim-'+n+'.glb'))
+ save(n,obs,origin)
+ if not os.environ.get('BODY_SIDE_ONLY') or n in os.environ['BODY_SIDE_ONLY'].split(','):(OUT/('body-side-'+n+'.glb')).rename(OUT/('body-pillar-trim-'+n+'.glb'))
 # Product photo: double circular flange with recessed base and tapered
 # longitudinally ribbed spear, not the old generic triple-barb door card clip.
 def lathe_x(n,profile,mat,segments=64):
@@ -85,7 +86,7 @@ for side,s in [('rh',1),('lh',-1)]:
   # B upper approximate rectangular height-adjuster opening. Real restraint
   # assembly, wall thickness and mounting torque not modeled/verified.
   if key=='b-upper':
-   p,w,d=station(key,s,905);cut(obj,box('_actual_adjuster_opening',tuple(p),(60,54,18),mat,5));holes.append(list(p))
+   p,w,d=station(key,s,905);cut(obj,box('_actual_adjuster_opening',tuple(p),(100,126,22),mat,5));holes.append(list(p))
   if key=='cowl':
    p,w,d=station(key,s,387);p.z-=12;cut(obj,x_cyl('_cowl_trim_fastener_hole',3.8,65,tuple(p),mat));holes.append(list(p))
   # Real hollow back with several short transverse stiffening webs;

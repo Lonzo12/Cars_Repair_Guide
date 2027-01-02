@@ -280194,6 +280194,1918 @@
         "rear-seat-retainer-lh-lower-1",
         "rear-seat-retainer-lh-silencer"
       ]
+    },
+    {
+      "id": "body_front_belt_height",
+      "title": "Верхние регуляторы передних ремней безопасности Toyota Raum",
+      "subtitle": "Направляющие высоты · накладки · колпачки · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция верхних креплений передних ремней Toyota Raum EXZ10 SEPA раннего 2000 года. EPC 710567: 73200-12050-B6 (две сборки регулировки высоты), 73135-12030-B9 (две накладки), 73178-33010-B4 (два колпачка до 08.2000; поздний 73178-33020-B3), 90105-10162 (четыре болта), 90109-11027 (два болта направляющего ушка). Места, размеры, профиль внутренних компонентов, отверстия и цвета оценочные; фактическая кинематика и несущая способность не моделировались. Не заводская CAD, не инструкция по ремонту ремней или их креплений; применимость по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp"
+      ],
+      "direction": [
+        1.4,
+        0.35,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-rail",
+          "title": "Правая сторона · Перфорированная направляющая",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-rail",
+              "partId": "body.structure.front_belt_height_rail",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-carrier",
+          "title": "Правая сторона · Каретка и втулка",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-carrier",
+              "partId": "body.structure.front_belt_height_carrier",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-sleeve",
+              "partId": "body.structure.front_belt_height_sleeve",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.115,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-trim",
+          "title": "Правая сторона · Накладка, ползунок и колпачок",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-cover",
+              "partId": "body.structure.front_belt_height_cover",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-slider",
+              "partId": "body.structure.front_belt_height_slider",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.21,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-cap",
+              "partId": "body.structure.front_belt_height_cap",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.28,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Правая сторона · Крепёж",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-rail-bolt-1",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                0.646190541,
+                0.83,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0.23
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-rail-bolt-2",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                0.611104545,
+                0.98,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0.23
+              ],
+              "explode": [
+                -0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-anchor-bolt",
+              "partId": "body.structure.front_belt_height_anchor_bolt",
+              "position": [
+                0.56705,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.24,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-rail",
+          "title": "Левая сторона · Перфорированная направляющая",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-rail",
+              "partId": "body.structure.front_belt_height_rail",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-carrier",
+          "title": "Левая сторона · Каретка и втулка",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-carrier",
+              "partId": "body.structure.front_belt_height_carrier",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-sleeve",
+              "partId": "body.structure.front_belt_height_sleeve",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.115,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-trim",
+          "title": "Левая сторона · Накладка, ползунок и колпачок",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-cover",
+              "partId": "body.structure.front_belt_height_cover",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.17,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-slider",
+              "partId": "body.structure.front_belt_height_slider",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.21,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-cap",
+              "partId": "body.structure.front_belt_height_cap",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.28,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Левая сторона · Крепёж",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-rail-bolt-1",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                -0.853090541,
+                0.83,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0.23
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-rail-bolt-2",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                -0.818004545,
+                0.98,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0.23
+              ],
+              "explode": [
+                0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-anchor-bolt",
+              "partId": "body.structure.front_belt_height_anchor_bolt",
+              "position": [
+                -0.77395,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.24,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-height-rh-rail",
+        "front-belt-height-rh-carrier",
+        "front-belt-height-rh-sleeve",
+        "front-belt-height-rh-cover",
+        "front-belt-height-rh-slider",
+        "front-belt-height-rh-cap",
+        "front-belt-height-rh-rail-bolt-1",
+        "front-belt-height-rh-rail-bolt-2",
+        "front-belt-height-rh-anchor-bolt",
+        "front-belt-height-lh-rail",
+        "front-belt-height-lh-carrier",
+        "front-belt-height-lh-sleeve",
+        "front-belt-height-lh-cover",
+        "front-belt-height-lh-slider",
+        "front-belt-height-lh-cap",
+        "front-belt-height-lh-rail-bolt-1",
+        "front-belt-height-lh-rail-bolt-2",
+        "front-belt-height-lh-anchor-bolt"
+      ]
+    },
+    {
+      "id": "body_front_belt_height_rh",
+      "title": "Правая сторона: верхнее крепление ремня",
+      "subtitle": "Направляющие высоты · накладки · колпачки · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция верхних креплений передних ремней Toyota Raum EXZ10 SEPA раннего 2000 года. EPC 710567: 73200-12050-B6 (две сборки регулировки высоты), 73135-12030-B9 (две накладки), 73178-33010-B4 (два колпачка до 08.2000; поздний 73178-33020-B3), 90105-10162 (четыре болта), 90109-11027 (два болта направляющего ушка). Места, размеры, профиль внутренних компонентов, отверстия и цвета оценочные; фактическая кинематика и несущая способность не моделировались. Не заводская CAD, не инструкция по ремонту ремней или их креплений; применимость по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp"
+      ],
+      "direction": [
+        -1.4,
+        0.35,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-rail",
+          "title": "Правая сторона · Перфорированная направляющая",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-rail",
+              "partId": "body.structure.front_belt_height_rail",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-carrier",
+          "title": "Правая сторона · Каретка и втулка",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-carrier",
+              "partId": "body.structure.front_belt_height_carrier",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-sleeve",
+              "partId": "body.structure.front_belt_height_sleeve",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.115,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-trim",
+          "title": "Правая сторона · Накладка, ползунок и колпачок",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-cover",
+              "partId": "body.structure.front_belt_height_cover",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-slider",
+              "partId": "body.structure.front_belt_height_slider",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.21,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-cap",
+              "partId": "body.structure.front_belt_height_cap",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.28,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Правая сторона · Крепёж",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-rail-bolt-1",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                0.646190541,
+                0.83,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0.23
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-rail-bolt-2",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                0.611104545,
+                0.98,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0.23
+              ],
+              "explode": [
+                -0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-anchor-bolt",
+              "partId": "body.structure.front_belt_height_anchor_bolt",
+              "position": [
+                0.56705,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.24,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-height-rh-rail",
+        "front-belt-height-rh-carrier",
+        "front-belt-height-rh-sleeve",
+        "front-belt-height-rh-cover",
+        "front-belt-height-rh-slider",
+        "front-belt-height-rh-cap",
+        "front-belt-height-rh-rail-bolt-1",
+        "front-belt-height-rh-rail-bolt-2",
+        "front-belt-height-rh-anchor-bolt"
+      ]
+    },
+    {
+      "id": "body_front_belt_height_mounted_rh",
+      "title": "Правая сторона: регулятор в средней стойке",
+      "subtitle": "Направляющие высоты · накладки · колпачки · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция верхних креплений передних ремней Toyota Raum EXZ10 SEPA раннего 2000 года. EPC 710567: 73200-12050-B6 (две сборки регулировки высоты), 73135-12030-B9 (две накладки), 73178-33010-B4 (два колпачка до 08.2000; поздний 73178-33020-B3), 90105-10162 (четыре болта), 90109-11027 (два болта направляющего ушка). Места, размеры, профиль внутренних компонентов, отверстия и цвета оценочные; фактическая кинематика и несущая способность не моделировались. Не заводская CAD, не инструкция по ремонту ремней или их креплений; применимость по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp"
+      ],
+      "direction": [
+        -1.4,
+        0.25,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-rail",
+          "title": "Правая сторона · Перфорированная направляющая",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-rail",
+              "partId": "body.structure.front_belt_height_rail",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-carrier",
+          "title": "Правая сторона · Каретка и втулка",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-carrier",
+              "partId": "body.structure.front_belt_height_carrier",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-sleeve",
+              "partId": "body.structure.front_belt_height_sleeve",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.115,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-trim",
+          "title": "Правая сторона · Накладка, ползунок и колпачок",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-cover",
+              "partId": "body.structure.front_belt_height_cover",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-slider",
+              "partId": "body.structure.front_belt_height_slider",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.21,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-cap",
+              "partId": "body.structure.front_belt_height_cap",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.28,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Правая сторона · Крепёж",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-rail-bolt-1",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                0.646190541,
+                0.83,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0.23
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-rail-bolt-2",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                0.611104545,
+                0.98,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0.23
+              ],
+              "explode": [
+                -0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-anchor-bolt",
+              "partId": "body.structure.front_belt_height_anchor_bolt",
+              "position": [
+                0.56705,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.24,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Правая сторона: существующая средняя стойка и облицовка",
+          "instances": [
+            {
+              "id": "existing-pillar-rh",
+              "partId": "body.structure.side_b_pillar_rh",
+              "position": [
+                0.639149994,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-trim-rh",
+              "partId": "body.structure.pillar_trim_b_upper_rh",
+              "position": [
+                0.590050012,
+                0.864030957,
+                -1.537355959
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-height-rh-cover",
+        "front-belt-height-rh-slider",
+        "front-belt-height-rh-cap",
+        "existing-pillar-rh",
+        "existing-trim-rh"
+      ]
+    },
+    {
+      "id": "body_front_belt_height_lh",
+      "title": "Левая сторона: верхнее крепление ремня",
+      "subtitle": "Направляющие высоты · накладки · колпачки · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция верхних креплений передних ремней Toyota Raum EXZ10 SEPA раннего 2000 года. EPC 710567: 73200-12050-B6 (две сборки регулировки высоты), 73135-12030-B9 (две накладки), 73178-33010-B4 (два колпачка до 08.2000; поздний 73178-33020-B3), 90105-10162 (четыре болта), 90109-11027 (два болта направляющего ушка). Места, размеры, профиль внутренних компонентов, отверстия и цвета оценочные; фактическая кинематика и несущая способность не моделировались. Не заводская CAD, не инструкция по ремонту ремней или их креплений; применимость по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp"
+      ],
+      "direction": [
+        1.4,
+        0.35,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "lh-rail",
+          "title": "Левая сторона · Перфорированная направляющая",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-rail",
+              "partId": "body.structure.front_belt_height_rail",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-carrier",
+          "title": "Левая сторона · Каретка и втулка",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-carrier",
+              "partId": "body.structure.front_belt_height_carrier",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-sleeve",
+              "partId": "body.structure.front_belt_height_sleeve",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.115,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-trim",
+          "title": "Левая сторона · Накладка, ползунок и колпачок",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-cover",
+              "partId": "body.structure.front_belt_height_cover",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.17,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-slider",
+              "partId": "body.structure.front_belt_height_slider",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.21,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-cap",
+              "partId": "body.structure.front_belt_height_cap",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.28,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Левая сторона · Крепёж",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-rail-bolt-1",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                -0.853090541,
+                0.83,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0.23
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-rail-bolt-2",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                -0.818004545,
+                0.98,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0.23
+              ],
+              "explode": [
+                0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-anchor-bolt",
+              "partId": "body.structure.front_belt_height_anchor_bolt",
+              "position": [
+                -0.77395,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.24,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-height-lh-rail",
+        "front-belt-height-lh-carrier",
+        "front-belt-height-lh-sleeve",
+        "front-belt-height-lh-cover",
+        "front-belt-height-lh-slider",
+        "front-belt-height-lh-cap",
+        "front-belt-height-lh-rail-bolt-1",
+        "front-belt-height-lh-rail-bolt-2",
+        "front-belt-height-lh-anchor-bolt"
+      ]
+    },
+    {
+      "id": "body_front_belt_height_mounted_lh",
+      "title": "Левая сторона: регулятор в средней стойке",
+      "subtitle": "Направляющие высоты · накладки · колпачки · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция верхних креплений передних ремней Toyota Raum EXZ10 SEPA раннего 2000 года. EPC 710567: 73200-12050-B6 (две сборки регулировки высоты), 73135-12030-B9 (две накладки), 73178-33010-B4 (два колпачка до 08.2000; поздний 73178-33020-B3), 90105-10162 (четыре болта), 90109-11027 (два болта направляющего ушка). Места, размеры, профиль внутренних компонентов, отверстия и цвета оценочные; фактическая кинематика и несущая способность не моделировались. Не заводская CAD, не инструкция по ремонту ремней или их креплений; применимость по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp"
+      ],
+      "direction": [
+        1.4,
+        0.25,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "lh-rail",
+          "title": "Левая сторона · Перфорированная направляющая",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-rail",
+              "partId": "body.structure.front_belt_height_rail",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-carrier",
+          "title": "Левая сторона · Каретка и втулка",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-carrier",
+              "partId": "body.structure.front_belt_height_carrier",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-sleeve",
+              "partId": "body.structure.front_belt_height_sleeve",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.115,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-trim",
+          "title": "Левая сторона · Накладка, ползунок и колпачок",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-cover",
+              "partId": "body.structure.front_belt_height_cover",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.17,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-slider",
+              "partId": "body.structure.front_belt_height_slider",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.21,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-cap",
+              "partId": "body.structure.front_belt_height_cap",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.28,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Левая сторона · Крепёж",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-rail-bolt-1",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                -0.853090541,
+                0.83,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0.23
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-rail-bolt-2",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                -0.818004545,
+                0.98,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0.23
+              ],
+              "explode": [
+                0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-anchor-bolt",
+              "partId": "body.structure.front_belt_height_anchor_bolt",
+              "position": [
+                -0.77395,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.24,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Левая сторона: существующая средняя стойка и облицовка",
+          "instances": [
+            {
+              "id": "existing-pillar-lh",
+              "partId": "body.structure.side_b_pillar_lh",
+              "position": [
+                -0.846050024,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-trim-lh",
+              "partId": "body.structure.pillar_trim_b_upper_lh",
+              "position": [
+                -0.796950012,
+                0.864030957,
+                -1.537355959
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-height-lh-cover",
+        "front-belt-height-lh-slider",
+        "front-belt-height-lh-cap",
+        "existing-pillar-lh",
+        "existing-trim-lh"
+      ]
+    },
+    {
+      "id": "body_front_belt_height_mounted",
+      "title": "Два регулятора высоты в средних стойках кузова",
+      "subtitle": "Направляющие высоты · накладки · колпачки · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция верхних креплений передних ремней Toyota Raum EXZ10 SEPA раннего 2000 года. EPC 710567: 73200-12050-B6 (две сборки регулировки высоты), 73135-12030-B9 (две накладки), 73178-33010-B4 (два колпачка до 08.2000; поздний 73178-33020-B3), 90105-10162 (четыре болта), 90109-11027 (два болта направляющего ушка). Места, размеры, профиль внутренних компонентов, отверстия и цвета оценочные; фактическая кинематика и несущая способность не моделировались. Не заводская CAD, не инструкция по ремонту ремней или их креплений; применимость по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp"
+      ],
+      "direction": [
+        1.4,
+        0.35,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-rail",
+          "title": "Правая сторона · Перфорированная направляющая",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-rail",
+              "partId": "body.structure.front_belt_height_rail",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-carrier",
+          "title": "Правая сторона · Каретка и втулка",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-carrier",
+              "partId": "body.structure.front_belt_height_carrier",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-sleeve",
+              "partId": "body.structure.front_belt_height_sleeve",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.115,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-trim",
+          "title": "Правая сторона · Накладка, ползунок и колпачок",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-cover",
+              "partId": "body.structure.front_belt_height_cover",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-slider",
+              "partId": "body.structure.front_belt_height_slider",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.21,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-cap",
+              "partId": "body.structure.front_belt_height_cap",
+              "position": [
+                0.59655,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.28,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Правая сторона · Крепёж",
+          "instances": [
+            {
+              "id": "front-belt-height-rh-rail-bolt-1",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                0.646190541,
+                0.83,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0.23
+              ],
+              "explode": [
+                -0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-rail-bolt-2",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                0.611104545,
+                0.98,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0.23
+              ],
+              "explode": [
+                -0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-rh-anchor-bolt",
+              "partId": "body.structure.front_belt_height_anchor_bolt",
+              "position": [
+                0.56705,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.24,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Правая сторона: существующая средняя стойка и облицовка",
+          "instances": [
+            {
+              "id": "existing-pillar-rh",
+              "partId": "body.structure.side_b_pillar_rh",
+              "position": [
+                0.639149994,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-trim-rh",
+              "partId": "body.structure.pillar_trim_b_upper_rh",
+              "position": [
+                0.590050012,
+                0.864030957,
+                -1.537355959
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-rail",
+          "title": "Левая сторона · Перфорированная направляющая",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-rail",
+              "partId": "body.structure.front_belt_height_rail",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-carrier",
+          "title": "Левая сторона · Каретка и втулка",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-carrier",
+              "partId": "body.structure.front_belt_height_carrier",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.025,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-sleeve",
+              "partId": "body.structure.front_belt_height_sleeve",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.115,
+                0.025,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-trim",
+          "title": "Левая сторона · Накладка, ползунок и колпачок",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-cover",
+              "partId": "body.structure.front_belt_height_cover",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.17,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-slider",
+              "partId": "body.structure.front_belt_height_slider",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.21,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-cap",
+              "partId": "body.structure.front_belt_height_cap",
+              "position": [
+                -0.80345,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.28,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Левая сторона · Крепёж",
+          "instances": [
+            {
+              "id": "front-belt-height-lh-rail-bolt-1",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                -0.853090541,
+                0.83,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0.23
+              ],
+              "explode": [
+                0.1,
+                -0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-rail-bolt-2",
+              "partId": "body.structure.front_belt_height_rail_bolt",
+              "position": [
+                -0.818004545,
+                0.98,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0.23
+              ],
+              "explode": [
+                0.1,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-height-lh-anchor-bolt",
+              "partId": "body.structure.front_belt_height_anchor_bolt",
+              "position": [
+                -0.77395,
+                0.905,
+                -1.5415
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.24,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Левая сторона: существующая средняя стойка и облицовка",
+          "instances": [
+            {
+              "id": "existing-pillar-lh",
+              "partId": "body.structure.side_b_pillar_lh",
+              "position": [
+                -0.846050024,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-trim-lh",
+              "partId": "body.structure.pillar_trim_b_upper_lh",
+              "position": [
+                -0.796950012,
+                0.864030957,
+                -1.537355959
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-height-rh-cover",
+        "front-belt-height-rh-slider",
+        "front-belt-height-rh-cap",
+        "existing-pillar-rh",
+        "existing-trim-rh",
+        "front-belt-height-lh-cover",
+        "front-belt-height-lh-slider",
+        "front-belt-height-lh-cap",
+        "existing-pillar-lh",
+        "existing-trim-lh"
+      ]
     }
   ]
 }

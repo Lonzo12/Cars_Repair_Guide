@@ -1,6 +1,6 @@
 """EXZ10 original educational side-body outer stampings. The silhouette
 is estimated from catalog and prior vehicle datum; not crash or fitment CAD."""
-import bpy,bmesh,math,json
+import bpy,bmesh,math,json,os
 from math import sin,cos,pi
 from mathutils import Vector
 from pathlib import Path
@@ -71,7 +71,8 @@ def save(n,objs,origin=None):
   o.matrix_world.translation-=shift;o.parent=root;o.select_set(True)
  bpy.context.view_layer.objects.active=root
  pos[n]=[round(x*S,9) for x in origin]
- bpy.ops.export_scene.gltf(filepath=str(OUT/('body-side-'+n+'.glb')),export_format='GLB',use_selection=True,export_apply=True,export_yup=True)
+ if not os.environ.get('BODY_SIDE_ONLY') or n in os.environ['BODY_SIDE_ONLY'].split(','):
+  bpy.ops.export_scene.gltf(filepath=str(OUT/('body-side-'+n+'.glb')),export_format='GLB',use_selection=True,export_apply=True,export_yup=True)
 # Common width is centered on the established body datum x=-103.45.
 steel=material('Outer body pressed steel',(.46,.52,.55,1),.7,.37)
 def wind(u,v):
@@ -129,6 +130,11 @@ for suffix,sg in [('rh',1),('lh',-1)]:
  st=[(station(x,y,z,sg),w,d) for x,y,z,w,d in [(814,235,-1500,125,24),(814,280,-1500,115,25),(805,415,-1510,104,25),(798,580,-1518,100,25),(774,745,-1528,94,24),(736,930,-1541,85,23),(704,1040,-1550,76,20),(691,1116,-1550,68,18)]]
  q=channel('center_outer_pillar.'+suffix+'.open_pressed_post',st,sg)
  for x,y,z,r in [(814,300,-1500,8),(805,415,-1510,6),(798,580,-1518,8),(774,745,-1528,6),(736,930,-1541,7)]:cut(q,cyl_x('_pillar_mount_hole',r,140,station(x,y,z,sg)))
+ # Educational visual mounting apertures for the separate shoulder
+ # height-adjuster rail; locations follow the existing approximate post,
+ # not measured or approved installation points.
+ for yy,xx in [(830,756.54),(980,721.45)]:
+  cut(q,cyl_x('_shoulder_height_rail_bore',6.1,100,station(xx,yy,-1541.5,sg)))
  # Separate striker fasteners on the front return face.
  for yy in (440,480):
   zz=-1463.6-.071*(yy-460)
