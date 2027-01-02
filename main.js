@@ -176,17 +176,22 @@ async function repair(g) {
       spec.info +
       "</p>" +
       '<button class="stage-open active" type="button">Показать этот шаг в 3D</button>' +
-      (["filter", "ignition", "rear-wiper", "washer", "plate-light", "spare-access"].includes(id)
+      (spec.assemblyId || ["filter", "ignition", "rear-wiper", "washer", "plate-light", "spare-access"].includes(id)
         ? '<a class="stage-assembly-link" href="' +
           assemblyHref(
             DEFAULT_VEHICLE_ID,
-            id === "spare-access" ? (n === 6 ? "body_standard_tools" : "body_spare_deck_cover") : id === "plate-light" ? (n === 0 ? "body_back_trim" : n === 3 || n === 4 ? "body_license_lamps" : "body_back_garnish") : id === "filter" ? "air_cleaner_with_iat" : id === "rear-wiper" ? "body_back_wiper_arm" : id === "washer" ? (n >= 4 ? "body_washer_rear_line" : "body_washer_supply") : "ignition_on_head",
+            spec.assemblyId || (id === "spare-access" ? (n === 6 ? "body_standard_tools" : "body_spare_deck_cover") : id === "plate-light" ? (n === 0 ? "body_back_trim" : n === 3 || n === 4 ? "body_license_lamps" : "body_back_garnish") : id === "filter" ? "air_cleaner_with_iat" : id === "rear-wiper" ? "body_back_wiper_arm" : id === "washer" ? (n >= 4 ? "body_washer_rear_line" : "body_washer_supply") : "ignition_on_head"),
           ) +
           '">' +
-          (id === "filter"
+          (spec.assemblyId ? "Открыть разборную сборку деталей шага " : id === "filter"
             ? "Открыть полную разборную сборку впуска "
             : id === "spare-access" ? (n === 6 ? "Открыть комплект штатных инструментов " : "Открыть разборный отсек докатки ") : id === "plate-light" ? "Открыть разборную сборку этого узла " : id === "rear-wiper" ? "Открыть разборную сборку заднего дворника " : id === "washer" ? (n >= 4 ? "Открыть полную магистраль заднего омывателя " : "Открыть общий бачок и магистраль омывателя ") : "Открыть разборную систему зажигания ") +
           icon(Box) +
+          "</a>"
+        : "") +
+      (id === "spare-access" || id === "spare-access-panels"
+        ? '<a class="variant-link" href="#' +
+          (id === "spare-access" ? 'spare-access-panels">У меня две панели: открыть тип 2' : 'spare-access">У меня круглая крышка: открыть тип 1') +
           "</a>"
         : "") +
       (spec.ids

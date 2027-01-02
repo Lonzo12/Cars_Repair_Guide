@@ -31,5 +31,5 @@ for(const p of listedPartPaths){
  packed++;saved+=src.length-dst.length;
  if(src.length<32*1024){small++;smallSaved+=src.length-dst.length;}
 }
-assert(small>0);assert.equal(corePartPaths.size,214);
+assert(small>0);assert.equal(corePartPaths.size,219);
 console.log('BUILT_PACKING_PASS',total,'listed',packed,'packed',views,'decoded views equal original',saved,'bytes saved;',small,'new small assets',smallSaved,'bytes saved; core byte exact',corePartPaths.size);

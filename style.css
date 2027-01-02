@@ -2206,7 +2206,8 @@ button:disabled {
   flex: none;
 }
 
-#step-visual .stage-assembly-link {
+#step-visual .stage-assembly-link,
+#step-visual .variant-link {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -2218,6 +2219,10 @@ button:disabled {
   text-decoration: none;
   color: var(--ink);
   font-size: 13px;
+}
+#step-visual .variant-link {
+  background: #fff4e1;
+  font-weight: 700;
 }
 #step-visual .stage-assembly-link svg {
   width: 18px;

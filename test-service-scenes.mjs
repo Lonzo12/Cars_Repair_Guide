@@ -9,6 +9,7 @@ import {
   rearWiperScenes,
   plateLightScenes,
   spareAccessScenes,
+  spareAccessPanelScenes,
   lampScenes,
   washerScenes,
   ignitionScenes,
@@ -30,6 +31,7 @@ assert.equal(
 assert.equal(rearWiperScenes.length, guides.find(g=>g[0]==="rear-wiper")[6].length);
 assert.equal(plateLightScenes.length,guides.find(g=>g[0]==="plate-light")[6].length);
 assert.equal(spareAccessScenes.length,guides.find(g=>g[0]==="spare-access")[6].length);
+assert.equal(spareAccessPanelScenes.length,guides.find(g=>g[0]==="spare-access-panels")[6].length);
 for (const spec of [
   ...oilScenes,
   ...airScenes,
@@ -38,6 +40,7 @@ for (const spec of [
   ...rearWiperScenes,
   ...plateLightScenes,
   ...spareAccessScenes,
+  ...spareAccessPanelScenes,
   ...lampScenes,
   ...washerScenes,
   ...ignitionScenes,

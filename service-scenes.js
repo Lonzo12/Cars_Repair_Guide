@@ -1763,6 +1763,62 @@ export const spareAccessScenes=[
  })
 ];
 
+// Manual pp. 16–17 distinguishes a second luggage-floor arrangement.
+// Use the same original meshes, but never include the separate Type 1 cover
+// or its knob in these scenes. This is a local teaching variant, not a
+// claim that the mixed canonical catalogue represents both factory packages.
+const panelR=spareFind("body-rear-floor-carpet/rear-floor-carpet-board-rh");
+const panelL=spareFind("body-rear-floor-carpet/rear-floor-carpet-board-lh");
+const luggageCarpet=spareFind("body-rear-floor-carpet/rear-floor-carpet-pile");
+const trayR=spareFind("body-rear-floor-box/rear-floor-box-tray-rh");
+const trayL=spareFind("body-rear-floor-box/rear-floor-box-tray-lh");
+const luggagePanels=[panelR,panelL],luggageTrays=[trayR,trayL];
+const variantFloor=[sparePan,spareCross,spareAnchor];
+const variantWheel=[...variantFloor,...spareWheel,spareCarrier];
+const variantUnderPanels=[...variantWheel,...luggageTrays];
+const variantCovered=[...variantUnderPanels,...luggagePanels,luggageCarpet];
+const variantTools=[...spareJack,...spareTools.filter(i=>i.id.endsWith("/wheel-wrench"))];
+const type2Props=(title,info,assemblyId,extra={})=>({title,info,assemblyId,...extra});
+const carpetClear=[0,.40,.76],panelLift=.32,panelAside=.66,trayLift=.30,trayAside=.52;
+const separate=(x,y,from=0,to=1)=>[
+ {offset:[0,y,0],from,to:from+(to-from)*.55},
+ {offset:[x,0,0],from:from+(to-from)*.55,to}
+];
+const returnFrom=(x,y,from,to)=>[
+ {offset:[-x,0,0],from,to:from+(to-from)*.45},
+ {offset:[0,-y,0],from:from+(to-from)*.45,to}
+];
+export const spareAccessPanelScenes=[
+ spareScene(variantCovered,type2Props("Тип 2: ковёр над двумя отдельными крышками","Руководство Raum, стр. 16–17: перед снятием запаски типа 2 убираются две крышки и ящик. Здесь при наличии ковра он условно отводится вперёд после подъёма. Круглая крышка типа 1 отсутствует.", "body_rear_floor_carpet",{direction:[.85,1.65,-1.4]}),spareAction([luggageCarpet],[{offset:[0,.40,0],to:.5},{offset:[0,0,.76],from:.5}])),
+ spareScene([...variantUnderPanels,...luggagePanels],type2Props("Две жёсткие крышки багажного пола","Обе крышки 58415-46010 и 58416-46010 показываются раздельно. Учебные направления разнесения наружу после подъёма; реальный способ извлечения зависит от обшивки.", "body_rear_floor_carpet",{direction:[.75,1.65,-1.4]}),{
+  ...spareAction([panelR],separate(panelAside,panelLift,0,.5)),
+  ...spareAction([panelL],separate(-panelAside,panelLift,.5,1))
+ }),
+ spareScene(variantUnderPanels,type2Props("Извлечение ящика: открыть нишу докатки","На стр. 17 руководство показывает один съёмный ящик. В этой реконструкции для обзора поочерёдно разнесены оба каталожных боковых лотка 59317-46010 и 59318-46010; точная форма, посадка и количество снимаемых вставок по комплектации не подтверждены.", "body_rear_floor_box",{direction:[.75,1.6,-1.4]}),{
+  ...spareAction([trayL],separate(-trayAside,trayLift,0,.5)),
+  ...spareAction([trayR],separate(trayAside,trayLift,.5,1))
+ }),
+ spareScene(variantWheel,type2Props("Один центральный прижим запаски","На рисунке типа 2 (стр. 17) после крышек и ящика освобождается только центральный прижим колеса. Использована условная общая модель прижима 51900-18010; точная форма верхней части для типа 2 не подтверждена. Вращение не задаёт усилие или ход резьбы.", "body_floor_spare_well",{localFocus:{part:spareCarrier.partId,node:"integral_two_threaded_ends_and_shank",padding:.04,exclude:[...variantFloor,...spareWheel].map(i=>i.partId)}}),spareAction([spareCarrier],[{rotation:[0,-Math.PI*2,0],offset:[0,.025,0],to:.35},{offset:[0,.245,0],from:.35}])),
+ spareScene([...variantFloor,...spareWheel],type2Props("Поднять докатку из освобождённой ниши","Колесо показано целиком после снятия центрального прижима; вертикальный подъём условен. Сам автомобиль не поднимается.", "body_floor_spare_well"),spareAction(spareWheel,[{offset:raiseSpare}])),
+ spareScene(spareWheel,type2Props("Осмотреть шину, диск и вентиль","Временная запаска T115/70D14 показана для отдельного осмотра. Размер, давление и допустимая скорость проверяются по реальному колесу и руководству.", "road_wheel_spare",{fitScale:1.33})),
+ spareScene(variantTools,type2Props("Домкрат, рукоятка и баллонный ключ","Эти три инструмента указаны на схеме типа 2, стр. 16. Здесь они показываются отдельно, без утверждения о точной посадке. Схема общего автомобиля не изменяется.", "body_standard_tools",{direction:[1.15,1.5,-1.35],fitScale:1.1})),
+ spareScene(variantCovered,type2Props("Тип 2: колесо, прижим, ящик, панели и ковёр","Обратный порядок по руководству и условная сборка двух лотков: колесо и его единственный прижим, съёмный ящик, две крышки, затем ковёр при наличии. Инструменты должны быть закреплены отдельно в штатных местах. Не показан фиксатор крышки типа 1.", "body_rear_floor_carpet",{direction:[.75,1.55,-1.4]}),{
+  ...spareAction(spareWheel,[{offset:[0,-.28,0],to:.18}]),
+  ...spareAction([spareCarrier],[{offset:[-.36,0,0],from:.18,to:.25},{offset:[0,-.245,0],from:.25,to:.35},{offset:[0,-.025,0],rotation:[0,Math.PI*2,0],from:.35,to:.4}]),
+  ...spareAction([trayR],returnFrom(trayAside,trayLift,.4,.52)),
+  ...spareAction([trayL],returnFrom(-trayAside,trayLift,.52,.64)),
+  ...spareAction([panelL],returnFrom(-panelAside,panelLift,.64,.75)),
+  ...spareAction([panelR],returnFrom(panelAside,panelLift,.75,.86)),
+  ...spareAction([luggageCarpet],[{offset:[0,0,-.76],from:.86,to:.93},{offset:[0,-.40,0],from:.93,to:1}])
+ },{
+  ...Object.fromEntries(spareWheel.map(i=>[i.id,raiseSpare])),
+  [spareCarrier.id]:[.36,.27,0],
+  [trayR.id]:[trayAside,trayLift,0],[trayL.id]:[-trayAside,trayLift,0],
+  [panelR.id]:[panelAside,panelLift,0],[panelL.id]:[-panelAside,panelLift,0],
+  [luggageCarpet.id]:carpetClear
+ })
+];
+
 const scenesByGuide = {
   ignition: ignitionScenes,
   washer: washerScenes,
@@ -1774,6 +1830,7 @@ const scenesByGuide = {
   "rear-wiper": rearWiperScenes,
   "plate-light": plateLightScenes,
   "spare-access": spareAccessScenes,
+  "spare-access-panels": spareAccessPanelScenes,
 };
 export function getStepScene(guideId, n) {
   return scenesByGuide[guideId]?.[n] || null;
