@@ -59022,6 +59022,126 @@
       "geometryCertainty": "Оригинальная учебная реконструкция по EPC 550247-A и 871273-D и фотографиям снятых дефлекторов EXZ10. Вариант с 07.1999 DK.GRAY, 55650-46010-B1 (правый), 55660-46010-B1 (центральный), 55670-46010-B1 (левый); 8 винтов 93568-15014 по рисунку (4 центр, по 2 боковые). Номера узлов присвоены неповторяющимся корпусам; отдельные внутренние ламели/ручки/колёсики условные, заводских номеров для них не заявлено. Центральная рамка имеет два сквозных воздушных канала и два проёма для переключателей (добавятся отдельно); задние полые патрубки оставлены для отдельных воздуховодов 55835/55843/55844/55845. Размеры и асимметрия боковых отверстий следуют условному существующему торпедо и не являются заводской геометрией. Число, форма и положение ламелей, рычагов и крепежа приблизительные. Механика полного хода, зацепление, герметичность и реальная установка не проверены. Не заводская CAD, сверять по VIN.",
       "category": "structure",
       "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.front_air_duct_center",
+      "nameRu": "Центральный воздуховод: два выхода и общий открытый вход",
+      "nameEn": "Center heater to register duct",
+      "asset": "public/parts/raum-5efe/body-front-air-duct-center.glb",
+      "variant": "Toyota Raum EXZ10 RHD 07.1999–04.2002 (оценка); учебная реконструкция",
+      "oemReference": "55835-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, common body datum",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/heating-air-conditioning-control-air-duct-17761886",
+        "https://storage.megazip.ru/catalog/M/dd0/dd0f54840f906060b11716881b94f09b.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/heating-air-conditioning-control-air-duct-05-1997-air-duct-9705",
+        "https://www.toyotapartsdeal.com/oem/toyota~clip~90467-07041-c0.html",
+        "https://www.toyotapartsdeal.com/resources/encry/actual-picture/tpd/large/5d1c90e7772b0d55e58465201f73393d/cc25e94323f2539dd6c9320edab53641.jpg"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 871273-D Toyota Raum EXZ10 и фотографии OEM клипсы 90467-07041-C0. 55835-46010 центральный разветвитель с двумя выходами и общим входом; 55843-46010 переходник справа, 55844-46010 правый длинный патрубок (05.1997–04.2002; 46011 более поздний/заменяющий номер, не вторая деталь), 55845-46010 левый длинный патрубок. Открытые патрубки согласованы с условными тыльными гнёздами прежних дефлекторов; центральный разветвитель и боковые каналы заканчиваются свободными входами для будущего распределителя 87220. Размеры, траектория, положение креплений, стыковка, герметичность и расход воздуха оценочные, не заводская CAD и не инструкция установки. Два винта 93567-55016 и четыре 93568-15014 повторно используют уже зарегистрированные модели; клипса с отдельным условным нажимным штифтом. Никогда не считать номер клипсы вторым полным комплектом. Уточнять по VIN.",
+      "category": "structure",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.front_air_duct_rh_adaptor",
+      "nameRu": "Правый переходник воздуховода к водительскому дефлектору",
+      "nameEn": "Heater to register duct No.1, RH adaptor",
+      "asset": "public/parts/raum-5efe/body-front-air-duct-rh-adaptor.glb",
+      "variant": "Toyota Raum EXZ10 RHD 07.1999–04.2002 (оценка); учебная реконструкция",
+      "oemReference": "55843-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, common body datum",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/heating-air-conditioning-control-air-duct-17761886",
+        "https://storage.megazip.ru/catalog/M/dd0/dd0f54840f906060b11716881b94f09b.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/heating-air-conditioning-control-air-duct-05-1997-air-duct-9705",
+        "https://www.toyotapartsdeal.com/oem/toyota~clip~90467-07041-c0.html",
+        "https://www.toyotapartsdeal.com/resources/encry/actual-picture/tpd/large/5d1c90e7772b0d55e58465201f73393d/cc25e94323f2539dd6c9320edab53641.jpg"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 871273-D Toyota Raum EXZ10 и фотографии OEM клипсы 90467-07041-C0. 55835-46010 центральный разветвитель с двумя выходами и общим входом; 55843-46010 переходник справа, 55844-46010 правый длинный патрубок (05.1997–04.2002; 46011 более поздний/заменяющий номер, не вторая деталь), 55845-46010 левый длинный патрубок. Открытые патрубки согласованы с условными тыльными гнёздами прежних дефлекторов; центральный разветвитель и боковые каналы заканчиваются свободными входами для будущего распределителя 87220. Размеры, траектория, положение креплений, стыковка, герметичность и расход воздуха оценочные, не заводская CAD и не инструкция установки. Два винта 93567-55016 и четыре 93568-15014 повторно используют уже зарегистрированные модели; клипса с отдельным условным нажимным штифтом. Никогда не считать номер клипсы вторым полным комплектом. Уточнять по VIN.",
+      "category": "structure",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.front_air_duct_rh_branch",
+      "nameRu": "Длинный правый воздуховод от распределителя (до 04.2002)",
+      "nameEn": "Heater to register duct No.2, RH branch",
+      "asset": "public/parts/raum-5efe/body-front-air-duct-rh-branch.glb",
+      "variant": "Toyota Raum EXZ10 RHD 07.1999–04.2002 (оценка); учебная реконструкция",
+      "oemReference": "55844-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, common body datum",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/heating-air-conditioning-control-air-duct-17761886",
+        "https://storage.megazip.ru/catalog/M/dd0/dd0f54840f906060b11716881b94f09b.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/heating-air-conditioning-control-air-duct-05-1997-air-duct-9705",
+        "https://www.toyotapartsdeal.com/oem/toyota~clip~90467-07041-c0.html",
+        "https://www.toyotapartsdeal.com/resources/encry/actual-picture/tpd/large/5d1c90e7772b0d55e58465201f73393d/cc25e94323f2539dd6c9320edab53641.jpg"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 871273-D Toyota Raum EXZ10 и фотографии OEM клипсы 90467-07041-C0. 55835-46010 центральный разветвитель с двумя выходами и общим входом; 55843-46010 переходник справа, 55844-46010 правый длинный патрубок (05.1997–04.2002; 46011 более поздний/заменяющий номер, не вторая деталь), 55845-46010 левый длинный патрубок. Открытые патрубки согласованы с условными тыльными гнёздами прежних дефлекторов; центральный разветвитель и боковые каналы заканчиваются свободными входами для будущего распределителя 87220. Размеры, траектория, положение креплений, стыковка, герметичность и расход воздуха оценочные, не заводская CAD и не инструкция установки. Два винта 93567-55016 и четыре 93568-15014 повторно используют уже зарегистрированные модели; клипса с отдельным условным нажимным штифтом. Никогда не считать номер клипсы вторым полным комплектом. Уточнять по VIN.",
+      "category": "structure",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.front_air_duct_lh_branch",
+      "nameRu": "Длинный левый воздуховод пассажирской стороны",
+      "nameEn": "Heater to register duct No.3, LH branch",
+      "asset": "public/parts/raum-5efe/body-front-air-duct-lh-branch.glb",
+      "variant": "Toyota Raum EXZ10 RHD 07.1999–04.2002 (оценка); учебная реконструкция",
+      "oemReference": "55845-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, common body datum",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/heating-air-conditioning-control-air-duct-17761886",
+        "https://storage.megazip.ru/catalog/M/dd0/dd0f54840f906060b11716881b94f09b.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/heating-air-conditioning-control-air-duct-05-1997-air-duct-9705",
+        "https://www.toyotapartsdeal.com/oem/toyota~clip~90467-07041-c0.html",
+        "https://www.toyotapartsdeal.com/resources/encry/actual-picture/tpd/large/5d1c90e7772b0d55e58465201f73393d/cc25e94323f2539dd6c9320edab53641.jpg"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 871273-D Toyota Raum EXZ10 и фотографии OEM клипсы 90467-07041-C0. 55835-46010 центральный разветвитель с двумя выходами и общим входом; 55843-46010 переходник справа, 55844-46010 правый длинный патрубок (05.1997–04.2002; 46011 более поздний/заменяющий номер, не вторая деталь), 55845-46010 левый длинный патрубок. Открытые патрубки согласованы с условными тыльными гнёздами прежних дефлекторов; центральный разветвитель и боковые каналы заканчиваются свободными входами для будущего распределителя 87220. Размеры, траектория, положение креплений, стыковка, герметичность и расход воздуха оценочные, не заводская CAD и не инструкция установки. Два винта 93567-55016 и четыре 93568-15014 повторно используют уже зарегистрированные модели; клипса с отдельным условным нажимным штифтом. Никогда не считать номер клипсы вторым полным комплектом. Уточнять по VIN.",
+      "category": "structure",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.front_air_duct_clip_body",
+      "nameRu": "Чёрная разжимная клипса стыка воздуховодов (корпус)",
+      "nameEn": "Duct joint push retainer body portion",
+      "asset": "public/parts/raum-5efe/body-front-air-duct-clip-body.glb",
+      "variant": "Toyota Raum EXZ10 RHD 07.1999–04.2002 (оценка); учебная реконструкция",
+      "oemReference": "90467-07041-C0",
+      "dimensionsMm": null,
+      "origin": "glTF metres, common body datum",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/heating-air-conditioning-control-air-duct-17761886",
+        "https://storage.megazip.ru/catalog/M/dd0/dd0f54840f906060b11716881b94f09b.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/heating-air-conditioning-control-air-duct-05-1997-air-duct-9705",
+        "https://www.toyotapartsdeal.com/oem/toyota~clip~90467-07041-c0.html",
+        "https://www.toyotapartsdeal.com/resources/encry/actual-picture/tpd/large/5d1c90e7772b0d55e58465201f73393d/cc25e94323f2539dd6c9320edab53641.jpg"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 871273-D Toyota Raum EXZ10 и фотографии OEM клипсы 90467-07041-C0. 55835-46010 центральный разветвитель с двумя выходами и общим входом; 55843-46010 переходник справа, 55844-46010 правый длинный патрубок (05.1997–04.2002; 46011 более поздний/заменяющий номер, не вторая деталь), 55845-46010 левый длинный патрубок. Открытые патрубки согласованы с условными тыльными гнёздами прежних дефлекторов; центральный разветвитель и боковые каналы заканчиваются свободными входами для будущего распределителя 87220. Размеры, траектория, положение креплений, стыковка, герметичность и расход воздуха оценочные, не заводская CAD и не инструкция установки. Два винта 93567-55016 и четыре 93568-15014 повторно используют уже зарегистрированные модели; клипса с отдельным условным нажимным штифтом. Никогда не считать номер клипсы вторым полным комплектом. Уточнять по VIN.",
+      "category": "structure",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.front_air_duct_clip_pin",
+      "nameRu": "Нажимной штифт разжимной клипсы",
+      "nameEn": "Duct joint clip push pin, internal component",
+      "asset": "public/parts/raum-5efe/body-front-air-duct-clip-pin.glb",
+      "variant": "Toyota Raum EXZ10 RHD 07.1999–04.2002 (оценка); учебная реконструкция",
+      "oemReference": null,
+      "dimensionsMm": null,
+      "origin": "glTF metres, common body datum",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/heating-air-conditioning-control-air-duct-17761886",
+        "https://storage.megazip.ru/catalog/M/dd0/dd0f54840f906060b11716881b94f09b.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/heating-air-conditioning-control-air-duct-05-1997-air-duct-9705",
+        "https://www.toyotapartsdeal.com/oem/toyota~clip~90467-07041-c0.html",
+        "https://www.toyotapartsdeal.com/resources/encry/actual-picture/tpd/large/5d1c90e7772b0d55e58465201f73393d/cc25e94323f2539dd6c9320edab53641.jpg"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 871273-D Toyota Raum EXZ10 и фотографии OEM клипсы 90467-07041-C0. 55835-46010 центральный разветвитель с двумя выходами и общим входом; 55843-46010 переходник справа, 55844-46010 правый длинный патрубок (05.1997–04.2002; 46011 более поздний/заменяющий номер, не вторая деталь), 55845-46010 левый длинный патрубок. Открытые патрубки согласованы с условными тыльными гнёздами прежних дефлекторов; центральный разветвитель и боковые каналы заканчиваются свободными входами для будущего распределителя 87220. Размеры, траектория, положение креплений, стыковка, герметичность и расход воздуха оценочные, не заводская CAD и не инструкция установки. Два винта 93567-55016 и четыре 93568-15014 повторно используют уже зарегистрированные модели; клипса с отдельным условным нажимным штифтом. Никогда не считать номер клипсы вторым полным комплектом. Уточнять по VIN.",
+      "category": "structure",
+      "minimumTriangles": 48
     }
   ],
   "integration": {

@@ -330089,6 +330089,689 @@
         "rh-1-screw",
         "rh-2-screw"
       ]
+    },
+    {
+      "id": "body_front_air_ducts",
+      "title": "Воздуховоды к дефлекторам Toyota Raum EXZ10",
+      "subtitle": "Центральный и боковые воздуховоды · открытые патрубки · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 871273-D Toyota Raum EXZ10 и фотографии OEM клипсы 90467-07041-C0. 55835-46010 центральный разветвитель с двумя выходами и общим входом; 55843-46010 переходник справа, 55844-46010 правый длинный патрубок (05.1997–04.2002; 46011 более поздний/заменяющий номер, не вторая деталь), 55845-46010 левый длинный патрубок. Открытые патрубки согласованы с условными тыльными гнёздами прежних дефлекторов; центральный разветвитель и боковые каналы заканчиваются свободными входами для будущего распределителя 87220. Размеры, траектория, положение креплений, стыковка, герметичность и расход воздуха оценочные, не заводская CAD и не инструкция установки. Два винта 93567-55016 и четыре 93568-15014 повторно используют уже зарегистрированные модели; клипса с отдельным условным нажимным штифтом. Никогда не считать номер клипсы вторым полным комплектом. Уточнять по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/heating-air-conditioning-control-air-duct-17761886",
+        "https://storage.megazip.ru/catalog/M/dd0/dd0f54840f906060b11716881b94f09b.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/heating-air-conditioning-control-air-duct-05-1997-air-duct-9705",
+        "https://www.toyotapartsdeal.com/oem/toyota~clip~90467-07041-c0.html",
+        "https://www.toyotapartsdeal.com/resources/encry/actual-picture/tpd/large/5d1c90e7772b0d55e58465201f73393d/cc25e94323f2539dd6c9320edab53641.jpg"
+      ],
+      "direction": [
+        0.65,
+        1.7,
+        -2.1
+      ],
+      "groups": [
+        {
+          "id": "hardware",
+          "title": "Клипса, штифт и шесть винтов",
+          "instances": [
+            {
+              "id": "center_mount_lh-screw",
+              "partId": "body.structure.ash_lighter_receiver_screw",
+              "position": [
+                -0.23545,
+                0.6364,
+                -0.843
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0.02
+              ]
+            },
+            {
+              "id": "center_mount_rh-screw",
+              "partId": "body.structure.ash_lighter_receiver_screw",
+              "position": [
+                0.02855,
+                0.6364,
+                -0.843
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0.02
+              ]
+            },
+            {
+              "id": "rh_adaptor_mount-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                0.55055,
+                0.6154,
+                -0.818
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0.02
+              ]
+            },
+            {
+              "id": "lh_mount_outer-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                -0.61545,
+                0.7134,
+                -0.826
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0.02
+              ]
+            },
+            {
+              "id": "lh_mount_mid-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                -0.49545,
+                0.7124,
+                -0.827
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0.02
+              ]
+            },
+            {
+              "id": "lh_mount_inner-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                -0.36145,
+                0.7094,
+                -0.827
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0.02
+              ]
+            },
+            {
+              "id": "clip-body",
+              "partId": "body.structure.front_air_duct_clip_body",
+              "position": [
+                0.47555,
+                0.6034,
+                -0.774
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.06,
+                0.06
+              ]
+            },
+            {
+              "id": "clip-pin",
+              "partId": "body.structure.front_air_duct_clip_pin",
+              "position": [
+                0.47555,
+                0.6034,
+                -0.774
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.085,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "center",
+          "title": "Центральный разветвитель",
+          "instances": [
+            {
+              "id": "center",
+              "partId": "body.structure.front_air_duct_center",
+              "position": [
+                -0.10345,
+                0.635,
+                -0.843
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                0.11
+              ]
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "title": "Два правых патрубка",
+          "instances": [
+            {
+              "id": "rh-adaptor",
+              "partId": "body.structure.front_air_duct_rh_adaptor",
+              "position": [
+                0.51155,
+                0.635,
+                -0.82
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.07,
+                0.05
+              ]
+            },
+            {
+              "id": "rh-branch",
+              "partId": "body.structure.front_air_duct_rh_branch",
+              "position": [
+                0.29455,
+                0.607,
+                -0.81
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.07,
+                0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "title": "Левый длинный патрубок",
+          "instances": [
+            {
+              "id": "lh-branch",
+              "partId": "body.structure.front_air_duct_lh_branch",
+              "position": [
+                -0.49345,
+                0.687,
+                -0.844
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.04,
+                0.13
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "center_mount_lh-screw",
+        "center_mount_rh-screw",
+        "rh_adaptor_mount-screw",
+        "lh_mount_outer-screw",
+        "lh_mount_mid-screw",
+        "lh_mount_inner-screw",
+        "clip-body",
+        "clip-pin",
+        "center",
+        "rh-adaptor",
+        "rh-branch",
+        "lh-branch"
+      ]
+    },
+    {
+      "id": "body_front_air_ducts_mounted",
+      "title": "Воздуховоды за панелью приборов",
+      "subtitle": "Центральный и боковые воздуховоды · открытые патрубки · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 871273-D Toyota Raum EXZ10 и фотографии OEM клипсы 90467-07041-C0. 55835-46010 центральный разветвитель с двумя выходами и общим входом; 55843-46010 переходник справа, 55844-46010 правый длинный патрубок (05.1997–04.2002; 46011 более поздний/заменяющий номер, не вторая деталь), 55845-46010 левый длинный патрубок. Открытые патрубки согласованы с условными тыльными гнёздами прежних дефлекторов; центральный разветвитель и боковые каналы заканчиваются свободными входами для будущего распределителя 87220. Размеры, траектория, положение креплений, стыковка, герметичность и расход воздуха оценочные, не заводская CAD и не инструкция установки. Два винта 93567-55016 и четыре 93568-15014 повторно используют уже зарегистрированные модели; клипса с отдельным условным нажимным штифтом. Никогда не считать номер клипсы вторым полным комплектом. Уточнять по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/heating-air-conditioning-control-air-duct-17761886",
+        "https://storage.megazip.ru/catalog/M/dd0/dd0f54840f906060b11716881b94f09b.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/heating-air-conditioning-control-air-duct-05-1997-air-duct-9705",
+        "https://www.toyotapartsdeal.com/oem/toyota~clip~90467-07041-c0.html",
+        "https://www.toyotapartsdeal.com/resources/encry/actual-picture/tpd/large/5d1c90e7772b0d55e58465201f73393d/cc25e94323f2539dd6c9320edab53641.jpg"
+      ],
+      "direction": [
+        0.65,
+        1.7,
+        -2.1
+      ],
+      "groups": [
+        {
+          "id": "hardware",
+          "title": "Клипса, штифт и шесть винтов",
+          "instances": [
+            {
+              "id": "center_mount_lh-screw",
+              "partId": "body.structure.ash_lighter_receiver_screw",
+              "position": [
+                -0.23545,
+                0.6364,
+                -0.843
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0.02
+              ]
+            },
+            {
+              "id": "center_mount_rh-screw",
+              "partId": "body.structure.ash_lighter_receiver_screw",
+              "position": [
+                0.02855,
+                0.6364,
+                -0.843
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0.02
+              ]
+            },
+            {
+              "id": "rh_adaptor_mount-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                0.55055,
+                0.6154,
+                -0.818
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0.02
+              ]
+            },
+            {
+              "id": "lh_mount_outer-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                -0.61545,
+                0.7134,
+                -0.826
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0.02
+              ]
+            },
+            {
+              "id": "lh_mount_mid-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                -0.49545,
+                0.7124,
+                -0.827
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0.02
+              ]
+            },
+            {
+              "id": "lh_mount_inner-screw",
+              "partId": "body.structure.dash_vent_mount_screw",
+              "position": [
+                -0.36145,
+                0.7094,
+                -0.827
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.075,
+                0.02
+              ]
+            },
+            {
+              "id": "clip-body",
+              "partId": "body.structure.front_air_duct_clip_body",
+              "position": [
+                0.47555,
+                0.6034,
+                -0.774
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.06,
+                0.06
+              ]
+            },
+            {
+              "id": "clip-pin",
+              "partId": "body.structure.front_air_duct_clip_pin",
+              "position": [
+                0.47555,
+                0.6034,
+                -0.774
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.085,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "center",
+          "title": "Центральный разветвитель",
+          "instances": [
+            {
+              "id": "center",
+              "partId": "body.structure.front_air_duct_center",
+              "position": [
+                -0.10345,
+                0.635,
+                -0.843
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                0.11
+              ]
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "title": "Два правых патрубка",
+          "instances": [
+            {
+              "id": "rh-adaptor",
+              "partId": "body.structure.front_air_duct_rh_adaptor",
+              "position": [
+                0.51155,
+                0.635,
+                -0.82
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.07,
+                0.05
+              ]
+            },
+            {
+              "id": "rh-branch",
+              "partId": "body.structure.front_air_duct_rh_branch",
+              "position": [
+                0.29455,
+                0.607,
+                -0.81
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                -0.07,
+                0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "title": "Левый длинный патрубок",
+          "instances": [
+            {
+              "id": "lh-branch",
+              "partId": "body.structure.front_air_duct_lh_branch",
+              "position": [
+                -0.49345,
+                0.687,
+                -0.844
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.04,
+                0.13
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vents",
+          "title": "Три прежних корпуса дефлекторов",
+          "instances": [
+            {
+              "id": "existing-body-dash-vents-center-shell",
+              "partId": "body.structure.dash_vent_center_shell",
+              "position": [
+                -0.10345,
+                0.65682343,
+                -0.91075476
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                -0.1
+              ]
+            },
+            {
+              "id": "existing-body-dash-vents-lh-shell",
+              "partId": "body.structure.dash_vent_lh_shell",
+              "position": [
+                -0.70845,
+                0.69224963,
+                -0.87390338
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                -0.1
+              ]
+            },
+            {
+              "id": "existing-body-dash-vents-rh-shell",
+              "partId": "body.structure.dash_vent_rh_shell",
+              "position": [
+                0.54555,
+                0.67920013,
+                -0.87167145
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rein",
+          "title": "Прежняя поперечина торпедо",
+          "instances": [
+            {
+              "id": "existing-body-instrument-reinforcement-beam",
+              "partId": "body.structure.instrument_reinforcement_beam",
+              "position": [
+                -0.10345,
+                0.704,
+                -0.754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dash",
+          "title": "Прежняя главная панель",
+          "instances": [
+            {
+              "id": "existing-body-instrument-panel-main",
+              "partId": "body.structure.instrument_panel_main",
+              "position": [
+                -0.10345,
+                0.705,
+                -0.72
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.25,
+                -0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "center",
+        "rh-adaptor",
+        "rh-branch",
+        "lh-branch",
+        "existing-body-dash-vents-center-shell",
+        "existing-body-dash-vents-lh-shell",
+        "existing-body-dash-vents-rh-shell",
+        "existing-body-instrument-reinforcement-beam"
+      ]
     }
   ]
 }
