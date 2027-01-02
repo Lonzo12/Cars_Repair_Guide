@@ -325684,6 +325684,1023 @@
         "driver-pocket",
         "cup-holder"
       ]
+    },
+    {
+      "id": "body_ash_lighter",
+      "title": "Пепельница и прикуриватель Toyota Raum EXZ10",
+      "subtitle": "Пепельница · корпус · прикуриватель · световод · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 740220D и 840978A, рисунку панели руководства Toyota Raum 1997–2003, фото открытой пепельницы EXZ10 1997 г. и фотографиям OEM 85500-12240. Для 2000 г. Type F (MD Gray): 74110-46010-B1, 74102-44010-B4, 74112-44010-B4; 3 винта 93567-55016 и 2 винта 90164-30007 по рисунку. Сборочные номера 74110, 74102, 85500 обозначают лишь неповторяющиеся компоненты соответствующих узлов, а не второй полный комплект. Металлический открытый корпус, лоток, лицевая крышка; прикуриватель — открытое гнездо, защитная деталь 85513-12020, световод 85533-26010, ручка с элементом 85520-28010. Форма, размеры, реальные ходы, цвета, зацепление, электрические характеристики и посадка приблизительные. Отсоединённая поза не штатная анимация открытия. Не заводская CAD, не схема подключения и не инструкция по установке, уточнять по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/ash-receptacle-17761823",
+        "https://storage.megazip.ru/catalog/M/bab/bab429c369dc4585d4ef40721e2da1e9.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/switch-relay-computer-17761858",
+        "https://storage.megazip.ru/catalog/M/9cc/9ccc9dfaa3808f3464e19cd32e856715.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=5",
+        "https://static.baza.drom.ru/drom/1786824481584_bulletin",
+        "https://www.toyotapartsdeal.com/oem/toyota~lighter~assy~cigarette~85500-12240.html"
+      ],
+      "direction": [
+        0.7,
+        1.5,
+        -2.3
+      ],
+      "groups": [
+        {
+          "id": "ashtray",
+          "title": "Корпус, лоток и лицевая крышка пепельницы",
+          "instances": [
+            {
+              "id": "door",
+              "partId": "body.structure.ash_lighter_door",
+              "position": [
+                -0.05845,
+                0.47891492,
+                -0.89649799
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.17
+              ]
+            },
+            {
+              "id": "receiver",
+              "partId": "body.structure.ash_lighter_receiver",
+              "position": [
+                -0.05845,
+                0.49391492,
+                -0.82099799
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.11,
+                0.03
+              ]
+            },
+            {
+              "id": "tray",
+              "partId": "body.structure.ash_lighter_tray",
+              "position": [
+                -0.05845,
+                0.47891492,
+                -0.83149799
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fasteners",
+          "title": "Пять винтов крепления",
+          "instances": [
+            {
+              "id": "receiver-screw-1",
+              "partId": "body.structure.ash_lighter_receiver_screw",
+              "position": [
+                -0.06845,
+                0.5121649169921875,
+                -0.8494979858398437
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                0
+              ]
+            },
+            {
+              "id": "receiver-screw-2",
+              "partId": "body.structure.ash_lighter_receiver_screw",
+              "position": [
+                -0.023450000000000002,
+                0.5121649169921875,
+                -0.8494979858398437
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                0
+              ]
+            },
+            {
+              "id": "receiver-screw-3",
+              "partId": "body.structure.ash_lighter_receiver_screw",
+              "position": [
+                -0.05845,
+                0.5121649169921875,
+                -0.7924979858398438
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                0
+              ]
+            },
+            {
+              "id": "door-screw-1",
+              "partId": "body.structure.ash_lighter_door_screw",
+              "position": [
+                -0.09445,
+                0.4719149169921875,
+                -0.8731979858398438
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                0
+              ]
+            },
+            {
+              "id": "door-screw-2",
+              "partId": "body.structure.ash_lighter_door_screw",
+              "position": [
+                -0.02245,
+                0.4719149169921875,
+                -0.8731979858398438
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lighter",
+          "title": "Гнездо, световод, корпус и съёмная ручка",
+          "instances": [
+            {
+              "id": "socket",
+              "partId": "body.structure.ash_lighter_socket",
+              "position": [
+                -0.19582109,
+                0.46679282,
+                -0.85633301
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "lens",
+              "partId": "body.structure.ash_lighter_lens",
+              "position": [
+                -0.19514687,
+                0.47129651,
+                -0.86409589
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                -0.03
+              ]
+            },
+            {
+              "id": "cover",
+              "partId": "body.structure.ash_lighter_cover",
+              "position": [
+                -0.19597091,
+                0.46579199,
+                -0.85460791
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "element",
+              "partId": "body.structure.ash_lighter_element",
+              "position": [
+                -0.19484722,
+                0.47329813,
+                -0.86754602
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.12
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "door",
+        "receiver",
+        "tray",
+        "receiver-screw-1",
+        "receiver-screw-2",
+        "receiver-screw-3",
+        "door-screw-1",
+        "door-screw-2",
+        "socket",
+        "lens",
+        "cover",
+        "element"
+      ]
+    },
+    {
+      "id": "body_ash_lighter_mounted",
+      "title": "Пепельница и прикуриватель в торпедо",
+      "subtitle": "Пепельница · корпус · прикуриватель · световод · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 740220D и 840978A, рисунку панели руководства Toyota Raum 1997–2003, фото открытой пепельницы EXZ10 1997 г. и фотографиям OEM 85500-12240. Для 2000 г. Type F (MD Gray): 74110-46010-B1, 74102-44010-B4, 74112-44010-B4; 3 винта 93567-55016 и 2 винта 90164-30007 по рисунку. Сборочные номера 74110, 74102, 85500 обозначают лишь неповторяющиеся компоненты соответствующих узлов, а не второй полный комплект. Металлический открытый корпус, лоток, лицевая крышка; прикуриватель — открытое гнездо, защитная деталь 85513-12020, световод 85533-26010, ручка с элементом 85520-28010. Форма, размеры, реальные ходы, цвета, зацепление, электрические характеристики и посадка приблизительные. Отсоединённая поза не штатная анимация открытия. Не заводская CAD, не схема подключения и не инструкция по установке, уточнять по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/ash-receptacle-17761823",
+        "https://storage.megazip.ru/catalog/M/bab/bab429c369dc4585d4ef40721e2da1e9.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/switch-relay-computer-17761858",
+        "https://storage.megazip.ru/catalog/M/9cc/9ccc9dfaa3808f3464e19cd32e856715.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=5",
+        "https://static.baza.drom.ru/drom/1786824481584_bulletin",
+        "https://www.toyotapartsdeal.com/oem/toyota~lighter~assy~cigarette~85500-12240.html"
+      ],
+      "direction": [
+        0.7,
+        1.5,
+        -2.3
+      ],
+      "groups": [
+        {
+          "id": "ashtray",
+          "title": "Корпус, лоток и лицевая крышка пепельницы",
+          "instances": [
+            {
+              "id": "door",
+              "partId": "body.structure.ash_lighter_door",
+              "position": [
+                -0.05845,
+                0.47891492,
+                -0.89649799
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.17
+              ]
+            },
+            {
+              "id": "receiver",
+              "partId": "body.structure.ash_lighter_receiver",
+              "position": [
+                -0.05845,
+                0.49391492,
+                -0.82099799
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.11,
+                0.03
+              ]
+            },
+            {
+              "id": "tray",
+              "partId": "body.structure.ash_lighter_tray",
+              "position": [
+                -0.05845,
+                0.47891492,
+                -0.83149799
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fasteners",
+          "title": "Пять винтов крепления",
+          "instances": [
+            {
+              "id": "receiver-screw-1",
+              "partId": "body.structure.ash_lighter_receiver_screw",
+              "position": [
+                -0.06845,
+                0.5121649169921875,
+                -0.8494979858398437
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                0
+              ]
+            },
+            {
+              "id": "receiver-screw-2",
+              "partId": "body.structure.ash_lighter_receiver_screw",
+              "position": [
+                -0.023450000000000002,
+                0.5121649169921875,
+                -0.8494979858398437
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                0
+              ]
+            },
+            {
+              "id": "receiver-screw-3",
+              "partId": "body.structure.ash_lighter_receiver_screw",
+              "position": [
+                -0.05845,
+                0.5121649169921875,
+                -0.7924979858398438
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                0
+              ]
+            },
+            {
+              "id": "door-screw-1",
+              "partId": "body.structure.ash_lighter_door_screw",
+              "position": [
+                -0.09445,
+                0.4719149169921875,
+                -0.8731979858398438
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                0
+              ]
+            },
+            {
+              "id": "door-screw-2",
+              "partId": "body.structure.ash_lighter_door_screw",
+              "position": [
+                -0.02245,
+                0.4719149169921875,
+                -0.8731979858398438
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lighter",
+          "title": "Гнездо, световод, корпус и съёмная ручка",
+          "instances": [
+            {
+              "id": "socket",
+              "partId": "body.structure.ash_lighter_socket",
+              "position": [
+                -0.19582109,
+                0.46679282,
+                -0.85633301
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "lens",
+              "partId": "body.structure.ash_lighter_lens",
+              "position": [
+                -0.19514687,
+                0.47129651,
+                -0.86409589
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                -0.03
+              ]
+            },
+            {
+              "id": "cover",
+              "partId": "body.structure.ash_lighter_cover",
+              "position": [
+                -0.19597091,
+                0.46579199,
+                -0.85460791
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "element",
+              "partId": "body.structure.ash_lighter_element",
+              "position": [
+                -0.19484722,
+                0.47329813,
+                -0.86754602
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lower",
+          "title": "Прежние нижняя облицовка и кольцо",
+          "instances": [
+            {
+              "id": "existing-body-lower-instrument-trim-panel",
+              "partId": "body.structure.lower_instrument_trim_panel",
+              "position": [
+                0.11655,
+                0.493,
+                -0.894
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.25,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "existing-body-lower-instrument-trim-lighter-bezel",
+              "partId": "body.structure.lower_instrument_trim_lighter_bezel",
+              "position": [
+                -0.19245,
+                0.48931122,
+                -0.8951474
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.25,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "existing-body-lower-instrument-trim-cup-holder",
+              "partId": "body.structure.lower_instrument_trim_cup_holder",
+              "position": [
+                -0.12845,
+                0.44085007,
+                -0.83921417
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.25,
+                0,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dash",
+          "title": "Прежние основная панель и центральная рамка",
+          "instances": [
+            {
+              "id": "existing-body-instrument-panel-main",
+              "partId": "body.structure.instrument_panel_main",
+              "position": [
+                -0.10345,
+                0.705,
+                -0.72
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0.15
+              ]
+            },
+            {
+              "id": "existing-body-instrument-panel-radio-bezel",
+              "partId": "body.structure.instrument_panel_radio_bezel",
+              "position": [
+                -0.10345,
+                0.735,
+                -0.89
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0.15
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "door",
+        "receiver",
+        "tray",
+        "socket",
+        "lens",
+        "cover",
+        "element",
+        "existing-body-lower-instrument-trim-panel",
+        "existing-body-lower-instrument-trim-lighter-bezel",
+        "existing-body-lower-instrument-trim-cup-holder",
+        "existing-body-instrument-panel-main",
+        "existing-body-instrument-panel-radio-bezel"
+      ]
+    },
+    {
+      "id": "body_ash_lighter_detached",
+      "title": "Пепельница и прикуриватель: отдельный осмотр",
+      "subtitle": "Пепельница · корпус · прикуриватель · световод · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 740220D и 840978A, рисунку панели руководства Toyota Raum 1997–2003, фото открытой пепельницы EXZ10 1997 г. и фотографиям OEM 85500-12240. Для 2000 г. Type F (MD Gray): 74110-46010-B1, 74102-44010-B4, 74112-44010-B4; 3 винта 93567-55016 и 2 винта 90164-30007 по рисунку. Сборочные номера 74110, 74102, 85500 обозначают лишь неповторяющиеся компоненты соответствующих узлов, а не второй полный комплект. Металлический открытый корпус, лоток, лицевая крышка; прикуриватель — открытое гнездо, защитная деталь 85513-12020, световод 85533-26010, ручка с элементом 85520-28010. Форма, размеры, реальные ходы, цвета, зацепление, электрические характеристики и посадка приблизительные. Отсоединённая поза не штатная анимация открытия. Не заводская CAD, не схема подключения и не инструкция по установке, уточнять по VIN. Поза снятых деталей: лоток с лицевой крышкой и ручка прикуривателя отделены, без утверждения штатного хода.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/ash-receptacle-17761823",
+        "https://storage.megazip.ru/catalog/M/bab/bab429c369dc4585d4ef40721e2da1e9.png",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/switch-relay-computer-17761858",
+        "https://storage.megazip.ru/catalog/M/9cc/9ccc9dfaa3808f3464e19cd32e856715.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=5",
+        "https://static.baza.drom.ru/drom/1786824481584_bulletin",
+        "https://www.toyotapartsdeal.com/oem/toyota~lighter~assy~cigarette~85500-12240.html"
+      ],
+      "direction": [
+        0.7,
+        2.1,
+        -2.0
+      ],
+      "groups": [
+        {
+          "id": "ashtray",
+          "title": "Корпус, лоток и лицевая крышка пепельницы",
+          "instances": [
+            {
+              "id": "door",
+              "partId": "body.structure.ash_lighter_door",
+              "position": [
+                -0.05845,
+                0.49491492000000004,
+                -1.06349799
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.17
+              ]
+            },
+            {
+              "id": "receiver",
+              "partId": "body.structure.ash_lighter_receiver",
+              "position": [
+                -0.05845,
+                0.49391492,
+                -0.82099799
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.11,
+                0.03
+              ]
+            },
+            {
+              "id": "tray",
+              "partId": "body.structure.ash_lighter_tray",
+              "position": [
+                -0.05845,
+                0.49491492000000004,
+                -0.9984979900000001
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fasteners",
+          "title": "Пять винтов крепления",
+          "instances": [
+            {
+              "id": "receiver-screw-1",
+              "partId": "body.structure.ash_lighter_receiver_screw",
+              "position": [
+                -0.06845,
+                0.5121649169921875,
+                -0.8494979858398437
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                0
+              ]
+            },
+            {
+              "id": "receiver-screw-2",
+              "partId": "body.structure.ash_lighter_receiver_screw",
+              "position": [
+                -0.023450000000000002,
+                0.5121649169921875,
+                -0.8494979858398437
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                0
+              ]
+            },
+            {
+              "id": "receiver-screw-3",
+              "partId": "body.structure.ash_lighter_receiver_screw",
+              "position": [
+                -0.05845,
+                0.5121649169921875,
+                -0.7924979858398438
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                0
+              ]
+            },
+            {
+              "id": "door-screw-1",
+              "partId": "body.structure.ash_lighter_door_screw",
+              "position": [
+                -0.09445,
+                0.48791491699218753,
+                -1.0401979858398438
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                0
+              ]
+            },
+            {
+              "id": "door-screw-2",
+              "partId": "body.structure.ash_lighter_door_screw",
+              "position": [
+                -0.02245,
+                0.48791491699218753,
+                -1.0401979858398438
+              ],
+              "rotation": [
+                1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.07,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lighter",
+          "title": "Гнездо, световод, корпус и съёмная ручка",
+          "instances": [
+            {
+              "id": "socket",
+              "partId": "body.structure.ash_lighter_socket",
+              "position": [
+                -0.19582109,
+                0.46679282,
+                -0.85633301
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "lens",
+              "partId": "body.structure.ash_lighter_lens",
+              "position": [
+                -0.19514687,
+                0.47129651,
+                -0.86409589
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                -0.03
+              ]
+            },
+            {
+              "id": "cover",
+              "partId": "body.structure.ash_lighter_cover",
+              "position": [
+                -0.19597091,
+                0.46579199,
+                -0.85460791
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.06,
+                0.04
+              ]
+            },
+            {
+              "id": "element",
+              "partId": "body.structure.ash_lighter_element",
+              "position": [
+                -0.18907891880360364,
+                0.5118296097759056,
+                -0.9339617749142838
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lower",
+          "title": "Прежние нижняя облицовка и кольцо",
+          "instances": [
+            {
+              "id": "existing-body-lower-instrument-trim-panel",
+              "partId": "body.structure.lower_instrument_trim_panel",
+              "position": [
+                0.11655,
+                0.493,
+                -0.894
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.25,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "existing-body-lower-instrument-trim-lighter-bezel",
+              "partId": "body.structure.lower_instrument_trim_lighter_bezel",
+              "position": [
+                -0.19245,
+                0.48931122,
+                -0.8951474
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.25,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "existing-body-lower-instrument-trim-cup-holder",
+              "partId": "body.structure.lower_instrument_trim_cup_holder",
+              "position": [
+                -0.12845,
+                0.44085007,
+                -0.83921417
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.25,
+                0,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "door",
+        "receiver",
+        "tray",
+        "socket",
+        "lens",
+        "cover",
+        "element",
+        "existing-body-lower-instrument-trim-panel",
+        "existing-body-lower-instrument-trim-lighter-bezel",
+        "existing-body-lower-instrument-trim-cup-holder"
+      ]
     }
   ]
 }
