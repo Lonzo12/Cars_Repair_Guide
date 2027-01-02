@@ -322932,6 +322932,370 @@
         "carpet-clip",
         "existing-body-front-floor-carpet-front-floor-carpet-pile"
       ]
+    },
+    {
+      "id": "body_instrument_panel",
+      "title": "Приборная панель Toyota Raum EXZ10",
+      "subtitle": "Правая рулевая колонка · центральная консоль · оболочка и съёмные накладки",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по каталожной схеме EPC 550637-D (EXZ10, 05.1997–2003) и фотографии салона 2000 года. Щиток приборов справа над рулевой колонкой; центральный блок магнитолы, дефлекторов и управления климатом; перчаточный ящик слева, отдельный пассажирский модуль SRS. Основная панель — единая формованная оболочка с настоящими отверстиями; накладки щитка и магнитолы отдельные, также с проёмами. Тёмно-серая панель 55301-46010-B1, накладка щитка 55411-46011, стандартная накладка без навигации 55412-46010. Точные размеры, профиль, материал, цвет, положение и посадка не измерены; отверстия и сопряжения условны. Не заводская CAD, не руководство по ремонту SRS; сверять комплектацию по VIN. Приборы, магнитола, дефлекторы, воздуховоды, ящик, подушка и нижние накладки будут добавлены отдельно.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761772",
+        "https://storage.megazip.ru/catalog/M/226/226757d606a984b755ae28d1bcf269f4.png",
+        "https://www.picknbuy24.com/detail/?refno=0100896605",
+        "https://www.picknbuy24.com/photo/00/00/89/66/05/02_l3.jpg",
+        "https://www.carsensor.net/catalog/toyota/raum/F001/"
+      ],
+      "direction": [
+        0.7,
+        2.6,
+        -2.4
+      ],
+      "groups": [
+        {
+          "id": "shell",
+          "title": "Формованная панель",
+          "instances": [
+            {
+              "id": "main",
+              "partId": "body.structure.instrument_panel_main",
+              "position": [
+                -0.10345,
+                0.705,
+                -0.72
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bezels",
+          "title": "Съёмные накладки",
+          "instances": [
+            {
+              "id": "meter-bezel",
+              "partId": "body.structure.instrument_panel_meter_bezel",
+              "position": [
+                0.38755,
+                0.73,
+                -0.87
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.1,
+                -0.2
+              ]
+            },
+            {
+              "id": "radio-bezel",
+              "partId": "body.structure.instrument_panel_radio_bezel",
+              "position": [
+                -0.10345,
+                0.735,
+                -0.89
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                -0.2
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "main",
+        "meter-bezel",
+        "radio-bezel"
+      ]
+    },
+    {
+      "id": "body_instrument_panel_mounted",
+      "title": "Приборная панель рядом с правым рулём",
+      "subtitle": "Правая рулевая колонка · центральная консоль · оболочка и съёмные накладки",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по каталожной схеме EPC 550637-D (EXZ10, 05.1997–2003) и фотографии салона 2000 года. Щиток приборов справа над рулевой колонкой; центральный блок магнитолы, дефлекторов и управления климатом; перчаточный ящик слева, отдельный пассажирский модуль SRS. Основная панель — единая формованная оболочка с настоящими отверстиями; накладки щитка и магнитолы отдельные, также с проёмами. Тёмно-серая панель 55301-46010-B1, накладка щитка 55411-46011, стандартная накладка без навигации 55412-46010. Точные размеры, профиль, материал, цвет, положение и посадка не измерены; отверстия и сопряжения условны. Не заводская CAD, не руководство по ремонту SRS; сверять комплектацию по VIN. Приборы, магнитола, дефлекторы, воздуховоды, ящик, подушка и нижние накладки будут добавлены отдельно.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761772",
+        "https://storage.megazip.ru/catalog/M/226/226757d606a984b755ae28d1bcf269f4.png",
+        "https://www.picknbuy24.com/detail/?refno=0100896605",
+        "https://www.picknbuy24.com/photo/00/00/89/66/05/02_l3.jpg",
+        "https://www.carsensor.net/catalog/toyota/raum/F001/"
+      ],
+      "direction": [
+        -0.1,
+        1.15,
+        -2.4
+      ],
+      "groups": [
+        {
+          "id": "shell",
+          "title": "Формованная панель",
+          "instances": [
+            {
+              "id": "main",
+              "partId": "body.structure.instrument_panel_main",
+              "position": [
+                -0.10345,
+                0.705,
+                -0.72
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bezels",
+          "title": "Съёмные накладки",
+          "instances": [
+            {
+              "id": "meter-bezel",
+              "partId": "body.structure.instrument_panel_meter_bezel",
+              "position": [
+                0.38755,
+                0.73,
+                -0.87
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.07,
+                0.1,
+                -0.2
+              ]
+            },
+            {
+              "id": "radio-bezel",
+              "partId": "body.structure.instrument_panel_radio_bezel",
+              "position": [
+                -0.10345,
+                0.735,
+                -0.89
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                -0.2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "steering",
+          "title": "Существующее рулевое колесо и кожух колонны",
+          "instances": [
+            {
+              "id": "existing-steering-column-wheel-frame",
+              "partId": "engine.steering.column_wheel_frame",
+              "position": [
+                0.43,
+                0.739424441,
+                -1.068315683
+              ],
+              "rotation": [
+                2.4186133,
+                -0.0,
+                -3.141592654
+              ],
+              "explode": [
+                0,
+                0,
+                -0.25
+              ]
+            },
+            {
+              "id": "existing-steering-column-wheel-pad",
+              "partId": "engine.steering.column_wheel_pad",
+              "position": [
+                0.43,
+                0.749922171,
+                -1.077578386
+              ],
+              "rotation": [
+                2.4186133,
+                -0.0,
+                -3.141592654
+              ],
+              "explode": [
+                0,
+                0,
+                -0.25
+              ]
+            },
+            {
+              "id": "existing-steering-column-upper-cover",
+              "partId": "engine.steering.column_upper_cover",
+              "position": [
+                0.43,
+                0.652443249,
+                -0.991567573
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.25
+              ]
+            },
+            {
+              "id": "existing-steering-column-lower-cover",
+              "partId": "engine.steering.column_lower_cover",
+              "position": [
+                0.43,
+                0.652443249,
+                -0.991567573
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.25
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glass",
+          "title": "Лобовое стекло и облицовки стоек",
+          "instances": [
+            {
+              "id": "existing-body-cowl-windshield",
+              "partId": "body.structure.cowl_windshield",
+              "position": [
+                -0.10345,
+                0.880650014,
+                -0.686650008
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0.17
+              ]
+            },
+            {
+              "id": "existing-body-pillar-trim-a-lh",
+              "partId": "body.structure.pillar_trim_a_lh",
+              "position": [
+                -0.773903161,
+                0.845305115,
+                -0.763097048
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0.17
+              ]
+            },
+            {
+              "id": "existing-body-pillar-trim-a-rh",
+              "partId": "body.structure.pillar_trim_a_rh",
+              "position": [
+                0.567003161,
+                0.845305115,
+                -0.763097048
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0.17
+              ]
+            }
+          ]
+        },
+        {
+          "id": "firewall",
+          "title": "Кузовная перегородка (не часть торпедо)",
+          "instances": [
+            {
+              "id": "existing-body-dash-panel",
+              "partId": "body.structure.dash_panel",
+              "position": [
+                -0.10345,
+                0.387874998,
+                -0.510392547
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.2,
+                0.2
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "main",
+        "meter-bezel",
+        "radio-bezel",
+        "existing-steering-column-wheel-frame",
+        "existing-steering-column-wheel-pad",
+        "existing-steering-column-upper-cover",
+        "existing-steering-column-lower-cover"
+      ]
     }
   ]
 }
