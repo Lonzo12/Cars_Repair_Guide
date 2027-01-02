@@ -321432,6 +321432,1081 @@
         "existing-body-spare-deck-cover",
         "existing-body-spare-deck-cover_clamp"
       ]
+    },
+    {
+      "id": "body_rear_floor_box",
+      "title": "Боковые коробки заднего пола Toyota Raum",
+      "subtitle": "Два асимметричных лотка · открытые объёмные карманы",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция двух боковых коробок заднего пола Toyota Raum EXZ10 SEPA. EPC 5804, рисунок 580379A: правая 59317-46010, левая 59318-46010 для временной запаски с 08.1998. На схеме справа продолговатая полость, слева несколько отдельных карманов. Форма, размеры, материал, положение и точное назначение ячеек не измерены. Учебные асимметричные объёмные лотки под ранее созданными панелями, вокруг существующей крышки запаски и инструментов. Сквозные проходы в стенках учитывают ранее смоделированную условную магистраль заднего омывателя, это не подтверждённая заводская трасса. Не заводская CAD и не руководство по укреплению/установке. Подтверждать вариант по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/mat-carpet-17761778",
+        "https://storage.megazip.ru/catalog/M/f7b/f7b120d01edca5857568c0141f95b859.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/mat-carpet-05-1997-9705-pb-sepa",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5804/illustration/580379A"
+      ],
+      "direction": [
+        1.15,
+        1.1,
+        1.4
+      ],
+      "groups": [
+        {
+          "id": "rh",
+          "title": "Правая коробка с продолговатым отсеком",
+          "instances": [
+            {
+              "id": "rear-floor-box-tray-rh",
+              "partId": "body.structure.rear_floor_box_tray_rh",
+              "position": [
+                0.13655,
+                0.315,
+                -3.025
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.21,
+                0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh",
+          "title": "Левая коробка с четырьмя отсеками",
+          "instances": [
+            {
+              "id": "rear-floor-box-tray-lh",
+              "partId": "body.structure.rear_floor_box_tray_lh",
+              "position": [
+                -0.34345,
+                0.315,
+                -3.025
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.21,
+                0.18,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-floor-box-tray-rh",
+        "rear-floor-box-tray-lh"
+      ]
+    },
+    {
+      "id": "body_rear_floor_box_mounted",
+      "title": "Боковые коробки под полом багажника",
+      "subtitle": "Два асимметричных лотка · открытые объёмные карманы",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция двух боковых коробок заднего пола Toyota Raum EXZ10 SEPA. EPC 5804, рисунок 580379A: правая 59317-46010, левая 59318-46010 для временной запаски с 08.1998. На схеме справа продолговатая полость, слева несколько отдельных карманов. Форма, размеры, материал, положение и точное назначение ячеек не измерены. Учебные асимметричные объёмные лотки под ранее созданными панелями, вокруг существующей крышки запаски и инструментов. Сквозные проходы в стенках учитывают ранее смоделированную условную магистраль заднего омывателя, это не подтверждённая заводская трасса. Не заводская CAD и не руководство по укреплению/установке. Подтверждать вариант по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/mat-carpet-17761778",
+        "https://storage.megazip.ru/catalog/M/f7b/f7b120d01edca5857568c0141f95b859.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/mat-carpet-05-1997-9705-pb-sepa",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5804/illustration/580379A"
+      ],
+      "direction": [
+        1.15,
+        1.1,
+        1.4
+      ],
+      "groups": [
+        {
+          "id": "rh",
+          "title": "Правая коробка с продолговатым отсеком",
+          "instances": [
+            {
+              "id": "rear-floor-box-tray-rh",
+              "partId": "body.structure.rear_floor_box_tray_rh",
+              "position": [
+                0.13655,
+                0.315,
+                -3.025
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.21,
+                0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh",
+          "title": "Левая коробка с четырьмя отсеками",
+          "instances": [
+            {
+              "id": "rear-floor-box-tray-lh",
+              "partId": "body.structure.rear_floor_box_tray_lh",
+              "position": [
+                -0.34345,
+                0.315,
+                -3.025
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.21,
+                0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "floor-context",
+          "title": "Оригинальные панели и поперечины пола",
+          "instances": [
+            {
+              "id": "existing-body-floor-rear-pan",
+              "partId": "body.structure.floor_rear_pan",
+              "position": [
+                -0.10345,
+                0.15525,
+                -2.9854
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.19,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-rear-side-rh",
+              "partId": "body.structure.floor_rear_side_rh",
+              "position": [
+                0.45795,
+                0.24925,
+                -2.9854
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.19,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-rear-side-lh",
+              "partId": "body.structure.floor_rear_side_lh",
+              "position": [
+                -0.66485,
+                0.24925,
+                -2.9854
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.19,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-rear-extension-rh",
+              "partId": "body.structure.floor_rear_extension_rh",
+              "position": [
+                0.60205,
+                0.27125,
+                -3.27
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.19,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-rear-extension-lh",
+              "partId": "body.structure.floor_rear_extension_lh",
+              "position": [
+                -0.80895,
+                0.27125,
+                -3.27
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.19,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-rear-cross-one",
+              "partId": "body.structure.floor_rear_cross_one",
+              "position": [
+                -0.10345,
+                0.2577,
+                -2.63
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.19,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-rear-cross-two",
+              "partId": "body.structure.floor_rear_cross_two",
+              "position": [
+                -0.10345,
+                0.257773,
+                -3.347
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.19,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-lower-back-panel",
+              "partId": "body.structure.floor_lower_back_panel",
+              "position": [
+                -0.10345,
+                0.335,
+                -3.400314
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.19,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sides-context",
+          "title": "Боковая обшивка и порог",
+          "instances": [
+            {
+              "id": "existing-body-deck-side-board-rh",
+              "partId": "body.structure.deck_side_board_rh",
+              "position": [
+                0.389804095,
+                0.451999992,
+                -2.912500024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.15
+              ]
+            },
+            {
+              "id": "existing-body-deck-side-board-lh",
+              "partId": "body.structure.deck_side_board_lh",
+              "position": [
+                -0.596704096,
+                0.451999992,
+                -2.912500024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.15
+              ]
+            },
+            {
+              "id": "existing-body-deck-sill-cover",
+              "partId": "body.structure.deck_sill_cover",
+              "position": [
+                -0.10345,
+                0.349999994,
+                -3.358097076
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.15
+              ]
+            }
+          ]
+        },
+        {
+          "id": "spare-context",
+          "title": "Оригинальная крышка запасного колеса и крепёж",
+          "instances": [
+            {
+              "id": "existing-body-spare-deck-cover",
+              "partId": "body.structure.spare_deck_cover",
+              "position": [
+                -0.103449993,
+                0.258924998,
+                -3.055999994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-spare-deck-cover_clamp",
+              "partId": "body.structure.spare_deck_cover_clamp",
+              "position": [
+                -0.10345,
+                0.28645,
+                -3.075
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tools-context",
+          "title": "Оригинальные домкрат и инструменты",
+          "instances": [
+            {
+              "id": "existing-body-standard-jack-upper-left",
+              "partId": "body.structure.standard_jack_upper_left",
+              "position": [
+                -0.1734500009482422,
+                0.302500001,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-jack-upper-right",
+              "partId": "body.structure.standard_jack_upper_right",
+              "position": [
+                -0.03344999294824219,
+                0.302500001,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-jack-lower-left",
+              "partId": "body.structure.standard_jack_lower_left",
+              "position": [
+                -0.1734499999482422,
+                0.275000001,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-jack-lower-right",
+              "partId": "body.structure.standard_jack_lower_right",
+              "position": [
+                -0.03344999394824219,
+                0.275000001,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-jack-base",
+              "partId": "body.structure.standard_jack_base",
+              "position": [
+                -0.1034499969482422,
+                0.259,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-jack-saddle",
+              "partId": "body.structure.standard_jack_saddle",
+              "position": [
+                -0.1034499969482422,
+                0.327,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-jack-base-pin-left",
+              "partId": "body.structure.standard_jack_base_pin",
+              "position": [
+                -0.1174499969482422,
+                0.261,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-jack-base-pin-right",
+              "partId": "body.structure.standard_jack_base_pin",
+              "position": [
+                -0.08944999694824218,
+                0.261,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-jack-saddle-pin-left",
+              "partId": "body.structure.standard_jack_saddle_pin",
+              "position": [
+                -0.1174499969482422,
+                0.316,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-jack-saddle-pin-right",
+              "partId": "body.structure.standard_jack_saddle_pin",
+              "position": [
+                -0.08944999694824218,
+                0.316,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-jack-trunnion-left",
+              "partId": "body.structure.standard_jack_trunnion_left",
+              "position": [
+                -0.2294499949482422,
+                0.289,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-jack-trunnion-right",
+              "partId": "body.structure.standard_jack_trunnion_right",
+              "position": [
+                0.022550001051757806,
+                0.289,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-jack-lead-screw",
+              "partId": "body.structure.standard_jack_lead_screw",
+              "position": [
+                -0.1209499949482422,
+                0.289000001,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-jack-thrust-collar",
+              "partId": "body.structure.standard_jack_thrust_collar",
+              "position": [
+                -0.2430499979482422,
+                0.289,
+                -2.714
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-jack-crank",
+              "partId": "body.structure.standard_jack_crank",
+              "position": [
+                -0.1065499969482422,
+                0.28700000000000003,
+                -2.639496283
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-tools-bag",
+              "partId": "body.structure.standard_tools_bag",
+              "position": [
+                -0.2600000202655792,
+                0.30127501487731934,
+                -3.065000057220459
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-tools-wheel-wrench",
+              "partId": "body.structure.standard_tools_wheel_wrench",
+              "position": [
+                -0.2989234924316406,
+                0.30150002241134644,
+                -3.067199945449829
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-tools-spanner-8-10",
+              "partId": "body.structure.standard_tools_spanner_8_10",
+              "position": [
+                -0.20799970626831055,
+                0.2891000211238861,
+                -2.9858477115631104
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-tools-spanner-12-14",
+              "partId": "body.structure.standard_tools_spanner_12_14",
+              "position": [
+                -0.20800384879112244,
+                0.2891000211238861,
+                -3.134896993637085
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-tools-pliers-lower",
+              "partId": "body.structure.standard_tools_pliers_lower",
+              "position": [
+                -0.2590000331401825,
+                0.2938750088214874,
+                -3.001500129699707
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-tools-pliers-upper",
+              "partId": "body.structure.standard_tools_pliers_upper",
+              "position": [
+                -0.24100002646446228,
+                0.29657500982284546,
+                -3.001500129699707
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-tools-pliers-pin",
+              "partId": "body.structure.standard_tools_pliers_pin",
+              "position": [
+                -0.2500000298023224,
+                0.29535001516342163,
+                -3.009000062942505
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-tools-screwdriver-handle",
+              "partId": "body.structure.standard_tools_screwdriver_handle",
+              "position": [
+                -0.24800002574920654,
+                0.2970000207424164,
+                -3.111999988555908
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-tools-screwdriver-bit",
+              "partId": "body.structure.standard_tools_screwdriver_bit",
+              "position": [
+                -0.24800002574920654,
+                0.2970000207424164,
+                -3.1752500534057617
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-tools-chock-base",
+              "partId": "body.structure.standard_tools_chock_base",
+              "position": [
+                0.08000000566244125,
+                0.28300002217292786,
+                -3.070000171661377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-tools-chock-face",
+              "partId": "body.structure.standard_tools_chock_face",
+              "position": [
+                0.03500000014901161,
+                0.28839999437332153,
+                -3.070000171661377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-tools-chock-brace",
+              "partId": "body.structure.standard_tools_chock_brace",
+              "position": [
+                0.125,
+                0.2937999963760376,
+                -3.070000171661377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-tools-chock-pin-1",
+              "partId": "body.structure.standard_tools_chock_pin",
+              "position": [
+                0.03500000014901161,
+                0.28839999437332153,
+                -3.070000171661377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-standard-tools-chock-pin-2",
+              "partId": "body.structure.standard_tools_chock_pin",
+              "position": [
+                0.125,
+                0.2937999963760376,
+                -3.070000171661377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cover-context",
+          "title": "Съёмный ковёр и две жёсткие панели",
+          "instances": [
+            {
+              "id": "existing-body-rear-floor-carpet-rear-floor-carpet-board-rh",
+              "partId": "body.structure.rear_floor_carpet_board_rh",
+              "position": [
+                -0.10345,
+                0.357,
+                -2.925
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.27,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-rear-floor-carpet-rear-floor-carpet-board-lh",
+              "partId": "body.structure.rear_floor_carpet_board_lh",
+              "position": [
+                -0.10345,
+                0.357,
+                -2.925
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.27,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-rear-floor-carpet-rear-floor-carpet-pile",
+              "partId": "body.structure.rear_floor_carpet_pile",
+              "position": [
+                -0.10345,
+                0.357,
+                -2.925
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.27,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-floor-box-tray-rh",
+        "rear-floor-box-tray-lh",
+        "existing-body-floor-rear-pan",
+        "existing-body-floor-rear-side-rh",
+        "existing-body-floor-rear-side-lh",
+        "existing-body-floor-rear-extension-rh",
+        "existing-body-floor-rear-extension-lh",
+        "existing-body-floor-rear-cross-one",
+        "existing-body-floor-rear-cross-two",
+        "existing-body-floor-lower-back-panel",
+        "existing-body-deck-side-board-rh",
+        "existing-body-deck-side-board-lh",
+        "existing-body-deck-sill-cover",
+        "existing-body-spare-deck-cover",
+        "existing-body-spare-deck-cover_clamp",
+        "existing-body-standard-jack-upper-left",
+        "existing-body-standard-jack-upper-right",
+        "existing-body-standard-jack-lower-left",
+        "existing-body-standard-jack-lower-right",
+        "existing-body-standard-jack-base",
+        "existing-body-standard-jack-saddle",
+        "existing-body-standard-jack-base-pin-left",
+        "existing-body-standard-jack-base-pin-right",
+        "existing-body-standard-jack-saddle-pin-left",
+        "existing-body-standard-jack-saddle-pin-right",
+        "existing-body-standard-jack-trunnion-left",
+        "existing-body-standard-jack-trunnion-right",
+        "existing-body-standard-jack-lead-screw",
+        "existing-body-standard-jack-thrust-collar",
+        "existing-body-standard-jack-crank",
+        "existing-body-standard-tools-bag",
+        "existing-body-standard-tools-wheel-wrench",
+        "existing-body-standard-tools-spanner-8-10",
+        "existing-body-standard-tools-spanner-12-14",
+        "existing-body-standard-tools-pliers-lower",
+        "existing-body-standard-tools-pliers-upper",
+        "existing-body-standard-tools-pliers-pin",
+        "existing-body-standard-tools-screwdriver-handle",
+        "existing-body-standard-tools-screwdriver-bit",
+        "existing-body-standard-tools-chock-base",
+        "existing-body-standard-tools-chock-face",
+        "existing-body-standard-tools-chock-brace",
+        "existing-body-standard-tools-chock-pin-1",
+        "existing-body-standard-tools-chock-pin-2"
+      ]
     }
   ]
 }

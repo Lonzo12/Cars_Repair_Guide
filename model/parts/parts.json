@@ -58032,6 +58032,44 @@
       "geometryCertainty": "Оригинальная учебная реконструкция покрытия багажника Toyota Raum EXZ10 SEPA после 07.1999. EPC 5804, рисунок 580379A подтверждает ковёр 58571-46010-B2 (тёмно-серый, PB/SEPA) и две отдельные панели пола 58415-46010/58416-46010 для SEPA с 08.1998. Фото багажника Raum 2000 показывает непрерывное тёмное покрытие и вырезы вокруг боковых обшивок. Две учебные жёсткие панели имеют сквозные отверстия по мотивам схемы; точные размеры, состав, отверстия, высота и опоры не измерены. Оценочная компоновка над существующей крышкой запаски и инструментами. Ковёр снимается целиком, панели отдельно; будущие боковые полости/опоры пока не моделированы. Подтверждать комплектацию и вариант поддона по VIN. Не заводская CAD, не руководство по установке.",
       "category": "structure",
       "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.rear_floor_box_tray_rh",
+      "nameRu": "Правая формованная коробка заднего пола",
+      "nameEn": "Right molded rear floor box side panel",
+      "asset": "public/parts/raum-5efe/body-rear-floor-box-tray-rh.glb",
+      "variant": "Toyota Raum EXZ10 SEPA 07.1999–2002 тип F; учебная реконструкция",
+      "oemReference": "59317-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, original vehicle body datum",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/mat-carpet-17761778",
+        "https://storage.megazip.ru/catalog/M/f7b/f7b120d01edca5857568c0141f95b859.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/mat-carpet-05-1997-9705-pb-sepa",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5804/illustration/580379A"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция двух боковых коробок заднего пола Toyota Raum EXZ10 SEPA. EPC 5804, рисунок 580379A: правая 59317-46010, левая 59318-46010 для временной запаски с 08.1998. На схеме справа продолговатая полость, слева несколько отдельных карманов. Форма, размеры, материал, положение и точное назначение ячеек не измерены. Учебные асимметричные объёмные лотки под ранее созданными панелями, вокруг существующей крышки запаски и инструментов. Сквозные проходы в стенках учитывают ранее смоделированную условную магистраль заднего омывателя, это не подтверждённая заводская трасса. Не заводская CAD и не руководство по укреплению/установке. Подтверждать вариант по VIN.",
+      "category": "structure",
+      "minimumTriangles": 24
+    },
+    {
+      "id": "body.structure.rear_floor_box_tray_lh",
+      "nameRu": "Левая формованная коробка заднего пола (временная запаска)",
+      "nameEn": "Left molded rear floor box side panel (temporary spare)",
+      "asset": "public/parts/raum-5efe/body-rear-floor-box-tray-lh.glb",
+      "variant": "Toyota Raum EXZ10 SEPA 07.1999–2002 тип F; учебная реконструкция",
+      "oemReference": "59318-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, original vehicle body datum",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/mat-carpet-17761778",
+        "https://storage.megazip.ru/catalog/M/f7b/f7b120d01edca5857568c0141f95b859.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/mat-carpet-05-1997-9705-pb-sepa",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5804/illustration/580379A"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция двух боковых коробок заднего пола Toyota Raum EXZ10 SEPA. EPC 5804, рисунок 580379A: правая 59317-46010, левая 59318-46010 для временной запаски с 08.1998. На схеме справа продолговатая полость, слева несколько отдельных карманов. Форма, размеры, материал, положение и точное назначение ячеек не измерены. Учебные асимметричные объёмные лотки под ранее созданными панелями, вокруг существующей крышки запаски и инструментов. Сквозные проходы в стенках учитывают ранее смоделированную условную магистраль заднего омывателя, это не подтверждённая заводская трасса. Не заводская CAD и не руководство по укреплению/установке. Подтверждать вариант по VIN.",
+      "category": "structure",
+      "minimumTriangles": 24
     }
   ],
   "integration": {
