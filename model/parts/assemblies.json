@@ -323296,6 +323296,669 @@
         "existing-steering-column-upper-cover",
         "existing-steering-column-lower-cover"
       ]
+    },
+    {
+      "id": "body_glove_compartment",
+      "title": "Бардачок Toyota Raum EXZ10: детали и полость",
+      "subtitle": "Левый пассажирский бардачок · полый лоток · оси и фиксатор",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 550637-D и фото оригинальной дверцы 55550-46010-B1 спереди и сзади: закруглённая передняя панель, небольшая утопленная ручка, глубокий открытый лоток с рёбрами и две пары ушек. Серый цвет Type F условный. Размеры, крепления, профиль штифтов и упоров, ход и фиксация не измерены. Дверца с внутренним лотком и видимыми элементами ручки — одна каталожная сборка, оси 55574-10010 (2 шт.), штифт 55562-10010, кронштейн 55378-46010 и два эластичных упора 90541-05080 отдельно. Замок и ответная часть 55560/55561 в нижнем боксе варианта B на другой иллюстрации не смешаны с этой дверцей. Модель не заводская CAD, не подтверждает точную посадку, работу замка или инструкцию по монтажу. Сверять по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761772",
+        "https://storage.megazip.ru/catalog/M/226/226757d606a984b755ae28d1bcf269f4.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5501/illustration/550637D",
+        "https://greenparts.ru/carparts/view?id=12798995299",
+        "https://www.picknbuy24.com/photo/00/00/89/66/05/02_l3.jpg"
+      ],
+      "direction": [
+        -1.0,
+        1.8,
+        2.4
+      ],
+      "groups": [
+        {
+          "id": "door",
+          "title": "Дверца и лоток в сборе",
+          "instances": [
+            {
+              "id": "door",
+              "partId": "body.structure.glove_compartment_door",
+              "position": [
+                -0.49845,
+                0.59,
+                -0.81
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.26
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hinges",
+          "title": "Две оси и эластичные упоры",
+          "instances": [
+            {
+              "id": "hinge-1",
+              "partId": "body.structure.glove_compartment_hinge_shaft",
+              "position": [
+                -0.6334500000000001,
+                0.475,
+                -0.859
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.08,
+                -0.12
+              ]
+            },
+            {
+              "id": "hinge-2",
+              "partId": "body.structure.glove_compartment_hinge_shaft",
+              "position": [
+                -0.36045,
+                0.475,
+                -0.859
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.08,
+                -0.12
+              ]
+            },
+            {
+              "id": "cushion-outer",
+              "partId": "body.structure.glove_compartment_cushion",
+              "position": [
+                -0.70745,
+                0.637,
+                -0.852
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.03,
+                0.12
+              ]
+            },
+            {
+              "id": "cushion-inner",
+              "partId": "body.structure.glove_compartment_cushion",
+              "position": [
+                -0.29145,
+                0.637,
+                -0.852
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.03,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "latch",
+          "title": "Штифт и кронштейн замка",
+          "instances": [
+            {
+              "id": "link-pin",
+              "partId": "body.structure.glove_compartment_link_pin",
+              "position": [
+                -0.48345,
+                0.668,
+                -0.85
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                -0.1
+              ]
+            },
+            {
+              "id": "lock-bracket",
+              "partId": "body.structure.glove_compartment_lock_bracket",
+              "position": [
+                -0.48345,
+                0.68,
+                -0.825
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.16,
+                0.12
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "door",
+        "hinge-1",
+        "hinge-2",
+        "cushion-outer",
+        "cushion-inner",
+        "link-pin",
+        "lock-bracket"
+      ]
+    },
+    {
+      "id": "body_glove_compartment_mounted",
+      "title": "Бардачок в приборной панели Toyota Raum",
+      "subtitle": "Левый пассажирский бардачок · полый лоток · оси и фиксатор",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 550637-D и фото оригинальной дверцы 55550-46010-B1 спереди и сзади: закруглённая передняя панель, небольшая утопленная ручка, глубокий открытый лоток с рёбрами и две пары ушек. Серый цвет Type F условный. Размеры, крепления, профиль штифтов и упоров, ход и фиксация не измерены. Дверца с внутренним лотком и видимыми элементами ручки — одна каталожная сборка, оси 55574-10010 (2 шт.), штифт 55562-10010, кронштейн 55378-46010 и два эластичных упора 90541-05080 отдельно. Замок и ответная часть 55560/55561 в нижнем боксе варианта B на другой иллюстрации не смешаны с этой дверцей. Модель не заводская CAD, не подтверждает точную посадку, работу замка или инструкцию по монтажу. Сверять по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761772",
+        "https://storage.megazip.ru/catalog/M/226/226757d606a984b755ae28d1bcf269f4.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5501/illustration/550637D",
+        "https://greenparts.ru/carparts/view?id=12798995299",
+        "https://www.picknbuy24.com/photo/00/00/89/66/05/02_l3.jpg"
+      ],
+      "direction": [
+        0.4,
+        1.8,
+        -2.4
+      ],
+      "groups": [
+        {
+          "id": "door",
+          "title": "Дверца и лоток в сборе",
+          "instances": [
+            {
+              "id": "door",
+              "partId": "body.structure.glove_compartment_door",
+              "position": [
+                -0.49845,
+                0.59,
+                -0.81
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.26
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hinges",
+          "title": "Две оси и эластичные упоры",
+          "instances": [
+            {
+              "id": "hinge-1",
+              "partId": "body.structure.glove_compartment_hinge_shaft",
+              "position": [
+                -0.6334500000000001,
+                0.475,
+                -0.859
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.08,
+                -0.12
+              ]
+            },
+            {
+              "id": "hinge-2",
+              "partId": "body.structure.glove_compartment_hinge_shaft",
+              "position": [
+                -0.36045,
+                0.475,
+                -0.859
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.08,
+                -0.12
+              ]
+            },
+            {
+              "id": "cushion-outer",
+              "partId": "body.structure.glove_compartment_cushion",
+              "position": [
+                -0.70745,
+                0.637,
+                -0.852
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.03,
+                0.12
+              ]
+            },
+            {
+              "id": "cushion-inner",
+              "partId": "body.structure.glove_compartment_cushion",
+              "position": [
+                -0.29145,
+                0.637,
+                -0.852
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.03,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "latch",
+          "title": "Штифт и кронштейн замка",
+          "instances": [
+            {
+              "id": "link-pin",
+              "partId": "body.structure.glove_compartment_link_pin",
+              "position": [
+                -0.48345,
+                0.668,
+                -0.85
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                -0.1
+              ]
+            },
+            {
+              "id": "lock-bracket",
+              "partId": "body.structure.glove_compartment_lock_bracket",
+              "position": [
+                -0.48345,
+                0.68,
+                -0.825
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.16,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dash",
+          "title": "Торпедо и рамки",
+          "instances": [
+            {
+              "id": "existing-body-instrument-panel-main",
+              "partId": "body.structure.instrument_panel_main",
+              "position": [
+                -0.10345,
+                0.705,
+                -0.72
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.23,
+                0.16
+              ]
+            },
+            {
+              "id": "existing-body-instrument-panel-meter-bezel",
+              "partId": "body.structure.instrument_panel_meter_bezel",
+              "position": [
+                0.38755,
+                0.73,
+                -0.87
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.23,
+                0.16
+              ]
+            },
+            {
+              "id": "existing-body-instrument-panel-radio-bezel",
+              "partId": "body.structure.instrument_panel_radio_bezel",
+              "position": [
+                -0.10345,
+                0.735,
+                -0.89
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.23,
+                0.16
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "door",
+        "existing-body-instrument-panel-main",
+        "existing-body-instrument-panel-meter-bezel",
+        "existing-body-instrument-panel-radio-bezel"
+      ]
+    },
+    {
+      "id": "body_glove_compartment_detached",
+      "title": "Снятый бардачок: осмотр внутреннего лотка",
+      "subtitle": "Левый пассажирский бардачок · полый лоток · оси и фиксатор",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 550637-D и фото оригинальной дверцы 55550-46010-B1 спереди и сзади: закруглённая передняя панель, небольшая утопленная ручка, глубокий открытый лоток с рёбрами и две пары ушек. Серый цвет Type F условный. Размеры, крепления, профиль штифтов и упоров, ход и фиксация не измерены. Дверца с внутренним лотком и видимыми элементами ручки — одна каталожная сборка, оси 55574-10010 (2 шт.), штифт 55562-10010, кронштейн 55378-46010 и два эластичных упора 90541-05080 отдельно. Замок и ответная часть 55560/55561 в нижнем боксе варианта B на другой иллюстрации не смешаны с этой дверцей. Модель не заводская CAD, не подтверждает точную посадку, работу замка или инструкцию по монтажу. Сверять по VIN. Отдельная условная поза снятой детали: дверца сдвинута от панели и повернута для осмотра лотка. Не показано движение при штатном открытии; траектория и реальный ход не проверены.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761772",
+        "https://storage.megazip.ru/catalog/M/226/226757d606a984b755ae28d1bcf269f4.png",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5501/illustration/550637D",
+        "https://greenparts.ru/carparts/view?id=12798995299",
+        "https://www.picknbuy24.com/photo/00/00/89/66/05/02_l3.jpg"
+      ],
+      "direction": [
+        0.7,
+        2.1,
+        -2.4
+      ],
+      "groups": [
+        {
+          "id": "door",
+          "title": "Дверца и лоток в сборе",
+          "instances": [
+            {
+              "id": "door",
+              "partId": "body.structure.glove_compartment_door",
+              "position": [
+                -0.49845,
+                0.5083641161796609,
+                -1.1516742552183163
+              ],
+              "rotation": [
+                -0.8377580409572782,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.26
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hinges",
+          "title": "Две оси и эластичные упоры",
+          "instances": [
+            {
+              "id": "hinge-1",
+              "partId": "body.structure.glove_compartment_hinge_shaft",
+              "position": [
+                -0.6334500000000001,
+                0.39499999999999996,
+                -1.099
+              ],
+              "rotation": [
+                -0.8377580409572782,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.08,
+                -0.12
+              ]
+            },
+            {
+              "id": "hinge-2",
+              "partId": "body.structure.glove_compartment_hinge_shaft",
+              "position": [
+                -0.36045,
+                0.39499999999999996,
+                -1.099
+              ],
+              "rotation": [
+                -0.8377580409572782,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.08,
+                -0.12
+              ]
+            },
+            {
+              "id": "cushion-outer",
+              "partId": "body.structure.glove_compartment_cushion",
+              "position": [
+                -0.70745,
+                0.637,
+                -0.852
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.03,
+                0.12
+              ]
+            },
+            {
+              "id": "cushion-inner",
+              "partId": "body.structure.glove_compartment_cushion",
+              "position": [
+                -0.29145,
+                0.637,
+                -0.852
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.03,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "latch",
+          "title": "Штифт и кронштейн замка",
+          "instances": [
+            {
+              "id": "link-pin",
+              "partId": "body.structure.glove_compartment_link_pin",
+              "position": [
+                -0.48345,
+                0.5308305104565563,
+                -1.2364047758599073
+              ],
+              "rotation": [
+                -0.8377580409572782,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.1,
+                -0.1
+              ]
+            },
+            {
+              "id": "lock-bracket",
+              "partId": "body.structure.glove_compartment_lock_bracket",
+              "position": [
+                -0.48345,
+                0.68,
+                -0.825
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.16,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dash",
+          "title": "Торпедо и рамки",
+          "instances": [
+            {
+              "id": "existing-body-instrument-panel-main",
+              "partId": "body.structure.instrument_panel_main",
+              "position": [
+                -0.10345,
+                0.705,
+                -0.72
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.23,
+                0.16
+              ]
+            },
+            {
+              "id": "existing-body-instrument-panel-meter-bezel",
+              "partId": "body.structure.instrument_panel_meter_bezel",
+              "position": [
+                0.38755,
+                0.73,
+                -0.87
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.23,
+                0.16
+              ]
+            },
+            {
+              "id": "existing-body-instrument-panel-radio-bezel",
+              "partId": "body.structure.instrument_panel_radio_bezel",
+              "position": [
+                -0.10345,
+                0.735,
+                -0.89
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.23,
+                0.16
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "door",
+        "existing-body-instrument-panel-main",
+        "existing-body-instrument-panel-meter-bezel",
+        "existing-body-instrument-panel-radio-bezel"
+      ]
     }
   ]
 }
