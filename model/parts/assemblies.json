@@ -282106,6 +282106,1844 @@
         "existing-pillar-lh",
         "existing-trim-lh"
       ]
+    },
+    {
+      "id": "body_front_belt_retractors",
+      "title": "Катушки передних ремней безопасности Toyota Raum",
+      "subtitle": "Каркасы · лента катушки · наружные кожухи · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция внешнего вида катушек передних ремней Toyota Raum EXZ10 раннего 2000 года. EPC 710567: правая сборка 73210-46020-C0, левая 73220-46030-C0, гайка 90176-06043; с 08.2000 применялись 73210-46030-C0 и 73220-46040-C0. Фото снятых узлов подтверждают металлические каркасы, видимую намотанную чёрную ленту, светлый кожух, закрытый внешний корпус модуля и разъём. Геометрия, цвета, размеры, точки крепления и отдельное представление компонентов оценочные. Механизм блокировки, пиротехническое устройство, распиновка и рабочие характеристики не моделировались. Не заводская CAD и не инструкция по ремонту; реальное исполнение проверять по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp",
+        "https://static.baza.drom.ru/drom/1797837644971_bulletin",
+        "https://static.baza.drom.ru/drom/1797837645019_bulletin",
+        "https://static.baza.drom.ru/drom/1792740972432_bulletin"
+      ],
+      "direction": [
+        1.4,
+        0.4,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-frame",
+          "title": "Правая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-frame",
+              "partId": "body.structure.front_belt_retractor_frame_rh",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-reel",
+          "title": "Правая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-reel",
+              "partId": "body.structure.front_belt_retractor_reel",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guards",
+          "title": "Правая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-guard-1",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.53405
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                -0.075
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-guard-2",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.47695
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-module",
+          "title": "Правая сторона · Закрытый внешний корпус и разъём",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-sealed-module",
+              "partId": "body.structure.front_belt_retractor_sealed_module",
+              "position": [
+                0.67805,
+                0.3135,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-connector",
+              "partId": "body.structure.front_belt_retractor_connector",
+              "position": [
+                0.67005,
+                0.3135,
+                -1.4645
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                -0.06,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Правая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-stud",
+              "partId": "body.structure.front_belt_retractor_stud",
+              "position": [
+                0.70155,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-nut",
+              "partId": "body.structure.front_belt_retractor_nut",
+              "position": [
+                0.69635,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-frame",
+          "title": "Левая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-frame",
+              "partId": "body.structure.front_belt_retractor_frame_lh",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-reel",
+          "title": "Левая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-reel",
+              "partId": "body.structure.front_belt_retractor_reel",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guards",
+          "title": "Левая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-guard-1",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.47695
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-guard-2",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.53405
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                -0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-module",
+          "title": "Левая сторона · Закрытый внешний корпус и разъём",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-sealed-module",
+              "partId": "body.structure.front_belt_retractor_sealed_module",
+              "position": [
+                -0.88495,
+                0.3135,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-connector",
+              "partId": "body.structure.front_belt_retractor_connector",
+              "position": [
+                -0.87695,
+                0.3135,
+                -1.5465
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.16,
+                -0.06,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Левая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-stud",
+              "partId": "body.structure.front_belt_retractor_stud",
+              "position": [
+                -0.90845,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-nut",
+              "partId": "body.structure.front_belt_retractor_nut",
+              "position": [
+                -0.90325,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.075,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-retractor-rh-frame",
+        "front-belt-retractor-rh-reel",
+        "front-belt-retractor-rh-guard-1",
+        "front-belt-retractor-rh-guard-2",
+        "front-belt-retractor-rh-sealed-module",
+        "front-belt-retractor-rh-connector",
+        "front-belt-retractor-rh-stud",
+        "front-belt-retractor-rh-nut",
+        "front-belt-retractor-lh-frame",
+        "front-belt-retractor-lh-reel",
+        "front-belt-retractor-lh-guard-1",
+        "front-belt-retractor-lh-guard-2",
+        "front-belt-retractor-lh-sealed-module",
+        "front-belt-retractor-lh-connector",
+        "front-belt-retractor-lh-stud",
+        "front-belt-retractor-lh-nut"
+      ]
+    },
+    {
+      "id": "body_front_belt_retractor_rh",
+      "title": "Правая сторона: катушка переднего ремня",
+      "subtitle": "Каркасы · лента катушки · наружные кожухи · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция внешнего вида катушек передних ремней Toyota Raum EXZ10 раннего 2000 года. EPC 710567: правая сборка 73210-46020-C0, левая 73220-46030-C0, гайка 90176-06043; с 08.2000 применялись 73210-46030-C0 и 73220-46040-C0. Фото снятых узлов подтверждают металлические каркасы, видимую намотанную чёрную ленту, светлый кожух, закрытый внешний корпус модуля и разъём. Геометрия, цвета, размеры, точки крепления и отдельное представление компонентов оценочные. Механизм блокировки, пиротехническое устройство, распиновка и рабочие характеристики не моделировались. Не заводская CAD и не инструкция по ремонту; реальное исполнение проверять по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp",
+        "https://static.baza.drom.ru/drom/1797837644971_bulletin",
+        "https://static.baza.drom.ru/drom/1797837645019_bulletin",
+        "https://static.baza.drom.ru/drom/1792740972432_bulletin"
+      ],
+      "direction": [
+        -1.4,
+        0.45,
+        1.15
+      ],
+      "groups": [
+        {
+          "id": "rh-frame",
+          "title": "Правая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-frame",
+              "partId": "body.structure.front_belt_retractor_frame_rh",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-reel",
+          "title": "Правая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-reel",
+              "partId": "body.structure.front_belt_retractor_reel",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guards",
+          "title": "Правая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-guard-1",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.53405
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                -0.075
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-guard-2",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.47695
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-module",
+          "title": "Правая сторона · Закрытый внешний корпус и разъём",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-sealed-module",
+              "partId": "body.structure.front_belt_retractor_sealed_module",
+              "position": [
+                0.67805,
+                0.3135,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-connector",
+              "partId": "body.structure.front_belt_retractor_connector",
+              "position": [
+                0.67005,
+                0.3135,
+                -1.4645
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                -0.06,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Правая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-stud",
+              "partId": "body.structure.front_belt_retractor_stud",
+              "position": [
+                0.70155,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-nut",
+              "partId": "body.structure.front_belt_retractor_nut",
+              "position": [
+                0.69635,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.075,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-retractor-rh-frame",
+        "front-belt-retractor-rh-reel",
+        "front-belt-retractor-rh-guard-1",
+        "front-belt-retractor-rh-guard-2",
+        "front-belt-retractor-rh-sealed-module",
+        "front-belt-retractor-rh-connector",
+        "front-belt-retractor-rh-stud",
+        "front-belt-retractor-rh-nut"
+      ]
+    },
+    {
+      "id": "body_front_belt_retractor_mounted_rh",
+      "title": "Правая сторона: катушка в средней стойке",
+      "subtitle": "Каркасы · лента катушки · наружные кожухи · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция внешнего вида катушек передних ремней Toyota Raum EXZ10 раннего 2000 года. EPC 710567: правая сборка 73210-46020-C0, левая 73220-46030-C0, гайка 90176-06043; с 08.2000 применялись 73210-46030-C0 и 73220-46040-C0. Фото снятых узлов подтверждают металлические каркасы, видимую намотанную чёрную ленту, светлый кожух, закрытый внешний корпус модуля и разъём. Геометрия, цвета, размеры, точки крепления и отдельное представление компонентов оценочные. Механизм блокировки, пиротехническое устройство, распиновка и рабочие характеристики не моделировались. Не заводская CAD и не инструкция по ремонту; реальное исполнение проверять по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp",
+        "https://static.baza.drom.ru/drom/1797837644971_bulletin",
+        "https://static.baza.drom.ru/drom/1797837645019_bulletin",
+        "https://static.baza.drom.ru/drom/1792740972432_bulletin"
+      ],
+      "direction": [
+        -1.4,
+        0.3,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-frame",
+          "title": "Правая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-frame",
+              "partId": "body.structure.front_belt_retractor_frame_rh",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-reel",
+          "title": "Правая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-reel",
+              "partId": "body.structure.front_belt_retractor_reel",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guards",
+          "title": "Правая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-guard-1",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.53405
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                -0.075
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-guard-2",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.47695
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-module",
+          "title": "Правая сторона · Закрытый внешний корпус и разъём",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-sealed-module",
+              "partId": "body.structure.front_belt_retractor_sealed_module",
+              "position": [
+                0.67805,
+                0.3135,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-connector",
+              "partId": "body.structure.front_belt_retractor_connector",
+              "position": [
+                0.67005,
+                0.3135,
+                -1.4645
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                -0.06,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Правая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-stud",
+              "partId": "body.structure.front_belt_retractor_stud",
+              "position": [
+                0.70155,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-nut",
+              "partId": "body.structure.front_belt_retractor_nut",
+              "position": [
+                0.69635,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Правая сторона: средняя стойка и нижняя облицовка",
+          "instances": [
+            {
+              "id": "existing-pillar-rh",
+              "partId": "body.structure.side_b_pillar_rh",
+              "position": [
+                0.639149994,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-trim-rh",
+              "partId": "body.structure.pillar_trim_b_lower_rh",
+              "position": [
+                0.643522412,
+                0.418673374,
+                -1.505149901
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-retractor-rh-frame",
+        "front-belt-retractor-rh-reel",
+        "front-belt-retractor-rh-guard-1",
+        "front-belt-retractor-rh-guard-2",
+        "front-belt-retractor-rh-sealed-module",
+        "front-belt-retractor-rh-connector",
+        "front-belt-retractor-rh-stud",
+        "front-belt-retractor-rh-nut",
+        "existing-pillar-rh"
+      ]
+    },
+    {
+      "id": "body_front_belt_retractor_lh",
+      "title": "Левая сторона: катушка переднего ремня",
+      "subtitle": "Каркасы · лента катушки · наружные кожухи · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция внешнего вида катушек передних ремней Toyota Raum EXZ10 раннего 2000 года. EPC 710567: правая сборка 73210-46020-C0, левая 73220-46030-C0, гайка 90176-06043; с 08.2000 применялись 73210-46030-C0 и 73220-46040-C0. Фото снятых узлов подтверждают металлические каркасы, видимую намотанную чёрную ленту, светлый кожух, закрытый внешний корпус модуля и разъём. Геометрия, цвета, размеры, точки крепления и отдельное представление компонентов оценочные. Механизм блокировки, пиротехническое устройство, распиновка и рабочие характеристики не моделировались. Не заводская CAD и не инструкция по ремонту; реальное исполнение проверять по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp",
+        "https://static.baza.drom.ru/drom/1797837644971_bulletin",
+        "https://static.baza.drom.ru/drom/1797837645019_bulletin",
+        "https://static.baza.drom.ru/drom/1792740972432_bulletin"
+      ],
+      "direction": [
+        1.4,
+        0.45,
+        1.15
+      ],
+      "groups": [
+        {
+          "id": "lh-frame",
+          "title": "Левая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-frame",
+              "partId": "body.structure.front_belt_retractor_frame_lh",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-reel",
+          "title": "Левая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-reel",
+              "partId": "body.structure.front_belt_retractor_reel",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guards",
+          "title": "Левая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-guard-1",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.47695
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-guard-2",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.53405
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                -0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-module",
+          "title": "Левая сторона · Закрытый внешний корпус и разъём",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-sealed-module",
+              "partId": "body.structure.front_belt_retractor_sealed_module",
+              "position": [
+                -0.88495,
+                0.3135,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-connector",
+              "partId": "body.structure.front_belt_retractor_connector",
+              "position": [
+                -0.87695,
+                0.3135,
+                -1.5465
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.16,
+                -0.06,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Левая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-stud",
+              "partId": "body.structure.front_belt_retractor_stud",
+              "position": [
+                -0.90845,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-nut",
+              "partId": "body.structure.front_belt_retractor_nut",
+              "position": [
+                -0.90325,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.075,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-retractor-lh-frame",
+        "front-belt-retractor-lh-reel",
+        "front-belt-retractor-lh-guard-1",
+        "front-belt-retractor-lh-guard-2",
+        "front-belt-retractor-lh-sealed-module",
+        "front-belt-retractor-lh-connector",
+        "front-belt-retractor-lh-stud",
+        "front-belt-retractor-lh-nut"
+      ]
+    },
+    {
+      "id": "body_front_belt_retractor_mounted_lh",
+      "title": "Левая сторона: катушка в средней стойке",
+      "subtitle": "Каркасы · лента катушки · наружные кожухи · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция внешнего вида катушек передних ремней Toyota Raum EXZ10 раннего 2000 года. EPC 710567: правая сборка 73210-46020-C0, левая 73220-46030-C0, гайка 90176-06043; с 08.2000 применялись 73210-46030-C0 и 73220-46040-C0. Фото снятых узлов подтверждают металлические каркасы, видимую намотанную чёрную ленту, светлый кожух, закрытый внешний корпус модуля и разъём. Геометрия, цвета, размеры, точки крепления и отдельное представление компонентов оценочные. Механизм блокировки, пиротехническое устройство, распиновка и рабочие характеристики не моделировались. Не заводская CAD и не инструкция по ремонту; реальное исполнение проверять по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp",
+        "https://static.baza.drom.ru/drom/1797837644971_bulletin",
+        "https://static.baza.drom.ru/drom/1797837645019_bulletin",
+        "https://static.baza.drom.ru/drom/1792740972432_bulletin"
+      ],
+      "direction": [
+        1.4,
+        0.3,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "lh-frame",
+          "title": "Левая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-frame",
+              "partId": "body.structure.front_belt_retractor_frame_lh",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-reel",
+          "title": "Левая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-reel",
+              "partId": "body.structure.front_belt_retractor_reel",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guards",
+          "title": "Левая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-guard-1",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.47695
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-guard-2",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.53405
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                -0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-module",
+          "title": "Левая сторона · Закрытый внешний корпус и разъём",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-sealed-module",
+              "partId": "body.structure.front_belt_retractor_sealed_module",
+              "position": [
+                -0.88495,
+                0.3135,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-connector",
+              "partId": "body.structure.front_belt_retractor_connector",
+              "position": [
+                -0.87695,
+                0.3135,
+                -1.5465
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.16,
+                -0.06,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Левая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-stud",
+              "partId": "body.structure.front_belt_retractor_stud",
+              "position": [
+                -0.90845,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-nut",
+              "partId": "body.structure.front_belt_retractor_nut",
+              "position": [
+                -0.90325,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Левая сторона: средняя стойка и нижняя облицовка",
+          "instances": [
+            {
+              "id": "existing-pillar-lh",
+              "partId": "body.structure.side_b_pillar_lh",
+              "position": [
+                -0.846050024,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-trim-lh",
+              "partId": "body.structure.pillar_trim_b_lower_lh",
+              "position": [
+                -0.850422353,
+                0.418673374,
+                -1.505149901
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-retractor-lh-frame",
+        "front-belt-retractor-lh-reel",
+        "front-belt-retractor-lh-guard-1",
+        "front-belt-retractor-lh-guard-2",
+        "front-belt-retractor-lh-sealed-module",
+        "front-belt-retractor-lh-connector",
+        "front-belt-retractor-lh-stud",
+        "front-belt-retractor-lh-nut",
+        "existing-pillar-lh"
+      ]
+    },
+    {
+      "id": "body_front_belt_retractors_mounted",
+      "title": "Две катушки передних ремней в средних стойках кузова",
+      "subtitle": "Каркасы · лента катушки · наружные кожухи · крепёж",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция внешнего вида катушек передних ремней Toyota Raum EXZ10 раннего 2000 года. EPC 710567: правая сборка 73210-46020-C0, левая 73220-46030-C0, гайка 90176-06043; с 08.2000 применялись 73210-46030-C0 и 73220-46040-C0. Фото снятых узлов подтверждают металлические каркасы, видимую намотанную чёрную ленту, светлый кожух, закрытый внешний корпус модуля и разъём. Геометрия, цвета, размеры, точки крепления и отдельное представление компонентов оценочные. Механизм блокировки, пиротехническое устройство, распиновка и рабочие характеристики не моделировались. Не заводская CAD и не инструкция по ремонту; реальное исполнение проверять по VIN и руководству Toyota.",
+      "sources": [
+        "https://toyotaepc.com/toyota/raum/JP/seat-belt-child-restraint-seat?model_dir=146110",
+        "https://toyotaepc.com/diagrams/JP_A2/710567.webp",
+        "https://static.baza.drom.ru/drom/1797837644971_bulletin",
+        "https://static.baza.drom.ru/drom/1797837645019_bulletin",
+        "https://static.baza.drom.ru/drom/1792740972432_bulletin"
+      ],
+      "direction": [
+        1.4,
+        0.4,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-frame",
+          "title": "Правая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-frame",
+              "partId": "body.structure.front_belt_retractor_frame_rh",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-reel",
+          "title": "Правая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-reel",
+              "partId": "body.structure.front_belt_retractor_reel",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guards",
+          "title": "Правая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-guard-1",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.53405
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                -0.075
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-guard-2",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                0.67555,
+                0.3575,
+                -1.47695
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-module",
+          "title": "Правая сторона · Закрытый внешний корпус и разъём",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-sealed-module",
+              "partId": "body.structure.front_belt_retractor_sealed_module",
+              "position": [
+                0.67805,
+                0.3135,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-connector",
+              "partId": "body.structure.front_belt_retractor_connector",
+              "position": [
+                0.67005,
+                0.3135,
+                -1.4645
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                -0.06,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-fasteners",
+          "title": "Правая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "front-belt-retractor-rh-stud",
+              "partId": "body.structure.front_belt_retractor_stud",
+              "position": [
+                0.70155,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-rh-nut",
+              "partId": "body.structure.front_belt_retractor_nut",
+              "position": [
+                0.69635,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Правая сторона: средняя стойка и нижняя облицовка",
+          "instances": [
+            {
+              "id": "existing-pillar-rh",
+              "partId": "body.structure.side_b_pillar_rh",
+              "position": [
+                0.639149994,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-trim-rh",
+              "partId": "body.structure.pillar_trim_b_lower_rh",
+              "position": [
+                0.643522412,
+                0.418673374,
+                -1.505149901
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-frame",
+          "title": "Левая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-frame",
+              "partId": "body.structure.front_belt_retractor_frame_lh",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-reel",
+          "title": "Левая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-reel",
+              "partId": "body.structure.front_belt_retractor_reel",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guards",
+          "title": "Левая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-guard-1",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.47695
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-guard-2",
+              "partId": "body.structure.front_belt_retractor_side_guard",
+              "position": [
+                -0.88245,
+                0.3575,
+                -1.53405
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                -0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-module",
+          "title": "Левая сторона · Закрытый внешний корпус и разъём",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-sealed-module",
+              "partId": "body.structure.front_belt_retractor_sealed_module",
+              "position": [
+                -0.88495,
+                0.3135,
+                -1.5055
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                -0.04,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-connector",
+              "partId": "body.structure.front_belt_retractor_connector",
+              "position": [
+                -0.87695,
+                0.3135,
+                -1.5465
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.16,
+                -0.06,
+                -0.06
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-fasteners",
+          "title": "Левая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "front-belt-retractor-lh-stud",
+              "partId": "body.structure.front_belt_retractor_stud",
+              "position": [
+                -0.90845,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.065,
+                0
+              ]
+            },
+            {
+              "id": "front-belt-retractor-lh-nut",
+              "partId": "body.structure.front_belt_retractor_nut",
+              "position": [
+                -0.90325,
+                0.415,
+                -1.51
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.075,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Левая сторона: средняя стойка и нижняя облицовка",
+          "instances": [
+            {
+              "id": "existing-pillar-lh",
+              "partId": "body.structure.side_b_pillar_lh",
+              "position": [
+                -0.846050024,
+                0.675500028,
+                -1.512723148
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-trim-lh",
+              "partId": "body.structure.pillar_trim_b_lower_lh",
+              "position": [
+                -0.850422353,
+                0.418673374,
+                -1.505149901
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-belt-retractor-rh-frame",
+        "front-belt-retractor-rh-reel",
+        "front-belt-retractor-rh-guard-1",
+        "front-belt-retractor-rh-guard-2",
+        "front-belt-retractor-rh-sealed-module",
+        "front-belt-retractor-rh-connector",
+        "front-belt-retractor-rh-stud",
+        "front-belt-retractor-rh-nut",
+        "existing-pillar-rh",
+        "front-belt-retractor-lh-frame",
+        "front-belt-retractor-lh-reel",
+        "front-belt-retractor-lh-guard-1",
+        "front-belt-retractor-lh-guard-2",
+        "front-belt-retractor-lh-sealed-module",
+        "front-belt-retractor-lh-connector",
+        "front-belt-retractor-lh-stud",
+        "front-belt-retractor-lh-nut",
+        "existing-pillar-lh"
+      ]
     }
   ]
 }
