@@ -187,19 +187,27 @@ def cover_layers(sg):
  FF=F+[tuple(K+i for i in reversed(f)) for f in F];MM=M+[3]*len(F)
  bridge(FF,last,[K+i for i in last]);MM.extend([3]*len(last));FF,MM=triangulate(FF,MM)
  return VV,FF,MM
+# Static educational visual passages for two rear inner straps. Positive and
+# negative X share the same cut geometry. No actual seat or restraint repair spec.
+def buckle_passages(q):
+ for x in (-176,176):
+  cut(q,box('_rear_inner_buckle_visual_passage',(x,300,-206),(33,220,17),inside,3.0))
+ bm=bmesh.new();bm.from_mesh(q.data);bmesh.ops.remove_doubles(bm,verts=list(bm.verts),dist=1.5e-6);bmesh.ops.dissolve_degenerate(bm,edges=list(bm.edges),dist=1.5e-6);bmesh.ops.triangulate(bm,faces=list(bm.faces));bmesh.ops.recalc_face_normals(bm,faces=list(bm.faces));bm.to_mesh(q.data);bm.free()
 # Separate continuous foam and full fabric cover with underside open.
 V,F,M,last=surface(0);F,M=triangulate(F,M)
 q=mesh('bench.closed_contoured_foam_pad',V,F,foam,True)
+buckle_passages(q)
 finish('pad',[q],'Сплошная формованная подушка заднего сиденья SEPA','Continuous rear seat cushion foam pad SEPA','71503-46011',(0,313,0))
 place('pad','pad',0,-2128,'center','pad',[0,.18,0])
 V,F,M=cover_layers(0)
 q=mesh('bench.hollow_woven_cover_open_underside',V,F,cloth,True)
 q.data.materials.append(bolster);q.data.materials.append(seam);q.data.materials.append(inside)
 for j,p in enumerate(q.data.polygons):p.material_index=M[j]
+buckle_passages(q)
 uvl=q.data.uv_layers.new(name='Original woven textile UV')
 for loop in q.data.loops:
  c=q.data.vertices[loop.vertex_index].co;uvl.data[loop.index].uv=(c.x/.052,-c.y/.052)
 finish('cover',[q],'Тканевый чехол сплошной задней подушки (серый тип F)','Continuous Type F rear cushion fabric cover','71075-46140-B0',(0,313,0))
 place('cover','cover',0,-2128,'center','cover',[0,.36,0])
-(P/'rear_seat_cushion_positions.json').write_text(json.dumps(dict(assets=assets,instances=instances,datum={'cushionCenterZ':CZ,'hookCentersX':[-320,320],'hookZ':-1935,'frameY':238}),ensure_ascii=False,indent=2)+'\n')
+(P/'rear_seat_cushion_positions.json').write_text(json.dumps(dict(assets=assets,instances=instances,datum={'cushionCenterZ':CZ,'hookCentersX':[-320,320],'hookZ':-1935,'frameY':238,'innerBucklePassages':[[x,-2334] for x in (-176,176)]}),ensure_ascii=False,indent=2)+'\n')
 print('REAR_SEAT_CUSHION',len(assets),len(instances))

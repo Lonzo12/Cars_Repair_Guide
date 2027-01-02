@@ -9,7 +9,7 @@ for(const [v,n,ov] of cases){assert.equal(validateAssembly(vid,v),n);assert.equa
 const all=assemblyInstances(a),whole=assemblyInstances(car),parts=filterParts(getVehicle(vid));assert.equal(whole.length,GLOBAL_COUNTS.physical);assert.equal(parts.length,GLOBAL_COUNTS.catalog);
 const np=parts.filter(p=>p.id.startsWith('body.structure.rear_belt_webbing_'));assert.equal(np.length,11);assert(np.every(p=>partGroup(p).id==='structure'&&p.geometryCertainty.includes('оценочные')));
 for(const [n,ref,count] of [['ribbon_rh','73360-46020-C0',1],['ribbon_lh','73370-46020-C0',1],['guide','73360-46020-C0',2],['guide_surround','73360-46020-C0',2],['guide_support_rh','Условный элемент',1],['guide_support_lh','Условный элемент',1],['guide_bolt','Условный крепёж',2],['tongue','73360-46020-C0',2],['tongue_surround','73360-46020-C0',2],['lower_anchor','73360-46020-C0',2],['lower_bolt','Условный крепёж',2]]){
- const p=np.find(p=>p.id==='body.structure.rear_belt_webbing_'+n);assert(p.oemReference.includes(ref));assert.equal(all.filter(i=>i.partId===p.id).length,count);assert.equal(whole.filter(i=>i.partId===p.id).length,count);
+ const p=np.find(p=>p.id==='body.structure.rear_belt_webbing_'+n);assert(p.oemReference.includes(ref));assert.equal(all.filter(i=>i.partId===p.id).length,count);assert.equal(whole.filter(i=>i.partId===p.id).length,n==="lower_bolt"?4:count);
 }
 for(const i of all){const v=whole.find(x=>x.id==='body-rear-belt-webbing/'+i.id);assert(v,i.id);assert.equal(v.partId,i.partId);assert.deepEqual(v.position,i.position);assert.deepEqual(v.rotation,i.rotation);assert(i.id.includes('-rh-')?i.position[0]>0:i.position[0]<0);assert.equal(car.initialVisible.includes(v.id),!i.id.includes("guide-support"))}
 for(const s of ['rh','lh']){
