@@ -330772,6 +330772,333 @@
         "existing-body-dash-vents-rh-shell",
         "existing-body-instrument-reinforcement-beam"
       ]
+    },
+    {
+      "id": "body_hvac_distributor",
+      "title": "Распределитель воздуха отопителя Toyota Raum EXZ10",
+      "subtitle": "Распределитель воздуха · открытые патрубки · задний разветвитель",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 871273-D и рисунку разборки отопителя руководства Toyota Raum 1997–2003 (с.155, деталь центрального воздуховода). Для условного базового SEPA EXZ10 2000 выбрана ручная климатическая установка: 87220-16051 с 12.1997; 87220-46010 относится к автоматическому кондиционеру, не второй установленный корпус. Toyota описывает C-пакет с автоматическим кондиционером; точная комплектация машины не установлена. 87220 — единый полый корпус с тремя открытыми выводами к прежним передним воздуховодам, верхним интерфейсом, нижним выходом к отдельному 87215-46010 и свободным соединением будущего блока отопителя. 87215 — отдельный полый разветвитель с двумя свободными нижними выходами для будущих продольных воздуховодов 87212/87213. Форма, число и назначение отдельных проёмов, направление потока, сечения, положение, размеры и сопряжение оценочные, не заводская CAD. Заслонки, уплотнения, приводы, радиатор и блок кондиционера не приписаны этому узлу, добавляются отдельно по EPC. Не инструкция установки; сверять по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/heating-air-conditioning-control-air-duct-17761886",
+        "https://storage.megazip.ru/catalog/M/dd0/dd0f54840f906060b11716881b94f09b.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=155",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/",
+        "https://gazoo.com/catalog/maker/TOYOTA/RAUM/199705/"
+      ],
+      "direction": [
+        0.65,
+        1.45,
+        -2.2
+      ],
+      "groups": [
+        {
+          "id": "distributor",
+          "title": "Полый распределитель с открытыми выходами",
+          "instances": [
+            {
+              "id": "distributor",
+              "partId": "body.structure.hvac_distributor_distributor",
+              "position": [
+                -0.07345,
+                0.543,
+                -0.763
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                0.13
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rear",
+          "title": "Отдельный задний разветвитель",
+          "instances": [
+            {
+              "id": "rear-fork",
+              "partId": "body.structure.hvac_distributor_rear_fork",
+              "position": [
+                -0.06845,
+                0.465,
+                -0.754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "distributor",
+        "rear-fork"
+      ]
+    },
+    {
+      "id": "body_hvac_distributor_mounted",
+      "title": "Распределитель и воздуховоды за торпедо",
+      "subtitle": "Распределитель воздуха · открытые патрубки · задний разветвитель",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 871273-D и рисунку разборки отопителя руководства Toyota Raum 1997–2003 (с.155, деталь центрального воздуховода). Для условного базового SEPA EXZ10 2000 выбрана ручная климатическая установка: 87220-16051 с 12.1997; 87220-46010 относится к автоматическому кондиционеру, не второй установленный корпус. Toyota описывает C-пакет с автоматическим кондиционером; точная комплектация машины не установлена. 87220 — единый полый корпус с тремя открытыми выводами к прежним передним воздуховодам, верхним интерфейсом, нижним выходом к отдельному 87215-46010 и свободным соединением будущего блока отопителя. 87215 — отдельный полый разветвитель с двумя свободными нижними выходами для будущих продольных воздуховодов 87212/87213. Форма, число и назначение отдельных проёмов, направление потока, сечения, положение, размеры и сопряжение оценочные, не заводская CAD. Заслонки, уплотнения, приводы, радиатор и блок кондиционера не приписаны этому узлу, добавляются отдельно по EPC. Не инструкция установки; сверять по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/heating-air-conditioning-control-air-duct-17761886",
+        "https://storage.megazip.ru/catalog/M/dd0/dd0f54840f906060b11716881b94f09b.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=155",
+        "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/",
+        "https://gazoo.com/catalog/maker/TOYOTA/RAUM/199705/"
+      ],
+      "direction": [
+        0.65,
+        1.45,
+        -2.2
+      ],
+      "groups": [
+        {
+          "id": "distributor",
+          "title": "Полый распределитель с открытыми выходами",
+          "instances": [
+            {
+              "id": "distributor",
+              "partId": "body.structure.hvac_distributor_distributor",
+              "position": [
+                -0.07345,
+                0.543,
+                -0.763
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                0.13
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rear",
+          "title": "Отдельный задний разветвитель",
+          "instances": [
+            {
+              "id": "rear-fork",
+              "partId": "body.structure.hvac_distributor_rear_fork",
+              "position": [
+                -0.06845,
+                0.465,
+                -0.754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.14,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ducts",
+          "title": "Четыре прежних передних воздуховода",
+          "instances": [
+            {
+              "id": "existing-body-front-air-ducts-center",
+              "partId": "body.structure.front_air_duct_center",
+              "position": [
+                -0.10345,
+                0.635,
+                -0.843
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.16,
+                -0.12
+              ]
+            },
+            {
+              "id": "existing-body-front-air-ducts-rh-adaptor",
+              "partId": "body.structure.front_air_duct_rh_adaptor",
+              "position": [
+                0.51155,
+                0.635,
+                -0.82
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.16,
+                -0.12
+              ]
+            },
+            {
+              "id": "existing-body-front-air-ducts-rh-branch",
+              "partId": "body.structure.front_air_duct_rh_branch",
+              "position": [
+                0.29455,
+                0.607,
+                -0.81
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.16,
+                -0.12
+              ]
+            },
+            {
+              "id": "existing-body-front-air-ducts-lh-branch",
+              "partId": "body.structure.front_air_duct_lh_branch",
+              "position": [
+                -0.49345,
+                0.687,
+                -0.844
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.16,
+                -0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rein",
+          "title": "Прежний каркас торпедо",
+          "instances": [
+            {
+              "id": "existing-body-instrument-reinforcement-beam",
+              "partId": "body.structure.instrument_reinforcement_beam",
+              "position": [
+                -0.10345,
+                0.704,
+                -0.754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                0.12
+              ]
+            },
+            {
+              "id": "existing-body-instrument-reinforcement-brace-two",
+              "partId": "body.structure.instrument_reinforcement_brace_two",
+              "position": [
+                -0.17845,
+                0.438,
+                -0.73
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                0.12
+              ]
+            },
+            {
+              "id": "existing-body-instrument-reinforcement-brace-one",
+              "partId": "body.structure.instrument_reinforcement_brace_one",
+              "position": [
+                0.05155,
+                0.438,
+                -0.73
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dash",
+          "title": "Прежняя основная панель",
+          "instances": [
+            {
+              "id": "existing-body-instrument-panel-main",
+              "partId": "body.structure.instrument_panel_main",
+              "position": [
+                -0.10345,
+                0.705,
+                -0.72
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.28,
+                -0.12
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "distributor",
+        "rear-fork",
+        "existing-body-front-air-ducts-center",
+        "existing-body-front-air-ducts-rh-adaptor",
+        "existing-body-front-air-ducts-rh-branch",
+        "existing-body-front-air-ducts-lh-branch",
+        "existing-body-instrument-reinforcement-beam",
+        "existing-body-instrument-reinforcement-brace-two",
+        "existing-body-instrument-reinforcement-brace-one"
+      ]
     }
   ]
 }
