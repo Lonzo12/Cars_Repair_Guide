@@ -38,16 +38,22 @@ def cap(s,outline):
  return mesh('rear_garnish.removable_narrow_cover',vs,fs,trim,True)
 def save_trim(n,obs):
  save(n,obs);(OUT/('body-quarter-'+n+'.glb')).rename(OUT/('body-roof-side-trim-'+n+'.glb'))
+import os
+belt_only=os.environ.get("REAR_BELT_GARNISH_ONLY")=="1"
+old=json.loads((P/"body_roof_side_trim_positions.json").read_text()) if belt_only else {}
 instances=[];datum={}
 for side,s in [('rh',1),('lh',-1)]:
  q=ring(s);obs=[q]
- # Narrow inclined forward pass-through and separate removable rear cover.
- fslot=slot(891,-2632,102,20,-.13)
+ # Refitted horizontal webbing passage, separate visual guide mounting bore
+ # and unchanged removable rear cover.
+ fslot=slot(891,-2632,15,54,0)
+ mount=[(924+6.4*cos(2*pi*i/64),-2632+6.4*sin(2*pi*i/64)) for i in range(64)]
  cslot=slot(824,-3254,123,24,.54)
  # Triangulate curved ring prior to booleans for a deterministic closed input.
  bpy.context.view_layer.objects.active=q;md=q.modifiers.new('Triangulate curved ring','TRIANGULATE');bpy.ops.object.modifier_apply(modifier=md.name)
  cut(q,prism('_cover_opening',cslot,X0-1200,X0+1200,body));print('COVER_CUT',side,len(q.data.polygons),flush=True)
  cut(q,prism('_forward_slot',fslot,X0-1200,X0+1200,body));print('FRONT_CUT',side,len(q.data.polygons),flush=True)
+ cut(q,prism('_visual_guide_mount_opening',mount,X0-1200,X0+1200,body))
  # Backside stiffening webs and tabs follow curved lower return.
  for k,z in enumerate([-2600,-2790,-2980,-3170,-3330]):
   y=644; x=face(y,z,s)+s*7
@@ -62,8 +68,11 @@ for side,s in [('rh',1),('lh',-1)]:
   carrier=box('rear_garnish.clip_carrier',(x,y,z),(2.5,19,19),trim,1)
   cut(carrier,prism('_clip_carrier_opening',slot(y,z,10,10,0),X0-1200,X0+1200,body));obs.append(carrier)
   instances.append(dict(id='clip-'+str(k+1)+'-'+side,side=side,p=[v*.001 for v in (x+s*5.8,y,z)],rot=[0,0,0] if s>0 else [0,pi,0],ex=[s*.12,.04,0]))
- save_trim('garnish-'+side,obs)
- save_trim('cover-'+side,[cap(s,inset(cslot,.88))])
- datum[side]=dict(window=[850,-2940],frontSlot=[891,-2632],cover=[824,-3254])
-(P/'body_roof_side_trim_positions.json').write_text(json.dumps(dict(assets=pos,instances=instances,datum=datum),indent=2)+'\n')
+ if belt_only:
+  n='garnish-'+side;save(n,obs,[v*1000 for v in old['assets'][n]]);(OUT/('body-quarter-'+n+'.glb')).rename(OUT/('body-roof-side-trim-'+n+'.glb'))
+ else:
+  save_trim('garnish-'+side,obs)
+  save_trim('cover-'+side,[cap(s,inset(cslot,.88))])
+ datum[side]=dict(window=[850,-2940],frontSlot=[891,-2632],cover=[824,-3254],beltGuideMount=[924,-2632])
+(P/'body_roof_side_trim_positions.json').write_text(json.dumps(dict(assets=old['assets'] if belt_only else pos,instances=old['instances'] if belt_only else instances,datum=datum),indent=2)+'\n')
 print('ROOF_SIDE_TRIM_ASSETS',len(pos),'CLIPS',len(instances))

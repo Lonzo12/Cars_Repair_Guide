@@ -303925,6 +303925,4111 @@
         "rear-belt-retractor-lh-bolt",
         "existing-quarter-lh"
       ]
+    },
+    {
+      "id": "body_rear_belt_webbing",
+      "title": "Ленты и проушины задних ремней Toyota Raum",
+      "subtitle": "Лента · верхняя направляющая · язычок · нижняя проушина",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция задних наружных трёхточечных ремней Toyota Raum EXZ10. Каталожные предложения подтверждают сборки 73360-46020-C0 RH и 73370-46020-C0 LH, более ранние варианты -46010. Руководство, стр. 149, показывает ремень у переднего края задней четверти салона. Модели включают непрерывные ленты, металлические направляющие, полимерные накладки, язычки, нижние проушины, условные опоры и крепёж. Профили, размеры, расположение и трасса лент оценочные, реальные номера отдельных креплений не подтверждены. Работа механизма, допустимые нагрузки, прочность, реальное крепление и ремонт не моделировались. Не заводская CAD, не инструкция по прокладке, установке или ремонту; точное исполнение по VIN и документации Toyota.",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=149",
+        "https://yoshiparts.com/parts/toyota-7337046010B0",
+        "https://www.farpost.ru/zapchasti/%2B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%2B%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8/model/toyota%2Braum/engine/5efe/"
+      ],
+      "direction": [
+        1.4,
+        0.4,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-ribbon",
+          "title": "Правая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-ribbon",
+              "partId": "body.structure.rear_belt_webbing_ribbon_rh",
+              "position": [
+                0.54655,
+                0.55,
+                -2.6
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guide",
+          "title": "Правая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-guide",
+              "partId": "body.structure.rear_belt_webbing_guide",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-surround",
+              "partId": "body.structure.rear_belt_webbing_guide_surround",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-support",
+              "partId": "body.structure.rear_belt_webbing_guide_support_rh",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-bolt",
+              "partId": "body.structure.rear_belt_webbing_guide_bolt",
+              "position": [
+                0.58355,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.14,
+                0.067,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-tongue",
+          "title": "Правая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-tongue",
+              "partId": "body.structure.rear_belt_webbing_tongue",
+              "position": [
+                0.575518994,
+                0.645205811,
+                -2.590968994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-tongue-surround",
+              "partId": "body.structure.rear_belt_webbing_tongue_surround",
+              "position": [
+                0.575518994,
+                0.645205811,
+                -2.590968994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower",
+          "title": "Правая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-lower-anchor",
+              "partId": "body.structure.rear_belt_webbing_lower_anchor",
+              "position": [
+                0.44455,
+                0.18028,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-lower-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                0.44455,
+                0.18263,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-ribbon",
+          "title": "Левая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-ribbon",
+              "partId": "body.structure.rear_belt_webbing_ribbon_lh",
+              "position": [
+                -0.75345,
+                0.55,
+                -2.6
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guide",
+          "title": "Левая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-guide",
+              "partId": "body.structure.rear_belt_webbing_guide",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-surround",
+              "partId": "body.structure.rear_belt_webbing_guide_surround",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-support",
+              "partId": "body.structure.rear_belt_webbing_guide_support_lh",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-bolt",
+              "partId": "body.structure.rear_belt_webbing_guide_bolt",
+              "position": [
+                -0.79045,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.14,
+                0.067,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-tongue",
+          "title": "Левая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-tongue",
+              "partId": "body.structure.rear_belt_webbing_tongue",
+              "position": [
+                -0.782136157,
+                0.643765869,
+                -2.590686035
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-tongue-surround",
+              "partId": "body.structure.rear_belt_webbing_tongue_surround",
+              "position": [
+                -0.782136157,
+                0.643765869,
+                -2.590686035
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower",
+          "title": "Левая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-lower-anchor",
+              "partId": "body.structure.rear_belt_webbing_lower_anchor",
+              "position": [
+                -0.65145,
+                0.18028,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-lower-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                -0.65145,
+                0.18263,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-belt-webbing-rh-ribbon",
+        "rear-belt-webbing-rh-guide",
+        "rear-belt-webbing-rh-guide-surround",
+        "rear-belt-webbing-rh-guide-support",
+        "rear-belt-webbing-rh-guide-bolt",
+        "rear-belt-webbing-rh-tongue",
+        "rear-belt-webbing-rh-tongue-surround",
+        "rear-belt-webbing-rh-lower-anchor",
+        "rear-belt-webbing-rh-lower-bolt",
+        "rear-belt-webbing-lh-ribbon",
+        "rear-belt-webbing-lh-guide",
+        "rear-belt-webbing-lh-guide-surround",
+        "rear-belt-webbing-lh-guide-support",
+        "rear-belt-webbing-lh-guide-bolt",
+        "rear-belt-webbing-lh-tongue",
+        "rear-belt-webbing-lh-tongue-surround",
+        "rear-belt-webbing-lh-lower-anchor",
+        "rear-belt-webbing-lh-lower-bolt"
+      ]
+    },
+    {
+      "id": "body_rear_belt_webbing_rh",
+      "title": "Правая сторона: лента, язычок и нижняя проушина",
+      "subtitle": "Лента · верхняя направляющая · язычок · нижняя проушина",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция задних наружных трёхточечных ремней Toyota Raum EXZ10. Каталожные предложения подтверждают сборки 73360-46020-C0 RH и 73370-46020-C0 LH, более ранние варианты -46010. Руководство, стр. 149, показывает ремень у переднего края задней четверти салона. Модели включают непрерывные ленты, металлические направляющие, полимерные накладки, язычки, нижние проушины, условные опоры и крепёж. Профили, размеры, расположение и трасса лент оценочные, реальные номера отдельных креплений не подтверждены. Работа механизма, допустимые нагрузки, прочность, реальное крепление и ремонт не моделировались. Не заводская CAD, не инструкция по прокладке, установке или ремонту; точное исполнение по VIN и документации Toyota.",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=149",
+        "https://yoshiparts.com/parts/toyota-7337046010B0",
+        "https://www.farpost.ru/zapchasti/%2B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%2B%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8/model/toyota%2Braum/engine/5efe/"
+      ],
+      "direction": [
+        -1.4,
+        0.45,
+        1.15
+      ],
+      "groups": [
+        {
+          "id": "rh-ribbon",
+          "title": "Правая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-ribbon",
+              "partId": "body.structure.rear_belt_webbing_ribbon_rh",
+              "position": [
+                0.54655,
+                0.55,
+                -2.6
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guide",
+          "title": "Правая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-guide",
+              "partId": "body.structure.rear_belt_webbing_guide",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-surround",
+              "partId": "body.structure.rear_belt_webbing_guide_surround",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-support",
+              "partId": "body.structure.rear_belt_webbing_guide_support_rh",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-bolt",
+              "partId": "body.structure.rear_belt_webbing_guide_bolt",
+              "position": [
+                0.58355,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.14,
+                0.067,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-tongue",
+          "title": "Правая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-tongue",
+              "partId": "body.structure.rear_belt_webbing_tongue",
+              "position": [
+                0.575518994,
+                0.645205811,
+                -2.590968994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-tongue-surround",
+              "partId": "body.structure.rear_belt_webbing_tongue_surround",
+              "position": [
+                0.575518994,
+                0.645205811,
+                -2.590968994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower",
+          "title": "Правая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-lower-anchor",
+              "partId": "body.structure.rear_belt_webbing_lower_anchor",
+              "position": [
+                0.44455,
+                0.18028,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-lower-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                0.44455,
+                0.18263,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-belt-webbing-rh-ribbon",
+        "rear-belt-webbing-rh-guide",
+        "rear-belt-webbing-rh-guide-surround",
+        "rear-belt-webbing-rh-guide-support",
+        "rear-belt-webbing-rh-guide-bolt",
+        "rear-belt-webbing-rh-tongue",
+        "rear-belt-webbing-rh-tongue-surround",
+        "rear-belt-webbing-rh-lower-anchor",
+        "rear-belt-webbing-rh-lower-bolt"
+      ]
+    },
+    {
+      "id": "body_rear_belt_outer_rh",
+      "title": "Правая сторона: наружный задний ремень в сборе",
+      "subtitle": "Лента · верхняя направляющая · язычок · нижняя проушина",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция задних наружных трёхточечных ремней Toyota Raum EXZ10. Каталожные предложения подтверждают сборки 73360-46020-C0 RH и 73370-46020-C0 LH, более ранние варианты -46010. Руководство, стр. 149, показывает ремень у переднего края задней четверти салона. Модели включают непрерывные ленты, металлические направляющие, полимерные накладки, язычки, нижние проушины, условные опоры и крепёж. Профили, размеры, расположение и трасса лент оценочные, реальные номера отдельных креплений не подтверждены. Работа механизма, допустимые нагрузки, прочность, реальное крепление и ремонт не моделировались. Не заводская CAD, не инструкция по прокладке, установке или ремонту; точное исполнение по VIN и документации Toyota.",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=149",
+        "https://yoshiparts.com/parts/toyota-7337046010B0",
+        "https://www.farpost.ru/zapchasti/%2B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%2B%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8/model/toyota%2Braum/engine/5efe/"
+      ],
+      "direction": [
+        -1.4,
+        0.35,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-ribbon",
+          "title": "Правая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-ribbon",
+              "partId": "body.structure.rear_belt_webbing_ribbon_rh",
+              "position": [
+                0.54655,
+                0.55,
+                -2.6
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guide",
+          "title": "Правая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-guide",
+              "partId": "body.structure.rear_belt_webbing_guide",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-surround",
+              "partId": "body.structure.rear_belt_webbing_guide_surround",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-support",
+              "partId": "body.structure.rear_belt_webbing_guide_support_rh",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-bolt",
+              "partId": "body.structure.rear_belt_webbing_guide_bolt",
+              "position": [
+                0.58355,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.14,
+                0.067,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-tongue",
+          "title": "Правая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-tongue",
+              "partId": "body.structure.rear_belt_webbing_tongue",
+              "position": [
+                0.575518994,
+                0.645205811,
+                -2.590968994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-tongue-surround",
+              "partId": "body.structure.rear_belt_webbing_tongue_surround",
+              "position": [
+                0.575518994,
+                0.645205811,
+                -2.590968994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower",
+          "title": "Правая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-lower-anchor",
+              "partId": "body.structure.rear_belt_webbing_lower_anchor",
+              "position": [
+                0.44455,
+                0.18028,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-lower-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                0.44455,
+                0.18263,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-rh-frame",
+          "title": "Правая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-frame",
+              "partId": "body.structure.rear_belt_retractor_frame_rh",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-rh-reel",
+          "title": "Правая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-reel",
+              "partId": "body.structure.rear_belt_retractor_reel",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-rh-guards",
+          "title": "Правая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-guard-dark",
+              "partId": "body.structure.rear_belt_retractor_guard_dark",
+              "position": [
+                0.64455,
+                0.385,
+                -2.736
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                -0.075
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-rh-guard-light",
+              "partId": "body.structure.rear_belt_retractor_guard_light",
+              "position": [
+                0.64455,
+                0.385,
+                -2.68
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-rh-fasteners",
+          "title": "Правая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-support",
+              "partId": "body.structure.rear_belt_retractor_support_rh",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-rh-bolt",
+              "partId": "body.structure.rear_belt_retractor_bolt",
+              "position": [
+                0.67024,
+                0.434,
+                -2.704
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-belt-webbing-rh-ribbon",
+        "rear-belt-webbing-rh-guide",
+        "rear-belt-webbing-rh-guide-surround",
+        "rear-belt-webbing-rh-guide-support",
+        "rear-belt-webbing-rh-guide-bolt",
+        "rear-belt-webbing-rh-tongue",
+        "rear-belt-webbing-rh-tongue-surround",
+        "rear-belt-webbing-rh-lower-anchor",
+        "rear-belt-webbing-rh-lower-bolt",
+        "rear-belt-retractor-rh-frame",
+        "rear-belt-retractor-rh-reel",
+        "rear-belt-retractor-rh-guard-dark",
+        "rear-belt-retractor-rh-guard-light",
+        "rear-belt-retractor-rh-support",
+        "rear-belt-retractor-rh-bolt"
+      ]
+    },
+    {
+      "id": "body_rear_belt_outer_mounted_rh",
+      "title": "Правая сторона: наружный ремень в кузове",
+      "subtitle": "Лента · верхняя направляющая · язычок · нижняя проушина",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция задних наружных трёхточечных ремней Toyota Raum EXZ10. Каталожные предложения подтверждают сборки 73360-46020-C0 RH и 73370-46020-C0 LH, более ранние варианты -46010. Руководство, стр. 149, показывает ремень у переднего края задней четверти салона. Модели включают непрерывные ленты, металлические направляющие, полимерные накладки, язычки, нижние проушины, условные опоры и крепёж. Профили, размеры, расположение и трасса лент оценочные, реальные номера отдельных креплений не подтверждены. Работа механизма, допустимые нагрузки, прочность, реальное крепление и ремонт не моделировались. Не заводская CAD, не инструкция по прокладке, установке или ремонту; точное исполнение по VIN и документации Toyota.",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=149",
+        "https://yoshiparts.com/parts/toyota-7337046010B0",
+        "https://www.farpost.ru/zapchasti/%2B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%2B%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8/model/toyota%2Braum/engine/5efe/"
+      ],
+      "direction": [
+        -1.4,
+        0.25,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-ribbon",
+          "title": "Правая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-ribbon",
+              "partId": "body.structure.rear_belt_webbing_ribbon_rh",
+              "position": [
+                0.54655,
+                0.55,
+                -2.6
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guide",
+          "title": "Правая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-guide",
+              "partId": "body.structure.rear_belt_webbing_guide",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-surround",
+              "partId": "body.structure.rear_belt_webbing_guide_surround",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-support",
+              "partId": "body.structure.rear_belt_webbing_guide_support_rh",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-bolt",
+              "partId": "body.structure.rear_belt_webbing_guide_bolt",
+              "position": [
+                0.58355,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.14,
+                0.067,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-tongue",
+          "title": "Правая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-tongue",
+              "partId": "body.structure.rear_belt_webbing_tongue",
+              "position": [
+                0.575518994,
+                0.645205811,
+                -2.590968994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-tongue-surround",
+              "partId": "body.structure.rear_belt_webbing_tongue_surround",
+              "position": [
+                0.575518994,
+                0.645205811,
+                -2.590968994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower",
+          "title": "Правая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-lower-anchor",
+              "partId": "body.structure.rear_belt_webbing_lower_anchor",
+              "position": [
+                0.44455,
+                0.18028,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-lower-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                0.44455,
+                0.18263,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-rh-frame",
+          "title": "Правая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-frame",
+              "partId": "body.structure.rear_belt_retractor_frame_rh",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-rh-reel",
+          "title": "Правая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-reel",
+              "partId": "body.structure.rear_belt_retractor_reel",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-rh-guards",
+          "title": "Правая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-guard-dark",
+              "partId": "body.structure.rear_belt_retractor_guard_dark",
+              "position": [
+                0.64455,
+                0.385,
+                -2.736
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                -0.075
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-rh-guard-light",
+              "partId": "body.structure.rear_belt_retractor_guard_light",
+              "position": [
+                0.64455,
+                0.385,
+                -2.68
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-rh-fasteners",
+          "title": "Правая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-support",
+              "partId": "body.structure.rear_belt_retractor_support_rh",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-rh-bolt",
+              "partId": "body.structure.rear_belt_retractor_bolt",
+              "position": [
+                0.67024,
+                0.434,
+                -2.704
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Правая сторона: задняя четверть, облицовки и боковая панель пола",
+          "instances": [
+            {
+              "id": "existing-quarter-rh",
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-upper-trim-rh",
+              "partId": "body.structure.roof_side_trim_garnish_rh",
+              "position": [
+                0.608702898,
+                0.865500033,
+                -2.942645669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-lower-trim-rh",
+              "partId": "body.structure.deck_side_board_rh",
+              "position": [
+                0.389804095,
+                0.451999992,
+                -2.912500024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-floor-rh",
+              "partId": "body.structure.floor_center_side_rh",
+              "position": [
+                0.50195,
+                0.16675,
+                -2.0774
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-belt-webbing-rh-ribbon",
+        "rear-belt-webbing-rh-guide",
+        "rear-belt-webbing-rh-guide-surround",
+        "rear-belt-webbing-rh-guide-bolt",
+        "rear-belt-webbing-rh-tongue",
+        "rear-belt-webbing-rh-tongue-surround",
+        "rear-belt-webbing-rh-lower-anchor",
+        "rear-belt-webbing-rh-lower-bolt",
+        "existing-quarter-rh",
+        "existing-upper-trim-rh",
+        "existing-lower-trim-rh",
+        "existing-floor-rh"
+      ]
+    },
+    {
+      "id": "body_rear_belt_webbing_lh",
+      "title": "Левая сторона: лента, язычок и нижняя проушина",
+      "subtitle": "Лента · верхняя направляющая · язычок · нижняя проушина",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция задних наружных трёхточечных ремней Toyota Raum EXZ10. Каталожные предложения подтверждают сборки 73360-46020-C0 RH и 73370-46020-C0 LH, более ранние варианты -46010. Руководство, стр. 149, показывает ремень у переднего края задней четверти салона. Модели включают непрерывные ленты, металлические направляющие, полимерные накладки, язычки, нижние проушины, условные опоры и крепёж. Профили, размеры, расположение и трасса лент оценочные, реальные номера отдельных креплений не подтверждены. Работа механизма, допустимые нагрузки, прочность, реальное крепление и ремонт не моделировались. Не заводская CAD, не инструкция по прокладке, установке или ремонту; точное исполнение по VIN и документации Toyota.",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=149",
+        "https://yoshiparts.com/parts/toyota-7337046010B0",
+        "https://www.farpost.ru/zapchasti/%2B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%2B%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8/model/toyota%2Braum/engine/5efe/"
+      ],
+      "direction": [
+        1.4,
+        0.45,
+        1.15
+      ],
+      "groups": [
+        {
+          "id": "lh-ribbon",
+          "title": "Левая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-ribbon",
+              "partId": "body.structure.rear_belt_webbing_ribbon_lh",
+              "position": [
+                -0.75345,
+                0.55,
+                -2.6
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guide",
+          "title": "Левая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-guide",
+              "partId": "body.structure.rear_belt_webbing_guide",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-surround",
+              "partId": "body.structure.rear_belt_webbing_guide_surround",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-support",
+              "partId": "body.structure.rear_belt_webbing_guide_support_lh",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-bolt",
+              "partId": "body.structure.rear_belt_webbing_guide_bolt",
+              "position": [
+                -0.79045,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.14,
+                0.067,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-tongue",
+          "title": "Левая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-tongue",
+              "partId": "body.structure.rear_belt_webbing_tongue",
+              "position": [
+                -0.782136157,
+                0.643765869,
+                -2.590686035
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-tongue-surround",
+              "partId": "body.structure.rear_belt_webbing_tongue_surround",
+              "position": [
+                -0.782136157,
+                0.643765869,
+                -2.590686035
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower",
+          "title": "Левая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-lower-anchor",
+              "partId": "body.structure.rear_belt_webbing_lower_anchor",
+              "position": [
+                -0.65145,
+                0.18028,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-lower-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                -0.65145,
+                0.18263,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-belt-webbing-lh-ribbon",
+        "rear-belt-webbing-lh-guide",
+        "rear-belt-webbing-lh-guide-surround",
+        "rear-belt-webbing-lh-guide-support",
+        "rear-belt-webbing-lh-guide-bolt",
+        "rear-belt-webbing-lh-tongue",
+        "rear-belt-webbing-lh-tongue-surround",
+        "rear-belt-webbing-lh-lower-anchor",
+        "rear-belt-webbing-lh-lower-bolt"
+      ]
+    },
+    {
+      "id": "body_rear_belt_outer_lh",
+      "title": "Левая сторона: наружный задний ремень в сборе",
+      "subtitle": "Лента · верхняя направляющая · язычок · нижняя проушина",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция задних наружных трёхточечных ремней Toyota Raum EXZ10. Каталожные предложения подтверждают сборки 73360-46020-C0 RH и 73370-46020-C0 LH, более ранние варианты -46010. Руководство, стр. 149, показывает ремень у переднего края задней четверти салона. Модели включают непрерывные ленты, металлические направляющие, полимерные накладки, язычки, нижние проушины, условные опоры и крепёж. Профили, размеры, расположение и трасса лент оценочные, реальные номера отдельных креплений не подтверждены. Работа механизма, допустимые нагрузки, прочность, реальное крепление и ремонт не моделировались. Не заводская CAD, не инструкция по прокладке, установке или ремонту; точное исполнение по VIN и документации Toyota.",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=149",
+        "https://yoshiparts.com/parts/toyota-7337046010B0",
+        "https://www.farpost.ru/zapchasti/%2B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%2B%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8/model/toyota%2Braum/engine/5efe/"
+      ],
+      "direction": [
+        1.4,
+        0.35,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "lh-ribbon",
+          "title": "Левая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-ribbon",
+              "partId": "body.structure.rear_belt_webbing_ribbon_lh",
+              "position": [
+                -0.75345,
+                0.55,
+                -2.6
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guide",
+          "title": "Левая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-guide",
+              "partId": "body.structure.rear_belt_webbing_guide",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-surround",
+              "partId": "body.structure.rear_belt_webbing_guide_surround",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-support",
+              "partId": "body.structure.rear_belt_webbing_guide_support_lh",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-bolt",
+              "partId": "body.structure.rear_belt_webbing_guide_bolt",
+              "position": [
+                -0.79045,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.14,
+                0.067,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-tongue",
+          "title": "Левая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-tongue",
+              "partId": "body.structure.rear_belt_webbing_tongue",
+              "position": [
+                -0.782136157,
+                0.643765869,
+                -2.590686035
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-tongue-surround",
+              "partId": "body.structure.rear_belt_webbing_tongue_surround",
+              "position": [
+                -0.782136157,
+                0.643765869,
+                -2.590686035
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower",
+          "title": "Левая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-lower-anchor",
+              "partId": "body.structure.rear_belt_webbing_lower_anchor",
+              "position": [
+                -0.65145,
+                0.18028,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-lower-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                -0.65145,
+                0.18263,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-lh-frame",
+          "title": "Левая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-frame",
+              "partId": "body.structure.rear_belt_retractor_frame_lh",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-lh-reel",
+          "title": "Левая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-reel",
+              "partId": "body.structure.rear_belt_retractor_reel",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-lh-guards",
+          "title": "Левая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-guard-dark",
+              "partId": "body.structure.rear_belt_retractor_guard_dark",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.68
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-lh-guard-light",
+              "partId": "body.structure.rear_belt_retractor_guard_light",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.736
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                -0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-lh-fasteners",
+          "title": "Левая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-support",
+              "partId": "body.structure.rear_belt_retractor_support_lh",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-lh-bolt",
+              "partId": "body.structure.rear_belt_retractor_bolt",
+              "position": [
+                -0.87714,
+                0.434,
+                -2.704
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-belt-webbing-lh-ribbon",
+        "rear-belt-webbing-lh-guide",
+        "rear-belt-webbing-lh-guide-surround",
+        "rear-belt-webbing-lh-guide-support",
+        "rear-belt-webbing-lh-guide-bolt",
+        "rear-belt-webbing-lh-tongue",
+        "rear-belt-webbing-lh-tongue-surround",
+        "rear-belt-webbing-lh-lower-anchor",
+        "rear-belt-webbing-lh-lower-bolt",
+        "rear-belt-retractor-lh-frame",
+        "rear-belt-retractor-lh-reel",
+        "rear-belt-retractor-lh-guard-dark",
+        "rear-belt-retractor-lh-guard-light",
+        "rear-belt-retractor-lh-support",
+        "rear-belt-retractor-lh-bolt"
+      ]
+    },
+    {
+      "id": "body_rear_belt_outer_mounted_lh",
+      "title": "Левая сторона: наружный ремень в кузове",
+      "subtitle": "Лента · верхняя направляющая · язычок · нижняя проушина",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция задних наружных трёхточечных ремней Toyota Raum EXZ10. Каталожные предложения подтверждают сборки 73360-46020-C0 RH и 73370-46020-C0 LH, более ранние варианты -46010. Руководство, стр. 149, показывает ремень у переднего края задней четверти салона. Модели включают непрерывные ленты, металлические направляющие, полимерные накладки, язычки, нижние проушины, условные опоры и крепёж. Профили, размеры, расположение и трасса лент оценочные, реальные номера отдельных креплений не подтверждены. Работа механизма, допустимые нагрузки, прочность, реальное крепление и ремонт не моделировались. Не заводская CAD, не инструкция по прокладке, установке или ремонту; точное исполнение по VIN и документации Toyota.",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=149",
+        "https://yoshiparts.com/parts/toyota-7337046010B0",
+        "https://www.farpost.ru/zapchasti/%2B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%2B%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8/model/toyota%2Braum/engine/5efe/"
+      ],
+      "direction": [
+        1.4,
+        0.25,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "lh-ribbon",
+          "title": "Левая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-ribbon",
+              "partId": "body.structure.rear_belt_webbing_ribbon_lh",
+              "position": [
+                -0.75345,
+                0.55,
+                -2.6
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guide",
+          "title": "Левая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-guide",
+              "partId": "body.structure.rear_belt_webbing_guide",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-surround",
+              "partId": "body.structure.rear_belt_webbing_guide_surround",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-support",
+              "partId": "body.structure.rear_belt_webbing_guide_support_lh",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-bolt",
+              "partId": "body.structure.rear_belt_webbing_guide_bolt",
+              "position": [
+                -0.79045,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.14,
+                0.067,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-tongue",
+          "title": "Левая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-tongue",
+              "partId": "body.structure.rear_belt_webbing_tongue",
+              "position": [
+                -0.782136157,
+                0.643765869,
+                -2.590686035
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-tongue-surround",
+              "partId": "body.structure.rear_belt_webbing_tongue_surround",
+              "position": [
+                -0.782136157,
+                0.643765869,
+                -2.590686035
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower",
+          "title": "Левая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-lower-anchor",
+              "partId": "body.structure.rear_belt_webbing_lower_anchor",
+              "position": [
+                -0.65145,
+                0.18028,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-lower-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                -0.65145,
+                0.18263,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-lh-frame",
+          "title": "Левая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-frame",
+              "partId": "body.structure.rear_belt_retractor_frame_lh",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-lh-reel",
+          "title": "Левая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-reel",
+              "partId": "body.structure.rear_belt_retractor_reel",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-lh-guards",
+          "title": "Левая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-guard-dark",
+              "partId": "body.structure.rear_belt_retractor_guard_dark",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.68
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-lh-guard-light",
+              "partId": "body.structure.rear_belt_retractor_guard_light",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.736
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                -0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-lh-fasteners",
+          "title": "Левая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-support",
+              "partId": "body.structure.rear_belt_retractor_support_lh",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-lh-bolt",
+              "partId": "body.structure.rear_belt_retractor_bolt",
+              "position": [
+                -0.87714,
+                0.434,
+                -2.704
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Левая сторона: задняя четверть, облицовки и боковая панель пола",
+          "instances": [
+            {
+              "id": "existing-quarter-lh",
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-upper-trim-lh",
+              "partId": "body.structure.roof_side_trim_garnish_lh",
+              "position": [
+                -0.816530257,
+                0.865500033,
+                -2.942645669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-lower-trim-lh",
+              "partId": "body.structure.deck_side_board_lh",
+              "position": [
+                -0.596704096,
+                0.451999992,
+                -2.912500024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-floor-lh",
+              "partId": "body.structure.floor_center_side_lh",
+              "position": [
+                -0.70885,
+                0.16675,
+                -2.0774
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-belt-webbing-lh-ribbon",
+        "rear-belt-webbing-lh-guide",
+        "rear-belt-webbing-lh-guide-surround",
+        "rear-belt-webbing-lh-guide-bolt",
+        "rear-belt-webbing-lh-tongue",
+        "rear-belt-webbing-lh-tongue-surround",
+        "rear-belt-webbing-lh-lower-anchor",
+        "rear-belt-webbing-lh-lower-bolt",
+        "existing-quarter-lh",
+        "existing-upper-trim-lh",
+        "existing-lower-trim-lh",
+        "existing-floor-lh"
+      ]
+    },
+    {
+      "id": "body_rear_belts_outer",
+      "title": "Наружные передние ремни в сборе",
+      "subtitle": "Лента · верхняя направляющая · язычок · нижняя проушина",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция задних наружных трёхточечных ремней Toyota Raum EXZ10. Каталожные предложения подтверждают сборки 73360-46020-C0 RH и 73370-46020-C0 LH, более ранние варианты -46010. Руководство, стр. 149, показывает ремень у переднего края задней четверти салона. Модели включают непрерывные ленты, металлические направляющие, полимерные накладки, язычки, нижние проушины, условные опоры и крепёж. Профили, размеры, расположение и трасса лент оценочные, реальные номера отдельных креплений не подтверждены. Работа механизма, допустимые нагрузки, прочность, реальное крепление и ремонт не моделировались. Не заводская CAD, не инструкция по прокладке, установке или ремонту; точное исполнение по VIN и документации Toyota.",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=149",
+        "https://yoshiparts.com/parts/toyota-7337046010B0",
+        "https://www.farpost.ru/zapchasti/%2B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%2B%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8/model/toyota%2Braum/engine/5efe/"
+      ],
+      "direction": [
+        1.4,
+        0.4,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-ribbon",
+          "title": "Правая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-ribbon",
+              "partId": "body.structure.rear_belt_webbing_ribbon_rh",
+              "position": [
+                0.54655,
+                0.55,
+                -2.6
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guide",
+          "title": "Правая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-guide",
+              "partId": "body.structure.rear_belt_webbing_guide",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-surround",
+              "partId": "body.structure.rear_belt_webbing_guide_surround",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-support",
+              "partId": "body.structure.rear_belt_webbing_guide_support_rh",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-bolt",
+              "partId": "body.structure.rear_belt_webbing_guide_bolt",
+              "position": [
+                0.58355,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.14,
+                0.067,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-tongue",
+          "title": "Правая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-tongue",
+              "partId": "body.structure.rear_belt_webbing_tongue",
+              "position": [
+                0.575518994,
+                0.645205811,
+                -2.590968994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-tongue-surround",
+              "partId": "body.structure.rear_belt_webbing_tongue_surround",
+              "position": [
+                0.575518994,
+                0.645205811,
+                -2.590968994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower",
+          "title": "Правая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-lower-anchor",
+              "partId": "body.structure.rear_belt_webbing_lower_anchor",
+              "position": [
+                0.44455,
+                0.18028,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-lower-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                0.44455,
+                0.18263,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-rh-frame",
+          "title": "Правая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-frame",
+              "partId": "body.structure.rear_belt_retractor_frame_rh",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-rh-reel",
+          "title": "Правая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-reel",
+              "partId": "body.structure.rear_belt_retractor_reel",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-rh-guards",
+          "title": "Правая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-guard-dark",
+              "partId": "body.structure.rear_belt_retractor_guard_dark",
+              "position": [
+                0.64455,
+                0.385,
+                -2.736
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                -0.075
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-rh-guard-light",
+              "partId": "body.structure.rear_belt_retractor_guard_light",
+              "position": [
+                0.64455,
+                0.385,
+                -2.68
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-rh-fasteners",
+          "title": "Правая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-support",
+              "partId": "body.structure.rear_belt_retractor_support_rh",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-rh-bolt",
+              "partId": "body.structure.rear_belt_retractor_bolt",
+              "position": [
+                0.67024,
+                0.434,
+                -2.704
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-ribbon",
+          "title": "Левая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-ribbon",
+              "partId": "body.structure.rear_belt_webbing_ribbon_lh",
+              "position": [
+                -0.75345,
+                0.55,
+                -2.6
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guide",
+          "title": "Левая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-guide",
+              "partId": "body.structure.rear_belt_webbing_guide",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-surround",
+              "partId": "body.structure.rear_belt_webbing_guide_surround",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-support",
+              "partId": "body.structure.rear_belt_webbing_guide_support_lh",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-bolt",
+              "partId": "body.structure.rear_belt_webbing_guide_bolt",
+              "position": [
+                -0.79045,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.14,
+                0.067,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-tongue",
+          "title": "Левая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-tongue",
+              "partId": "body.structure.rear_belt_webbing_tongue",
+              "position": [
+                -0.782136157,
+                0.643765869,
+                -2.590686035
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-tongue-surround",
+              "partId": "body.structure.rear_belt_webbing_tongue_surround",
+              "position": [
+                -0.782136157,
+                0.643765869,
+                -2.590686035
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower",
+          "title": "Левая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-lower-anchor",
+              "partId": "body.structure.rear_belt_webbing_lower_anchor",
+              "position": [
+                -0.65145,
+                0.18028,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-lower-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                -0.65145,
+                0.18263,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-lh-frame",
+          "title": "Левая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-frame",
+              "partId": "body.structure.rear_belt_retractor_frame_lh",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-lh-reel",
+          "title": "Левая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-reel",
+              "partId": "body.structure.rear_belt_retractor_reel",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-lh-guards",
+          "title": "Левая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-guard-dark",
+              "partId": "body.structure.rear_belt_retractor_guard_dark",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.68
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-lh-guard-light",
+              "partId": "body.structure.rear_belt_retractor_guard_light",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.736
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                -0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-lh-fasteners",
+          "title": "Левая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-support",
+              "partId": "body.structure.rear_belt_retractor_support_lh",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-lh-bolt",
+              "partId": "body.structure.rear_belt_retractor_bolt",
+              "position": [
+                -0.87714,
+                0.434,
+                -2.704
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-belt-webbing-rh-ribbon",
+        "rear-belt-webbing-rh-guide",
+        "rear-belt-webbing-rh-guide-surround",
+        "rear-belt-webbing-rh-guide-support",
+        "rear-belt-webbing-rh-guide-bolt",
+        "rear-belt-webbing-rh-tongue",
+        "rear-belt-webbing-rh-tongue-surround",
+        "rear-belt-webbing-rh-lower-anchor",
+        "rear-belt-webbing-rh-lower-bolt",
+        "rear-belt-retractor-rh-frame",
+        "rear-belt-retractor-rh-reel",
+        "rear-belt-retractor-rh-guard-dark",
+        "rear-belt-retractor-rh-guard-light",
+        "rear-belt-retractor-rh-support",
+        "rear-belt-retractor-rh-bolt",
+        "rear-belt-webbing-lh-ribbon",
+        "rear-belt-webbing-lh-guide",
+        "rear-belt-webbing-lh-guide-surround",
+        "rear-belt-webbing-lh-guide-support",
+        "rear-belt-webbing-lh-guide-bolt",
+        "rear-belt-webbing-lh-tongue",
+        "rear-belt-webbing-lh-tongue-surround",
+        "rear-belt-webbing-lh-lower-anchor",
+        "rear-belt-webbing-lh-lower-bolt",
+        "rear-belt-retractor-lh-frame",
+        "rear-belt-retractor-lh-reel",
+        "rear-belt-retractor-lh-guard-dark",
+        "rear-belt-retractor-lh-guard-light",
+        "rear-belt-retractor-lh-support",
+        "rear-belt-retractor-lh-bolt"
+      ]
+    },
+    {
+      "id": "body_rear_belts_outer_mounted",
+      "title": "Два наружных передних ремня в кузове",
+      "subtitle": "Лента · верхняя направляющая · язычок · нижняя проушина",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция задних наружных трёхточечных ремней Toyota Raum EXZ10. Каталожные предложения подтверждают сборки 73360-46020-C0 RH и 73370-46020-C0 LH, более ранние варианты -46010. Руководство, стр. 149, показывает ремень у переднего края задней четверти салона. Модели включают непрерывные ленты, металлические направляющие, полимерные накладки, язычки, нижние проушины, условные опоры и крепёж. Профили, размеры, расположение и трасса лент оценочные, реальные номера отдельных креплений не подтверждены. Работа механизма, допустимые нагрузки, прочность, реальное крепление и ремонт не моделировались. Не заводская CAD, не инструкция по прокладке, установке или ремонту; точное исполнение по VIN и документации Toyota.",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=149",
+        "https://yoshiparts.com/parts/toyota-7337046010B0",
+        "https://www.farpost.ru/zapchasti/%2B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%2B%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8/model/toyota%2Braum/engine/5efe/"
+      ],
+      "direction": [
+        1.4,
+        0.4,
+        1.1
+      ],
+      "groups": [
+        {
+          "id": "rh-ribbon",
+          "title": "Правая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-ribbon",
+              "partId": "body.structure.rear_belt_webbing_ribbon_rh",
+              "position": [
+                0.54655,
+                0.55,
+                -2.6
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-guide",
+          "title": "Правая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-guide",
+              "partId": "body.structure.rear_belt_webbing_guide",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-surround",
+              "partId": "body.structure.rear_belt_webbing_guide_surround",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-support",
+              "partId": "body.structure.rear_belt_webbing_guide_support_rh",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-bolt",
+              "partId": "body.structure.rear_belt_webbing_guide_bolt",
+              "position": [
+                0.58355,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.14,
+                0.067,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-tongue",
+          "title": "Правая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-tongue",
+              "partId": "body.structure.rear_belt_webbing_tongue",
+              "position": [
+                0.575518994,
+                0.645205811,
+                -2.590968994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-tongue-surround",
+              "partId": "body.structure.rear_belt_webbing_tongue_surround",
+              "position": [
+                0.575518994,
+                0.645205811,
+                -2.590968994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-lower",
+          "title": "Правая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-lower-anchor",
+              "partId": "body.structure.rear_belt_webbing_lower_anchor",
+              "position": [
+                0.44455,
+                0.18028,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-lower-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                0.44455,
+                0.18263,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-rh-frame",
+          "title": "Правая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-frame",
+              "partId": "body.structure.rear_belt_retractor_frame_rh",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-rh-reel",
+          "title": "Правая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-reel",
+              "partId": "body.structure.rear_belt_retractor_reel",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-rh-guards",
+          "title": "Правая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-guard-dark",
+              "partId": "body.structure.rear_belt_retractor_guard_dark",
+              "position": [
+                0.64455,
+                0.385,
+                -2.736
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                -0.075
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-rh-guard-light",
+              "partId": "body.structure.rear_belt_retractor_guard_light",
+              "position": [
+                0.64455,
+                0.385,
+                -2.68
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-rh-fasteners",
+          "title": "Правая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-support",
+              "partId": "body.structure.rear_belt_retractor_support_rh",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-rh-bolt",
+              "partId": "body.structure.rear_belt_retractor_bolt",
+              "position": [
+                0.67024,
+                0.434,
+                -2.704
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rh-context",
+          "title": "Правая сторона: задняя четверть, облицовки и боковая панель пола",
+          "instances": [
+            {
+              "id": "existing-quarter-rh",
+              "partId": "body.structure.quarter_panel_rh",
+              "position": [
+                0.664752483,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-upper-trim-rh",
+              "partId": "body.structure.roof_side_trim_garnish_rh",
+              "position": [
+                0.608702898,
+                0.865500033,
+                -2.942645669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-lower-trim-rh",
+              "partId": "body.structure.deck_side_board_rh",
+              "position": [
+                0.389804095,
+                0.451999992,
+                -2.912500024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-floor-rh",
+              "partId": "body.structure.floor_center_side_rh",
+              "position": [
+                0.50195,
+                0.16675,
+                -2.0774
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-ribbon",
+          "title": "Левая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-ribbon",
+              "partId": "body.structure.rear_belt_webbing_ribbon_lh",
+              "position": [
+                -0.75345,
+                0.55,
+                -2.6
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-guide",
+          "title": "Левая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-guide",
+              "partId": "body.structure.rear_belt_webbing_guide",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-surround",
+              "partId": "body.structure.rear_belt_webbing_guide_surround",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-support",
+              "partId": "body.structure.rear_belt_webbing_guide_support_lh",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-bolt",
+              "partId": "body.structure.rear_belt_webbing_guide_bolt",
+              "position": [
+                -0.79045,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.14,
+                0.067,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-tongue",
+          "title": "Левая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-tongue",
+              "partId": "body.structure.rear_belt_webbing_tongue",
+              "position": [
+                -0.782136157,
+                0.643765869,
+                -2.590686035
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-tongue-surround",
+              "partId": "body.structure.rear_belt_webbing_tongue_surround",
+              "position": [
+                -0.782136157,
+                0.643765869,
+                -2.590686035
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-lower",
+          "title": "Левая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-lower-anchor",
+              "partId": "body.structure.rear_belt_webbing_lower_anchor",
+              "position": [
+                -0.65145,
+                0.18028,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-lower-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                -0.65145,
+                0.18263,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-lh-frame",
+          "title": "Левая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-frame",
+              "partId": "body.structure.rear_belt_retractor_frame_lh",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-lh-reel",
+          "title": "Левая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-reel",
+              "partId": "body.structure.rear_belt_retractor_reel",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-lh-guards",
+          "title": "Левая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-guard-dark",
+              "partId": "body.structure.rear_belt_retractor_guard_dark",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.68
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-lh-guard-light",
+              "partId": "body.structure.rear_belt_retractor_guard_light",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.736
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                -0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-rear-belt-retractors-lh-fasteners",
+          "title": "Левая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-support",
+              "partId": "body.structure.rear_belt_retractor_support_lh",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-lh-bolt",
+              "partId": "body.structure.rear_belt_retractor_bolt",
+              "position": [
+                -0.87714,
+                0.434,
+                -2.704
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lh-context",
+          "title": "Левая сторона: задняя четверть, облицовки и боковая панель пола",
+          "instances": [
+            {
+              "id": "existing-quarter-lh",
+              "partId": "body.structure.quarter_panel_lh",
+              "position": [
+                -0.877577513,
+                0.606999982,
+                -2.933500051
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-upper-trim-lh",
+              "partId": "body.structure.roof_side_trim_garnish_lh",
+              "position": [
+                -0.816530257,
+                0.865500033,
+                -2.942645669
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-lower-trim-lh",
+              "partId": "body.structure.deck_side_board_lh",
+              "position": [
+                -0.596704096,
+                0.451999992,
+                -2.912500024
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "existing-floor-lh",
+              "partId": "body.structure.floor_center_side_lh",
+              "position": [
+                -0.70885,
+                0.16675,
+                -2.0774
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-belt-webbing-rh-ribbon",
+        "rear-belt-webbing-rh-guide",
+        "rear-belt-webbing-rh-guide-surround",
+        "rear-belt-webbing-rh-guide-bolt",
+        "rear-belt-webbing-rh-tongue",
+        "rear-belt-webbing-rh-tongue-surround",
+        "rear-belt-webbing-rh-lower-anchor",
+        "rear-belt-webbing-rh-lower-bolt",
+        "existing-quarter-rh",
+        "existing-upper-trim-rh",
+        "existing-lower-trim-rh",
+        "existing-floor-rh",
+        "rear-belt-webbing-lh-ribbon",
+        "rear-belt-webbing-lh-guide",
+        "rear-belt-webbing-lh-guide-surround",
+        "rear-belt-webbing-lh-guide-bolt",
+        "rear-belt-webbing-lh-tongue",
+        "rear-belt-webbing-lh-tongue-surround",
+        "rear-belt-webbing-lh-lower-anchor",
+        "rear-belt-webbing-lh-lower-bolt",
+        "existing-quarter-lh",
+        "existing-upper-trim-lh",
+        "existing-lower-trim-lh",
+        "existing-floor-lh"
+      ]
     }
   ]
 }

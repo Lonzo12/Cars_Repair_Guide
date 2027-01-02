@@ -152,6 +152,10 @@ for side,sg in [('lh',-1),('rh',1)]:
  if sg<0:
   cut(q,ell_cutter((-559,150,-2217),55,65))
   cut(q,ell_cutter((-625,173,-2150),63,96))
+ # Illustrative rear lower belt eye aperture; no real fit, strength or repair specification.
+ cut(q,cyl('_rear_belt_visual_anchor_bore',6.0,100,(sg*548,180,-2555),N=64))
+ # Clean sub-micrometre Boolean sliver edges, retaining all visible openings.
+ bm=bmesh.new();bm.from_mesh(q.data);bmesh.ops.remove_doubles(bm,verts=list(bm.verts),dist=1.5e-6);bmesh.ops.dissolve_degenerate(bm,edges=list(bm.edges),dist=1.5e-6);bmesh.ops.triangulate(bm,faces=list(bm.faces));bmesh.ops.recalc_face_normals(bm,faces=list(bm.faces));bm.to_mesh(q.data);bm.free()
  save('center-side-'+side,[q])
 # Rear load floor with a genuinely depressed circular spare-well, pressed beads.
 def rear_base(x,z):

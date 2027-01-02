@@ -28,11 +28,11 @@ for side,sg in [('rh',1),('lh',-1)]:
  obs=load('garnish-'+side);ex=extent(obs);assert ex[1]>450 and ex[2]>750,(side,ex)
  shell=[(o,M) for o,M in obs if 'curved_window_surround' in o.name];assert len(shell)==1
  def probe(y,z,q=shell):return hits(q,(-103.45+sg*550,y,z),(sg,0,0))
- for key in ['window','frontSlot','cover']:
+ for key in ['window','frontSlot','cover','beltGuideMount']:
   y,z=data['datum'][side][key];assert not probe(y,z),(side,key,'opening blocked')
  assert probe(850,-2650), (side,'forward rim missing')
  assert probe(650,-2900), (side,'lower rim missing')
  y,z=data["datum"][side]["cover"];assert probe(y,z+17) and probe(y,z-17), (side,'cover opening rim missing')
  cover=load('cover-'+side);assert probe(y,z,cover),(side,'separate cap missing')
  assert extent(cover)[1]>90 and extent(cover)[2]>20
-print('BODY_ROOF_SIDE_TRIM_GEOMETRY_PASS: both real window apertures, inclined slots, cover openings and separate cap surfaces; visual only')
+print('BODY_ROOF_SIDE_TRIM_GEOMETRY_PASS: both real window apertures, forward webbing slots and visual guide bores, cover openings and separate cap surfaces; visual only')
