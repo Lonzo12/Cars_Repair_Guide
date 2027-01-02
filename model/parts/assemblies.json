@@ -323959,6 +323959,1007 @@
         "existing-body-instrument-panel-meter-bezel",
         "existing-body-instrument-panel-radio-bezel"
       ]
+    },
+    {
+      "id": "body_instrument_reinforcement",
+      "title": "Металлический каркас приборной панели Toyota Raum",
+      "subtitle": "Поперечина · открытые стойки · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 550637-D: ступенчатая поперечина 55330-46010 с торцевыми пластинами, приварными лапками и настоящими отверстиями; две разные открытые стойки 55306-46010 и 55307-46010, угловой кронштейн 55381-46010, фланцевая гайка 90179-08040, закладная пружинная гайка 90183-05094. Болт 90105-08120 переиспользован из каталога усилителя бампера как тот же OEM, экземпляры не совпадают физически. Форма сечения, толщина, размеры, координаты и количество части крепежа условны. Привязка к ранее реконструированным щиту, рулевой колонке и кронштейну пола — учебное расположение, не подтверждённая заводская посадка; соединение с рулевой колонкой, точки кузовного крепления и момент затяжки не установлены. Не заводская CAD; сверять по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761772",
+        "https://storage.megazip.ru/catalog/M/226/226757d606a984b755ae28d1bcf269f4.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/instrument-panel-glove-compartment-05-1997-9705",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5501/illustration/550637D"
+      ],
+      "direction": [
+        1.25,
+        1.7,
+        -2.5
+      ],
+      "groups": [
+        {
+          "id": "beam",
+          "title": "Стальная поперечина с лапками",
+          "instances": [
+            {
+              "id": "beam",
+              "partId": "body.structure.instrument_reinforcement_beam",
+              "position": [
+                -0.10345,
+                0.704,
+                -0.754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.22,
+                0.15
+              ]
+            }
+          ]
+        },
+        {
+          "id": "braces",
+          "title": "Две вертикальные стойки и кронштейн",
+          "instances": [
+            {
+              "id": "brace-two",
+              "partId": "body.structure.instrument_reinforcement_brace_two",
+              "position": [
+                -0.17845,
+                0.438,
+                -0.73
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.18,
+                0
+              ]
+            },
+            {
+              "id": "brace-one",
+              "partId": "body.structure.instrument_reinforcement_brace_one",
+              "position": [
+                0.05155,
+                0.438,
+                -0.73
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.18,
+                0
+              ]
+            },
+            {
+              "id": "finish-bracket",
+              "partId": "body.structure.instrument_reinforcement_finish_bracket",
+              "position": [
+                -0.10345,
+                0.525,
+                -0.838
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                -0.13
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fasteners",
+          "title": "Болты, гайки и закладная гайка",
+          "instances": [
+            {
+              "id": "end-bolt-lh-lower",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                -0.72955,
+                0.667,
+                -0.748
+              ],
+              "rotation": [
+                0,
+                -1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "end-bolt-lh-upper",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                -0.72955,
+                0.727,
+                -0.748
+              ],
+              "rotation": [
+                0,
+                -1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "end-bolt-rh-lower",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                0.52265,
+                0.67,
+                -0.754
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.07,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "end-bolt-rh-upper",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                0.52265,
+                0.738,
+                -0.754
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.07,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "brace-top-bolt-1",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                -0.17845,
+                0.65,
+                -0.782
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                -0.1
+              ]
+            },
+            {
+              "id": "brace-top-bolt-2",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                0.05155,
+                0.65,
+                -0.782
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                -0.1
+              ]
+            },
+            {
+              "id": "brace-floor-bolt-1",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                -0.06845,
+                0.21685,
+                -0.7135
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                0
+              ]
+            },
+            {
+              "id": "brace-floor-bolt-2",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                -0.06845,
+                0.21685,
+                -0.6865
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                0
+              ]
+            },
+            {
+              "id": "end-nut-lh-lower",
+              "partId": "body.structure.instrument_reinforcement_nut",
+              "position": [
+                -0.72235,
+                0.667,
+                -0.748
+              ],
+              "rotation": [
+                0,
+                -1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.07,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "end-nut-lh-upper",
+              "partId": "body.structure.instrument_reinforcement_nut",
+              "position": [
+                -0.72235,
+                0.727,
+                -0.748
+              ],
+              "rotation": [
+                0,
+                -1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.07,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "end-nut-rh-lower",
+              "partId": "body.structure.instrument_reinforcement_nut",
+              "position": [
+                0.51545,
+                0.67,
+                -0.754
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "end-nut-rh-upper",
+              "partId": "body.structure.instrument_reinforcement_nut",
+              "position": [
+                0.51545,
+                0.738,
+                -0.754
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "brace-top-nut-1",
+              "partId": "body.structure.instrument_reinforcement_nut",
+              "position": [
+                -0.17845,
+                0.65,
+                -0.7709
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.06,
+                0.12
+              ]
+            },
+            {
+              "id": "brace-top-nut-2",
+              "partId": "body.structure.instrument_reinforcement_nut",
+              "position": [
+                0.05155,
+                0.65,
+                -0.7709
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.06,
+                0.12
+              ]
+            },
+            {
+              "id": "clip-nut",
+              "partId": "body.structure.instrument_reinforcement_clip_nut",
+              "position": [
+                -0.17345,
+                0.734,
+                -0.754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "beam",
+        "brace-two",
+        "brace-one",
+        "finish-bracket",
+        "end-bolt-lh-lower",
+        "end-bolt-lh-upper",
+        "end-bolt-rh-lower",
+        "end-bolt-rh-upper",
+        "brace-top-bolt-1",
+        "brace-top-bolt-2",
+        "brace-floor-bolt-1",
+        "brace-floor-bolt-2",
+        "end-nut-lh-lower",
+        "end-nut-lh-upper",
+        "end-nut-rh-lower",
+        "end-nut-rh-upper",
+        "brace-top-nut-1",
+        "brace-top-nut-2",
+        "clip-nut"
+      ]
+    },
+    {
+      "id": "body_instrument_reinforcement_mounted",
+      "title": "Каркас торпедо рядом с щитом и рулевой колонкой",
+      "subtitle": "Поперечина · открытые стойки · крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 550637-D: ступенчатая поперечина 55330-46010 с торцевыми пластинами, приварными лапками и настоящими отверстиями; две разные открытые стойки 55306-46010 и 55307-46010, угловой кронштейн 55381-46010, фланцевая гайка 90179-08040, закладная пружинная гайка 90183-05094. Болт 90105-08120 переиспользован из каталога усилителя бампера как тот же OEM, экземпляры не совпадают физически. Форма сечения, толщина, размеры, координаты и количество части крепежа условны. Привязка к ранее реконструированным щиту, рулевой колонке и кронштейну пола — учебное расположение, не подтверждённая заводская посадка; соединение с рулевой колонкой, точки кузовного крепления и момент затяжки не установлены. Не заводская CAD; сверять по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761772",
+        "https://storage.megazip.ru/catalog/M/226/226757d606a984b755ae28d1bcf269f4.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/instrument-panel-glove-compartment-05-1997-9705",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5501/illustration/550637D"
+      ],
+      "direction": [
+        1.25,
+        1.7,
+        -2.5
+      ],
+      "groups": [
+        {
+          "id": "beam",
+          "title": "Стальная поперечина с лапками",
+          "instances": [
+            {
+              "id": "beam",
+              "partId": "body.structure.instrument_reinforcement_beam",
+              "position": [
+                -0.10345,
+                0.704,
+                -0.754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.22,
+                0.15
+              ]
+            }
+          ]
+        },
+        {
+          "id": "braces",
+          "title": "Две вертикальные стойки и кронштейн",
+          "instances": [
+            {
+              "id": "brace-two",
+              "partId": "body.structure.instrument_reinforcement_brace_two",
+              "position": [
+                -0.17845,
+                0.438,
+                -0.73
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.18,
+                0
+              ]
+            },
+            {
+              "id": "brace-one",
+              "partId": "body.structure.instrument_reinforcement_brace_one",
+              "position": [
+                0.05155,
+                0.438,
+                -0.73
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.18,
+                0
+              ]
+            },
+            {
+              "id": "finish-bracket",
+              "partId": "body.structure.instrument_reinforcement_finish_bracket",
+              "position": [
+                -0.10345,
+                0.525,
+                -0.838
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                -0.13
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fasteners",
+          "title": "Болты, гайки и закладная гайка",
+          "instances": [
+            {
+              "id": "end-bolt-lh-lower",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                -0.72955,
+                0.667,
+                -0.748
+              ],
+              "rotation": [
+                0,
+                -1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "end-bolt-lh-upper",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                -0.72955,
+                0.727,
+                -0.748
+              ],
+              "rotation": [
+                0,
+                -1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "end-bolt-rh-lower",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                0.52265,
+                0.67,
+                -0.754
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.07,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "end-bolt-rh-upper",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                0.52265,
+                0.738,
+                -0.754
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.07,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "brace-top-bolt-1",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                -0.17845,
+                0.65,
+                -0.782
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                -0.1
+              ]
+            },
+            {
+              "id": "brace-top-bolt-2",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                0.05155,
+                0.65,
+                -0.782
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0,
+                0.08,
+                -0.1
+              ]
+            },
+            {
+              "id": "brace-floor-bolt-1",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                -0.06845,
+                0.21685,
+                -0.7135
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                0
+              ]
+            },
+            {
+              "id": "brace-floor-bolt-2",
+              "partId": "body.structure.fascia_beam_bolt",
+              "position": [
+                -0.06845,
+                0.21685,
+                -0.6865
+              ],
+              "rotation": [
+                -1.5707963267948966,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                0
+              ]
+            },
+            {
+              "id": "end-nut-lh-lower",
+              "partId": "body.structure.instrument_reinforcement_nut",
+              "position": [
+                -0.72235,
+                0.667,
+                -0.748
+              ],
+              "rotation": [
+                0,
+                -1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.07,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "end-nut-lh-upper",
+              "partId": "body.structure.instrument_reinforcement_nut",
+              "position": [
+                -0.72235,
+                0.727,
+                -0.748
+              ],
+              "rotation": [
+                0,
+                -1.5707963267948966,
+                0
+              ],
+              "explode": [
+                0.07,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "end-nut-rh-lower",
+              "partId": "body.structure.instrument_reinforcement_nut",
+              "position": [
+                0.51545,
+                0.67,
+                -0.754
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "end-nut-rh-upper",
+              "partId": "body.structure.instrument_reinforcement_nut",
+              "position": [
+                0.51545,
+                0.738,
+                -0.754
+              ],
+              "rotation": [
+                0,
+                1.5707963267948966,
+                0
+              ],
+              "explode": [
+                -0.07,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "brace-top-nut-1",
+              "partId": "body.structure.instrument_reinforcement_nut",
+              "position": [
+                -0.17845,
+                0.65,
+                -0.7709
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.06,
+                0.12
+              ]
+            },
+            {
+              "id": "brace-top-nut-2",
+              "partId": "body.structure.instrument_reinforcement_nut",
+              "position": [
+                0.05155,
+                0.65,
+                -0.7709
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.06,
+                0.12
+              ]
+            },
+            {
+              "id": "clip-nut",
+              "partId": "body.structure.instrument_reinforcement_clip_nut",
+              "position": [
+                -0.17345,
+                0.734,
+                -0.754
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.09,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "floor",
+          "title": "Прежний кронштейн пола (учебный ориентир)",
+          "instances": [
+            {
+              "id": "existing-body-floor-instrument-brace-bracket",
+              "partId": "body.structure.floor_instrument_brace_bracket",
+              "position": [
+                -0.06845,
+                0.2253,
+                -0.7
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.13,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "steering",
+          "title": "Прежние опоры правой рулевой колонки",
+          "instances": [
+            {
+              "id": "existing-steering-column-upper-bracket",
+              "partId": "engine.steering.column_column_upper_bracket",
+              "position": [
+                0.43,
+                0.622824654,
+                -0.965433518
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.23
+              ]
+            },
+            {
+              "id": "existing-steering-column-dash-support",
+              "partId": "engine.steering.column_dash_upper_support",
+              "position": [
+                0.43,
+                0.598366708,
+                -1.01053406
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.23
+              ]
+            },
+            {
+              "id": "existing-steering-column-column-tube",
+              "partId": "engine.steering.column_column_tube",
+              "position": [
+                0.43,
+                0.427491893,
+                -0.793081082
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.23
+              ]
+            }
+          ]
+        },
+        {
+          "id": "firewall",
+          "title": "Щит передка",
+          "instances": [
+            {
+              "id": "existing-body-dash-panel",
+              "partId": "body.structure.dash_panel",
+              "position": [
+                -0.10345,
+                0.387874998,
+                -0.510392547
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.22
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dash",
+          "title": "Торпедо и бардачок",
+          "instances": [
+            {
+              "id": "existing-body-instrument-panel-main",
+              "partId": "body.structure.instrument_panel_main",
+              "position": [
+                -0.10345,
+                0.705,
+                -0.72
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                -0.2
+              ]
+            },
+            {
+              "id": "existing-body-glove-compartment-door",
+              "partId": "body.structure.glove_compartment_door",
+              "position": [
+                -0.49845,
+                0.59,
+                -0.81
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                -0.2
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "beam",
+        "brace-two",
+        "brace-one",
+        "finish-bracket",
+        "end-bolt-lh-lower",
+        "end-bolt-lh-upper",
+        "end-bolt-rh-lower",
+        "end-bolt-rh-upper",
+        "brace-top-bolt-1",
+        "brace-top-bolt-2",
+        "brace-floor-bolt-1",
+        "brace-floor-bolt-2",
+        "end-nut-lh-lower",
+        "end-nut-lh-upper",
+        "end-nut-rh-lower",
+        "end-nut-rh-upper",
+        "brace-top-nut-1",
+        "brace-top-nut-2",
+        "clip-nut",
+        "existing-body-floor-instrument-brace-bracket",
+        "existing-steering-column-upper-bracket",
+        "existing-steering-column-dash-support",
+        "existing-steering-column-column-tube"
+      ]
     }
   ]
 }

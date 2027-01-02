@@ -35074,8 +35074,8 @@
     },
     {
       "id": "body.structure.fascia_beam_bolt",
-      "nameRu": "Болт усилителя переднего бампера",
-      "nameEn": "Front reinforcement fastener",
+      "nameRu": "Болт крепления усилителя (бампер и каркас торпедо)",
+      "nameEn": "Reinforcement mounting bolt (bumper and instrument panel)",
       "asset": "public/parts/raum-5efe/body-fascia-beam-bolt.glb",
       "variant": "Toyota Raum EXZ10 1999–2002 2WD; учебная реконструкция",
       "oemReference": "90105-08120",
@@ -35088,9 +35088,13 @@
         "https://xparts.kbsr.co.jp/chassis/EXZ10/emblem-name-plate-exterior-interior-05-1997-9705",
         "https://xparts.kbsr.co.jp/catalog/M/b4c/b4c0f0fd4e2406e33d46d2974b0c4810.png",
         "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-RAUM/199908/1006108/",
-        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html"
+        "https://www.carjunction.com/car-detail/toyota-raum-2000-25224.html",
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761772",
+        "https://storage.megazip.ru/catalog/M/226/226757d606a984b755ae28d1bcf269f4.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/instrument-panel-glove-compartment-05-1997-9705",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5501/illustration/550637D"
       ],
-      "geometryCertainty": "Оригинальная учебная реконструкция передней части EXZ10 после рестайлинга. Геометрия, крепления и размеры оценочные; не заводская CAD, не расчёт удара, не инструкция по установке. Точную модификацию, окраску и опции проверять по номеру кузова.",
+      "geometryCertainty": "Оригинальная учебная реконструкция передней части EXZ10 после рестайлинга. Геометрия, крепления и размеры оценочные; не заводская CAD, не расчёт удара, не инструкция по установке. Точную модификацию, окраску и опции проверять по номеру кузова. Тот же каталожный номер применён в EPC 550637-D (каркас торпедо), поэтому используются новые физические экземпляры существующей модели.",
       "minimumTriangles": 48
     },
     {
@@ -58303,6 +58307,120 @@
         "https://www.picknbuy24.com/photo/00/00/89/66/05/02_l3.jpg"
       ],
       "geometryCertainty": "Оригинальная учебная реконструкция по EPC 550637-D и фото оригинальной дверцы 55550-46010-B1 спереди и сзади: закруглённая передняя панель, небольшая утопленная ручка, глубокий открытый лоток с рёбрами и две пары ушек. Серый цвет Type F условный. Размеры, крепления, профиль штифтов и упоров, ход и фиксация не измерены. Дверца с внутренним лотком и видимыми элементами ручки — одна каталожная сборка, оси 55574-10010 (2 шт.), штифт 55562-10010, кронштейн 55378-46010 и два эластичных упора 90541-05080 отдельно. Замок и ответная часть 55560/55561 в нижнем боксе варианта B на другой иллюстрации не смешаны с этой дверцей. Модель не заводская CAD, не подтверждает точную посадку, работу замка или инструкцию по монтажу. Сверять по VIN.",
+      "category": "structure",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.instrument_reinforcement_beam",
+      "nameRu": "Поперечина торпедо: полая труба с приварными лапками",
+      "nameEn": "Instrument panel reinforcement assembly",
+      "asset": "public/parts/raum-5efe/body-instrument-reinforcement-beam.glb",
+      "variant": "Toyota Raum EXZ10 RHD 1997–2003; учебная реконструкция",
+      "oemReference": "55330-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, common body datum",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761772",
+        "https://storage.megazip.ru/catalog/M/226/226757d606a984b755ae28d1bcf269f4.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/instrument-panel-glove-compartment-05-1997-9705",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5501/illustration/550637D"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 550637-D: ступенчатая поперечина 55330-46010 с торцевыми пластинами, приварными лапками и настоящими отверстиями; две разные открытые стойки 55306-46010 и 55307-46010, угловой кронштейн 55381-46010, фланцевая гайка 90179-08040, закладная пружинная гайка 90183-05094. Болт 90105-08120 переиспользован из каталога усилителя бампера как тот же OEM, экземпляры не совпадают физически. Форма сечения, толщина, размеры, координаты и количество части крепежа условны. Привязка к ранее реконструированным щиту, рулевой колонке и кронштейну пола — учебное расположение, не подтверждённая заводская посадка; соединение с рулевой колонкой, точки кузовного крепления и момент затяжки не установлены. Не заводская CAD; сверять по VIN.",
+      "category": "structure",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.instrument_reinforcement_brace_two",
+      "nameRu": "Стойка каркаса торпедо №2",
+      "nameEn": "Instrument panel brace No.2",
+      "asset": "public/parts/raum-5efe/body-instrument-reinforcement-brace-two.glb",
+      "variant": "Toyota Raum EXZ10 RHD 1997–2003; учебная реконструкция",
+      "oemReference": "55307-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, common body datum",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761772",
+        "https://storage.megazip.ru/catalog/M/226/226757d606a984b755ae28d1bcf269f4.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/instrument-panel-glove-compartment-05-1997-9705",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5501/illustration/550637D"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 550637-D: ступенчатая поперечина 55330-46010 с торцевыми пластинами, приварными лапками и настоящими отверстиями; две разные открытые стойки 55306-46010 и 55307-46010, угловой кронштейн 55381-46010, фланцевая гайка 90179-08040, закладная пружинная гайка 90183-05094. Болт 90105-08120 переиспользован из каталога усилителя бампера как тот же OEM, экземпляры не совпадают физически. Форма сечения, толщина, размеры, координаты и количество части крепежа условны. Привязка к ранее реконструированным щиту, рулевой колонке и кронштейну пола — учебное расположение, не подтверждённая заводская посадка; соединение с рулевой колонкой, точки кузовного крепления и момент затяжки не установлены. Не заводская CAD; сверять по VIN.",
+      "category": "structure",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.instrument_reinforcement_brace_one",
+      "nameRu": "Стойка каркаса торпедо №1",
+      "nameEn": "Instrument panel brace No.1",
+      "asset": "public/parts/raum-5efe/body-instrument-reinforcement-brace-one.glb",
+      "variant": "Toyota Raum EXZ10 RHD 1997–2003; учебная реконструкция",
+      "oemReference": "55306-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, common body datum",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761772",
+        "https://storage.megazip.ru/catalog/M/226/226757d606a984b755ae28d1bcf269f4.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/instrument-panel-glove-compartment-05-1997-9705",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5501/illustration/550637D"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 550637-D: ступенчатая поперечина 55330-46010 с торцевыми пластинами, приварными лапками и настоящими отверстиями; две разные открытые стойки 55306-46010 и 55307-46010, угловой кронштейн 55381-46010, фланцевая гайка 90179-08040, закладная пружинная гайка 90183-05094. Болт 90105-08120 переиспользован из каталога усилителя бампера как тот же OEM, экземпляры не совпадают физически. Форма сечения, толщина, размеры, координаты и количество части крепежа условны. Привязка к ранее реконструированным щиту, рулевой колонке и кронштейну пола — учебное расположение, не подтверждённая заводская посадка; соединение с рулевой колонкой, точки кузовного крепления и момент затяжки не установлены. Не заводская CAD; сверять по VIN.",
+      "category": "structure",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.instrument_reinforcement_finish_bracket",
+      "nameRu": "Угловой кронштейн крепления нижней облицовки",
+      "nameEn": "Instrument finish panel mounting bracket No.1",
+      "asset": "public/parts/raum-5efe/body-instrument-reinforcement-finish-bracket.glb",
+      "variant": "Toyota Raum EXZ10 RHD 1997–2003; учебная реконструкция",
+      "oemReference": "55381-46010",
+      "dimensionsMm": null,
+      "origin": "glTF metres, common body datum",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761772",
+        "https://storage.megazip.ru/catalog/M/226/226757d606a984b755ae28d1bcf269f4.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/instrument-panel-glove-compartment-05-1997-9705",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5501/illustration/550637D"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 550637-D: ступенчатая поперечина 55330-46010 с торцевыми пластинами, приварными лапками и настоящими отверстиями; две разные открытые стойки 55306-46010 и 55307-46010, угловой кронштейн 55381-46010, фланцевая гайка 90179-08040, закладная пружинная гайка 90183-05094. Болт 90105-08120 переиспользован из каталога усилителя бампера как тот же OEM, экземпляры не совпадают физически. Форма сечения, толщина, размеры, координаты и количество части крепежа условны. Привязка к ранее реконструированным щиту, рулевой колонке и кронштейну пола — учебное расположение, не подтверждённая заводская посадка; соединение с рулевой колонкой, точки кузовного крепления и момент затяжки не установлены. Не заводская CAD; сверять по VIN.",
+      "category": "structure",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.instrument_reinforcement_nut",
+      "nameRu": "Фланцевая гайка крепления усилителя панели",
+      "nameEn": "Instrument reinforcement mounting flange nut",
+      "asset": "public/parts/raum-5efe/body-instrument-reinforcement-nut.glb",
+      "variant": "Toyota Raum EXZ10 RHD 1997–2003; учебная реконструкция",
+      "oemReference": "90179-08040",
+      "dimensionsMm": null,
+      "origin": "glTF metres, common body datum",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761772",
+        "https://storage.megazip.ru/catalog/M/226/226757d606a984b755ae28d1bcf269f4.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/instrument-panel-glove-compartment-05-1997-9705",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5501/illustration/550637D"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 550637-D: ступенчатая поперечина 55330-46010 с торцевыми пластинами, приварными лапками и настоящими отверстиями; две разные открытые стойки 55306-46010 и 55307-46010, угловой кронштейн 55381-46010, фланцевая гайка 90179-08040, закладная пружинная гайка 90183-05094. Болт 90105-08120 переиспользован из каталога усилителя бампера как тот же OEM, экземпляры не совпадают физически. Форма сечения, толщина, размеры, координаты и количество части крепежа условны. Привязка к ранее реконструированным щиту, рулевой колонке и кронштейну пола — учебное расположение, не подтверждённая заводская посадка; соединение с рулевой колонкой, точки кузовного крепления и момент затяжки не установлены. Не заводская CAD; сверять по VIN.",
+      "category": "structure",
+      "minimumTriangles": 48
+    },
+    {
+      "id": "body.structure.instrument_reinforcement_clip_nut",
+      "nameRu": "Пружинная закладная гайка облицовки",
+      "nameEn": "Instrument panel spring clip nut",
+      "asset": "public/parts/raum-5efe/body-instrument-reinforcement-clip-nut.glb",
+      "variant": "Toyota Raum EXZ10 RHD 1997–2003; учебная реконструкция",
+      "oemReference": "90183-05094",
+      "dimensionsMm": null,
+      "origin": "glTF metres, common body datum",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761772",
+        "https://storage.megazip.ru/catalog/M/226/226757d606a984b755ae28d1bcf269f4.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/instrument-panel-glove-compartment-05-1997-9705",
+        "https://partsouq.com/en/catalog/toyota/diagram/JP/1999/RAUM/EXZ15-AHSSK/catalog/146110/category/3/diagram/5501/illustration/550637D"
+      ],
+      "geometryCertainty": "Оригинальная учебная реконструкция по EPC 550637-D: ступенчатая поперечина 55330-46010 с торцевыми пластинами, приварными лапками и настоящими отверстиями; две разные открытые стойки 55306-46010 и 55307-46010, угловой кронштейн 55381-46010, фланцевая гайка 90179-08040, закладная пружинная гайка 90183-05094. Болт 90105-08120 переиспользован из каталога усилителя бампера как тот же OEM, экземпляры не совпадают физически. Форма сечения, толщина, размеры, координаты и количество части крепежа условны. Привязка к ранее реконструированным щиту, рулевой колонке и кронштейну пола — учебное расположение, не подтверждённая заводская посадка; соединение с рулевой колонкой, точки кузовного крепления и момент затяжки не установлены. Не заводская CAD; сверять по VIN.",
       "category": "structure",
       "minimumTriangles": 48
     }
