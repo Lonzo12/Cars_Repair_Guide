@@ -324960,6 +324960,730 @@
         "existing-steering-column-dash-support",
         "existing-steering-column-column-tube"
       ]
+    },
+    {
+      "id": "body_lower_instrument_trim",
+      "title": "Нижняя облицовка торпедо Toyota Raum EXZ10",
+      "subtitle": "Нижняя правая накладка · подстаканник · вещевой ящик · кольцо",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 550637-D, рисунку панели из руководства 1997–2003 и фото снятого торпедо EXZ10 1997 года: единая нижняя правая накладка включает центральную часть, U-проём рулевой колонки, углубление прикуривателя, проёмы пепельницы и подстаканника, переключателей и малого вещевого ящика. Для 2000 года SEPA Type F выбраны 55432-46010-B1, 55479-44010-B4, 55620-46010-B1, кольцо 55477-26030, клипсы 90467-10203 (три условные точки крепления; форма по фото OEM). Фото ранней версии использовано для общей формы, не для подтверждения точного рестайлингового цвета и размеров. Размеры, профиль, положение, механизм, крепёж и реальные ходы не измерены. Пепельница, электрические детали и нижний центральный контейнер добавляются отдельно. Не заводская CAD, не инструкция по установке; сверять комплектацию по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761772",
+        "https://storage.megazip.ru/catalog/M/226/226757d606a984b755ae28d1bcf269f4.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=5",
+        "https://baza.drom.ru/krasnoyarsk/sell_spare_parts/torpedo-toyota-raum-1997-5530146010b0-exz10-5e-fe-perednee-g18399049210.html",
+        "https://static.baza.drom.ru/drom/1786824481574_bulletin",
+        "https://static.baza.drom.ru/drom/1786824481558_bulletin",
+        "https://static.baza.drom.ru/drom/1786824481581_bulletin",
+        "https://static.baza.drom.ru/drom/1786824481619_bulletin",
+        "https://www.toyotapartsnow.com/oem/toyota~clip~90467-10203",
+        "https://www.toyotapartsnow.com/resources/encry/actual-picture/tpn/large/8af2149ffe1e7ba0eef054b320823f4d/de6273a908d94b734fe1f0a0778b62c0.jpg"
+      ],
+      "direction": [
+        0.7,
+        1.5,
+        -2.3
+      ],
+      "groups": [
+        {
+          "id": "panel",
+          "title": "Нижняя облицовка с реальными проёмами",
+          "instances": [
+            {
+              "id": "panel",
+              "partId": "body.structure.lower_instrument_trim_panel",
+              "position": [
+                0.11655,
+                0.493,
+                -0.894
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.23
+              ]
+            }
+          ]
+        },
+        {
+          "id": "inserts",
+          "title": "Малый ящик, подстаканник и кольцо",
+          "instances": [
+            {
+              "id": "lighter-bezel",
+              "partId": "body.structure.lower_instrument_trim_lighter_bezel",
+              "position": [
+                -0.19245,
+                0.48931122,
+                -0.8951474
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.08,
+                -0.17
+              ]
+            },
+            {
+              "id": "driver-pocket",
+              "partId": "body.structure.lower_instrument_trim_driver_pocket",
+              "position": [
+                0.52205,
+                0.51409546,
+                -0.82103107
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.12,
+                -0.2
+              ]
+            },
+            {
+              "id": "cup-holder",
+              "partId": "body.structure.lower_instrument_trim_cup_holder",
+              "position": [
+                -0.12845,
+                0.44085007,
+                -0.83921417
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                -0.27
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fasteners",
+          "title": "Три клипсы крепления",
+          "instances": [
+            {
+              "id": "clip-1",
+              "partId": "body.structure.lower_instrument_trim_clip",
+              "position": [
+                -0.2337547180175781,
+                0.45206002807617185,
+                -0.9009785034179688
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "clip-2",
+              "partId": "body.structure.lower_instrument_trim_clip",
+              "position": [
+                0.17623807983398437,
+                0.5535886840820312,
+                -0.863914599609375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "clip-3",
+              "partId": "body.structure.lower_instrument_trim_clip",
+              "position": [
+                0.5138485229492187,
+                0.5628856811523437,
+                -0.8468986083984376
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "panel",
+        "lighter-bezel",
+        "driver-pocket",
+        "cup-holder",
+        "clip-1",
+        "clip-2",
+        "clip-3"
+      ]
+    },
+    {
+      "id": "body_lower_instrument_trim_mounted",
+      "title": "Нижняя панель в салоне с правым рулём",
+      "subtitle": "Нижняя правая накладка · подстаканник · вещевой ящик · кольцо",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 550637-D, рисунку панели из руководства 1997–2003 и фото снятого торпедо EXZ10 1997 года: единая нижняя правая накладка включает центральную часть, U-проём рулевой колонки, углубление прикуривателя, проёмы пепельницы и подстаканника, переключателей и малого вещевого ящика. Для 2000 года SEPA Type F выбраны 55432-46010-B1, 55479-44010-B4, 55620-46010-B1, кольцо 55477-26030, клипсы 90467-10203 (три условные точки крепления; форма по фото OEM). Фото ранней версии использовано для общей формы, не для подтверждения точного рестайлингового цвета и размеров. Размеры, профиль, положение, механизм, крепёж и реальные ходы не измерены. Пепельница, электрические детали и нижний центральный контейнер добавляются отдельно. Не заводская CAD, не инструкция по установке; сверять комплектацию по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761772",
+        "https://storage.megazip.ru/catalog/M/226/226757d606a984b755ae28d1bcf269f4.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=5",
+        "https://baza.drom.ru/krasnoyarsk/sell_spare_parts/torpedo-toyota-raum-1997-5530146010b0-exz10-5e-fe-perednee-g18399049210.html",
+        "https://static.baza.drom.ru/drom/1786824481574_bulletin",
+        "https://static.baza.drom.ru/drom/1786824481558_bulletin",
+        "https://static.baza.drom.ru/drom/1786824481581_bulletin",
+        "https://static.baza.drom.ru/drom/1786824481619_bulletin",
+        "https://www.toyotapartsnow.com/oem/toyota~clip~90467-10203",
+        "https://www.toyotapartsnow.com/resources/encry/actual-picture/tpn/large/8af2149ffe1e7ba0eef054b320823f4d/de6273a908d94b734fe1f0a0778b62c0.jpg"
+      ],
+      "direction": [
+        0.7,
+        1.5,
+        -2.3
+      ],
+      "groups": [
+        {
+          "id": "panel",
+          "title": "Нижняя облицовка с реальными проёмами",
+          "instances": [
+            {
+              "id": "panel",
+              "partId": "body.structure.lower_instrument_trim_panel",
+              "position": [
+                0.11655,
+                0.493,
+                -0.894
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.23
+              ]
+            }
+          ]
+        },
+        {
+          "id": "inserts",
+          "title": "Малый ящик, подстаканник и кольцо",
+          "instances": [
+            {
+              "id": "lighter-bezel",
+              "partId": "body.structure.lower_instrument_trim_lighter_bezel",
+              "position": [
+                -0.19245,
+                0.48931122,
+                -0.8951474
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.08,
+                -0.17
+              ]
+            },
+            {
+              "id": "driver-pocket",
+              "partId": "body.structure.lower_instrument_trim_driver_pocket",
+              "position": [
+                0.52205,
+                0.51409546,
+                -0.82103107
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.12,
+                -0.2
+              ]
+            },
+            {
+              "id": "cup-holder",
+              "partId": "body.structure.lower_instrument_trim_cup_holder",
+              "position": [
+                -0.12845,
+                0.44085007,
+                -0.83921417
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                -0.27
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fasteners",
+          "title": "Три клипсы крепления",
+          "instances": [
+            {
+              "id": "clip-1",
+              "partId": "body.structure.lower_instrument_trim_clip",
+              "position": [
+                -0.2337547180175781,
+                0.45206002807617185,
+                -0.9009785034179688
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "clip-2",
+              "partId": "body.structure.lower_instrument_trim_clip",
+              "position": [
+                0.17623807983398437,
+                0.5535886840820312,
+                -0.863914599609375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "clip-3",
+              "partId": "body.structure.lower_instrument_trim_clip",
+              "position": [
+                0.5138485229492187,
+                0.5628856811523437,
+                -0.8468986083984376
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dash",
+          "title": "Прежняя основная панель и рамки",
+          "instances": [
+            {
+              "id": "existing-body-instrument-panel-main",
+              "partId": "body.structure.instrument_panel_main",
+              "position": [
+                -0.10345,
+                0.705,
+                -0.72
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                0.14
+              ]
+            },
+            {
+              "id": "existing-body-instrument-panel-meter-bezel",
+              "partId": "body.structure.instrument_panel_meter_bezel",
+              "position": [
+                0.38755,
+                0.73,
+                -0.87
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                0.14
+              ]
+            },
+            {
+              "id": "existing-body-instrument-panel-radio-bezel",
+              "partId": "body.structure.instrument_panel_radio_bezel",
+              "position": [
+                -0.10345,
+                0.735,
+                -0.89
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                0.14
+              ]
+            },
+            {
+              "id": "existing-body-glove-compartment-door",
+              "partId": "body.structure.glove_compartment_door",
+              "position": [
+                -0.49845,
+                0.59,
+                -0.81
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "steering",
+          "title": "Правое рулевое колесо и кожухи",
+          "instances": [
+            {
+              "id": "existing-steering-column-wheel-frame",
+              "partId": "engine.steering.column_wheel_frame",
+              "position": [
+                0.43,
+                0.739424441,
+                -1.068315683
+              ],
+              "rotation": [
+                2.4186133,
+                -0.0,
+                -3.141592654
+              ],
+              "explode": [
+                0,
+                0,
+                -0.25
+              ]
+            },
+            {
+              "id": "existing-steering-column-wheel-pad",
+              "partId": "engine.steering.column_wheel_pad",
+              "position": [
+                0.43,
+                0.749922171,
+                -1.077578386
+              ],
+              "rotation": [
+                2.4186133,
+                -0.0,
+                -3.141592654
+              ],
+              "explode": [
+                0,
+                0,
+                -0.25
+              ]
+            },
+            {
+              "id": "existing-steering-column-upper-cover",
+              "partId": "engine.steering.column_upper_cover",
+              "position": [
+                0.43,
+                0.652443249,
+                -0.991567573
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.25
+              ]
+            },
+            {
+              "id": "existing-steering-column-lower-cover",
+              "partId": "engine.steering.column_lower_cover",
+              "position": [
+                0.43,
+                0.652443249,
+                -0.991567573
+              ],
+              "rotation": [
+                -0.722979353,
+                0.0,
+                -0.0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.25
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "panel",
+        "lighter-bezel",
+        "driver-pocket",
+        "cup-holder",
+        "existing-body-instrument-panel-main",
+        "existing-body-instrument-panel-meter-bezel",
+        "existing-body-instrument-panel-radio-bezel",
+        "existing-body-glove-compartment-door",
+        "existing-steering-column-wheel-frame",
+        "existing-steering-column-wheel-pad",
+        "existing-steering-column-upper-cover",
+        "existing-steering-column-lower-cover"
+      ]
+    },
+    {
+      "id": "body_lower_instrument_trim_detached",
+      "title": "Подстаканник и малый ящик: осмотр снятых деталей",
+      "subtitle": "Нижняя правая накладка · подстаканник · вещевой ящик · кольцо",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция по EPC 550637-D, рисунку панели из руководства 1997–2003 и фото снятого торпедо EXZ10 1997 года: единая нижняя правая накладка включает центральную часть, U-проём рулевой колонки, углубление прикуривателя, проёмы пепельницы и подстаканника, переключателей и малого вещевого ящика. Для 2000 года SEPA Type F выбраны 55432-46010-B1, 55479-44010-B4, 55620-46010-B1, кольцо 55477-26030, клипсы 90467-10203 (три условные точки крепления; форма по фото OEM). Фото ранней версии использовано для общей формы, не для подтверждения точного рестайлингового цвета и размеров. Размеры, профиль, положение, механизм, крепёж и реальные ходы не измерены. Пепельница, электрические детали и нижний центральный контейнер добавляются отдельно. Не заводская CAD, не инструкция по установке; сверять комплектацию по VIN. Отдельная условная поза снятых деталей, не анимация штатного открытия.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/instrument-panel-glove-compartment-17761772",
+        "https://storage.megazip.ru/catalog/M/226/226757d606a984b755ae28d1bcf269f4.png",
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=5",
+        "https://baza.drom.ru/krasnoyarsk/sell_spare_parts/torpedo-toyota-raum-1997-5530146010b0-exz10-5e-fe-perednee-g18399049210.html",
+        "https://static.baza.drom.ru/drom/1786824481574_bulletin",
+        "https://static.baza.drom.ru/drom/1786824481558_bulletin",
+        "https://static.baza.drom.ru/drom/1786824481581_bulletin",
+        "https://static.baza.drom.ru/drom/1786824481619_bulletin",
+        "https://www.toyotapartsnow.com/oem/toyota~clip~90467-10203",
+        "https://www.toyotapartsnow.com/resources/encry/actual-picture/tpn/large/8af2149ffe1e7ba0eef054b320823f4d/de6273a908d94b734fe1f0a0778b62c0.jpg"
+      ],
+      "direction": [
+        0.8,
+        2.4,
+        -2.0
+      ],
+      "groups": [
+        {
+          "id": "panel",
+          "title": "Нижняя облицовка с реальными проёмами",
+          "instances": [
+            {
+              "id": "panel",
+              "partId": "body.structure.lower_instrument_trim_panel",
+              "position": [
+                0.11655,
+                0.493,
+                -0.894
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.23
+              ]
+            }
+          ]
+        },
+        {
+          "id": "inserts",
+          "title": "Малый ящик, подстаканник и кольцо",
+          "instances": [
+            {
+              "id": "lighter-bezel",
+              "partId": "body.structure.lower_instrument_trim_lighter_bezel",
+              "position": [
+                -0.19245,
+                0.48931122,
+                -0.8951474
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.08,
+                -0.17
+              ]
+            },
+            {
+              "id": "driver-pocket",
+              "partId": "body.structure.lower_instrument_trim_driver_pocket",
+              "position": [
+                0.52205,
+                0.45409545999999995,
+                -0.97103107
+              ],
+              "rotation": [
+                -0.5,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.12,
+                -0.2
+              ]
+            },
+            {
+              "id": "cup-holder",
+              "partId": "body.structure.lower_instrument_trim_cup_holder",
+              "position": [
+                -0.12845,
+                0.40085007,
+                -1.01921417
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                -0.27
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fasteners",
+          "title": "Три клипсы крепления",
+          "instances": [
+            {
+              "id": "clip-1",
+              "partId": "body.structure.lower_instrument_trim_clip",
+              "position": [
+                -0.2337547180175781,
+                0.45206002807617185,
+                -0.9009785034179688
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "clip-2",
+              "partId": "body.structure.lower_instrument_trim_clip",
+              "position": [
+                0.17623807983398437,
+                0.5535886840820312,
+                -0.863914599609375
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.1
+              ]
+            },
+            {
+              "id": "clip-3",
+              "partId": "body.structure.lower_instrument_trim_clip",
+              "position": [
+                0.5138485229492187,
+                0.5628856811523437,
+                -0.8468986083984376
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                0.1
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "panel",
+        "lighter-bezel",
+        "driver-pocket",
+        "cup-holder"
+      ]
     }
   ]
 }
