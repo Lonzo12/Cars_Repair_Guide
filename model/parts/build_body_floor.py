@@ -140,6 +140,7 @@ for x in (197,469,-471,36.7):
   cut(q,cyl('_rear_seatback_adjuster_bore',4.45,90,(x,165,z),N=64))
 # Two illustrative inner rear buckle floor openings; not measured anchorage points.
 for x in (-176,176):cut(q,cyl('_rear_inner_buckle_visual_bore',6.,90,(x,159,-2304),N=64))
+for x in (-115,115):cut(q,cyl('_center_lap_visual_bore',6.,90,(x,147,-2050),N=64))
 # Collapse numerical microedges from the precise through-bore Boolean
 # (sub-micrometre relative to the millimetre reconstruction).
 bm=bmesh.new();bm.from_mesh(q.data);bmesh.ops.remove_doubles(bm,verts=list(bm.verts),dist=1.5e-6);bmesh.ops.dissolve_degenerate(bm,edges=list(bm.edges),dist=1.5e-6);bmesh.ops.triangulate(bm,faces=list(bm.faces));bmesh.ops.recalc_face_normals(bm,faces=list(bm.faces));bm.to_mesh(q.data);bm.free()

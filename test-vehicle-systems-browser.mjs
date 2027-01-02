@@ -113,6 +113,7 @@ try{
  await p.locator('[data-isolate-section="body-scuff-rh"]').click();await ready(13);await p.locator('[data-isolate-section="body-scuff-lh"]').click();await ready(13);
  await p.locator('[data-isolate-section="body-front-belt-webbing-rh"]').click();await ready(28);
  await p.locator('[data-isolate-section="body-front-belt-webbing-lh"]').click();await ready(28);
+ await p.locator('[data-isolate-section="body-rear-center-lap"]').click();await ready(16);
  await p.locator('[data-isolate-section="body-rear-belt-buckles-rh"]').click();await ready(11);
  await p.locator('[data-isolate-section="body-rear-belt-buckles-lh"]').click();await ready(11);
  await p.locator('[data-isolate-section="body-rear-belt-webbing-rh"]').click();await ready(19);

@@ -192,7 +192,17 @@ def cover_layers(sg):
 def buckle_passages(q):
  for x in (-176,176):
   cut(q,box('_rear_inner_buckle_visual_passage',(x,300,-206),(33,220,17),inside,3.0))
- bm=bmesh.new();bm.from_mesh(q.data);bmesh.ops.remove_doubles(bm,verts=list(bm.verts),dist=1.5e-6);bmesh.ops.dissolve_degenerate(bm,edges=list(bm.edges),dist=1.5e-6);bmesh.ops.triangulate(bm,faces=list(bm.faces));bmesh.ops.recalc_face_normals(bm,faces=list(bm.faces));bm.to_mesh(q.data);bm.free()
+ for x,w in [(-115,52.3),(115,33.3)]:
+  cut(q,box('_center_lap_visual_passage',(x,300,-206),(w,220,17.3),inside,3.0))
+ bm=bmesh.new();bm.from_mesh(q.data);bmesh.ops.remove_doubles(bm,verts=list(bm.verts),dist=1.5e-6);bmesh.ops.dissolve_degenerate(bm,edges=list(bm.edges),dist=1.5e-6);bmesh.ops.triangulate(bm,faces=list(bm.faces))
+ # Remove only microscopic Boolean slivers before glTF float quantization.
+ for _ in range(12):
+  bad=[f for f in bm.faces if f.calc_area()<1e-13]
+  if not bad:break
+  f=bad[0];e=min(f.edges,key=lambda e:e.calc_length())
+  if e.calc_length()>=.00012:break
+  bmesh.ops.collapse(bm,edges=[e]);bmesh.ops.triangulate(bm,faces=list(bm.faces))
+ bmesh.ops.recalc_face_normals(bm,faces=list(bm.faces));bm.to_mesh(q.data);bm.free()
 # Separate continuous foam and full fabric cover with underside open.
 V,F,M,last=surface(0);F,M=triangulate(F,M)
 q=mesh('bench.closed_contoured_foam_pad',V,F,foam,True)
@@ -209,5 +219,5 @@ for loop in q.data.loops:
  c=q.data.vertices[loop.vertex_index].co;uvl.data[loop.index].uv=(c.x/.052,-c.y/.052)
 finish('cover',[q],'Тканевый чехол сплошной задней подушки (серый тип F)','Continuous Type F rear cushion fabric cover','71075-46140-B0',(0,313,0))
 place('cover','cover',0,-2128,'center','cover',[0,.36,0])
-(P/'rear_seat_cushion_positions.json').write_text(json.dumps(dict(assets=assets,instances=instances,datum={'cushionCenterZ':CZ,'hookCentersX':[-320,320],'hookZ':-1935,'frameY':238,'innerBucklePassages':[[x,-2334] for x in (-176,176)]}),ensure_ascii=False,indent=2)+'\n')
+(P/'rear_seat_cushion_positions.json').write_text(json.dumps(dict(assets=assets,instances=instances,datum={'cushionCenterZ':CZ,'hookCentersX':[-320,320],'hookZ':-1935,'frameY':238,'innerBucklePassages':[[x,-2334] for x in (-176,176)],'centerLapPassages':[[-115,-2334],[115,-2334]]}),ensure_ascii=False,indent=2)+'\n')
 print('REAR_SEAT_CUSHION',len(assets),len(instances))

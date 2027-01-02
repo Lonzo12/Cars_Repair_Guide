@@ -314526,6 +314526,4924 @@
         "rear-belt-retractor-lh-support",
         "rear-belt-retractor-lh-bolt"
       ]
+    },
+    {
+      "id": "body_rear_center_lap",
+      "title": "Центральный поясной ремень Toyota Raum",
+      "subtitle": "Поясная лента · замок · регулятор · проушины",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция центрального поясного ремня Toyota Raum EXZ10. В каталожных предложениях встречается 73350-46010-B0/C0; точная комплектация, форма, размеры, материал и позиции крепления не подтверждены. Лента, мягкая стойка отдельного замка, внешняя форма регулятора с отверстиями и широкая проушина показаны оценочно; чёрный корпус, накладки, красная кнопка, проушина стойки и условный болт переиспользованы из предыдущих визуальных сборок. Пряжка и ремень показаны расстёгнутыми; рабочие механизмы, прочность, электроника и ремонт не моделировались. Не заводская CAD, не руководство по изготовлению или установке; проверять по VIN и руководству Toyota.",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=10",
+        "https://www.farpost.ru/zapchasti/%2B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%2B%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8/model/toyota%2Braum/engine/5efe/?query=%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0+%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8%2C+%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C+%D0%B2+%D1%81%D0%B1%D0%BE%D1%80%D0%B5"
+      ],
+      "direction": [
+        1.4,
+        1.0,
+        1.3
+      ],
+      "groups": [
+        {
+          "id": "buckle",
+          "title": "Отдельный центральный замок и мягкая стойка",
+          "instances": [
+            {
+              "id": "rear-center-lap-buckle-strap",
+              "partId": "body.structure.rear_center_lap_buckle_strap",
+              "position": [
+                0.01155,
+                0.28,
+                -2.25
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.07,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-housing",
+              "partId": "body.structure.rear_belt_buckle_housing",
+              "position": [
+                0.01155,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-bezel",
+              "partId": "body.structure.rear_belt_buckle_bezel",
+              "position": [
+                0.01155,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-button",
+              "partId": "body.structure.rear_belt_buckle_button",
+              "position": [
+                0.01155,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.13,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-collar",
+              "partId": "body.structure.rear_belt_buckle_collar",
+              "position": [
+                0.01155,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "anchors",
+          "title": "Условные проушины и крепёж",
+          "instances": [
+            {
+              "id": "rear-center-lap-buckle-eye",
+              "partId": "body.structure.rear_belt_buckle_eye",
+              "position": [
+                0.01155,
+                0.14835,
+                -2.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-buckle-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                0.01155,
+                0.1507,
+                -2.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.17,
+                0.03,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-lap-eye",
+              "partId": "body.structure.rear_center_lap_wide_eye",
+              "position": [
+                -0.21845,
+                0.14835,
+                -2.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-lap-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                -0.21845,
+                0.1507,
+                -2.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0.03,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lap",
+          "title": "Поясная лента",
+          "instances": [
+            {
+              "id": "rear-center-lap-ribbon",
+              "partId": "body.structure.rear_center_lap_ribbon",
+              "position": [
+                -0.21845,
+                0.28,
+                -2.25
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.07,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tongue",
+          "title": "Наружный язычок-регулятор",
+          "instances": [
+            {
+              "id": "rear-center-lap-tongue",
+              "partId": "body.structure.rear_center_lap_tongue",
+              "position": [
+                -0.21845,
+                0.382,
+                -2.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-tongue-trim",
+              "partId": "body.structure.rear_center_lap_tongue_trim",
+              "position": [
+                -0.21845,
+                0.382,
+                -2.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.12,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-center-lap-buckle-strap",
+        "rear-center-lap-housing",
+        "rear-center-lap-bezel",
+        "rear-center-lap-button",
+        "rear-center-lap-collar",
+        "rear-center-lap-buckle-eye",
+        "rear-center-lap-buckle-bolt",
+        "rear-center-lap-lap-eye",
+        "rear-center-lap-lap-bolt",
+        "rear-center-lap-ribbon",
+        "rear-center-lap-tongue",
+        "rear-center-lap-tongue-trim"
+      ]
+    },
+    {
+      "id": "body_rear_center_lap_mounted",
+      "title": "Центральный поясной ремень в задней подушке",
+      "subtitle": "Поясная лента · замок · регулятор · проушины",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция центрального поясного ремня Toyota Raum EXZ10. В каталожных предложениях встречается 73350-46010-B0/C0; точная комплектация, форма, размеры, материал и позиции крепления не подтверждены. Лента, мягкая стойка отдельного замка, внешняя форма регулятора с отверстиями и широкая проушина показаны оценочно; чёрный корпус, накладки, красная кнопка, проушина стойки и условный болт переиспользованы из предыдущих визуальных сборок. Пряжка и ремень показаны расстёгнутыми; рабочие механизмы, прочность, электроника и ремонт не моделировались. Не заводская CAD, не руководство по изготовлению или установке; проверять по VIN и руководству Toyota.",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=10",
+        "https://www.farpost.ru/zapchasti/%2B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%2B%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8/model/toyota%2Braum/engine/5efe/?query=%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0+%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8%2C+%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C+%D0%B2+%D1%81%D0%B1%D0%BE%D1%80%D0%B5"
+      ],
+      "direction": [
+        1.4,
+        1.0,
+        1.3
+      ],
+      "groups": [
+        {
+          "id": "buckle",
+          "title": "Отдельный центральный замок и мягкая стойка",
+          "instances": [
+            {
+              "id": "rear-center-lap-buckle-strap",
+              "partId": "body.structure.rear_center_lap_buckle_strap",
+              "position": [
+                0.01155,
+                0.28,
+                -2.25
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.07,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-housing",
+              "partId": "body.structure.rear_belt_buckle_housing",
+              "position": [
+                0.01155,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-bezel",
+              "partId": "body.structure.rear_belt_buckle_bezel",
+              "position": [
+                0.01155,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-button",
+              "partId": "body.structure.rear_belt_buckle_button",
+              "position": [
+                0.01155,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.13,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-collar",
+              "partId": "body.structure.rear_belt_buckle_collar",
+              "position": [
+                0.01155,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "anchors",
+          "title": "Условные проушины и крепёж",
+          "instances": [
+            {
+              "id": "rear-center-lap-buckle-eye",
+              "partId": "body.structure.rear_belt_buckle_eye",
+              "position": [
+                0.01155,
+                0.14835,
+                -2.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-buckle-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                0.01155,
+                0.1507,
+                -2.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.17,
+                0.03,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-lap-eye",
+              "partId": "body.structure.rear_center_lap_wide_eye",
+              "position": [
+                -0.21845,
+                0.14835,
+                -2.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-lap-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                -0.21845,
+                0.1507,
+                -2.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0.03,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lap",
+          "title": "Поясная лента",
+          "instances": [
+            {
+              "id": "rear-center-lap-ribbon",
+              "partId": "body.structure.rear_center_lap_ribbon",
+              "position": [
+                -0.21845,
+                0.28,
+                -2.25
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.07,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tongue",
+          "title": "Наружный язычок-регулятор",
+          "instances": [
+            {
+              "id": "rear-center-lap-tongue",
+              "partId": "body.structure.rear_center_lap_tongue",
+              "position": [
+                -0.21845,
+                0.382,
+                -2.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-tongue-trim",
+              "partId": "body.structure.rear_center_lap_tongue_trim",
+              "position": [
+                -0.21845,
+                0.382,
+                -2.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.12,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "seat-context",
+          "title": "Подушка, каркас, тканевый чехол и пол",
+          "instances": [
+            {
+              "id": "existing-seat-frame",
+              "partId": "body.structure.rear_seat_cushion_frame",
+              "position": [
+                -0.10345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0.05
+              ]
+            },
+            {
+              "id": "existing-seat-pad",
+              "partId": "body.structure.rear_seat_cushion_pad",
+              "position": [
+                -0.10345,
+                0.313,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.2,
+                0.05
+              ]
+            },
+            {
+              "id": "existing-seat-cover",
+              "partId": "body.structure.rear_seat_cushion_cover",
+              "position": [
+                -0.10345,
+                0.313,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.2,
+                0.05
+              ]
+            },
+            {
+              "id": "existing-seat-floor",
+              "partId": "body.structure.floor_center_pan",
+              "position": [
+                -0.10345,
+                0.11675,
+                -2.0779
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0.05
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-center-lap-buckle-strap",
+        "rear-center-lap-housing",
+        "rear-center-lap-bezel",
+        "rear-center-lap-button",
+        "rear-center-lap-collar",
+        "rear-center-lap-buckle-eye",
+        "rear-center-lap-buckle-bolt",
+        "rear-center-lap-lap-eye",
+        "rear-center-lap-lap-bolt",
+        "rear-center-lap-ribbon",
+        "rear-center-lap-tongue",
+        "rear-center-lap-tongue-trim",
+        "existing-seat-pad",
+        "existing-seat-cover"
+      ]
+    },
+    {
+      "id": "body_rear_seat_with_all_buckles",
+      "title": "Задний диван со всеми тремя замками и центральным ремнём",
+      "subtitle": "Поясная лента · замок · регулятор · проушины",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция центрального поясного ремня Toyota Raum EXZ10. В каталожных предложениях встречается 73350-46010-B0/C0; точная комплектация, форма, размеры, материал и позиции крепления не подтверждены. Лента, мягкая стойка отдельного замка, внешняя форма регулятора с отверстиями и широкая проушина показаны оценочно; чёрный корпус, накладки, красная кнопка, проушина стойки и условный болт переиспользованы из предыдущих визуальных сборок. Пряжка и ремень показаны расстёгнутыми; рабочие механизмы, прочность, электроника и ремонт не моделировались. Не заводская CAD, не руководство по изготовлению или установке; проверять по VIN и руководству Toyota.",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=10",
+        "https://www.farpost.ru/zapchasti/%2B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%2B%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8/model/toyota%2Braum/engine/5efe/?query=%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0+%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8%2C+%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C+%D0%B2+%D1%81%D0%B1%D0%BE%D1%80%D0%B5"
+      ],
+      "direction": [
+        1.4,
+        1.0,
+        1.3
+      ],
+      "groups": [
+        {
+          "id": "buckle",
+          "title": "Отдельный центральный замок и мягкая стойка",
+          "instances": [
+            {
+              "id": "rear-center-lap-buckle-strap",
+              "partId": "body.structure.rear_center_lap_buckle_strap",
+              "position": [
+                0.01155,
+                0.28,
+                -2.25
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.07,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-housing",
+              "partId": "body.structure.rear_belt_buckle_housing",
+              "position": [
+                0.01155,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-bezel",
+              "partId": "body.structure.rear_belt_buckle_bezel",
+              "position": [
+                0.01155,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-button",
+              "partId": "body.structure.rear_belt_buckle_button",
+              "position": [
+                0.01155,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.13,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-collar",
+              "partId": "body.structure.rear_belt_buckle_collar",
+              "position": [
+                0.01155,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "anchors",
+          "title": "Условные проушины и крепёж",
+          "instances": [
+            {
+              "id": "rear-center-lap-buckle-eye",
+              "partId": "body.structure.rear_belt_buckle_eye",
+              "position": [
+                0.01155,
+                0.14835,
+                -2.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-buckle-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                0.01155,
+                0.1507,
+                -2.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.17,
+                0.03,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-lap-eye",
+              "partId": "body.structure.rear_center_lap_wide_eye",
+              "position": [
+                -0.21845,
+                0.14835,
+                -2.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-lap-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                -0.21845,
+                0.1507,
+                -2.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0.03,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lap",
+          "title": "Поясная лента",
+          "instances": [
+            {
+              "id": "rear-center-lap-ribbon",
+              "partId": "body.structure.rear_center_lap_ribbon",
+              "position": [
+                -0.21845,
+                0.28,
+                -2.25
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.07,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tongue",
+          "title": "Наружный язычок-регулятор",
+          "instances": [
+            {
+              "id": "rear-center-lap-tongue",
+              "partId": "body.structure.rear_center_lap_tongue",
+              "position": [
+                -0.21845,
+                0.382,
+                -2.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-tongue-trim",
+              "partId": "body.structure.rear_center_lap_tongue_trim",
+              "position": [
+                -0.21845,
+                0.382,
+                -2.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.12,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-rh-housing",
+          "title": "Правая сторона · Корпус, накладки и красная кнопка",
+          "instances": [
+            {
+              "id": "rear-belt-buckle-rh-housing",
+              "partId": "body.structure.rear_belt_buckle_housing",
+              "position": [
+                0.07255,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-buckle-rh-bezel",
+              "partId": "body.structure.rear_belt_buckle_bezel",
+              "position": [
+                0.07255,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-buckle-rh-button",
+              "partId": "body.structure.rear_belt_buckle_button",
+              "position": [
+                0.07255,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.13,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-buckle-rh-collar",
+              "partId": "body.structure.rear_belt_buckle_collar",
+              "position": [
+                0.07255,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-rh-stalk",
+          "title": "Правая сторона · Мягкая текстильная стойка",
+          "instances": [
+            {
+              "id": "rear-belt-buckle-rh-strap",
+              "partId": "body.structure.rear_belt_buckle_strap",
+              "position": [
+                0.07255,
+                0.28,
+                -2.334
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-rh-eye",
+          "title": "Правая сторона · Металлическая проушина",
+          "instances": [
+            {
+              "id": "rear-belt-buckle-rh-eye",
+              "partId": "body.structure.rear_belt_buckle_eye",
+              "position": [
+                0.07255,
+                0.1599,
+                -2.304
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                -0.06,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-rh-fasteners",
+          "title": "Правая сторона · Условный крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-buckle-rh-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                0.07255,
+                0.16225,
+                -2.304
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-lh-housing",
+          "title": "Левая сторона · Корпус, накладки и красная кнопка",
+          "instances": [
+            {
+              "id": "rear-belt-buckle-lh-housing",
+              "partId": "body.structure.rear_belt_buckle_housing",
+              "position": [
+                -0.27945,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-buckle-lh-bezel",
+              "partId": "body.structure.rear_belt_buckle_bezel",
+              "position": [
+                -0.27945,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-buckle-lh-button",
+              "partId": "body.structure.rear_belt_buckle_button",
+              "position": [
+                -0.27945,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.13,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-buckle-lh-collar",
+              "partId": "body.structure.rear_belt_buckle_collar",
+              "position": [
+                -0.27945,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-lh-stalk",
+          "title": "Левая сторона · Мягкая текстильная стойка",
+          "instances": [
+            {
+              "id": "rear-belt-buckle-lh-strap",
+              "partId": "body.structure.rear_belt_buckle_strap",
+              "position": [
+                -0.27945,
+                0.28,
+                -2.334
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-lh-eye",
+          "title": "Левая сторона · Металлическая проушина",
+          "instances": [
+            {
+              "id": "rear-belt-buckle-lh-eye",
+              "partId": "body.structure.rear_belt_buckle_eye",
+              "position": [
+                -0.27945,
+                0.1599,
+                -2.304
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.06,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-lh-fasteners",
+          "title": "Левая сторона · Условный крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-buckle-lh-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                -0.27945,
+                0.16225,
+                -2.304
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-rh-cover-clip",
+          "title": "Правая спинка · Клипсы обивки",
+          "instances": [
+            {
+              "id": "rear-seat-retainer-rh-edge--1-210",
+              "partId": "body.structure.rear_seat_retainer_cover_clip",
+              "position": [
+                0.07555,
+                0.54573731,
+                -2.46617255
+              ],
+              "rotation": [
+                -1.7802358370342162,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.035,
+                -0.13
+              ]
+            },
+            {
+              "id": "rear-seat-retainer-rh-edge--1-350",
+              "partId": "body.structure.rear_seat_retainer_cover_clip",
+              "position": [
+                0.07555,
+                0.68268932,
+                -2.49522685
+              ],
+              "rotation": [
+                -1.7802358370342162,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.035,
+                -0.13
+              ]
+            },
+            {
+              "id": "rear-seat-retainer-rh-edge-1-210",
+              "partId": "body.structure.rear_seat_retainer_cover_clip",
+              "position": [
+                0.38355,
+                0.54573728,
+                -2.46617273
+              ],
+              "rotation": [
+                -1.7802358370342162,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.035,
+                -0.13
+              ]
+            },
+            {
+              "id": "rear-seat-retainer-rh-edge-1-350",
+              "partId": "body.structure.rear_seat_retainer_cover_clip",
+              "position": [
+                0.38355,
+                0.68268934,
+                -2.49522675
+              ],
+              "rotation": [
+                -1.7802358370342162,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.035,
+                -0.13
+              ]
+            },
+            {
+              "id": "rear-seat-retainer-rh-top",
+              "partId": "body.structure.rear_seat_retainer_cover_clip",
+              "position": [
+                0.22955,
+                0.812863,
+                -2.52250248
+              ],
+              "rotation": [
+                -1.7802358370342162,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.035,
+                -0.13
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-rh-lower-clip",
+          "title": "Правая спинка · Нижние клипсы",
+          "instances": [
+            {
+              "id": "rear-seat-retainer-rh-lower--1",
+              "partId": "body.structure.rear_seat_retainer_lower_clip",
+              "position": [
+                0.07555,
+                0.46950996,
+                -2.4496348
+              ],
+              "rotation": [
+                -1.7802358370342162,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.035,
+                -0.13
+              ]
+            },
+            {
+              "id": "rear-seat-retainer-rh-lower-1",
+              "partId": "body.structure.rear_seat_retainer_lower_clip",
+              "position": [
+                0.38355,
+                0.4695099,
+                -2.44963505
+              ],
+              "rotation": [
+                -1.7802358370342162,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.035,
+                -0.13
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-lh-cover-clip",
+          "title": "Левая спинка · Клипсы обивки",
+          "instances": [
+            {
+              "id": "rear-seat-retainer-lh-edge--1-205",
+              "partId": "body.structure.rear_seat_retainer_cover_clip",
+              "position": [
+                -0.59245,
+                0.540997,
+                -2.46442531
+              ],
+              "rotation": [
+                -1.7802358370342162,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.035,
+                -0.13
+              ]
+            },
+            {
+              "id": "rear-seat-retainer-lh-edge--1-300",
+              "partId": "body.structure.rear_seat_retainer_cover_clip",
+              "position": [
+                -0.59245,
+                0.6339194,
+                -2.48418456
+              ],
+              "rotation": [
+                -1.7802358370342162,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.035,
+                -0.13
+              ]
+            },
+            {
+              "id": "rear-seat-retainer-lh-edge--1-390",
+              "partId": "body.structure.rear_seat_retainer_cover_clip",
+              "position": [
+                -0.59245,
+                0.72198195,
+                -2.5027589
+              ],
+              "rotation": [
+                -1.7802358370342162,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.035,
+                -0.13
+              ]
+            },
+            {
+              "id": "rear-seat-retainer-lh-edge-1-205",
+              "partId": "body.structure.rear_seat_retainer_cover_clip",
+              "position": [
+                -0.05245,
+                0.54099699,
+                -2.46442534
+              ],
+              "rotation": [
+                -1.7802358370342162,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.035,
+                -0.13
+              ]
+            },
+            {
+              "id": "rear-seat-retainer-lh-edge-1-300",
+              "partId": "body.structure.rear_seat_retainer_cover_clip",
+              "position": [
+                -0.05245,
+                0.6339194,
+                -2.48418456
+              ],
+              "rotation": [
+                -1.7802358370342162,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.035,
+                -0.13
+              ]
+            },
+            {
+              "id": "rear-seat-retainer-lh-edge-1-390",
+              "partId": "body.structure.rear_seat_retainer_cover_clip",
+              "position": [
+                -0.05245,
+                0.721982,
+                -2.50275868
+              ],
+              "rotation": [
+                -1.7802358370342162,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.035,
+                -0.13
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-lh-lower-clip",
+          "title": "Левая спинка · Нижние клипсы",
+          "instances": [
+            {
+              "id": "rear-seat-retainer-lh-lower--1",
+              "partId": "body.structure.rear_seat_retainer_lower_clip",
+              "position": [
+                -0.59245,
+                0.4696297,
+                -2.44907144
+              ],
+              "rotation": [
+                -1.7802358370342162,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.035,
+                -0.13
+              ]
+            },
+            {
+              "id": "rear-seat-retainer-lh-lower-1",
+              "partId": "body.structure.rear_seat_retainer_lower_clip",
+              "position": [
+                -0.05245,
+                0.46962957,
+                -2.44907207
+              ],
+              "rotation": [
+                -1.7802358370342162,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.035,
+                -0.13
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-lh-silencer",
+          "title": "Левая спинка · Противошумная прокладка",
+          "instances": [
+            {
+              "id": "rear-seat-retainer-lh-silencer",
+              "partId": "body.structure.rear_seat_retainer_silencer",
+              "position": [
+                -0.36045,
+                0.62097634,
+                -2.47774057
+              ],
+              "rotation": [
+                -0.20943951023931956,
+                0,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0,
+                -0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-rh-inner-cover",
+          "title": "Правый внутренний · Полый пластиковый кожух",
+          "instances": [
+            {
+              "id": "rear-seat-control-rh-inner-cover",
+              "partId": "body.structure.rear_seat_control_rh_inner_cover",
+              "position": [
+                0.08555,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-rh-inner-fasteners",
+          "title": "Правый внутренний · Винты кожуха",
+          "instances": [
+            {
+              "id": "rear-seat-control-rh-inner-screw-0",
+              "partId": "body.structure.rear_seat_control_screw",
+              "position": [
+                0.08555,
+                0.33790086,
+                -2.4125151
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.16,
+                0.02,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-control-rh-inner-screw-1",
+              "partId": "body.structure.rear_seat_control_screw",
+              "position": [
+                0.08555,
+                0.36190086,
+                -2.3905151
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.16,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-rh-outer-cover",
+          "title": "Правый наружный · Полый пластиковый кожух",
+          "instances": [
+            {
+              "id": "rear-seat-control-rh-outer-cover",
+              "partId": "body.structure.rear_seat_control_rh_outer_cover",
+              "position": [
+                0.37355,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-rh-outer-fasteners",
+          "title": "Правый наружный · Винты кожуха",
+          "instances": [
+            {
+              "id": "rear-seat-control-rh-outer-screw-0",
+              "partId": "body.structure.rear_seat_control_screw",
+              "position": [
+                0.37355,
+                0.33590086,
+                -2.4125151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.16,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-rh-outer-controls",
+          "title": "Правый наружный · Рукоятка, ось, гайка",
+          "instances": [
+            {
+              "id": "rear-seat-control-rh-outer-lever",
+              "partId": "body.structure.rear_seat_control_lever",
+              "position": [
+                0.37355,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.19,
+                0.035,
+                0.045
+              ]
+            },
+            {
+              "id": "rear-seat-control-rh-outer-shaft",
+              "partId": "body.structure.rear_seat_control_shaft",
+              "position": [
+                0.37355,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-control-rh-outer-nut",
+              "partId": "body.structure.rear_seat_control_nut",
+              "position": [
+                0.37355,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.23,
+                0,
+                0.015
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-lh-outer-cover",
+          "title": "Левый наружный · Полый пластиковый кожух",
+          "instances": [
+            {
+              "id": "rear-seat-control-lh-outer-cover",
+              "partId": "body.structure.rear_seat_control_lh_outer_cover",
+              "position": [
+                -0.58245,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-lh-outer-fasteners",
+          "title": "Левый наружный · Винты кожуха",
+          "instances": [
+            {
+              "id": "rear-seat-control-lh-outer-screw-0",
+              "partId": "body.structure.rear_seat_control_screw",
+              "position": [
+                -0.58245,
+                0.33590086,
+                -2.4125151
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.16,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-lh-outer-controls",
+          "title": "Левый наружный · Рукоятка, ось, гайка",
+          "instances": [
+            {
+              "id": "rear-seat-control-lh-outer-lever",
+              "partId": "body.structure.rear_seat_control_lever",
+              "position": [
+                -0.58245,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.19,
+                0.035,
+                0.045
+              ]
+            },
+            {
+              "id": "rear-seat-control-lh-outer-shaft",
+              "partId": "body.structure.rear_seat_control_shaft",
+              "position": [
+                -0.58245,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-control-lh-outer-nut",
+              "partId": "body.structure.rear_seat_control_nut",
+              "position": [
+                -0.58245,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                3.141592653589793
+              ],
+              "explode": [
+                -0.23,
+                0,
+                0.015
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-rh-pipe",
+          "title": "Правая спинка · Соединительная трубка",
+          "instances": [
+            {
+              "id": "rear-seat-control-pipe-rh",
+              "partId": "body.structure.rear_seat_control_pipe_rh",
+              "position": [
+                0.09615,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.08,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-rh-inner-upper",
+          "title": "Правый внутренний · Верхний рычаг с двумя крепёжными отверстиями",
+          "instances": [
+            {
+              "id": "rear-seat-adjuster-rh-inner-upper",
+              "partId": "body.structure.rear_seat_adjuster_rh_inner_upper",
+              "position": [
+                0.07555,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.14,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-rh-inner-lower",
+          "title": "Правый внутренний · Нижняя опора с монтажной площадкой",
+          "instances": [
+            {
+              "id": "rear-seat-adjuster-rh-inner-lower",
+              "partId": "body.structure.rear_seat_adjuster_rh_inner_lower",
+              "position": [
+                0.07555,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                -0.12,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-rh-inner-pivot",
+          "title": "Правый внутренний · Осевая заклёпка (условная)",
+          "instances": [
+            {
+              "id": "rear-seat-adjuster-rh-inner-pivot",
+              "partId": "body.structure.rear_seat_adjuster_pivot",
+              "position": [
+                0.09075,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0,
+                0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-rh-inner-fasteners",
+          "title": "Правый внутренний · Штатные верхние и нижние болты",
+          "instances": [
+            {
+              "id": "rear-seat-adjuster-rh-inner-upper-bolt-0",
+              "partId": "body.structure.rear_seat_adjuster_upper_bolt",
+              "position": [
+                0.08765,
+                0.37622575,
+                -2.39790956
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-adjuster-rh-inner-upper-bolt-1",
+              "partId": "body.structure.rear_seat_adjuster_upper_bolt",
+              "position": [
+                0.08765,
+                0.42513313,
+                -2.40830515
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-adjuster-rh-inner-floor-bolt-0",
+              "partId": "body.structure.rear_seat_adjuster_floor_bolt",
+              "position": [
+                0.09355,
+                0.1703,
+                -2.49
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.095,
+                -0.05
+              ]
+            },
+            {
+              "id": "rear-seat-adjuster-rh-inner-floor-bolt-1",
+              "partId": "body.structure.rear_seat_adjuster_floor_bolt",
+              "position": [
+                0.09355,
+                0.1703,
+                -2.456
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.095,
+                -0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-rh-outer-upper",
+          "title": "Правый наружный · Верхний рычаг с двумя крепёжными отверстиями",
+          "instances": [
+            {
+              "id": "rear-seat-adjuster-rh-outer-upper",
+              "partId": "body.structure.rear_seat_adjuster_rh_outer_upper",
+              "position": [
+                0.38355,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.14,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-rh-outer-lower",
+          "title": "Правый наружный · Нижняя опора с монтажной площадкой",
+          "instances": [
+            {
+              "id": "rear-seat-adjuster-rh-outer-lower",
+              "partId": "body.structure.rear_seat_adjuster_rh_outer_lower",
+              "position": [
+                0.38355,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                -0.12,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-rh-outer-pivot",
+          "title": "Правый наружный · Осевая заклёпка (условная)",
+          "instances": [
+            {
+              "id": "rear-seat-adjuster-rh-outer-pivot",
+              "partId": "body.structure.rear_seat_adjuster_pivot",
+              "position": [
+                0.36835,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0,
+                0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-rh-outer-fasteners",
+          "title": "Правый наружный · Штатные верхние и нижние болты",
+          "instances": [
+            {
+              "id": "rear-seat-adjuster-rh-outer-upper-bolt-0",
+              "partId": "body.structure.rear_seat_adjuster_upper_bolt",
+              "position": [
+                0.37145,
+                0.37622575,
+                -2.39790956
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-adjuster-rh-outer-upper-bolt-1",
+              "partId": "body.structure.rear_seat_adjuster_upper_bolt",
+              "position": [
+                0.37145,
+                0.42513313,
+                -2.40830515
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-adjuster-rh-outer-floor-bolt-0",
+              "partId": "body.structure.rear_seat_adjuster_floor_bolt",
+              "position": [
+                0.36555,
+                0.1703,
+                -2.49
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.095,
+                -0.05
+              ]
+            },
+            {
+              "id": "rear-seat-adjuster-rh-outer-floor-bolt-1",
+              "partId": "body.structure.rear_seat_adjuster_floor_bolt",
+              "position": [
+                0.36555,
+                0.1703,
+                -2.456
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.095,
+                -0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-lh-inner-upper",
+          "title": "Левый внутренний · Верхний рычаг с двумя крепёжными отверстиями",
+          "instances": [
+            {
+              "id": "rear-seat-adjuster-lh-inner-upper",
+              "partId": "body.structure.rear_seat_adjuster_lh_inner_upper",
+              "position": [
+                -0.05245,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.14,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-lh-inner-lower",
+          "title": "Левый внутренний · Нижняя опора с монтажной площадкой",
+          "instances": [
+            {
+              "id": "rear-seat-adjuster-lh-inner-lower",
+              "partId": "body.structure.rear_seat_adjuster_lh_inner_lower",
+              "position": [
+                -0.05245,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                -0.12,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-lh-inner-pivot",
+          "title": "Левый внутренний · Осевая заклёпка (условная)",
+          "instances": [
+            {
+              "id": "rear-seat-adjuster-lh-inner-pivot",
+              "partId": "body.structure.rear_seat_adjuster_pivot",
+              "position": [
+                -0.06765,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0,
+                0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-lh-inner-fasteners",
+          "title": "Левый внутренний · Штатные верхние и нижние болты",
+          "instances": [
+            {
+              "id": "rear-seat-adjuster-lh-inner-upper-bolt-0",
+              "partId": "body.structure.rear_seat_adjuster_upper_bolt",
+              "position": [
+                -0.06455,
+                0.37622575,
+                -2.39790956
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-adjuster-lh-inner-upper-bolt-1",
+              "partId": "body.structure.rear_seat_adjuster_upper_bolt",
+              "position": [
+                -0.06455,
+                0.42513313,
+                -2.40830515
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-adjuster-lh-inner-floor-bolt-0",
+              "partId": "body.structure.rear_seat_adjuster_floor_bolt",
+              "position": [
+                -0.06675,
+                0.1703,
+                -2.49
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.095,
+                -0.05
+              ]
+            },
+            {
+              "id": "rear-seat-adjuster-lh-inner-floor-bolt-1",
+              "partId": "body.structure.rear_seat_adjuster_floor_bolt",
+              "position": [
+                -0.06675,
+                0.1703,
+                -2.456
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.095,
+                -0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-lh-outer-upper",
+          "title": "Левый наружный · Верхний рычаг с двумя крепёжными отверстиями",
+          "instances": [
+            {
+              "id": "rear-seat-adjuster-lh-outer-upper",
+              "partId": "body.structure.rear_seat_adjuster_lh_outer_upper",
+              "position": [
+                -0.59245,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.14,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-lh-outer-lower",
+          "title": "Левый наружный · Нижняя опора с монтажной площадкой",
+          "instances": [
+            {
+              "id": "rear-seat-adjuster-lh-outer-lower",
+              "partId": "body.structure.rear_seat_adjuster_lh_outer_lower",
+              "position": [
+                -0.59245,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                -0.12,
+                -0.08
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-lh-outer-pivot",
+          "title": "Левый наружный · Осевая заклёпка (условная)",
+          "instances": [
+            {
+              "id": "rear-seat-adjuster-lh-outer-pivot",
+              "partId": "body.structure.rear_seat_adjuster_pivot",
+              "position": [
+                -0.57725,
+                0.34990086,
+                -2.4015151
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.13,
+                0,
+                0.025
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-lh-outer-fasteners",
+          "title": "Левый наружный · Штатные верхние и нижние болты",
+          "instances": [
+            {
+              "id": "rear-seat-adjuster-lh-outer-upper-bolt-0",
+              "partId": "body.structure.rear_seat_adjuster_upper_bolt",
+              "position": [
+                -0.58035,
+                0.37622575,
+                -2.39790956
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-adjuster-lh-outer-upper-bolt-1",
+              "partId": "body.structure.rear_seat_adjuster_upper_bolt",
+              "position": [
+                -0.58035,
+                0.42513313,
+                -2.40830515
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.04,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-adjuster-lh-outer-floor-bolt-0",
+              "partId": "body.structure.rear_seat_adjuster_floor_bolt",
+              "position": [
+                -0.57445,
+                0.1703,
+                -2.49
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.095,
+                -0.05
+              ]
+            },
+            {
+              "id": "rear-seat-adjuster-lh-outer-floor-bolt-1",
+              "partId": "body.structure.rear_seat_adjuster_floor_bolt",
+              "position": [
+                -0.57445,
+                0.1703,
+                -2.456
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.095,
+                -0.05
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-rh-guides",
+          "title": "Правый подголовник · Штатные направляющие: с фиксатором и без",
+          "instances": [
+            {
+              "id": "rear-headrest-guide-lock-rh",
+              "partId": "body.structure.front_headrest_guide_lock",
+              "position": [
+                0.15955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-headrest-guide-plain-rh",
+              "partId": "body.structure.front_headrest_guide_plain",
+              "position": [
+                0.29955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-rh-control",
+          "title": "Правый подголовник · Кнопка (внутренняя деталь направляющей)",
+          "instances": [
+            {
+              "id": "rear-headrest-button-rh",
+              "partId": "body.structure.front_headrest_button",
+              "position": [
+                0.15955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.065,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-rh-stay",
+          "title": "Правый подголовник · П-образная опора и два стержня",
+          "instances": [
+            {
+              "id": "rear-headrest-stay-rh",
+              "partId": "body.structure.rear_headrest_stay",
+              "position": [
+                0.22955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                -0.16
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-rh-pad",
+          "title": "Правый подголовник · Мягкая подушка с каналом опоры",
+          "instances": [
+            {
+              "id": "rear-headrest-pad-rh",
+              "partId": "body.structure.rear_headrest_pad",
+              "position": [
+                0.22955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-rh-cover",
+          "title": "Правый подголовник · Полый тканевый чехол",
+          "instances": [
+            {
+              "id": "rear-headrest-cover-rh",
+              "partId": "body.structure.rear_headrest_cover",
+              "position": [
+                0.22955,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0.15
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-lh-guides",
+          "title": "Левый подголовник · Штатные направляющие: с фиксатором и без",
+          "instances": [
+            {
+              "id": "rear-headrest-guide-lock-lh",
+              "partId": "body.structure.front_headrest_guide_lock",
+              "position": [
+                -0.50845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.085,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-headrest-guide-plain-lh",
+              "partId": "body.structure.front_headrest_guide_plain",
+              "position": [
+                -0.36845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.085,
+                0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-lh-control",
+          "title": "Левый подголовник · Кнопка (внутренняя деталь направляющей)",
+          "instances": [
+            {
+              "id": "rear-headrest-button-lh",
+              "partId": "body.structure.front_headrest_button",
+              "position": [
+                -0.50845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.065,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-lh-stay",
+          "title": "Левый подголовник · П-образная опора и два стержня",
+          "instances": [
+            {
+              "id": "rear-headrest-stay-lh",
+              "partId": "body.structure.rear_headrest_stay",
+              "position": [
+                -0.43845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.1,
+                -0.16
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-lh-pad",
+          "title": "Левый подголовник · Мягкая подушка с каналом опоры",
+          "instances": [
+            {
+              "id": "rear-headrest-pad-lh",
+              "partId": "body.structure.rear_headrest_pad",
+              "position": [
+                -0.43845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-lh-cover",
+          "title": "Левый подголовник · Полый тканевый чехол",
+          "instances": [
+            {
+              "id": "rear-headrest-cover-lh",
+              "partId": "body.structure.rear_headrest_cover",
+              "position": [
+                -0.43845,
+                0.604,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.24,
+                0.15
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-base-seat-frame",
+          "title": "Проволочный каркас",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-frame",
+              "partId": "body.structure.rear_seat_cushion_frame",
+              "position": [
+                -0.10345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-base-seat-support",
+          "title": "Опорные проволоки",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-spring-0",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.50345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.2,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-1",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.40345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-2",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.30345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-3",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.20345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.05,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-4",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.10345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.0,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-5",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                -0.00345,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.05,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-6",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                0.09655,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-7",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                0.19655,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.09,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-spring-8",
+              "partId": "body.structure.rear_seat_cushion_spring",
+              "position": [
+                0.29655,
+                0.238,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.2,
+                0.09,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-base-seat-loops",
+          "title": "П-образные скобы каркаса",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-frame-loop-lh",
+              "partId": "body.structure.rear_seat_cushion_frame_loop",
+              "position": [
+                -0.42345,
+                0.209,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08959999999999999,
+                -0.15,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-frame-loop-rh",
+              "partId": "body.structure.rear_seat_cushion_frame_loop",
+              "position": [
+                0.21655,
+                0.209,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08959999999999999,
+                -0.15,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-base-seat-hooks",
+          "title": "Два фиксатора в поперечине пола",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-lock-hook-lh",
+              "partId": "body.structure.rear_seat_cushion_lock_hook",
+              "position": [
+                -0.42345,
+                0.19,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1056,
+                -0.25,
+                0
+              ]
+            },
+            {
+              "id": "rear-seat-cushion-lock-hook-rh",
+              "partId": "body.structure.rear_seat_cushion_lock_hook",
+              "position": [
+                0.21655,
+                0.19,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1056,
+                -0.25,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-base-seat-pad",
+          "title": "Формованная сплошная подушка",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-pad",
+              "partId": "body.structure.rear_seat_cushion_pad",
+              "position": [
+                -0.10345,
+                0.313,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.18,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-base-seat-cover",
+          "title": "Серый тканевый чехол",
+          "instances": [
+            {
+              "id": "rear-seat-cushion-cover",
+              "partId": "body.structure.rear_seat_cushion_cover",
+              "position": [
+                -0.10345,
+                0.313,
+                -2.128
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.36,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-base-seat-rh-frame",
+          "title": "Правая узкая · Каркас спинки",
+          "instances": [
+            {
+              "id": "rear-seat-back-frame-rh",
+              "partId": "body.structure.rear_seat_back_frame_rh",
+              "position": [
+                0.22955,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-base-seat-rh-support",
+          "title": "Правая узкая · Поперечные опорные проволоки",
+          "instances": [
+            {
+              "id": "rear-seat-back-spring-rh-0",
+              "partId": "body.structure.rear_seat_back_spring_rh",
+              "position": [
+                0.22955,
+                0.4918314,
+                -2.4071472
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.12
+              ]
+            },
+            {
+              "id": "rear-seat-back-spring-rh-1",
+              "partId": "body.structure.rear_seat_back_spring_rh",
+              "position": [
+                0.22955,
+                0.62094689,
+                -2.43459154
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.12
+              ]
+            },
+            {
+              "id": "rear-seat-back-spring-rh-2",
+              "partId": "body.structure.rear_seat_back_spring_rh",
+              "position": [
+                0.22955,
+                0.74614978,
+                -2.46120423
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-base-seat-rh-receivers",
+          "title": "Правая узкая · Полые трубки направляющих подголовника",
+          "instances": [
+            {
+              "id": "rear-seat-back-receiver-rh-0",
+              "partId": "body.structure.rear_seat_back_receiver",
+              "position": [
+                0.15955,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.17,
+                -0.04
+              ]
+            },
+            {
+              "id": "rear-seat-back-receiver-rh-1",
+              "partId": "body.structure.rear_seat_back_receiver",
+              "position": [
+                0.29955,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.17,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-base-seat-rh-pad",
+          "title": "Правая узкая · Формованная подушка спинки",
+          "instances": [
+            {
+              "id": "rear-seat-back-pad-rh",
+              "partId": "body.structure.rear_seat_back_pad_rh",
+              "position": [
+                0.22955,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-base-seat-rh-cover",
+          "title": "Правая узкая · Серый тканевый чехол спинки",
+          "instances": [
+            {
+              "id": "rear-seat-back-cover-rh",
+              "partId": "body.structure.rear_seat_back_cover_rh",
+              "position": [
+                0.22955,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.17,
+                0.33
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-base-seat-lh-frame",
+          "title": "Левая широкая · Каркас спинки",
+          "instances": [
+            {
+              "id": "rear-seat-back-frame-lh",
+              "partId": "body.structure.rear_seat_back_frame_lh",
+              "position": [
+                -0.32245,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0,
+                -0.2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-base-seat-lh-support",
+          "title": "Левая широкая · Поперечные опорные проволоки",
+          "instances": [
+            {
+              "id": "rear-seat-back-spring-lh-0",
+              "partId": "body.structure.rear_seat_back_spring_lh",
+              "position": [
+                -0.32245,
+                0.4918314,
+                -2.4071472
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.12
+              ]
+            },
+            {
+              "id": "rear-seat-back-spring-lh-1",
+              "partId": "body.structure.rear_seat_back_spring_lh",
+              "position": [
+                -0.32245,
+                0.62094689,
+                -2.43459154
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.12
+              ]
+            },
+            {
+              "id": "rear-seat-back-spring-lh-2",
+              "partId": "body.structure.rear_seat_back_spring_lh",
+              "position": [
+                -0.32245,
+                0.74614978,
+                -2.46120423
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.035,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-base-seat-lh-receivers",
+          "title": "Левая широкая · Полые трубки направляющих подголовника",
+          "instances": [
+            {
+              "id": "rear-seat-back-receiver-lh-0",
+              "partId": "body.structure.rear_seat_back_receiver",
+              "position": [
+                -0.50845,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                0.17,
+                -0.04
+              ]
+            },
+            {
+              "id": "rear-seat-back-receiver-lh-1",
+              "partId": "body.structure.rear_seat_back_receiver",
+              "position": [
+                -0.36845,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.06,
+                0.17,
+                -0.04
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-base-seat-lh-pad",
+          "title": "Левая широкая · Формованная подушка спинки",
+          "instances": [
+            {
+              "id": "rear-seat-back-pad-lh",
+              "partId": "body.structure.rear_seat_back_pad_lh",
+              "position": [
+                -0.32245,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.04,
+                0.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-seat-base-rear-base-seat-base-seat-base-seat-lh-cover",
+          "title": "Левая широкая · Серый тканевый чехол спинки",
+          "instances": [
+            {
+              "id": "rear-seat-back-cover-lh",
+              "partId": "body.structure.rear_seat_back_cover_lh",
+              "position": [
+                -0.32245,
+                0.6,
+                -2.377
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.17,
+                0.33
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-center-lap-buckle-strap",
+        "rear-center-lap-housing",
+        "rear-center-lap-bezel",
+        "rear-center-lap-button",
+        "rear-center-lap-collar",
+        "rear-center-lap-buckle-eye",
+        "rear-center-lap-buckle-bolt",
+        "rear-center-lap-lap-eye",
+        "rear-center-lap-lap-bolt",
+        "rear-center-lap-ribbon",
+        "rear-center-lap-tongue",
+        "rear-center-lap-tongue-trim",
+        "rear-belt-buckle-rh-housing",
+        "rear-belt-buckle-rh-bezel",
+        "rear-belt-buckle-rh-button",
+        "rear-belt-buckle-rh-collar",
+        "rear-belt-buckle-rh-strap",
+        "rear-belt-buckle-rh-eye",
+        "rear-belt-buckle-rh-bolt",
+        "rear-belt-buckle-lh-housing",
+        "rear-belt-buckle-lh-bezel",
+        "rear-belt-buckle-lh-button",
+        "rear-belt-buckle-lh-collar",
+        "rear-belt-buckle-lh-strap",
+        "rear-belt-buckle-lh-eye",
+        "rear-belt-buckle-lh-bolt",
+        "rear-seat-cushion-cover",
+        "rear-seat-cushion-lock-hook-lh",
+        "rear-seat-cushion-lock-hook-rh",
+        "rear-seat-back-cover-rh",
+        "rear-seat-back-cover-lh",
+        "rear-headrest-guide-lock-rh",
+        "rear-headrest-guide-plain-rh",
+        "rear-headrest-button-rh",
+        "rear-headrest-stay-rh",
+        "rear-headrest-cover-rh",
+        "rear-headrest-guide-lock-lh",
+        "rear-headrest-guide-plain-lh",
+        "rear-headrest-button-lh",
+        "rear-headrest-stay-lh",
+        "rear-headrest-cover-lh",
+        "rear-seat-adjuster-rh-inner-upper",
+        "rear-seat-adjuster-rh-inner-lower",
+        "rear-seat-adjuster-rh-inner-pivot",
+        "rear-seat-adjuster-rh-inner-upper-bolt-0",
+        "rear-seat-adjuster-rh-inner-upper-bolt-1",
+        "rear-seat-adjuster-rh-inner-floor-bolt-0",
+        "rear-seat-adjuster-rh-inner-floor-bolt-1",
+        "rear-seat-adjuster-rh-outer-upper",
+        "rear-seat-adjuster-rh-outer-lower",
+        "rear-seat-adjuster-rh-outer-pivot",
+        "rear-seat-adjuster-rh-outer-upper-bolt-0",
+        "rear-seat-adjuster-rh-outer-upper-bolt-1",
+        "rear-seat-adjuster-rh-outer-floor-bolt-0",
+        "rear-seat-adjuster-rh-outer-floor-bolt-1",
+        "rear-seat-adjuster-lh-inner-upper",
+        "rear-seat-adjuster-lh-inner-lower",
+        "rear-seat-adjuster-lh-inner-pivot",
+        "rear-seat-adjuster-lh-inner-upper-bolt-0",
+        "rear-seat-adjuster-lh-inner-upper-bolt-1",
+        "rear-seat-adjuster-lh-inner-floor-bolt-0",
+        "rear-seat-adjuster-lh-inner-floor-bolt-1",
+        "rear-seat-adjuster-lh-outer-upper",
+        "rear-seat-adjuster-lh-outer-lower",
+        "rear-seat-adjuster-lh-outer-pivot",
+        "rear-seat-adjuster-lh-outer-upper-bolt-0",
+        "rear-seat-adjuster-lh-outer-upper-bolt-1",
+        "rear-seat-adjuster-lh-outer-floor-bolt-0",
+        "rear-seat-adjuster-lh-outer-floor-bolt-1",
+        "rear-seat-control-rh-inner-cover",
+        "rear-seat-control-rh-inner-screw-0",
+        "rear-seat-control-rh-inner-screw-1",
+        "rear-seat-control-rh-outer-cover",
+        "rear-seat-control-rh-outer-screw-0",
+        "rear-seat-control-rh-outer-lever",
+        "rear-seat-control-rh-outer-shaft",
+        "rear-seat-control-rh-outer-nut",
+        "rear-seat-control-lh-outer-cover",
+        "rear-seat-control-lh-outer-screw-0",
+        "rear-seat-control-lh-outer-lever",
+        "rear-seat-control-lh-outer-shaft",
+        "rear-seat-control-lh-outer-nut",
+        "rear-seat-control-pipe-rh",
+        "rear-seat-retainer-rh-edge--1-210",
+        "rear-seat-retainer-rh-edge--1-350",
+        "rear-seat-retainer-rh-edge-1-210",
+        "rear-seat-retainer-rh-edge-1-350",
+        "rear-seat-retainer-rh-top",
+        "rear-seat-retainer-rh-lower--1",
+        "rear-seat-retainer-rh-lower-1",
+        "rear-seat-retainer-lh-edge--1-205",
+        "rear-seat-retainer-lh-edge--1-300",
+        "rear-seat-retainer-lh-edge--1-390",
+        "rear-seat-retainer-lh-edge-1-205",
+        "rear-seat-retainer-lh-edge-1-300",
+        "rear-seat-retainer-lh-edge-1-390",
+        "rear-seat-retainer-lh-lower--1",
+        "rear-seat-retainer-lh-lower-1"
+      ]
+    },
+    {
+      "id": "body_rear_restraints_complete",
+      "title": "Все три задних ремня",
+      "subtitle": "Поясная лента · замок · регулятор · проушины",
+      "group": "structure",
+      "description": "Оригинальная статическая учебная реконструкция центрального поясного ремня Toyota Raum EXZ10. В каталожных предложениях встречается 73350-46010-B0/C0; точная комплектация, форма, размеры, материал и позиции крепления не подтверждены. Лента, мягкая стойка отдельного замка, внешняя форма регулятора с отверстиями и широкая проушина показаны оценочно; чёрный корпус, накладки, красная кнопка, проушина стойки и условный болт переиспользованы из предыдущих визуальных сборок. Пряжка и ремень показаны расстёгнутыми; рабочие механизмы, прочность, электроника и ремонт не моделировались. Не заводская CAD, не руководство по изготовлению или установке; проверять по VIN и руководству Toyota.",
+      "sources": [
+        "https://static.e92.ru/upload/file/25229/534e0044dccf5/Toyota%20Raum_1997-2003.pdf#page=10",
+        "https://www.farpost.ru/zapchasti/%2B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%2B%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8/model/toyota%2Braum/engine/5efe/?query=%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0+%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8%2C+%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C+%D0%B2+%D1%81%D0%B1%D0%BE%D1%80%D0%B5"
+      ],
+      "direction": [
+        1.4,
+        1.0,
+        1.3
+      ],
+      "groups": [
+        {
+          "id": "buckle",
+          "title": "Отдельный центральный замок и мягкая стойка",
+          "instances": [
+            {
+              "id": "rear-center-lap-buckle-strap",
+              "partId": "body.structure.rear_center_lap_buckle_strap",
+              "position": [
+                0.01155,
+                0.28,
+                -2.25
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.07,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-housing",
+              "partId": "body.structure.rear_belt_buckle_housing",
+              "position": [
+                0.01155,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-bezel",
+              "partId": "body.structure.rear_belt_buckle_bezel",
+              "position": [
+                0.01155,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-button",
+              "partId": "body.structure.rear_belt_buckle_button",
+              "position": [
+                0.01155,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.13,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-collar",
+              "partId": "body.structure.rear_belt_buckle_collar",
+              "position": [
+                0.01155,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.15,
+                -0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "anchors",
+          "title": "Условные проушины и крепёж",
+          "instances": [
+            {
+              "id": "rear-center-lap-buckle-eye",
+              "partId": "body.structure.rear_belt_buckle_eye",
+              "position": [
+                0.01155,
+                0.14835,
+                -2.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-buckle-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                0.01155,
+                0.1507,
+                -2.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.17,
+                0.03,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-lap-eye",
+              "partId": "body.structure.rear_center_lap_wide_eye",
+              "position": [
+                -0.21845,
+                0.14835,
+                -2.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                -0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-lap-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                -0.21845,
+                0.1507,
+                -2.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.17,
+                0.03,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lap",
+          "title": "Поясная лента",
+          "instances": [
+            {
+              "id": "rear-center-lap-ribbon",
+              "partId": "body.structure.rear_center_lap_ribbon",
+              "position": [
+                -0.21845,
+                0.28,
+                -2.25
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.07,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tongue",
+          "title": "Наружный язычок-регулятор",
+          "instances": [
+            {
+              "id": "rear-center-lap-tongue",
+              "partId": "body.structure.rear_center_lap_tongue",
+              "position": [
+                -0.21845,
+                0.382,
+                -2.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-center-lap-tongue-trim",
+              "partId": "body.structure.rear_center_lap_tongue_trim",
+              "position": [
+                -0.21845,
+                0.382,
+                -2.19
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.16,
+                0.12,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-rh-housing",
+          "title": "Правая сторона · Корпус, накладки и красная кнопка",
+          "instances": [
+            {
+              "id": "rear-belt-buckle-rh-housing",
+              "partId": "body.structure.rear_belt_buckle_housing",
+              "position": [
+                0.07255,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-buckle-rh-bezel",
+              "partId": "body.structure.rear_belt_buckle_bezel",
+              "position": [
+                0.07255,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-buckle-rh-button",
+              "partId": "body.structure.rear_belt_buckle_button",
+              "position": [
+                0.07255,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.13,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-buckle-rh-collar",
+              "partId": "body.structure.rear_belt_buckle_collar",
+              "position": [
+                0.07255,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.12,
+                -0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-rh-stalk",
+          "title": "Правая сторона · Мягкая текстильная стойка",
+          "instances": [
+            {
+              "id": "rear-belt-buckle-rh-strap",
+              "partId": "body.structure.rear_belt_buckle_strap",
+              "position": [
+                0.07255,
+                0.28,
+                -2.334
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.1,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-rh-eye",
+          "title": "Правая сторона · Металлическая проушина",
+          "instances": [
+            {
+              "id": "rear-belt-buckle-rh-eye",
+              "partId": "body.structure.rear_belt_buckle_eye",
+              "position": [
+                0.07255,
+                0.1599,
+                -2.304
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                -0.06,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-rh-fasteners",
+          "title": "Правая сторона · Условный крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-buckle-rh-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                0.07255,
+                0.16225,
+                -2.304
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.14,
+                0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-belt-rh-ribbon",
+          "title": "Правая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-ribbon",
+              "partId": "body.structure.rear_belt_webbing_ribbon_rh",
+              "position": [
+                0.54655,
+                0.55,
+                -2.6
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-belt-rh-guide",
+          "title": "Правая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-guide",
+              "partId": "body.structure.rear_belt_webbing_guide",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-surround",
+              "partId": "body.structure.rear_belt_webbing_guide_surround",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-support",
+              "partId": "body.structure.rear_belt_webbing_guide_support_rh",
+              "position": [
+                0.58375,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-guide-bolt",
+              "partId": "body.structure.rear_belt_webbing_guide_bolt",
+              "position": [
+                0.58355,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                1.5707963267948966
+              ],
+              "explode": [
+                -0.14,
+                0.067,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-belt-rh-tongue",
+          "title": "Правая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-tongue",
+              "partId": "body.structure.rear_belt_webbing_tongue",
+              "position": [
+                0.575518994,
+                0.645205811,
+                -2.590968994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-tongue-surround",
+              "partId": "body.structure.rear_belt_webbing_tongue_surround",
+              "position": [
+                0.575518994,
+                0.645205811,
+                -2.590968994
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-belt-rh-lower",
+          "title": "Правая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-rh-lower-anchor",
+              "partId": "body.structure.rear_belt_webbing_lower_anchor",
+              "position": [
+                0.44455,
+                0.18028,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-rh-lower-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                0.44455,
+                0.18263,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-belt-body-rear-belt-retractors-rh-frame",
+          "title": "Правая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-frame",
+              "partId": "body.structure.rear_belt_retractor_frame_rh",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-belt-body-rear-belt-retractors-rh-reel",
+          "title": "Правая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-reel",
+              "partId": "body.structure.rear_belt_retractor_reel",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-belt-body-rear-belt-retractors-rh-guards",
+          "title": "Правая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-guard-dark",
+              "partId": "body.structure.rear_belt_retractor_guard_dark",
+              "position": [
+                0.64455,
+                0.385,
+                -2.736
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                -0.075
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-rh-guard-light",
+              "partId": "body.structure.rear_belt_retractor_guard_light",
+              "position": [
+                0.64455,
+                0.385,
+                -2.68
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.03,
+                0.02,
+                0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-belt-body-rear-belt-retractors-rh-fasteners",
+          "title": "Правая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-rh-support",
+              "partId": "body.structure.rear_belt_retractor_support_rh",
+              "position": [
+                0.64455,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.075,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-rh-bolt",
+              "partId": "body.structure.rear_belt_retractor_bolt",
+              "position": [
+                0.67024,
+                0.434,
+                -2.704
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-lh-housing",
+          "title": "Левая сторона · Корпус, накладки и красная кнопка",
+          "instances": [
+            {
+              "id": "rear-belt-buckle-lh-housing",
+              "partId": "body.structure.rear_belt_buckle_housing",
+              "position": [
+                -0.27945,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-buckle-lh-bezel",
+              "partId": "body.structure.rear_belt_buckle_bezel",
+              "position": [
+                -0.27945,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.08,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-buckle-lh-button",
+              "partId": "body.structure.rear_belt_buckle_button",
+              "position": [
+                -0.27945,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                0.13,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-buckle-lh-collar",
+              "partId": "body.structure.rear_belt_buckle_collar",
+              "position": [
+                -0.27945,
+                0.389,
+                -2.317
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.12,
+                -0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-lh-stalk",
+          "title": "Левая сторона · Мягкая текстильная стойка",
+          "instances": [
+            {
+              "id": "rear-belt-buckle-lh-strap",
+              "partId": "body.structure.rear_belt_buckle_strap",
+              "position": [
+                -0.27945,
+                0.28,
+                -2.334
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.1,
+                0.02,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-lh-eye",
+          "title": "Левая сторона · Металлическая проушина",
+          "instances": [
+            {
+              "id": "rear-belt-buckle-lh-eye",
+              "partId": "body.structure.rear_belt_buckle_eye",
+              "position": [
+                -0.27945,
+                0.1599,
+                -2.304
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.08,
+                -0.06,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-lh-fasteners",
+          "title": "Левая сторона · Условный крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-buckle-lh-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                -0.27945,
+                0.16225,
+                -2.304
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.14,
+                0.05,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-belt-lh-ribbon",
+          "title": "Левая сторона · Текстильная лента",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-ribbon",
+              "partId": "body.structure.rear_belt_webbing_ribbon_lh",
+              "position": [
+                -0.75345,
+                0.55,
+                -2.6
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.18,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-belt-lh-guide",
+          "title": "Левая сторона · Верхняя направляющая и окантовка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-guide",
+              "partId": "body.structure.rear_belt_webbing_guide",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.08,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-surround",
+              "partId": "body.structure.rear_belt_webbing_guide_surround",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.12,
+                0.055,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-support",
+              "partId": "body.structure.rear_belt_webbing_guide_support_lh",
+              "position": [
+                -0.79065,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.08,
+                0.045,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-guide-bolt",
+              "partId": "body.structure.rear_belt_webbing_guide_bolt",
+              "position": [
+                -0.79045,
+                0.924,
+                -2.632
+              ],
+              "rotation": [
+                0,
+                0,
+                -1.5707963267948966
+              ],
+              "explode": [
+                0.14,
+                0.067,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-belt-lh-tongue",
+          "title": "Левая сторона · Язычок и полимерная накладка",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-tongue",
+              "partId": "body.structure.rear_belt_webbing_tongue",
+              "position": [
+                -0.782136157,
+                0.643765869,
+                -2.590686035
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.11,
+                0,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-tongue-surround",
+              "partId": "body.structure.rear_belt_webbing_tongue_surround",
+              "position": [
+                -0.782136157,
+                0.643765869,
+                -2.590686035
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.15,
+                0.035,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-belt-lh-lower",
+          "title": "Левая сторона · Нижняя проушина и болт",
+          "instances": [
+            {
+              "id": "rear-belt-webbing-lh-lower-anchor",
+              "partId": "body.structure.rear_belt_webbing_lower_anchor",
+              "position": [
+                -0.65145,
+                0.18028,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.06,
+                -0.065,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-webbing-lh-lower-bolt",
+              "partId": "body.structure.rear_belt_webbing_lower_bolt",
+              "position": [
+                -0.65145,
+                0.18263,
+                -2.555
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.045,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-belt-body-rear-belt-retractors-lh-frame",
+          "title": "Левая сторона · Штампованный каркас",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-frame",
+              "partId": "body.structure.rear_belt_retractor_frame_lh",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.025,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-belt-body-rear-belt-retractors-lh-reel",
+          "title": "Левая сторона · Намотанная лента катушки",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-reel",
+              "partId": "body.structure.rear_belt_retractor_reel",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.09,
+                0.04,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-belt-body-rear-belt-retractors-lh-guards",
+          "title": "Левая сторона · Наружные защитные кожухи",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-guard-dark",
+              "partId": "body.structure.rear_belt_retractor_guard_dark",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.68
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                0.075
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-lh-guard-light",
+              "partId": "body.structure.rear_belt_retractor_guard_light",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.736
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.03,
+                0.02,
+                -0.075
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prior-prior-belt-body-rear-belt-retractors-lh-fasteners",
+          "title": "Левая сторона · Видимый крепёж",
+          "instances": [
+            {
+              "id": "rear-belt-retractor-lh-support",
+              "partId": "body.structure.rear_belt_retractor_support_lh",
+              "position": [
+                -0.85145,
+                0.385,
+                -2.708
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                -0.075,
+                0.05,
+                0
+              ]
+            },
+            {
+              "id": "rear-belt-retractor-lh-bolt",
+              "partId": "body.structure.rear_belt_retractor_bolt",
+              "position": [
+                -0.87714,
+                0.434,
+                -2.704
+              ],
+              "rotation": [
+                0,
+                3.141592653589793,
+                0
+              ],
+              "explode": [
+                0.13,
+                0.08,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "rear-center-lap-buckle-strap",
+        "rear-center-lap-housing",
+        "rear-center-lap-bezel",
+        "rear-center-lap-button",
+        "rear-center-lap-collar",
+        "rear-center-lap-buckle-eye",
+        "rear-center-lap-buckle-bolt",
+        "rear-center-lap-lap-eye",
+        "rear-center-lap-lap-bolt",
+        "rear-center-lap-ribbon",
+        "rear-center-lap-tongue",
+        "rear-center-lap-tongue-trim",
+        "rear-belt-buckle-rh-housing",
+        "rear-belt-buckle-rh-bezel",
+        "rear-belt-buckle-rh-button",
+        "rear-belt-buckle-rh-collar",
+        "rear-belt-buckle-rh-strap",
+        "rear-belt-buckle-rh-eye",
+        "rear-belt-buckle-rh-bolt",
+        "rear-belt-webbing-rh-ribbon",
+        "rear-belt-webbing-rh-guide",
+        "rear-belt-webbing-rh-guide-surround",
+        "rear-belt-webbing-rh-guide-support",
+        "rear-belt-webbing-rh-guide-bolt",
+        "rear-belt-webbing-rh-tongue",
+        "rear-belt-webbing-rh-tongue-surround",
+        "rear-belt-webbing-rh-lower-anchor",
+        "rear-belt-webbing-rh-lower-bolt",
+        "rear-belt-retractor-rh-frame",
+        "rear-belt-retractor-rh-reel",
+        "rear-belt-retractor-rh-guard-dark",
+        "rear-belt-retractor-rh-guard-light",
+        "rear-belt-retractor-rh-support",
+        "rear-belt-retractor-rh-bolt",
+        "rear-belt-buckle-lh-housing",
+        "rear-belt-buckle-lh-bezel",
+        "rear-belt-buckle-lh-button",
+        "rear-belt-buckle-lh-collar",
+        "rear-belt-buckle-lh-strap",
+        "rear-belt-buckle-lh-eye",
+        "rear-belt-buckle-lh-bolt",
+        "rear-belt-webbing-lh-ribbon",
+        "rear-belt-webbing-lh-guide",
+        "rear-belt-webbing-lh-guide-surround",
+        "rear-belt-webbing-lh-guide-support",
+        "rear-belt-webbing-lh-guide-bolt",
+        "rear-belt-webbing-lh-tongue",
+        "rear-belt-webbing-lh-tongue-surround",
+        "rear-belt-webbing-lh-lower-anchor",
+        "rear-belt-webbing-lh-lower-bolt",
+        "rear-belt-retractor-lh-frame",
+        "rear-belt-retractor-lh-reel",
+        "rear-belt-retractor-lh-guard-dark",
+        "rear-belt-retractor-lh-guard-light",
+        "rear-belt-retractor-lh-support",
+        "rear-belt-retractor-lh-bolt"
+      ]
     }
   ]
 }

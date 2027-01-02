@@ -8,10 +8,10 @@ for(const [v,n,ov] of cases){assert.equal(validateAssembly(vid,v),n);assert.equa
 const all=assemblyInstances(a),whole=assemblyInstances(car),parts=filterParts(getVehicle(vid));assert.equal(whole.length,GLOBAL_COUNTS.physical);assert.equal(parts.length,GLOBAL_COUNTS.catalog);
 const np=parts.filter(p=>p.id.startsWith('body.structure.rear_belt_buckle_'));assert.equal(np.length,6);assert(np.every(p=>partGroup(p).id==='structure'&&p.geometryCertainty.includes('оценочно')));
 for(const n of ['housing','bezel','button','collar','strap','eye']){
- const p=np.find(p=>p.id==='body.structure.rear_belt_buckle_'+n);assert(p.oemReference.includes('73380-46010-B0'));assert.equal(all.filter(i=>i.partId===p.id).length,2);assert.equal(whole.filter(i=>i.partId===p.id).length,2);
+ const p=np.find(p=>p.id==='body.structure.rear_belt_buckle_'+n);assert(p.oemReference.includes('73380-46010-B0'));assert.equal(all.filter(i=>i.partId===p.id).length,2);assert.equal(whole.filter(i=>i.partId===p.id).length,n==="strap"?2:3);
 }
 const bolt='body.structure.rear_belt_webbing_lower_bolt';
-assert.equal(parts.filter(p=>p.id===bolt).length,1);assert.equal(all.filter(i=>i.partId===bolt).length,2);assert.equal(whole.filter(i=>i.partId===bolt).length,4);
+assert.equal(parts.filter(p=>p.id===bolt).length,1);assert.equal(all.filter(i=>i.partId===bolt).length,2);assert.equal(whole.filter(i=>i.partId===bolt).length,6);
 const strap=np.find(p=>p.id.endsWith('_strap'));const fs=await import('node:fs');const b=fs.readFileSync(strap.asset);const glb=JSON.parse(b.subarray(20,20+b.readUInt32LE(12)));assert(glb.images?.length>0);assert(glb.materials.some(m=>m.pbrMetallicRoughness?.baseColorTexture));
 for(const i of all){const v=whole.find(x=>x.id==='body-rear-belt-buckles/'+i.id);assert(v,i.id);assert.equal(v.partId,i.partId);assert.deepEqual(v.position,i.position);assert.deepEqual(v.rotation,i.rotation);assert(i.id.includes('-rh-')?i.position[0]>0:i.position[0]<0);assert(car.initialVisible.includes(v.id))}
 for(const s of ['rh','lh']){
