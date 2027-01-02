@@ -319444,6 +319444,623 @@
         "rear-belt-retractor-lh-support",
         "rear-belt-retractor-lh-bolt"
       ]
+    },
+    {
+      "id": "body_front_floor_carpet",
+      "title": "Передний формованный ковёр салона Toyota Raum",
+      "subtitle": "Формованный ковёр · волокнистый подслой · проёмы под крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция переднего формованного ковра кузова Toyota Raum EXZ10 SEPA. EPC 5804, рисунок 580379A, подтверждает сборку 58510-46011-B1 для EXZ10 PB/SEPA с 07.1999, отделка F/H/J, тёмно-серая (существует вариант 58510-46021-B1 для холодного климата). Точная комплектация, размеры, форма отверстий, слои и материал не измерены; фото снятого оригинального ковра с указанным артикулом показывает сине-серые волокнистые зоны на изнанке. Три условные зоны подслоя выделены для раздельного просмотра; точные границы и состав не подтверждены, это не отдельные подтверждённые OEM-позиции. Ковёр повторяет оценочный рельеф уже созданного пола с проёмами под крепления и трос, свободными краями возле педалей и кронштейнов. Не заводская CAD, не раскрой или руководство по установке. Подтверждать вариант по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/mat-carpet-17761778",
+        "https://storage.megazip.ru/catalog/M/f7b/f7b120d01edca5857568c0141f95b859.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/mat-carpet-05-1997-9705-pb-sepa",
+        "https://ap25.ru/novosibirsk/zapchasti/product-kover-pola-toyota-raum-exz10-art-a17-563784/"
+      ],
+      "direction": [
+        1.15,
+        1.1,
+        1.4
+      ],
+      "groups": [
+        {
+          "id": "felt",
+          "title": "Волокнистый подслой (схема)",
+          "instances": [
+            {
+              "id": "front-floor-carpet-felt-rh",
+              "partId": "body.structure.front_floor_carpet_felt_rh",
+              "position": [
+                -0.10345,
+                0.155,
+                -1.35
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.085,
+                0
+              ]
+            },
+            {
+              "id": "front-floor-carpet-felt-lh",
+              "partId": "body.structure.front_floor_carpet_felt_lh",
+              "position": [
+                -0.10345,
+                0.155,
+                -1.35
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.085,
+                0
+              ]
+            },
+            {
+              "id": "front-floor-carpet-felt-center",
+              "partId": "body.structure.front_floor_carpet_felt_center",
+              "position": [
+                -0.10345,
+                0.155,
+                -1.35
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pile",
+          "title": "Тёмно-серый формованный ковёр",
+          "instances": [
+            {
+              "id": "front-floor-carpet-pile",
+              "partId": "body.structure.front_floor_carpet_pile",
+              "position": [
+                -0.10345,
+                0.155,
+                -1.35
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.26,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-floor-carpet-felt-rh",
+        "front-floor-carpet-felt-lh",
+        "front-floor-carpet-felt-center",
+        "front-floor-carpet-pile"
+      ]
+    },
+    {
+      "id": "body_front_floor_carpet_mounted",
+      "title": "Передний ковёр на полу и возле салазок",
+      "subtitle": "Формованный ковёр · волокнистый подслой · проёмы под крепёж",
+      "group": "structure",
+      "description": "Оригинальная учебная реконструкция переднего формованного ковра кузова Toyota Raum EXZ10 SEPA. EPC 5804, рисунок 580379A, подтверждает сборку 58510-46011-B1 для EXZ10 PB/SEPA с 07.1999, отделка F/H/J, тёмно-серая (существует вариант 58510-46021-B1 для холодного климата). Точная комплектация, размеры, форма отверстий, слои и материал не измерены; фото снятого оригинального ковра с указанным артикулом показывает сине-серые волокнистые зоны на изнанке. Три условные зоны подслоя выделены для раздельного просмотра; точные границы и состав не подтверждены, это не отдельные подтверждённые OEM-позиции. Ковёр повторяет оценочный рельеф уже созданного пола с проёмами под крепления и трос, свободными краями возле педалей и кронштейнов. Не заводская CAD, не раскрой или руководство по установке. Подтверждать вариант по VIN.",
+      "sources": [
+        "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/raum-38358/exz10-55275/exz10-ahsxk-912729/mat-carpet-17761778",
+        "https://storage.megazip.ru/catalog/M/f7b/f7b120d01edca5857568c0141f95b859.png",
+        "https://xparts.kbsr.co.jp/chassis/EXZ10/mat-carpet-05-1997-9705-pb-sepa",
+        "https://ap25.ru/novosibirsk/zapchasti/product-kover-pola-toyota-raum-exz10-art-a17-563784/"
+      ],
+      "direction": [
+        1.15,
+        1.1,
+        1.4
+      ],
+      "groups": [
+        {
+          "id": "felt",
+          "title": "Волокнистый подслой (схема)",
+          "instances": [
+            {
+              "id": "front-floor-carpet-felt-rh",
+              "partId": "body.structure.front_floor_carpet_felt_rh",
+              "position": [
+                -0.10345,
+                0.155,
+                -1.35
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0.11,
+                0.085,
+                0
+              ]
+            },
+            {
+              "id": "front-floor-carpet-felt-lh",
+              "partId": "body.structure.front_floor_carpet_felt_lh",
+              "position": [
+                -0.10345,
+                0.155,
+                -1.35
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                -0.11,
+                0.085,
+                0
+              ]
+            },
+            {
+              "id": "front-floor-carpet-felt-center",
+              "partId": "body.structure.front_floor_carpet_felt_center",
+              "position": [
+                -0.10345,
+                0.155,
+                -1.35
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.065,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pile",
+          "title": "Тёмно-серый формованный ковёр",
+          "instances": [
+            {
+              "id": "front-floor-carpet-pile",
+              "partId": "body.structure.front_floor_carpet_pile",
+              "position": [
+                -0.10345,
+                0.155,
+                -1.35
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.26,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "floor-context",
+          "title": "Оригинальные панели и поперечины пола",
+          "instances": [
+            {
+              "id": "existing-body-floor-front-pan",
+              "partId": "body.structure.floor_front_pan",
+              "position": [
+                -0.10345,
+                0.15925,
+                -1.055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-front-side-rh",
+              "partId": "body.structure.floor_front_side_rh",
+              "position": [
+                0.52945,
+                0.129671,
+                -1.055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-front-side-lh",
+              "partId": "body.structure.floor_front_side_lh",
+              "position": [
+                -0.73635,
+                0.151279,
+                -1.055
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-front-rear-panel",
+              "partId": "body.structure.floor_front_rear_panel",
+              "position": [
+                -0.10345,
+                0.142401,
+                -1.5329
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-front-rear-side-rh",
+              "partId": "body.structure.floor_front_rear_side_rh",
+              "position": [
+                0.52945,
+                0.144868,
+                -1.5329
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-front-rear-side-lh",
+              "partId": "body.structure.floor_front_rear_side_lh",
+              "position": [
+                -0.73635,
+                0.144868,
+                -1.5329
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-center-pan",
+              "partId": "body.structure.floor_center_pan",
+              "position": [
+                -0.10345,
+                0.11675,
+                -2.0779
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-center-side-rh",
+              "partId": "body.structure.floor_center_side_rh",
+              "position": [
+                0.50195,
+                0.16675,
+                -2.0774
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-center-side-lh",
+              "partId": "body.structure.floor_center_side_lh",
+              "position": [
+                -0.70885,
+                0.16675,
+                -2.0774
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-front-cross-one",
+              "partId": "body.structure.floor_front_cross_one",
+              "position": [
+                -0.10345,
+                0.1457,
+                -1.13
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-front-cross-two",
+              "partId": "body.structure.floor_front_cross_two",
+              "position": [
+                -0.10345,
+                0.1492,
+                -1.435
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-front-cross-three",
+              "partId": "body.structure.floor_front_cross_three",
+              "position": [
+                -0.10345,
+                0.171259,
+                -1.57
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-front-seat-outside-bracket-rh",
+              "partId": "body.structure.floor_front_seat_outside_bracket_rh",
+              "position": [
+                0.48655,
+                0.1533,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-front-seat-outside-bracket-lh",
+              "partId": "body.structure.floor_front_seat_outside_bracket_lh",
+              "position": [
+                -0.69345,
+                0.1533,
+                -1.395
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-floor-rear-seat-mount-reinforcement",
+              "partId": "body.structure.floor_rear_seat_mount_reinforcement",
+              "position": [
+                -0.10345,
+                0.163195,
+                -1.935
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                -0.16,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rail-context",
+          "title": "Оригинальные нижние салазки сидений",
+          "instances": [
+            {
+              "id": "existing-body-seat-tracks-lower-rh-outer",
+              "partId": "body.structure.front_seat_track_lower_rh_outer",
+              "position": [
+                0.43155,
+                0.206,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-seat-tracks-lower-rh-inner",
+              "partId": "body.structure.front_seat_track_lower_rh_inner",
+              "position": [
+                0.13155,
+                0.206,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-seat-tracks-lower-lh-outer",
+              "partId": "body.structure.front_seat_track_lower_lh_outer",
+              "position": [
+                -0.63845,
+                0.206,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0
+              ]
+            },
+            {
+              "id": "existing-body-seat-tracks-lower-lh-inner",
+              "partId": "body.structure.front_seat_track_lower_lh_inner",
+              "position": [
+                -0.33845,
+                0.206,
+                -1.285
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "explode": [
+                0,
+                0.12,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "initialVisible": [
+        "front-floor-carpet-pile",
+        "existing-body-floor-front-pan",
+        "existing-body-floor-front-side-rh",
+        "existing-body-floor-front-side-lh",
+        "existing-body-floor-front-rear-panel",
+        "existing-body-floor-front-rear-side-rh",
+        "existing-body-floor-front-rear-side-lh",
+        "existing-body-floor-center-pan",
+        "existing-body-floor-center-side-rh",
+        "existing-body-floor-center-side-lh",
+        "existing-body-floor-front-cross-one",
+        "existing-body-floor-front-cross-two",
+        "existing-body-floor-front-cross-three",
+        "existing-body-floor-front-seat-outside-bracket-rh",
+        "existing-body-floor-front-seat-outside-bracket-lh",
+        "existing-body-floor-rear-seat-mount-reinforcement",
+        "existing-body-seat-tracks-lower-rh-outer",
+        "existing-body-seat-tracks-lower-rh-inner",
+        "existing-body-seat-tracks-lower-lh-outer",
+        "existing-body-seat-tracks-lower-lh-inner"
+      ]
     }
   ]
 }
