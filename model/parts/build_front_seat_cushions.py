@@ -65,6 +65,9 @@ for side,sg in [('rh',1),('lh',-1)]:
   if s==sg:L=[(z,y+2*math.exp(-((z+155)/35)**2)) for z,y in L[:-2]]+L[-2:]
   # Long rounded slot, front and rear circular pierced holes.
   H=[rr(0,266,124,20,9),circle(-127,268,5.6,40),circle(127,268,5.6,40)]
+  # Separate illustrative inner-buckle visual mounting aperture, away
+  # from the already occupied rear backrest hinge bolt.
+  if s!=sg:H.append(circle(-90,268,5.6,56))
   obs.append(pierced(side+'.side_cheek_'+str(s),L,H,lambda z,y,d:(s*(187.8+d),y,z),2.2,frame))
  # Front and rear folded faces sit below the perimeter, real openings.
  for e in (-1,1):
